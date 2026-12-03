@@ -19,6 +19,8 @@ LIMIT_PER_HOUR = "15"   # per IP; a hostel or campus network shares one
 LIMIT_PER_DAY = "50"
 LIMIT_GLOBAL_PER_DAY = "300"
 LIMIT_GLOBAL_BYTES_PER_DAY = "40000000000"
+NOTIFY_TO = "tshahmohsin@gmail.com"   # must match [[send_email]] destination_address below
+NOTIFY_FROM = "intake@sej.org.in"     # any address on sej.org.in (Email Routing must be on)
 
 # Secrets (set with `npx wrangler secret put NAME`, never in this file):
 #   TURNSTILE_SECRET   from Cloudflare Turnstile
@@ -30,6 +32,12 @@ LIMIT_GLOBAL_BYTES_PER_DAY = "40000000000"
 # [[r2_buckets]]
 # binding = "INBOX"
 # bucket_name = "sej-inbox"        # PRIVATE bucket — never enable public access on it
+
+# E-mail the maintainer about each new submission (free: Cloudflare Email Routing on sej.org.in).
+# The destination must be verified under Email Routing → Destination addresses first.
+[[send_email]]
+name = "NOTIFY"
+destination_address = "tshahmohsin@gmail.com"
 
 [[d1_databases]]
 binding = "DB"

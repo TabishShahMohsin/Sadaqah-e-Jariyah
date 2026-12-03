@@ -1,5 +1,5 @@
 // End-to-end test of the intake Worker with local R2 + D1 (Miniflare).
-// Turnstile and GitHub are mocked. Run:  npm test
+// Turnstile and GitHub are mocked; e-mail goes to Miniflare's local send_email. Run:  npm test
 import { Miniflare } from 'miniflare';
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
@@ -14,10 +14,11 @@ const mf = new Miniflare({
   compatibilityDate: '2025-06-01',
   r2Buckets: ['INBOX'],
   d1Databases: ['DB'],
+  email: { send_email: [{ name: 'NOTIFY', destination_address: 'me@example.com' }] },
   bindings: {
     ALLOWED_ORIGINS: 'https://sej.example', GITHUB_REPO: 'me/sej',
     TURNSTILE_SECRET: 'test', GITHUB_TOKEN: 'gh', ADMIN_TOKEN: 'admin-secret-123', PUBLIC_REPO: 'true',
-    LIMIT_PER_HOUR: '3',
+    LIMIT_PER_HOUR: '3', NOTIFY_TO: 'me@example.com', NOTIFY_FROM: 'intake@sej.example',
   },
   outboundService: async (req) => {
     const u = new URL(req.url);
