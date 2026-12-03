@@ -1313,10 +1313,10 @@ function recentContribs() {
   return `<section class="rcontrib">
     <h2 class="label">Recent contributions</h2>
     <p class="lede-sm">Sent through this page by students, now live for everyone. Yours could be next.</p>
-    <div class="rc-grid">${list.map(c => `<div class="rc">
-      <div class="rc-top"><b>${esc(c.by)}</b><span>${ago(c.date)}</span></div>
+    <div class="ctb-grid">${list.map(c => `<div class="rcard">
+      <div class="ctb-top"><b>${esc(c.by)}</b><span>${ago(c.date)}</span></div>
       ${c.what ? `<p>${esc(c.what)}</p>` : ''}
-      <div class="rc-foot"><span>${plural(c.n, 'file')}</span>${c.courses.map(chip).join('')}</div>
+      <div class="ctb-foot"><span>${plural(c.n, 'file')}</span>${c.courses.map(chip).join('')}</div>
     </div>`).join('')}</div>
   </section>`;
 }

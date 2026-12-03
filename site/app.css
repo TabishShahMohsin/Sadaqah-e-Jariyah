@@ -484,20 +484,20 @@ button.pk-tog:hover { background: var(--fog); color: var(--ink); }
   .pk-bar .pill-btn { flex: 1; }
 }
 
-/* recent contributions (Contribute page) */
+/* recent contributions (Contribute page): ctb- (.rc is taken by the search palette, .cc by course rows) */
 .rcontrib { margin: 8px 0 40px; }
 .rcontrib .lede-sm { margin: 6px 0 16px; }
-.rc-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px; }
-.rc { display: flex; flex-direction: column; gap: 8px; padding: 18px 20px; border-radius: 18px; background: var(--fog); }
-.rc-top { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
-.rc-top b { font-weight: 600; }
-.rc-top span { color: var(--mute); font-size: 13px; white-space: nowrap; }
-.rc p { margin: 0; font-size: 14.5px; line-height: 1.45; color: var(--ink2); }
-.rc-foot { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: auto; padding-top: 4px; font-size: 13px; color: var(--mute); }
-.rc-foot > span { margin-right: 4px; }
-.rc-foot .code-chip { text-decoration: none; }
+.ctb-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px; }
+.rcard { display: flex; flex-direction: column; gap: 8px; padding: 18px 20px; border-radius: 18px; background: var(--fog); }
+.ctb-top { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+.ctb-top b { font-weight: 600; }
+.ctb-top span { color: var(--mute); font-size: 13px; white-space: nowrap; }
+.rcard p { margin: 0; font-size: 14.5px; line-height: 1.45; color: var(--ink2); }
+.ctb-foot { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: auto; padding-top: 4px; font-size: 13px; color: var(--mute); }
+.ctb-foot > span { margin-right: 4px; }
+.ctb-foot .code-chip { text-decoration: none; }
 .src-p { margin-top: 4px; font-size: 14px; color: #1d7a3a; font-weight: 500; }
 @media (max-width: 600px) {
-  .rc-grid { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 84%; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 6px; }
-  .rc { scroll-snap-align: start; }
+  .ctb-grid { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 84%; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 6px; }
+  .rcard { scroll-snap-align: start; }
 }
