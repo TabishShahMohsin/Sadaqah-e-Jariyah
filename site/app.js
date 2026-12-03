@@ -28,7 +28,19 @@ function paintTheme() {
   const b = document.getElementById('themeBtn');
   if (b) { b.innerHTML = THEME_ICON[next]; b.title = `Switch to ${next} mode`; b.setAttribute('aria-label', `Switch to ${next} mode`); }
 }
+// "Dark pages": in dark mode, PDFs and images can be shown softly inverted (white paper → #141414, black ink →
+// #ebebeb, hues kept). Off by default (photos turn into negatives); the reader's choice is remembered.
+function setInv(on) {
+  if (on) document.documentElement.dataset.inv = '1'; else delete document.documentElement.dataset.inv;
+  try { if (on) localStorage.setItem('sej-inv', '1'); else localStorage.removeItem('sej-inv'); } catch { /* storage off */ }
+  const b = document.getElementById('invBtn');
+  if (b) { b.setAttribute('aria-pressed', on); b.title = on ? 'Dark pages on: show the original colours' : 'Dark pages: show this page in soft dark colours'; }
+}
 function initTheme() {
+  let inv = false;
+  try { inv = localStorage.getItem('sej-inv') === '1'; } catch { /* storage off */ }
+  setInv(inv);
+  document.getElementById('invBtn')?.addEventListener('click', () => setInv(!document.documentElement.dataset.inv));
   const b = document.getElementById('themeBtn');
   if (!b) return;
   paintTheme();
@@ -898,6 +910,7 @@ async function fillBody(f, url) {
   const token = ++previewToken;
   stopPdf();
   body.scrollTop = 0;
+  const ib = $('#invBtn'); if (ib) ib.hidden = !(f.k === 'pdf' || f.k === 'img');
   if (S.base === null) {
     body.innerHTML = `<div class="nofile"><div><div class="big">.${esc(ext(f.n) || 'file')}</div><p>${esc(f.n)} · ${fmtSize(f.s)}<br><br>This file is stored on the laptop.<br>Files go online once the archive is moved to cloud storage.</p></div></div>`;
     return;

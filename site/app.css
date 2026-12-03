@@ -575,3 +575,13 @@ button.pk-tog:hover { background: var(--fog); color: var(--ink); }
 .theme-btn { flex: none; width: 32px; height: 32px; border-radius: 50%; display: grid; place-items: center; color: var(--mute); background: var(--fog); transition: background .2s, color .2s; }
 .theme-btn:hover { background: var(--fog2); color: var(--ink); }
 .theme-btn svg { width: 15px; height: 15px; }
+
+/* "Dark pages" (file viewer, dark mode only): soft inversion of PDFs and images */
+.icon-btn.inv-btn { display: none; }
+.icon-btn.inv-btn[aria-pressed="true"] { background: var(--ink); color: var(--on-ink); }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .icon-btn.inv-btn:not([hidden]) { display: grid; }
+  :root:not([data-theme="light"])[data-inv] .dr-body :is(iframe, .pdfp, .media img) { filter: invert(.92) hue-rotate(180deg); }
+}
+:root[data-theme="dark"] .icon-btn.inv-btn:not([hidden]) { display: grid; }
+:root[data-theme="dark"][data-inv] .dr-body :is(iframe, .pdfp, .media img) { filter: invert(.92) hue-rotate(180deg); }
