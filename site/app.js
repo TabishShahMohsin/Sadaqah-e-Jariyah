@@ -8,6 +8,30 @@ const collator = new Intl.Collator(undefined, { numeric: true, sensitivity: 'bas
 
 const S = { pg: null, root: null, base: 'files/', generated: null, nodes: new Map(), files: new Map(), all: [], courses: [], rendered: null, preview: null };
 
+/* ── theme: auto (follows the device) → dark → light ── */
+const THEME_ICON = {
+  auto: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>',
+  dark: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>',
+  light: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>',
+};
+const THEME_NAME = { auto: 'Theme: same as your device', dark: 'Theme: dark', light: 'Theme: light' };
+function theme() { const t = document.documentElement.dataset.theme; return t === 'dark' || t === 'light' ? t : 'auto'; }
+function setTheme(t) {
+  if (t === 'auto') delete document.documentElement.dataset.theme; else document.documentElement.dataset.theme = t;
+  try { if (t === 'auto') localStorage.removeItem('sej-theme'); else localStorage.setItem('sej-theme', t); } catch { /* storage off */ }
+  const dark = t === 'dark' || (t === 'auto' && matchMedia('(prefers-color-scheme: dark)').matches);
+  document.querySelectorAll('meta[name="theme-color"]').forEach(m => { m.content = dark ? '#000000' : '#ffffff'; });
+  const b = document.getElementById('themeBtn');
+  if (b) { b.innerHTML = THEME_ICON[t]; b.title = THEME_NAME[t]; b.setAttribute('aria-label', THEME_NAME[t] + ' (click to change)'); }
+}
+function initTheme() {
+  const b = document.getElementById('themeBtn');
+  if (!b) return;
+  setTheme(theme());
+  b.addEventListener('click', () => setTheme({ auto: 'dark', dark: 'light', light: 'auto' }[theme()]));
+  matchMedia('(prefers-color-scheme: dark)').addEventListener?.('change', () => { if (theme() === 'auto') setTheme('auto'); });
+}
+
 /* ── naming ─────────────────────────────────────────── */
 const NAMES = {
   'First-Year-Common': 'First Year (Common)',
@@ -1678,6 +1702,7 @@ function wire() {
 }
 
 async function boot() {
+  initTheme();
   wire();
   if (STAGING) document.body.insertAdjacentHTML('beforeend', '<a class="staging-badge" href="https://sej.org.in/" title="This is the staging site, where changes are checked before they go live. Open the live site.">Staging</a>');
   try {
