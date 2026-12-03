@@ -8,28 +8,32 @@ const collator = new Intl.Collator(undefined, { numeric: true, sensitivity: 'bas
 
 const S = { pg: null, root: null, base: 'files/', generated: null, nodes: new Map(), files: new Map(), all: [], courses: [], rendered: null, preview: null };
 
-/* ── theme: auto (follows the device) → dark → light ── */
+/* ── theme: follows the device; one click flips what you see (light ↔ dark) ── */
+// Choosing the device's own mode goes back to following the device, so there is never a hidden third state.
 const THEME_ICON = {
-  auto: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>',
   dark: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>',
   light: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>',
 };
-const THEME_NAME = { auto: 'Theme: same as your device', dark: 'Theme: dark', light: 'Theme: light' };
-function theme() { const t = document.documentElement.dataset.theme; return t === 'dark' || t === 'light' ? t : 'auto'; }
-function setTheme(t) {
-  if (t === 'auto') delete document.documentElement.dataset.theme; else document.documentElement.dataset.theme = t;
-  try { if (t === 'auto') localStorage.removeItem('sej-theme'); else localStorage.setItem('sej-theme', t); } catch { /* storage off */ }
-  const dark = t === 'dark' || (t === 'auto' && matchMedia('(prefers-color-scheme: dark)').matches);
-  document.querySelectorAll('meta[name="theme-color"]').forEach(m => { m.content = dark ? '#000000' : '#ffffff'; });
+const DEVICE_DARK = matchMedia('(prefers-color-scheme: dark)');
+const shownTheme = () => document.documentElement.dataset.theme || (DEVICE_DARK.matches ? 'dark' : 'light');
+function setTheme(t) {  // t: 'light' | 'dark'
+  const device = DEVICE_DARK.matches ? 'dark' : 'light';
+  if (t === device) delete document.documentElement.dataset.theme; else document.documentElement.dataset.theme = t;
+  try { if (t === device) localStorage.removeItem('sej-theme'); else localStorage.setItem('sej-theme', t); } catch { /* storage off */ }
+  paintTheme();
+}
+function paintTheme() {
+  const shown = shownTheme(), next = shown === 'dark' ? 'light' : 'dark';
+  document.querySelectorAll('meta[name="theme-color"]').forEach(m => { m.content = shown === 'dark' ? '#121212' : '#ffffff'; });
   const b = document.getElementById('themeBtn');
-  if (b) { b.innerHTML = THEME_ICON[t]; b.title = THEME_NAME[t]; b.setAttribute('aria-label', THEME_NAME[t] + ' (click to change)'); }
+  if (b) { b.innerHTML = THEME_ICON[next]; b.title = `Switch to ${next} mode`; b.setAttribute('aria-label', `Switch to ${next} mode`); }
 }
 function initTheme() {
   const b = document.getElementById('themeBtn');
   if (!b) return;
-  setTheme(theme());
-  b.addEventListener('click', () => setTheme({ auto: 'dark', dark: 'light', light: 'auto' }[theme()]));
-  matchMedia('(prefers-color-scheme: dark)').addEventListener?.('change', () => { if (theme() === 'auto') setTheme('auto'); });
+  paintTheme();
+  b.addEventListener('click', () => setTheme(shownTheme() === 'dark' ? 'light' : 'dark'));
+  DEVICE_DARK.addEventListener?.('change', paintTheme);
 }
 
 /* ── naming ─────────────────────────────────────────── */
