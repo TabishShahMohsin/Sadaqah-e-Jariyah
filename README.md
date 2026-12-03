@@ -1,7 +1,7 @@
 <p align="center"><img src="site/brand/banner.png" alt="Sadaqah-e-Jariyah" width="100%"></p>
 
 # Sadaqah-e-Jariyah
-To create a legacy of continuous benefit (Ṣadaqah-e-Jāriyah) through knowledge, service, and community contributions among AMU B.Tech students.
+To create a legacy of continuous benefit (Ṣadaqah-e-Jāriyah) through knowledge, service, and community contributions among the students of Aligarh Muslim University.
 
 > The humblest branch of faith is removing an obstacle from a path.
 

@@ -1,0 +1,22 @@
+{
+ "id": "20261203-093959-deep-learning-book-link",
+ "created": "2026-12-03T09:39:59+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "note": "Link to the free online edition of the Deep Learning book, in place of a PDF copy (now hidden)"
+ },
+ "ops": [
+  {
+   "op": "link",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem6/AIC3142_Deep-Learning/Books-and-Resources/Book_Deep-Learning_Goodfellow-Bengio-Courville.link",
+   "url": "https://www.deeplearningbook.org/",
+   "t": 1796290799,
+   "meta": {
+    "title": "Deep Learning (Goodfellow, Bengio, Courville): free to read online",
+    "credit": "deeplearningbook.org",
+    "note": "The authors publish the whole book free to read on this site (MIT Press). Linked instead of a PDF copy."
+   }
+  }
+ ]
+}

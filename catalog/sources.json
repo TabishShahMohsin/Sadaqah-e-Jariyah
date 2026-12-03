@@ -1,5 +1,5 @@
 {
- "about": "Every place material came from or was offered from. credit = the name shown on the site; status: merged | to-review | dead (link no longer opens) | reference (site; not a file source).",
+ "about": "Every place material came from or was offered from. credit = the name shown on the site; status: merged | to-review | dead (link no longer opens) | reference (site; not a file source). permission = shown on the credits page when the collection owner gave permission.",
  "checked": "2026-11-13",
  "sources": [
   {
@@ -342,7 +342,8 @@
    "credit": "AMU Cloud",
    "covers": "Notes, slides, assignments and PYQs: first year, and second-year Computer, Electronics, Electrical and Civil (site now offline; its Drive links are in catalog/amucloud-tree.json)",
    "status": "merged",
-   "note": "first-year notes taken earlier; see _Inbox/AMU-Cloud-manifest.tsv"
+   "note": "first-year notes taken earlier; see _Inbox/AMU-Cloud-manifest.tsv",
+   "permission": "Permission of Jauwad Jamal Khan for AMU Cloud was taken."
   },
   {
    "title": "Engineering College Library - previous exam papers",
@@ -384,7 +385,8 @@
    "covers": "Electrical Engineering notes, slides, records and PYQ solutions for semesters 5-7: Power Electronics, Power Systems, Instrumentation, High Voltage, Communication, Numerical Techniques, Drives, Microcontrollers, Power Generation, Control, Protection, Power Station Practice, Process Control, Smart Grid, Power System Design",
    "status": "merged",
    "note": "by Ali Imam (aijafri on LinkedIn); shared with permission",
-   "change": "20261115-121226-ohmnotes"
+   "change": "20261115-121226-ohmnotes",
+   "permission": "Permission of Ali Imam Jafri for Ohm Notes was taken."
   },
   {
    "title": "Basic-Computer",
@@ -688,6 +690,13 @@
     "yg4hvxqxz6pb",
     "5sk6cbjvj3fe"
    ]
+  },
+  {
+   "title": "Studocu: Aligarh Muslim University",
+   "url": "https://www.studocu.com/in/institution/aligarh-muslim-university/3913",
+   "credit": "Studocu",
+   "covers": "Notes, summaries and past papers uploaded by AMU students, arranged by course",
+   "status": "reference"
   }
  ]
 }

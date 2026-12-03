@@ -191,7 +191,7 @@ function render(node) {
   const v = $('#view');
   v.innerHTML = node === S.root ? homeView() : node.course ? courseView(node) : dirView(node);
   const codes = node.course ? (parseCourse(node.n)?.codes || []).join(' / ') : '';
-  document.title = node === S.root ? 'Sadaqah-e-Jariyah — AMU notes, PYQs & syllabus (B.Tech, BCA, MCA, MBBS)'
+  document.title = node === S.root ? 'Sadaqah-e-Jariyah — notes, PYQs & syllabus for all of AMU'
     : `${label(node.n)}${codes ? ` (${codes})` : ''} – ${node.course ? 'Notes, PYQs & Syllabus' : 'AMU Notes, PYQs & Syllabus'} | Sadaqah-e-Jariyah`;
   seo(SITE_URL + href(node.p), false);
   window.scrollTo(0, 0);
@@ -290,7 +290,7 @@ function homeView() {
     <div class="hero-reveal">
       <h1 class="display">Sadaqah-e-Jariyah</h1>
       <p class="arabic" lang="ar">صدقة جارية</p>
-      <p class="lede">Notes, past papers, syllabi and lab work for every B.Tech semester at AMU, and now BCA, MCA and MBBS, laid out so the next student never has to hunt for them.</p>
+      <p class="lede">Notes, past papers, syllabi and lab work for the whole of Aligarh Muslim University, every faculty and every course, laid out so the next student never has to hunt for them.</p>
     </div>
     <button class="hero-search" type="button" data-search>
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
@@ -1233,7 +1233,7 @@ function pageShell(key, crumbLabel, html) {
 function creditsView() {
   const host = u => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } };
   const row = x => `<li class="src-row">${x.u ? `<a class="src-t" href="${esc(x.u)}" target="_blank" rel="noopener">${esc(x.t)} <span class="src-h">${esc(host(x.u))} ↗</span></a>` : `<span class="src-t">${esc(x.t)}</span>`}
-    ${x.c ? `<div class="src-c">${esc(x.c)}</div>` : ''}${x.w ? `<div class="src-w">${esc(x.w)}</div>` : ''}</li>`;
+    ${x.c ? `<div class="src-c">${esc(x.c)}</div>` : ''}${x.w ? `<div class="src-w">${esc(x.w)}</div>` : ''}${x.p ? `<div class="src-p">✓ ${esc(x.p)}</div>` : ''}</li>`;
   const group = (title, note, xs) => xs.length ? `<h2 class="label">${title} <b>${xs.length}</b></h2>${note ? `<p class="lede-sm">${note}</p>` : ''}<ul class="src-list">${xs.map(row).join('')}</ul>` : '';
   const all = S.sources || [];
   pageShell('credits', 'Sources & credits', `<header class="page-head"><div class="eyebrow">Sources & credits</div><h1>Where everything came from</h1>
@@ -1295,6 +1295,32 @@ const papers = files.filter(f => f.section === 'PYQs-and-Assignments' && f.cours
   }).catch(() => {});
 }
 
+// What people sent through this page and is now live (built from the catalog's contribution change sets)
+function ago(d) {
+  const days = Math.floor((Date.now() - Date.parse(d + 'T12:00:00Z')) / 864e5);
+  return days <= 0 ? 'today' : days === 1 ? 'yesterday' : days < 31 ? days + ' days ago'
+    : new Date(d).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
+}
+function recentContribs() {
+  const list = (S.contribs || []).slice(0, 6);
+  if (!list.length) return '';
+  const chip = p => {
+    const n = S.nodes.get(p);
+    if (!n) return '';
+    const c = parseCourse(n.n);
+    return `<a class="code-chip" href="${href(p)}" title="${esc(label(n.n))}">${esc(c ? c.codes[0] : label(n.n))}</a>`;
+  };
+  return `<section class="rcontrib">
+    <h2 class="label">Recent contributions</h2>
+    <p class="lede-sm">Sent through this page by students, now live for everyone. Yours could be next.</p>
+    <div class="rc-grid">${list.map(c => `<div class="rc">
+      <div class="rc-top"><b>${esc(c.by)}</b><span>${ago(c.date)}</span></div>
+      ${c.what ? `<p>${esc(c.what)}</p>` : ''}
+      <div class="rc-foot"><span>${plural(c.n, 'file')}</span>${c.courses.map(chip).join('')}</div>
+    </div>`).join('')}</div>
+  </section>`;
+}
+
 function contributeView() {
   if (S.rendered === 'contribute') return;
   clearInterval(C.pollTimer);
@@ -1312,6 +1338,7 @@ function contributeView() {
     <p class="lede-sm">${uploads ? 'Drop' : 'Share'} notes, past papers, syllabi or lab work. Each file is read and placed under the right course, then checked by a maintainer before it goes live. You don't need an account.</p>
   </header>
   ${live ? '' : `<div class="notice">Contributions aren’t open yet. Soon you’ll be able to drop files here.</div>`}
+  ${recentContribs()}
   <form class="cform" id="cform" novalidate>
     <section class="step">
       <div class="step-n">01</div>
@@ -1666,6 +1693,7 @@ async function boot() {
     S.api = idx.api || null;
     S.turnstile = idx.turnstile || null;
     S.uploads = idx.uploads !== false;
+    S.contribs = idx.contribs || [];
     S.generated = idx.generated;
     S.root = idx.root;
     S.pg = idx.programmes || null;

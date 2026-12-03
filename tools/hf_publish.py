@@ -338,18 +338,18 @@ def remote_files(api, repo):
 CARD = """---
 license: other
 license_name: mixed
-pretty_name: Sadaqah-e-Jariyah — AMU B.Tech / B.E. study archive
+pretty_name: Sadaqah-e-Jariyah — Aligarh Muslim University study archive
 language: [en]
-tags: [education, engineering, aligarh-muslim-university, past-papers, lecture-notes]
+tags: [education, aligarh-muslim-university, past-papers, lecture-notes]
 viewer: false
 ---
 
 # Sadaqah-e-Jariyah
 
-Past papers, class notes, slides, lab records and syllabi for the B.Tech and B.E. programmes of
-Zakir Husain College of Engineering & Technology, Aligarh Muslim University, sorted by branch, semester and course.
+Past papers, class notes, slides, lab records and syllabi for the whole of Aligarh Muslim University,
+sorted by faculty, programme, semester and course.
 
-**Browse and search it at <https://sadaqah-e-jariyah.pages.dev>.** This dataset is the file store behind that site.
+**Browse and search it at <https://sej.org.in>.** This dataset is the file store behind that site.
 
 ## Rights
 
@@ -473,6 +473,37 @@ HEADERS = ("/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: no-referre
 FAST_ORIGIN = "https://sadaqah-e-jariyah.pages.dev/"
 
 
+def recent_contributions(pub, limit=12):
+    """Change sets from the site's Contribute page (source kind 'contribution'), newest first, with their live files:
+    who (the credit they chose), when, what they sent (from the note) and the courses it went to."""
+    live = {item["src"]: dest for dest, item in pub.items()}
+    out = []
+    for f in sej.change_files():
+        try:
+            ch = load_json(os.path.join(sej.CHANGES, f), {})
+        except Exception:
+            continue
+        src = ch.get("source") or {}
+        if not isinstance(src, dict) or src.get("kind") != "contribution":
+            continue
+        paths = [live[o["p"]] if o["p"] in live else o["p"] for o in ch.get("ops", [])
+                 if o.get("op") in ("add", "link") and (o["p"] in live or o.get("op") == "link")]
+        if not paths:
+            continue
+        note = src.get("note", "")
+        what = note.split(": ", 1)[1] if ": " in note else ""
+        what = (what[:1].upper() + what[1:]).rstrip(".")
+        courses = []
+        for p in paths:
+            c = rules.course_prefix(p)
+            if c not in courses:
+                courses.append(c)
+        out.append({"by": src.get("credit") or "Anonymous", "date": (ch.get("created") or "")[:10],
+                    "what": what, "n": len(paths), "courses": courses[:8]})
+    out.sort(key=lambda x: x["date"], reverse=True)
+    return out[:limit]
+
+
 def build_index(state, scan, repo_id, root=REPO, ref=None):
     import build_index as bi
     pub, left, unscanned = select(state, scan, root)
@@ -487,6 +518,7 @@ def build_index(state, scan, repo_id, root=REPO, ref=None):
     idx = {"name": "Sadaqah-e-Jariyah", "version": 1, "generated": sej.now_iso(),
            "fileBase": f"https://huggingface.co/datasets/{repo_id}/resolve/{ref or pinned_ref(repo_id)}/",
            "programmes": bi.programmes(root), "sources": bi.sources(root), "root": sej.build_tree(view)}
+    idx["contribs"] = recent_contributions(pub)
     # the Contribute page opens when the intake API and its Turnstile site key are both set (worker/setup.sh)
     sc = load_json(os.path.join(root, "catalog", "site-config.json"), {})
     if sc.get("api") and sc.get("turnstile_sitekey"):
