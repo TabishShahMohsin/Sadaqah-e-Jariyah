@@ -1291,7 +1291,7 @@ function builtOn() {
   const host = u => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } };
   return `<section class="api-sec built" id="built">
       <h2 class="label">Built on Sadaqah-e-Jariyah</h2>
-      <p class="lede-sm">AMU students are already building on this archive. Their apps read it through the API above and show the notes and papers inside.</p>
+      <p class="lede-sm">AMU students are already building on this archive. Their apps read it through the API and show the notes and papers inside.</p>
       <p class="api-use" id="apiUse"></p>
       ${apps.length ? `<ul class="src-list">${apps.map(x => `<li class="src-row"><a class="src-t" href="${esc(x.u)}" target="_blank" rel="noopener">${esc(x.t)} <span class="src-h">${esc(host(x.u))} ↗</span></a>
         ${x.c ? `<div class="src-c">${esc(x.c)}</div>` : ''}${x.w ? `<div class="src-w">${esc(x.w)}</div>` : ''}${x.g ? `<div class="src-g">Uses the ${esc(x.g)}</div>` : ''}</li>`).join('')}</ul>` : ''}
@@ -1335,16 +1335,14 @@ huggingface-cli download ${repo} --repo-type dataset --local-dir sej-files \\
         ['api/v1/stats.json', 'How much the API is used: requests from apps since the start and in the last 30 days.'],
       ].map(([u, d]) => `<tr><td><a href="${esc(site + u)}" target="_blank" rel="noopener"><span class="api-get">GET</span> /${esc(u)}</a></td><td>${d}</td></tr>`).join('')}</tbody></table>
       <p class="lede-sm">Together these hold everything this website is built from, so another app can rebuild it, or something new: an AI teacher that answers from a course’s notes and past papers and cites the exact file and page (retrieval-augmented generation), a question-paper builder, a course planner, a search tool. The site's own code is open source (GPL-3.0).</p>
-    </section>
-    ${builtOn()}
-    <section class="api-sec">
       ${code(`const r = await fetch('${site}api/v1/files.json');
 const { files } = await r.json();
 const papers = files.filter(f => f.section === 'PYQs-and-Assignments' && f.course?.codes.includes('COC3092'));
 // each file downloads from f.url`)}
       <p class="lede-sm">File URLs point at the latest version. To pin a fixed version, replace <code>/resolve/main/</code> with <code>/resolve/&lt;release&gt;/</code>, using a release tag from the dataset${dataset ? ` (<a href="${esc(dataset)}/tree/main" target="_blank" rel="noopener">browse versions ↗</a>)` : ''}.</p>
       <p class="lede-sm">Please fetch <code>files.json</code> once and cache it rather than on every page view, and mention <b>Sadaqah-e-Jariyah</b> and each file's own credit (its <code>meta</code>) where you show the material. Hugging Face limits heavy anonymous use, so a high-traffic app should use a Hugging Face token.</p>
-    </section>`);
+    </section>
+    ${builtOn()}`);
   bindPicker();
   fetch((FAST || '/') + 'api/v1/stats.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(j => {
     const el = $('#apiUse');
