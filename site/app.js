@@ -1281,10 +1281,22 @@ function creditsView() {
     <p class="lede-sm">Nearly everything here was shared by students, teachers and the Engineering College Library. These are the collections it was gathered from, with the people who made them. Each file also shows its own credit when you open it.</p></header>
     ${group('In the archive', '', all.filter(x => x.s === 'in'))}
     ${group('Not collected yet', 'Other AMU collections worth knowing about. Their material is not (or not yet) in this archive, so visit them directly.', all.filter(x => x.s === 'out'))}
-    ${group('Built on Sadaqah-e-Jariyah', 'Apps and sites made by AMU students that use the archive.', all.filter(x => x.s === 'friend'))}
-    ${all.some(x => x.s === 'friend') ? `<p class="lede-sm">Using the <a href="${href('data')}#api">API</a> in your app or site? Write to <a href="mailto:contact@sej.org.in">contact@sej.org.in</a> and it will be listed here.</p>` : ''}
     <h2 class="label">Contact</h2>
     <p class="lede-sm">If you made something here and want it credited differently or taken down, or you have a question, write to <a href="mailto:contact@sej.org.in">contact@sej.org.in</a>.</p>`);
+}
+
+// Apps built on the archive (catalog/sources.json status "friend"), with live API use from stats.json (#apiUse)
+function builtOn() {
+  const apps = (S.sources || []).filter(x => x.s === 'friend');
+  const host = u => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } };
+  return `<section class="api-sec built" id="built">
+      <h2 class="label">Built on Sadaqah-e-Jariyah</h2>
+      <p class="lede-sm">AMU students are already building on this archive. Their apps read it through the API above and show the notes and papers inside.</p>
+      <p class="api-use" id="apiUse"></p>
+      ${apps.length ? `<ul class="src-list">${apps.map(x => `<li class="src-row"><a class="src-t" href="${esc(x.u)}" target="_blank" rel="noopener">${esc(x.t)} <span class="src-h">${esc(host(x.u))} ↗</span></a>
+        ${x.c ? `<div class="src-c">${esc(x.c)}</div>` : ''}${x.w ? `<div class="src-w">${esc(x.w)}</div>` : ''}${x.g ? `<div class="src-g">Uses the ${esc(x.g)}</div>` : ''}</li>`).join('')}</ul>` : ''}
+      <p class="lede-sm">Building something with it? Write to <a href="mailto:contact@sej.org.in">contact@sej.org.in</a> and your app will be featured here.</p>
+    </section>`;
 }
 
 function dataView() {
@@ -1320,10 +1332,12 @@ huggingface-cli download ${repo} --repo-type dataset --local-dir sej-files \\
         ['api/v1/programmes.json', 'Degrees, branches and their semester-wise course lists (the site’s menus).'],
         ['api/v1/sources.json', 'The collections the archive was gathered from, with credits.'],
         ['index.json', 'The folder tree exactly as this site loads it.'],
-        ['api/v1/stats.json', 'How much the API has been used in the last 30 days.'],
+        ['api/v1/stats.json', 'How much the API is used: requests from apps since the start and in the last 30 days.'],
       ].map(([u, d]) => `<tr><td><a href="${esc(site + u)}" target="_blank" rel="noopener"><span class="api-get">GET</span> /${esc(u)}</a></td><td>${d}</td></tr>`).join('')}</tbody></table>
       <p class="lede-sm">Together these hold everything this website is built from, so another app can rebuild it, or something new: an AI teacher that answers from a course’s notes and past papers and cites the exact file and page (retrieval-augmented generation), a question-paper builder, a course planner, a search tool. The site's own code is open source (GPL-3.0).</p>
-      <p class="lede-sm" id="apiUse"></p>
+    </section>
+    ${builtOn()}
+    <section class="api-sec">
       ${code(`const r = await fetch('${site}api/v1/files.json');
 const { files } = await r.json();
 const papers = files.filter(f => f.section === 'PYQs-and-Assignments' && f.course?.codes.includes('COC3092'));
@@ -1337,12 +1351,8 @@ const papers = files.filter(f => f.section === 'PYQs-and-Assignments' && f.cours
     const a = j && j.apps;
     if (!el || !a || !a.callsAll) return;
     // only real use: outside apps reading the data files (not this site, test scripts, laptops or bots)
-    const known = (S.sources || []).filter(x => x.g === 'API');
-    const users = known.map(x => x.t), mine = known.flatMap(x => x.k || []);
-    const others = (a.names || []).filter(n => !mine.some(k => n.startsWith(k))).length;  // callers that aren't a listed app
-    const who = users.length ? `Used by ${users.length === 1 ? users[0] : users.slice(0, -1).join(', ') + ' and ' + users[users.length - 1]}${others ? ' and other student projects' : ''}` : 'Used by student projects';
     const since = a.since ? new Date(a.since + 'T00:00:00Z').toLocaleDateString('en-GB', { month: 'long', year: 'numeric' }) : '';
-    el.innerHTML = `<b>${esc(who)}</b> · ${fmtNum(a.callsAll)} calls${since ? ' since ' + esc(since) : ''} · ${fmtNum(a.calls30)} in the last 30 days.`;
+    el.innerHTML = `<span><b>${fmtNum(a.callsAll)}</b> requests from apps${since ? ' since ' + esc(since) : ''}</span><span><b>${fmtNum(a.calls30)}</b> in the last 30 days</span>`;
   }).catch(() => {});
 }
 
