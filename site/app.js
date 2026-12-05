@@ -1274,14 +1274,15 @@ function pageShell(key, crumbLabel, html) {
 function creditsView() {
   const host = u => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } };
   const row = x => `<li class="src-row">${x.u ? `<a class="src-t" href="${esc(x.u)}" target="_blank" rel="noopener">${esc(x.t)} <span class="src-h">${esc(host(x.u))} ↗</span></a>` : `<span class="src-t">${esc(x.t)}</span>`}
-    ${x.c ? `<div class="src-c">${esc(x.c)}</div>` : ''}${x.w ? `<div class="src-w">${esc(x.w)}</div>` : ''}${x.p ? `<div class="src-p">✓ ${esc(x.p)}</div>` : ''}</li>`;
+    ${x.c ? `<div class="src-c">${esc(x.c)}</div>` : ''}${x.w ? `<div class="src-w">${esc(x.w)}</div>` : ''}${x.p ? `<div class="src-p">✓ ${esc(x.p)}</div>` : ''}${x.g ? `<div class="src-g">Uses the ${esc(x.g)}</div>` : ''}</li>`;
   const group = (title, note, xs) => xs.length ? `<h2 class="label">${title} <b>${xs.length}</b></h2>${note ? `<p class="lede-sm">${note}</p>` : ''}<ul class="src-list">${xs.map(row).join('')}</ul>` : '';
   const all = S.sources || [];
   pageShell('credits', 'Sources & credits', `<header class="page-head"><div class="eyebrow">Sources & credits</div><h1>Where everything came from</h1>
     <p class="lede-sm">Nearly everything here was shared by students, teachers and the Engineering College Library. These are the collections it was gathered from, with the people who made them. Each file also shows its own credit when you open it.</p></header>
     ${group('In the archive', '', all.filter(x => x.s === 'in'))}
     ${group('Not collected yet', 'Other AMU collections worth knowing about. Their material is not (or not yet) in this archive, so visit them directly.', all.filter(x => x.s === 'out'))}
-    ${group('Friends of the archive', 'Apps and sites made by AMU students that link to Sadaqah-e-Jariyah.', all.filter(x => x.s === 'friend'))}
+    ${group('Built on Sadaqah-e-Jariyah', 'Apps and sites made by AMU students that use the archive.', all.filter(x => x.s === 'friend'))}
+    ${all.some(x => x.s === 'friend') ? `<p class="lede-sm">Using the <a href="${href('data')}#api">API</a> in your app or site? Write to <a href="mailto:contact@sej.org.in">contact@sej.org.in</a> and it will be listed here.</p>` : ''}
     <h2 class="label">Contact</h2>
     <p class="lede-sm">If you made something here and want it credited differently or taken down, or you have a question, write to <a href="mailto:contact@sej.org.in">contact@sej.org.in</a>.</p>`);
 }
@@ -1311,7 +1312,7 @@ huggingface-cli download ${repo} --repo-type dataset --local-dir sej-files
 huggingface-cli download ${repo} --repo-type dataset --local-dir sej-files \\
   --include "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/*"`) : ''}
     </section>
-    <section class="api-sec">
+    <section class="api-sec" id="api">
       <h2 class="label">API</h2>
       <p class="lede-sm">Read-only JSON, no key needed, open to any website or app (CORS enabled). It updates whenever the archive does.</p>
       <table class="api-tbl"><tbody>${[
@@ -1333,7 +1334,15 @@ const papers = files.filter(f => f.section === 'PYQs-and-Assignments' && f.cours
   bindPicker();
   fetch((FAST || '/') + 'api/v1/stats.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(j => {
     const el = $('#apiUse');
-    if (el && j && j.calls) el.textContent = `API use in the last 30 days: ${j.calls.toLocaleString()} calls from ${j.clients.toLocaleString()} ${j.clients === 1 ? 'app' : 'apps'}.`;
+    const a = j && j.apps;
+    if (!el || !a || !a.callsAll) return;
+    // only real use: outside apps reading the data files (not this site, test scripts, laptops or bots)
+    const known = (S.sources || []).filter(x => x.g === 'API');
+    const users = known.map(x => x.t), mine = known.flatMap(x => x.k || []);
+    const others = (a.names || []).filter(n => !mine.some(k => n.startsWith(k))).length;  // callers that aren't a listed app
+    const who = users.length ? `Used by ${users.length === 1 ? users[0] : users.slice(0, -1).join(', ') + ' and ' + users[users.length - 1]}${others ? ' and other student projects' : ''}` : 'Used by student projects';
+    const since = a.since ? new Date(a.since + 'T00:00:00Z').toLocaleDateString('en-GB', { month: 'long', year: 'numeric' }) : '';
+    el.innerHTML = `<b>${esc(who)}</b> · ${fmtNum(a.callsAll)} calls${since ? ' since ' + esc(since) : ''} · ${fmtNum(a.calls30)} in the last 30 days.`;
   }).catch(() => {});
 }
 
@@ -1731,12 +1740,12 @@ function showAnnouncement() {
   document.body.insertAdjacentHTML('beforeend', `<aside class="ann" id="annCard" role="status">
     <span class="ann-tag">${esc(a.label || 'New')}</span>
     <p class="ann-text">${esc(a.text)}</p>
-    ${safe ? `<a class="ann-go" href="${esc(safe)}" target="_blank" rel="noopener">${esc(a.cta || 'Learn more')} <span aria-hidden="true">↗</span></a>` : ''}
+    <div class="ann-links">${safe ? `<a class="ann-go" href="${esc(safe)}" target="_blank" rel="noopener">${esc(a.cta || 'Learn more')} <span aria-hidden="true">↗</span></a>` : ''}${/^\/[\w/#-]*$/.test(a.link2 || '') ? `<a class="ann-go ann-go2" href="${esc(a.link2)}">${esc(a.cta2 || 'More')} <span aria-hidden="true">→</span></a>` : ''}</div>
     <button class="ann-x" type="button" aria-label="Close">✕</button></aside>`);
   const el = $('#annCard');
   const close = () => { try { localStorage.setItem(key, '1'); } catch { /* storage off */ } el.classList.remove('on'); setTimeout(() => el.remove(), 400); };
   $('.ann-x', el).addEventListener('click', close);
-  $('.ann-go', el)?.addEventListener('click', close);
+  $$('.ann-go', el).forEach(g => g.addEventListener('click', close));
   setTimeout(() => el.classList.add('on'), 1200);
 }
 

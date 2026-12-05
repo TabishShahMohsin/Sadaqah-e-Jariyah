@@ -1,7 +1,8 @@
 // Cloudflare Pages Function in front of the static API files (api/v1/files.json, sources.json, programmes.json).
 // It serves the file unchanged and counts the call in the D1 database (binding DB): one row per day, endpoint and
 // client, so API use is counted apart from site visits (an app reading files.json is not a visitor).
-// GET /api/v1/stats.json returns the last 30 days of those counts.
+// GET /api/v1/stats.json returns the last 30 days of those counts, and the count of real use: calls to the data
+// files from outside apps (not our own site, test scripts, laptops or bots), last 30 days and since the start.
 const HEAD = { "Access-Control-Allow-Origin": "*", "Cache-Control": "no-cache" };
 const TABLE = "CREATE TABLE IF NOT EXISTS api_calls (day TEXT NOT NULL, path TEXT NOT NULL, client TEXT NOT NULL, " +
               "n INTEGER NOT NULL, PRIMARY KEY (day, path, client))";
@@ -27,6 +28,10 @@ async function run(db, sql, ...args) {
   }
 }
 
+// callers that aren't apps using the data: our own site, command-line tests, development copies, bots
+const NOT_APP = /^(browser|curl|node|wget|python[\w.-]*|go-http-client|unknown|(www\.|staging\.)?sej\.org\.in|([\w-]+\.)?sadaqah-e-jariyah\.pages\.dev|localhost(:\d+)?|127\.[\d.:]+|10\.[\d.:]+|192\.168\.[\d.:]+|\[::1\](:\d+)?)$/i;
+const DATA = new Set(["files.json", "programmes.json", "sources.json"]);
+
 async function stats(env) {
   if (!env.DB) return Response.json({ error: "not set up" }, { status: 503, headers: HEAD });
   const since = new Date(Date.now() - 30 * 864e5).toISOString().slice(0, 10);
@@ -35,10 +40,20 @@ async function stats(env) {
     rows = (await env.DB.prepare("SELECT path, client, SUM(n) AS n FROM api_calls WHERE day >= ?1 GROUP BY path, client")
       .bind(since).all()).results || [];
   } catch { /* table not created yet: no calls */ }
+  let all = [], first = null;
+  try {
+    all = (await env.DB.prepare("SELECT path, client, SUM(n) AS n, MIN(day) AS first FROM api_calls GROUP BY path, client").all()).results || [];
+    first = all.reduce((m, r) => (!m || r.first < m ? r.first : m), null);
+  } catch { /* no table */ }
+  const real = r => DATA.has(r.path) && !NOT_APP.test(r.client);
+  const sum = xs => xs.reduce((s, r) => s + r.n, 0);
+  const apps = { calls30: sum(rows.filter(real)), callsAll: sum(all.filter(real)), since: first,
+                 clients: [...new Set(all.filter(real).map(r => r.client))].length,
+                 names: [...new Set(all.filter(real).map(r => r.client))].slice(0, 50) };
   const by = (k) => Object.entries(rows.reduce((a, r) => (a[r[k]] = (a[r[k]] || 0) + r.n, a), {}))
     .sort((a, b) => b[1] - a[1]).map(([name, n]) => ({ [k]: name, calls: n }));
   return Response.json({ since, calls: rows.reduce((s, r) => s + r.n, 0), clients: new Set(rows.map(r => r.client)).size,
-                         byEndpoint: by("path"), byClient: by("client").slice(0, 20) }, { headers: HEAD });
+                         apps, byEndpoint: by("path"), byClient: by("client").slice(0, 20) }, { headers: HEAD });
 }
 
 export async function onRequest({ request, env, next, waitUntil, params }) {

@@ -102,7 +102,9 @@ def sources(repo=REPO):
             continue
         out.append({"t": s.get("title") or "", "u": s.get("url") or "", "c": s.get("credit") or "", "w": s.get("covers") or "",
                     "s": {"merged": "in", "friend": "friend"}.get(s.get("status"), "out"),
-                    **({"p": s["permission"]} if s.get("permission") else {})})
+                    **({"p": s["permission"]} if s.get("permission") else {}),
+                    **({"g": s["uses"]} if s.get("uses") else {}),
+                    **({"k": s["api_clients"]} if s.get("api_clients") else {})})
     return out
 
 

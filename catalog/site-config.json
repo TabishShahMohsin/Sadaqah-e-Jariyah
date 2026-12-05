@@ -5,11 +5,13 @@
  "uploads": false,
  "announce": {
   "_note": "Temporary notice on every page until 'until' (inclusive); readers who close it don't see it again. Change 'id' for a new notice, delete the block to remove it.",
-  "id": "amu-saathi-2026-12",
+  "id": "amu-saathi-api-2026-12",
   "label": "New",
-  "text": "Sadaqah-e-Jariyah is now in the AMU Saathi Android app.",
+  "text": "AMU Saathi now brings Sadaqah-e-Jariyah into its Android app, built on our free, open API.",
   "cta": "Get AMU Saathi",
   "link": "https://amu-saathi.vercel.app/",
-  "until": "2027-01-05"
+  "until": "2027-01-05",
+  "cta2": "Build with the API",
+  "link2": "/data/#api"
  }
 }

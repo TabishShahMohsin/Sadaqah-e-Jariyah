@@ -1,5 +1,5 @@
 {
- "about": "Every place material came from or was offered from. credit = the name shown on the site; status: merged | to-review | dead (link no longer opens) | reference (site; not a file source) | friend (app or site that links to us). permission = shown on the credits page when the collection owner gave permission.",
+ "about": "Every place material came from or was offered from. credit = the name shown on the site; status: merged | to-review | dead (link no longer opens) | reference (site; not a file source) | friend (app or site that links to us). permission = shown on the credits page when the collection owner gave permission. api_clients = API caller names (User-Agent first word or website host, matched as prefixes) that are this app, so the Download page doesn't count it twice.",
  "checked": "2026-11-13",
  "sources": [
   {
@@ -713,8 +713,13 @@
    "title": "AMU Saathi",
    "url": "https://amu-saathi.vercel.app/",
    "credit": "Aarif Khan and Mohit Sharma",
-   "covers": "Campus app for AMU students: marketplace, lost & found, attendance tracker, scholarships, newbie guide and clubs. Links to Sadaqah-e-Jariyah for notes and papers.",
-   "status": "friend"
+   "covers": "Campus app for AMU students: marketplace, lost & found, attendance tracker, scholarships, newbie guide and clubs. Shows the archive's notes and papers inside the app, read through the Sadaqah-e-Jariyah API.",
+   "status": "friend",
+   "uses": "API",
+   "api_clients": [
+    "okhttp",
+    "amu-saathi"
+   ]
   }
  ]
 }
