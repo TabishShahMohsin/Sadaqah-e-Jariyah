@@ -1,5 +1,5 @@
 {
- "about": "Every place material came from or was offered from. credit = the name shown on the site; status: merged | to-review | dead (link no longer opens) | reference (site; not a file source). permission = shown on the credits page when the collection owner gave permission.",
+ "about": "Every place material came from or was offered from. credit = the name shown on the site; status: merged | to-review | dead (link no longer opens) | reference (site; not a file source) | friend (app or site that links to us). permission = shown on the credits page when the collection owner gave permission.",
  "checked": "2026-11-13",
  "sources": [
   {
@@ -708,6 +708,13 @@
    "submissions": [
     "evnbjzg5mf2z"
    ]
+  },
+  {
+   "title": "AMU Saathi",
+   "url": "https://amu-saathi.vercel.app/",
+   "credit": "Aarif Khan and Mohit Sharma",
+   "covers": "Campus app for AMU students: marketplace, lost & found, attendance tracker, scholarships, newbie guide and clubs. Links to Sadaqah-e-Jariyah for notes and papers.",
+   "status": "friend"
   }
  ]
 }

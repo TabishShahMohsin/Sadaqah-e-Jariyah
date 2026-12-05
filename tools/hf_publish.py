@@ -524,6 +524,9 @@ def build_index(state, scan, repo_id, root=REPO, ref=None):
     if sc.get("api") and sc.get("turnstile_sitekey"):
         idx["api"], idx["turnstile"] = sc["api"].rstrip("/"), sc["turnstile_sitekey"]
         idx["uploads"] = sc.get("uploads", True)
+    ann = sc.get("announce")  # a temporary notice, dropped from the build once its date has passed
+    if isinstance(ann, dict) and ann.get("id") and ann.get("text") and str(ann.get("until", "9999")) >= sej.now_iso()[:10]:
+        idx["announce"] = {k: v for k, v in ann.items() if not k.startswith("_")}
     return idx, pub, left, unscanned
 
 

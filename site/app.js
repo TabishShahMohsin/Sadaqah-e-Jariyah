@@ -1280,7 +1280,8 @@ function creditsView() {
   pageShell('credits', 'Sources & credits', `<header class="page-head"><div class="eyebrow">Sources & credits</div><h1>Where everything came from</h1>
     <p class="lede-sm">Nearly everything here was shared by students, teachers and the Engineering College Library. These are the collections it was gathered from, with the people who made them. Each file also shows its own credit when you open it.</p></header>
     ${group('In the archive', '', all.filter(x => x.s === 'in'))}
-    ${group('Not collected yet', 'Other AMU collections worth knowing about. Their material is not (or not yet) in this archive, so visit them directly.', all.filter(x => x.s !== 'in'))}
+    ${group('Not collected yet', 'Other AMU collections worth knowing about. Their material is not (or not yet) in this archive, so visit them directly.', all.filter(x => x.s === 'out'))}
+    ${group('Friends of the archive', 'Apps and sites made by AMU students that link to Sadaqah-e-Jariyah.', all.filter(x => x.s === 'friend'))}
     <h2 class="label">Contact</h2>
     <p class="lede-sm">If you made something here and want it credited differently or taken down, or you have a question, write to <a href="mailto:contact@sej.org.in">contact@sej.org.in</a>.</p>`);
 }
@@ -1718,6 +1719,27 @@ function wire() {
   if (!EMBED) { window.addEventListener('popstate', route); window.addEventListener('hashchange', route); }
 }
 
+// A temporary notice (catalog/site-config.json "announce"): a small card in the corner, shown once a reader has
+// been on the site a moment, until its date or until they close it (remembered per notice id).
+function showAnnouncement() {
+  const a = S.announce;
+  if (!a || EMBED || $('#annCard')) return;
+  const key = 'sej-ann:' + a.id;
+  try { if (localStorage.getItem(key)) return; } catch { /* storage off: show it */ }
+  if (a.until && new Date().toISOString().slice(0, 10) > a.until) return;
+  const safe = /^https:\/\//.test(a.link || '') ? a.link : '';
+  document.body.insertAdjacentHTML('beforeend', `<aside class="ann" id="annCard" role="status">
+    <span class="ann-tag">${esc(a.label || 'New')}</span>
+    <p class="ann-text">${esc(a.text)}</p>
+    ${safe ? `<a class="ann-go" href="${esc(safe)}" target="_blank" rel="noopener">${esc(a.cta || 'Learn more')} <span aria-hidden="true">↗</span></a>` : ''}
+    <button class="ann-x" type="button" aria-label="Close">✕</button></aside>`);
+  const el = $('#annCard');
+  const close = () => { try { localStorage.setItem(key, '1'); } catch { /* storage off */ } el.classList.remove('on'); setTimeout(() => el.remove(), 400); };
+  $('.ann-x', el).addEventListener('click', close);
+  $('.ann-go', el)?.addEventListener('click', close);
+  setTimeout(() => el.classList.add('on'), 1200);
+}
+
 async function boot() {
   initTheme();
   wire();
@@ -1736,6 +1758,7 @@ async function boot() {
     S.turnstile = idx.turnstile || null;
     S.uploads = idx.uploads !== false;
     S.contribs = idx.contribs || [];
+    S.announce = idx.announce || null;
     S.generated = idx.generated;
     S.root = idx.root;
     S.pg = idx.programmes || null;
@@ -1752,6 +1775,7 @@ async function boot() {
   $('#footStatus').textContent = `${fmtNum(nFiles)} files · ${fmtNum(nLinks)} links`;
   $('#footIndexed').textContent = `Updated ${new Date(S.generated).toLocaleString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit' })}`;
   showVisitors();
+  showAnnouncement();
   route();
 }
 boot();

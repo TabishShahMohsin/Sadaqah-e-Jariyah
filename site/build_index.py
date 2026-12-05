@@ -101,7 +101,7 @@ def sources(repo=REPO):
         if s.get("status") == "dead" or not (s.get("url") or s.get("status") == "merged"):
             continue
         out.append({"t": s.get("title") or "", "u": s.get("url") or "", "c": s.get("credit") or "", "w": s.get("covers") or "",
-                    "s": "in" if s.get("status") == "merged" else "out",
+                    "s": {"merged": "in", "friend": "friend"}.get(s.get("status"), "out"),
                     **({"p": s["permission"]} if s.get("permission") else {})})
     return out
 
