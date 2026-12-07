@@ -605,3 +605,4 @@ body:has(.pk-bar:not([hidden])) .ann, body:has(.drawer.on) .ann { display: none;
 .api-use:empty { display: none; }
 .api-use b { color: var(--ink); font: 600 22px var(--display); letter-spacing: -.01em; margin-right: 4px; }
 .built .src-list { margin-top: 10px; }
+.soon { display: inline-block; vertical-align: middle; margin-left: 10px; font: 600 11px var(--sans); letter-spacing: .06em; text-transform: uppercase; padding: 4px 10px; border-radius: 999px; background: color-mix(in srgb, var(--accent) 14%, transparent); color: var(--accent-ink); }

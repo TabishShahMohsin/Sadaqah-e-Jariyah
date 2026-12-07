@@ -1291,7 +1291,7 @@ function builtOn() {
   const host = u => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } };
   return `<section class="api-sec built" id="built">
       <h2 class="label">Built on Sadaqah-e-Jariyah</h2>
-      <p class="lede-sm">AMU students are already building on this archive. Their apps read it through the API and show the notes and papers inside.</p>
+      <p class="lede-sm">AMU students are already building on this archive. Their apps read it through the API below and show the notes and papers inside.</p>
       <p class="api-use" id="apiUse"></p>
       ${apps.length ? `<ul class="src-list">${apps.map(x => `<li class="src-row"><a class="src-t" href="${esc(x.u)}" target="_blank" rel="noopener">${esc(x.t)} <span class="src-h">${esc(host(x.u))} ↗</span></a>
         ${x.c ? `<div class="src-c">${esc(x.c)}</div>` : ''}${x.w ? `<div class="src-w">${esc(x.w)}</div>` : ''}${x.g ? `<div class="src-g">Uses the ${esc(x.g)}</div>` : ''}</li>`).join('')}</ul>` : ''}
@@ -1312,6 +1312,7 @@ function dataView() {
   pageShell('data', 'Download & API', `<header class="page-head"><div class="eyebrow">Download &amp; API</div><h1>Take it all, or build on it</h1>
     <p class="lede-sm">Everything here is free. Pick any part of it and download it as a zip, or have your app read it directly.</p></header>
     ${S.base === null || EMBED ? '' : pickerHtml()}
+    ${builtOn()}
     <section class="api-sec">
       <h2 class="label">For programmers: download with the command line</h2>
       <p class="lede-sm">${n.toLocaleString()} files, ${fmtSize(bytes)}, kept on Hugging Face with full version history${dataset ? `: <a href="${esc(dataset)}" target="_blank" rel="noopener">${esc(dataset.replace('https://', ''))} ↗</a>` : ''}.</p>
@@ -1342,7 +1343,10 @@ const papers = files.filter(f => f.section === 'PYQs-and-Assignments' && f.cours
       <p class="lede-sm">File URLs point at the latest version. To pin a fixed version, replace <code>/resolve/main/</code> with <code>/resolve/&lt;release&gt;/</code>, using a release tag from the dataset${dataset ? ` (<a href="${esc(dataset)}/tree/main" target="_blank" rel="noopener">browse versions ↗</a>)` : ''}.</p>
       <p class="lede-sm">Please fetch <code>files.json</code> once and cache it rather than on every page view, and mention <b>Sadaqah-e-Jariyah</b> and each file's own credit (its <code>meta</code>) where you show the material. Hugging Face limits heavy anonymous use, so a high-traffic app should use a Hugging Face token.</p>
     </section>
-    ${builtOn()}`);
+    <section class="api-sec" id="connector">
+      <h2 class="label">Connect your AI <span class="soon">Coming soon</span></h2>
+      <p class="lede-sm">A Sadaqah-e-Jariyah connector for Claude, ChatGPT and other assistants that support MCP. Add it once, and your AI can search the archive, read a course's notes and past papers, and answer with the exact file, page and credit, from AMU's own material.</p>
+    </section>`);
   bindPicker();
   fetch((FAST || '/') + 'api/v1/stats.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(j => {
     const el = $('#apiUse');
