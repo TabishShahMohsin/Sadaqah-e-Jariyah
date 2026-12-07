@@ -14,7 +14,8 @@
   "BCA": "BCA · B.Sc. (Hons.) Computer Applications",
   "MCA": "MCA · Master of Computer Applications",
   "MBBS": "MBBS · Jawaharlal Nehru Medical College",
-  "BTech-and-BE": "B.Tech & B.E."
+  "BTech-and-BE": "B.Tech & B.E.",
+  "BSc": "B.Sc. · Bachelor of Science (Hons.)"
  },
  "programmes": [
   {
@@ -2247,6 +2248,36 @@
    "official": [],
    "published": true,
    "note": "Department of Computer Science, CBCS curriculum effective 2017-18 (session 2017-2020 onwards), with Mathematics (MMB) and Statistics (STB) as the other two subjects."
+  },
+  {
+   "id": "bsc",
+   "degree": "B.Sc. ·",
+   "name": "Bachelor of Science (Hons.)",
+   "short": "B.Sc.",
+   "branch": "Faculty-of-Science/BSc",
+   "semesters": {
+    "1": [
+     {
+      "p": "Faculty-of-Science/BSc/Sem1/STBSMJ1001_Descriptive-Statistics",
+      "c": "STBSMJ1001"
+     },
+     {
+      "p": "Faculty-of-Science/BSc/Sem1/STBSMJ1002_Analysis-of-Categorical-Data-and-Index-Numbers",
+      "c": "STBSMJ1002"
+     },
+     {
+      "p": "Faculty-of-Science/BSc/Sem1/MMBSMN1004_Calculus-of-Single-Variable",
+      "c": "MMBSMN1004"
+     },
+     {
+      "p": "Faculty-of-Science/BSc/Sem1/MMBSMN1005_Basic-Coordinate-Geometry",
+      "c": "MMBSMN1005"
+     }
+    ]
+   },
+   "official": [],
+   "published": true,
+   "note": "NEP four-year B.Sc. (Hons.). Only the courses contributed so far are listed: Statistics major (STBSMJ) and Mathematics minor (MMBSMN), semester 1."
   },
   {
    "id": "mca",
@@ -11679,6 +11710,62 @@
    "progs": {
     "mbbs": [
      4
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/BSc/Sem1/STBSMJ1001_Descriptive-Statistics": {
+   "title": "Descriptive Statistics",
+   "codes": [
+    "STBSMJ1001"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bsc": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/BSc/Sem1/STBSMJ1002_Analysis-of-Categorical-Data-and-Index-Numbers": {
+   "title": "Analysis of Categorical Data and Index Numbers",
+   "codes": [
+    "STBSMJ1002"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bsc": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/BSc/Sem1/MMBSMN1004_Calculus-of-Single-Variable": {
+   "title": "Calculus of Single Variable",
+   "codes": [
+    "MMBSMN1004"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bsc": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/BSc/Sem1/MMBSMN1005_Basic-Coordinate-Geometry": {
+   "title": "Basic Coordinate Geometry",
+   "codes": [
+    "MMBSMN1005"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bsc": [
+     1
     ]
    },
    "kind": "core"

@@ -78,7 +78,7 @@ function sectionRank(n) {
 const ENV = document.querySelector('meta[name="sej-env"]')?.content || 'production';
 const STAGING = ENV === 'staging';
 const FAST = !STAGING && /^(www\.)?sej\.org\.in$/.test(location.hostname) ? 'https://sadaqah-e-jariyah.pages.dev/' : '';
-const COURSE_RE = /^((?:[A-Z]{2,4}\d[0-9A-Z]\d{1,2}[A-Z]?|(?:DE|OE)-\d+)(?:-[A-Z]{2,4}\d[0-9A-Z]\d{1,2}[A-Z]?)*)_(.+)$/;
+const COURSE_RE = /^((?:[A-Z]{2,6}\d[0-9A-Z]\d{1,2}[A-Z]?|(?:DE|OE)-\d+)(?:-[A-Z]{2,6}\d[0-9A-Z]\d{1,2}[A-Z]?)*)_(.+)$/;
 function parseCourse(n) {
   const m = n.match(COURSE_RE);
   if (!m) return null;
