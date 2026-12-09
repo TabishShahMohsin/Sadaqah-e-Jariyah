@@ -199,7 +199,7 @@ function route() {
   closePreview();
   const node = S.nodes.get(p);
   if (!node) {
-    const to = moved(p);
+    const to = moved(p) || S.gone?.[p];       // a renamed top folder, or a duplicate merged into another file
     if (to && (S.nodes.has(to) || S.files.has(to))) { nav(to, true); return; }
     notFound(p); return;
   }
@@ -1783,6 +1783,7 @@ async function boot() {
     S.generated = idx.generated;
     S.root = idx.root;
     S.pg = idx.programmes || null;
+    S.gone = idx.gone || {};
     S.sources = idx.sources || [];
     if (S.pg) Object.assign(NAMES, S.pg.labels || {}, { 'BTech-and-BE': 'B.Tech & B.E.' }, S.pg.umbrellas || {});
     prep(S.root, '', null);

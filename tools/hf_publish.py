@@ -519,6 +519,11 @@ def build_index(state, scan, repo_id, root=REPO, ref=None):
            "fileBase": f"https://huggingface.co/datasets/{repo_id}/resolve/{ref or pinned_ref(repo_id)}/",
            "programmes": bi.programmes(root), "sources": bi.sources(root), "root": sej.build_tree(view)}
     idx["contribs"] = recent_contributions(pub)
+    try:                                         # merged duplicates: their old addresses lead to the kept file
+        import dupes
+        idx["gone"] = {p: to for p, to in dupes.gone(state).items() if to in view}
+    except Exception as e:  # noqa: BLE001 — redirects are a nicety; never block a build
+        print(f"  (no redirects for merged duplicates: {e})")
     # the Contribute page opens when the intake API and its Turnstile site key are both set (worker/setup.sh)
     sc = load_json(os.path.join(root, "catalog", "site-config.json"), {})
     if sc.get("api") and sc.get("turnstile_sitekey"):

@@ -181,12 +181,15 @@ def courses(state):
 
 def write_change(ops, source, tag):
     os.makedirs(CHANGES, exist_ok=True)
-    cid = datetime.now(timezone.utc).strftime("%Y%m%d-%H%M%S") + "-" + tag
-    path, n = os.path.join(CHANGES, cid + ".json"), 1
-    while os.path.exists(path):  # never overwrite a change set written in the same second
-        n += 1
-        cid = datetime.now(timezone.utc).strftime("%Y%m%d-%H%M%S") + f"-{tag}-{n}"
-        path = os.path.join(CHANGES, cid + ".json")
+    # change sets replay in name order, so a newer one must sort after every older one: if this second (or a later
+    # one) already has a change set, take the next free second
+    from datetime import timedelta
+    t = datetime.now(timezone.utc).replace(microsecond=0)
+    last = max((f[:15] for f in os.listdir(CHANGES) if f.endswith(".json") and f[:8].isdigit()), default="")
+    while t.strftime("%Y%m%d-%H%M%S") <= last:
+        t += timedelta(seconds=1)
+    cid = t.strftime("%Y%m%d-%H%M%S") + "-" + tag
+    path = os.path.join(CHANGES, cid + ".json")
     with open(path, "w", encoding="utf-8") as fh:
         json.dump({"id": cid, "created": now_iso(), "source": source, "ops": ops}, fh, ensure_ascii=False, indent=1)
         fh.write("\n")

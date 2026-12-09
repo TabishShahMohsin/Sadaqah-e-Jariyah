@@ -46,6 +46,15 @@ what earlier sorts already took), **Check** a folder to see how many files the a
 **Sort** any folder or subfolder with a credit and a note for the AI. Big folders are best sorted a subfolder at a time.
 Approving removes the originals whose content went into the archive (as `sort_inbox.py apply` always did).
 
+The **Duplicates** tab finds the same file stored more than once: identical bytes, the same document saved again by
+WhatsApp / Classroom / Drive with other metadata (compared page by page, so metadata doesn't matter), a paper inside a
+compilation, and decks that are mostly the same. **Fingerprint** reads every file once (about half an hour for the whole
+archive; it runs in the background and resumes), **Merge** keeps the best copy with every credit and any year/teacher/
+title the others had, removes the rest from the site (old links lead to the kept file; their local copies move to
+`_Inbox/_Duplicates/`, Hugging Face keeps them), and publishes. A file in two courses keeps one copy per course, all
+sharing the credits. New uploads are checked page by page against the archive too. Command line: `tools/pagehash.py`,
+`tools/dupes.py find`.
+
 By hand, each contribution:
 
 ```

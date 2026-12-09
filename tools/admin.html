@@ -46,6 +46,15 @@ table.fs tr.sys{opacity:.55}
 .form{display:grid;gap:10px;width:min(560px,90vw)}
 .form label{display:grid;gap:4px;font-size:13px;color:var(--mute)}
 .more{margin:6px 0 0}
+.dg{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;margin:10px 0}
+.dg .top{display:flex;justify-content:space-between;gap:10px;align-items:baseline;flex-wrap:wrap;margin-bottom:8px}
+.dg .mem{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+.dg .m{border:1px solid var(--line);border-radius:10px;padding:8px;display:grid;grid-template-columns:70px 1fr;gap:8px;align-items:start}
+.dg .m.keep{border-color:var(--acc);background:var(--sel)}
+.dg .m img,.dg .m .thumb{width:70px;height:92px}
+.dg .nm{font-size:12.5px;word-break:break-word}
+.dg .foot{display:flex;gap:8px;align-items:center;justify-content:space-between;margin-top:10px;flex-wrap:wrap}
+.stat{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:8px 0 14px}
 aside h2{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--mute);margin:16px 6px 6px}
 .sub{display:block;width:100%;text-align:left;padding:9px 10px;margin:2px 0;border:1px solid transparent;border-radius:8px;background:none}
 .sub:hover{background:var(--card);border-color:var(--line)}
@@ -123,7 +132,7 @@ a{color:var(--acc)}
   <button id="pubLog">Publish log</button>
 </header>
 <main>
-  <aside><div class="tabs"><button data-tab="contrib" class="on">Contributions</button><button data-tab="inbox">Your inbox</button></div><div id="list"></div></aside>
+  <aside><div class="tabs"><button data-tab="contrib" class="on">Contributions</button><button data-tab="inbox">Inbox</button><button data-tab="dupes">Duplicates</button></div><div id="list"></div></aside>
   <section class="detail" id="detail"><div class="empty">Pick a contribution on the left.</div></section>
 </main>
 <div id="bar"></div>
@@ -187,10 +196,12 @@ async function refreshOnce() {
       <b>${esc(s.kind === 'inbox' ? s.hint.split('/').pop() : s.credit)}${badge(s.stage, s.error, s.queued)}</b><small>${esc(s.kind === 'inbox' ? (s.hint.includes('/') ? s.hint : '_Inbox') + ' · ' + s.credit : (s.hint || '—'))}</small>
       <small>${esc(when(s.created))}${s.bytes ? ' · ' + fmtMB(s.bytes) : ''} · ${esc(s.id)}</small></button>`).join('');
   }
+  if (S.tab === 'dupes') h = `<div class="small" style="padding:8px 4px">Duplicates across the whole archive: same files saved twice, copies from WhatsApp / Classroom / Drive with other metadata, papers inside compilations. Merging keeps one copy with every credit.</div>`;
   if (S.tab === 'inbox') h = `<button class="browse ${S.view === 'browse' ? 'primary' : ''}" data-browse>Browse _Inbox</button>` + (h || '<div class="empty small">Folders you sort show up here.</div>');
   setHTML($('#list'), h || `<div class="empty">${o.online === null ? 'Loading…' : 'No contributions yet.'}</div>`);
   document.querySelectorAll('.sub').forEach(b => b.classList.toggle('on', b.dataset.id === S.sel));
   if (S.view === 'browse') await browseLoad(S.brel, true);
+  if (S.view === 'dupes') await dupesLoad(true);
   const cur = S.subs.find(s => s.id === S.sel);
   if (S.loading) return;
   if (cur && S.d && (cur.stage !== S.stageSeen || (!!cur.error) !== (!!S.d.state.error) || (cur.queued || null) !== (S.d.state.queued || null))) load(S.sel, true);
@@ -204,7 +215,9 @@ document.querySelectorAll('[data-tab]').forEach(t => t.addEventListener('click',
   S.tab = t.dataset.tab;
   document.querySelectorAll('[data-tab]').forEach(x => x.classList.toggle('on', x === t));
   S.sel = null; S.d = null; $('#bar').innerHTML = ''; $('#bar').dataset.sid = '';
-  if (S.tab === 'inbox') browseLoad(S.brel); else { S.view = null; $('#detail').innerHTML = '<div class="empty">Pick a contribution on the left.</div>'; }
+  if (S.tab === 'inbox') browseLoad(S.brel);
+  else if (S.tab === 'dupes') dupesLoad();
+  else { S.view = null; $('#detail').innerHTML = '<div class="empty">Pick a contribution on the left.</div>'; }
   refresh();
 }));
 document.querySelectorAll('[data-set]').forEach(i => i.addEventListener('change', () => api('/api/settings', {[i.dataset.set]: i.checked})));
@@ -532,6 +545,138 @@ function sortForm(rel, files) {
   });
   document.body.appendChild(m);
   $('#fcredit', m).focus();
+}
+
+// ── duplicates ─────────────────────────────────────────
+const DLIM = 30;
+async function dupesLoad(quiet) {
+  if (!quiet) { S.seq = (S.seq || 0) + 1; S.sel = null; S.d = null; $('#bar').innerHTML = ''; $('#bar').dataset.sid = ''; S.dmore = {}; S.dkeep = {}; }
+  S.view = 'dupes';
+  let d;
+  try { d = await api('/api/dupes'); } catch (e) { if (!quiet) $('#detail').innerHTML = `<div class="alert err">${esc(e.message)}</div>`; return; }
+  if (S.view !== 'dupes') return;
+  const log = d.log; delete d.log;
+  const key = JSON.stringify(d) + JSON.stringify(S.dkeep) + JSON.stringify(S.dmore);
+  if (!(quiet && key === S.dkey)) { S.dkey = key; S.dd = d; renderDupes(); }
+  const pre = $('#dlog'); if (pre && pre.textContent !== log) { pre.textContent = log || ''; pre.scrollTop = 1e9; }
+}
+const short = p => p.split('/').slice(-3).join(' › ');
+function member(m, gid, keep) {
+  return `<div class="m ${m.p === keep ? 'keep' : ''}"><img class="thumb" loading="lazy" src="${q('/athumb?p=' + encodeURIComponent(m.p))}" data-ap="${esc(m.p)}" data-pages="${m.n || 1}" alt="">
+    <div><label class="nm"><input type="radio" name="k-${esc(gid)}" value="${esc(m.p)}" ${m.p === keep ? 'checked' : ''}> <b>${esc(m.p.split('/').pop())}</b></label>
+    <div class="small">${esc(m.p.split('/').slice(-2, -1)[0] || '')}${m.n ? ' · ' + m.n + ' p' : ''} · ${fmtMB(m.s)}${m.text_pages ? ' · text' : ' · scan'}</div>
+    ${m.credit ? `<div class="small">credit: ${esc(m.credit)}</div>` : ''}${m.year ? `<div class="small">year: ${esc(m.year)}</div>` : ''}</div></div>`;
+}
+function crossCard(g) {
+  const courses = [...new Set(g.members.map(m => courseOfPath(m.p)))];
+  const credit = g.members.map(m => m.credit || '').join(', ').split(',').map(x => x.trim()).filter((x, i, a) => x && a.indexOf(x) === i).join(', ');
+  const extra = g.members.length - courses.length;
+  return `<div class="dg" data-g="${esc(g.id)}"><div class="top"><b>${g.kind === 'identical' ? 'Identical files' : 'Same pages, different file (metadata)'} · ${g.members.length} copies in ${courses.length} courses</b>
+    <span class="small">${courses.map(c => esc(c.split('/').pop().replace(/^([A-Z0-9-]+)_/, (m, x) => x.split('-')[0] + ' ').replace(/-/g, ' '))).join(' · ')}</span></div>
+    <div class="mem">${g.members.map(m => member(m, g.id, '')).join('')}</div>
+    <div class="foot"><span class="small">Each course keeps its own copy${extra ? ` (${extra} extra cop${extra > 1 ? 'ies' : 'y'} inside a course removed)` : ''}; every kept copy gets all credits: ${esc(credit)}</span>
+    <span class="actions"><button data-dnot="${esc(g.id)}">Not duplicates</button><button class="primary" data-dcross="${esc(g.id)}">${extra ? 'Merge within each course' : 'Share credits'}</button></span></div></div>`;
+}
+const courseOfPath = p => { const parts = p.split('/'); const i = parts.findIndex(x => /^(Sem\d|Electives|Phys-Sem|Chem-Sem|Prof-\d|_Old-Syllabus-Subjects)$/.test(x)); return i > 0 ? parts.slice(0, i + 2).join('/') : parts.slice(0, -2).join('/'); };
+function groupCard(g) {
+  const keep = S.dkeep[g.id] || g.keep;
+  const others = g.members.filter(m => m.p !== keep);
+  const credit = [keep, ...others.map(m => m.p)].map(p => g.members.find(m => m.p === p)?.credit || '').join(', ').split(',').map(x => x.trim()).filter((x, i, a) => x && a.indexOf(x) === i).join(', ');
+  return `<div class="dg" data-g="${esc(g.id)}"><div class="top"><b>${g.kind === 'identical' ? 'Identical files' : 'Same pages, different file (metadata)'} · ${g.members.length} copies</b>
+    <span class="small">${g.same_course ? crumbs(g.members[0].p.split('/').slice(0, -2).join('/') + '/x').replace(/<span class="sep">›<\/span><span class="file">x<\/span>$/, '') : 'in different courses'}</span></div>
+    <div class="mem">${g.members.map(m => member(m, g.id, keep)).join('')}</div>
+    <div class="foot"><span class="small">Keeps <b>${esc(keep.split('/').pop())}</b>${credit ? ' · credit: ' + esc(credit) : ''} · ${others.length} cop${others.length > 1 ? 'ies' : 'y'} removed (old links lead to the kept one)</span>
+    <span class="actions"><button data-dnot="${esc(g.id)}">Not duplicates</button><button class="primary" data-dmerge="${esc(g.id)}">Merge</button></span></div></div>`;
+}
+function pairCard(kind, a, b, note, i) {
+  return `<div class="dg" data-pair="${kind}:${i}"><div class="top"><b>${kind === 'contained' ? 'One file is inside the other' : 'Mostly the same'}</b><span class="small">${esc(note)}</span></div>
+    <div class="mem">${member(a, kind + i, '')}${member(b, kind + i, '')}</div>
+    <div class="foot"><span class="small">${kind === 'contained' ? 'Usually both stay (a single paper and a compilation). Merge only if the smaller one is pointless.' : 'Look at both: same exam or notes scanned twice, or a different year?'}</span>
+    <span class="actions"><button data-pnot="${kind}:${i}">Not duplicates</button><button data-pmerge="${kind}:${i}" title="keep the one ticked above (or the bigger one)">Merge…</button></span></div></div>`;
+}
+function renderDupes() {
+  const d = S.dd, g = d.groups || [];
+  const one = g.filter(x => x.same_course), many = g.filter(x => !x.same_course);
+  const fpLeft = (d.fingerprintable || 0) - (d.fingerprinted || 0);
+  let h = `<div class="head"><div><h2>Duplicates</h2><div class="meta">Page fingerprints: ${(d.fingerprinted || 0).toLocaleString()} of ${(d.fingerprintable || 0).toLocaleString()} files${d.at ? ' · last checked ' + esc(when(d.at)) : ''}</div></div>
+    <div class="actions">${fpLeft > 0 ? `<button class="primary" data-da="fingerprint" title="Reads every file once (about an hour for the whole archive); runs in the background and resumes">Fingerprint ${fpLeft.toLocaleString()} files</button><button data-da="stop">Stop after this round</button>` : ''}
+    <button data-da="find">Find duplicates</button></div></div>`;
+  if (!d.at) h += `<div class="alert warn">Press <b>Find duplicates</b>. Identical files are found at once; copies with other metadata need the page fingerprints (Fingerprint …).</div>`;
+  if ((d.pending || []).length) h += `<div class="alert ok">${d.pending.length} merge(s) waiting to go live; publishing runs by itself.</div>`;
+  if (d.stats) h += `<div class="stat"><span class="chip hi">${one.length} groups in one course</span><span class="chip">${many.length} across courses</span><span class="chip">${(d.contained || []).length} inside another</span><span class="chip">${(d.similar || []).length} mostly the same</span></div>`;
+  const sect = (title, key, rows, fn, extra) => {
+    if (!rows.length) return '';
+    const lim = S.dmore[key] || DLIM;
+    return `<h3>${title} <span class="n">· ${rows.length}</span>${extra || ''}</h3>` + rows.slice(0, lim).map(fn).join('') +
+      (rows.length > lim ? `<button class="more" data-dmore="${key}">Show ${Math.min(DLIM, rows.length - lim)} more</button>` : '');
+  };
+  h += sect('Same file, one course', 'one', one, groupCard, one.length > 1 ? ` <button class="primary" data-da="mergeall" style="margin-left:auto">Merge all ${one.length}</button>` : '');
+  h += sect('Same file in different courses', 'many', many, crossCard, ' <span class="n">· sometimes on purpose (one course in two programmes)</span>');
+  h += sect('One file inside another', 'cont', d.contained || [], (x, i) => pairCard('contained', x.small, x.big, `${x.pages} page(s) of the smaller are in the bigger`, i));
+  h += sect('Mostly the same', 'sim', d.similar || [], (x, i) => pairCard('similar', x.a, x.b, `pages shared ${x.shared}`, i));
+  h += `<details class="log"><summary>Log</summary><pre id="dlog"></pre></details>`;
+  $('#detail').innerHTML = h;
+}
+$('#detail').addEventListener('change', e => {
+  if (S.view !== 'dupes' || e.target.type !== 'radio') return;
+  const gid = e.target.name.slice(2);
+  S.dkeep[gid] = e.target.value; const y = scrollY; renderDupes(); scrollTo(0, y);
+});
+$('#detail').addEventListener('click', async e => {
+  if (S.view !== 'dupes') return;
+  const t = e.target;
+  if (t.dataset.ap) return apreview(t.dataset.ap, +t.dataset.pages || 1);
+  if (t.dataset.dmore) { S.dmore[t.dataset.dmore] = (S.dmore[t.dataset.dmore] || DLIM) + DLIM; const y = scrollY; renderDupes(); scrollTo(0, y); return; }
+  const d = S.dd;
+  try {
+    if (t.dataset.da === 'fingerprint') await api('/api/dupes/fingerprint', {});
+    else if (t.dataset.da === 'stop') await api('/api/dupes/stop', {});
+    else if (t.dataset.da === 'find') await api('/api/dupes/find', {});
+    else if (t.dataset.da === 'mergeall') {
+      const gs = d.groups.filter(x => x.same_course);
+      if (!confirm(`Merge ${gs.length} groups inside one course? Each keeps the copy marked (green) with every credit; ${gs.reduce((a, x) => a + x.members.length - 1, 0)} copies are removed and their links lead to the kept one.`)) return;
+      await api('/api/dupes/merge', {groups: gs.map(x => { const k = S.dkeep[x.id] || x.keep; return {keep: k, others: x.members.map(m => m.p).filter(p => p !== k)}; })});
+    } else if (t.dataset.dmerge) {
+      const x = d.groups.find(g => g.id === t.dataset.dmerge), k = S.dkeep[x.id] || x.keep;
+      await api('/api/dupes/merge', {groups: [{keep: k, others: x.members.map(m => m.p).filter(p => p !== k)}]});
+    } else if (t.dataset.dcross) {
+      const x = d.groups.find(g => g.id === t.dataset.dcross);
+      await api('/api/dupes/merge', {per_course: x.members.map(m => m.p)});
+    } else if (t.dataset.dnot) {
+      const x = d.groups.find(g => g.id === t.dataset.dnot);
+      await api('/api/dupes/ignore', {members: x.members.map(m => m.p)});
+    } else if (t.dataset.pnot || t.dataset.pmerge) {
+      const [kind, i] = (t.dataset.pnot || t.dataset.pmerge).split(':');
+      const x = (kind === 'contained' ? d.contained : d.similar)[+i];
+      const a = kind === 'contained' ? x.small : x.a, b = kind === 'contained' ? x.big : x.b;
+      if (t.dataset.pnot) await api('/api/dupes/ignore', {members: [a.p, b.p]});
+      else {
+        const picked = document.querySelector(`input[name="k-${kind}${i}"]:checked`)?.value;
+        const keep = picked || (kind === 'contained' ? b.p : (a.s >= b.s ? a.p : b.p));
+        const drop = keep === a.p ? b.p : a.p;
+        if (!confirm(`Keep ${keep.split('/').pop()} and remove ${drop.split('/').pop()}?`)) return;
+        await api('/api/dupes/merge', {groups: [{keep, others: [drop]}]});
+      }
+    } else return;
+    S.dkey = ''; await dupesLoad(true); refresh();
+  } catch (err) { alert(err.message); }
+});
+function apreview(p, pages) {
+  let pg = 1;
+  const m = document.createElement('div');
+  m.className = 'modal';
+  const draw = () => {
+    m.innerHTML = `<div class="box"><div class="nav"><button data-p="-1" ${pg <= 1 ? 'disabled' : ''}>‹ Prev</button>
+      <span class="small">${esc(short(p))} · page ${pg} of ${pages}</span><button data-p="1" ${pg >= pages ? 'disabled' : ''}>Next ›</button>
+      <a href="${q('/afile?p=' + encodeURIComponent(p))}" target="_blank" rel="noopener">Open whole file</a><button data-x>Close</button></div>
+      <img src="${q('/athumb?p=' + encodeURIComponent(p) + '&pg=' + pg + '&big=1')}" alt=""></div>`;
+  };
+  m.addEventListener('click', e => {
+    if (e.target === m || 'x' in e.target.dataset) m.remove();
+    if (e.target.dataset.p) { pg = Math.max(1, Math.min(pages, pg + +e.target.dataset.p)); draw(); }
+  });
+  draw();
+  document.body.appendChild(m);
 }
 
 // ── preview ────────────────────────────────────────────

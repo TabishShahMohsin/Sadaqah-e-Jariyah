@@ -50,7 +50,8 @@ PROJECT = "sadaqah-e-jariyah"
 POLL_S = 300
 OPEN_STATUSES = ("received", "sorting", "in_review", "needs_info")
 INBOX = os.path.join(REPO, "_Inbox")
-CATALOG_FILES = ["catalog/programmes.json", "catalog/sources.json", "catalog/people.json", "catalog/extra-courses.json"]
+CATALOG_FILES = ["catalog/programmes.json", "catalog/sources.json", "catalog/people.json", "catalog/extra-courses.json",
+                 "catalog/dupes-ignore.json"]
 DEFAULTS = {"auto_sort": True, "deploy": True, "push": True}
 
 
@@ -276,13 +277,14 @@ def job_publish(_):
     """Everything applied but not yet live: upload, build, deploy, commit, push, purge."""
     log = Log(os.path.join(STATE_DIR, "publish.log"))
     subs = [s for s in all_states() if s.get("stage") in ("applied", "publishing")]
-    if not subs:
+    merged = load(DUPES_PENDING, [])                      # change sets of merged duplicates, not yet live
+    if not subs and not merged:
         return
     for s in subs:
         set_state(s["id"], stage="publishing", error=None)
     cfg = settings()
     try:
-        log(f"Publishing {', '.join(s['id'] for s in subs)}")
+        log(f"Publishing {', '.join(s['id'] for s in subs)}" + (f" + {len(merged)} duplicate merge(s)" if merged else ""))
         run([PY, "tools/hf_publish.py", "scan"], log)
         for _ in range(30):
             _, out = run([PY, "tools/hf_publish.py", "push", "--batch-mb", "80", "--no-delete", "--budget", "900"], log)
@@ -301,15 +303,18 @@ def job_publish(_):
                 raise RuntimeError("npx not found: install Node.js, or untick 'Deploy' and run wrangler yourself")
             run([npx, "--yes", "wrangler", "pages", "deploy", "_dist-staging", "--project-name", PROJECT, "--branch", "staging"], log)
             run([npx, "--yes", "wrangler", "pages", "deploy", "_dist", "--project-name", PROJECT, "--branch", "production"], log)
-        changes = [s["change"] for s in subs if s.get("change")]
+        changes = [s["change"] for s in subs if s.get("change")] + merged
         paths = [p for p in CATALOG_FILES + changes if os.path.exists(os.path.join(REPO, p))]
         run(["git", "add", "--"] + paths, log)
         code, _ = run(["git", "diff", "--cached", "--quiet", "--"] + paths, log, ok_codes=(0, 1))
         if code == 1:
             who = ", ".join(sorted({s.get("credit") or "?" for s in subs}))
             kinds = {s.get("kind") or "contrib" for s in subs}
-            msg = (f"Publish {'contributions' if kinds == {'contrib'} else 'sorted material'} from {who}\n\n" + "\n".join(f"- {s['id']}: {s.get('change', '')}" for s in subs) +
-                   "\n\nSorted with tools/admin.py and approved by the maintainer.")
+            head = (f"Publish {'contributions' if kinds == {'contrib'} else 'sorted material'} from {who}" if subs else
+                    "Merge duplicates")
+            msg = (head + "\n\n" + "\n".join(f"- {s['id']}: {s.get('change', '')}" for s in subs) +
+                   "".join(f"\n- duplicates merged: {c}" for c in merged) +
+                   "\n\nApproved by the maintainer in tools/admin.py.")
             run(["git", "commit", "-q", "-m", msg, "--"] + paths, log)
             if cfg["push"]:
                 run(["git", "push"], log, env={"GIT_TERMINAL_PROMPT": "0"})
@@ -323,6 +328,7 @@ def job_publish(_):
                 if os.path.isdir(inbox):
                     shutil.rmtree(inbox, ignore_errors=True)
             set_state(s["id"], stage="published", published=now())
+        save(DUPES_PENDING, [c for c in load(DUPES_PENDING, []) if c not in merged])
         INDEX.dirty = True
         log("Published" + ("" if cfg["deploy"] else " (built; deploy with wrangler yourself)"))
     except Exception as e:
@@ -545,6 +551,136 @@ def discard(sid):
     set_state(sid, stage="discarded", error=None)
 
 
+# ── duplicates ────────────────────────────────────────────────────────────
+DUPES_REPORT = os.path.join(STATE_DIR, "dupes.json")
+DUPES_PENDING = os.path.join(STATE_DIR, "dupes-pending.json")
+DUPES_LOG = os.path.join(STATE_DIR, "dupes.log")
+FP_STOP = threading.Event()
+
+
+def job_fingerprint(_sid=None):
+    """Page fingerprints for archive files that have none, in 20-minute rounds; then look for duplicates."""
+    import pagehash
+    log = Log(DUPES_LOG)
+    FP_STOP.clear()
+    left = pagehash.run(budget=1200, log=log)
+    if left and not FP_STOP.is_set():
+        enqueue("fingerprint", None, "archive")
+        return
+    job_dupfind()
+
+
+def job_dupfind(_sid=None, *_):
+    import dupes
+    log = Log(DUPES_LOG)
+    rep = dupes.find(log=log)
+    rep["at"] = now()
+    save(DUPES_REPORT, rep)
+
+
+def dupes_view():
+    import pagehash
+    rep = load(DUPES_REPORT, {})
+    st = sej.load_state()
+    kinds = {p for p, e in st.items() if not e.get("link") and p.rsplit(".", 1)[-1].lower() in pagehash.KINDS}
+    try:
+        have = sum(1 for p in kinds if st[p].get("h") in _fp_hashes())
+    except Exception:  # noqa: BLE001
+        have = 0
+    gone_now = {p for p in (rep.get("removed") or [])}
+    for g in rep.get("groups", []):                         # drop what was merged or ignored since the report
+        g["members"] = [m for m in g["members"] if m["p"] in st and m["p"] not in gone_now]
+    import dupes as _d
+    for g in rep.get("groups", []):                         # credits as they are now (a merge may have changed them)
+        for m in g["members"]:
+            m["credit"] = (st[m["p"]].get("meta") or {}).get("credit", "")
+
+    def settled(g):                                          # one copy per course left, all sharing every credit
+        if g["same_course"]:
+            return False
+        if len({_d.course_of(m["p"]) for m in g["members"]}) != len(g["members"]):
+            return False
+        return len({frozenset(x.strip() for x in m["credit"].split(",") if x.strip()) for m in g["members"]}) == 1
+    rep["groups"] = [g for g in rep.get("groups", []) if len(g["members"]) > 1 and not settled(g)]
+    rep["contained"] = [x for x in rep.get("contained", []) if x["small"]["p"] in st and x["big"]["p"] in st]
+    rep["similar"] = [x for x in rep.get("similar", []) if x["a"]["p"] in st and x["b"]["p"] in st]
+    lp = DUPES_LOG
+    return {**rep, "fingerprintable": len(kinds), "fingerprinted": have, "pending": load(DUPES_PENDING, []),
+            "log": open(lp, encoding="utf-8").read()[-6000:] if os.path.exists(lp) else ""}
+
+
+_FPH = {"at": 0, "set": set()}
+
+
+def _fp_hashes():
+    import pagehash
+    try:
+        mt = os.path.getmtime(pagehash.CACHE)
+    except OSError:
+        return set()
+    if _FPH["at"] != mt:
+        _FPH.update(at=mt, set=set(pagehash.load_cache()))
+    return _FPH["set"]
+
+
+def dupes_merge(groups, per_course=None):
+    """groups: [{"keep": path, "others": [paths]}], or per_course: [paths] of a group spread over several courses
+    (one copy kept in each, all sharing every credit) → one change set; publishing follows."""
+    import dupes
+    credit_all = None
+    if per_course:
+        clean, credit_all = dupes.per_course(per_course)
+    else:
+        clean = [(g["keep"], [p for p in g.get("others") or [] if p != g["keep"]]) for g in groups or [] if g.get("keep")]
+    path = dupes.merge(clean, note=f"{len(clean)} group(s) of duplicates merged in the admin page", log=Log(DUPES_LOG),
+                       credit_all=credit_all)
+    if not path:
+        raise ValueError("nothing to merge (already merged?)")
+    with LOCK:
+        save(DUPES_PENDING, load(DUPES_PENDING, []) + [os.path.relpath(path, REPO)])
+        rep = load(DUPES_REPORT, {})
+        rep["removed"] = sorted(set(rep.get("removed") or []) | {p for _, o in clean for p in o})
+        save(DUPES_REPORT, rep)
+    enqueue("publish", None)
+    return os.path.relpath(path, REPO)
+
+
+def dupes_ignore(members):
+    import dupes
+    st = sej.load_state()
+    ms = [{"p": p, "h": st[p].get("h")} for p in members if p in st]
+    if len(ms) < 2:
+        raise ValueError("pick at least two files")
+    with LOCK:
+        dupes.save_ignore(dupes.load_ignore() | dupes.ignore_keys(ms))
+        rep = load(DUPES_REPORT, {})
+        keys = set(members)
+        rep["groups"] = [g for g in rep.get("groups", []) if not keys >= {m["p"] for m in g["members"]}]
+        rep["similar"] = [x for x in rep.get("similar", []) if {x["a"]["p"], x["b"]["p"]} != keys]
+        rep["contained"] = [x for x in rep.get("contained", []) if {x["small"]["p"], x["big"]["p"]} != keys]
+        save(DUPES_REPORT, rep)
+
+
+def archive_thumb(p, page=1, px=360):
+    st = sej.load_state()
+    e = st.get(p)
+    lp = os.path.join(REPO, p)
+    if not e or e.get("link") or not os.path.isfile(lp):
+        return None
+    cache = os.path.join(STATE_DIR, "athumbs", f"{(e.get('h') or 'x')[:24]}-{page}-{px}.jpg")
+    if not os.path.exists(cache):
+        from sorter import evidence
+        try:
+            im = evidence.render(lp, util.ext_of(lp), page, px)
+        except Exception:  # noqa: BLE001
+            return None
+        if im is None:
+            return None
+        os.makedirs(os.path.dirname(cache), exist_ok=True)
+        im.convert("RGB").save(cache, "JPEG", quality=78)
+    return cache
+
+
 # ── one worker, one job at a time (the steps share the repo, the catalog and the network) ──
 JOBS = queue.Queue()
 PENDING = set()
@@ -565,7 +701,8 @@ def enqueue(kind, sid, *args):
 
 def worker():
     fns = {"prepare": job_prepare, "approve": job_approve, "publish": job_publish, "reject": job_reject, "ask": job_ask,
-           "check": lambda _sid, rel: job_check(rel)}
+           "check": lambda _sid, rel: job_check(rel), "fingerprint": lambda _sid, *_: job_fingerprint(),
+           "dupfind": lambda _sid, *_: job_dupfind()}
     while True:
         kind, sid, args = JOBS.get()
         with LOCK:
@@ -577,7 +714,8 @@ def worker():
             fns[kind](sid, *args)
         except Exception as e:  # noqa: BLE001
             msg = str(e) or type(e).__name__
-            path = os.path.join(sdir(sid), "log.txt") if sid else os.path.join(STATE_DIR, "check.log" if kind == "check" else "publish.log")
+            path = os.path.join(sdir(sid), "log.txt") if sid else os.path.join(
+                STATE_DIR, {"check": "check.log", "fingerprint": "dupes.log", "dupfind": "dupes.log"}.get(kind, "publish.log"))
             Log(path)("ERROR: " + msg + "\n" + traceback.format_exc(limit=3))
             if sid and kind == "prepare":
                 set_state(sid, stage="error", error=msg)
@@ -999,6 +1137,17 @@ class Handler(BaseHTTPRequestHandler):
             if u.path == "/api/check-log":
                 lp = os.path.join(STATE_DIR, "check.log")
                 return self._send(200, {"log": open(lp, encoding="utf-8").read()[-8000:] if os.path.exists(lp) else ""})
+            if u.path == "/api/dupes":
+                return self._send(200, dupes_view())
+            m = re.fullmatch(r"/athumb", u.path)
+            if m:
+                t = archive_thumb((q.get("p") or [""])[0], max(1, int((q.get("pg") or ["1"])[0])), 900 if (q.get("big") or [""])[0] else 360)
+                return self._file(t, "image/jpeg") if t else self._send(404, {"error": "no preview"})
+            if u.path == "/afile":
+                p = (q.get("p") or [""])[0]
+                if p in sej.load_state() and os.path.isfile(os.path.join(REPO, p)) and util.ext_of(p) in ("pdf", "jpg", "jpeg", "png"):
+                    return self._file(os.path.join(REPO, p))
+                return self._send(404, {"error": "not available"})
             if u.path == "/api/courses":
                 ar = archive()
                 return self._send(200, {"courses": sorted(ar.known)})
@@ -1032,6 +1181,20 @@ class Handler(BaseHTTPRequestHandler):
             if u.path == "/api/inbox/refresh":
                 INDEX.dirty = True
                 threading.Thread(target=INDEX.build, daemon=True).start()
+                return self._send(200, {"ok": True})
+            if u.path == "/api/dupes/fingerprint":
+                enqueue("fingerprint", None, "archive")
+                return self._send(200, {"ok": True})
+            if u.path == "/api/dupes/stop":
+                FP_STOP.set()
+                return self._send(200, {"ok": True})
+            if u.path == "/api/dupes/find":
+                enqueue("dupfind", None, "archive")
+                return self._send(200, {"ok": True})
+            if u.path == "/api/dupes/merge":
+                return self._send(200, {"change": dupes_merge(body.get("groups"), body.get("per_course"))})
+            if u.path == "/api/dupes/ignore":
+                dupes_ignore(body.get("members") or [])
                 return self._send(200, {"ok": True})
             if u.path == "/api/publish":
                 enqueue("publish", None)

@@ -185,6 +185,7 @@ def cmd_decide(a):
         if not it.get("outcome") and it.get("ext") == "csv" and len(re.sub(r'[\s,;"]', "", (it.get("info") or {}).get("text", ""))) < 5:
             it["outcome"] = {"action": "ignored", "reason": "empty sheet (no data)", "auto": True}
     dedup.exact(items, archive)
+    page_dupes(items, state, print)
     dedup.batch_lookalikes(items)
     note = meta.get("note") or ""
     if meta.get("credit"):
@@ -227,6 +228,41 @@ def cmd_decide(a):
     c = report.counts(items)
     print("  " + ", ".join(f"{v} {k}" for k, v in c.most_common()))
     print(f"Read {os.path.relpath(os.path.join(work, 'report.md'), REPO)}; then: python3 tools/sort_inbox.py apply {a.name}")
+
+
+def page_dupes(items, state, log):
+    """Page by page against the whole archive (tools/pagehash.py fingerprints): the same document with other metadata
+    (saved again by WhatsApp, Classroom, Drive…) is credited to the archive's copy; one that shares pages is a hint."""
+    import dupes
+    import pagehash
+    ix = dupes.Index(state)
+    if not ix.pages:
+        return
+    same = hints = 0
+    for it in items:
+        if it.get("outcome") or not it.get("path") or util.ext_of(it["path"]) not in pagehash.KINDS:
+            continue
+        try:
+            fp = pagehash.fingerprint(it["path"])
+        except Exception:  # noqa: BLE001
+            fp = None
+        if not fp or not fp.get("pg"):
+            continue
+        hits = ix.match_file(dupes.parse(fp))
+        if not hits:
+            continue
+        kind, h, ma, _mb = hits[0]
+        if kind == "same":
+            it["outcome"] = {"action": "credit", "target": ix.paths[h][0], "auto": True,
+                             "reason": "the same document is already in the archive (every page matches; only the file's "
+                                       "metadata differs)"}
+            same += 1
+            continue
+        it["lookalikes"] = (it.get("lookalikes") or []) + [
+            {"id": ix.paths[x][0], "why": f"archive file; {k}: {a} of this file's pages are in it"} for k, x, a, _ in hits[:3]]
+        hints += 1
+    if same or hints:
+        log(f"  page check against the archive: {same} already there (credited), {hints} sharing pages (hints for the AI)")
 
 
 def recheck(items, state, archive, permission):
