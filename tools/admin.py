@@ -586,6 +586,9 @@ def worker():
         finally:
             with LOCK:
                 CURRENT.update(job=None, since=None)
+            if sid:
+                SUB_CACHE.pop(sid, None)
+            KICK.set()
 
 
 def poller():
@@ -622,8 +625,21 @@ def load_plan(sid):
     return stages.load_json(p, REPO) if os.path.exists(p) else None
 
 
+_ARCH = {"key": None, "obj": None}
+
+
 def archive():
-    return courses.Archive(REPO, sej.load_state(), sej, rules, local_root=REPO)
+    """The catalog as the sorter sees it; rebuilt only when the catalog changed (a change set, programmes.json…)."""
+    key = []
+    for f in ("catalog/changes", "catalog/base.jsonl", "catalog/programmes.json", "catalog/extra-courses.json"):
+        try:
+            key.append(os.stat(os.path.join(REPO, f)).st_mtime_ns)
+        except OSError:
+            key.append(0)
+    with LOCK:
+        if _ARCH["key"] != key:
+            _ARCH.update(key=key, obj=courses.Archive(REPO, sej.load_state(), sej, rules, local_root=REPO))
+        return _ARCH["obj"]
 
 
 def view_item(it):
@@ -759,12 +775,50 @@ MISSING = []
 PAGE = os.path.join(HERE, "admin.html")
 
 
+SUBS = {"rows": [], "online": None, "at": 0}
+SUB_CACHE = {}                 # id → (time, full record)
+KICK = threading.Event()
+
+
+def subs_loop():
+    """The intake is far away (seconds per request from India): fetch the list here, every 20 s or when kicked,
+    so the page never waits on it."""
+    while True:
+        try:
+            SUBS.update(rows=intake.call("/api/admin/submissions")["submissions"], online=True, at=time.time())
+            for row in SUBS["rows"]:                 # records fetched ahead, so opening one doesn't wait on the network
+                hit = SUB_CACHE.get(row["id"])
+                if not hit or hit[1].get("status") != row.get("status"):
+                    try:
+                        SUB_CACHE[row["id"]] = (time.time(), intake.call(f"/api/admin/submissions/{row['id']}"))
+                    except Exception:  # noqa: BLE001
+                        break
+        except Exception:  # noqa: BLE001
+            SUBS.update(online=False, at=time.time())
+        KICK.wait(20)
+        KICK.clear()
+
+
+def sub_record(sid, max_age=600):
+    """A contribution's full record, cached; refreshed in the background when older than max_age."""
+    hit = SUB_CACHE.get(sid)
+    if hit and time.time() - hit[0] < max_age:
+        return hit[1]
+
+    def fetch():
+        try:
+            SUB_CACHE[sid] = (time.time(), intake.call(f"/api/admin/submissions/{sid}"))
+        except Exception:  # noqa: BLE001
+            pass
+    if hit:
+        threading.Thread(target=fetch, daemon=True).start()
+        return hit[1]
+    fetch()
+    return (SUB_CACHE.get(sid) or (0, {}))[1]
+
+
 def overview():
-    try:
-        subs = intake.call("/api/admin/submissions")["submissions"]
-        online = True
-    except Exception:  # noqa: BLE001
-        subs, online = [], False
+    subs, online = SUBS["rows"], SUBS["online"]
     local = {s["id"]: s for s in all_states()}
     rows = []
     for s in subs:
@@ -794,10 +848,7 @@ def detail(sid):
         sub = {"credit": st.get("credit"), "course_hint": None, "context": st.get("note"), "links": [],
                "created": (st.get("created") or 0) * 1000, "files": []}
     else:
-        try:
-            sub = intake.call(f"/api/admin/submissions/{sid}")
-        except Exception:  # noqa: BLE001
-            pass
+        sub = sub_record(sid)
     plan = load_plan(sid)
     out = {"id": sid, "state": st, "sub": {k: sub.get(k) for k in ("credit", "course_hint", "context", "links", "status", "created", "note")},
            "files": [{"name": f.get("name"), "size": f.get("size")} for f in sub.get("files") or []]}
@@ -916,6 +967,12 @@ class Handler(BaseHTTPRequestHandler):
             m = re.fullmatch(r"/api/subs/([a-z0-9]+)", u.path)
             if m:
                 return self._send(200, detail(m.group(1)))
+            m = re.fullmatch(r"/api/subs/([a-z0-9]+)/log", u.path)
+            if m:
+                st = state(m.group(1))
+                lp = os.path.join(sdir(m.group(1)), "log.txt")
+                return self._send(200, {"stage": st.get("stage"), "error": st.get("error"), "queued": st.get("queued"),
+                                        "log": open(lp, encoding="utf-8").read()[-12000:] if os.path.exists(lp) else ""})
             m = re.fullmatch(r"/thumb/([a-z0-9]+)/(f\d+)", u.path)
             if m:
                 page = max(1, int((q.get("p") or ["1"])[0]))
@@ -1052,6 +1109,7 @@ def main():
     threading.Thread(target=worker, daemon=True).start()
     threading.Thread(target=INDEX.build, daemon=True).start()
     threading.Thread(target=poller, daemon=True).start()
+    threading.Thread(target=subs_loop, daemon=True).start()
     srv = ThreadingHTTPServer(("127.0.0.1", a.port), Handler)
     url = f"http://127.0.0.1:{a.port}/?t={TOKEN}"
     print(f"Sadaqah-e-Jariyah admin: {url}\n(only this Mac can open it; stop with Ctrl+C)", flush=True)

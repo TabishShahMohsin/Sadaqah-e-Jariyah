@@ -155,14 +155,21 @@ function badge(st, err, queued) {
 }
 
 // ── list ───────────────────────────────────────────────
+let polling = false;
+const setHTML = (el, h) => { if (el && el._h !== h) { el._h = h; el.innerHTML = h; } };   // redraw only what changed
 async function refresh() {
+  if (polling) return;                     // never stack requests: a slow answer must not queue up behind itself
+  polling = true;
+  try { await refreshOnce(); } finally { polling = false; }
+}
+async function refreshOnce() {
   let o;
   try { o = await api('/api/subs'); } catch (e) { $('#job').textContent = 'Admin server not reachable'; return; }
   S.subs = o.subs;
   const j = o.job.job ? `<span class="spin"></span>${esc(o.job.job)} · ${Math.round(Date.now() / 1000 - o.job.since)}s` : 'Idle';
-  $('#job').innerHTML = (o.missing && o.missing.length ? `<b style="color:var(--bad)" title="The AI can't read PDFs or office files without these">Install first: brew install ${esc(o.missing.join(' '))} · </b>` : '') +
+  setHTML($('#job'), (o.missing && o.missing.length ? `<b style="color:var(--bad)" title="The AI can't read PDFs or office files without these">Install first: brew install ${esc(o.missing.join(' '))} · </b>` : '') +
     (o.online ? '' : '<b style="color:var(--bad)">Intake offline · </b>') + j +
-    (o.waiting.length ? ` · next: ${esc(o.waiting.join(', '))}` : '');
+    (o.waiting.length ? ` · next: ${esc(o.waiting.join(', '))}` : '') + (o.online === null ? ' · loading contributions…' : ''));
   document.querySelectorAll('[data-set]').forEach(i => { if (document.activeElement !== i) i.checked = !!o.settings[i.dataset.set]; });
   const groups = [['Needs you', s => s.stage === 'ready' || (s.error && !WORKING.has(s.stage))],
     ['Working', s => (WORKING.has(s.stage) || s.queued) && !(s.error && !WORKING.has(s.stage))],
@@ -181,9 +188,11 @@ async function refresh() {
       <small>${esc(when(s.created))}${s.bytes ? ' · ' + fmtMB(s.bytes) : ''} · ${esc(s.id)}</small></button>`).join('');
   }
   if (S.tab === 'inbox') h = `<button class="browse ${S.view === 'browse' ? 'primary' : ''}" data-browse>Browse _Inbox</button>` + (h || '<div class="empty small">Folders you sort show up here.</div>');
-  $('#list').innerHTML = h || '<div class="empty">No contributions yet.</div>';
-  if (S.view === 'browse') browseLoad(S.brel, true);
+  setHTML($('#list'), h || `<div class="empty">${o.online === null ? 'Loading…' : 'No contributions yet.'}</div>`);
+  document.querySelectorAll('.sub').forEach(b => b.classList.toggle('on', b.dataset.id === S.sel));
+  if (S.view === 'browse') await browseLoad(S.brel, true);
   const cur = S.subs.find(s => s.id === S.sel);
+  if (S.loading) return;
   if (cur && S.d && (cur.stage !== S.stageSeen || (!!cur.error) !== (!!S.d.state.error) || (cur.queued || null) !== (S.d.state.queued || null))) load(S.sel, true);
   else if (cur && S.d && WORKING.has(cur.stage)) refreshLog();
 }
@@ -202,15 +211,24 @@ document.querySelectorAll('[data-set]').forEach(i => i.addEventListener('change'
 
 // ── detail ─────────────────────────────────────────────
 async function load(id, keep) {
-  if (!keep || id !== S.sel) { S.edits = {}; S.nc = {}; S.errs = {}; S.more = {}; }
+  const fresh = !keep || id !== S.sel;
+  if (fresh) { S.edits = {}; S.nc = {}; S.errs = {}; S.more = {}; }
   S.sel = id; S.view = 'batch';
+  const my = S.seq = (S.seq || 0) + 1;
   document.querySelectorAll('.sub').forEach(b => b.classList.toggle('on', b.dataset.id === id));
-  S.d = await api('/api/subs/' + id);
-  S.stageSeen = S.d.state.stage || 'new';
-  render();
+  if (fresh) { S.d = null; $('#bar').innerHTML = ''; $('#bar').dataset.sid = ''; $('#detail').innerHTML = '<div class="empty"><span class="spin"></span>Loading…</div>'; }
+  S.loading = true;
+  let d;
+  try { d = await api('/api/subs/' + id); }
+  catch (e) { if (my === S.seq) $('#detail').innerHTML = `<div class="alert err">${esc(e.message)}</div>`; return; }
+  finally { if (my === S.seq) S.loading = false; }
+  if (my !== S.seq) return;                // you clicked something else meanwhile
+  S.d = d;
+  S.stageSeen = d.state.stage || 'new';
+  const y = scrollY; render(); if (!fresh) scrollTo(0, y);
 }
 async function refreshLog() {
-  const d = await api('/api/subs/' + S.sel).catch(() => null);
+  const d = await api('/api/subs/' + S.sel + '/log').catch(() => null);
   const pre = $('#log');
   if (d && pre) { const atEnd = pre.scrollTop + pre.clientHeight >= pre.scrollHeight - 30; pre.textContent = d.log || ''; if (atEnd) pre.scrollTop = pre.scrollHeight; }
 }
@@ -438,11 +456,13 @@ async function loadCourses() {
 // ── your _Inbox ─────────────────────────────────────────
 const STAGE_SHORT = s => (STAGE[s] || [s])[0];
 async function browseLoad(rel, quiet) {
-  if (!quiet) { S.sel = null; S.d = null; $('#bar').innerHTML = ''; $('#bar').dataset.sid = ''; document.querySelectorAll('.sub').forEach(b => b.classList.remove('on')); }
+  if (!quiet) { S.seq = (S.seq || 0) + 1; S.loading = false; S.sel = null; S.d = null; $('#bar').innerHTML = ''; $('#bar').dataset.sid = ''; document.querySelectorAll('.sub').forEach(b => b.classList.remove('on')); }
   S.view = 'browse'; S.brel = rel || '';
   let d;
+  const want = S.brel;
   try { d = await api('/api/inbox?path=' + encodeURIComponent(S.brel)); }
   catch (e) { if (!quiet) $('#detail').innerHTML = `<div class="alert err">${esc(e.message)}</div>`; return; }
+  if (want !== S.brel || S.view !== 'browse') return;
   const key = JSON.stringify(d) + S.sys;
   if (quiet && key === S.bkey) return;
   S.bkey = key; S.bdata = d;
