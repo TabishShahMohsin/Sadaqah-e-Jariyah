@@ -104,6 +104,9 @@ Every file you are given must end with exactly one decision. Work like a careful
    Lecture-<NN>_<Topic>.pdf, Lecture-Slides_<Topic>.pdf, Experiment-<N>_<Topic>.pdf, <CODE>_Syllabus_<YYYY-YY>.pdf. Words
    joined by hyphens, parts by underscores, no spaces. Never put a teacher's name, a source (AMU Cloud…) or a person's name
    in the file name: they go in professor / author / source. Keep the year when the file shows it.
+   "First/Second Internal Examination", "Mid-Semester/Minor Test 1/2" are Mid-Sem-1 / Mid-Sem-2 (not Z_…); the course
+   code goes in a name only when the paper uses an old code ([_<old-code>]), never the folder's own code. A photo whose
+   text you can read is no reason for a flag.
 5. Duplicates: the archive already holds thousands of papers (often the library's scans of the same exam). Before placing a
    question paper, slides or notes, call similar (and view / compare when unsure). Same exam or same slides, even as a
    different scan or photo, → duplicate (of = that archive path). A different year, edition or extra pages → place it.
