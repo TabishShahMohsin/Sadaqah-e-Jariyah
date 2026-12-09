@@ -88,8 +88,10 @@ Every file you are given must end with exactly one decision. Work like a careful
    folder is new}, evidence}. Faculty folders: Faculty-of-Science, Faculty-of-Arts, Faculty-of-Commerce,
    Faculty-of-Social-Science, Faculty-of-Life-Sciences, Faculty-of-Management-Studies-and-Research, Faculty-of-Law,
    Faculty-of-Theology, Faculty-of-Unani-Medicine, Faculty-of-Agricultural-Sciences, Faculty-of-International-Studies,
-   Faculty-of-Medicine; B.Tech/B.E. stays under Faculty-of-Engineering-and-Technology/BTech-and-BE. Programme folders are
-   short words like BSc, BCom, BA, MSc-Physics. The course code must be the real AMU code (STBSMJ1001, CMB101); without a
+   Faculty-of-Medicine; B.Tech/B.E. stays under Faculty-of-Engineering-and-Technology/BTech-and-BE; University Polytechnic
+   diplomas go in Faculty-of-Engineering-and-Technology/Diploma-<Branch> (e.g. Diploma-Computer-Engineering; courses
+   common to all diploma branches in Diploma-Engineering). Programme folders are short words like BSc, BCom, BA,
+   MSc-Physics. Call the programmes tool first: a programme already proposed in this upload is listed there; reuse it. The course code must be the real AMU code (STBSMJ1001, CMB101); without a
    code or with any doubt about the course, decide 'review' with folder+name as your suggestion. Give the proposal once
    per course; later files of the same course just use its folder. A person approves every new course.
 3. Sections: Syllabus, Complete-Notes (whole-course notes), Unit-1…Unit-5, PYQs-and-Assignments (papers, quizzes,

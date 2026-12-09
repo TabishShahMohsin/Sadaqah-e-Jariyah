@@ -11,7 +11,8 @@ What it does, per contribution from the site's Contribute page:
   3. you      look at each file, its proposed path and reason; change a path, hold or reject a file; approve
   4. publish  sort_inbox.py apply, intake.py done (the contributor sees 'published'), upload to Hugging Face,
               build both sites, deploy them with wrangler, commit the catalog (and push, if ticked), purge the inbox
-New contributions are fetched and sorted automatically every few minutes while the page runs, so they are ready
+Your own _Inbox works the same way: browse it on the page, check which files the archive already has, and sort any
+folder (credited as you say). New contributions are fetched and sorted automatically every few minutes while the page runs, so they are ready
 when you look. Nothing is published without your click. Needs catalog/intake-config.json, catalog/llm-config.json
 and catalog/hf-config.json (as for the command-line tools) and, for deploying, a logged-in `npx wrangler`.
 """
@@ -48,6 +49,7 @@ SETTINGS = os.path.join(STATE_DIR, "settings.json")
 PROJECT = "sadaqah-e-jariyah"
 POLL_S = 300
 OPEN_STATUSES = ("received", "sorting", "in_review", "needs_info")
+INBOX = os.path.join(REPO, "_Inbox")
 CATALOG_FILES = ["catalog/programmes.json", "catalog/sources.json", "catalog/people.json", "catalog/extra-courses.json"]
 DEFAULTS = {"auto_sort": True, "deploy": True, "push": True}
 
@@ -66,7 +68,7 @@ def sdir(sid):
 
 
 def slug(sid):
-    return f"contrib-{sid}"
+    return state(sid).get("slug") or f"contrib-{sid}"
 
 
 def load(path, default):
@@ -150,6 +152,8 @@ def run(cmd, log, env=None, ok_codes=(0,)):
 # ── the pipeline ──────────────────────────────────────────────────────────
 def job_prepare(sid):
     """Fetch the contribution's files and let the AI sort them. Safe to run again (it resumes)."""
+    if state(sid).get("kind") == "inbox":
+        return job_sort_inbox(sid)
     d = sdir(sid)
     log = Log(os.path.join(d, "log.txt"))
     set_state(sid, stage="fetching", error=None)
@@ -190,25 +194,54 @@ def job_prepare(sid):
         if sub.get("context"):
             note.append(f"Their description: {sub['context']}")
         set_state(sid, stage="sorting")
-        rel = os.path.relpath(inbox, REPO)
-        for _ in range(20):                                   # prepare is budgeted; run until it says PREPARED
-            _, out = run([PY, "tools/sort_inbox.py", "prepare", rel, "--name", slug(sid), "--credit", credit,
-                          "--note", " ".join(note)[:1500], "--submission", sid, "--budget", "600"], log)
-            if "PREPARED" in out:
-                break
-        else:
-            raise RuntimeError("preparing the files didn't finish")
-        for _ in range(3):                                    # decide resumes after a failed batch
-            code, out = run([PY, "tools/sort_inbox.py", "decide", slug(sid)], log, ok_codes=(0, 1))
-            if code == 0:
-                break
-        else:
-            raise RuntimeError("the AI couldn't decide every file; press Sort again to continue")
+        sort_steps(sid, os.path.relpath(inbox, REPO), credit, " ".join(note), None, log, submission=sid)
     set_state(sid, stage="ready")
     try:
         intake.call(f"/api/admin/submissions/{sid}", "POST", {"status": "in_review"})
     except Exception:  # noqa: BLE001 — the contributor's status is a nicety
         pass
+    log("Ready for review")
+
+
+def sort_steps(sid, rel, credit, note, permission, log, submission=None, rounds=20):
+    """sort_inbox.py prepare (budgeted, repeated until PREPARED) then decide (resumes after a failed batch)."""
+    cmd = [PY, "tools/sort_inbox.py", "prepare", rel, "--name", slug(sid), "--credit", credit, "--note", (note or "")[:1500],
+           "--budget", "600"]
+    if permission:
+        cmd += ["--permission", permission]
+    if submission:
+        cmd += ["--submission", submission]
+    for _ in range(rounds):
+        _, out = run(cmd, log)
+        if "PREPARED" in out:
+            break
+    else:
+        raise RuntimeError("preparing the files didn't finish; press Sort again to continue")
+    for _ in range(3):
+        code, out = run([PY, "tools/sort_inbox.py", "decide", slug(sid), "--jobs", "4"], log, ok_codes=(0, 1),
+                        env={"SEJ_BATCH": os.environ.get("SEJ_BATCH") or "8"})   # small batches: progress is saved after each
+        if code == 0:
+            return
+    raise RuntimeError("the AI couldn't decide every file; press Sort again to continue")
+
+
+def job_sort_inbox(sid):
+    """A folder (or file) of your own _Inbox: the same sorting, credited as you say."""
+    st = state(sid)
+    log = Log(os.path.join(sdir(sid), "log.txt"))
+    work = os.path.join(SORT_DIR, slug(sid))
+    if os.path.exists(os.path.join(work, "applied.json")):
+        set_state(sid, stage="applied")
+        return
+    if not os.path.exists(os.path.join(work, "plan.json")):
+        src = os.path.join(INBOX, st["rel"])
+        if not os.path.exists(src) and not os.path.exists(os.path.join(work, "items.json")):
+            set_state(sid, stage="error", error=f"_Inbox/{st['rel']} isn't there any more")
+            return
+        set_state(sid, stage="sorting", error=None)
+        log(f"Sorting _Inbox/{st['rel']} (credit: {st.get('credit')})")
+        sort_steps(sid, os.path.relpath(src, REPO), st.get("credit") or "", st.get("note"), st.get("permission"), log, rounds=500)
+    set_state(sid, stage="ready")
     log("Ready for review")
 
 
@@ -230,7 +263,7 @@ def job_approve(sid):
     s = set_state(sid, stage="applied", change=change)
     plan = stages.load_json(os.path.join(work, "plan.json"), REPO)
     placed = sum(1 for it in plan["items"] if (it.get("outcome") or {}).get("action") == "place")
-    if not s.get("told"):
+    if s.get("kind") != "inbox" and not s.get("told"):
         note = s.get("contributor_note") or (f"{placed} file{'s' if placed != 1 else ''} added to the archive. Thank you!")
         run([PY, "tools/intake.py", "done", sid, change, "--note", note], log)
         set_state(sid, told=True)
@@ -273,20 +306,23 @@ def job_publish(_):
         code, _ = run(["git", "diff", "--cached", "--quiet", "--"] + paths, log, ok_codes=(0, 1))
         if code == 1:
             who = ", ".join(sorted({s.get("credit") or "?" for s in subs}))
-            msg = (f"Publish contributions from {who}\n\n" + "\n".join(f"- {s['id']}: {s.get('change', '')}" for s in subs) +
+            kinds = {s.get("kind") or "contrib" for s in subs}
+            msg = (f"Publish {'contributions' if kinds == {'contrib'} else 'sorted material'} from {who}\n\n" + "\n".join(f"- {s['id']}: {s.get('change', '')}" for s in subs) +
                    "\n\nSorted with tools/admin.py and approved by the maintainer.")
             run(["git", "commit", "-q", "-m", msg, "--"] + paths, log)
             if cfg["push"]:
                 run(["git", "push"], log, env={"GIT_TERMINAL_PROMPT": "0"})
         for s in subs:
-            try:
-                run([PY, "tools/intake.py", "purge", s["id"]], log)
-            except RuntimeError as e:
-                log(f"  purge failed (harmless): {e}")
-            inbox = os.path.join(REPO, "_Inbox", f"Contrib-{s['id']}")
-            if os.path.isdir(inbox):
-                shutil.rmtree(inbox, ignore_errors=True)
+            if s.get("kind") != "inbox":
+                try:
+                    run([PY, "tools/intake.py", "purge", s["id"]], log)
+                except RuntimeError as e:
+                    log(f"  purge failed (harmless): {e}")
+                inbox = os.path.join(REPO, "_Inbox", f"Contrib-{s['id']}")
+                if os.path.isdir(inbox):
+                    shutil.rmtree(inbox, ignore_errors=True)
             set_state(s["id"], stage="published", published=now())
+        INDEX.dirty = True
         log("Published" + ("" if cfg["deploy"] else " (built; deploy with wrangler yourself)"))
     except Exception as e:
         for s in subs:
@@ -312,6 +348,199 @@ def job_ask(sid, note):
     Log(os.path.join(sdir(sid), "log.txt"))("Asked the contributor: " + note)
 
 
+# ── your _Inbox ───────────────────────────────────────────────────────────
+class InboxIndex:
+    """Folder sizes and file counts of _Inbox (Contrib-* and hidden files left out), rebuilt in the background."""
+
+    def __init__(self):
+        self.agg, self.kids, self.files, self.built, self.dirty, self.building = {}, {}, {}, 0, True, False
+
+    def build(self):
+        with LOCK:
+            if self.building:
+                return
+            self.building = True
+        try:
+            agg, kids, files = {"": [0, 0]}, {"": []}, {"": []}
+            for dp, dns, fns in os.walk(INBOX):
+                rel = os.path.relpath(dp, INBOX).replace(os.sep, "/")
+                rel = "" if rel == "." else rel
+                dns[:] = sorted(d for d in dns if not d.startswith(".") and not (rel == "" and d.startswith("Contrib-")))
+                kids[rel] = [f"{rel}/{d}" if rel else d for d in dns]
+                fl = []
+                for f in fns:
+                    if f.startswith(".") or (rel == "" and f.startswith("Contrib-")):
+                        continue
+                    try:
+                        size = os.path.getsize(os.path.join(dp, f))
+                    except OSError:
+                        continue
+                    fl.append((f, size))
+                files[rel] = sorted(fl)
+                n, b = len(fl), sum(x[1] for x in fl)
+                parts = rel.split("/") if rel else []
+                for i in range(len(parts) + 1):
+                    a = agg.setdefault("/".join(parts[:i]), [0, 0])
+                    a[0] += n
+                    a[1] += b
+            self.agg, self.kids, self.files, self.built, self.dirty = agg, kids, files, now(), False
+        finally:
+            self.building = False
+
+
+INDEX = InboxIndex()
+CHECKS = os.path.join(STATE_DIR, "checks.json")
+SHA_CACHE = os.path.join(STATE_DIR, "inbox-sha.json")
+_EARLIER = {"at": 0, "map": {}}
+
+
+def earlier_sorts():
+    """_Inbox path (relative) → the earlier sort that took it (command line or here) and whether it was applied."""
+    if time.time() - _EARLIER["at"] < 30:
+        return _EARLIER["map"]
+    out = {}
+    if os.path.isdir(SORT_DIR):
+        for name in os.listdir(SORT_DIR):
+            d = os.path.join(SORT_DIR, name)
+            for f in ("plan.json", "items.json"):
+                p = os.path.join(d, f)
+                if not os.path.exists(p):
+                    continue
+                with open(p, encoding="utf-8", errors="replace") as fh:
+                    head = fh.read(20000)
+                m = re.search(r'"inputs":\s*\[(.*?)\]', head, re.S)
+                for x in re.findall(r'"([^"]+)"', m.group(1)) if m else []:
+                    x = x.replace("@REPO/", REPO.rstrip("/") + "/")
+                    try:
+                        inside = os.path.commonpath([os.path.abspath(x), INBOX]) == INBOX
+                    except ValueError:
+                        inside = False
+                    if inside:
+                        out[os.path.relpath(x, INBOX).replace(os.sep, "/")] = {
+                            "name": name, "applied": os.path.exists(os.path.join(d, "applied.json"))}
+                break
+    _EARLIER.update(at=time.time(), map=out)
+    return out
+
+
+def inbox_batches():
+    """_Inbox path → the newest batch started here for it."""
+    out = {}
+    for st in sorted(all_states(), key=lambda s: s.get("created") or 0):
+        if st.get("kind") == "inbox" and st.get("stage") != "discarded":
+            out[st["rel"]] = {"id": st["id"], "stage": st.get("stage"), "error": st.get("error"), "queued": st.get("queued")}
+    return out
+
+
+def safe_rel(rel):
+    rel = (rel or "").strip().strip("/")
+    p = os.path.realpath(os.path.join(INBOX, rel))
+    if os.path.commonpath([p, os.path.realpath(INBOX)]) != os.path.realpath(INBOX) or "/." in "/" + rel:
+        raise ValueError("not in _Inbox")
+    return rel
+
+
+def browse(rel):
+    rel = safe_rel(rel)
+    if INDEX.dirty and not INDEX.building:
+        threading.Thread(target=INDEX.build, daemon=True).start()
+    if not INDEX.built:
+        return {"building": True, "rel": rel, "children": []}
+    earlier, batches, checks = earlier_sorts(), inbox_batches(), load(CHECKS, {})
+
+    def info(r, is_dir, n=1, b=0):
+        e = earlier.get(r) or next((v for k, v in earlier.items() if r.startswith(k + "/")), None)
+        inside = sum(1 for k in earlier if k.startswith(r + "/")) if is_dir else 0
+        top = r.split("/")[0]
+        return {"rel": r, "name": r.split("/")[-1], "dir": is_dir, "files": n, "bytes": b, "batch": batches.get(r),
+                "earlier": e, "earlier_inside": inside, "check": checks.get(r),
+                "system": top.startswith("_") or (not is_dir and "/" not in r and r.endswith((".tsv", ".json")))}
+    if rel and rel not in INDEX.agg:
+        fp = os.path.join(INBOX, rel)
+        if os.path.isfile(fp):
+            return {"rel": rel, "self": info(rel, False, 1, os.path.getsize(fp)), "children": [], "built": INDEX.built}
+        raise ValueError("not found (press Refresh)")
+    kids = [info(k, True, *INDEX.agg.get(k, [0, 0])) for k in INDEX.kids.get(rel, [])]
+    kids += [info(f"{rel}/{n}" if rel else n, False, 1, b) for n, b in INDEX.files.get(rel, [])]
+    return {"rel": rel, "self": info(rel, True, *INDEX.agg.get(rel, [0, 0])) if rel else None, "children": kids,
+            "built": INDEX.built, "building": INDEX.building}
+
+
+def job_check(rel):
+    """Which files under an _Inbox path the archive already has, byte for byte (sha256). Cached per file."""
+    log = Log(os.path.join(STATE_DIR, "check.log"))
+    rel = safe_rel(rel)
+    root = os.path.join(INBOX, rel)
+    have = {e.get("h") for e in sej.load_state().values() if e.get("h")}
+    cache = load(SHA_CACHE, {})
+    paths = [root] if os.path.isfile(root) else [os.path.join(dp, f) for dp, _, fs in os.walk(root) for f in fs if not f.startswith(".")]
+    res = {"files": 0, "bytes": 0, "have_files": 0, "have_bytes": 0}
+    t0 = time.time()
+    log(f"Checking {rel or '_Inbox'}: {len(paths)} files")
+    for i, p in enumerate(paths, 1):
+        try:
+            stt = os.stat(p)
+        except OSError:
+            continue
+        key = f"{os.path.relpath(p, INBOX)}|{stt.st_size}|{int(stt.st_mtime)}"
+        h = cache.get(key)
+        if not h:
+            h = cache[key] = util.sha256(p)
+        res["files"] += 1
+        res["bytes"] += stt.st_size
+        if h in have:
+            res["have_files"] += 1
+            res["have_bytes"] += stt.st_size
+        if i % 300 == 0:
+            save(SHA_CACHE, cache)
+            log(f"  {i}/{len(paths)} files checked ({time.time() - t0:.0f}s)")
+    save(SHA_CACHE, cache)
+    res["at"] = now()
+    with LOCK:
+        c = load(CHECKS, {})
+        c[rel] = res
+        save(CHECKS, c)
+    log(f"{rel}: {res['have_files']} of {res['files']} files are already in the archive")
+
+
+def new_inbox_batch(rel, credit, note, permission):
+    rel = safe_rel(rel)
+    if not rel or not os.path.exists(os.path.join(INBOX, rel)):
+        raise ValueError("pick a folder or file in _Inbox")
+    credit = util.clean_text(credit, 120)
+    if not credit:
+        raise ValueError("say who shared it (a person, or a source like 'AMU Cloud'), for the credit")
+    import hashlib
+    prev = inbox_batches().get(rel)
+    if prev and prev["stage"] not in ("published", "discarded"):
+        return prev["id"]
+    n = 0
+    while True:
+        sid = "in" + hashlib.sha1(f"{rel}#{n}".encode()).hexdigest()[:12]
+        if not os.path.exists(os.path.join(STATE_DIR, sid, "state.json")):
+            break
+        n += 1
+    base = re.sub(r"[^A-Za-z0-9]+", "-", rel.split("/")[-1]).strip("-").lower()[:28] or "inbox"
+    set_state(sid, kind="inbox", rel=rel, slug=f"inbox-{base}-{sid[2:8]}", credit=credit,
+              note=util.clean_text(note, 1500) or "", permission=util.clean_text(permission, 120) or "", stage="sorting",
+              created=now(), error=None)
+    enqueue("prepare", sid)
+    return sid
+
+
+def discard(sid):
+    st = state(sid)
+    if st.get("kind") != "inbox":
+        raise ValueError("only inbox batches can be discarded (reject a contribution instead)")
+    work = os.path.join(SORT_DIR, slug(sid))
+    if os.path.exists(os.path.join(work, "applied.json")):
+        raise ValueError("already applied")
+    if st.get("queued") or (CURRENT.get("job") or "").endswith(st.get("rel") or "\0"):
+        raise ValueError("wait for the running step to finish")
+    shutil.rmtree(work, ignore_errors=True)
+    set_state(sid, stage="discarded", error=None)
+
+
 # ── one worker, one job at a time (the steps share the repo, the catalog and the network) ──
 JOBS = queue.Queue()
 PENDING = set()
@@ -319,7 +548,7 @@ CURRENT = {"job": None, "since": None}
 
 
 def enqueue(kind, sid, *args):
-    key = (kind, sid)
+    key = (kind, sid or (args[0] if args else None))
     with LOCK:
         if key in PENDING:
             return False
@@ -331,19 +560,20 @@ def enqueue(kind, sid, *args):
 
 
 def worker():
-    fns = {"prepare": job_prepare, "approve": job_approve, "publish": job_publish, "reject": job_reject, "ask": job_ask}
+    fns = {"prepare": job_prepare, "approve": job_approve, "publish": job_publish, "reject": job_reject, "ask": job_ask,
+           "check": lambda _sid, rel: job_check(rel)}
     while True:
         kind, sid, args = JOBS.get()
         with LOCK:
-            PENDING.discard((kind, sid))
-            CURRENT.update(job=f"{kind} {sid or ''}".strip(), since=now())
+            PENDING.discard((kind, sid or (args[0] if args else None)))
+            CURRENT.update(job=f"{kind} {(state(sid).get('rel') or sid) if sid else (args[0] if args else '')}".strip(), since=now())
         try:
             if sid:
                 set_state(sid, queued=None)
             fns[kind](sid, *args)
         except Exception as e:  # noqa: BLE001
             msg = str(e) or type(e).__name__
-            path = os.path.join(sdir(sid), "log.txt") if sid else os.path.join(STATE_DIR, "publish.log")
+            path = os.path.join(sdir(sid), "log.txt") if sid else os.path.join(STATE_DIR, "check.log" if kind == "check" else "publish.log")
             Log(path)("ERROR: " + msg + "\n" + traceback.format_exc(limit=3))
             if sid and kind == "prepare":
                 set_state(sid, stage="error", error=msg)
@@ -537,14 +767,18 @@ def overview():
     rows = []
     for s in subs:
         st = local.pop(s["id"], {})
-        rows.append({"id": s["id"], "status": s["status"], "created": s["created"] // 1000, "bytes": s.get("total_bytes") or 0,
+        rows.append({"id": s["id"], "kind": "contrib", "status": s["status"], "created": s["created"] // 1000, "bytes": s.get("total_bytes") or 0,
                      "credit": nice_name(s.get("credit")) or "anonymous", "hint": s.get("course_hint") or "",
                      "stage": st.get("stage") or ("published" if s["status"] == "published" else
                                                   "rejected" if s["status"] in ("rejected", "abandoned") else "new"),
                      "queued": st.get("queued"), "error": st.get("error")})
-    for st in local.values():                                     # known here, gone from the intake list
-        rows.append({"id": st["id"], "status": "?", "created": st.get("updated", 0), "bytes": 0, "credit": st.get("credit", ""),
-                     "hint": "", "stage": st.get("stage"), "queued": st.get("queued"), "error": st.get("error")})
+    for st in local.values():                                     # your inbox batches, and contributions gone from the intake list
+        if st.get("stage") == "discarded":
+            continue
+        inbox = st.get("kind") == "inbox"
+        rows.append({"id": st["id"], "kind": "inbox" if inbox else "contrib", "status": "?", "created": st.get("created") or st.get("updated", 0),
+                     "bytes": INDEX.agg.get(st.get("rel"), [0, 0])[1] if inbox else 0, "credit": st.get("credit", ""),
+                     "hint": st.get("rel", "") if inbox else "", "stage": st.get("stage"), "queued": st.get("queued"), "error": st.get("error")})
     with LOCK:
         cur = dict(CURRENT)
         waiting = sorted(f"{k} {s or ''}".strip() for k, s in PENDING)
@@ -553,15 +787,22 @@ def overview():
 
 def detail(sid):
     sub = {}
-    try:
-        sub = intake.call(f"/api/admin/submissions/{sid}")
-    except Exception:  # noqa: BLE001
-        pass
     st = state(sid)
+    if st.get("kind") == "inbox":
+        sub = {"credit": st.get("credit"), "course_hint": None, "context": st.get("note"), "links": [],
+               "created": (st.get("created") or 0) * 1000, "files": []}
+    else:
+        try:
+            sub = intake.call(f"/api/admin/submissions/{sid}")
+        except Exception:  # noqa: BLE001
+            pass
     plan = load_plan(sid)
     out = {"id": sid, "state": st, "sub": {k: sub.get(k) for k in ("credit", "course_hint", "context", "links", "status", "created", "note")},
            "files": [{"name": f.get("name"), "size": f.get("size")} for f in sub.get("files") or []]}
     out["sub"]["credit"] = nice_name(out["sub"].get("credit"))
+    if st.get("kind") == "inbox":
+        a = INDEX.agg.get(st["rel"], [0, 0])
+        out["inbox"] = {"rel": st["rel"], "permission": st.get("permission"), "files": a[0], "bytes": a[1]}
     if plan:
         ar = archive()
         out["items"] = [view_item(it) for it in plan["items"]]
@@ -685,6 +926,11 @@ class Handler(BaseHTTPRequestHandler):
             if u.path == "/api/publish-log":
                 lp = os.path.join(STATE_DIR, "publish.log")
                 return self._send(200, {"log": open(lp, encoding="utf-8").read()[-15000:] if os.path.exists(lp) else ""})
+            if u.path == "/api/inbox":
+                return self._send(200, browse((q.get("path") or [""])[0]))
+            if u.path == "/api/check-log":
+                lp = os.path.join(STATE_DIR, "check.log")
+                return self._send(200, {"log": open(lp, encoding="utf-8").read()[-8000:] if os.path.exists(lp) else ""})
             if u.path == "/api/courses":
                 ar = archive()
                 return self._send(200, {"courses": sorted(ar.known)})
@@ -709,10 +955,20 @@ class Handler(BaseHTTPRequestHandler):
                 cur.update({k: bool(v) for k, v in body.items() if k in DEFAULTS})
                 save(SETTINGS, cur)
                 return self._send(200, cur)
+            if u.path == "/api/inbox/sort":
+                sid = new_inbox_batch(body.get("rel"), body.get("credit"), body.get("note"), body.get("permission"))
+                return self._send(200, {"id": sid})
+            if u.path == "/api/inbox/check":
+                enqueue("check", None, safe_rel(body.get("rel")))
+                return self._send(200, {"ok": True})
+            if u.path == "/api/inbox/refresh":
+                INDEX.dirty = True
+                threading.Thread(target=INDEX.build, daemon=True).start()
+                return self._send(200, {"ok": True})
             if u.path == "/api/publish":
                 enqueue("publish", None)
                 return self._send(200, {"ok": True})
-            m = re.fullmatch(r"/api/subs/([a-z0-9]+)/(sort|resort|decisions|approve|reject|ask)", u.path)
+            m = re.fullmatch(r"/api/subs/([a-z0-9]+)/(sort|resort|decisions|approve|reject|ask|discard)", u.path)
             if not m:
                 return self._send(404, {"error": "not found"})
             sid, act = m.groups()
@@ -742,6 +998,8 @@ class Handler(BaseHTTPRequestHandler):
                 if body.get("contributor_note"):
                     set_state(sid, contributor_note=util.clean_text(body["contributor_note"], 400))
                 enqueue("approve", sid)
+            elif act == "discard":
+                discard(sid)
             elif act == "reject":
                 enqueue("reject", sid, util.clean_text(body.get("note"), 400))
             elif act == "ask":
@@ -762,12 +1020,16 @@ def main():
     intake.cfg()                                                   # exits with a message if not set up
     os.makedirs(STATE_DIR, exist_ok=True)
     for st in all_states():                                        # a job cut short by a restart
-        if st.get("stage") in ("fetching", "sorting", "approving") or st.get("queued"):
-            set_state(st["id"], stage="error" if st.get("stage") in ("fetching", "sorting") else st.get("stage"),
+        if st.get("stage") in ("fetching", "sorting", "approving"):
+            applied = os.path.exists(os.path.join(SORT_DIR, st.get("slug") or f"contrib-{st['id']}", "applied.json"))
+            set_state(st["id"], stage="error" if st.get("stage") in ("fetching", "sorting") else ("applied" if applied else "ready"),
                       queued=None, error="interrupted when the admin page stopped; press the button again")
+        elif st.get("queued"):                                     # waiting, not started: nothing was lost
+            set_state(st["id"], queued=None)
         if st.get("stage") == "publishing":
             set_state(st["id"], stage="applied", error="publishing was interrupted; press Retry publish")
     threading.Thread(target=worker, daemon=True).start()
+    threading.Thread(target=INDEX.build, daemon=True).start()
     threading.Thread(target=poller, daemon=True).start()
     srv = ThreadingHTTPServer(("127.0.0.1", a.port), Handler)
     url = f"http://127.0.0.1:{a.port}/?t={TOKEN}"

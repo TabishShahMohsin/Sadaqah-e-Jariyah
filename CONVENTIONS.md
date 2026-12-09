@@ -15,7 +15,9 @@ that breaks a rule (older material is brought in line over time; the rules are n
 3. **Course relationships are recorded, not guessed at display time.** B.E. code = B.Tech code with `E` in front
    (`MEC2112` ↔ `EMEC2112`). An old-scheme course maps to its current equivalent by title and syllabus, with the
    evidence kept in the catalog; an old course with no successor stays in `_Old-Syllabus-Subjects`.
-4. **Scope:** B.Tech and B.E. at ZHCET. Other programmes (B.Arch, diploma, M.Tech) get their own umbrella later.
+4. **Scope:** all of AMU, one umbrella folder per faculty (`Faculty-of-…`), each programme a folder inside it
+   (B.Tech & B.E. at ZHCET, BCA, MCA, B.Sc., MBBS so far; Diploma, M.Tech, B.Com, B.A. … as material arrives).
+   A programme or course the archive doesn't have yet is proposed by the sorter and approved by a maintainer.
 5. **Contributors only dump; the archive does the sorting.** Any naming, any mess, files, folders, zips or links.
    The pipeline converts, de-duplicates, names, places and credits, and a maintainer approves every change.
 6. **Every uploaded file gets exactly one recorded outcome:** placed, credited to an existing copy, duplicate,
@@ -29,6 +31,8 @@ Faculty-of-Engineering-and-Technology/BTech-and-BE/
                                 B.Tech & B.E. (ZHCET); the umbrella is these two folders, branches sit inside
 Faculty-of-Science/             BCA, MCA: each programme sits where a B.Tech branch does
 Faculty-of-Medicine/            MBBS at JNMC: MBBS/Prof-1 … Prof-4 (professional years) in place of semesters
+Faculty-of-<Name>/              any other AMU faculty, a folder per programme (Faculty-of-Commerce/BCom); University
+                                Polytechnic diplomas: Faculty-of-Engineering-and-Technology/Diploma-<Branch>/Sem<N>
  <Branch>/
   _Curriculum/                  course structures, syllabi bundles, notices
   _General-PYQs/                papers that don't belong to one course
@@ -152,11 +156,12 @@ the source is credited. Obtaining permission is the contributor's responsibility
 **Takedowns** from a teacher, student or rights holder are honoured without argument.
 
 ### Out of scope for now: parked, not rejected
-The current focus is B.Tech/B.E. at ZHCET, AMU. Next come the rest of the Faculty of Engineering (M.Tech, Diploma),
-other AMU faculties, other Muslim colleges, then colleges across India. Genuine study material for those (an M.Tech
-syllabus, Diploma papers, another college's course notes) is **parked**: copied into `_Parked/<AMU|Other-Institutions>/…`
-(not published, not in git) and listed with its source and credit in `catalog/parked.json`. Books, personal records and
-junk are still rejected.
+The archive covers AMU: every faculty, degree and diploma programme (University Polytechnic's diplomas sit under
+`Faculty-of-Engineering-and-Technology/<Diploma-…>`). Next come other Muslim colleges, then colleges across India.
+Genuine study material from another institution (another college's course notes or papers) is **parked**: copied into
+`_Parked/Other-Institutions/…` (not published, not in git) and listed with its source and credit in `catalog/parked.json`.
+AMU material whose course can't be identified goes to review, not to the parked pile. Books, personal records and junk
+are still rejected.
 
 ## 5. Formats
 | Kind | Stored and published as |

@@ -41,6 +41,11 @@ proposes it; tick it to approve. **Approve & publish** then applies the plan, te
 Hugging Face, builds and deploys both sites, commits the catalog and pushes (untick Deploy / Push at the top to do
 those yourself). Nothing goes live without your click. Logs: `.sej-cache/admin/`.
 
+The **Your inbox** tab does the same for material you collected yourself in `_Inbox/`: browse it (sizes, file counts,
+what earlier sorts already took), **Check** a folder to see how many files the archive already has byte for byte, and
+**Sort** any folder or subfolder with a credit and a note for the AI. Big folders are best sorted a subfolder at a time.
+Approving removes the originals whose content went into the archive (as `sort_inbox.py apply` always did).
+
 By hand, each contribution:
 
 ```

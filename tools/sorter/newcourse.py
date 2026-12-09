@@ -87,6 +87,11 @@ def check(prop, course_path, archive, rules, pending=None):
     if not ID_RE.match(pid) or pid in {p["id"] for p in archive.pg.get("programmes", [])}:
         return None, f"new_programme.id must be a new short id like 'bsc' or 'bcom' (not '{pid}')"
     name = util.clean_text(np.get("name"), 80)
+    for other in (pending or {}).values():                   # one programme, one folder: batches running side by side agree
+        op = other.get("new_programme") or {}
+        if op and op.get("branch") != branch and (op.get("id") == pid or (name and op.get("name", "").lower() == name.lower())):
+            return None, (f"programme '{op['id']}' ({op['name']}) was already proposed in this upload with the folder "
+                          f"{op['branch']}; put this course in {op['branch']}/<Sem N>/<CODE_Title> too")
     short = util.clean_text(np.get("short"), 20)
     if not name or not short:
         return None, "new_programme needs name (e.g. 'Bachelor of Commerce (Hons.)') and short (e.g. 'B.Com.')"

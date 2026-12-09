@@ -134,10 +134,21 @@ class Context:
             return {**base, "folder": folder, "title": title, "url": it["url"]}, None
         return None, "unhandled action"
 
+    def _branch_exists(self, branch):
+        """A programme/branch folder the archive has (or that this upload proposes): _Curriculum and _General-PYQs
+        may only be filled where one exists."""
+        if any(p.startswith(branch + "/") for p in self.archive.known) or \
+                any(p.get("branch") == branch for p in self.archive.pg.get("programmes", [])):
+            return True
+        return any((r.get("new_programme") or {}).get("branch") == branch or r["path"].startswith(branch + "/")
+                   for r in self.new_courses.values())
+
     def _folder_ok(self, folder):
         parts = folder.split("/")
         k = self.rules.umbrella_depth(parts)
         if len(parts) == k + 2 and parts[k + 1] in BRANCH_LEVEL:
+            if not self._branch_exists("/".join(parts[:k + 1])):
+                return f"{'/'.join(parts[:k + 1])} isn't a programme folder in the archive"
             return None
         err = self.rules.check_destination(folder, "x.pdf", "pdf", self.archive.known)
         return err
@@ -155,6 +166,11 @@ class Context:
             target_ext = "pdf"
         if ext != target_ext:
             return None, f"the name must end in .{target_ext}"
+        bp = folder.split("/")
+        bk = self.rules.umbrella_depth(bp)
+        if len(bp) == bk + 2 and bp[bk + 1] in BRANCH_LEVEL and not self._branch_exists("/".join(bp[:bk + 1])):
+            return None, (f"{'/'.join(bp[:bk + 1])} isn't a programme folder in the archive; place the file in a course "
+                          "(proposing it with new_course if needed), or choose review")
         course_path = self.rules.course_prefix(folder)
         new_rec = None
         if course_path not in self.archive.known and (d.get("new_course") or course_path in self.new_courses):

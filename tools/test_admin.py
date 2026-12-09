@@ -103,6 +103,20 @@ def main():
     ok(err is None and out5["new_course"]["new_programme"].get("faculty") == "Faculty of Commerce", "a new faculty gets a display name")
     items[4]["outcome"] = out5
 
+    items.append({"id": "f0006", "src": "x/syl.pdf", "ext": "pdf", "name": "syl.pdf", "path": None})
+    ctx.items["f0006"] = items[-1]
+    out6, err = ctx.check({"id": "f0006", "action": "place", "reason": "x", "folder": "Faculty-of-Engineering-and-Technology/Diploma-Engineering/_Curriculum",
+                           "name": "Applied-Physics_Syllabus.pdf"})
+    ok(out6 is None, "no _Curriculum in a programme folder that doesn't exist")
+    out6, err = ctx.check({"id": "f0006", "action": "place", "reason": "x", "folder": "Faculty-of-Science/BCA/_Curriculum", "name": "Course-Structure.pdf"})
+    ok(err is None, "_Curriculum of an existing programme is fine")
+    out6, err = ctx.check({"id": "f0006", "action": "place", "reason": "x", "folder": "Faculty-of-Science/BSc/_Curriculum", "name": "Course-Structure.pdf"})
+    ok(err is None, "…and of a programme proposed in this upload")
+    items.pop()
+    out7, err = ctx.check({"id": "f0004", "action": "place", "reason": "x", "folder": "Faculty-of-Science/BSc-Hons/Sem1/STBSMJ1002_Categorical-Data/Unit-1",
+                           "name": "Class-Notes_Unit-1.pdf", "new_course": {"title": "Categorical Data", "new_programme": {"id": "bsc", "name": "Bachelor of Science (Hons.)", "short": "B.Sc."}}})
+    ok(out7 is None and "already proposed" in err, "parallel batches can't give one programme two folders")
+
     print("registering approved courses")
     changed = newcourse.register(newcourse.proposals(items), root)
     pg = json.load(open(os.path.join(root, "catalog", "programmes.json")))
