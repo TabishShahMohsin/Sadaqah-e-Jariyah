@@ -115,6 +115,7 @@ Allowed characters: letters, digits, `-`, `_`, `.`, `(`, `)`. No spaces in new n
 | Lecture | `Lecture-<NN>_<Topic>` | `Lecture-06_Boolean-Algebra.pdf` |
 | Notes | `<Kind>_<Topic-or-Unit>_<YYYY-YY>[_<Author>]` | `Class-Notes_Unit-2_2023-24_Faisal.pdf`, `Notes_Digital-Logic_2023-24.pdf` |
 | Lab | `Experiment-<N>_<Topic>`, `Viva-Questions_<detail>` | `Experiment-3_Flash-Point.pdf` |
+| Sadaqah-e-Jariyah's own notes | `Complete-Notes_SEJ_<Course-Title>` in `Complete-Notes/`, no year; credit `Sadaqah-e-Jariyah`, title `<Course>: complete notes with previous-year questions (SEJ)` | `Complete-Notes_SEJ_Heat-and-Mass-Transfer.pdf` |
 
 Academic year is always `YYYY-YY` (`2023-24`), never `2023` alone when the session is known.
 If a name would collide with an existing file, append `_2`, `_3`, …

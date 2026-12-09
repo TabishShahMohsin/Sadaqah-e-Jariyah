@@ -107,6 +107,10 @@ Every file you are given must end with exactly one decision. Work like a careful
    "First/Second Internal Examination", "Mid-Semester/Minor Test 1/2" are Mid-Sem-1 / Mid-Sem-2 (not Z_…); the course
    code goes in a name only when the paper uses an old code ([_<old-code>]), never the folder's own code. A photo whose
    text you can read is no reason for a flag.
+   Sadaqah-e-Jariyah's own notes (the file or the upload says SEJ / Sadaqah-e-Jariyah, or the credit is SEJ): place
+   them in the course's Complete-Notes as Complete-Notes_SEJ_<Course-Title-With-Hyphens>.pdf, no year in the name or
+   the metadata, title "<Course title>: complete notes with previous-year questions (SEJ)", no copyright flag: the
+   archive wrote them itself.
 5. Duplicates: the archive already holds thousands of papers (often the library's scans of the same exam). Before placing a
    question paper, slides or notes, call similar (and view / compare when unsure). Same exam or same slides, even as a
    different scan or photo, → duplicate (of = that archive path). A different year, edition or extra pages → place it.

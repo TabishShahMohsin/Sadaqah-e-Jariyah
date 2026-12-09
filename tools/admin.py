@@ -509,6 +509,9 @@ def new_inbox_batch(rel, credit, note, permission):
     if not rel or not os.path.exists(os.path.join(INBOX, rel)):
         raise ValueError("pick a folder or file in _Inbox")
     credit = util.clean_text(credit, 120)
+    if (credit or "").strip().lower() in ("sej", "sadaqah e jariyah", "sadaqah-e-jariyah", "me", "self", "myself"):
+        credit = "Sadaqah-e-Jariyah"                         # material the archive made itself, credited as before
+        note = ((note or "") + "\nThese are Sadaqah-e-Jariyah's own notes (made by the archive).").strip()
     if not credit:
         raise ValueError("say who shared it (a person, or a source like 'AMU Cloud'), for the credit")
     import hashlib
@@ -854,7 +857,10 @@ def detail(sid):
            "files": [{"name": f.get("name"), "size": f.get("size")} for f in sub.get("files") or []]}
     out["sub"]["credit"] = nice_name(out["sub"].get("credit"))
     if st.get("kind") == "inbox":
-        a = INDEX.agg.get(st["rel"], [0, 0])
+        a = INDEX.agg.get(st["rel"])
+        if a is None:                                         # a single file, not a folder
+            fp = os.path.join(INBOX, st["rel"])
+            a = [1, os.path.getsize(fp)] if os.path.isfile(fp) else [len((plan or {}).get("items") or []), 0]
         out["inbox"] = {"rel": st["rel"], "permission": st.get("permission"), "files": a[0], "bytes": a[1]}
     if plan:
         ar = archive()
