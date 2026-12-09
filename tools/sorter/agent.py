@@ -18,6 +18,9 @@ TOOLS = [
      "specialisation codes, e.g. MEC2132, EMEC2130, ME221) or by title words (e.g. 'machine design', 'kinematics'). "
      "Returns the exact course path to use in decisions, all its codes, which programmes/semesters take it, and its sections.",
      "input_schema": {"type": "object", "properties": {"query": {"type": "string"}}, "required": ["query"]}},
+    {"name": "programmes", "description": "Every programme the archive has: id, name, its folder (where its semester folders "
+     "go) and which semesters list courses. Use it before proposing a new course, to put it in the right programme folder.",
+     "input_schema": {"type": "object", "properties": {}}},
     {"name": "list_course", "description": "File names already in a course (optionally one section), to pick consistent names, "
      "years and to spot copies.", "input_schema": {"type": "object", "properties": {
          "course": {"type": "string"}, "section": {"type": "string"}}, "required": ["course"]}},
@@ -50,7 +53,18 @@ TOOLS = [
          "title": {"type": "string", "description": "what students see in the list, e.g. 'Lecture 5 · Binary Codes and Binary Logic' (no teacher name; it is shown separately)"},
          "summary": {"type": "string", "description": "one sentence on what the file covers, max ~30 words"},
          "of": {"type": "string"}, "category": {"type": "string"}, "reason": {"type": "string"},
-         "confidence": {"type": "number"}, "flags": {"type": "array", "items": {"type": "string"}}},
+         "confidence": {"type": "number"}, "flags": {"type": "array", "items": {"type": "string"}},
+         "new_course": {"type": "object", "description": "only with place, when the course folder doesn't exist yet (rule 2b)",
+                        "properties": {
+                            "title": {"type": "string", "description": "official course title, e.g. 'Descriptive Statistics'"},
+                            "kind": {"type": "string", "enum": ["core", "lab", "elective"]},
+                            "programme": {"type": "string", "description": "id of an existing programme (programmes tool)"},
+                            "new_programme": {"type": "object", "description": "only when the programme isn't in the archive",
+                                              "properties": {"id": {"type": "string", "description": "short id, e.g. bsc, bcom, ba"},
+                                                             "name": {"type": "string", "description": "e.g. Bachelor of Commerce (Hons.)"},
+                                                             "short": {"type": "string", "description": "e.g. B.Com."},
+                                                             "faculty": {"type": "string", "description": "only for a new faculty folder, e.g. Faculty of Commerce"}}},
+                            "evidence": {"type": "string", "description": "what shows this course: e.g. 'syllabus header: Course Code STBSMJ1001'"}}}},
          "required": ["id", "action", "reason"]}}}, "required": ["decisions"]}},
     {"name": "finish", "description": "End this batch once every file listed in it has a decision. Add notes that help with the "
      "next batches of the same upload (e.g. 'folder X = course Y', 'files signed SMT are by Syed Mohammad Talha').",
@@ -65,8 +79,19 @@ Every file you are given must end with exactly one decision. Work like a careful
 1. Use the file's path inside the upload first: folders like "4th SEMESTER/Machine Design I/UNIT 3" or "PYQ_s" usually say
    the course and section. Then the content (paper headers, course codes, unit titles, teacher names). When they disagree,
    trust the content and say so.
-2. Find the course with find_courses and use the exact path it returns. Courses come from the official curricula; never
-   invent one. If the course is missing, decide 'review'.
+2. Find the course with find_courses and use the exact path it returns. Courses come from the official curricula.
+2b. New courses. The archive grows to cover every AMU programme, so a course may genuinely be missing. Propose it only
+   when the course is certain from the files themselves or the course the contributor picked: a course code and title
+   on a syllabus, question paper or assignment header, or a contributor's pick that the content agrees with. Then place
+   the file in <Faculty>/<Programme-folder>/Sem<N>/<CODE>_<Title-With-Hyphens>/<Section> and add new_course
+   {title, kind, programme (id from the programmes tool) or new_programme {id, name, short, faculty if the faculty
+   folder is new}, evidence}. Faculty folders: Faculty-of-Science, Faculty-of-Arts, Faculty-of-Commerce,
+   Faculty-of-Social-Science, Faculty-of-Life-Sciences, Faculty-of-Management-Studies-and-Research, Faculty-of-Law,
+   Faculty-of-Theology, Faculty-of-Unani-Medicine, Faculty-of-Agricultural-Sciences, Faculty-of-International-Studies,
+   Faculty-of-Medicine; B.Tech/B.E. stays under Faculty-of-Engineering-and-Technology/BTech-and-BE. Programme folders are
+   short words like BSc, BCom, BA, MSc-Physics. The course code must be the real AMU code (STBSMJ1001, CMB101); without a
+   code or with any doubt about the course, decide 'review' with folder+name as your suggestion. Give the proposal once
+   per course; later files of the same course just use its folder. A person approves every new course.
 3. Sections: Syllabus, Complete-Notes (whole-course notes), Unit-1…Unit-5, PYQs-and-Assignments (papers, quizzes,
    tutorial and assignment sheets and their solutions), Books-and-Resources (tables, charts, data books, references),
    Manuals and Records (labs only). Question-paper collections covering several courses of a semester go to the branch's
@@ -84,7 +109,7 @@ Every file you are given must end with exactly one decision. Work like a careful
 6. Reject only for: copyright (published books, chapters, solution manuals, paid course material like Unacademy),
    personal_data (documents that are personal records rather than study material: marks or attendance lists, admit
    cards, fee receipts, ID or registration cards, CVs, phone numbers), not_study_material, out_of_scope (not
-   an AMU programme the archive holds: B.Tech/B.E., BCA, MCA, MBBS), unreadable, still_due (answers to work still due). A student's name, faculty or enrolment
+   AMU material: other universities, school or coaching-institute material), unreadable, still_due (answers to work still due). A student's name, faculty or enrolment
    number on notes, assignments, lab records, quiz or answer sheets is fine: place the file (the published copy has
    enrolment numbers taken out of its file name). When unsure, choose review and say what to check.
 7. Metadata: professor = who taught it (from slides, headers, or the upload's words such as "Rashid Sir"). Each file's
@@ -181,7 +206,18 @@ class Session:
     def t_find_courses(self, query):
         return {"results": self.archive.find(query)}
 
+    def t_programmes(self):
+        out = [{"id": p["id"], "name": f"{p.get('short') or p.get('degree', '')} {p.get('name', '')}".strip(),
+                "folder": p.get("branch"), "semesters_listed": sorted((p.get("semesters") or {}), key=lambda s: (len(s), s))}
+               for p in self.archive.pg.get("programmes", [])]
+        new = {r["new_programme"]["branch"]: r["new_programme"] for r in self.ctx.new_courses.values() if r.get("new_programme")}
+        out += [{"id": n["id"], "name": f"{n['short']} {n['name']}", "folder": b, "proposed_in_this_upload": True}
+                for b, n in new.items()]
+        return {"programmes": out}
+
     def t_list_course(self, course, section=None):
+        if course in self.ctx.new_courses:
+            return {"files": [], "total": 0, "note": "new course proposed in this upload"}
         if course not in self.archive.known:
             return {"error": "unknown course path; use find_courses"}
         names, total = self.archive.list_course(course, section)
@@ -224,6 +260,8 @@ class Session:
         it = self.items.get(id)
         if not it:
             return {"error": "unknown id"}
+        if course in self.ctx.new_courses:
+            return {"candidates": [], "checked": 0, "note": "new course proposed in this upload"}
         if course not in self.archive.known:
             return {"error": "unknown course path; use find_courses"}
         found, n = dedup.against_course(it, self.archive, course)

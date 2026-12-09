@@ -116,13 +116,14 @@ def cmd_done(a):
     body["note"] = a.note or f"{len(paths)} file{'s' if len(paths) != 1 else ''} added to the archive. Thank you!"
     call(f"/api/admin/submissions/{a.id}", "POST", body)
     print(f"{a.id}: published, {len(paths)} paths")
-    credit_contributor(a.id, paths)
+    credit_contributor(a.id, paths, (ch.get("source") or {}).get("credit"))
 
 
-def credit_contributor(sid, paths):
-    """List a named contributor on the Sources & credits page (catalog/sources.json), one entry per person."""
+def credit_contributor(sid, paths, who=None):
+    """List a named contributor on the Sources & credits page (catalog/sources.json), one entry per person.
+    who: the name as the change set credits it (e.g. 'Abdul Mustafa' for a form that said 'ABDUL MUSTAFA')."""
     s = call(f"/api/admin/submissions/{sid}")
-    who = (s.get("credit") or "").strip()
+    who = (who or s.get("credit") or "").strip()
     if not who or not paths:
         return
     courses = []
@@ -135,7 +136,7 @@ def credit_contributor(sid, paths):
     f = os.path.join(REPO, "catalog", "sources.json")
     data = json.load(open(f, encoding="utf-8"))
     title = f"{who} · contributed on the site"
-    e = next((x for x in data["sources"] if x.get("title") == title), None)
+    e = next((x for x in data["sources"] if (x.get("title") or "").lower() == title.lower()), None)
     if e is None:
         e = {"title": title, "url": "", "covers": "", "status": "merged", "credit": who, "submissions": []}
         data["sources"].append(e)

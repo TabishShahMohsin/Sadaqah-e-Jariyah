@@ -27,7 +27,21 @@ One-time setup: `sh worker/setup.sh` (Cloudflare sign-in, R2 bucket, D1 database
 keys, optional GitHub token). It writes the Turnstile site key into `catalog/site-config.json`; the next
 `tools/deploy.sh` opens the form.
 
-Each contribution:
+**The admin page does all of this for you:**
+
+```
+.venv/bin/python tools/admin.py        # opens http://127.0.0.1:8765 (this Mac only; keep the SSD connected)
+```
+
+New contributions are fetched (uploads and Drive links, no API key needed) and sorted by the AI in the background.
+For each one you see every file with a preview, where the AI wants to put it, why, and how sure it is; files it isn't
+sure about start unticked. You can change a path, hold a file, place one the AI couldn't, or reject the whole
+contribution. When a file shows a course the archive doesn't have (a new programme, even a new faculty), the AI
+proposes it; tick it to approve. **Approve & publish** then applies the plan, tells the contributor, uploads to
+Hugging Face, builds and deploys both sites, commits the catalog and pushes (untick Deploy / Push at the top to do
+those yourself). Nothing goes live without your click. Logs: `.sej-cache/admin/`.
+
+By hand, each contribution:
 
 ```
 python3 tools/intake.py list --status received

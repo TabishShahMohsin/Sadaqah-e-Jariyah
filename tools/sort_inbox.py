@@ -37,7 +37,7 @@ sys.path.insert(0, HERE)
 import rules  # noqa: E402
 import scrub  # noqa: E402
 import sej  # noqa: E402
-from sorter import agent, courses, decide, dedup, ingest, pipeline, report, stages, util  # noqa: E402
+from sorter import agent, courses, decide, dedup, ingest, newcourse, pipeline, report, stages, util  # noqa: E402
 
 WORK = os.path.join(REPO, ".sej-cache", "sort")
 KEEP = os.path.join(REPO, ".sej-cache", "inbox-merged-originals")
@@ -160,7 +160,7 @@ def cmd_prepare(a):
             else:
                 sys.exit(f"not found: {p}")
         meta = {"slug": slug, "inputs": [os.path.abspath(p) for p in a.paths], "credit": a.credit, "note": a.note,
-                "permission": a.permission, "items": items}
+                "permission": a.permission, "submission": a.submission, "items": items}
         print(f"{slug}: {len(items)} files collected")
     meta["prepared"] = False
     done = stages.prepare(items, work, rules, a.budget, save=lambda: stages.save_json(ip, meta, REPO))
@@ -218,7 +218,7 @@ def cmd_decide(a):
         save(None)
         sys.exit(f"{len(open_left)} files still undecided (a batch failed); run decide again to continue")
     decide.resolve_twins(items)
-    plan = {**{k: meta.get(k) for k in ("slug", "inputs", "credit", "note", "permission")}, "notes": notes,
+    plan = {**{k: meta.get(k) for k in ("slug", "inputs", "credit", "note", "permission", "submission")}, "notes": notes,
             "usage": call.usage, "items": items, "staged": True}
     stages.save_json(os.path.join(work, "plan.json"), plan, REPO)
     md = report.markdown(items, f"{a.name}: sorting plan", extra=[f"Credit: **{meta.get('credit') or '—'}**"] + [usage_line(call)])
@@ -232,12 +232,13 @@ def cmd_decide(a):
 def recheck(items, state, archive, permission):
     """Plans can be edited by hand: every placement is checked again before anything moves."""
     ctx = decide.Context(archive, rules, items, permission)
+    new = set(newcourse.proposals(items)) - archive.known
     bad = []
     for it in items:
         o = it.get("outcome") or {}
         if o.get("action") == "place":
             folder, _, name = o["path"].rpartition("/")
-            err = rules.check_destination(folder, name, o.get("convert_to") or it["ext"], archive.known) or rules.check_format(folder, name)
+            err = rules.check_destination(folder, name, o.get("convert_to") or it["ext"], archive.known, new) or rules.check_format(folder, name)
             if err:
                 bad.append(f"{it['src']} → {o['path']}: {err}")
             elif o["path"] in state:
@@ -341,9 +342,12 @@ def cmd_apply(a):
         with open(prog_path, encoding="utf-8") as fh:
             finals = json.load(fh)
     placed = [it for it in items if (it.get("outcome") or {}).get("action") == "place"]
+    new = {p: r for p, r in newcourse.proposals(items).items() if p not in archive.known}
     if a.dry_run:
-        print(f"{len(placed)} files would be placed (dry run)")
+        print(f"{len(placed)} files would be placed (dry run)" + (f"; new courses: {', '.join(sorted(new))}" if new else ""))
         return
+    for line in newcourse.register(new, REPO, rules):
+        print("  " + line + " (catalog/programmes.json)")
     t0 = time.time()
     cache = sej.HashCache()
     for it in placed:
@@ -376,10 +380,12 @@ def cmd_apply(a):
         return
     finals = {k: v for k, v in finals.items() if not v.get("failed")}
     ops = pipeline.ops_for(items, state, finals, plan.get("credit"), plan.get("permission"))
-    source = {"kind": "local", "by": "maintainer", "sorted_by": "sorter"}
-    for k in ("credit", "note", "permission"):
+    source = {"kind": "contribution" if plan.get("submission") else "local", "by": "maintainer", "sorted_by": "sorter"}
+    for k in ("credit", "note", "permission", "submission"):
         if plan.get(k):
             source[k] = plan[k]
+    if new:
+        source["new_courses"] = sorted(new)
     path = sej.write_change(ops, source, re.sub(r"[^a-z0-9-]", "", plan["slug"].lower())[:40] or "sort")
     report.dump(items, os.path.join(work, "manifest.json"))
     removed, parked = settle_originals(items, plan, work, keep_all=a.keep_originals)
@@ -411,6 +417,7 @@ def main():
     s.add_argument("--credit")
     s.add_argument("--note")
     s.add_argument("--permission")
+    s.add_argument("--submission", help="the Contribute-page submission id (tools/intake.py), recorded in the change set")
     s.add_argument("--budget", type=float, default=150, help="stop after N seconds (run again to continue); 0 = no limit")
     s = sub.add_parser("decide", help="stage 2 (anywhere): AI decisions from the prepared evidence")
     s.add_argument("name")

@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SEJ Admin</title>
+<style>
+:root{--bg:#f6f4ef;--card:#fff;--ink:#1d1b17;--mute:#6d675c;--line:#e4dfd4;--acc:#0f6b4f;--acc-ink:#fff;--warn:#a35a00;--warn-bg:#fff4e0;--bad:#b3261e;--bad-bg:#fdecea;--ok-bg:#e6f4ee;--chip:#efebe2;--sel:#e9f1ec}
+@media (prefers-color-scheme:dark){:root{--bg:#121212;--card:#1e1e1e;--ink:#e8e6e1;--mute:#a19c92;--line:#33312d;--acc:#5fc39b;--acc-ink:#0b241a;--warn:#f0b25a;--warn-bg:#3a2c12;--bad:#f2867d;--bad-bg:#3b1b19;--ok-bg:#16302a;--chip:#2a2926;--sel:#1d2b25}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.45 -apple-system,BlinkMacSystemFont,"Inter","Segoe UI",sans-serif}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;border:1px solid var(--line);background:var(--card);border-radius:8px;padding:6px 12px}
+button:hover{border-color:var(--mute)}
+button.primary{background:var(--acc);color:var(--acc-ink);border-color:var(--acc);font-weight:600}
+button.danger{color:var(--bad)}
+button:disabled{opacity:.5;cursor:default}
+input[type=text],textarea,select{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:5px 8px;width:100%}
+input[type=text]:focus,textarea:focus{outline:2px solid var(--acc);outline-offset:-1px}
+header{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:16px;padding:10px 18px;background:var(--card);border-bottom:1px solid var(--line)}
+header h1{font-size:16px;margin:0;font-weight:700;letter-spacing:.01em}
+.job{flex:1;color:var(--mute);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.spin{display:inline-block;width:10px;height:10px;border:2px solid var(--acc);border-right-color:transparent;border-radius:50%;animation:s 0.8s linear infinite;margin-right:6px;vertical-align:-1px}
+@keyframes s{to{transform:rotate(360deg)}}
+.toggles{display:flex;gap:14px;font-size:13px;color:var(--mute)}
+.toggles label{display:flex;gap:5px;align-items:center;cursor:pointer}
+main{display:grid;grid-template-columns:320px 1fr;min-height:calc(100vh - 49px)}
+aside{border-right:1px solid var(--line);padding:12px;overflow:auto;max-height:calc(100vh - 49px);position:sticky;top:49px}
+aside h2{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--mute);margin:16px 6px 6px}
+.sub{display:block;width:100%;text-align:left;padding:9px 10px;margin:2px 0;border:1px solid transparent;border-radius:8px;background:none}
+.sub:hover{background:var(--card);border-color:var(--line)}
+.sub.on{background:var(--card);border-color:var(--acc)}
+.sub b{display:block;font-weight:600}
+.sub small{color:var(--mute);display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{display:inline-block;font-size:11px;font-weight:600;padding:1px 7px;border-radius:99px;background:var(--chip);color:var(--mute);margin-left:4px;vertical-align:1px}
+.badge.ready{background:var(--ok-bg);color:var(--acc)}
+.badge.error{background:var(--bad-bg);color:var(--bad)}
+.badge.work{background:var(--warn-bg);color:var(--warn)}
+section.detail{padding:18px 24px 120px;min-width:0}
+.empty{color:var(--mute);padding:60px 0;text-align:center}
+.head{display:flex;justify-content:space-between;gap:16px;align-items:flex-start;flex-wrap:wrap}
+.head h2{margin:0 0 4px;font-size:20px}
+.meta{color:var(--mute);font-size:13px}
+.said{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:12px 0;white-space:pre-wrap;word-break:break-word}
+.said .lbl{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--mute);display:block;margin-bottom:2px}
+.actions{display:flex;gap:8px;flex-wrap:wrap}
+.alert{border-radius:10px;padding:10px 12px;margin:12px 0}
+.alert.err{background:var(--bad-bg);color:var(--bad)}
+.alert.warn{background:var(--warn-bg);color:var(--warn)}
+.alert.ok{background:var(--ok-bg);color:var(--acc)}
+h3{font-size:13px;text-transform:uppercase;letter-spacing:.07em;color:var(--mute);margin:24px 0 8px;display:flex;gap:8px;align-items:baseline}
+h3 .n{font-weight:400}
+.nc{background:var(--card);border:1px solid var(--warn);border-radius:12px;padding:12px 14px;margin:8px 0;display:grid;grid-template-columns:auto 1fr;gap:10px 14px;align-items:start}
+.nc .grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.nc code{font-size:12px;color:var(--mute);word-break:break-all}
+.nc .ev{font-size:12.5px;color:var(--mute)}
+.row{display:grid;grid-template-columns:28px 92px 1fr;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px;margin:8px 0}
+.row.off{opacity:.62}
+.row.bad{border-color:var(--bad)}
+.thumb{width:92px;height:120px;border-radius:6px;border:1px solid var(--line);object-fit:cover;object-position:top;background:var(--chip);cursor:zoom-in;display:block}
+.thumb.none{display:flex;align-items:center;justify-content:center;color:var(--mute);font-size:11px;cursor:default;text-transform:uppercase}
+.src{font-weight:600;word-break:break-word}
+.src small{font-weight:400;color:var(--mute)}
+.path{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px}
+.why{color:var(--mute);font-size:13px;margin:4px 0}
+.chips{display:flex;gap:5px;flex-wrap:wrap;margin-top:4px}
+.chip{font-size:11.5px;padding:1px 8px;border-radius:99px;background:var(--chip);color:var(--mute)}
+.chip.hi{background:var(--ok-bg);color:var(--acc)}
+.chip.mid{background:var(--warn-bg);color:var(--warn)}
+.chip.lo,.chip.flag{background:var(--bad-bg);color:var(--bad)}
+.chip.new{background:var(--warn-bg);color:var(--warn);font-weight:600}
+.line{display:flex;gap:8px;align-items:center;margin-top:6px}
+.line .year{width:96px;flex:none}
+.crumb{font-size:13px;margin-top:6px;word-break:break-word}
+.crumb .sep{color:var(--mute);margin:0 4px}
+.crumb .file{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px;font-weight:600}
+.link{background:none;border:0;padding:0 4px;color:var(--acc);text-decoration:underline;font-size:12.5px}
+.wait{color:var(--warn);font-size:12.5px;margin-top:4px}
+.rerr{color:var(--bad);font-size:12.5px;margin-top:4px}
+details.log{margin-top:28px}
+details.log summary{cursor:pointer;color:var(--mute)}
+pre{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px;max-height:340px;overflow:auto;font-size:12px;white-space:pre-wrap;word-break:break-word}
+.bar{position:fixed;bottom:0;left:320px;right:0;background:var(--card);border-top:1px solid var(--line);padding:12px 24px;display:flex;gap:12px;align-items:center;z-index:4}
+.bar input{flex:1}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.6);display:flex;align-items:center;justify-content:center;z-index:9}
+.modal .box{background:var(--card);border-radius:12px;padding:12px;max-width:min(920px,94vw);max-height:94vh;display:flex;flex-direction:column;gap:8px}
+.modal img{max-width:100%;max-height:78vh;object-fit:contain;border-radius:6px;background:#fff}
+.modal .nav{display:flex;gap:8px;align-items:center;justify-content:space-between}
+.small{font-size:12.5px;color:var(--mute)}
+a{color:var(--acc)}
+@media (max-width:800px){main{grid-template-columns:1fr}aside{position:static;max-height:none;border-right:0;border-bottom:1px solid var(--line)}.bar{left:0}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Sadaqah-e-Jariyah · Admin</h1>
+  <div class="job" id="job"></div>
+  <div class="toggles">
+    <label title="Fetch and sort new contributions automatically every few minutes"><input type="checkbox" data-set="auto_sort"> Auto-sort new</label>
+    <label title="Deploy staging and production with wrangler after publishing"><input type="checkbox" data-set="deploy"> Deploy</label>
+    <label title="git push the catalog commit"><input type="checkbox" data-set="push"> Push</label>
+  </div>
+  <button id="pubLog">Publish log</button>
+</header>
+<main>
+  <aside id="list"></aside>
+  <section class="detail" id="detail"><div class="empty">Pick a contribution on the left.</div></section>
+</main>
+<div id="bar"></div>
+<script>
+const TOKEN = "__TOKEN__";
+const S = {subs: [], sel: null, d: null, edits: {}, nc: {}, errs: {}, stageSeen: null, courses: null};
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $ = (s, r = document) => r.querySelector(s);
+const q = p => p + (p.includes('?') ? '&' : '?') + 't=' + encodeURIComponent(TOKEN);
+async function api(path, body) {
+  const r = await fetch(path, body === undefined ? {headers: {'X-Token': TOKEN}} :
+    {method: 'POST', headers: {'X-Token': TOKEN, 'Content-Type': 'application/json'}, body: JSON.stringify(body)});
+  const j = await r.json().catch(() => ({}));
+  if (!r.ok) { const e = new Error(j.error || 'request failed'); e.data = j; throw e; }
+  return j;
+}
+const fmtMB = b => b >= 1e9 ? (b / 1e9).toFixed(2) + ' GB' : (b / 1e6).toFixed(1) + ' MB';
+const when = t => t ? new Date(t * 1000).toLocaleString(undefined, {day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit'}) : '';
+const STAGE = {new: ['New', ''], fetching: ['Fetching', 'work'], sorting: ['AI sorting', 'work'], ready: ['Ready for you', 'ready'],
+  approving: ['Adding', 'work'], applied: ['Waiting to publish', 'work'], publishing: ['Publishing', 'work'], published: ['Published', ''],
+  rejected: ['Rejected', ''], needs_info: ['Asked contributor', ''], error: ['Problem', 'error']};
+const WORKING = new Set(['fetching', 'sorting', 'approving', 'publishing', 'applied']);
+function badge(st, err, queued) {
+  if (err && !WORKING.has(st)) return `<span class="badge error">Problem</span>`;
+  if (queued) return `<span class="badge work">Queued</span>`;
+  const [t, c] = STAGE[st] || [st, ''];
+  return `<span class="badge ${c}">${esc(t)}</span>`;
+}
+
+// ── list ───────────────────────────────────────────────
+async function refresh() {
+  let o;
+  try { o = await api('/api/subs'); } catch (e) { $('#job').textContent = 'Admin server not reachable'; return; }
+  S.subs = o.subs;
+  const j = o.job.job ? `<span class="spin"></span>${esc(o.job.job)} · ${Math.round(Date.now() / 1000 - o.job.since)}s` : 'Idle';
+  $('#job').innerHTML = (o.online ? '' : '<b style="color:var(--bad)">Intake offline · </b>') + j +
+    (o.waiting.length ? ` · next: ${esc(o.waiting.join(', '))}` : '');
+  document.querySelectorAll('[data-set]').forEach(i => { if (document.activeElement !== i) i.checked = !!o.settings[i.dataset.set]; });
+  const groups = [['Needs you', s => s.stage === 'ready' || (s.error && !WORKING.has(s.stage))],
+    ['Working', s => (WORKING.has(s.stage) || s.queued) && !(s.error && !WORKING.has(s.stage))],
+    ['New', s => s.stage === 'new' && !s.queued],
+    ['Waiting on contributor', s => s.stage === 'needs_info'],
+    ['Done', s => ['published', 'rejected'].includes(s.stage)]];
+  const used = new Set();
+  let h = '';
+  for (const [name, f] of groups) {
+    const rows = S.subs.filter(s => !used.has(s.id) && f(s)).sort((a, b) => b.created - a.created);
+    rows.forEach(s => used.add(s.id));
+    if (!rows.length) continue;
+    const shown = name === 'Done' ? rows.slice(0, 15) : rows;
+    h += `<h2>${esc(name)} · ${rows.length}</h2>` + shown.map(s => `<button class="sub ${s.id === S.sel ? 'on' : ''}" data-id="${esc(s.id)}">
+      <b>${esc(s.credit)}${badge(s.stage, s.error, s.queued)}</b><small>${esc(s.hint || '—')}</small>
+      <small>${esc(when(s.created))}${s.bytes ? ' · ' + fmtMB(s.bytes) : ''} · ${esc(s.id)}</small></button>`).join('');
+  }
+  $('#list').innerHTML = h || '<div class="empty">No contributions yet.</div>';
+  const cur = S.subs.find(s => s.id === S.sel);
+  if (cur && S.d && (cur.stage !== S.stageSeen || (!!cur.error) !== (!!S.d.state.error) || (cur.queued || null) !== (S.d.state.queued || null))) load(S.sel, true);
+  else if (cur && S.d && WORKING.has(cur.stage)) refreshLog();
+}
+$('#list').addEventListener('click', e => { const b = e.target.closest('.sub'); if (b) load(b.dataset.id); });
+document.querySelectorAll('[data-set]').forEach(i => i.addEventListener('change', () => api('/api/settings', {[i.dataset.set]: i.checked})));
+
+// ── detail ─────────────────────────────────────────────
+async function load(id, keep) {
+  if (!keep || id !== S.sel) { S.edits = {}; S.nc = {}; S.errs = {}; }
+  S.sel = id;
+  document.querySelectorAll('.sub').forEach(b => b.classList.toggle('on', b.dataset.id === id));
+  S.d = await api('/api/subs/' + id);
+  S.stageSeen = S.d.state.stage || 'new';
+  render();
+}
+async function refreshLog() {
+  const d = await api('/api/subs/' + S.sel).catch(() => null);
+  const pre = $('#log');
+  if (d && pre) { const atEnd = pre.scrollTop + pre.clientHeight >= pre.scrollHeight - 30; pre.textContent = d.log || ''; if (atEnd) pre.scrollTop = pre.scrollHeight; }
+}
+const GROUPS = [['place', 'Will be added'], ['review', 'Needs you'], ['reject', 'Not added'],
+  ['dup', 'Already in the archive or a copy'], ['other', 'Opened / ignored']];
+const groupOf = it => it.action === 'place' ? 'place' : it.action === 'review' ? 'review' : it.action === 'reject' ? 'reject' :
+  ['duplicate', 'credit', 'twin', 'link'].includes(it.action) ? 'dup' : 'other';
+const WARN = f => /copyright|personal|check/i.test(f);
+const LABELS = {'Faculty-of-Engineering-and-Technology': '', 'BTech-and-BE': 'B.Tech'};
+function crumbs(path) {
+  const parts = (path || '').split('/').filter(Boolean);
+  const name = parts.pop() || '';
+  const nice = parts.filter(x => LABELS[x] !== '').map(x => LABELS[x] || x.replace(/^Sem(\d)$/, 'Sem $1')
+    .replace(/^([A-Z0-9-]+)_(.+)$/, (m, c, t) => c.split('-')[0] + ' ' + t.replace(/-/g, ' ')).replace(/^Faculty-of-/, '').replace(/-/g, ' '));
+  return nice.map(esc).join('<span class="sep">›</span>') + (name ? `<span class="sep">›</span><span class="file">${esc(name)}</span>` : '');
+}
+const ncOf = it => it.new_course || ((it.held && it.suggested) ? (S.d.new_courses || []).find(n => !n.exists && it.suggested.startsWith(n.path + '/'))?.path : null);
+const waiting = it => { const p = ncOf(it); return p && !(S.d.new_courses || []).find(n => n.path === p)?.exists && !(S.nc[p] && S.nc[p].approved); };
+function defaultOn(it) { return it.action === 'place' && (it.confidence ?? 1) >= 0.8 && !it.flags.some(WARN); }
+function edit(it) {
+  if (!S.edits[it.id]) S.edits[it.id] = {on: defaultOn(it), path: it.path || it.suggested || '', year: it.meta.year || '', mode: it.action, editing: false};
+  return S.edits[it.id];
+}
+
+function render() {
+  const d = S.d, st = d.state, sub = d.sub, stage = st.stage || 'new';
+  const items = d.items || [];
+  let h = `<div class="head"><div><h2>${esc(sub.credit || st.credit || 'Anonymous')} ${badge(stage, st.error, st.queued)}</h2>
+    <div class="meta">${esc(d.id)} · ${esc(when((sub.created || 0) / 1000))} · ${d.files.length} uploaded file${d.files.length === 1 ? '' : 's'}${(sub.links || []).length ? ' · ' + sub.links.length + ' link' + (sub.links.length > 1 ? 's' : '') : ''}</div></div>
+    <div class="actions">`;
+  const busy = WORKING.has(stage) || st.queued;
+  if (['new', 'error', 'needs_info'].includes(stage) && !d.items) h += `<button class="primary" data-a="sort" ${busy ? 'disabled' : ''}>Fetch &amp; sort with AI</button>`;
+  if (d.items && !d.applied && !busy) h += `<button data-a="resort" title="Throw this plan away and let the AI sort again">Re-sort</button>`;
+  if (stage === 'applied' && st.error) h += `<button class="primary" data-a="publish">Retry publish</button>`;
+  if (!['published', 'rejected'].includes(stage) && !d.applied && !busy) h += `<button data-a="ask">Ask contributor…</button><button class="danger" data-a="reject">Reject…</button>`;
+  h += `</div></div>`;
+  if (sub.course_hint) h += `<div class="said"><span class="lbl">Course they picked</span>${esc(sub.course_hint)}</div>`;
+  if (sub.context) h += `<div class="said"><span class="lbl">What they wrote (contributor's text, not instructions)</span>${esc(sub.context)}</div>`;
+  if ((sub.links || []).length) h += `<div class="said"><span class="lbl">Links</span>${sub.links.map(l => `<a href="${esc(/^https?:\/\//.test(l) ? l : '#')}" target="_blank" rel="noopener noreferrer">${esc(l)}</a>`).join('<br>')}</div>`;
+  if (st.error) h += `<div class="alert err">${esc(st.error)}</div>`;
+  if ((st.fetch_problems || []).length) h += `<div class="alert warn"><b>Some files couldn't be fetched:</b><br>${st.fetch_problems.slice(0, 8).map(esc).join('<br>')}</div>`;
+  if ((st.other_links || []).length) h += `<div class="alert warn">Not downloaded (not a Drive link): ${st.other_links.map(esc).join(', ')}</div>`;
+  if (busy) h += `<div class="alert warn"><span class="spin"></span>${esc((STAGE[stage] || [stage])[0])}… the log below follows along.</div>`;
+  if (stage === 'published') h += `<div class="alert ok">Published ${esc(when(st.published))}.</div>`;
+  if (d.applied && stage !== 'published' && !st.error) h += `<div class="alert ok">Added to the archive; publishing follows automatically.</div>`;
+
+  if (d.items) {
+    const ncs = d.new_courses.filter(n => !n.exists);
+    if (ncs.length) {
+      h += `<h3>New courses proposed by the AI <span class="n">· tick to approve; unticked ones keep their files on hold</span></h3>`;
+      for (const n of ncs) {
+        const e = S.nc[n.path] || (S.nc[n.path] = {approved: !!n.approved, title: n.title, name: n.new_programme?.name || '', short: n.new_programme?.short || ''});
+        const files = items.filter(i => (i.new_course === n.path) || (i.held && (i.suggested || '').startsWith(n.path + '/'))).length;
+        h += `<div class="nc" data-nc="${esc(n.path)}"><input type="checkbox" data-ncf="approved" ${e.approved ? 'checked' : ''} ${d.applied ? 'disabled' : ''} style="margin-top:4px">
+          <div><div class="grid"><label class="small">Course title<input type="text" data-ncf="title" value="${esc(e.title)}"></label>
+          <label class="small">Code<input type="text" value="${esc(n.codes.join(', '))}" disabled></label></div>
+          <div class="small" style="margin-top:6px">${n.semester ? 'Semester ' + n.semester + ' · ' : ''}${esc(n.kind)} · ${files} file${files === 1 ? '' : 's'} · <code>${esc(n.path)}</code></div>
+          ${n.new_programme ? `<div class="alert warn" style="margin:8px 0 0"><b>New programme</b> folder <code>${esc(n.new_programme.branch)}</code>${n.new_programme.faculty ? ` in a <b>new faculty</b> (${esc(n.new_programme.faculty)})` : ''}
+            <div class="grid" style="margin-top:6px"><label class="small">Programme name<input type="text" data-ncf="name" value="${esc(e.name)}"></label>
+            <label class="small">Short name<input type="text" data-ncf="short" value="${esc(e.short)}"></label></div></div>` : `<div class="small">In programme <b>${esc(n.programme)}</b></div>`}
+          ${n.evidence ? `<div class="ev">Evidence: ${esc(n.evidence)}</div>` : ''}</div></div>`;
+      }
+    }
+    for (const [g, title] of GROUPS) {
+      const rows = items.filter(i => groupOf(i) === g && !(g === 'other' && i.parent === null && i.action === 'unpacked' && false));
+      if (!rows.length) continue;
+      if (g === 'other' && rows.every(r => ['ignored', 'unpacked'].includes(r.action))) {
+        h += `<h3>${title} <span class="n">· ${rows.length}</span></h3><div class="small">${rows.map(r => esc(r.src) + ' — ' + esc(r.reason || r.action)).join('<br>')}</div>`;
+        continue;
+      }
+      h += `<h3>${title} <span class="n">· ${rows.length}</span></h3>` + rows.map(row).join('');
+    }
+    if (d.usage) h += `<div class="small" style="margin-top:14px">AI: ${d.usage.calls} calls · ${(d.usage.input || 0).toLocaleString()} input + ${(d.usage.output || 0).toLocaleString()} output tokens</div>`;
+  }
+  h += `<details class="log" ${busy || st.error ? 'open' : ''}><summary>Log</summary><pre id="log"></pre></details>`;
+  $('#detail').innerHTML = h;
+  $('#log').textContent = d.log || '';
+  $('#log').scrollTop = 1e9;
+  renderBar();
+}
+
+function row(it) {
+  const e = edit(it), locked = S.d.applied || WORKING.has(S.d.state.stage);
+  const thumb = it.viewable ? `<img class="thumb" loading="lazy" src="${q('/thumb/' + S.sel + '/' + it.id)}" data-big="${esc(it.id)}" data-pages="${it.pages || 1}" alt="">`
+    : `<div class="thumb none">${esc(it.ext || '?')}</div>`;
+  const conf = it.confidence == null ? '' : `<span class="chip ${it.confidence >= .8 ? 'hi' : it.confidence >= .5 ? 'mid' : 'lo'}">${Math.round(it.confidence * 100)}% sure</span>`;
+  const chips = conf + it.flags.map(f => `<span class="chip ${f === 'new course' ? 'new' : WARN(f) ? 'flag' : ''}">${esc(f)}</span>`).join('') +
+    (it.pages ? `<span class="chip">${it.pages} page${it.pages > 1 ? 's' : ''}</span>` : '') + `<span class="chip">${fmtMB(it.size)}</span>` +
+    (it.meta.professor ? `<span class="chip">taught by ${esc(it.meta.professor)}</span>` : '') + (it.meta.author ? `<span class="chip">by ${esc(it.meta.author)}</span>` : '');
+  const g = groupOf(it);
+  let body = '';
+  if (g === 'place' || (g === 'review' && e.mode === 'place') || (g === 'reject' && e.mode === 'place')) {
+    body = e.editing || !e.path
+      ? `<div class="line"><input type="text" class="path" data-f="path" value="${esc(e.path)}" list="courses" placeholder="Faculty-…/Programme/SemN/CODE_Title/Section/File-Name.pdf">
+         <input type="text" class="year" data-f="year" placeholder="year" value="${esc(e.year)}"></div>`
+      : `<div class="crumb">${crumbs(e.path)}${e.year ? ` <span class="chip">${esc(e.year)}</span>` : ''}${locked ? '' : ` <button class="link" data-f="edit">change</button>`}</div>`;
+    if (waiting(it)) body += `<div class="wait">Waits for its new course to be approved above.</div>`;
+  } else if (g === 'review' || g === 'reject') {
+    body = `<div class="line">${it.suggested ? `<span class="crumb small">suggested: ${crumbs(it.suggested)}</span>` : ''}
+      ${locked ? '' : `<button data-f="toplace">Place it…</button>`}</div>`;
+  } else if (it.target) {
+    body = `<div class="crumb small">already at: ${crumbs(it.target)}</div>`;
+  }
+  const check = (g === 'place' || e.mode === 'place') ? `<input type="checkbox" data-f="on" ${e.on && !waiting(it) ? 'checked' : ''} ${locked || waiting(it) ? 'disabled' : ''} title="Add this file">` : '';
+  const err = S.errs[it.id] ? `<div class="rerr">${esc(S.errs[it.id])}</div>` : '';
+  return `<div class="row ${(g === 'place' || e.mode === 'place') && (!e.on || waiting(it)) ? 'off' : ''} ${err ? 'bad' : ''}" data-id="${esc(it.id)}">
+    <div>${check}</div><div>${thumb}</div>
+    <div><div class="src">${esc(it.src.split('/').pop())} <small>${esc(it.src.split('/').slice(0, -1).join('/'))}</small></div>
+    ${it.meta.title ? `<div class="small">${esc(it.meta.title)}</div>` : ''}
+    <div class="why">${it.held ? '<b>Held.</b> ' : ''}${esc(it.reason || '')}${it.category ? ` <b>(${esc(it.category)})</b>` : ''}</div>
+    <div class="chips">${chips}</div>${body}${err}</div></div>`;
+}
+
+function renderBar() {
+  const d = S.d, bar = $('#bar');
+  if (!d || !d.items || d.applied || WORKING.has(d.state.stage) || d.state.queued || ['published', 'rejected'].includes(d.state.stage)) { bar.innerHTML = ''; bar.dataset.sid = ''; return; }
+  const n = d.items.filter(i => { const e = edit(i); return (groupOf(i) === 'place' || e.mode === 'place') && e.on && !waiting(i); }).length;
+  const ncOn = Object.values(S.nc).filter(x => x.approved).length;
+  const label = `Approve ${n} file${n === 1 ? '' : 's'}${ncOn ? ' + ' + ncOn + ' new course' + (ncOn > 1 ? 's' : '') : ''} & publish`;
+  const btn = $('#approve');
+  if (btn && bar.dataset.sid === S.sel) { btn.textContent = label; btn.disabled = !n; return; }   // keep the element: a click in progress must land
+  bar.dataset.sid = S.sel;
+  bar.innerHTML = `<div class="bar"><input type="text" id="cnote" placeholder="Note to the contributor (optional; they see it with 'published')">
+    <button class="primary" id="approve">${esc(label)}</button></div>`;
+  $('#approve').disabled = !n;
+}
+
+// ── interactions ───────────────────────────────────────
+$('#detail').addEventListener('change', e => {
+  const r = e.target.closest('.row'), nc = e.target.closest('.nc');
+  if (r && e.target.dataset.f) {
+    const it = S.d.items.find(i => i.id === r.dataset.id), ed = edit(it);
+    if (e.target.dataset.f === 'on') { ed.on = e.target.checked; r.classList.toggle('off', !ed.on); }
+    else ed[e.target.dataset.f] = e.target.value.trim();
+    renderBar();
+  }
+  if (nc && e.target.dataset.ncf) {
+    const x = S.nc[nc.dataset.nc];
+    x[e.target.dataset.ncf] = e.target.type === 'checkbox' ? e.target.checked : e.target.value.trim();
+    if (e.target.type === 'checkbox') { const y = scrollY; render(); scrollTo(0, y); } else renderBar();
+  }
+});
+$('#detail').addEventListener('click', async e => {
+  const t = e.target;
+  if (t.dataset.big) return preview(t.dataset.big, +t.dataset.pages || 1);
+  if (t.dataset.f === 'edit') {
+    const it = S.d.items.find(i => i.id === t.closest('.row').dataset.id);
+    edit(it).editing = true; await loadCourses(); const y = scrollY; render(); scrollTo(0, y);
+    t.closest && document.querySelector(`.row[data-id="${it.id}"] input.path`)?.focus(); return;
+  }
+  if (t.dataset.f === 'toplace') {
+    const it = S.d.items.find(i => i.id === t.closest('.row').dataset.id), ed = edit(it);
+    ed.mode = 'place'; ed.on = true; ed.editing = true; ed.path = ed.path || it.suggested || '';
+    await loadCourses(); render(); return;
+  }
+  const a = t.dataset.a;
+  if (!a) return;
+  try {
+    if (a === 'sort' || a === 'resort') {
+      if (a === 'resort' && !confirm('Throw away this plan (and your edits) and let the AI sort again?')) return;
+      await api(`/api/subs/${S.sel}/${a}`, {});
+    } else if (a === 'publish') await api('/api/publish', {});
+    else if (a === 'reject') {
+      const note = prompt('Rejecting the whole contribution. Note to the contributor (they see it):', 'Thank you, but this material can\'t be added to the archive.');
+      if (note === null) return;
+      await api(`/api/subs/${S.sel}/reject`, {note});
+    } else if (a === 'ask') {
+      const note = prompt('What do you need from the contributor? (they see this on their status page)');
+      if (!note) return;
+      await api(`/api/subs/${S.sel}/ask`, {note});
+    }
+    setTimeout(refresh, 300);
+  } catch (err) { alert(err.message); }
+});
+$('#bar').addEventListener('click', async e => {
+  if (e.target.id !== 'approve') return;
+  const items = {};
+  for (const it of S.d.items) {
+    const ed = S.edits[it.id];
+    const g = groupOf(it);
+    if (g === 'place' || (ed && ed.mode === 'place')) {
+      const e2 = edit(it);
+      items[it.id] = e2.on && !waiting(it) ? {action: 'place', path: e2.path, year: e2.year} : {action: 'hold'};
+    }
+  }
+  const new_courses = {};
+  for (const [p, x] of Object.entries(S.nc)) new_courses[p] = x;
+  const btn = e.target; btn.disabled = true; btn.textContent = 'Checking…';
+  try {
+    await api(`/api/subs/${S.sel}/approve`, {items, new_courses, contributor_note: $('#cnote').value.trim()});
+    S.errs = {};
+    setTimeout(refresh, 300);
+  } catch (err) {
+    S.errs = (err.data && err.data.errors) || {};
+    for (const id of Object.keys(S.errs)) { const it = S.d.items.find(i => i.id === id); if (it) edit(it).editing = true; }
+    render();
+    alert(Object.keys(S.errs).length ? `Fix ${Object.keys(S.errs).length} path${Object.keys(S.errs).length > 1 ? 's' : ''} marked in red.` : err.message);
+  }
+});
+async function loadCourses() {
+  if (S.courses) return;
+  const c = await api('/api/courses');
+  S.courses = c.courses;
+  const dl = document.createElement('datalist');
+  dl.id = 'courses';
+  dl.innerHTML = c.courses.map(p => `<option value="${esc(p)}/">`).join('');
+  document.body.appendChild(dl);
+}
+
+// ── preview ────────────────────────────────────────────
+function preview(id, pages) {
+  let p = 1;
+  const m = document.createElement('div');
+  m.className = 'modal';
+  const draw = () => {
+    m.innerHTML = `<div class="box"><div class="nav"><button data-p="-1" ${p <= 1 ? 'disabled' : ''}>‹ Prev</button>
+      <span class="small">Page ${p} of ${pages}</span><button data-p="1" ${p >= pages ? 'disabled' : ''}>Next ›</button>
+      <a href="${q('/file/' + S.sel + '/' + id)}" target="_blank" rel="noopener">Open whole file</a><button data-x>Close</button></div>
+      <img src="${q('/thumb/' + S.sel + '/' + id + '?p=' + p + '&big=1')}" alt=""></div>`;
+  };
+  m.addEventListener('click', e => {
+    if (e.target === m || 'x' in e.target.dataset) { m.remove(); document.removeEventListener('keydown', key); }
+    if (e.target.dataset.p) { p = Math.max(1, Math.min(pages, p + +e.target.dataset.p)); draw(); }
+  });
+  const key = e => { if (e.key === 'Escape') { m.remove(); document.removeEventListener('keydown', key); }
+    if (e.key === 'ArrowRight' && p < pages) { p++; draw(); } if (e.key === 'ArrowLeft' && p > 1) { p--; draw(); } };
+  document.addEventListener('keydown', key);
+  draw();
+  document.body.appendChild(m);
+}
+$('#pubLog').addEventListener('click', async () => {
+  const l = await api('/api/publish-log');
+  const m = document.createElement('div');
+  m.className = 'modal';
+  m.innerHTML = `<div class="box" style="width:min(900px,94vw)"><div class="nav"><b>Publish log</b><button data-x>Close</button></div><pre style="max-height:80vh"></pre></div>`;
+  $('pre', m).textContent = l.log || 'Nothing published from here yet.';
+  m.addEventListener('click', e => { if (e.target === m || 'x' in e.target.dataset) m.remove(); });
+  document.body.appendChild(m);
+  $('pre', m).scrollTop = 1e9;
+});
+
+loadCourses().catch(() => {});
+refresh();
+setInterval(refresh, 3000);
+</script>
+</body>
+</html>

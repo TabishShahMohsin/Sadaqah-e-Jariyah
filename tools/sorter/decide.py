@@ -64,6 +64,11 @@ class Context:
         self.archive, self.rules, self.permission = archive, rules, permission
         self.items = {it["id"]: it for it in items}
         self.taken = set(archive.state)
+        self.new_courses = {}   # course path → proposal accepted earlier in this upload (newcourse.py)
+        for it in items:        # resuming: proposals already recorded on decided files
+            nc = (it.get("outcome") or {}).get("new_course")
+            if isinstance(nc, dict) and nc.get("path"):
+                self.new_courses.setdefault(nc["path"], nc)
 
     def check(self, d):
         """Return (outcome, None) or (None, error message the agent can act on)."""
@@ -150,14 +155,26 @@ class Context:
             target_ext = "pdf"
         if ext != target_ext:
             return None, f"the name must end in .{target_ext}"
-        err = self.rules.check_destination(folder, name, target_ext, self.archive.known)
+        course_path = self.rules.course_prefix(folder)
+        new_rec = None
+        if course_path not in self.archive.known and (d.get("new_course") or course_path in self.new_courses):
+            from . import newcourse
+            if course_path in self.new_courses:
+                new_rec = self.new_courses[course_path]
+            else:
+                new_rec, err = newcourse.check(d["new_course"], course_path, self.archive, self.rules, self.new_courses)
+                if err:
+                    return None, err
+        err = self.rules.check_destination(folder, name, target_ext, self.archive.known,
+                                           set(self.new_courses) | ({course_path} if new_rec else set()))
         if err:
             parts = folder.split("/")
             k = self.rules.umbrella_depth(parts)
             if not (len(parts) == k + 2 and parts[k + 1] in BRANCH_LEVEL and self.rules.FILENAME_RE.match(name)):
                 hint = ""
                 if "doesn't exist" in err:
-                    hint = " — use find_courses to get the exact course path; a course missing from the curriculum goes to review"
+                    hint = (" — use find_courses to get the exact course path; if the course really isn't in the archive "
+                            "and the file shows which AMU course it is, place it with new_course (see the rules)")
                 return None, err + hint
         err = self.rules.check_format(folder, name)
         if err:
@@ -181,6 +198,10 @@ class Context:
             self.taken.discard(prev)
         self.taken.add(path)
         out = {**base, "path": path, "meta": meta}
+        if new_rec:
+            self.new_courses.setdefault(course_path, new_rec)
+            out["new_course"] = new_rec
+            out["flags"] = (["new course"] + [f for f in out.get("flags", []) if f != "new course"])[:6]
         if target_ext != it["ext"]:
             out["convert_to"] = target_ext
         return out, None

@@ -27,11 +27,14 @@ ARCHIVE_EXT = {"pdf", "jpg", "jpeg", "png", "csv", "mp4", "txt"} | CODE_EXT | LA
 UMBRELLAS = {"Faculty-of-Engineering-and-Technology/BTech-and-BE", "Faculty-of-Science", "Faculty-of-Medicine"}
 
 
+FACULTY_RE = re.compile(r"^Faculty-of-[A-Z][A-Za-z]+(?:-(?:and|of|[A-Z][A-Za-z]+)){0,5}$")  # a new AMU faculty is an umbrella too
+
+
 def umbrella_depth(parts):
     """How many leading folders of a path (as a list of parts) are its umbrella: 2, 1 or 0."""
     if "/".join(parts[:2]) in UMBRELLAS:
         return 2
-    return 1 if parts and parts[0] in UMBRELLAS else 0
+    return 1 if parts and (parts[0] in UMBRELLAS or FACULTY_RE.match(parts[0])) else 0
 
 
 def course_prefix(path):
