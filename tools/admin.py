@@ -130,12 +130,13 @@ class Log:
 def run(cmd, log, env=None, ok_codes=(0,)):
     """Run a command in the repo, streaming its output to the log. Returns (code, full output)."""
     log("$ " + " ".join(cmd if not isinstance(cmd, str) else [cmd]))
-    p = subprocess.Popen(cmd, cwd=REPO, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, errors="replace",
-                         env={**os.environ, "PYTHONUNBUFFERED": "1", **(env or {})})
+    p = subprocess.Popen(cmd, cwd=REPO, stdin=subprocess.DEVNULL, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, errors="replace",
+                         env={**os.environ, "PYTHONUNBUFFERED": "1", "HF_HUB_DISABLE_PROGRESS_BARS": "1", "TQDM_DISABLE": "1",
+                              **(env or {})})
     out = []
     last = ""
     for line in p.stdout:
-        line = line.rstrip("\n")
+        line = re.sub(r"\x1b\[[0-9;]*[A-Za-z]", "", line.rstrip("\n"))
         if "\r" in line:                       # progress bars: keep the last frame only
             line = line.split("\r")[-1]
         if "%|" in line and line[:40] == last[:40]:
@@ -298,8 +299,8 @@ def job_publish(_):
             npx = shutil.which("npx")
             if not npx:
                 raise RuntimeError("npx not found: install Node.js, or untick 'Deploy' and run wrangler yourself")
-            run([npx, "wrangler", "pages", "deploy", "_dist-staging", "--project-name", PROJECT, "--branch", "staging"], log)
-            run([npx, "wrangler", "pages", "deploy", "_dist", "--project-name", PROJECT, "--branch", "production"], log)
+            run([npx, "--yes", "wrangler", "pages", "deploy", "_dist-staging", "--project-name", PROJECT, "--branch", "staging"], log)
+            run([npx, "--yes", "wrangler", "pages", "deploy", "_dist", "--project-name", PROJECT, "--branch", "production"], log)
         changes = [s["change"] for s in subs if s.get("change")]
         paths = [p for p in CATALOG_FILES + changes if os.path.exists(os.path.join(REPO, p))]
         run(["git", "add", "--"] + paths, log)
@@ -754,6 +755,7 @@ def ready_to_apply(sid):
 
 # ── HTTP ──────────────────────────────────────────────────────────────────
 TOKEN = secrets.token_urlsafe(24)
+MISSING = []
 PAGE = os.path.join(HERE, "admin.html")
 
 
@@ -782,7 +784,7 @@ def overview():
     with LOCK:
         cur = dict(CURRENT)
         waiting = sorted(f"{k} {s or ''}".strip() for k, s in PENDING)
-    return {"subs": rows, "online": online, "job": cur, "waiting": waiting, "settings": settings()}
+    return {"subs": rows, "online": online, "job": cur, "waiting": waiting, "settings": settings(), "missing": MISSING}
 
 
 def detail(sid):
@@ -839,7 +841,10 @@ def thumb(sid, iid, page, px):
     cache = os.path.join(sdir(sid), "thumbs", f"{iid}-{page}-{px}.jpg")
     if not os.path.exists(cache):
         from sorter import evidence
-        im = evidence.render(p, util.ext_of(p), page, px)
+        try:
+            im = evidence.render(p, util.ext_of(p), page, px)
+        except Exception:  # noqa: BLE001 — no pdftoppm (brew install poppler), or a broken file: no preview
+            return None
         if im is None:
             return None
         os.makedirs(os.path.dirname(cache), exist_ok=True)
@@ -1012,12 +1017,27 @@ class Handler(BaseHTTPRequestHandler):
             return self._send(400, {"error": str(e)})
 
 
+TOOLS = {"pdftotext": "poppler", "pdftoppm": "poppler", "pdfinfo": "poppler", "tesseract": "tesseract",
+         "soffice": "--cask libreoffice", "ffmpeg": "ffmpeg"}
+
+
+def missing_tools():
+    """Programs the sorter calls: without poppler it can't read PDFs at all (text, pages, previews)."""
+    return sorted({pkg for t, pkg in TOOLS.items() if not shutil.which(t)})
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--port", type=int, default=8765)
     ap.add_argument("--no-open", action="store_true")
     a = ap.parse_args()
     intake.cfg()                                                   # exits with a message if not set up
+    miss = missing_tools()
+    if miss:
+        print("\n  WARNING: the sorter needs programs this Mac doesn't have. Install them first:\n"
+              f"    brew install {' '.join(m for m in miss if not m.startswith('--'))}"
+              + "".join(f"\n    brew install {m}" for m in miss if m.startswith("--")) +
+              "\n  Without poppler the AI can't read PDFs (it sorts them nearly blind) and previews are blank.\n", flush=True)
     os.makedirs(STATE_DIR, exist_ok=True)
     for st in all_states():                                        # a job cut short by a restart
         if st.get("stage") in ("fetching", "sorting", "approving"):
@@ -1028,6 +1048,7 @@ def main():
             set_state(st["id"], queued=None)
         if st.get("stage") == "publishing":
             set_state(st["id"], stage="applied", error="publishing was interrupted; press Retry publish")
+    MISSING[:] = miss
     threading.Thread(target=worker, daemon=True).start()
     threading.Thread(target=INDEX.build, daemon=True).start()
     threading.Thread(target=poller, daemon=True).start()

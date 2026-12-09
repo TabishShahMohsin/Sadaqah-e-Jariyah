@@ -160,7 +160,8 @@ async function refresh() {
   try { o = await api('/api/subs'); } catch (e) { $('#job').textContent = 'Admin server not reachable'; return; }
   S.subs = o.subs;
   const j = o.job.job ? `<span class="spin"></span>${esc(o.job.job)} · ${Math.round(Date.now() / 1000 - o.job.since)}s` : 'Idle';
-  $('#job').innerHTML = (o.online ? '' : '<b style="color:var(--bad)">Intake offline · </b>') + j +
+  $('#job').innerHTML = (o.missing && o.missing.length ? `<b style="color:var(--bad)" title="The AI can't read PDFs or office files without these">Install first: brew install ${esc(o.missing.join(' '))} · </b>` : '') +
+    (o.online ? '' : '<b style="color:var(--bad)">Intake offline · </b>') + j +
     (o.waiting.length ? ` · next: ${esc(o.waiting.join(', '))}` : '');
   document.querySelectorAll('[data-set]').forEach(i => { if (document.activeElement !== i) i.checked = !!o.settings[i.dataset.set]; });
   const groups = [['Needs you', s => s.stage === 'ready' || (s.error && !WORKING.has(s.stage))],
