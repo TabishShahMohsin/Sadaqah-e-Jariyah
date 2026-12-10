@@ -578,6 +578,16 @@ def job_dupfind(_sid=None, *_):
     save(DUPES_REPORT, rep)
 
 
+def _pedia_last(g, identical):
+    """Members are best first. Unless the copies are identical, never suggest keeping an AMU Pedia (watermarked) copy
+    when another one exists; its credit still merges onto the kept copy."""
+    ms = g["members"]
+    if not identical:
+        ms.sort(key=lambda m: m.get("pedia", False))         # stable: best non-Pedia copy first
+    if ms and (g.get("keep") not in {m["p"] for m in ms} or not identical):
+        g["keep"] = ms[0]["p"]
+
+
 def dupes_view():
     import pagehash
     rep = load(DUPES_REPORT, {})
@@ -593,7 +603,10 @@ def dupes_view():
     import dupes as _d
     for g in rep.get("groups", []):                         # credits as they are now (a merge may have changed them)
         for m in g["members"]:
-            m["credit"] = (st[m["p"]].get("meta") or {}).get("credit", "")
+            meta = st[m["p"]].get("meta") or {}
+            m["credit"] = meta.get("credit", "")
+            m["pedia"] = _d.is_pedia(m["p"], meta)          # a merge can bring in an AMU Pedia credit
+        _pedia_last(g, g["kind"] == "identical")
 
     def settled(g):                                          # one copy per course left, all sharing every credit
         if g["same_course"]:
@@ -604,6 +617,13 @@ def dupes_view():
     rep["groups"] = [g for g in rep.get("groups", []) if len(g["members"]) > 1 and not settled(g)]
     rep["contained"] = [x for x in rep.get("contained", []) if x["small"]["p"] in st and x["big"]["p"] in st]
     rep["similar"] = [x for x in rep.get("similar", []) if x["a"]["p"] in st and x["b"]["p"] in st]
+    for x in rep["similar"]:
+        for side in ("a", "b"):
+            x[side]["pedia"] = _d.is_pedia(x[side]["p"], st[x[side]["p"]].get("meta") or {})
+        if x.get("keep") and (x["a"] if x["keep"] == x["a"]["p"] else x["b"])["pedia"]:
+            other = x["b"] if x["keep"] == x["a"]["p"] else x["a"]
+            if not other["pedia"]:
+                x["keep"] = other["p"]
     lp = DUPES_LOG
     return {**rep, "fingerprintable": len(kinds), "fingerprinted": have, "pending": load(DUPES_PENDING, []),
             "log": open(lp, encoding="utf-8").read()[-6000:] if os.path.exists(lp) else ""}
