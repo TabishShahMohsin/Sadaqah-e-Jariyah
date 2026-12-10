@@ -722,6 +722,17 @@
    ]
   },
   {
+   "title": "SEJ Search",
+   "url": "https://github.com/sid314/sej-search",
+   "credit": "Abdullah Siddiqui",
+   "covers": "A keyboard-driven terminal app: search the whole archive by course code, semester, section or file type, queue downloads, keep saved searches, and keep searching offline. Reads the archive through the Sadaqah-e-Jariyah API.",
+   "status": "friend",
+   "uses": "API",
+   "api_clients": [
+    "sej-search"
+   ]
+  },
+  {
    "title": "Abdul Mustafa · contributed on the site",
    "url": "",
    "covers": "Calculus of Single Variable (MMBSMN1004); Basic Coordinate Geometry (MMBSMN1005); Descriptive Statistics (STBSMJ1001); Analysis of Categorical Data and Index Numbers (STBSMJ1002)",
