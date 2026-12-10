@@ -54,6 +54,17 @@ def resave_with_metadata(data, title):
     return out.getvalue()
 
 
+def annotate(data):
+    """The same PDF with a highlight-like note added in a reader: same drawing, more on the page."""
+    from pypdf import PdfReader, PdfWriter
+    from pypdf.annotations import FreeText
+    w = PdfWriter(clone_from=PdfReader(io.BytesIO(data)))
+    w.add_annotation(page_number=0, annotation=FreeText(text="important!", rect=(50, 550, 200, 600)))
+    out = io.BytesIO()
+    w.write(out)
+    return out.getvalue()
+
+
 def main():
     root = tempfile.mkdtemp(prefix="sej-dupes-")
     shutil.copytree(HERE, os.path.join(root, "tools"), ignore=shutil.ignore_patterns("__pycache__"))
@@ -68,6 +79,7 @@ def main():
         f"{C}/PYQs-and-Assignments/Mid-Sem-1_2024-25.pdf": (paper, "Ali"),
         f"{C}/PYQs-and-Assignments/Mid-Sem-1_2024-25_2.pdf": (resave_with_metadata(paper, "Mid sem"), "Bilal"),   # other metadata
         f"{C}/PYQs-and-Assignments/Z_Copy.pdf": (paper, "Chand"),                                       # identical bytes
+        f"{C}/PYQs-and-Assignments/Mid-Sem-1_2024-25_marked.pdf": (annotate(paper), "Junaid"),          # a marked-up copy
         f"{C}/PYQs-and-Assignments/Mid-Sem-Papers_Compiled.pdf": (pdf([page("cover", 7), p1, p2, p3]), "Dev"),  # contains the paper
         f"{C}/PYQs-and-Assignments/Mid-Sem-2_2024-25.pdf": (pdf([other, p2.copy().rotate(180)]), "Esa"),          # different
         f"{C}/Unit-3/Class-Notes_Unit-3.jpg": (photo.getvalue(), "Faiz"),
@@ -98,7 +110,7 @@ def main():
     ok(dxy <= pagehash.V_SAME, f"a recompressed, resized photo stays the same picture ({dxy:.3f})")
     ok(doq > 2 * pagehash.V_SAME, f"another paper with the same layout is a different picture ({doq:.3f})")
     left = pagehash.run(jobs=2, log=lambda *_: None)
-    ok(left == 0 and len(pagehash.load_cache()) == 6, "every distinct file fingerprinted once (6 contents, 7 paths)")
+    ok(left == 0 and len(pagehash.load_cache()) == 7, "every distinct file fingerprinted once (7 contents, 8 paths)")
 
     print("finding")
     rep = dupes.find(log=lambda *_: None)
@@ -107,12 +119,30 @@ def main():
     ok({m["p"].rsplit("/", 1)[-1] for m in paper_g["members"]} == {"Mid-Sem-1_2024-25.pdf", "Mid-Sem-1_2024-25_2.pdf", "Z_Copy.pdf"},
        "identical bytes and the re-saved copy form one group")
     ok(paper_g["keep"].endswith("Mid-Sem-1_2024-25.pdf"), "the properly named copy is kept")
+    safe_paper = next(g for g in gs if g["safe"] and any(m["p"].endswith("_2.pdf") for m in g["members"]))
+    ok(safe_paper["kind"] == "metadata" and {m["p"].rsplit("/", 1)[-1] for m in safe_paper["members"]} ==
+       {"Mid-Sem-1_2024-25.pdf", "Mid-Sem-1_2024-25_2.pdf", "Z_Copy.pdf"}, "the clean copies stay safe for Merge all, without the marked one")
+    marked = next(g for g in gs if any(m["p"].endswith("_marked.pdf") for m in g["members"]))
+    ok(marked is not paper_g and marked["kind"] == "close" and not marked["safe"] if marked is not paper_g else False,
+       "a copy with a note added in a reader is never 'metadata only'")
     ok(paper_g["credit"].split(", ")[0] == "Ali" and set(paper_g["credit"].split(", ")) == {"Ali", "Bilal", "Chand"}, "credits combine")
     photo_g = next(g for g in gs if any(m["p"].endswith(".jpg") for m in g["members"]))
     ok(len(photo_g["members"]) == 2 and photo_g["keep"].endswith("Class-Notes_Unit-3.jpg"), "the WhatsApp copy of a photo is found; the better one is kept")
+    ok(photo_g["kind"] == "close" and not photo_g["safe"], "a recompressed photo matches by look only: left out of Merge all")
     ok(any(c["small"]["p"].endswith("Mid-Sem-1_2024-25.pdf") or c["small"]["p"].endswith("Z_Copy.pdf") or c["small"]["p"].endswith("_2.pdf")
            for c in rep["contained"]) and any(c["big"]["p"].endswith("Compiled.pdf") for c in rep["contained"]), "the paper is found inside the compilation")
     ok(not any(m["p"].endswith("Mid-Sem-2_2024-25.pdf") for g in gs for m in g["members"]), "a different paper with the same layout isn't a duplicate")
+
+    print("AMU Pedia")
+    ped = dict(paper_g, members=[dict(m) for m in paper_g["members"]])
+    st0 = sej.load_state()
+    ds = [dupes.describe(m["p"], st0, dupes.Index(st0)) for m in photo_g["members"]]
+    better = next(d for d in ds if d["p"].endswith("Class-Notes_Unit-3.jpg"))
+    st0[better["p"]]["meta"]["credit"] = "AMUPedia"
+    ds = [dupes.describe(m["p"], st0, dupes.Index(st0)) for m in photo_g["members"]]
+    ds.sort(key=lambda d: (not d["pedia"],) + dupes.keeper_score(d), reverse=True)
+    ok(ds[0]["p"].endswith("_wapp.jpg"), "when copies aren't identical, the one not from AMU Pedia is kept")
+    ok(dupes.is_pedia("x/AMU-Pedia_Lecture-1.pdf", {}) and dupes.is_pedia("x/a.pdf", {"credit": "Alquama Haider, AMUPedia"}), "AMU Pedia is recognised by name or credit")
 
     print("merging")
     path = dupes.merge([(paper_g["keep"], [m["p"] for m in paper_g["members"][1:]])], log=lambda *_: None)
@@ -138,7 +168,7 @@ def main():
                       for i, (q, c) in enumerate(((f"{B}/PYQs-and-Assignments/Mid-Sem-1_2024-25.pdf", "Hina"),
                                                   (f"{B}/PYQs-and-Assignments/OS-Midsem.pdf", "Imran")))], {"kind": "local"}, "bca")
     st = sej.load_state()
-    g = next(g for g in dupes.find(log=lambda *_: None)["groups"] if any(m["p"] == keep for m in g["members"]))
+    g = next(g for g in dupes.find(log=lambda *_: None)["groups"] if g["kind"] == "identical" and any(m["p"] == keep for m in g["members"]))
     ok(not g["same_course"] and len(g["members"]) == 3, "the same paper in B.Tech and twice in BCA is one group across courses")
     pairs, everyone = dupes.per_course([m["p"] for m in g["members"]], st)
     dupes.merge(pairs, log=lambda *_: None, credit_all=everyone)

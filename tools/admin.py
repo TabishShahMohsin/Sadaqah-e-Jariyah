@@ -623,7 +623,7 @@ def _fp_hashes():
     return _FPH["set"]
 
 
-def dupes_merge(groups, per_course=None):
+def dupes_merge(groups, per_course=None, safe_only=False):
     """groups: [{"keep": path, "others": [paths]}], or per_course: [paths] of a group spread over several courses
     (one copy kept in each, all sharing every credit) → one change set; publishing follows."""
     import dupes
@@ -632,6 +632,12 @@ def dupes_merge(groups, per_course=None):
         clean, credit_all = dupes.per_course(per_course)
     else:
         clean = [(g["keep"], [p for p in g.get("others") or [] if p != g["keep"]]) for g in groups or [] if g.get("keep")]
+    if safe_only:                     # 'Merge all': only groups the last check found identical or differing in metadata only
+        ok = [frozenset(m["p"] for m in g["members"]) for g in load(DUPES_REPORT, {}).get("groups", [])
+              if g.get("safe") and g.get("same_course")]
+        clean = [(k, o) for k, o in clean if any(frozenset([k, *o]) <= s for s in ok)]
+        if not clean:
+            raise ValueError("nothing safe to merge; press Find duplicates first")
     path = dupes.merge(clean, note=f"{len(clean)} group(s) of duplicates merged in the admin page", log=Log(DUPES_LOG),
                        credit_all=credit_all)
     if not path:
@@ -1192,7 +1198,7 @@ class Handler(BaseHTTPRequestHandler):
                 enqueue("dupfind", None, "archive")
                 return self._send(200, {"ok": True})
             if u.path == "/api/dupes/merge":
-                return self._send(200, {"change": dupes_merge(body.get("groups"), body.get("per_course"))})
+                return self._send(200, {"change": dupes_merge(body.get("groups"), body.get("per_course"), bool(body.get("safe_only")))})
             if u.path == "/api/dupes/ignore":
                 dupes_ignore(body.get("members") or [])
                 return self._send(200, {"ok": True})

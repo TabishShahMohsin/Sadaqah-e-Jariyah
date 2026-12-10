@@ -181,8 +181,57 @@ def ignore_keys(members):
     return out
 
 
+STRICT = os.path.join(REPO, ".sej-cache", "pagehash-strict.json")
+
+
+def load_strict():
+    try:
+        return json.load(open(STRICT, encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+
+
+def save_strict(d):
+    os.makedirs(os.path.dirname(STRICT), exist_ok=True)
+    with open(STRICT + ".tmp", "w", encoding="utf-8") as fh:
+        json.dump(d, fh)
+    os.replace(STRICT + ".tmp", STRICT)
+
+
+def strict_equal(ds, cache):
+    """All copies (PDFs) equal page for page in drawing, fonts, page boxes and visible annotations."""
+    ref = None
+    for d in ds:
+        if not d["p"].lower().endswith(".pdf"):
+            return False
+        if d["h"] not in cache:
+            cache[d["h"]] = pagehash.strict_pages(os.path.join(REPO, d["p"]))
+        s = cache[d["h"]]
+        if not s:
+            return False
+        if ref is None:
+            ref = s
+        elif s != ref:
+            return False
+    return True
+
+
 def course_of(p):
     return rules.course_prefix(p)
+
+
+PEDIA = re.compile(r"(?i)amu[\s_-]*pedia")
+
+
+def is_pedia(p, meta):
+    """From AMU Pedia: it watermarks its PDFs, so a copy from elsewhere is kept when the two aren't identical."""
+    return bool(PEDIA.search(p.rsplit("/", 1)[-1]) or PEDIA.search(meta.get("credit") or "") or PEDIA.search(meta.get("source") or ""))
+
+
+def exact_pages(pa, pb):
+    """Every page draws exactly the same content (same content stream and images), page for page: the same file
+    with only its metadata/wrapping changed (WhatsApp, Classroom, Drive, 'save as')."""
+    return len(pa) == len(pb) and len(pa) > 0 and all(p[0] and p[0] == q[0] for p, q in zip(pa, pb))
 
 
 def describe(p, state, ix):
@@ -190,7 +239,7 @@ def describe(p, state, ix):
     m = e.get("meta") or {}
     pg = ix.pages.get(e.get("h")) or []
     return {"p": p, "s": e.get("s", 0), "t": e.get("t", 0), "h": e.get("h"), "n": ix.n.get(e.get("h"), 0),
-            "text_pages": sum(1 for x in pg if x[1]), "credit": m.get("credit", ""),
+            "text_pages": sum(1 for x in pg if x[1]), "credit": m.get("credit", ""), "pedia": is_pedia(p, m),
             **{k: m[k] for k in ("year", "professor", "author", "title") if m.get(k)}}
 
 
@@ -236,6 +285,7 @@ def find(state=None, cache=None, log=print):
                 why[frozenset((ps[0], p))] = "identical"
     contained, similar = [], []
     seen = set()
+    strict = load_strict()
     for h, pa in ix.pages.items():
         for h2, _shared in ix.candidates(pa, me=h).items():
             pair = frozenset((h, h2))
@@ -259,30 +309,62 @@ def find(state=None, cache=None, log=print):
                 contained.append({"small": describe(small, state, ix), "big": describe(big, state, ix),
                                   "pages": min(na, nb)})
             else:
-                similar.append({"a": describe(a, state, ix), "b": describe(b, state, ix), "shared": f"{ma}/{na} · {mb}/{nb}",
+                da, db = describe(a, state, ix), describe(b, state, ix)
+                keep = max((da, db), key=lambda d: (not d["pedia"],) + keeper_score(d))
+                similar.append({"a": da, "b": db, "shared": f"{ma}/{na} · {mb}/{nb}", "keep": keep["p"],
                                 "ratio": round(max(ma / na, mb / nb), 2)})
     groups = defaultdict(list)
     for p in list(parent):
         groups[root(p)].append(p)
     out = []
-    for members in groups.values():
-        if len(members) < 2:
-            continue
-        ds = sorted((describe(p, state, ix) for p in members), key=keeper_score, reverse=True)
+    def best_first(ds, kind):
+        # AMU Pedia watermarks its PDFs: unless the copies are byte-identical, keep one from elsewhere (credits merge)
+        ds.sort(key=lambda d: ((kind == "identical" or not d["pedia"]),) + keeper_score(d), reverse=True)
+        return ds
+
+    def emit(ds, kind):
         hs = {d["h"] for d in ds}
         courses = {course_of(d["p"]) for d in ds}
         if len(courses) == len(ds) > 1 and len({frozenset(x.strip() for x in d["credit"].split(",") if x.strip())
                                                 for d in ds}) == 1:
-            continue                                          # one copy per course, credits already shared: settled
-        out.append({"id": "g" + sorted(hs)[0][:10] + str(len(ds)), "members": ds, "keep": ds[0]["p"],
-                    "kind": "identical" if len(hs) == 1 else "same",
-                    "same_course": len({course_of(d["p"]) for d in ds}) == 1,
-                    "credit": merged_credit(ds)})
+            return                                            # one copy per course, credits already shared: settled
+        out.append({"id": "g" + kind[0] + sorted(hs)[0][:10] + str(len(ds)), "members": ds, "keep": ds[0]["p"],
+                    "kind": kind, "safe": kind in ("identical", "metadata"),
+                    "same_course": len(courses) == 1, "credit": merged_credit(ds)})
+
+    for members in groups.values():
+        if len(members) < 2:
+            continue
+        ds = [describe(p, state, ix) for p in members]
+        # split by exact sameness: copies equal in every byte, or in everything that can show (drawing, fonts, page
+        # boxes, visible annotations), are 'safe'; a marked-up or re-exported version is only 'close' to them
+        classes = defaultdict(list)
+        one_sha = len({d["h"] for d in ds}) == 1
+        for d in ds:
+            if one_sha:
+                key = ("h", d["h"])
+            else:
+                if d["p"].lower().endswith(".pdf") and d["h"] not in strict:
+                    strict[d["h"]] = pagehash.strict_pages(os.path.join(REPO, d["p"]))
+                sg = strict.get(d["h"]) if d["p"].lower().endswith(".pdf") else None
+                key = ("s", tuple(sg)) if sg else ("h", d["h"])
+            classes[key].append(d)
+        reps = []
+        for cls in classes.values():
+            kind = "identical" if len({x["h"] for x in cls}) == 1 else "metadata"
+            best_first(cls, kind)
+            if len(cls) >= 2:
+                emit(cls, kind)
+            reps.append(cls[0])
+        if len(reps) >= 2:
+            emit(best_first(list(reps), "close"), "close")
+    save_strict(strict)
     out.sort(key=lambda g: (not g["same_course"], g["members"][0]["p"]))
     contained.sort(key=lambda x: x["big"]["p"])
     similar.sort(key=lambda x: -x["ratio"])
     stats = {"files": sum(len(v) for v in ix.paths.values()), "fingerprinted": sum(len(ix.paths[h]) for h in ix.pages),
-             "groups": len(out), "extra_copies": sum(len(g["members"]) - 1 for g in out)}
+             "groups": len(out), "extra_copies": sum(len(g["members"]) - 1 for g in out),
+             "safe_groups": sum(1 for g in out if g["safe"] and g["same_course"])}
     log(f"{stats['fingerprinted']}/{stats['files']} files fingerprinted · {stats['groups']} groups of the same file "
         f"({stats['extra_copies']} extra copies) · {len(contained)} contained · {len(similar)} similar")
     return {"stats": stats, "groups": out, "contained": contained[:500], "similar": similar[:500]}
@@ -408,7 +490,8 @@ def main():
     f = sub.add_parser("find")
     f.add_argument("--json", help="write the full report here")
     m = sub.add_parser("merge")
-    m.add_argument("--same-course", action="store_true", help="merge every 'same file' group inside one course")
+    m.add_argument("--same-course", action="store_true",
+                   help="merge every group inside one course that is identical or differs only in metadata")
     a = ap.parse_args()
     rep = find()
     if a.cmd == "find":
@@ -419,7 +502,7 @@ def main():
         if a.json:
             json.dump(rep, open(a.json, "w"), indent=1)
     elif a.same_course:
-        merge([(g["keep"], [d["p"] for d in g["members"][1:]]) for g in rep["groups"] if g["same_course"]],
+        merge([(g["keep"], [d["p"] for d in g["members"][1:]]) for g in rep["groups"] if g["same_course"] and g["safe"]],
               note="duplicates within a course, merged with tools/dupes.py")
 
 

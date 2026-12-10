@@ -252,14 +252,22 @@ def page_dupes(items, state, log):
         if not hits:
             continue
         kind, h, ma, _mb = hits[0]
-        if kind == "same":
-            it["outcome"] = {"action": "credit", "target": ix.paths[h][0], "auto": True,
-                             "reason": "the same document is already in the archive (every page matches; only the file's "
-                                       "metadata differs)"}
+        target = ix.paths[h][0]
+        st_meta = (state.get(target) or {}).get("meta") or {}
+        exact = dupes.exact_pages(dupes.parse(fp), ix.pages[h])
+        pedia = dupes.is_pedia(target, st_meta)
+        if kind == "same" and (exact or not pedia):           # AMU Pedia's copy is watermarked: a cleaner one is placed
+            it["outcome"] = {"action": "credit", "target": target, "auto": True,
+                             "reason": "the same document is already in the archive (" +
+                                       ("every page draws the same; only the file's metadata differs)" if exact else
+                                        "every page matches by its text or picture)")}
             same += 1
             continue
         it["lookalikes"] = (it.get("lookalikes") or []) + [
-            {"id": ix.paths[x][0], "why": f"archive file; {k}: {a} of this file's pages are in it"} for k, x, a, _ in hits[:3]]
+            {"id": ix.paths[x][0], "why": f"archive file; {k}: {a} of this file's pages are in it" +
+             ("; that copy is from AMU Pedia (watermarked): place this one, the duplicates check merges them later"
+              if dupes.is_pedia(ix.paths[x][0], (state.get(ix.paths[x][0]) or {}).get("meta") or {}) else "")}
+            for k, x, a, _ in hits[:3]]
         hints += 1
     if same or hints:
         log(f"  page check against the archive: {same} already there (credited), {hints} sharing pages (hints for the AI)")

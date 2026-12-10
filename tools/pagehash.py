@@ -149,6 +149,51 @@ def pdf_pages(path):
     return n, out
 
 
+def strict_pages(path):
+    """Per page, a hash of everything that can change how it looks: the drawing (c), the embedded fonts, page size,
+    crop and rotation, and the visible annotations (highlights, ink, comments; not invisible links). Two files with
+    equal strict pages differ only in metadata / wrapping. None if it can't be read."""
+    import logging
+    from pypdf import PdfReader
+    logging.getLogger("pypdf").setLevel(logging.ERROR)
+    try:
+        r = PdfReader(path, strict=False)
+        out = []
+        for page in r.pages[:MAX_PAGES]:
+            h = hashlib.blake2b(digest_size=12)
+            data = page.get_contents()
+            h.update(data.get_data() if data is not None else b"")
+            _xobject_data(page.get("/Resources"), h)
+            for k in ("/MediaBox", "/CropBox", "/Rotate"):
+                v = page.get(k)
+                h.update(f"{k}={[round(float(x), 1) for x in v] if isinstance(v, list) else v}".encode())
+            res = page.get("/Resources")
+            fonts = res.get_object().get("/Font") if res else None
+            for name in sorted(fonts.get_object().keys()) if fonts else []:
+                fo = fonts.get_object()[name].get_object()
+                h.update(f"{name}:{fo.get('/BaseFont')}:{fo.get('/Subtype')}".encode())
+                fd = fo.get("/FontDescriptor")
+                for ff in ("/FontFile", "/FontFile2", "/FontFile3"):
+                    if fd and ff in fd.get_object():
+                        h.update(hashlib.sha1(fd.get_object()[ff].get_object()._data or b"").digest())
+            for a in page.get("/Annots") or []:
+                a = a.get_object()
+                if a.get("/Subtype") in ("/Link", "/Popup"):
+                    continue
+                h.update(f"{a.get('/Subtype')}|{[round(float(x)) for x in (a.get('/Rect') or [])]}|{a.get('/Contents')}|"
+                         f"{a.get('/C')}|{a.get('/QuadPoints')}".encode())
+                ap = (a.get("/AP") or {}).get("/N")
+                if ap is not None:
+                    try:
+                        h.update(hashlib.sha1(ap.get_object()._data or b"").digest())
+                    except Exception:  # noqa: BLE001
+                        h.update(b"ap?")
+            out.append(h.hexdigest())
+        return out
+    except Exception:  # noqa: BLE001
+        return None
+
+
 def pdf_texts(path, n):
     try:
         out = subprocess.run(["pdftotext", "-l", str(min(n, MAX_PAGES)), path, "-"], capture_output=True, text=True,
