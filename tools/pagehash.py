@@ -87,7 +87,7 @@ def vdist(a, b):
     """Share of the clear steps both pictures have that point the other way (0 = same picture); None if too few."""
     common = a[1] & b[1]
     n = bin(common).count("1")
-    if n < V_MIN_BITS // 2:
+    if n < V_MIN_BITS:                                       # near-empty pages (title slides) prove nothing
         return None
     return bin((a[0] ^ b[0]) & common).count("1") / n
 

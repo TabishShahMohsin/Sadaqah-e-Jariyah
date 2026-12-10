@@ -19,6 +19,7 @@ keeps them too). 'Not duplicates' decisions are kept in catalog/dupes-ignore.jso
 """
 import argparse
 import json
+import math
 import os
 import re
 import shutil
@@ -124,19 +125,25 @@ class Index:
         ib = [p for p in pb if self.informative(p)]
         if not ia or not ib:
             return None
-        ma = sum(1 for p in ia if any(page_match(p, q) for q in ib))
-        mb = sum(1 for q in ib if any(page_match(p, q) for p in ia))
-        if not ma:
+        used, m = set(), 0                                   # one page pairs with at most one page of the other file
+        for p in ia:
+            for j, q in enumerate(ib):
+                if j not in used and page_match(p, q):
+                    used.add(j)
+                    m += 1
+                    break
+        if not m:
             return None
-        if len(pa) == len(pb) and ma == len(ia) and mb == len(ib):
+        small = min(len(ia), len(ib))
+        if len(pa) == len(pb) and m == len(ia) == len(ib):
             kind = "same"
-        elif (ma == len(ia) and len(ia) < len(ib)) or (mb == len(ib) and len(ib) < len(ia)):
+        elif m == small and len(ia) != len(ib):
             kind = "contained"
-        elif max(ma / len(ia), mb / len(ib)) >= SIMILAR:
+        elif m >= 2 and m / small >= SIMILAR:
             kind = "similar"
         else:
             return None
-        return kind, ma, mb, len(ia), len(ib)
+        return kind, m, m, len(ia), len(ib)
 
     def match_file(self, pages):
         """Archive files resembling a new file's pages: [(kind, sha, ma, mb)], best first."""
@@ -195,10 +202,17 @@ def section_fit(d):
     return not (d["n"] >= 30 and sec.startswith("Unit-"))
 
 
+GENERIC = re.compile(r"(?i)^(class-notes|notes|lecture-slides|lecture-notes)_unit-\d+(_\d{4}-\d\d)?(_\d)?\.[a-z0-9]+$")
+
+
 def keeper_score(d):
     name = d["p"].rsplit("/", 1)[-1]
     rich = sum(1 for k in ("year", "professor", "author", "title") if d.get(k))
-    return (section_fit(d), not COPY_MARK.search(name), d["text_pages"], rich, d["s"], -(d["t"] or 0))
+    # a name that says the topic (Class-Notes_Fundamentals-of-Material-Balances) beats a bare Class-Notes_Unit-2
+    # size counts in 10 % steps: a sharper scan wins, a few KB of metadata don't
+    size_step = int(math.log(max(d["s"], 1), 1.1))
+    return (section_fit(d), not COPY_MARK.search(name), d["text_pages"], rich, size_step, not GENERIC.match(name),
+            d["s"], -(d["t"] or 0))
 
 
 def find(state=None, cache=None, log=print):
@@ -240,6 +254,8 @@ def find(state=None, cache=None, log=print):
                 why[frozenset((a, b))] = "same"
             elif kind == "contained":
                 small, big = (a, b) if na < nb else (b, a)
+                if "/Syllabus/" in small and ("/_Curriculum/" in big or re.search(r"(?i)syllab", big.rsplit("/", 1)[-1])):
+                    continue                                  # a course's syllabus cut from the syllabus book: by design
                 contained.append({"small": describe(small, state, ix), "big": describe(big, state, ix),
                                   "pages": min(na, nb)})
             else:
