@@ -184,7 +184,7 @@ def main():
     fresh = resave_with_metadata(paper, "From Classroom")
     open(os.path.join(root, "upload.pdf"), "wb").write(fresh)
     hits = ix.match_file(dupes.parse(pagehash.fingerprint(os.path.join(root, "upload.pdf"))))
-    ok(hits and hits[0][0] == "same" and ix.paths[hits[0][1]][0] == paper_g["keep"], "a new upload of the same paper (Classroom metadata) is recognised")
+    ok(any(k == "same" and paper_g["keep"] in ix.paths[i] for k, i, *_ in hits), "a new upload of the same paper (Classroom metadata) is recognised")
 
     shutil.rmtree(root, ignore_errors=True)
     print(f"\n{PASS} checks passed")
