@@ -604,7 +604,7 @@ function renderDupes() {
     <div class="actions">${fpLeft > 0 ? `<button class="primary" data-da="fingerprint" title="Reads every file once (about an hour for the whole archive); runs in the background and resumes">Fingerprint ${fpLeft.toLocaleString()} files</button><button data-da="stop">Stop after this round</button>` : ''}
     <button data-da="find">Find duplicates</button></div></div>`;
   if (!d.at) h += `<div class="alert warn">Press <b>Find duplicates</b>. Identical files are found at once; copies with other metadata need the page fingerprints (Fingerprint …).</div>`;
-  if ((d.pending || []).length) h += `<div class="alert ok">${d.pending.length} merge(s) waiting to go live; publishing runs by itself.</div>`;
+  if ((d.pending || []).length) h += `<div class="alert ok">${d.pending.length} merge(s) waiting to go live. <button class="primary" data-da="publish">Publish now</button></div>`;
   if (d.stats) h += `<div class="stat"><span class="chip hi">${one.length} safe to merge</span><span class="chip mid">${close.length} to check</span><span class="chip">${many.length} across courses</span><span class="chip">${(d.contained || []).length} inside another</span><span class="chip">${(d.similar || []).length} mostly the same</span></div>`;
   const sect = (title, key, rows, fn, extra) => {
     if (!rows.length) return '';
@@ -635,6 +635,7 @@ $('#detail').addEventListener('click', async e => {
     if (t.dataset.da === 'fingerprint') await api('/api/dupes/fingerprint', {});
     else if (t.dataset.da === 'stop') await api('/api/dupes/stop', {});
     else if (t.dataset.da === 'find') await api('/api/dupes/find', {});
+    else if (t.dataset.da === 'publish') await api('/api/publish', {});
     else if (t.dataset.da === 'mergeall') {
       const gs = d.groups.filter(x => x.same_course && x.safe);    // never the 'check by eye' ones
       if (!confirm(`Merge ${gs.length} groups inside one course? Each keeps the copy marked (green) with every credit; ${gs.reduce((a, x) => a + x.members.length - 1, 0)} copies are removed and their links lead to the kept one.`)) return;
