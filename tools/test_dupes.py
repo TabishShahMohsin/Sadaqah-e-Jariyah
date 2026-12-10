@@ -149,6 +149,7 @@ def main():
     st = sej.load_state()
     ok(paper_g["keep"] in st and all(m["p"] not in st for m in paper_g["members"][1:]), "the copies leave the catalog")
     ok(set(st[paper_g["keep"]]["meta"]["credit"].split(", ")) == {"Ali", "Bilal", "Chand"}, "the kept file carries every credit")
+    ok(set(st[paper_g["keep"]]["meta"].get("aka") or []) == {m["p"] for m in paper_g["members"][1:]}, "the kept file remembers every other name (aka)")
     ok(all(os.path.exists(os.path.join(root, "_Inbox", "_Duplicates", m["p"])) for m in paper_g["members"][1:])
        and not any(os.path.exists(os.path.join(root, m["p"])) for m in paper_g["members"][1:]), "their local copies moved to _Inbox/_Duplicates")
     g = dupes.gone(st)

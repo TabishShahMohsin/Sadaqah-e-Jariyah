@@ -391,6 +391,13 @@ def merge_ops(state, keep, others):
                 meta[k] = om[k]
     if credit and credit != km.get("credit"):
         meta["credit"] = credit
+    aka = list(km.get("aka") or [])                          # keep every name: a later sorter may need them
+    for p in others:
+        for a in [p, *((state[p].get("meta") or {}).get("aka") or [])]:
+            if a != keep and a not in aka:
+                aka.append(a)
+    if aka != list(km.get("aka") or []):
+        meta["aka"] = aka
     ops = [{"op": "meta", "p": keep, "meta": meta}] if meta else []
     ops += [{"op": "remove", "p": p, "reason": "duplicate", "of": keep} for p in others]
     return ops

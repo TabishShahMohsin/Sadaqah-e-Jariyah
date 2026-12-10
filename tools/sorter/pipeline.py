@@ -85,7 +85,7 @@ def finalize(it, workdir, scrub):
 def ops_for(items, state, finals, credit, permission=None, staged=None):
     """Catalog operations for the outcomes. finals: id → {path,size,sha}; staged: id → holding-area key (website flow)."""
     t = int(time.time())
-    ops, credited = [], {}
+    ops, credited, aka = [], {}, {}
     for it in items:
         o = it.get("outcome") or {}
         a = o.get("action")
@@ -102,10 +102,16 @@ def ops_for(items, state, finals, credit, permission=None, staged=None):
             if meta:
                 op["meta"] = meta
             ops.append(op)
-        elif a in ("credit", "duplicate") and credit:
+        elif a in ("credit", "duplicate"):
             tgt = o["target"]
-            cur = credited.get(tgt, ((state.get(tgt) or {}).get("meta") or {}).get("credit"))
-            credited[tgt] = merge_credit(cur, credit)
+            name = it.get("src") or it.get("name") or ""             # keep the name it came with (aka): no name is lost
+            name = os.path.basename(name) if os.path.isabs(name) else name
+            have = aka.get(tgt, list(((state.get(tgt) or {}).get("meta") or {}).get("aka") or []))
+            if name and name != tgt and name not in have:
+                aka[tgt] = have + [name]
+            if credit:
+                cur = credited.get(tgt, ((state.get(tgt) or {}).get("meta") or {}).get("credit"))
+                credited[tgt] = merge_credit(cur, credit)
         elif a == "link":
             name = util.clean_text(o["title"], 100)
             safe = "".join(ch if ch.isalnum() or ch in "-_()" else "-" for ch in name).strip("-")[:90] or "Link"
@@ -113,9 +119,15 @@ def ops_for(items, state, finals, credit, permission=None, staged=None):
             if credit:
                 meta["credit"] = credit
             ops.append({"op": "link", "p": f"{o['folder']}/{safe}.link", "url": o["url"], "t": t, "meta": meta})
-    for tgt, c in credited.items():
-        if c != (((state.get(tgt) or {}).get("meta") or {}).get("credit")):
-            ops.append({"op": "meta", "p": tgt, "meta": {"credit": c}})
+    for tgt in list(credited) + [t for t in aka if t not in credited]:
+        meta = {}
+        c = credited.get(tgt)
+        if c and c != (((state.get(tgt) or {}).get("meta") or {}).get("credit")):
+            meta["credit"] = c
+        if tgt in aka:
+            meta["aka"] = aka[tgt]
+        if meta:
+            ops.append({"op": "meta", "p": tgt, "meta": meta})
     return ops
 
 

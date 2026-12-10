@@ -1160,7 +1160,7 @@ let searchItems = null, results = [], active = 0;
 function buildSearch() {
   searchItems = [
     ...S.courses.map(c => { const m = S.pg?.courses?.[c.p]; const alt = m ? [...m.codes, ...m.be, ...m.old].join(' ') : ''; return { type: 'course', node: c, hay: norm(c.p + ' ' + alt + ' ' + label(c.n) + ' ' + ancestors(c).map(a => label(a.n)).join(' ')), name: norm(c.n + ' ' + alt) }; }),
-    ...S.all.map(f => ({ type: 'file', f, hay: norm(f.p + ' ' + ancestors(f.parent).map(a => label(a.n)).join(' ')), name: norm(f.n) })),
+    ...S.all.map(f => { const aka = (f.meta?.aka || []).map(a => a.split('/').pop()).join(' '); return { type: 'file', f, hay: norm(f.p + ' ' + aka + ' ' + ancestors(f.parent).map(a => label(a.n)).join(' ')), name: norm(f.n + ' ' + aka) }; }),
   ];
 }
 // words students type vs. the words used in folder names

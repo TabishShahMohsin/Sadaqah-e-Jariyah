@@ -197,7 +197,8 @@ def write_change(ops, source, tag):
 
 
 # ── index.json for the website ─────────────────────────────
-META_KEYS = ("author", "professor", "year", "credit", "source", "note", "url", "orig")
+META_KEYS = ("author", "professor", "year", "credit", "source", "note", "url", "orig", "aka")
+# aka: other paths this same file was known by (duplicates merged into it); their history stays in the change log
 def build_tree(state):
     root = {"n": "", "d": [], "f": []}
     dirs = {"": root}

@@ -16,6 +16,11 @@ To create a legacy of continuous benefit (Ṣadaqah-e-Jāriyah) through knowledg
     * Simple in structure and features
     * PRs are always welcomed
 * Try not to repeat yourself/data
+* Never lose information, even while removing repetition.
+    * Today's AI can't yet sort everything properly or see every relation between files. A future one may, so keep whatever it might need.
+    * When duplicates are merged, the kept file remembers every other name it had (`aka` in its metadata), and the credits of all copies are merged onto it.
+    * Old links of a removed copy lead to the kept file.
+    * The removed copies stay on the drive (`_Inbox/_Duplicates/`), and the catalog's change log keeps their full history, so nothing is deleted.
 * It should be so that everything may be changed using PRs.
     * Links, Books, Syllabus, Youtube Playlists, etc all should be such that a single PR may chnage its link.
 * It should remain open source.
