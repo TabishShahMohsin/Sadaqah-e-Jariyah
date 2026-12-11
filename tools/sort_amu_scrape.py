@@ -81,12 +81,11 @@ def dept_context(dept):
     progs = [p for p in pg["programmes"] if p.get("published") and (subj in p["name"].lower() or subj in p["branch"].lower())]
     lines = "; ".join(f"{p['degree'].rstrip(' ·')} {p['name']} (programme id {p['id']}, folder {p['branch']}, "
                       f"{len(p['semesters'])} semesters)" for p in progs)
-    short = [p for p in progs if p["degree"].startswith("M") and len(p["semesters"]) <= 2]
-    old_pg = ("Today's " + ", ".join(p["degree"] + " " + p["name"] for p in short) + " is one year; for old two-year "
-              "M.A./M.Sc. material (its semesters I-IV), use the M.Sc. course that teaches the same topic, else the 4th-year "
-              "(Sem7 or Sem8) B.Sc. (Hons.) course that does (the fourth year took over the old M.Sc. first year), never a "
-              "Sem1-Sem6 course unless no M.Sc. or 4th-year course teaches the topic: then the B.Sc. (Hons.) course that does, "
-              "saying in the reason that it was old M.A./M.Sc. material. ") if short else ""
+    pgs = [p for p in progs if p["degree"].startswith("M")]
+    old_pg = ("Only today's schemes are on the site; old-scheme material passes to today's course that teaches the same "
+              "subject, as departments do when a scheme changes. For old M.A./M.Sc. material: the M.Sc. course that "
+              "teaches the topic, else the 4th-year (Sem7 or Sem8) B.Sc. (Hons.) course that does, else the B.Sc. (Hons.) "
+              "course that does (say in the reason that it was old M.A./M.Sc. material). ") if pgs else ""
     return ("THIS DEPARTMENT'S PROGRAMMES ON THE SITE: " + (lines or "none yet") + ". " + old_pg +
             "Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate "
             "programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a "

@@ -1,0 +1,776 @@
+{
+ "id": "20261211-195057-loose-papers-to-courses",
+ "created": "2026-12-11T19:50:57+00:00",
+ "source": {
+  "kind": "reorganise",
+  "by": "maintainer",
+  "note": "Question papers the library filed under the wrong programme or with an old course code, moved to today's course by their code (old codes are recorded on today's courses)."
+ },
+ "ops": [
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BArch/_Library-Papers-Unsorted/BA_ARCH_S9_2013-14_AR501_p1-1.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BArch/Sem9/ARC5190_Professional-Practice-Valuation-and-Arbitration/PYQs-and-Assignments/Sem-End_2013-14_AR-501_2.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_General-PYQs/PYQs-and-Assignments/B-Arch_AP101_Sem-End_2015-16.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/APS1112_Applied-Physics/PYQs-and-Assignments/Sem-End_2015-16_AP-101_3.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_General-PYQs/PYQs-and-Assignments/B-Arch_AP111_Sem-End_2013-14.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/APS1112_Applied-Physics/PYQs-and-Assignments/Sem-End_2013-14_AP-111_2.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_General-PYQs/PYQs-and-Assignments/B-Arch_AP111_Sem-End_2014-15.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/APS1112_Applied-Physics/PYQs-and-Assignments/Sem-End_2014-15_AP-111_2.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_General-PYQs/PYQs-and-Assignments/B-Arch_AP111_Sem-End_2015-16.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/APS1112_Applied-Physics/PYQs-and-Assignments/Sem-End_2015-16_AP-111_3.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_General-PYQs/PYQs-and-Assignments/B-Arch_AP111_Sem-End_2016-17.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/APS1112_Applied-Physics/PYQs-and-Assignments/Sem-End_2016-17_AP-111.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_General-PYQs/PYQs-and-Assignments/B-Arch_AR102_Sem-End_2012-13.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BArch/Sem2/ARC1320_Construction-and-Materials-I/PYQs-and-Assignments/Sem-End_2012-13_AR-102.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_General-PYQs/PYQs-and-Assignments/B-Arch_AR102_Sem-End_2013-14.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BArch/Sem2/ARC1320_Construction-and-Materials-I/PYQs-and-Assignments/Sem-End_2013-14_AR-102.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_General-PYQs/PYQs-and-Assignments/B-Arch_AR102_Sem-End_2014-15.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BArch/Sem2/ARC1320_Construction-and-Materials-I/PYQs-and-Assignments/Sem-End_2014-15_AR-102.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_General-PYQs/PYQs-and-Assignments/B-Arch_AR102_Sem-End_2015-16.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BArch/Sem2/ARC1320_Construction-and-Materials-I/PYQs-and-Assignments/Sem-End_2015-16_AR-102.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_General-PYQs/PYQs-and-Assignments/B-Arch_AR102_Sem-End_2016-17.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BArch/Sem2/ARC1320_Construction-and-Materials-I/PYQs-and-Assignments/Sem-End_2016-17_AR-102.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_General-PYQs/PYQs-and-Assignments/B-Arch_AR102_Sem-End_2017-18.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BArch/Sem2/ARC1320_Construction-and-Materials-I/PYQs-and-Assignments/Sem-End_2017-18_AR-102.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_General-PYQs/PYQs-and-Assignments/B-Arch_AR102_Sem-End_2018-19.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BArch/Sem2/ARC1320_Construction-and-Materials-I/PYQs-and-Assignments/Sem-End_2018-19_AR-102.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_General-PYQs/PYQs-and-Assignments/B-Arch_AR103_Sem-End.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BArch/Sem1/ARC1310_Architectural-Drawing-I/PYQs-and-Assignments/Sem-End_Year-Unknown_AR-103.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_General-PYQs/PYQs-and-Assignments/B-Arch_AR103_Sem-End_2012-13.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BArch/Sem1/ARC1310_Architectural-Drawing-I/PYQs-and-Assignments/Sem-End_2012-13_AR-103.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_General-PYQs/PYQs-and-Assignments/B-Arch_AR103_Sem-End_2012-13_2.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BArch/Sem1/ARC1310_Architectural-Drawing-I/PYQs-and-Assignments/Sem-End_2012-13_AR-103_2.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_General-PYQs/PYQs-and-Assignments/B-Arch_AR103_Sem-End_2013-14.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BArch/Sem1/ARC1310_Architectural-Drawing-I/PYQs-and-Assignments/Sem-End_2013-14_AR-103.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_General-PYQs/PYQs-and-Assignments/B-Arch_AR103_Sem-End_2014-15.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BArch/Sem1/ARC1310_Architectural-Drawing-I/PYQs-and-Assignments/Sem-End_2014-15_AR-103.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_General-PYQs/PYQs-and-Assignments/B-Arch_AR103_Sem-End_2016-17.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BArch/Sem1/ARC1310_Architectural-Drawing-I/PYQs-and-Assignments/Sem-End_2016-17_AR-103.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_General-PYQs/PYQs-and-Assignments/B-Arch_AR106_Sem-End_2012-13.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BArch/Sem2/ARC1360_Arts-and-Graphics/PYQs-and-Assignments/Sem-End_2012-13_AR-106.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_General-PYQs/PYQs-and-Assignments/B-Arch_AR106_Sem-End_2013-14.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BArch/Sem2/ARC1360_Arts-and-Graphics/PYQs-and-Assignments/Sem-End_2013-14_AR-106.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_General-PYQs/PYQs-and-Assignments/B-Arch_AR106_Sem-End_2014-15.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BArch/Sem2/ARC1360_Arts-and-Graphics/PYQs-and-Assignments/Sem-End_2014-15_AR-106.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_General-PYQs/PYQs-and-Assignments/B-Arch_AR106_Sem-End_2015-16.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BArch/Sem2/ARC1360_Arts-and-Graphics/PYQs-and-Assignments/Sem-End_2015-16_AR-106.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_General-PYQs/PYQs-and-Assignments/B-Arch_AR106_Sem-End_2016-17.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BArch/Sem2/ARC1360_Arts-and-Graphics/PYQs-and-Assignments/Sem-End_2016-17_AR-106.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_General-PYQs/PYQs-and-Assignments/B-Arch_AR106_Sem-End_2018-19.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BArch/Sem2/ARC1360_Arts-and-Graphics/PYQs-and-Assignments/Sem-End_2018-19_AR-106.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_General-PYQs/PYQs-and-Assignments/B-Arch_AR112_Sem-End.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BArch/Sem1/ARC1010_Principles-and-Philosophy-of-Architecture/PYQs-and-Assignments/Sem-End_Year-Unknown_AR-112.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_General-PYQs/PYQs-and-Assignments/B-Arch_AR112_Sem-End_2014-15.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BArch/Sem1/ARC1010_Principles-and-Philosophy-of-Architecture/PYQs-and-Assignments/Sem-End_2014-15_AR-112.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_General-PYQs/PYQs-and-Assignments/B-Arch_AR112_Sem-End_2015-16.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BArch/Sem1/ARC1010_Principles-and-Philosophy-of-Architecture/PYQs-and-Assignments/Sem-End_2015-16_AR-112.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_General-PYQs/PYQs-and-Assignments/B-Arch_AR113_Sem-End.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BArch/Sem2/ARC1340_Architectural-Drawing-II/PYQs-and-Assignments/Sem-End_Year-Unknown_AR-113.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_General-PYQs/PYQs-and-Assignments/B-Arch_AR113_Sem-End_2012-13.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BArch/Sem2/ARC1340_Architectural-Drawing-II/PYQs-and-Assignments/Sem-End_2012-13_AR-113.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_General-PYQs/PYQs-and-Assignments/B-Arch_AR113_Sem-End_2013-14.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BArch/Sem2/ARC1340_Architectural-Drawing-II/PYQs-and-Assignments/Sem-End_2013-14_AR-113.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_General-PYQs/PYQs-and-Assignments/B-Arch_AR113_Sem-End_2014-15.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BArch/Sem2/ARC1340_Architectural-Drawing-II/PYQs-and-Assignments/Sem-End_2014-15_AR-113.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_General-PYQs/PYQs-and-Assignments/B-Arch_AR113_Sem-End_2015-16.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BArch/Sem2/ARC1340_Architectural-Drawing-II/PYQs-and-Assignments/Sem-End_2015-16_AR-113.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_General-PYQs/PYQs-and-Assignments/B-Arch_AR113_Sem-End_2016-17.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BArch/Sem2/ARC1340_Architectural-Drawing-II/PYQs-and-Assignments/Sem-End_2016-17_AR-113.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_General-PYQs/PYQs-and-Assignments/B-Arch_AR151_Sem-End_2012-13.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BArch/Sem1/ARC1610_Basic-Design-and-Visual-Appreciation/PYQs-and-Assignments/Sem-End_2012-13_AR-151.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_General-PYQs/PYQs-and-Assignments/B-Arch_AR151_Sem-End_2014-15.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BArch/Sem1/ARC1610_Basic-Design-and-Visual-Appreciation/PYQs-and-Assignments/Sem-End_2014-15_AR-151.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_General-PYQs/PYQs-and-Assignments/B-Arch_AR151_Sem-End_2015-16.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BArch/Sem1/ARC1610_Basic-Design-and-Visual-Appreciation/PYQs-and-Assignments/Sem-End_2015-16_AR-151.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_General-PYQs/PYQs-and-Assignments/B-Arch_AR151_Sem-End_2016-17.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BArch/Sem1/ARC1610_Basic-Design-and-Visual-Appreciation/PYQs-and-Assignments/Sem-End_2016-17_AR-151.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_General-PYQs/PYQs-and-Assignments/B-Arch_AR151_Sem-End_2017-18.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BArch/Sem1/ARC1610_Basic-Design-and-Visual-Appreciation/PYQs-and-Assignments/Sem-End_2017-18_AR-151.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_General-PYQs/PYQs-and-Assignments/B-Arch_AR151_Sem-End_2018-19.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BArch/Sem1/ARC1610_Basic-Design-and-Visual-Appreciation/PYQs-and-Assignments/Sem-End_2018-19_AR-151.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_General-PYQs/PYQs-and-Assignments/B-Arch_ARC1010_Sem-End_2018-19.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BArch/Sem1/ARC1010_Principles-and-Philosophy-of-Architecture/PYQs-and-Assignments/Sem-End_2018-19.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_General-PYQs/PYQs-and-Assignments/B-Arch_ARC1010_Sem-End_2022-23.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BArch/Sem1/ARC1010_Principles-and-Philosophy-of-Architecture/PYQs-and-Assignments/Sem-End_2022-23.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_General-PYQs/PYQs-and-Assignments/B-Arch_ARC1010_Sem-End_2023-24.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BArch/Sem1/ARC1010_Principles-and-Philosophy-of-Architecture/PYQs-and-Assignments/Sem-End_2023-24.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_General-PYQs/PYQs-and-Assignments/B-Arch_ARC1310_Sem-End_2018-19.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BArch/Sem1/ARC1310_Architectural-Drawing-I/PYQs-and-Assignments/Sem-End_2018-19.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_General-PYQs/PYQs-and-Assignments/B-Arch_ARC1310_Sem-End_2022-23.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BArch/Sem1/ARC1310_Architectural-Drawing-I/PYQs-and-Assignments/Sem-End_2022-23.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_General-PYQs/PYQs-and-Assignments/B-Arch_ARC1310_Sem-End_2023-24.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BArch/Sem1/ARC1310_Architectural-Drawing-I/PYQs-and-Assignments/Sem-End_2023-24.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_General-PYQs/PYQs-and-Assignments/B-Arch_ARC1320_Sem-End_2017-18.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BArch/Sem2/ARC1320_Construction-and-Materials-I/PYQs-and-Assignments/Sem-End_2017-18.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_General-PYQs/PYQs-and-Assignments/B-Arch_ARC1320_Sem-End_2018-19.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BArch/Sem2/ARC1320_Construction-and-Materials-I/PYQs-and-Assignments/Sem-End_2018-19.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_General-PYQs/PYQs-and-Assignments/B-Arch_ARC1340_Sem-End_2017-18.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BArch/Sem2/ARC1340_Architectural-Drawing-II/PYQs-and-Assignments/Sem-End_2017-18.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_General-PYQs/PYQs-and-Assignments/B-Arch_ARC1340_Sem-End_2018-19.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BArch/Sem2/ARC1340_Architectural-Drawing-II/PYQs-and-Assignments/Sem-End_2018-19.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_General-PYQs/PYQs-and-Assignments/B-Arch_ARC1360_Sem-End_2017-18.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BArch/Sem2/ARC1360_Arts-and-Graphics/PYQs-and-Assignments/Sem-End_2017-18.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_General-PYQs/PYQs-and-Assignments/B-Arch_ARC1360_Sem-End_2018-19.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BArch/Sem2/ARC1360_Arts-and-Graphics/PYQs-and-Assignments/Sem-End_2018-19.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_General-PYQs/PYQs-and-Assignments/B-Arch_ARC1610_Sem-End_2022-23.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BArch/Sem1/ARC1610_Basic-Design-and-Visual-Appreciation/PYQs-and-Assignments/Sem-End_2022-23.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_General-PYQs/PYQs-and-Assignments/B-Arch_ARC1610_Sem-End_2023-24.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BArch/Sem1/ARC1610_Basic-Design-and-Visual-Appreciation/PYQs-and-Assignments/Sem-End_2023-24.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_General-PYQs/PYQs-and-Assignments/B-Arch_ARC1620_Sem-End_2017-18.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BArch/Sem2/ARC1620_Architectural-Design-I/PYQs-and-Assignments/Sem-End_2017-18.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_General-PYQs/PYQs-and-Assignments/B-Arch_ARC1620_Sem-End_2018-19.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BArch/Sem2/ARC1620_Architectural-Design-I/PYQs-and-Assignments/Sem-End_2018-19.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_General-PYQs/PYQs-and-Assignments/B-Arch_ARH1020_Sem-End_2018-19.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BArch/Sem2/ARH1020_Man-Society-and-Buildings/PYQs-and-Assignments/Sem-End_2018-19.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_General-PYQs/PYQs-and-Assignments/B-Arch_CE312_Sem-End.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem3/CEC2122_Soil-Mechanics/PYQs-and-Assignments/Sem-End_Year-Unknown_CE-312.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_General-PYQs/PYQs-and-Assignments/B-Arch_CE312_Sem-End_2014-15.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem3/CEC2122_Soil-Mechanics/PYQs-and-Assignments/Sem-End_2014-15_CE-312_2.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_General-PYQs/PYQs-and-Assignments/B-Arch_CE312_Sem-End_2016-17.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem3/CEC2122_Soil-Mechanics/PYQs-and-Assignments/Sem-End_2016-17_CE-312_2.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_General-PYQs/PYQs-and-Assignments/B-Arch_CE312_Sem-End_2017-18.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem3/CEC2122_Soil-Mechanics/PYQs-and-Assignments/Sem-End_2017-18_CE-312_2.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_General-PYQs/PYQs-and-Assignments/B-Arch_CE411_Sem-End_2015-16.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem5/CEC3112_Design-of-Concrete-Structures-I/PYQs-and-Assignments/Sem-End_2015-16_CE-411_2.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_General-PYQs/PYQs-and-Assignments/B-Arch_CE411_Sem-End_2016-17.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem5/CEC3112_Design-of-Concrete-Structures-I/PYQs-and-Assignments/Sem-End_2016-17_CE-411_2.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MSc-Polymer-Science/_Library-Papers-Unsorted/MS_POLY_S3_2016-17_AC3714_p7-7.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Electives/CEE6410_Environmental-Chemistry/PYQs-and-Assignments/Sem-End_2016-17_AC-3714.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MSc-Polymer-Science/_Library-Papers-Unsorted/MS_POLY_S3_2016-17_AC712_p13-13.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MSc-Polymer-Science/Sem3/AC3719_Speciality-Polymers/PYQs-and-Assignments/Sem-End_2016-17_AC-712.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MSc-Polymer-Science/_Library-Papers-Unsorted/MS_POLY_S3_2017-18_AC3714_p5-5.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Electives/CEE6410_Environmental-Chemistry/PYQs-and-Assignments/Sem-End_2017-18_AC-3714.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MSc-Polymer-Science/_Library-Papers-Unsorted/MS_POLY_S3_2017-18_AC712_p9-9.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MSc-Polymer-Science/Sem3/AC3719_Speciality-Polymers/PYQs-and-Assignments/Sem-End_2017-18_AC-712.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Applied-Physics/_Library-Papers-Unsorted/MT_MST_S1_2011-12_ME621_p8-9.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem5/MEC3412_Industrial-Engineering-and-Operations-Research/PYQs-and-Assignments/Sem-End_2011-12_ME-621.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Applied-Physics/_Library-Papers-Unsorted/MT_MST_S1_2012-13_ME621_p12-13.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem5/MEC3412_Industrial-Engineering-and-Operations-Research/PYQs-and-Assignments/Sem-End_2012-13_ME-621.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Applied-Physics/_Library-Papers-Unsorted/MT_MST_S1_2013-14_ME662_p33-34.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE6620_Refrigeration-and-Cryogenics/PYQs-and-Assignments/Sem-End_2013-14_ME-662.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Applied-Physics/_Library-Papers-Unsorted/MT_MST_S1_2013-14_ME668_p35-37.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE7680_Computational-Methods-in-Thermal-and-Fluid-Engg/PYQs-and-Assignments/Sem-End_2013-14_ME-668.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Applied-Physics/_Library-Papers-Unsorted/MT_MST_S1_2015-16_ME668_p43-45.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE7680_Computational-Methods-in-Thermal-and-Fluid-Engg/PYQs-and-Assignments/Sem-End_2015-16_ME-668.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Applied-Physics/_Library-Papers-Unsorted/MT_MST_S1_2016-17_ME626_p9-10.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Sem1/MES6260_Probability-and-Statistics/PYQs-and-Assignments/Sem-End_2016-17_ME-626.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Applied-Physics/_Library-Papers-Unsorted/MT_MST_S1_2016-17_ME679_p40-41.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE6790_Experimental-Stress-Analysis/PYQs-and-Assignments/Sem-End_2016-17_ME-679.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Applied-Physics/_Library-Papers-Unsorted/MT_MST_S1_2017-18_ME668_p34-36.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE7680_Computational-Methods-in-Thermal-and-Fluid-Engg/PYQs-and-Assignments/Sem-End_2017-18_ME-668.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Applied-Physics/_Library-Papers-Unsorted/MT_MST_S1_2018-19_AM632_p1-2.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Sem1/AMS6320_Advanced-Engineering-Mathematics/PYQs-and-Assignments/Sem-End_2018-19_AM-632.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Applied-Physics/_Library-Papers-Unsorted/MT_MST_S1_2018-19_ME625_p6-7.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Sem1/MEC6250_Metal-Cutting-Analysis/PYQs-and-Assignments/Sem-End_2018-19_ME-625.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Applied-Physics/_Library-Papers-Unsorted/MT_MST_S1_2018-19_ME643_p26-28.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Sem1/MEC6430_Advanced-Conduction-and-Radiation-Heat-Transfer/PYQs-and-Assignments/Sem-End_2018-19_ME-643.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Applied-Physics/_Library-Papers-Unsorted/MT_MST_S1_2018-19_ME668_p35-37.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE7680_Computational-Methods-in-Thermal-and-Fluid-Engg/PYQs-and-Assignments/Sem-End_2018-19_ME-668.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Applied-Physics/_Library-Papers-Unsorted/MT_MST_S1_2019-20_ME668_p21-24.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE7680_Computational-Methods-in-Thermal-and-Fluid-Engg/PYQs-and-Assignments/Sem-End_2019-20_ME-668.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Biomedical-Engineering/_Library-Papers-Unsorted/MT_Biomed_S1_2010-11_CE612_p16-18.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Sem1/CEC6050_Hydraulic-Structures/PYQs-and-Assignments/Sem-End_2010-11_CE-612.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Biomedical-Engineering/_Library-Papers-Unsorted/MT_Biomed_S1_2011-12_CE612_p14-16.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Sem1/CEC6050_Hydraulic-Structures/PYQs-and-Assignments/Sem-End_2011-12_CE-612.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Biomedical-Engineering/_Library-Papers-Unsorted/MT_Biomed_S1_2013-14_CE605_p5-6.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Electives/CEE6210_Advance-Concrete-Design/PYQs-and-Assignments/Sem-End_2013-14_CE-605.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Biomedical-Engineering/_Library-Papers-Unsorted/MT_Biomed_S1_2013-14_CE613_p9-11.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Sem2/CEC6080_Fluvial-Hydraulics/PYQs-and-Assignments/Sem-End_2013-14_CE-613.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Biomedical-Engineering/_Library-Papers-Unsorted/MT_Biomed_S1_2014-15_CE605_p8-9.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Electives/CEE6210_Advance-Concrete-Design/PYQs-and-Assignments/Sem-End_2014-15_CE-605.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Biomedical-Engineering/_Library-Papers-Unsorted/MT_Biomed_S1_2014-15_CE615_p17-18.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Sem1/CEC6050_Hydraulic-Structures/PYQs-and-Assignments/Sem-End_2014-15_CE-615.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Biomedical-Engineering/_Library-Papers-Unsorted/MT_Biomed_S1_2014-15_CH616_p15-17.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Chemical-Engineering/Electives/CHE6570_Process-Integration/PYQs-and-Assignments/Sem-End_2014-15_CH-616.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Biomedical-Engineering/_Library-Papers-Unsorted/MT_Biomed_S1_2015-16_CE615_p18-19.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Sem1/CEC6050_Hydraulic-Structures/PYQs-and-Assignments/Sem-End_2015-16_CE-615.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Biomedical-Engineering/_Library-Papers-Unsorted/MT_Biomed_S1_2015-16_CE621_p20-21.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Electives/CEO7330_Water-Reclamation-and-Reuse/PYQs-and-Assignments/Sem-End_2015-16_CE-621.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Biomedical-Engineering/_Library-Papers-Unsorted/MT_Biomed_S1_2016-17_CE621_p24-27.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Electives/CEO7330_Water-Reclamation-and-Reuse/PYQs-and-Assignments/Sem-End_2016-17_CE-621.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Biomedical-Engineering/_Library-Papers-Unsorted/MT_Biomed_S1_2016-17_CE635_p45-45.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Electives/CEE6540_Advanced-Rock-Engineering/PYQs-and-Assignments/Sem-End_2016-17_CE-635.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Biomedical-Engineering/_Library-Papers-Unsorted/MT_Biomed_S1_2017-18_CE632_p41-42.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Sem1/CEC6150_Advanced-Foundation-Engineering/PYQs-and-Assignments/Sem-End_2017-18_CE-632.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Biomedical-Engineering/_Library-Papers-Unsorted/MT_Biomed_S1_2017-18_CE634_p45-46.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Electives/CEE6510_Advanced-Ground-Improvement-Techniques/PYQs-and-Assignments/Sem-End_2017-18_CE-634.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Biomedical-Engineering/_Library-Papers-Unsorted/MT_Biomed_S1_2017-18_CE635_p47-47.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Electives/CEE6540_Advanced-Rock-Engineering/PYQs-and-Assignments/Sem-End_2017-18_CE-635.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Biomedical-Engineering/_Library-Papers-Unsorted/MT_Biomed_S1_2018-19_CE621_p24-25.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Electives/CEO7330_Water-Reclamation-and-Reuse/PYQs-and-Assignments/Sem-End_2018-19_CE-621.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Biomedical-Engineering/_Library-Papers-Unsorted/MT_Biomed_S1_2018-19_CE629_p36-37.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Electives/CEE6420_Design-of-Water-and-Wastewater-Treatment-Plants/PYQs-and-Assignments/Sem-End_2018-19_CE-629.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Biomedical-Engineering/_Library-Papers-Unsorted/MT_Biomed_S1_2018-19_CE632_p40-41.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Sem1/CEC6150_Advanced-Foundation-Engineering/PYQs-and-Assignments/Sem-End_2018-19_CE-632.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Biomedical-Engineering/_Library-Papers-Unsorted/MT_Biomed_S1_2018-19_CE634_p44-44.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Electives/CEE6510_Advanced-Ground-Improvement-Techniques/PYQs-and-Assignments/Sem-End_2018-19_CE-634.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Biomedical-Engineering/_Library-Papers-Unsorted/MT_Biomed_S1_2019-20_CE634_p28-28.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Electives/CEE6510_Advanced-Ground-Improvement-Techniques/PYQs-and-Assignments/Sem-End_2019-20_CE-634.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Biomedical-Engineering/_Library-Papers-Unsorted/MT_Biomed_S1_2025-26_BMC6010_p1-2.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Computer-Engineering/Electives/AIE6390_Biostatistics/PYQs-and-Assignments/Sem-End_2025-26_BMC-6010.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Biomedical-Engineering/_Library-Papers-Unsorted/MT_Biomed_S2_2012-13_PK604_p13-15.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Chemical-Technology/Electives/PKE6140_Process-Dynamics-and-Control/PYQs-and-Assignments/Sem-End_2012-13_PK-604.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Biomedical-Engineering/_Library-Papers-Unsorted/MT_Biomed_S2_2018-19_CH622_p1-2.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Chemical-Engineering/Electives/CHE6590_Process-Optimization/PYQs-and-Assignments/Sem-End_2018-19_CH-622.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Chemical-Engineering/_Library-Papers-Unsorted/MT_Chemical_S3_2012-13_CH655_p1-3.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Chemical-Engineering/Electives/CHE6600_Process-Flow-sheeting/PYQs-and-Assignments/Sem-End_2012-13_CH-655.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Chemical-Engineering/_Library-Papers-Unsorted/MT_Chemical_S3_2015-16_CH655_p1-3.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Chemical-Engineering/Electives/CHE6600_Process-Flow-sheeting/PYQs-and-Assignments/Sem-End_2015-16_CH-655.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Chemical-Engineering/_Library-Papers-Unsorted/MT_Chemical_S3_2016-17_CH655_p1-4.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Chemical-Engineering/Electives/CHE6600_Process-Flow-sheeting/PYQs-and-Assignments/Sem-End_2016-17_CH-655.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Chemical-Engineering/_Library-Papers-Unsorted/MT_Chemical_S3_2017-18_CH655_p1-3.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Chemical-Engineering/Electives/CHE6600_Process-Flow-sheeting/PYQs-and-Assignments/Sem-End_2017-18_CH-655.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Chemical-Engineering/_Library-Papers-Unsorted/MT_Chemical_S3_2018-19_CH655_p1-3.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Chemical-Engineering/Electives/CHE6600_Process-Flow-sheeting/PYQs-and-Assignments/Sem-End_2018-19_CH-655.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Chemical-Technology/_Library-Papers-Unsorted/MT_Petrochemical_S2_2010-11_PK602_p7-8.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Chemical-Technology/Sem1/PKC6020_Petroleum-Processing-I/PYQs-and-Assignments/Sem-End_2010-11_PK-602.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Chemical-Technology/_Library-Papers-Unsorted/MT_Petrochemical_S2_2012-13_PK604_p1-3.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Chemical-Technology/Electives/PKE6140_Process-Dynamics-and-Control/PYQs-and-Assignments/Sem-End_2012-13_PK-604_2.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/_Library-Papers-Unsorted/MT_Civil_S2_2011-12_CE644_p25-26.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Electives/CEE6220_Tall-Buildings/PYQs-and-Assignments/Sem-End_2011-12_CE-644.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/_Library-Papers-Unsorted/MT_Civil_S2_2014-15_CE626_p16-17.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Sem2/CEC6130_Biological-Treatment-Processes/PYQs-and-Assignments/Sem-End_2014-15_CE-626.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/_Library-Papers-Unsorted/MT_Civil_S2_2014-15_CE686_p31-31.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Electives/CEE6490_Environmental-Policies-and-Impact-Analysis/PYQs-and-Assignments/Sem-End_2014-15_CE-686.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/_Library-Papers-Unsorted/MT_Civil_S2_2015-16_CE626_p21-22.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Sem2/CEC6130_Biological-Treatment-Processes/PYQs-and-Assignments/Sem-End_2015-16_CE-626.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/_Library-Papers-Unsorted/MT_Civil_S2_2015-16_CE629_p25-26.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Electives/CEE6420_Design-of-Water-and-Wastewater-Treatment-Plants/PYQs-and-Assignments/Sem-End_2015-16_CE-629.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/_Library-Papers-Unsorted/MT_Civil_S2_2015-16_CE662_p36-37.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Electives/CEE6370_Water-resources-Engineering/PYQs-and-Assignments/Sem-End_2015-16_CE-662.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/_Library-Papers-Unsorted/MT_Civil_S2_2016-17_CE618_p22-23.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Sem1/CEC6050_Hydraulic-Structures/PYQs-and-Assignments/Sem-End_2016-17_CE-618.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/_Library-Papers-Unsorted/MT_Civil_S2_2016-17_CE626_p24-24.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Sem2/CEC6130_Biological-Treatment-Processes/PYQs-and-Assignments/Sem-End_2016-17_CE-626.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/_Library-Papers-Unsorted/MT_Civil_S2_2016-17_CE629_p27-28.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Electives/CEE6420_Design-of-Water-and-Wastewater-Treatment-Plants/PYQs-and-Assignments/Sem-End_2016-17_CE-629.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/_Library-Papers-Unsorted/MT_Civil_S2_2016-17_CE644_p37-39.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Electives/CEE6220_Tall-Buildings/PYQs-and-Assignments/Sem-End_2016-17_CE-644.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/_Library-Papers-Unsorted/MT_Civil_S2_2017-18_CE626_p23-24.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Sem2/CEC6130_Biological-Treatment-Processes/PYQs-and-Assignments/Sem-End_2017-18_CE-626.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/_Library-Papers-Unsorted/MT_Civil_S2_2017-18_CE629_p28-29.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Electives/CEE6420_Design-of-Water-and-Wastewater-Treatment-Plants/PYQs-and-Assignments/Sem-End_2017-18_CE-629.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/_Library-Papers-Unsorted/MT_Civil_S2_2018-19_CE626_p22-24.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Sem2/CEC6130_Biological-Treatment-Processes/PYQs-and-Assignments/Sem-End_2018-19_CE-626.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/_Library-Papers-Unsorted/MT_Civil_S2_2018-19_CE629_p28-28.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Electives/CEE6420_Design-of-Water-and-Wastewater-Treatment-Plants/PYQs-and-Assignments/Sem-End_2018-19_CE-629_2.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/_Library-Papers-Unsorted/MT_Civil_S2_2018-19_CE644_p37-40.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Electives/CEE6220_Tall-Buildings/PYQs-and-Assignments/Sem-End_2018-19_CE-644.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/_Library-Papers-Unsorted/MT_Civil_S2_2021-22_EEC6430_p5-6.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/PYQs-and-Assignments/Sem-End_2021-22_EEC-6430.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/_Library-Papers-Unsorted/MT_Civil_S3_2018-19_CE721_p6-7.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Electives/CEE6420_Design-of-Water-and-Wastewater-Treatment-Plants/PYQs-and-Assignments/Sem-End_2018-19_CE-721.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Green-Energy/_Library-Papers-Unsorted/MT_Green_S2_2011-12_ME648_p18-18.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE6690_Advanced-I-C-Engines/PYQs-and-Assignments/Sem-End_2011-12_ME-648.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Green-Energy/_Library-Papers-Unsorted/MT_Green_S2_2012-13_ME648_p13-13.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE6690_Advanced-I-C-Engines/PYQs-and-Assignments/Sem-End_2012-13_ME-648.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Green-Energy/_Library-Papers-Unsorted/MT_Green_S2_2012-13_ME658_p17-18.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE6580_Advanced-Ergonomics/PYQs-and-Assignments/Sem-End_2012-13_ME-658.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Green-Energy/_Library-Papers-Unsorted/MT_Green_S2_2013-14_ME648_p8-12.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE6690_Advanced-I-C-Engines/PYQs-and-Assignments/Sem-End_2013-14_ME-648.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Green-Energy/_Library-Papers-Unsorted/MT_Green_S2_2014-15_ME648_p20-20.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE6690_Advanced-I-C-Engines/PYQs-and-Assignments/Sem-End_2014-15_ME-648.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Green-Energy/_Library-Papers-Unsorted/MT_Green_S2_2015-16_ME624_p4-5.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Sem2/MEC6240_Advanced-Manufacturing-Processes/PYQs-and-Assignments/Sem-End_2015-16_ME-624.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Green-Energy/_Library-Papers-Unsorted/MT_Green_S2_2015-16_ME627_p6-8.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Sem2/MEC6270_Quality-Reliability-and-Maintenance/PYQs-and-Assignments/Sem-End_2015-16_ME-627.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Green-Energy/_Library-Papers-Unsorted/MT_Green_S2_2015-16_ME645_p15-17.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Sem1/MEC6451_Advanced-Fluid-Dynamics/PYQs-and-Assignments/Sem-End_2015-16_ME-645.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Green-Energy/_Library-Papers-Unsorted/MT_Green_S2_2016-17_ME645_p11-13.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Sem1/MEC6451_Advanced-Fluid-Dynamics/PYQs-and-Assignments/Sem-End_2016-17_ME-645.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Green-Energy/_Library-Papers-Unsorted/MT_Green_S2_2018-19_ME632_p5-7.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Sem2/MEC6320_Mechanisms/PYQs-and-Assignments/Sem-End_2018-19_ME-632.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/_Library-Papers-Unsorted/MT_Mechanical_S3_2012-13_ME636_p1-2.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem3/MEA2422-AEA2422_Experimental-Methods-and-Analysis/PYQs-and-Assignments/Sem-End_2012-13_ME-636.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/_Library-Papers-Unsorted/MT_Mechanical_S3_2013-14_ME636_p1-3.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem3/MEA2422-AEA2422_Experimental-Methods-and-Analysis/PYQs-and-Assignments/Sem-End_2013-14_ME-636.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Nanotechnology/_Library-Papers-Unsorted/MT_Nano_S1_2010-11_PK602_p7-8.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Chemical-Technology/Sem1/PKC6020_Petroleum-Processing-I/PYQs-and-Assignments/Sem-End_2010-11_PK-602_2.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Nanotechnology/_Library-Papers-Unsorted/MT_Nano_S1_2011-12_AP614_p6-6.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Applied-Physics/Sem1/APC6130_Synthesis-and-Characterization-of-Materials/PYQs-and-Assignments/Sem-End_2011-12_AP-614.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Nanotechnology/_Library-Papers-Unsorted/MT_Nano_S1_2014-15_AP614_p9-9.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Applied-Physics/Sem1/APC6130_Synthesis-and-Characterization-of-Materials/PYQs-and-Assignments/Sem-End_2014-15_AP-614.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Nanotechnology/_Library-Papers-Unsorted/MT_Nano_S1_2015-16_AP611_p2-2.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Applied-Physics/Sem1/APS6120_Quantum-Mechanics/PYQs-and-Assignments/Sem-End_2015-16_AP-611.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Nanotechnology/_Library-Papers-Unsorted/MT_Nano_S1_2015-16_AP614_p7-8.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Applied-Physics/Sem1/APC6130_Synthesis-and-Characterization-of-Materials/PYQs-and-Assignments/Sem-End_2015-16_AP-614.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Nanotechnology/_Library-Papers-Unsorted/MT_Nano_S1_2016-17_AP611_p2-3.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Applied-Physics/Sem1/APS6120_Quantum-Mechanics/PYQs-and-Assignments/Sem-End_2016-17_AP-611.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Nanotechnology/_Library-Papers-Unsorted/MT_Nano_S1_2016-17_AP614_p8-8.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Applied-Physics/Sem1/APC6130_Synthesis-and-Characterization-of-Materials/PYQs-and-Assignments/Sem-End_2016-17_AP-614.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Nanotechnology/_Library-Papers-Unsorted/MT_Nano_S1_2017-18_INC611_p2-2.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Applied-Physics/Sem1/APS6120_Quantum-Mechanics/PYQs-and-Assignments/Sem-End_2017-18_INC-611.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Nanotechnology/_Library-Papers-Unsorted/MT_Nano_S1_2019-20_NTC6140_p2-3.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Applied-Physics/Sem1/APC6130_Synthesis-and-Characterization-of-Materials/PYQs-and-Assignments/Sem-End_2019-20_NTC-6140.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Nanotechnology/_Library-Papers-Unsorted/MT_Nano_S1_2022-23_NTC6140_p3-4.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Applied-Physics/Sem1/APC6130_Synthesis-and-Characterization-of-Materials/PYQs-and-Assignments/Sem-End_2022-23_NTC-6140.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Nanotechnology/_Library-Papers-Unsorted/MT_Nano_S1_2022-23_NTS6110_p9-10.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Applied-Physics/Sem1/APS6120_Quantum-Mechanics/PYQs-and-Assignments/Sem-End_2022-23_NTS-6110.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Nanotechnology/_Library-Papers-Unsorted/MT_Nano_S1_2023-24_NTC6140_p4-4.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Applied-Physics/Sem1/APC6130_Synthesis-and-Characterization-of-Materials/PYQs-and-Assignments/Sem-End_2023-24_NTC-6140.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Nanotechnology/_Library-Papers-Unsorted/MT_Nano_S1_2023-24_NTS6110_p3-3.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Applied-Physics/Sem1/APS6120_Quantum-Mechanics/PYQs-and-Assignments/Sem-End_2023-24_NTS-6110.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Nanotechnology/_Library-Papers-Unsorted/MT_Nano_S1_2024-25_NTC6140_p3-3.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Applied-Physics/Sem1/APC6130_Synthesis-and-Characterization-of-Materials/PYQs-and-Assignments/Sem-End_2024-25_NTC-6140.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/MTech/Nanotechnology/_Library-Papers-Unsorted/MT_Nano_S2_2011-12_AP723_p5-5.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/MTech/Applied-Physics/Sem2/APC6160_Nanostructured-Materials/PYQs-and-Assignments/Sem-End_2011-12_AP-723.pdf"
+  }
+ ]
+}

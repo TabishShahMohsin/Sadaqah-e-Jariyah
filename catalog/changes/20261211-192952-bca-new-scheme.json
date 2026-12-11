@@ -1,0 +1,3601 @@
+{
+ "id": "20261211-192952-bca-new-scheme",
+ "created": "2026-12-11T19:29:52+00:00",
+ "source": {
+  "kind": "reorganise",
+  "by": "maintainer",
+  "note": "The three-year B.Sc. (Hons.) Computer Applications (CCB/MMB/STB courses) has graduated its last batch: its material is carried into today's four-year B.Sc. (Hons.) Computer Science and Applications courses (and today's Mathematics, Statistics, Commerce and Geography courses for the subsidiary papers). Courses with no successor stay under _Old-Syllabus-Subjects."
+ },
+ "ops": [
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem1/CCB152_Fundamentals-of-Information-Technology/PYQs-and-Assignments/Z_Assignment-1_2021-22.pdf",
+   "to": "Faculty-of-Science/BCA/Sem1/CABSMJ1002_Introduction-to-CS-and-IT/PYQs-and-Assignments/Z_Assignment-1_2021-22_CCB-152.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem1/CCB152_Fundamentals-of-Information-Technology/PYQs-and-Assignments/Z_Assignment-2_2021-22.pdf",
+   "to": "Faculty-of-Science/BCA/Sem1/CABSMJ1002_Introduction-to-CS-and-IT/PYQs-and-Assignments/Z_Assignment-2_2021-22_CCB-152.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem1/CCB152_Fundamentals-of-Information-Technology/Syllabus/CCB152_Syllabus_2021-22.pdf",
+   "to": "Faculty-of-Science/BCA/Sem1/CABSMJ1002_Introduction-to-CS-and-IT/Syllabus/CCB152_Old-Syllabus_2021-22.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem1/CCB153_Programming-Using-C/Complete-Notes/Lecture-Slides_Programming-Using-C.pdf",
+   "to": "Faculty-of-Science/BCA/Sem1/CABSMJ1001_Problem-Solving-using-C/Unit-4/Lecture-Slides_Programming-Using-C.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem1/CCB153_Programming-Using-C/PYQs-and-Assignments/Z_Assignment-1_2021-22.pdf",
+   "to": "Faculty-of-Science/BCA/Sem1/CABSMJ1001_Problem-Solving-using-C/PYQs-and-Assignments/Z_Assignment-1_2021-22_CCB-153.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem1/CCB153_Programming-Using-C/PYQs-and-Assignments/Z_Assignment-2_2021-22.pdf",
+   "to": "Faculty-of-Science/BCA/Sem1/CABSMJ1001_Problem-Solving-using-C/PYQs-and-Assignments/Z_Assignment-2_2021-22_CCB-153.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem1/CCB153_Programming-Using-C/Syllabus/CCB153_Syllabus_2021-22.pdf",
+   "to": "Faculty-of-Science/BCA/Sem1/CABSMJ1001_Problem-Solving-using-C/Syllabus/CCB153_Old-Syllabus_2021-22.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem1/CCB1P1_Practical-Lab-1/Manuals/Lab-Manual_CCB1P1_2020-21.pdf",
+   "to": "Faculty-of-Science/BCA/Sem1/CABSMJ1P01_Lab-I/Manuals/Lab-Manual_CCB1P1_2020-21.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem1/CCB1P1_Practical-Lab-1/Records/Z_Assignment-Final_2021-22_Lab-Record.pdf",
+   "to": "Faculty-of-Science/BCA/Sem1/CABSMJ1P01_Lab-I/Records/Z_Assignment-Final_2021-22_Lab-Record.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem1/CCB1P1_Practical-Lab-1/Syllabus/CCB1P1_Syllabus_2021-22.pdf",
+   "to": "Faculty-of-Science/BCA/Sem1/CABSMJ1P01_Lab-I/Syllabus/CCB1P1_Old-Syllabus_2021-22.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem2/CCB252_Data-Structures/PYQs-and-Assignments/Mid-Sem-2_2021-22.pdf",
+   "to": "Faculty-of-Science/BCA/Sem2/CABSMJ2001_Data-Structures-using-C/PYQs-and-Assignments/Mid-Sem-2_2021-22_CCB-252.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem2/CCB252_Data-Structures/PYQs-and-Assignments/Sem-End_2021-22.pdf",
+   "to": "Faculty-of-Science/BCA/Sem2/CABSMJ2001_Data-Structures-using-C/PYQs-and-Assignments/Sem-End_2021-22_CCB-252.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem2/CCB252_Data-Structures/PYQs-and-Assignments/Z_Quiz-1_2021-22.pdf",
+   "to": "Faculty-of-Science/BCA/Sem2/CABSMJ2001_Data-Structures-using-C/PYQs-and-Assignments/Z_Quiz-1_2021-22_CCB-252.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem2/CCB252_Data-Structures/Syllabus/CCB252_Syllabus_2021-22.pdf",
+   "to": "Faculty-of-Science/BCA/Sem2/CABSMJ2001_Data-Structures-using-C/Syllabus/CCB252_Old-Syllabus_2021-22.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem2/CCB252_Data-Structures/Unit-1/Class-Notes_Unit-1_2021-22.pdf",
+   "to": "Faculty-of-Science/BCA/Sem2/CABSMJ2001_Data-Structures-using-C/Unit-1/Class-Notes_Unit-1_2021-22.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem2/CCB252_Data-Structures/Unit-2/Class-Notes_Unit-2_2021-22.pdf",
+   "to": "Faculty-of-Science/BCA/Sem2/CABSMJ2001_Data-Structures-using-C/Unit-2/Class-Notes_Unit-2_2021-22.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem2/CCB252_Data-Structures/Unit-3/Class-Notes_Unit-3_2021-22.pdf",
+   "to": "Faculty-of-Science/BCA/Sem2/CABSMJ2001_Data-Structures-using-C/Unit-3/Class-Notes_Unit-3_2021-22.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem2/CCB252_Data-Structures/Unit-4/Class-Notes_Unit-4_2021-22.pdf",
+   "to": "Faculty-of-Science/BCA/Sem2/CABSMJ2001_Data-Structures-using-C/Unit-4/Class-Notes_Unit-4_2021-22.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem2/CCB253_Programming-with-Python/Complete-Notes/Lecture-08_Important-Programs.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSXO7003_Advanced-Python-Programming/Complete-Notes/Lecture-08_Important-Programs.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem2/CCB253_Programming-with-Python/PYQs-and-Assignments/Mid-Sem-1_2021-22.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSXO7003_Advanced-Python-Programming/PYQs-and-Assignments/Mid-Sem-1_2021-22_CCB-253.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem2/CCB253_Programming-with-Python/PYQs-and-Assignments/Mid-Sem-2_2021-22_Absentees.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSXO7003_Advanced-Python-Programming/PYQs-and-Assignments/Mid-Sem-2_2021-22_Absentees_CCB-253.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem2/CCB253_Programming-with-Python/PYQs-and-Assignments/Sem-End_2021-22.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSXO7003_Advanced-Python-Programming/PYQs-and-Assignments/Sem-End_2021-22_CCB-253.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem2/CCB253_Programming-with-Python/PYQs-and-Assignments/Z_Assignment_2021-22_Solutions-Screenshots.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSXO7003_Advanced-Python-Programming/PYQs-and-Assignments/Z_Assignment_2021-22_Solutions-Screenshots_CCB-253.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem2/CCB253_Programming-with-Python/Syllabus/CCB253_Syllabus_2021-22.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSXO7003_Advanced-Python-Programming/Syllabus/CCB253_Old-Syllabus_2021-22.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem2/CCB253_Programming-with-Python/Unit-1/Lecture-Slides_Data-Types-and-Variables.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSXO7003_Advanced-Python-Programming/Unit-1/Lecture-Slides_Data-Types-and-Variables.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem2/CCB253_Programming-with-Python/Unit-1/Lecture-Slides_Data-Types.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSXO7003_Advanced-Python-Programming/Unit-1/Lecture-Slides_Data-Types.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem2/CCB253_Programming-with-Python/Unit-1/Lecture-Slides_Introduction-to-Python.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSXO7003_Advanced-Python-Programming/Unit-1/Lecture-Slides_Introduction-to-Python.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem2/CCB253_Programming-with-Python/Unit-2/Lecture-Slides_Operators-and-Control-Flow.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSXO7003_Advanced-Python-Programming/Unit-2/Lecture-Slides_Operators-and-Control-Flow.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem2/CCB253_Programming-with-Python/Unit-3/Lecture-Slides_Functions.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSXO7003_Advanced-Python-Programming/Unit-3/Lecture-Slides_Functions.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem2/CCB253_Programming-with-Python/Unit-4/Lecture-06_Sets.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSXO7003_Advanced-Python-Programming/Unit-4/Lecture-06_Sets.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem2/CCB253_Programming-with-Python/Unit-4/Lecture-07_Dictionaries.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSXO7003_Advanced-Python-Programming/Unit-4/Lecture-07_Dictionaries.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem2/CCB253_Programming-with-Python/Unit-4/Lecture-Slides_Modules-and-Packages.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSXO7003_Advanced-Python-Programming/Unit-4/Lecture-Slides_Modules-and-Packages.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem2/CCB253_Programming-with-Python/Unit-5/Lecture-09_File-Handling-and-Exceptions.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSXO7003_Advanced-Python-Programming/Unit-5/Lecture-09_File-Handling-and-Exceptions.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem2/CCB2P1_Practical-Lab-2/Manuals/Viva-Questions_Practical-Lab-2_Manual_2021-22_2.pdf",
+   "to": "Faculty-of-Science/BCA/Sem2/CABSMJ2P02_Lab-II/Manuals/Viva-Questions_Practical-Lab-2_Manual_2021-22_2.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem2/CCB2P1_Practical-Lab-2/Records/Record_Practical-Lab-2_2021-22.pdf",
+   "to": "Faculty-of-Science/BCA/Sem2/CABSMJ2P02_Lab-II/Records/Record_Practical-Lab-2_2021-22.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem2/CCB2P1_Practical-Lab-2/Syllabus/CCB2P1_Syllabus.pdf",
+   "to": "Faculty-of-Science/BCA/Sem2/CABSMJ2P02_Lab-II/Syllabus/CCB2P1_Old-Syllabus.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem3/CCB352_Database-Management-System/Books-and-Resources/Library_Fundamentals-of-Database-Systems_7e.link",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4001_Database-Management-System/Books-and-Resources/Library_Fundamentals-of-Database-Systems_7e.link"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem3/CCB352_Database-Management-System/Complete-Notes/Lecture-Slides_Course-Overview.pdf",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4001_Database-Management-System/Complete-Notes/Lecture-Slides_Course-Overview.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem3/CCB352_Database-Management-System/PYQs-and-Assignments/Sem-End_2022-23_6704.pdf",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4001_Database-Management-System/PYQs-and-Assignments/Sem-End_2022-23_6704_CCB-352.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem3/CCB352_Database-Management-System/PYQs-and-Assignments/Z_Sessional-1_2022-23_CCB352.pdf",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4001_Database-Management-System/PYQs-and-Assignments/Z_Sessional-1_2022-23_CCB352.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem3/CCB352_Database-Management-System/PYQs-and-Assignments/Z_Sessional-2_2022-23_CCB352.pdf",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4001_Database-Management-System/PYQs-and-Assignments/Z_Sessional-2_2022-23_CCB352.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem3/CCB352_Database-Management-System/Syllabus/CCB-352_Syllabus_2022-23.pdf",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4001_Database-Management-System/Syllabus/CCB352_Old-Syllabus_2022-23.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem3/CCB352_Database-Management-System/Unit-1/Lecture-02_DBMS-Introduction.pdf",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4001_Database-Management-System/Unit-1/Lecture-02_DBMS-Introduction.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem3/CCB352_Database-Management-System/Unit-1/Lecture-03_Data-Models-1.pdf",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4001_Database-Management-System/Unit-1/Lecture-03_Data-Models-1.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem3/CCB352_Database-Management-System/Unit-1/Lecture-04_Data-Models-2.pdf",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4001_Database-Management-System/Unit-1/Lecture-04_Data-Models-2.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem3/CCB352_Database-Management-System/Unit-1/Lecture-1_DBMS.pdf",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4001_Database-Management-System/Unit-1/Lecture-1_DBMS.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem3/CCB352_Database-Management-System/Unit-2/Lecture-05_Database-System-Concepts-1.pdf",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4001_Database-Management-System/Unit-2/Lecture-05_Database-System-Concepts-1.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem3/CCB352_Database-Management-System/Unit-2/Lecture-06_Database-System-Concepts-2.pdf",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4001_Database-Management-System/Unit-2/Lecture-06_Database-System-Concepts-2.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem3/CCB352_Database-Management-System/Unit-2/Lecture-07_Database-System-Concepts-3.pdf",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4001_Database-Management-System/Unit-2/Lecture-07_Database-System-Concepts-3.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem3/CCB352_Database-Management-System/Unit-3/Lecture-08_ER-Modeling-Part-1.pdf",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4001_Database-Management-System/Unit-1/Lecture-08_ER-Modeling-Part-1.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem3/CCB352_Database-Management-System/Unit-3/Lecture-09_ER-Modeling-Part-2.pdf",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4001_Database-Management-System/Unit-1/Lecture-09_ER-Modeling-Part-2.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem3/CCB352_Database-Management-System/Unit-3/Lecture-10_ER-Modeling-Part-3.pdf",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4001_Database-Management-System/Unit-1/Lecture-10_ER-Modeling-Part-3.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem3/CCB352_Database-Management-System/Unit-3/Lecture-11_ER-Modeling-Part-4.pdf",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4001_Database-Management-System/Unit-1/Lecture-11_ER-Modeling-Part-4.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem3/CCB352_Database-Management-System/Unit-3/Lecture-12_Codds-Rules.pdf",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4001_Database-Management-System/Unit-3/Lecture-12_Codds-Rules.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem3/CCB352_Database-Management-System/Unit-3/Lecture-13_Relational-Model-Concepts.pdf",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4001_Database-Management-System/Unit-3/Lecture-13_Relational-Model-Concepts.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem3/CCB352_Database-Management-System/Unit-3/Lecture-14_Database-Constraints.pdf",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4001_Database-Management-System/Unit-3/Lecture-14_Database-Constraints.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem3/CCB352_Database-Management-System/Unit-3/Lecture-15_SQL.pdf",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4001_Database-Management-System/Unit-2/Lecture-15_SQL.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem3/CCB352_Database-Management-System/Unit-3/Lecture-16_Views-in-Database.pdf",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4001_Database-Management-System/Unit-2/Lecture-16_Views-in-Database.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem3/CCB352_Database-Management-System/Unit-3/Lecture-19_Relational-Algebra-Part-1.pdf",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4001_Database-Management-System/Unit-1/Lecture-19_Relational-Algebra-Part-1.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem3/CCB352_Database-Management-System/Unit-3/Lecture-20_Relational-Algebra-Part-2.pdf",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4001_Database-Management-System/Unit-1/Lecture-20_Relational-Algebra-Part-2.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem3/CCB352_Database-Management-System/Unit-3/Lecture-27_Normalization.pdf",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4001_Database-Management-System/Unit-3/Lecture-27_Normalization.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem3/CCB352_Database-Management-System/Unit-4/Lecture-18_Oracle-Indexes.pdf",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4001_Database-Management-System/Unit-4/Lecture-18_Oracle-Indexes.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem3/CCB352_Database-Management-System/Unit-4/Lecture-21_PLSQL-Part-1.pdf",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4001_Database-Management-System/Unit-4/Lecture-21_PLSQL-Part-1.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem3/CCB352_Database-Management-System/Unit-4/Lecture-22_PLSQL-Part-2.pdf",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4001_Database-Management-System/Unit-4/Lecture-22_PLSQL-Part-2.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem3/CCB352_Database-Management-System/Unit-4/Lecture-23_PLSQL-Exceptions.pdf",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4001_Database-Management-System/Unit-4/Lecture-23_PLSQL-Exceptions.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem3/CCB352_Database-Management-System/Unit-4/Lecture-24_PLSQL-Control-Structures.pdf",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4001_Database-Management-System/Unit-4/Lecture-24_PLSQL-Control-Structures.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem3/CCB352_Database-Management-System/Unit-4/Lecture-25_PLSQL-Cursors.pdf",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4001_Database-Management-System/Unit-4/Lecture-25_PLSQL-Cursors.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem3/CCB352_Database-Management-System/Unit-4/Lecture-26_Triggers.pdf",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4001_Database-Management-System/Unit-2/Lecture-26_Triggers.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem3/CCB352_Database-Management-System/Unit-5/Lecture-28_Transactions-Part-1.pdf",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4001_Database-Management-System/Complete-Notes/Lecture-28_Transactions-Part-1.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem3/CCB352_Database-Management-System/Unit-5/Lecture-29_Transactions-Part-2.pdf",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4001_Database-Management-System/Complete-Notes/Lecture-29_Transactions-Part-2.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem3/CCB352_Database-Management-System/Unit-5/Lecture-30_Concurrency-Control-Part-1.pdf",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4001_Database-Management-System/Unit-3/Lecture-30_Concurrency-Control-Part-1.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem3/CCB352_Database-Management-System/Unit-5/Lecture-30_Concurrency-Control-Part-2.pdf",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4001_Database-Management-System/Unit-3/Lecture-30_Concurrency-Control-Part-2.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem3/CCB3P1_Practical-Lab-3/Manuals/Lab-Manual_Practical-Lab-3_2021-22.pdf",
+   "to": "Faculty-of-Science/BCA/Sem3/CABSMJ3P03_Lab-III/Manuals/Lab-Manual_Practical-Lab-3_2021-22.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem3/CCB3P1_Practical-Lab-3/PYQs-and-Assignments/Z_Sessional_2022-23_CCB3P1_Set-A.pdf",
+   "to": "Faculty-of-Science/BCA/Sem3/CABSMJ3P03_Lab-III/PYQs-and-Assignments/Z_Sessional_2022-23_CCB3P1_Set-A.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem3/CCB3P1_Practical-Lab-3/PYQs-and-Assignments/Z_Sessional_2022-23_CCB3P1_Set-B.pdf",
+   "to": "Faculty-of-Science/BCA/Sem3/CABSMJ3P03_Lab-III/PYQs-and-Assignments/Z_Sessional_2022-23_CCB3P1_Set-B.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem3/CCB3P1_Practical-Lab-3/Records/Lab-Record_Practical-Lab-3_2022-23.pdf",
+   "to": "Faculty-of-Science/BCA/Sem3/CABSMJ3P03_Lab-III/Records/Lab-Record_Practical-Lab-3_2022-23.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem3/CCB3P1_Practical-Lab-3/Syllabus/CCB3P1_Syllabus_2022-23.pdf",
+   "to": "Faculty-of-Science/BCA/Sem3/CABSMJ3P03_Lab-III/Syllabus/CCB3P1_Old-Syllabus_2022-23.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem4/CCB452_Analysis-and-Design-of-Information-System/Complete-Notes/Notes_CCB452.pdf",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5002_Object-Oriented-Analysis-and-Design/Complete-Notes/Notes_CCB452.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem4/CCB452_Analysis-and-Design-of-Information-System/Complete-Notes/Notes_CCB452_2.pdf",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5002_Object-Oriented-Analysis-and-Design/Complete-Notes/Notes_CCB452_2.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem4/CCB452_Analysis-and-Design-of-Information-System/Complete-Notes/Notes_CCB452_3.pdf",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5002_Object-Oriented-Analysis-and-Design/Complete-Notes/Notes_CCB452_3.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem4/CCB452_Analysis-and-Design-of-Information-System/Complete-Notes/Notes_CCB452_4.pdf",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5002_Object-Oriented-Analysis-and-Design/Complete-Notes/Notes_CCB452_4.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem4/CCB452_Analysis-and-Design-of-Information-System/Complete-Notes/Notes_CCB452_5.pdf",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5002_Object-Oriented-Analysis-and-Design/Complete-Notes/Notes_CCB452_5.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem4/CCB452_Analysis-and-Design-of-Information-System/Complete-Notes/Notes_Feasibility-Study.pdf",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5002_Object-Oriented-Analysis-and-Design/Complete-Notes/Notes_Feasibility-Study.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem4/CCB452_Analysis-and-Design-of-Information-System/PYQs-and-Assignments/Sem-End_2022-23_CCB452.pdf",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5002_Object-Oriented-Analysis-and-Design/PYQs-and-Assignments/Sem-End_2022-23_CCB452.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem4/CCB452_Analysis-and-Design-of-Information-System/PYQs-and-Assignments/Z_Assignment-1_2022-23.pdf",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5002_Object-Oriented-Analysis-and-Design/PYQs-and-Assignments/Z_Assignment-1_2022-23_CCB-452.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem4/CCB452_Analysis-and-Design-of-Information-System/Syllabus/CCB452_Syllabus.pdf",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5002_Object-Oriented-Analysis-and-Design/Syllabus/CCB452_Old-Syllabus.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem4/CCB452_Analysis-and-Design-of-Information-System/Unit-1/DFD-Notations.jpg",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5002_Object-Oriented-Analysis-and-Design/Unit-1/DFD-Notations.jpg"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem4/CCB452_Analysis-and-Design-of-Information-System/Unit-4/Lecture-Slides_System-Life-Cycle_Unit-4.pdf",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5002_Object-Oriented-Analysis-and-Design/Unit-1/Lecture-Slides_System-Life-Cycle_Unit-4.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem4/CCB4P1_Practical-Lab-4/Manuals/Lab-Manual_CCB4P1_2022-23.pdf",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4P04_Lab-IV/Manuals/Lab-Manual_CCB4P1_2022-23.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem4/CCB4P1_Practical-Lab-4/Records/Experiment-10_Use-Case-Diagram_ATM-Maintenance.png",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4P04_Lab-IV/Records/Experiment-10_Use-Case-Diagram_ATM-Maintenance.png"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem4/CCB4P1_Practical-Lab-4/Records/Experiment-10_Use-Case-Diagram_Employee-Salary-System.png",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4P04_Lab-IV/Records/Experiment-10_Use-Case-Diagram_Employee-Salary-System.png"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem4/CCB4P1_Practical-Lab-4/Records/Experiment-10_Use-Case-Diagram_Library-Management.png",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4P04_Lab-IV/Records/Experiment-10_Use-Case-Diagram_Library-Management.png"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem4/CCB4P1_Practical-Lab-4/Records/Experiment-10_Use-Case-Diagram_Student-Registration.png",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4P04_Lab-IV/Records/Experiment-10_Use-Case-Diagram_Student-Registration.png"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem4/CCB4P1_Practical-Lab-4/Records/Experiment-3_Activity-Diagram_Library-Return.png",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4P04_Lab-IV/Records/Experiment-3_Activity-Diagram_Library-Return.png"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem4/CCB4P1_Practical-Lab-4/Records/Experiment-3_Activity-Diagram_Mess-Management.png",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4P04_Lab-IV/Records/Experiment-3_Activity-Diagram_Mess-Management.png"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem4/CCB4P1_Practical-Lab-4/Records/Experiment-3_Activity-Diagram_Supermarket-Billing.png",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4P04_Lab-IV/Records/Experiment-3_Activity-Diagram_Supermarket-Billing.png"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem4/CCB4P1_Practical-Lab-4/Records/Experiment-3_Activity-Diagram_Train-Reservation.png",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4P04_Lab-IV/Records/Experiment-3_Activity-Diagram_Train-Reservation.png"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem4/CCB4P1_Practical-Lab-4/Records/Experiment-4_Activity-Diagram_Mess-Management.png",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4P04_Lab-IV/Records/Experiment-4_Activity-Diagram_Mess-Management.png"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem4/CCB4P1_Practical-Lab-4/Records/Experiment-4_Activity-Diagram_Supermarket-Billing.png",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4P04_Lab-IV/Records/Experiment-4_Activity-Diagram_Supermarket-Billing.png"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem4/CCB4P1_Practical-Lab-4/Records/Experiment-4_Activity-Diagram_Train-Reservation.png",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4P04_Lab-IV/Records/Experiment-4_Activity-Diagram_Train-Reservation.png"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem4/CCB4P1_Practical-Lab-4/Records/Experiment-5_Logical-Diagram_Payroll.png",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4P04_Lab-IV/Records/Experiment-5_Logical-Diagram_Payroll.png"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem4/CCB4P1_Practical-Lab-4/Records/Z_Assignment-5_2022-23_DFD-Week-5-Logical.png",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4P04_Lab-IV/Records/Z_Assignment-5_2022-23_DFD-Week-5-Logical.png"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem4/CCB4P1_Practical-Lab-4/Records/Z_Assignment-5_2022-23_DFD-Week-5-Physical-2.png",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4P04_Lab-IV/Records/Z_Assignment-5_2022-23_DFD-Week-5-Physical-2.png"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem4/CCB4P1_Practical-Lab-4/Records/Z_Assignment-5_2022-23_DFD-Week-5-Physical.png",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4P04_Lab-IV/Records/Z_Assignment-5_2022-23_DFD-Week-5-Physical.png"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem4/CCB4P1_Practical-Lab-4/Records/Z_Assignment-6_2022-23_DFD-Week-6-a.png",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4P04_Lab-IV/Records/Z_Assignment-6_2022-23_DFD-Week-6-a.png"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem4/CCB4P1_Practical-Lab-4/Records/Z_Assignment-6_2022-23_DFD-Week-6-b.png",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4P04_Lab-IV/Records/Z_Assignment-6_2022-23_DFD-Week-6-b.png"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem4/CCB4P1_Practical-Lab-4/Records/Z_Assignment-6_2022-23_DFD-Week-6-c.png",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4P04_Lab-IV/Records/Z_Assignment-6_2022-23_DFD-Week-6-c.png"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem4/CCB4P1_Practical-Lab-4/Records/Z_Assignment-6_2022-23_DFD-Week-6-d.png",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4P04_Lab-IV/Records/Z_Assignment-6_2022-23_DFD-Week-6-d.png"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem4/CCB4P1_Practical-Lab-4/Records/Z_Assignment-7_2022-23_DFD-Week-7-a.png",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4P04_Lab-IV/Records/Z_Assignment-7_2022-23_DFD-Week-7-a.png"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem4/CCB4P1_Practical-Lab-4/Records/Z_Assignment-7_2022-23_DFD-Week-7-b.png",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4P04_Lab-IV/Records/Z_Assignment-7_2022-23_DFD-Week-7-b.png"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem4/CCB4P1_Practical-Lab-4/Records/Z_Assignment-7_2022-23_DFD-Week-7-c.png",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4P04_Lab-IV/Records/Z_Assignment-7_2022-23_DFD-Week-7-c.png"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem4/CCB4P1_Practical-Lab-4/Records/Z_Assignment-7_2022-23_DFD-Week-7-d.png",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4P04_Lab-IV/Records/Z_Assignment-7_2022-23_DFD-Week-7-d.png"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem4/CCB4P1_Practical-Lab-4/Records/Z_Assignment-8_2022-23_DFD-Week-8-Level-0-Admission.png",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4P04_Lab-IV/Records/Z_Assignment-8_2022-23_DFD-Week-8-Level-0-Admission.png"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem4/CCB4P1_Practical-Lab-4/Records/Z_Assignment-8_2022-23_DFD-Week-8-Level-0-College-Application.png",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4P04_Lab-IV/Records/Z_Assignment-8_2022-23_DFD-Week-8-Level-0-College-Application.png"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem4/CCB4P1_Practical-Lab-4/Records/Z_Assignment-8_2022-23_DFD-Week-8-Level-1-Admission.png",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4P04_Lab-IV/Records/Z_Assignment-8_2022-23_DFD-Week-8-Level-1-Admission.png"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem4/CCB4P1_Practical-Lab-4/Records/Z_Assignment-8_2022-23_DFD-Week-8-Level-1-College-Application.png",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4P04_Lab-IV/Records/Z_Assignment-8_2022-23_DFD-Week-8-Level-1-College-Application.png"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem4/CCB4P1_Practical-Lab-4/Records/Z_Assignment-9_2022-23_Context-Level.png",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4P04_Lab-IV/Records/Z_Assignment-9_2022-23_Context-Level.png"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem4/CCB4P1_Practical-Lab-4/Records/Z_Assignment-9_2022-23_Level-1.png",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4P04_Lab-IV/Records/Z_Assignment-9_2022-23_Level-1.png"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem4/CCB4P1_Practical-Lab-4/Records/Z_Assignment-9_2022-23_Logical.png",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4P04_Lab-IV/Records/Z_Assignment-9_2022-23_Logical.png"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem4/CCB4P1_Practical-Lab-4/Records/Z_Assignment-9_2022-23_Physical.png",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4P04_Lab-IV/Records/Z_Assignment-9_2022-23_Physical.png"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem4/CCB4P1_Practical-Lab-4/Records/Z_Lab-Assignments_Week-1-to-12.pdf",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4P04_Lab-IV/Records/Z_Lab-Assignments_Week-1-to-12.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem4/CCB4P1_Practical-Lab-4/Syllabus/CCB4P1_Syllabus.pdf",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4P04_Lab-IV/Syllabus/CCB4P1_Old-Syllabus.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB551_Operating-System-and-System-Programming/Books-and-Resources/Book_Theory-and-Practice-of-Compiler-Writing.link",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5001_Operating-System-and-Shell-Programming/Books-and-Resources/Book_Theory-and-Practice-of-Compiler-Writing.link"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB551_Operating-System-and-System-Programming/Books-and-Resources/Library_Systems-Programming.link",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5001_Operating-System-and-Shell-Programming/Books-and-Resources/Library_Systems-Programming.link"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB551_Operating-System-and-System-Programming/Complete-Notes/Lecture-Slides_OSC_AppB_Windows-7.pdf",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5001_Operating-System-and-Shell-Programming/Complete-Notes/Lecture-Slides_OSC_AppB_Windows-7.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB551_Operating-System-and-System-Programming/Complete-Notes/Lecture-Slides_OSC_AppC_BSD-UNIX.pdf",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5001_Operating-System-and-Shell-Programming/Complete-Notes/Lecture-Slides_OSC_AppC_BSD-UNIX.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB551_Operating-System-and-System-Programming/Complete-Notes/Lecture-Slides_OSC_Ch01_Introduction.pdf",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5001_Operating-System-and-Shell-Programming/Complete-Notes/Lecture-Slides_OSC_Ch01_Introduction.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB551_Operating-System-and-System-Programming/Complete-Notes/Lecture-Slides_OSC_Ch02_Operating-System-Structures.pdf",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5001_Operating-System-and-Shell-Programming/Complete-Notes/Lecture-Slides_OSC_Ch02_Operating-System-Structures.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB551_Operating-System-and-System-Programming/Complete-Notes/Lecture-Slides_OSC_Ch03_Processes.pdf",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5001_Operating-System-and-Shell-Programming/Complete-Notes/Lecture-Slides_OSC_Ch03_Processes.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB551_Operating-System-and-System-Programming/Complete-Notes/Lecture-Slides_OSC_Ch04_Threads-and-Concurrency.pdf",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5001_Operating-System-and-Shell-Programming/Complete-Notes/Lecture-Slides_OSC_Ch04_Threads-and-Concurrency.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB551_Operating-System-and-System-Programming/Complete-Notes/Lecture-Slides_OSC_Ch05_CPU-Scheduling.pdf",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5001_Operating-System-and-Shell-Programming/Unit-2/Lecture-Slides_OSC_Ch05_CPU-Scheduling.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB551_Operating-System-and-System-Programming/Complete-Notes/Lecture-Slides_OSC_Ch06_Synchronization-Tools.pdf",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5001_Operating-System-and-Shell-Programming/Complete-Notes/Lecture-Slides_OSC_Ch06_Synchronization-Tools.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB551_Operating-System-and-System-Programming/Complete-Notes/Lecture-Slides_OSC_Ch07_Synchronization-Examples.pdf",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5001_Operating-System-and-Shell-Programming/Complete-Notes/Lecture-Slides_OSC_Ch07_Synchronization-Examples.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB551_Operating-System-and-System-Programming/Complete-Notes/Lecture-Slides_OSC_Ch08_Deadlocks.pdf",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5001_Operating-System-and-Shell-Programming/Complete-Notes/Lecture-Slides_OSC_Ch08_Deadlocks.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB551_Operating-System-and-System-Programming/Complete-Notes/Lecture-Slides_OSC_Ch09_Main-Memory.pdf",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5001_Operating-System-and-Shell-Programming/Complete-Notes/Lecture-Slides_OSC_Ch09_Main-Memory.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB551_Operating-System-and-System-Programming/Complete-Notes/Lecture-Slides_OSC_Ch10_Virtual-Memory.pdf",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5001_Operating-System-and-Shell-Programming/Unit-2/Lecture-Slides_OSC_Ch10_Virtual-Memory.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB551_Operating-System-and-System-Programming/Complete-Notes/Lecture-Slides_OSC_Ch11_Mass-Storage-Structure.pdf",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5001_Operating-System-and-Shell-Programming/Complete-Notes/Lecture-Slides_OSC_Ch11_Mass-Storage-Structure.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB551_Operating-System-and-System-Programming/Complete-Notes/Lecture-Slides_OSC_Ch12_IO-Systems.pdf",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5001_Operating-System-and-Shell-Programming/Complete-Notes/Lecture-Slides_OSC_Ch12_IO-Systems.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB551_Operating-System-and-System-Programming/Complete-Notes/Lecture-Slides_OSC_Ch13_File-System-Interface.pdf",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5001_Operating-System-and-Shell-Programming/Unit-4/Lecture-Slides_OSC_Ch13_File-System-Interface.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB551_Operating-System-and-System-Programming/Complete-Notes/Lecture-Slides_OSC_Ch14_File-System-Implementation.pdf",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5001_Operating-System-and-Shell-Programming/Unit-4/Lecture-Slides_OSC_Ch14_File-System-Implementation.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB551_Operating-System-and-System-Programming/Complete-Notes/Lecture-Slides_OSC_Ch15_File-System-Internals.pdf",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5001_Operating-System-and-Shell-Programming/Unit-4/Lecture-Slides_OSC_Ch15_File-System-Internals.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB551_Operating-System-and-System-Programming/Complete-Notes/Lecture-Slides_OSC_Ch16_Security.pdf",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5001_Operating-System-and-Shell-Programming/Complete-Notes/Lecture-Slides_OSC_Ch16_Security.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB551_Operating-System-and-System-Programming/Complete-Notes/Lecture-Slides_OSC_Ch17_Protection.pdf",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5001_Operating-System-and-Shell-Programming/Complete-Notes/Lecture-Slides_OSC_Ch17_Protection.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB551_Operating-System-and-System-Programming/Complete-Notes/Lecture-Slides_OSC_Ch18_Virtual-Machines.pdf",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5001_Operating-System-and-Shell-Programming/Complete-Notes/Lecture-Slides_OSC_Ch18_Virtual-Machines.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB551_Operating-System-and-System-Programming/Complete-Notes/Lecture-Slides_OSC_Ch19_Networks-and-Distributed-Systems.pdf",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5001_Operating-System-and-Shell-Programming/Complete-Notes/Lecture-Slides_OSC_Ch19_Networks-and-Distributed-Systems.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB551_Operating-System-and-System-Programming/Complete-Notes/Lecture-Slides_OSC_Ch20_The-Linux-System.pdf",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5001_Operating-System-and-Shell-Programming/Unit-4/Lecture-Slides_OSC_Ch20_The-Linux-System.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB551_Operating-System-and-System-Programming/Complete-Notes/Lecture-Slides_OSC_Ch21_Windows-10.pdf",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5001_Operating-System-and-Shell-Programming/Unit-2/Lecture-Slides_OSC_Ch21_Windows-10.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB551_Operating-System-and-System-Programming/Complete-Notes/Notes_Case-Study-on-Linux.pdf",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5001_Operating-System-and-Shell-Programming/Unit-2/Notes_Case-Study-on-Linux.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB551_Operating-System-and-System-Programming/PYQs-and-Assignments/Sem-End_2022-23_CCB-551.pdf",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5001_Operating-System-and-Shell-Programming/PYQs-and-Assignments/Sem-End_2022-23_CCB-551.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB551_Operating-System-and-System-Programming/PYQs-and-Assignments/Sem-End_2023-24_CCB-551.pdf",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5001_Operating-System-and-Shell-Programming/PYQs-and-Assignments/Sem-End_2023-24_CCB-551.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB551_Operating-System-and-System-Programming/PYQs-and-Assignments/Z_Assignment_OS-Practice-Questions.pdf",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5001_Operating-System-and-Shell-Programming/PYQs-and-Assignments/Z_Assignment_OS-Practice-Questions_CCB-551.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB551_Operating-System-and-System-Programming/PYQs-and-Assignments/Z_Assignment_OS-Practice-Questions_Solution.pdf",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5001_Operating-System-and-Shell-Programming/PYQs-and-Assignments/Z_Assignment_OS-Practice-Questions_Solution_CCB-551.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB551_Operating-System-and-System-Programming/PYQs-and-Assignments/Z_Sessional-Test-1_2023-24.jpg",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5001_Operating-System-and-Shell-Programming/PYQs-and-Assignments/Z_Sessional-Test-1_2023-24_CCB-551.jpg"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB551_Operating-System-and-System-Programming/PYQs-and-Assignments/Z_Sessional-Test-1_2023-24_CCB-551.pdf",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5001_Operating-System-and-Shell-Programming/PYQs-and-Assignments/Z_Sessional-Test-1_2023-24_CCB-551.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB551_Operating-System-and-System-Programming/PYQs-and-Assignments/Z_Sessional-Test-2_2023-24.pdf",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5001_Operating-System-and-Shell-Programming/PYQs-and-Assignments/Z_Sessional-Test-2_2023-24_CCB-551.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB551_Operating-System-and-System-Programming/Syllabus/CCB551_Syllabus.pdf",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5001_Operating-System-and-Shell-Programming/Syllabus/CCB551_Old-Syllabus.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB551_Operating-System-and-System-Programming/Unit-1/Lecture-Slides_Assembler-Single-Pass.pdf",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5001_Operating-System-and-Shell-Programming/Unit-1/Lecture-Slides_Assembler-Single-Pass.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB551_Operating-System-and-System-Programming/Unit-1/Lecture-Slides_System-Programming-and-Assembler-Basics.pdf",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5001_Operating-System-and-Shell-Programming/Unit-1/Lecture-Slides_System-Programming-and-Assembler-Basics.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB551_Operating-System-and-System-Programming/Unit-1/Lecture-Slides_Unit-1_Introduction-to-Operating-Systems.pdf",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5001_Operating-System-and-Shell-Programming/Unit-1/Lecture-Slides_Unit-1_Introduction-to-Operating-Systems.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB551_Operating-System-and-System-Programming/Unit-2/Lecture-Slides_Unit-2-Part-1_Process-Management-and-CPU-Scheduling.pdf",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5001_Operating-System-and-Shell-Programming/Unit-2/Lecture-Slides_Unit-2-Part-1_Process-Management-and-CPU-Scheduling.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB551_Operating-System-and-System-Programming/Unit-2/Lecture-Slides_Unit-2-Part-2_Memory-Management.pdf",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5001_Operating-System-and-Shell-Programming/Unit-2/Lecture-Slides_Unit-2-Part-2_Memory-Management.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB551_Operating-System-and-System-Programming/Unit-3/Lecture-Slides_Unit-3_System-Programming.pdf",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5001_Operating-System-and-Shell-Programming/Unit-3/Lecture-Slides_Unit-3_System-Programming.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB551_Operating-System-and-System-Programming/Unit-4/Lecture-Slides_Unit-4_Compilers.pdf",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5001_Operating-System-and-Shell-Programming/Unit-4/Lecture-Slides_Unit-4_Compilers.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB551_Operating-System-and-System-Programming/Unit-5/Lecture-Slides_Compiler-Phases-Part-1.pdf",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5001_Operating-System-and-Shell-Programming/Complete-Notes/Lecture-Slides_Compiler-Phases-Part-1.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB551_Operating-System-and-System-Programming/Unit-5/Lecture-Slides_Compiler-Phases-Part-2.pdf",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5001_Operating-System-and-Shell-Programming/Complete-Notes/Lecture-Slides_Compiler-Phases-Part-2.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB551_Operating-System-and-System-Programming/Unit-5/Lecture-Slides_Compiler-Phases-Part-3.pdf",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5001_Operating-System-and-Shell-Programming/Complete-Notes/Lecture-Slides_Compiler-Phases-Part-3.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB551_Operating-System-and-System-Programming/Unit-5/Lecture-Slides_Lex-Compiler.pdf",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5001_Operating-System-and-Shell-Programming/Complete-Notes/Lecture-Slides_Lex-Compiler.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB551_Operating-System-and-System-Programming/Unit-5/Lecture-Slides_Project-Analysis.pdf",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5001_Operating-System-and-Shell-Programming/Complete-Notes/Lecture-Slides_Project-Analysis.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB553_Web-Engineering/Books-and-Resources/Book_Learning-Web-Design_4e.link",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8001_Web-Engineering/Books-and-Resources/Book_Learning-Web-Design_4e.link"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB553_Web-Engineering/Books-and-Resources/Library_Learning-PHP-MySQL-JavaScript.link",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8001_Web-Engineering/Books-and-Resources/Library_Learning-PHP-MySQL-JavaScript.link"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB553_Web-Engineering/Books-and-Resources/Library_Web-Engineering-a-Practitioner-s-Approach.link",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8001_Web-Engineering/Books-and-Resources/Library_Web-Engineering-a-Practitioner-s-Approach.link"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB553_Web-Engineering/Books-and-Resources/Library_Web-Engineering.link",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8001_Web-Engineering/Books-and-Resources/Library_Web-Engineering.link"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB553_Web-Engineering/Books-and-Resources/Library_Web-Technologies.link",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8001_Web-Engineering/Books-and-Resources/Library_Web-Technologies.link"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB553_Web-Engineering/PYQs-and-Assignments/Sem-End_2019-20_CCB-553.pdf",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8001_Web-Engineering/PYQs-and-Assignments/Sem-End_2019-20_CCB-553.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB553_Web-Engineering/PYQs-and-Assignments/Sem-End_2023-24_CCB-553.pdf",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8001_Web-Engineering/PYQs-and-Assignments/Sem-End_2023-24_CCB-553.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB553_Web-Engineering/PYQs-and-Assignments/Z_Assignment_CCB553_2023-24_Web-Technologies-Solutions.pdf",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8001_Web-Engineering/PYQs-and-Assignments/Z_Assignment_CCB553_2023-24_Web-Technologies-Solutions.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB553_Web-Engineering/PYQs-and-Assignments/Z_Sessional-Test-1_2023-24.pdf",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8001_Web-Engineering/PYQs-and-Assignments/Z_Sessional-Test-1_2023-24_CCB-553.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB553_Web-Engineering/PYQs-and-Assignments/Z_Sessional-Test-2_2023-24.pdf",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8001_Web-Engineering/PYQs-and-Assignments/Z_Sessional-Test-2_2023-24_CCB-553.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB553_Web-Engineering/PYQs-and-Assignments/Z_Supplementary-Sessional-Test_2023-24.pdf",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8001_Web-Engineering/PYQs-and-Assignments/Z_Supplementary-Sessional-Test_2023-24_CCB-553.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB553_Web-Engineering/Syllabus/CCB553_Syllabus_2023-24.pdf",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8001_Web-Engineering/Syllabus/CCB553_Old-Syllabus_2023-24.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB553_Web-Engineering/Unit-1/Lecture-01_Web-Applications-and-SDLC-Models.pdf",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8001_Web-Engineering/Unit-1/Lecture-01_Web-Applications-and-SDLC-Models.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB553_Web-Engineering/Unit-1/Lecture-02_Agile-Process-and-WebE-Framework.pdf",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8001_Web-Engineering/Unit-1/Lecture-02_Agile-Process-and-WebE-Framework.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB553_Web-Engineering/Unit-1/Lecture-03_WebE-Communication.pdf",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8001_Web-Engineering/Unit-2/Lecture-03_WebE-Communication.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB553_Web-Engineering/Unit-1/Lecture-05_WebE-Planning.pdf",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8001_Web-Engineering/Unit-2/Lecture-05_WebE-Planning.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB553_Web-Engineering/Unit-1/Lecture-06_Project-Scheduling-and-Effort-Estimation.pdf",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8001_Web-Engineering/Unit-1/Lecture-06_Project-Scheduling-and-Effort-Estimation.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB553_Web-Engineering/Unit-1/Lecture-07_The-Modeling-Activity.pdf",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8001_Web-Engineering/Unit-2/Lecture-07_The-Modeling-Activity.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB553_Web-Engineering/Unit-1/Lecture-08_Analysis-Modeling_Content-Model.pdf",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8001_Web-Engineering/Unit-2/Lecture-08_Analysis-Modeling_Content-Model.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB553_Web-Engineering/Unit-1/Lecture-09_The-Interaction-Model.pdf",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8001_Web-Engineering/Unit-2/Lecture-09_The-Interaction-Model.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB553_Web-Engineering/Unit-2/Lecture-04_Capturing-Interaction-Use-Cases.pdf",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8001_Web-Engineering/Unit-2/Lecture-04_Capturing-Interaction-Use-Cases.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB553_Web-Engineering/Unit-3/Lecture-10_WebApp-Design.pdf",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8001_Web-Engineering/Unit-3/Lecture-10_WebApp-Design.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB553_Web-Engineering/Unit-3/Lecture-11_Interaction-Design.pdf",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8001_Web-Engineering/Unit-3/Lecture-11_Interaction-Design.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB553_Web-Engineering/Unit-3/Lecture-12_Information-Design.pdf",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8001_Web-Engineering/Unit-3/Lecture-12_Information-Design.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB553_Web-Engineering/Unit-3/Lecture-13_Construction-and-Deployment.pdf",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8001_Web-Engineering/Unit-3/Lecture-13_Construction-and-Deployment.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB553_Web-Engineering/Unit-3/Lecture-14_Web-Site-Development-Roadmap.pdf",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8001_Web-Engineering/Unit-3/Lecture-14_Web-Site-Development-Roadmap.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB553_Web-Engineering/Unit-3/Lecture-15_XML-and-AJAX.pdf",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8001_Web-Engineering/Unit-3/Lecture-15_XML-and-AJAX.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB553_Web-Engineering/Unit-3/Lecture-16_Document-Object-Model.pdf",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8001_Web-Engineering/Unit-3/Lecture-16_Document-Object-Model.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB553_Web-Engineering/Unit-3/Lecture-17_HTML-Tutorial.pdf",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8001_Web-Engineering/Unit-3/Lecture-17_HTML-Tutorial.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB553_Web-Engineering/Unit-3/Lecture-18_HTML-Class-Attribute.pdf",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8001_Web-Engineering/Unit-3/Lecture-18_HTML-Class-Attribute.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB553_Web-Engineering/Unit-3/Lecture-19_HTML-Events.pdf",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8001_Web-Engineering/Unit-3/Lecture-19_HTML-Events.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB553_Web-Engineering/Unit-3/Lecture-20_HTML-Forms.pdf",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8001_Web-Engineering/Unit-3/Lecture-20_HTML-Forms.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB553_Web-Engineering/Unit-3/Lecture-21_HTML-Form-Elements.pdf",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8001_Web-Engineering/Unit-3/Lecture-21_HTML-Form-Elements.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB553_Web-Engineering/Unit-3/Lecture-22_CSS-Basics-Syntax-and-Selectors.pdf",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8001_Web-Engineering/Unit-3/Lecture-22_CSS-Basics-Syntax-and-Selectors.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB553_Web-Engineering/Unit-3/Lecture-23_Adding-CSS-to-HTML.pdf",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8001_Web-Engineering/Unit-3/Lecture-23_Adding-CSS-to-HTML.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB553_Web-Engineering/Unit-3/Lecture-24_CSS-Navigation-Bar.pdf",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8001_Web-Engineering/Unit-3/Lecture-24_CSS-Navigation-Bar.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB553_Web-Engineering/Unit-3/Lecture-25_CSS-Grid-Layout.pdf",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8001_Web-Engineering/Unit-3/Lecture-25_CSS-Grid-Layout.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB553_Web-Engineering/Unit-3/Lecture-26_W3-CSS-Framework.pdf",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8001_Web-Engineering/Unit-3/Lecture-26_W3-CSS-Framework.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB553_Web-Engineering/Unit-3/Lecture-27_JavaScript-Introduction.pdf",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8001_Web-Engineering/Unit-3/Lecture-27_JavaScript-Introduction.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB553_Web-Engineering/Unit-3/Lecture-28_JavaScript-Syntax.pdf",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8001_Web-Engineering/Unit-4/Lecture-28_JavaScript-Syntax.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB553_Web-Engineering/Unit-3/Lecture-29_JavaScript-Loops.pdf",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8001_Web-Engineering/Unit-3/Lecture-29_JavaScript-Loops.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB553_Web-Engineering/Unit-3/Lecture-30_JavaScript-Form-Validation.pdf",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8001_Web-Engineering/Unit-4/Lecture-30_JavaScript-Form-Validation.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB553_Web-Engineering/Unit-4/Lecture-31_PHP-Part-1.pdf",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8001_Web-Engineering/Unit-4/Lecture-31_PHP-Part-1.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB553_Web-Engineering/Unit-4/Lecture-32_PHP-Part-2.pdf",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8001_Web-Engineering/Unit-4/Lecture-32_PHP-Part-2.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB553_Web-Engineering/Unit-4/Lecture-33_PHP-Part-3.pdf",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8001_Web-Engineering/Unit-4/Lecture-33_PHP-Part-3.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB553_Web-Engineering/Unit-4/Lecture-34_PHP-Part-4.pdf",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8001_Web-Engineering/Unit-4/Lecture-34_PHP-Part-4.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB553_Web-Engineering/Unit-4/Lecture-35_PHP-Part-5.pdf",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8001_Web-Engineering/Unit-4/Lecture-35_PHP-Part-5.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB553_Web-Engineering/Unit-4/Lecture-36_PHP-Part-6.pdf",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8001_Web-Engineering/Unit-4/Lecture-36_PHP-Part-6.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB553_Web-Engineering/Unit-4/Lecture-37_PHP-Part-7.pdf",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8001_Web-Engineering/Unit-4/Lecture-37_PHP-Part-7.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB553_Web-Engineering/Unit-4/Lecture-38_PHP-Part-8.pdf",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8001_Web-Engineering/Unit-4/Lecture-38_PHP-Part-8.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB553_Web-Engineering/Unit-4/Lecture-39_PHP-Part-9.pdf",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8001_Web-Engineering/Unit-4/Lecture-39_PHP-Part-9.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB553_Web-Engineering/Unit-4/Lecture-40_PHP-Part-10.pdf",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8001_Web-Engineering/Unit-4/Lecture-40_PHP-Part-10.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB553_Web-Engineering/Unit-4/Lecture-41_PHP-Part-11.pdf",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8001_Web-Engineering/Unit-4/Lecture-41_PHP-Part-11.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB553_Web-Engineering/Unit-4/Lecture-42_Testing-Part-1.pdf",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8001_Web-Engineering/Unit-4/Lecture-42_Testing-Part-1.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB553_Web-Engineering/Unit-4/Lecture-43_Testing-Part-2.pdf",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8001_Web-Engineering/Unit-4/Lecture-43_Testing-Part-2.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB553_Web-Engineering/Unit-4/Lecture-44_Testing-Part-3.pdf",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8001_Web-Engineering/Unit-4/Lecture-44_Testing-Part-3.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB553_Web-Engineering/Unit-4/Lecture-45_Testing-Part-4.pdf",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8001_Web-Engineering/Unit-4/Lecture-45_Testing-Part-4.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB553_Web-Engineering/Unit-4/Lecture-46_Testing-Part-5.pdf",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8001_Web-Engineering/Unit-4/Lecture-46_Testing-Part-5.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB582_Senior-Project-I/Books-and-Resources/Notes_Making-a-Synopsis.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7D01_Project-I/Books-and-Resources/Notes_Making-a-Synopsis.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB582_Senior-Project-I/Manuals/Lab-Manual_Senior-Project_2023.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7D01_Project-I/Manuals/Lab-Manual_Senior-Project_2023.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB582_Senior-Project-I/PYQs-and-Assignments/Z_Project-Context-Level-DFD_2023-24.png",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7D01_Project-I/PYQs-and-Assignments/Z_Project-Context-Level-DFD_2023-24_CCB-582.png"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB582_Senior-Project-I/PYQs-and-Assignments/Z_Project-Level-1-DFD-Alumni-User_2023-24.png",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7D01_Project-I/PYQs-and-Assignments/Z_Project-Level-1-DFD-Alumni-User_2023-24_CCB-582.png"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB582_Senior-Project-I/PYQs-and-Assignments/Z_Project-Level-1-DFD-Student-User_2023-24.png",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7D01_Project-I/PYQs-and-Assignments/Z_Project-Level-1-DFD-Student-User_2023-24_CCB-582.png"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB582_Senior-Project-I/Records/Design_ER-Diagram_2023-24.png",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7D01_Project-I/Records/Design_ER-Diagram_2023-24.png"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB582_Senior-Project-I/Records/Design_Level-1-DFD_2023-24.png",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7D01_Project-I/Records/Design_Level-1-DFD_2023-24.png"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB582_Senior-Project-I/Records/Design_Schema-Diagram_2023-24.png",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7D01_Project-I/Records/Design_Schema-Diagram_2023-24.png"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB582_Senior-Project-I/Records/Design_Use-Case-Diagram_2023-24.png",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7D01_Project-I/Records/Design_Use-Case-Diagram_2023-24.png"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB582_Senior-Project-I/Records/SRS_Alumni-Management-System_2023-24.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7D01_Project-I/Records/SRS_Alumni-Management-System_2023-24.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB582_Senior-Project-I/Records/Synopsis_Alumni-Management-System_2023-24.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7D01_Project-I/Records/Synopsis_Alumni-Management-System_2023-24.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB582_Senior-Project-I/Syllabus/CCB582_Syllabus_2023-24.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7D01_Project-I/Syllabus/CCB582_Old-Syllabus_2023-24.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Manuals/Lab-Manual_CCB5P2.pdf",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Manuals/Lab-Manual_CCB5P2.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/PYQs-and-Assignments/Z_Sessional-Test-2_2023-24.pdf",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/PYQs-and-Assignments/Z_Sessional-Test-2_2023-24_CCB-5P2.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Experiment-3_Average-of-Three-Numbers.java",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Experiment-3_Average-of-Three-Numbers.java"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Experiment-3_Distance-Between-Two-Points.java",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Experiment-3_Distance-Between-Two-Points.java"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Experiment-4_Even-or-Odd.java",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Experiment-4_Even-or-Odd.java"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Experiment-4_Halving-Until-Less-Than-Ten.java",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Experiment-4_Halving-Until-Less-Than-Ten.java"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Experiment-4_Java-Project-Build-File.xml",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Experiment-4_Java-Project-Build-File.xml"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Experiment-4_Largest-of-Three-Numbers.java",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Experiment-4_Largest-of-Three-Numbers.java"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Experiment-4_Multiplication-Table.java",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Experiment-4_Multiplication-Table.java"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Experiment-4_Sum-of-Series-1-to-N.java",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Experiment-4_Sum-of-Series-1-to-N.java"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Experiment-5_Array-Input-and-Output.java",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Experiment-5_Array-Input-and-Output.java"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Experiment-5_Factorial.java",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Experiment-5_Factorial.java"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Experiment-5_Harmonic-Series-Sum.java",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Experiment-5_Harmonic-Series-Sum.java"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Experiment-5_Java-Project-Build-File.xml",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Experiment-5_Java-Project-Build-File.xml"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Experiment-5_Number-Pyramid-Pattern.java",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Experiment-5_Number-Pyramid-Pattern.java"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Experiment-5_Sum-of-Array-Elements.java",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Experiment-5_Sum-of-Array-Elements.java"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Experiment-5_Sum-of-Digits.java",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Experiment-5_Sum-of-Digits.java"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/JDBC_Java-lab-program_2023-24.java",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/JDBC_Java-lab-program_2023-24.java"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Lab-Assignments_CCB5P2_2023-24.pdf",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Lab-Assignments_CCB5P2_2023-24.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Web-Engineering_Week10_P1A.html",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Web-Engineering_Week10_P1A.html"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Web-Engineering_Week10_P1B.html",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Web-Engineering_Week10_P1B.html"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Web-Engineering_Week11_P1.html",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Web-Engineering_Week11_P1.html"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Web-Engineering_Week11_P2.html",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Web-Engineering_Week11_P2.html"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Web-Engineering_Week11_P3A.html",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Web-Engineering_Week11_P3A.html"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Web-Engineering_Week11_P3B.html",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Web-Engineering_Week11_P3B.html"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Web-Engineering_Week11_P3C.html",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Web-Engineering_Week11_P3C.html"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Web-Engineering_Week12_P1.html",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Web-Engineering_Week12_P1.html"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Web-Engineering_Week12_P2.html",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Web-Engineering_Week12_P2.html"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Web-Engineering_Week12_P3.html",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Web-Engineering_Week12_P3.html"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Web-Engineering_Week12_P4.html",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Web-Engineering_Week12_P4.html"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Web-Engineering_Week12_P5.html",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Web-Engineering_Week12_P5.html"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Web-Engineering_Week12_P6.html",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Web-Engineering_Week12_P6.html"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Web-Engineering_Week13_Form1.html",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Web-Engineering_Week13_Form1.html"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Web-Engineering_Week13_Form2.html",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Web-Engineering_Week13_Form2.html"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Web-Engineering_Week13_P1.html",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Web-Engineering_Week13_P1.html"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Web-Engineering_Week13_P2.html",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Web-Engineering_Week13_P2.html"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Web-Engineering_Week13_P3.html",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Web-Engineering_Week13_P3.html"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Web-Engineering_Week13_P4-1.html",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Web-Engineering_Week13_P4-1.html"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Web-Engineering_Week13_P4-2.html",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Web-Engineering_Week13_P4-2.html"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Web-Engineering_Week13_P4-3.html",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Web-Engineering_Week13_P4-3.html"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Web-Engineering_Week13_P5.html",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Web-Engineering_Week13_P5.html"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Web-Engineering_Week13_op.html",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Web-Engineering_Week13_op.html"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Web-Engineering_Week14_NW.html",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Web-Engineering_Week14_NW.html"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Web-Engineering_Week14_P1.html",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Web-Engineering_Week14_P1.html"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Web-Engineering_Week14_P2.html",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Web-Engineering_Week14_P2.html"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Web-Engineering_Week14_P3.html",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Web-Engineering_Week14_P3.html"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Web-Engineering_Week14_name.css",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Web-Engineering_Week14_name.css"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Web-Engineering_Week6_P1.html",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Web-Engineering_Week6_P1.html"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Web-Engineering_Week7_P1.html",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Web-Engineering_Week7_P1.html"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Web-Engineering_Week7_P2.html",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Web-Engineering_Week7_P2.html"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Web-Engineering_Week8_P1.html",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Web-Engineering_Week8_P1.html"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Web-Engineering_Week9_P1.html",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Web-Engineering_Week9_P1.html"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Week10-P3_Min-Max-Sum-Varargs.java",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Week10-P3_Min-Max-Sum-Varargs.java"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Week10-P4_Object-Oriented-Concepts.java",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Week10-P4_Object-Oriented-Concepts.java"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Week10-P5_Object-Oriented-Concepts.java",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Week10-P5_Object-Oriented-Concepts.java"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Week10-P6_University-Method-Overloading.java",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Week10-P6_University-Method-Overloading.java"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Week10P1_CCB5P2.java",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Week10P1_CCB5P2.java"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Week10P2_CCB5P2.java",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Week10P2_CCB5P2.java"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Week12-P4_Image-1.jpg",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Week12-P4_Image-1.jpg"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Week12-P4_Image-2.jpg",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Week12-P4_Image-2.jpg"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Week12_Welcome-Banner.jpg",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Week12_Welcome-Banner.jpg"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Week13-P1_Registration-Form-Validation.js",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Week13-P1_Registration-Form-Validation.js"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Week13-P4_Image-1.jpg",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Week13-P4_Image-1.jpg"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Week13-P4_Image-2.jpg",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Week13-P4_Image-2.jpg"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Week13-P4_Image-Swap-Rollover.js",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Week13-P4_Image-Swap-Rollover.js"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Week13-P4_Redirect-Links.js",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Week13-P4_Redirect-Links.js"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Week13-P5_Month-Calendar.js",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Week13-P5_Month-Calendar.js"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Week14-P1_Registration-Form-Validation.js",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Week14-P1_Registration-Form-Validation.js"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Week14-P2_New-Window.js",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Week14-P2_New-Window.js"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Week14-P3_Month-Calendar.js",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Week14-P3_Month-Calendar.js"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Week14-P4_CD-Catalog.xml",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Week14-P4_CD-Catalog.xml"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Week14-P5_CD-Catalog-with-CSS.xml",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Week14-P5_CD-Catalog-with-CSS.xml"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Week14-P6_Book-List-with-XSL.xml",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Week14-P6_Book-List-with-XSL.xml"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Week3-P1_Sum-of-Two-Numbers.java",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Week3-P1_Sum-of-Two-Numbers.java"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Week3-P2_Product-of-Two-Numbers.java",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Week3-P2_Product-of-Two-Numbers.java"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Week3-P3_Cube-of-a-Number.java",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Week3-P3_Cube-of-a-Number.java"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Week6_P1_Odd-Numbers-1-to-99.java",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Week6_P1_Odd-Numbers-1-to-99.java"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Week6_P2_Prime-Check.java",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Week6_P2_Prime-Check.java"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Week6_P3_Swap-First-and-Last-Array-Element.java",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Week6_P3_Swap-First-and-Last-Array-Element.java"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Week6_P4_Max-and-Min-of-Array.java",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Week6_P4_Max-and-Min-of-Array.java"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Week6_P5_Primes-Up-To-100.java",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Week6_P5_Primes-Up-To-100.java"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Week6_P6_Linear-Search-in-Array.java",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Week6_P6_Linear-Search-in-Array.java"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Week6_build-week6.xml",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Week6_build-week6.xml"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Week7-1_Web-Lab.jpg",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Week7-1_Web-Lab.jpg"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Week7-2_Web-Lab.jpg",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Week7-2_Web-Lab.jpg"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Week7-3_Web-Lab.jpg",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Week7-3_Web-Lab.jpg"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Week7-4_Web-Lab.jpg",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Week7-4_Web-Lab.jpg"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Week7_P1_Bubble-Sort-and-Search.java",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Week7_P1_Bubble-Sort-and-Search.java"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Week7_P2_Ascending-Sort-of-Array.java",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Week7_P2_Ascending-Sort-of-Array.java"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Week7_P3_Read-and-Print-String.java",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Week7_P3_Read-and-Print-String.java"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Week7_P4_Reverse-a-String.java",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Week7_P4_Reverse-a-String.java"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Week7_P5_Palindrome-String-Check.java",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Week7_P5_Palindrome-String-Check.java"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Week7_build-week7.xml",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Week7_build-week7.xml"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Week8_P2_Fruit-Class.java",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Week8_P2_Fruit-Class.java"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Week8_P2_build.xml",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Week8_P2_build.xml"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Week8_P3_Fruit-Constructor.java",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Week8_P3_Fruit-Constructor.java"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Week8_P3_build.xml",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Week8_P3_build.xml"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Week8_P4_Constructor-Overloading.java",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Week8_P4_Constructor-Overloading.java"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Week8_P4_build.xml",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Week8_P4_build.xml"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Week8_P5_Constructor-Chaining.java",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Week8_P5_Constructor-Chaining.java"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Week8_P5_build.xml",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Week8_P5_build.xml"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Week8_Week8P1_Fruit-Class-Demo.java",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Week8_Week8P1_Fruit-Class-Demo.java"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Week8_Week8P1_build.xml",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Week8_Week8P1_build.xml"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Week9-P4_Account-Banking-System.java",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Week9-P4_Account-Banking-System.java"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Week9-P5_Account-Minimum-Balance.java",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Week9-P5_Account-Minimum-Balance.java"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Week9_P1_Vehicle-Inheritance.java",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Week9_P1_Vehicle-Inheritance.java"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Week9_P1_build.xml",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Week9_P1_build.xml"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Week9_P2_University-Inheritance.java",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Week9_P2_University-Inheritance.java"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Week9_P2_build.xml",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Week9_P2_build.xml"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Week9_P3_Bank-Account.java",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Week9_P3_Bank-Account.java"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Week9_P3_build.xml",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Week9_P3_build.xml"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/Week9_P4_build.xml",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/Week9_P4_build.xml"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/build_Week10-P3.xml",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/build_Week10-P3.xml"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/build_Week10-P4.xml",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/build_Week10-P4.xml"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/build_Week10-P5.xml",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/build_Week10-P5.xml"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/build_Week10-P6.xml",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/build_Week10-P6.xml"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/build_Week3.xml",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/build_Week3.xml"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/pom_Week11-P1.xml",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/pom_Week11-P1.xml"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/pom_Week11-P2.xml",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/pom_Week11-P2.xml"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Records/pom_Week11-P3.xml",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Records/pom_Week11-P3.xml"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem5/CCB5P2_Practical-Lab-5/Syllabus/CCB5P2_Syllabus_2023-24.pdf",
+   "to": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Syllabus/CCB5P2_Old-Syllabus_2023-24.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB653_Computer-Networks/Books-and-Resources/Library_Computer-Networking-a-Top-Down-Approach_7e.link",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7002_Computer-Networks/Books-and-Resources/Library_Computer-Networking-a-Top-Down-Approach_7e.link"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB653_Computer-Networks/Books-and-Resources/Library_Computer-Networks_4e.link",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7002_Computer-Networks/Books-and-Resources/Library_Computer-Networks_4e.link"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB653_Computer-Networks/Books-and-Resources/Library_Data-Communications-and-Networking_4e.link",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7002_Computer-Networks/Books-and-Resources/Library_Data-Communications-and-Networking_4e.link"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB653_Computer-Networks/Books-and-Resources/Library_Data-Communications-and-Networking_5e.link",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7002_Computer-Networks/Books-and-Resources/Library_Data-Communications-and-Networking_5e.link"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB653_Computer-Networks/Books-and-Resources/Library_Data-and-Computer-Communications_8e.link",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7002_Computer-Networks/Books-and-Resources/Library_Data-and-Computer-Communications_8e.link"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB653_Computer-Networks/PYQs-and-Assignments/End-Sem_2022-23_Solution.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7002_Computer-Networks/PYQs-and-Assignments/End-Sem_2022-23_Solution_CCB-653.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB653_Computer-Networks/PYQs-and-Assignments/Sem-End_2022-23.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7002_Computer-Networks/PYQs-and-Assignments/Sem-End_2022-23_CCB-653.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB653_Computer-Networks/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7002_Computer-Networks/PYQs-and-Assignments/Sem-End_2023-24_CCB-653.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB653_Computer-Networks/Syllabus/CCB653_Syllabus_2023-24.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7002_Computer-Networks/Syllabus/CCB653_Old-Syllabus_2023-24.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB653_Computer-Networks/Unit-1/Class-Notes_Analog-Transmission_2023-24.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7002_Computer-Networks/Unit-1/Class-Notes_Analog-Transmission_2023-24.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB653_Computer-Networks/Unit-1/Class-Notes_Data-and-Signals_2023-24.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7002_Computer-Networks/Unit-1/Class-Notes_Data-and-Signals_2023-24.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB653_Computer-Networks/Unit-1/Class-Notes_Digital-Transmission_2023-24.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7002_Computer-Networks/Unit-1/Class-Notes_Digital-Transmission_2023-24.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB653_Computer-Networks/Unit-1/Class-Notes_Network-Models_2023-24.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7002_Computer-Networks/Unit-1/Class-Notes_Network-Models_2023-24.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB653_Computer-Networks/Unit-1/Class-Notes_Unit-1-Introduction_2023-24.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7002_Computer-Networks/Unit-1/Class-Notes_Unit-1-Introduction_2023-24.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB653_Computer-Networks/Unit-1/Lecture-Slides_Analog-Transmission.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7002_Computer-Networks/Unit-1/Lecture-Slides_Analog-Transmission.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB653_Computer-Networks/Unit-1/Lecture-Slides_Data-and-Signals.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7002_Computer-Networks/Unit-1/Lecture-Slides_Data-and-Signals.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB653_Computer-Networks/Unit-1/Lecture-Slides_Digital-Transmission.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7002_Computer-Networks/Unit-1/Lecture-Slides_Digital-Transmission.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB653_Computer-Networks/Unit-1/Lecture-Slides_Fundamentals.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7002_Computer-Networks/Unit-1/Lecture-Slides_Fundamentals.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB653_Computer-Networks/Unit-1/Lecture-Slides_Introduction.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7002_Computer-Networks/Unit-1/Lecture-Slides_Introduction.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB653_Computer-Networks/Unit-1/Lecture-Slides_Network-Models.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7002_Computer-Networks/Unit-1/Lecture-Slides_Network-Models.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB653_Computer-Networks/Unit-2/Lecture-Slides_Error-Detection-and-Correction.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7002_Computer-Networks/Unit-2/Lecture-Slides_Error-Detection-and-Correction.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB653_Computer-Networks/Unit-2/Lecture-Slides_Multiplexing.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7002_Computer-Networks/Unit-2/Lecture-Slides_Multiplexing.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB653_Computer-Networks/Unit-2/Lecture-Slides_Satellite-Networks.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7002_Computer-Networks/Unit-2/Lecture-Slides_Satellite-Networks.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB653_Computer-Networks/Unit-2/Lecture-Slides_Switching.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7002_Computer-Networks/Unit-2/Lecture-Slides_Switching.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB653_Computer-Networks/Unit-2/Lecture-Slides_Transmission-Media.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7002_Computer-Networks/Unit-2/Lecture-Slides_Transmission-Media.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB653_Computer-Networks/Unit-3/Lecture-Slides_Connecting-Devices.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7002_Computer-Networks/Unit-3/Lecture-Slides_Connecting-Devices.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB653_Computer-Networks/Unit-3/Lecture-Slides_Data-Link-Control.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7002_Computer-Networks/Unit-4/Lecture-Slides_Data-Link-Control.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB653_Computer-Networks/Unit-3/Lecture-Slides_Multiple-Access.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7002_Computer-Networks/Unit-3/Lecture-Slides_Multiple-Access.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB653_Computer-Networks/Unit-3/Lecture-Slides_Network-Layer-Address-Mapping.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7002_Computer-Networks/Unit-3/Lecture-Slides_Network-Layer-Address-Mapping.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB653_Computer-Networks/Unit-3/Lecture-Slides_Network-Layer-Logical-Addressing.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7002_Computer-Networks/Unit-1/Lecture-Slides_Network-Layer-Logical-Addressing.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB653_Computer-Networks/Unit-3/Notes_Network-Layer-Address-Mapping.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7002_Computer-Networks/Unit-3/Notes_Network-Layer-Address-Mapping.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB653_Computer-Networks/Unit-3/Notes_Network-Layer-Logical-Addressing.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7002_Computer-Networks/Unit-1/Notes_Network-Layer-Logical-Addressing.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB653_Computer-Networks/Unit-4/Lecture-Slides_LANs-Establishment-and-Administration.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7002_Computer-Networks/Unit-4/Lecture-Slides_LANs-Establishment-and-Administration.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB653_Computer-Networks/Unit-4/Lecture-Slides_Token-Bus-Token-Ring-and-Wireless-LANs.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7002_Computer-Networks/Unit-4/Lecture-Slides_Token-Bus-Token-Ring-and-Wireless-LANs.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB653_Computer-Networks/Unit-4/Notes_Wired-LANs-Ethernet.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7002_Computer-Networks/Unit-3/Notes_Wired-LANs-Ethernet.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB653_Computer-Networks/Unit-4/Notes_Wireless-LANs.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7002_Computer-Networks/Unit-4/Notes_Wireless-LANs.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB654_Discrete-Structures/Books-and-Resources/Book_Concrete-Mathematics_2e.link",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4002_Discrete-Mathematics/Books-and-Resources/Book_Concrete-Mathematics_2e.link"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB654_Discrete-Structures/Books-and-Resources/Book_Discrete-Mathematics-for-Computer-Scientists-and-Mathematicians.link",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4002_Discrete-Mathematics/Books-and-Resources/Book_Discrete-Mathematics-for-Computer-Scientists-and-Mathematicians.link"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB654_Discrete-Structures/Books-and-Resources/Library_Art-of-Computer-Programming_3e.link",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4002_Discrete-Mathematics/Books-and-Resources/Library_Art-of-Computer-Programming_3e.link"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB654_Discrete-Structures/Books-and-Resources/Library_Discrete-Mathematical-Structures_3e.link",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4002_Discrete-Mathematics/Books-and-Resources/Library_Discrete-Mathematical-Structures_3e.link"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB654_Discrete-Structures/Books-and-Resources/Library_Discrete-Mathematical-Structures_6e.link",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4002_Discrete-Mathematics/Books-and-Resources/Library_Discrete-Mathematical-Structures_6e.link"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB654_Discrete-Structures/Books-and-Resources/Z_Table_Generating-Functions.pdf",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4002_Discrete-Mathematics/Books-and-Resources/Z_Table_Generating-Functions.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB654_Discrete-Structures/PYQs-and-Assignments/Sem-End_2022-23.pdf",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4002_Discrete-Mathematics/PYQs-and-Assignments/Sem-End_2022-23_CCB-654.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB654_Discrete-Structures/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4002_Discrete-Mathematics/PYQs-and-Assignments/Sem-End_2023-24_CCB-654.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB654_Discrete-Structures/PYQs-and-Assignments/Z_Assignment-1_2023-24_Solution.pdf",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4002_Discrete-Mathematics/PYQs-and-Assignments/Z_Assignment-1_2023-24_Solution_CCB-654.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB654_Discrete-Structures/PYQs-and-Assignments/Z_Assignment-1_2023-24_Solution.py",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4002_Discrete-Mathematics/PYQs-and-Assignments/Z_Assignment-1_2023-24_Solution_CCB-654.py"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB654_Discrete-Structures/PYQs-and-Assignments/Z_Sessional-Tests_2023-24.pdf",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4002_Discrete-Mathematics/PYQs-and-Assignments/Z_Sessional-Tests_2023-24_CCB-654.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB654_Discrete-Structures/Syllabus/CCB654_Syllabus_2023-24.pdf",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4002_Discrete-Mathematics/Syllabus/CCB654_Old-Syllabus_2023-24.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB654_Discrete-Structures/Unit-1/Notes_Unit-1-and-Unit-2_Solutions_2023-24.pdf",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4002_Discrete-Mathematics/Unit-3/Notes_Unit-1-and-Unit-2_Solutions_2023-24.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB654_Discrete-Structures/Unit-1/Notes_Unit-1_Set-Theory.pdf",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4002_Discrete-Mathematics/Unit-1/Notes_Unit-1_Set-Theory.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB654_Discrete-Structures/Unit-2/Notes_Unit-2_Mathematical-Logic.pdf",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4002_Discrete-Mathematics/Unit-2/Notes_Unit-2_Mathematical-Logic.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB654_Discrete-Structures/Unit-3/Lecture-Slides_Recurrence-Relation.pdf",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4002_Discrete-Mathematics/Unit-3/Lecture-Slides_Recurrence-Relation.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB654_Discrete-Structures/Unit-3/Notes_Unit-3_Graph-Theory-Solutions_2023-24.pdf",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4002_Discrete-Mathematics/Unit-3/Notes_Unit-3_Graph-Theory-Solutions_2023-24.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB654_Discrete-Structures/Unit-3/Notes_Unit-3_Graph-Theory.pdf",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4002_Discrete-Mathematics/Unit-3/Notes_Unit-3_Graph-Theory.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB654_Discrete-Structures/Unit-3/Notes_Unit-3_Recurrence-Relation-Solutions_2023-24.pdf",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4002_Discrete-Mathematics/Unit-3/Notes_Unit-3_Recurrence-Relation-Solutions_2023-24.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB654_Discrete-Structures/Unit-4/Notes_Unit-4_Theory-of-Computation-Solutions_2023-24.pdf",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4002_Discrete-Mathematics/Unit-3/Notes_Unit-4_Theory-of-Computation-Solutions_2023-24.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB654_Discrete-Structures/Unit-4/Notes_Unit-4_Theory-of-Computation_2023-24.pdf",
+   "to": "Faculty-of-Science/BCA/Sem4/CABSMJ4002_Discrete-Mathematics/Unit-4/Notes_Unit-4_Theory-of-Computation_2023-24.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB6P1_Practical-Lab-6/Manuals/CCB6P1_Lab-Manual_2023-24.pdf",
+   "to": "Faculty-of-Science/BCA/Sem6/CABSMJ6P06_Lab-VI/Manuals/CCB6P1_Lab-Manual_2023-24.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB6P1_Practical-Lab-6/Records/Handwritten-Solutions_Week-1.pdf",
+   "to": "Faculty-of-Science/BCA/Sem6/CABSMJ6P06_Lab-VI/Records/Handwritten-Solutions_Week-1.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB6P1_Practical-Lab-6/Records/Handwritten-Solutions_Week-10.pdf",
+   "to": "Faculty-of-Science/BCA/Sem6/CABSMJ6P06_Lab-VI/Records/Handwritten-Solutions_Week-10.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB6P1_Practical-Lab-6/Records/Handwritten-Solutions_Week-11.pdf",
+   "to": "Faculty-of-Science/BCA/Sem6/CABSMJ6P06_Lab-VI/Records/Handwritten-Solutions_Week-11.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB6P1_Practical-Lab-6/Records/Handwritten-Solutions_Week-12.pdf",
+   "to": "Faculty-of-Science/BCA/Sem6/CABSMJ6P06_Lab-VI/Records/Handwritten-Solutions_Week-12.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB6P1_Practical-Lab-6/Records/Handwritten-Solutions_Week-2.pdf",
+   "to": "Faculty-of-Science/BCA/Sem6/CABSMJ6P06_Lab-VI/Records/Handwritten-Solutions_Week-2.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB6P1_Practical-Lab-6/Records/Handwritten-Solutions_Week-3-and-4.pdf",
+   "to": "Faculty-of-Science/BCA/Sem6/CABSMJ6P06_Lab-VI/Records/Handwritten-Solutions_Week-3-and-4.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB6P1_Practical-Lab-6/Records/Handwritten-Solutions_Week-5-and-6.pdf",
+   "to": "Faculty-of-Science/BCA/Sem6/CABSMJ6P06_Lab-VI/Records/Handwritten-Solutions_Week-5-and-6.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB6P1_Practical-Lab-6/Records/Handwritten-Solutions_Week-7.pdf",
+   "to": "Faculty-of-Science/BCA/Sem6/CABSMJ6P06_Lab-VI/Records/Handwritten-Solutions_Week-7.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB6P1_Practical-Lab-6/Records/Handwritten-Solutions_Week-8.pdf",
+   "to": "Faculty-of-Science/BCA/Sem6/CABSMJ6P06_Lab-VI/Records/Handwritten-Solutions_Week-8.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB6P1_Practical-Lab-6/Records/Handwritten-Solutions_Week-9.pdf",
+   "to": "Faculty-of-Science/BCA/Sem6/CABSMJ6P06_Lab-VI/Records/Handwritten-Solutions_Week-9.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB6P1_Practical-Lab-6/Records/Lab-Record_CCB6P1_2023-24.pdf",
+   "to": "Faculty-of-Science/BCA/Sem6/CABSMJ6P06_Lab-VI/Records/Lab-Record_CCB6P1_2023-24.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB6P1_Practical-Lab-6/Records/Week10_Q2_Z-Score-Normalisation.py",
+   "to": "Faculty-of-Science/BCA/Sem6/CABSMJ6P06_Lab-VI/Records/Week10_Q2_Z-Score-Normalisation.py"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB6P1_Practical-Lab-6/Records/Week10_Q3_Logic-Truth-Tables.py",
+   "to": "Faculty-of-Science/BCA/Sem6/CABSMJ6P06_Lab-VI/Records/Week10_Q3_Logic-Truth-Tables.py"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB6P1_Practical-Lab-6/Records/Week11_Q2_Missing-Values.py",
+   "to": "Faculty-of-Science/BCA/Sem6/CABSMJ6P06_Lab-VI/Records/Week11_Q2_Missing-Values.py"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB6P1_Practical-Lab-6/Records/Week11_Q3_Polynomial-Evaluation.py",
+   "to": "Faculty-of-Science/BCA/Sem6/CABSMJ6P06_Lab-VI/Records/Week11_Q3_Polynomial-Evaluation.py"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB6P1_Practical-Lab-6/Records/Week12_Q2_Age-Group-Classification.py",
+   "to": "Faculty-of-Science/BCA/Sem6/CABSMJ6P06_Lab-VI/Records/Week12_Q2_Age-Group-Classification.py"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB6P1_Practical-Lab-6/Records/Week12_Q3_Family-Relationship.py",
+   "to": "Faculty-of-Science/BCA/Sem6/CABSMJ6P06_Lab-VI/Records/Week12_Q3_Family-Relationship.py"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB6P1_Practical-Lab-6/Records/Week13-Q3a_Tower-of-Hanoi.py",
+   "to": "Faculty-of-Science/BCA/Sem6/CABSMJ6P06_Lab-VI/Records/Week13-Q3a_Tower-of-Hanoi.py"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB6P1_Practical-Lab-6/Records/Week13-Q3b_Complete-Graph.py",
+   "to": "Faculty-of-Science/BCA/Sem6/CABSMJ6P06_Lab-VI/Records/Week13-Q3b_Complete-Graph.py"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB6P1_Practical-Lab-6/Records/Week3-Q2_Mean-Median-Mode-Quartiles.py",
+   "to": "Faculty-of-Science/BCA/Sem6/CABSMJ6P06_Lab-VI/Records/Week3-Q2_Mean-Median-Mode-Quartiles.py"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB6P1_Practical-Lab-6/Records/Week3-Q3_Power-Set.py",
+   "to": "Faculty-of-Science/BCA/Sem6/CABSMJ6P06_Lab-VI/Records/Week3-Q3_Power-Set.py"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB6P1_Practical-Lab-6/Records/Week5-Q2_Mean-Variance-StdDev.py",
+   "to": "Faculty-of-Science/BCA/Sem6/CABSMJ6P06_Lab-VI/Records/Week5-Q2_Mean-Variance-StdDev.py"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB6P1_Practical-Lab-6/Records/Week5-Q3_Set-Operations.py",
+   "to": "Faculty-of-Science/BCA/Sem6/CABSMJ6P06_Lab-VI/Records/Week5-Q3_Set-Operations.py"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB6P1_Practical-Lab-6/Records/Week7-Q2_Euclidean-Distance.py",
+   "to": "Faculty-of-Science/BCA/Sem6/CABSMJ6P06_Lab-VI/Records/Week7-Q2_Euclidean-Distance.py"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB6P1_Practical-Lab-6/Records/Week7-Q3_Relation-Properties.py",
+   "to": "Faculty-of-Science/BCA/Sem6/CABSMJ6P06_Lab-VI/Records/Week7-Q3_Relation-Properties.py"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB6P1_Practical-Lab-6/Records/Week8_Q2_Manhattan-Distance_2023-24.py",
+   "to": "Faculty-of-Science/BCA/Sem6/CABSMJ6P06_Lab-VI/Records/Week8_Q2_Manhattan-Distance_2023-24.py"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB6P1_Practical-Lab-6/Records/Week8_Q3_Relation-Properties_2023-24.py",
+   "to": "Faculty-of-Science/BCA/Sem6/CABSMJ6P06_Lab-VI/Records/Week8_Q3_Relation-Properties_2023-24.py"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB6P1_Practical-Lab-6/Records/Week9_Q2_Min-Max-Normalization_2023-24.py",
+   "to": "Faculty-of-Science/BCA/Sem6/CABSMJ6P06_Lab-VI/Records/Week9_Q2_Min-Max-Normalization_2023-24.py"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB6P1_Practical-Lab-6/Records/Week9_Q3_Relation-Inverse-Complement_2023-24.py",
+   "to": "Faculty-of-Science/BCA/Sem6/CABSMJ6P06_Lab-VI/Records/Week9_Q3_Relation-Inverse-Complement_2023-24.py"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB6P1_Practical-Lab-6/Syllabus/CCB6P1_Syllabus_2023-24.pdf",
+   "to": "Faculty-of-Science/BCA/Sem6/CABSMJ6P06_Lab-VI/Syllabus/CCB6P1_Old-Syllabus_2023-24.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB6S3_Seminar-Presentation/Books-and-Resources/Reference_A-Shipping-Monitoring-Framework-Multimodal-Remote-Sensing.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7S01_Seminar/Books-and-Resources/Reference_A-Shipping-Monitoring-Framework-Multimodal-Remote-Sensing.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB6S3_Seminar-Presentation/Books-and-Resources/Reference_Arctic-Winter-Snow-Ice-Moonlight-Remote-Sensing.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7S01_Seminar/Books-and-Resources/Reference_Arctic-Winter-Snow-Ice-Moonlight-Remote-Sensing.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB6S3_Seminar-Presentation/Books-and-Resources/Reference_Cloud-Based-Remote-Sensing-Wetland-Monitoring.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7S01_Seminar/Books-and-Resources/Reference_Cloud-Based-Remote-Sensing-Wetland-Monitoring.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB6S3_Seminar-Presentation/Books-and-Resources/Reference_Crop-Journal-2024_Remote-Sensing-Review.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7S01_Seminar/Books-and-Resources/Reference_Crop-Journal-2024_Remote-Sensing-Review.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB6S3_Seminar-Presentation/Books-and-Resources/Reference_GIS-Encyclopedia-Chapter.link",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7S01_Seminar/Books-and-Resources/Reference_GIS-Encyclopedia-Chapter.link"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB6S3_Seminar-Presentation/Books-and-Resources/Reference_Hyperspectral-Remote-Sensing-Early-Plant-Disease-Detection.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7S01_Seminar/Books-and-Resources/Reference_Hyperspectral-Remote-Sensing-Early-Plant-Disease-Detection.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB6S3_Seminar-Presentation/Books-and-Resources/Reference_Landslide-Susceptibility-Multi-Modal-Remote-Sensing.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7S01_Seminar/Books-and-Resources/Reference_Landslide-Susceptibility-Multi-Modal-Remote-Sensing.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB6S3_Seminar-Presentation/Books-and-Resources/Reference_Literature-Review-Report.link",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7S01_Seminar/Books-and-Resources/Reference_Literature-Review-Report.link"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB6S3_Seminar-Presentation/Books-and-Resources/Reference_Near-Real-Time-Remote-Sensing-Satellite-Internet.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7S01_Seminar/Books-and-Resources/Reference_Near-Real-Time-Remote-Sensing-Satellite-Internet.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB6S3_Seminar-Presentation/Books-and-Resources/Reference_Reef-Insight-Reef-Habitat-Mapping-Clustering.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7S01_Seminar/Books-and-Resources/Reference_Reef-Insight-Reef-Habitat-Mapping-Clustering.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB6S3_Seminar-Presentation/Books-and-Resources/Reference_Remote-Sensing-Applications-in-Grassland-Monitoring.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7S01_Seminar/Books-and-Resources/Reference_Remote-Sensing-Applications-in-Grassland-Monitoring.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB6S3_Seminar-Presentation/Books-and-Resources/Reference_Remote-Sensing-Medicinal-Plant-Identification-Review.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7S01_Seminar/Books-and-Resources/Reference_Remote-Sensing-Medicinal-Plant-Identification-Review.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB6S3_Seminar-Presentation/Books-and-Resources/Reference_Remote-Sensing-Planetary-Topography-Review.link",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7S01_Seminar/Books-and-Resources/Reference_Remote-Sensing-Planetary-Topography-Review.link"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB6S3_Seminar-Presentation/Books-and-Resources/Reference_Remote-Sensing-Planetary-Topography-Review.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7S01_Seminar/Books-and-Resources/Reference_Remote-Sensing-Planetary-Topography-Review.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB6S3_Seminar-Presentation/Books-and-Resources/Reference_Remote-Sensing-Rangeland-Condition-Monitoring.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7S01_Seminar/Books-and-Resources/Reference_Remote-Sensing-Rangeland-Condition-Monitoring.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB6S3_Seminar-Presentation/Books-and-Resources/Reference_Remote-Sensing-Rice-Wheat-Canopy-Nitrogen-Review.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7S01_Seminar/Books-and-Resources/Reference_Remote-Sensing-Rice-Wheat-Canopy-Nitrogen-Review.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB6S3_Seminar-Presentation/Books-and-Resources/Reference_Remote-Sensing-Vehicle-Emission-Inspection.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7S01_Seminar/Books-and-Resources/Reference_Remote-Sensing-Vehicle-Emission-Inspection.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB6S3_Seminar-Presentation/Books-and-Resources/Reference_Remote-Sensing-Watershed-Management-Monitoring-Gap.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7S01_Seminar/Books-and-Resources/Reference_Remote-Sensing-Watershed-Management-Monitoring-Gap.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB6S3_Seminar-Presentation/Books-and-Resources/Reference_Remote-Sensing-the-Ocean-Biosphere.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7S01_Seminar/Books-and-Resources/Reference_Remote-Sensing-the-Ocean-Biosphere.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB6S3_Seminar-Presentation/Books-and-Resources/Reference_Review-UAV-Remote-Sensing-Platforms-Sensors-Applications.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7S01_Seminar/Books-and-Resources/Reference_Review-UAV-Remote-Sensing-Platforms-Sensors-Applications.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB6S3_Seminar-Presentation/Books-and-Resources/Reference_Review-on-LiDAR-Technology.link",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7S01_Seminar/Books-and-Resources/Reference_Review-on-LiDAR-Technology.link"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB6S3_Seminar-Presentation/Books-and-Resources/Reference_Short-Survey-of-Hyperspectral-Remote-Sensing.link",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7S01_Seminar/Books-and-Resources/Reference_Short-Survey-of-Hyperspectral-Remote-Sensing.link"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB6S3_Seminar-Presentation/Books-and-Resources/Reference_Soil-Salinity-Yellow-River-Delta-Remote-Sensing.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7S01_Seminar/Books-and-Resources/Reference_Soil-Salinity-Yellow-River-Delta-Remote-Sensing.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB6S3_Seminar-Presentation/Books-and-Resources/Reference_Treeline-Remote-Sensing-Ecotonal-Change.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7S01_Seminar/Books-and-Resources/Reference_Treeline-Remote-Sensing-Ecotonal-Change.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB6S3_Seminar-Presentation/Books-and-Resources/Reference_Water-Quality-Haihe-River-Hyperspectral-Remote-Sensing.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7S01_Seminar/Books-and-Resources/Reference_Water-Quality-Haihe-River-Hyperspectral-Remote-Sensing.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB6S3_Seminar-Presentation/Manuals/CCB6S3_Lab-Manual_2023-24.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7S01_Seminar/Manuals/CCB6S3_Lab-Manual_2023-24.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB6S3_Seminar-Presentation/PYQs-and-Assignments/Z_Assignment-1_2023-24_Brain-Computer-Interface_Research-Paper.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7S01_Seminar/PYQs-and-Assignments/Z_Assignment-1_2023-24_Brain-Computer-Interface_Research-Paper_CCB-6S3.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB6S3_Seminar-Presentation/PYQs-and-Assignments/Z_Assignment-2_2023-24_Remote-Sensing_Research-Paper.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7S01_Seminar/PYQs-and-Assignments/Z_Assignment-2_2023-24_Remote-Sensing_Research-Paper_CCB-6S3.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB6S3_Seminar-Presentation/PYQs-and-Assignments/Z_Assignment-2_2023-24_Remote-Sensing_Research-Paper_20-References.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7S01_Seminar/PYQs-and-Assignments/Z_Assignment-2_2023-24_Remote-Sensing_Research-Paper_20-References_CCB-6S3.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB6S3_Seminar-Presentation/PYQs-and-Assignments/Z_Assignment-2_2023-24_Scopus-References_Edited-10.csv",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7S01_Seminar/PYQs-and-Assignments/Z_Assignment-2_2023-24_Scopus-References_Edited-10_CCB-6S3.csv"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB6S3_Seminar-Presentation/PYQs-and-Assignments/Z_Assignment-2_2023-24_Scopus-References_Original-20.csv",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7S01_Seminar/PYQs-and-Assignments/Z_Assignment-2_2023-24_Scopus-References_Original-20_CCB-6S3.csv"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB6S3_Seminar-Presentation/PYQs-and-Assignments/Z_Presentation-1_2023-24_Brain-Computer-Interface.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7S01_Seminar/PYQs-and-Assignments/Z_Presentation-1_2023-24_Brain-Computer-Interface_CCB-6S3.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB6S3_Seminar-Presentation/PYQs-and-Assignments/Z_Presentation-2_2023-24_Remote-Sensing.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7S01_Seminar/PYQs-and-Assignments/Z_Presentation-2_2023-24_Remote-Sensing_CCB-6S3.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB6S3_Seminar-Presentation/Syllabus/CCB6S3_Syllabus_2023-24.pdf",
+   "to": "Faculty-of-Science/BCA/Sem7/CABSMJ7S01_Seminar/Syllabus/CCB6S3_Old-Syllabus_2023-24.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB6S4_Senior-Project-II/Books-and-Resources/Senior-Project-Guidelines-Updated.pdf",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8D02_Project-II/Books-and-Resources/Senior-Project-Guidelines-Updated.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB6S4_Senior-Project-II/Books-and-Resources/Senior-Project-Guidelines.pdf",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8D02_Project-II/Books-and-Resources/Senior-Project-Guidelines.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB6S4_Senior-Project-II/Records/Certificate_Alumni-Management-System_2023-24.pdf",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8D02_Project-II/Records/Certificate_Alumni-Management-System_2023-24.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB6S4_Senior-Project-II/Records/Design_Flow-Chart_2023-24.png",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8D02_Project-II/Records/Design_Flow-Chart_2023-24.png"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB6S4_Senior-Project-II/Records/Dissertation_Alumni-Management-System_2023-24.pdf",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8D02_Project-II/Records/Dissertation_Alumni-Management-System_2023-24.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB6S4_Senior-Project-II/Records/Presentation_Alumni-Management-System_2023-24.pdf",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8D02_Project-II/Records/Presentation_Alumni-Management-System_2023-24.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem6/CCB6S4_Senior-Project-II/Syllabus/CCB6S4_Syllabus_2023-24.pdf",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8D02_Project-II/Syllabus/CCB6S4_Old-Syllabus_2023-24.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB554_Computer-System-Architecture/Books-and-Resources/Library_Computer-Organization-and-Architecture_10e.link",
+   "to": "Faculty-of-Science/BCA/Sem3/CABSMJ3002_Computer-Architecture/Books-and-Resources/Library_Computer-Organization-and-Architecture_10e.link"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB554_Computer-System-Architecture/Books-and-Resources/Library_Computer-Organization-and-Design_5e.link",
+   "to": "Faculty-of-Science/BCA/Sem3/CABSMJ3002_Computer-Architecture/Books-and-Resources/Library_Computer-Organization-and-Design_5e.link"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB554_Computer-System-Architecture/Complete-Notes/Notes_Computer-Organization-and-Architecture_2022-23.pdf",
+   "to": "Faculty-of-Science/BCA/Sem3/CABSMJ3002_Computer-Architecture/Complete-Notes/Notes_Computer-Organization-and-Architecture_2022-23.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB554_Computer-System-Architecture/PYQs-and-Assignments/Sem-End_2017-18_CCB-571.pdf",
+   "to": "Faculty-of-Science/BCA/Sem3/CABSMJ3002_Computer-Architecture/PYQs-and-Assignments/Sem-End_2017-18_CCB-571_CCB-554.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB554_Computer-System-Architecture/PYQs-and-Assignments/Sem-End_2023-24_CCB-554.pdf",
+   "to": "Faculty-of-Science/BCA/Sem3/CABSMJ3002_Computer-Architecture/PYQs-and-Assignments/Sem-End_2023-24_CCB-554.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB554_Computer-System-Architecture/PYQs-and-Assignments/Z_Question-Bank_CCB554.pdf",
+   "to": "Faculty-of-Science/BCA/Sem3/CABSMJ3002_Computer-Architecture/PYQs-and-Assignments/Z_Question-Bank_CCB554.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB554_Computer-System-Architecture/PYQs-and-Assignments/Z_Sample-Questions-Solutions_2022-23.pdf",
+   "to": "Faculty-of-Science/BCA/Sem3/CABSMJ3002_Computer-Architecture/PYQs-and-Assignments/Z_Sample-Questions-Solutions_2022-23_CCB-554.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB554_Computer-System-Architecture/PYQs-and-Assignments/Z_Sessional-Test-2_2023-24_CCB-554.pdf",
+   "to": "Faculty-of-Science/BCA/Sem3/CABSMJ3002_Computer-Architecture/PYQs-and-Assignments/Z_Sessional-Test-2_2023-24_CCB-554.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB554_Computer-System-Architecture/Syllabus/CCB554_Syllabus.pdf",
+   "to": "Faculty-of-Science/BCA/Sem3/CABSMJ3002_Computer-Architecture/Syllabus/CCB554_Old-Syllabus.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB554_Computer-System-Architecture/Unit-1/Lecture-01_Introduction-to-Computer-Architecture.pdf",
+   "to": "Faculty-of-Science/BCA/Sem3/CABSMJ3002_Computer-Architecture/Unit-1/Lecture-01_Introduction-to-Computer-Architecture.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB554_Computer-System-Architecture/Unit-1/Lecture-02_Program-vs-Process.pdf",
+   "to": "Faculty-of-Science/BCA/Sem3/CABSMJ3002_Computer-Architecture/Unit-1/Lecture-02_Program-vs-Process.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB554_Computer-System-Architecture/Unit-1/Lecture-03_Instruction-Set-Characteristics.pdf",
+   "to": "Faculty-of-Science/BCA/Sem3/CABSMJ3002_Computer-Architecture/Unit-3/Lecture-03_Instruction-Set-Characteristics.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB554_Computer-System-Architecture/Unit-1/Lecture-04_Instruction-Set-Design-Issues.pdf",
+   "to": "Faculty-of-Science/BCA/Sem3/CABSMJ3002_Computer-Architecture/Unit-3/Lecture-04_Instruction-Set-Design-Issues.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB554_Computer-System-Architecture/Unit-1/Lecture-05_Addressing-Modes-and-Formats.pdf",
+   "to": "Faculty-of-Science/BCA/Sem3/CABSMJ3002_Computer-Architecture/Unit-1/Lecture-05_Addressing-Modes-and-Formats.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB554_Computer-System-Architecture/Unit-1/Lecture-06_Interrupts.pdf",
+   "to": "Faculty-of-Science/BCA/Sem3/CABSMJ3002_Computer-Architecture/Unit-1/Lecture-06_Interrupts.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB554_Computer-System-Architecture/Unit-2/Lecture-01_Number-Systems.pdf",
+   "to": "Faculty-of-Science/BCA/Sem3/CABSMJ3002_Computer-Architecture/Unit-2/Lecture-01_Number-Systems.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB554_Computer-System-Architecture/Unit-2/Lecture-02_Number-Systems-Base-Conversions.pdf",
+   "to": "Faculty-of-Science/BCA/Sem3/CABSMJ3002_Computer-Architecture/Unit-2/Lecture-02_Number-Systems-Base-Conversions.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB554_Computer-System-Architecture/Unit-2/Lecture-03_Fractional-Base-Conversions.pdf",
+   "to": "Faculty-of-Science/BCA/Sem3/CABSMJ3002_Computer-Architecture/Unit-2/Lecture-03_Fractional-Base-Conversions.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB554_Computer-System-Architecture/Unit-2/Lecture-04_Data-Representation.pdf",
+   "to": "Faculty-of-Science/BCA/Sem3/CABSMJ3002_Computer-Architecture/Unit-2/Lecture-04_Data-Representation.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB554_Computer-System-Architecture/Unit-2/Lecture-05_Signed-Integer-Ones-Complement.pdf",
+   "to": "Faculty-of-Science/BCA/Sem3/CABSMJ3002_Computer-Architecture/Unit-2/Lecture-05_Signed-Integer-Ones-Complement.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB554_Computer-System-Architecture/Unit-2/Lecture-06_Signed-Integer-Twos-Complement.pdf",
+   "to": "Faculty-of-Science/BCA/Sem3/CABSMJ3002_Computer-Architecture/Unit-2/Lecture-06_Signed-Integer-Twos-Complement.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB554_Computer-System-Architecture/Unit-2/Lecture-07_Shift-Operations.pdf",
+   "to": "Faculty-of-Science/BCA/Sem3/CABSMJ3002_Computer-Architecture/Unit-2/Lecture-07_Shift-Operations.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB554_Computer-System-Architecture/Unit-2/Lecture-08_Multiplication-and-Division.pdf",
+   "to": "Faculty-of-Science/BCA/Sem3/CABSMJ3002_Computer-Architecture/Unit-2/Lecture-08_Multiplication-and-Division.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB554_Computer-System-Architecture/Unit-2/Lecture-09_Integer-Division.pdf",
+   "to": "Faculty-of-Science/BCA/Sem3/CABSMJ3002_Computer-Architecture/Unit-2/Lecture-09_Integer-Division.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB554_Computer-System-Architecture/Unit-2/Lecture-10_Real-Numbers.pdf",
+   "to": "Faculty-of-Science/BCA/Sem3/CABSMJ3002_Computer-Architecture/Unit-2/Lecture-10_Real-Numbers.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB554_Computer-System-Architecture/Unit-2/Lecture-Slides_Boolean-Algebra-and-Logic-Gates.pdf",
+   "to": "Faculty-of-Science/BCA/Sem3/CABSMJ3002_Computer-Architecture/Unit-2/Lecture-Slides_Boolean-Algebra-and-Logic-Gates.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB554_Computer-System-Architecture/Unit-2/Notes_Binary-Addition.pdf",
+   "to": "Faculty-of-Science/BCA/Sem3/CABSMJ3002_Computer-Architecture/Unit-2/Notes_Binary-Addition.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB554_Computer-System-Architecture/Unit-2/Notes_Binary-Fractions.pdf",
+   "to": "Faculty-of-Science/BCA/Sem3/CABSMJ3002_Computer-Architecture/Unit-2/Notes_Binary-Fractions.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB554_Computer-System-Architecture/Unit-2/Notes_Boolean-Algebra.pdf",
+   "to": "Faculty-of-Science/BCA/Sem3/CABSMJ3002_Computer-Architecture/Unit-2/Notes_Boolean-Algebra.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB554_Computer-System-Architecture/Unit-2/Notes_Data-Representation.pdf",
+   "to": "Faculty-of-Science/BCA/Sem3/CABSMJ3002_Computer-Architecture/Unit-2/Notes_Data-Representation.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB554_Computer-System-Architecture/Unit-2/Notes_Number-Systems-1.pdf",
+   "to": "Faculty-of-Science/BCA/Sem3/CABSMJ3002_Computer-Architecture/Unit-2/Notes_Number-Systems-1.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB554_Computer-System-Architecture/Unit-2/Notes_Number-Systems-2.pdf",
+   "to": "Faculty-of-Science/BCA/Sem3/CABSMJ3002_Computer-Architecture/Unit-2/Notes_Number-Systems-2.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB554_Computer-System-Architecture/Unit-3/Lecture-01_Processor-Structure-and-Function.pdf",
+   "to": "Faculty-of-Science/BCA/Sem3/CABSMJ3002_Computer-Architecture/Unit-3/Lecture-01_Processor-Structure-and-Function.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB554_Computer-System-Architecture/Unit-3/Lecture-02_Instruction-Set-Architecture.pdf",
+   "to": "Faculty-of-Science/BCA/Sem3/CABSMJ3002_Computer-Architecture/Unit-3/Lecture-02_Instruction-Set-Architecture.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB554_Computer-System-Architecture/Unit-3/Lecture-03_Instruction-Pipelining.pdf",
+   "to": "Faculty-of-Science/BCA/Sem3/CABSMJ3002_Computer-Architecture/Unit-3/Lecture-03_Instruction-Pipelining.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB554_Computer-System-Architecture/Unit-3/Notes_Pipelining_2023-24.pdf",
+   "to": "Faculty-of-Science/BCA/Sem3/CABSMJ3002_Computer-Architecture/Unit-3/Notes_Pipelining_2023-24.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB554_Computer-System-Architecture/Unit-4/Lecture-01_Computer-System-Memory.pdf",
+   "to": "Faculty-of-Science/BCA/Sem3/CABSMJ3002_Computer-Architecture/Unit-4/Lecture-01_Computer-System-Memory.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB554_Computer-System-Architecture/Unit-4/Lecture-02_Cache-Memory-Locality-of-Reference.pdf",
+   "to": "Faculty-of-Science/BCA/Sem3/CABSMJ3002_Computer-Architecture/Unit-4/Lecture-02_Cache-Memory-Locality-of-Reference.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB554_Computer-System-Architecture/Unit-4/Lecture-Slides_Input-Output-Module.pdf",
+   "to": "Faculty-of-Science/BCA/Sem3/CABSMJ3002_Computer-Architecture/Unit-4/Lecture-Slides_Input-Output-Module.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB564_Programming-Using-Java/Books-and-Resources/Book_Java-for-Everyone_2e.link",
+   "to": "Faculty-of-Science/BCA/Sem3/CABSMJ3001_Object-Oriented-Programming-using-Java/Books-and-Resources/Book_Java-for-Everyone_2e.link"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB564_Programming-Using-Java/Books-and-Resources/Book_Java-in-a-Nutshell_6e.link",
+   "to": "Faculty-of-Science/BCA/Sem3/CABSMJ3001_Object-Oriented-Programming-using-Java/Books-and-Resources/Book_Java-in-a-Nutshell_6e.link"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB564_Programming-Using-Java/Books-and-Resources/Library_Big-Java_4e.link",
+   "to": "Faculty-of-Science/BCA/Sem3/CABSMJ3001_Object-Oriented-Programming-using-Java/Books-and-Resources/Library_Big-Java_4e.link"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB564_Programming-Using-Java/Books-and-Resources/Library_Java-Concepts_5e.link",
+   "to": "Faculty-of-Science/BCA/Sem3/CABSMJ3001_Object-Oriented-Programming-using-Java/Books-and-Resources/Library_Java-Concepts_5e.link"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB564_Programming-Using-Java/Books-and-Resources/Library_Java-How-to-Program_9e.link",
+   "to": "Faculty-of-Science/BCA/Sem3/CABSMJ3001_Object-Oriented-Programming-using-Java/Books-and-Resources/Library_Java-How-to-Program_9e.link"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB564_Programming-Using-Java/PYQs-and-Assignments/Sem-End_2019-20_CCB-564.pdf",
+   "to": "Faculty-of-Science/BCA/Sem3/CABSMJ3001_Object-Oriented-Programming-using-Java/PYQs-and-Assignments/Sem-End_2019-20_CCB-564.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB564_Programming-Using-Java/PYQs-and-Assignments/Sem-End_2023-24_CCB-564.pdf",
+   "to": "Faculty-of-Science/BCA/Sem3/CABSMJ3001_Object-Oriented-Programming-using-Java/PYQs-and-Assignments/Sem-End_2023-24_CCB-564.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB564_Programming-Using-Java/PYQs-and-Assignments/Sem-End_FYUP_CABSMJ3001.pdf",
+   "to": "Faculty-of-Science/BCA/Sem3/CABSMJ3001_Object-Oriented-Programming-using-Java/PYQs-and-Assignments/Sem-End_FYUP_CABSMJ3001_CCB-564.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB564_Programming-Using-Java/PYQs-and-Assignments/Z_Assignment_2023-24_JDBC-Program_Solution.pdf",
+   "to": "Faculty-of-Science/BCA/Sem3/CABSMJ3001_Object-Oriented-Programming-using-Java/PYQs-and-Assignments/Z_Assignment_2023-24_JDBC-Program_Solution_CCB-564.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB564_Programming-Using-Java/PYQs-and-Assignments/Z_Assignment_2023-24_Java-Lab-Programs_Solution.pdf",
+   "to": "Faculty-of-Science/BCA/Sem3/CABSMJ3001_Object-Oriented-Programming-using-Java/PYQs-and-Assignments/Z_Assignment_2023-24_Java-Lab-Programs_Solution_CCB-564.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB564_Programming-Using-Java/Syllabus/CCB564_Syllabus_2023-24.pdf",
+   "to": "Faculty-of-Science/BCA/Sem3/CABSMJ3001_Object-Oriented-Programming-using-Java/Syllabus/CCB564_Old-Syllabus_2023-24.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB564_Programming-Using-Java/Unit-1/Notes_Java-File-Handling-Programs_2023-24.pdf",
+   "to": "Faculty-of-Science/BCA/Sem3/CABSMJ3001_Object-Oriented-Programming-using-Java/Unit-4/Notes_Java-File-Handling-Programs_2023-24.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB564_Programming-Using-Java/Unit-1/Notes_Java-Pattern-Programs_2023-24.pdf",
+   "to": "Faculty-of-Science/BCA/Sem3/CABSMJ3001_Object-Oriented-Programming-using-Java/Unit-1/Notes_Java-Pattern-Programs_2023-24.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB574_Organizational-Behaviour/Books-and-Resources/Library_Management-and-Organisational-Behaviour_7e.link",
+   "to": "Faculty-of-Commerce/BCom/Sem6/CMBCXO6004_Organizational-Behaviour/Books-and-Resources/Library_Management-and-Organisational-Behaviour_7e.link"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB574_Organizational-Behaviour/Books-and-Resources/Library_Organisational-Behaviour.link",
+   "to": "Faculty-of-Commerce/BCom/Sem6/CMBCXO6004_Organizational-Behaviour/Books-and-Resources/Library_Organisational-Behaviour.link"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB574_Organizational-Behaviour/Books-and-Resources/Library_Organizational-Behavior_12e.link",
+   "to": "Faculty-of-Commerce/BCom/Sem6/CMBCXO6004_Organizational-Behaviour/Books-and-Resources/Library_Organizational-Behavior_12e.link"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB574_Organizational-Behaviour/Books-and-Resources/Library_Organizational-Behavior_15e.link",
+   "to": "Faculty-of-Commerce/BCom/Sem6/CMBCXO6004_Organizational-Behaviour/Books-and-Resources/Library_Organizational-Behavior_15e.link"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB574_Organizational-Behaviour/Complete-Notes/Notes_Organizational-Behaviour-Group-Behaviour_2023-24_1.jpg",
+   "to": "Faculty-of-Commerce/BCom/Sem6/CMBCXO6004_Organizational-Behaviour/Unit-4/Notes_Organizational-Behaviour-Group-Behaviour_2023-24_1.jpg"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB574_Organizational-Behaviour/Complete-Notes/Notes_Organizational-Behaviour-Group-Behaviour_2023-24_10.jpg",
+   "to": "Faculty-of-Commerce/BCom/Sem6/CMBCXO6004_Organizational-Behaviour/Unit-4/Notes_Organizational-Behaviour-Group-Behaviour_2023-24_10.jpg"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB574_Organizational-Behaviour/Complete-Notes/Notes_Organizational-Behaviour-Group-Behaviour_2023-24_11.jpg",
+   "to": "Faculty-of-Commerce/BCom/Sem6/CMBCXO6004_Organizational-Behaviour/Unit-4/Notes_Organizational-Behaviour-Group-Behaviour_2023-24_11.jpg"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB574_Organizational-Behaviour/Complete-Notes/Notes_Organizational-Behaviour-Group-Behaviour_2023-24_12.jpg",
+   "to": "Faculty-of-Commerce/BCom/Sem6/CMBCXO6004_Organizational-Behaviour/Unit-4/Notes_Organizational-Behaviour-Group-Behaviour_2023-24_12.jpg"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB574_Organizational-Behaviour/PYQs-and-Assignments/Sem-End_2019-20_CCB-574.pdf",
+   "to": "Faculty-of-Commerce/BCom/Sem6/CMBCXO6004_Organizational-Behaviour/PYQs-and-Assignments/Sem-End_2019-20_CCB-574.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB574_Organizational-Behaviour/PYQs-and-Assignments/Sem-End_2023-24_CCB-574.pdf",
+   "to": "Faculty-of-Commerce/BCom/Sem6/CMBCXO6004_Organizational-Behaviour/PYQs-and-Assignments/Sem-End_2023-24_CCB-574.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB574_Organizational-Behaviour/PYQs-and-Assignments/Z_Sessional-Test-1_2023-24.pdf",
+   "to": "Faculty-of-Commerce/BCom/Sem6/CMBCXO6004_Organizational-Behaviour/PYQs-and-Assignments/Z_Sessional-Test-1_2023-24_CCB-574.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB574_Organizational-Behaviour/PYQs-and-Assignments/Z_Sessional-Test-2_2023-24.jpg",
+   "to": "Faculty-of-Commerce/BCom/Sem6/CMBCXO6004_Organizational-Behaviour/PYQs-and-Assignments/Z_Sessional-Test-2_2023-24_CCB-574.jpg"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB574_Organizational-Behaviour/Syllabus/CCB574_Syllabus_2023-24.pdf",
+   "to": "Faculty-of-Commerce/BCom/Sem6/CMBCXO6004_Organizational-Behaviour/Syllabus/CCB574_Old-Syllabus_2023-24.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB574_Organizational-Behaviour/Unit-1/Lecture-Slides_Groups.pptx.pdf",
+   "to": "Faculty-of-Commerce/BCom/Sem6/CMBCXO6004_Organizational-Behaviour/Unit-1/Lecture-Slides_Groups.pptx.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB574_Organizational-Behaviour/Unit-1/Notes_Foundations-of-Group-Behavior_2023-24.pdf",
+   "to": "Faculty-of-Commerce/BCom/Sem6/CMBCXO6004_Organizational-Behaviour/Unit-1/Notes_Foundations-of-Group-Behavior_2023-24.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB574_Organizational-Behaviour/Unit-1/Notes_Foundations-of-Group-Behavior_2023-24_p02.jpg",
+   "to": "Faculty-of-Commerce/BCom/Sem6/CMBCXO6004_Organizational-Behaviour/Unit-1/Notes_Foundations-of-Group-Behavior_2023-24_p02.jpg"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB574_Organizational-Behaviour/Unit-1/Notes_Foundations-of-Group-Behavior_2023-24_p03.jpg",
+   "to": "Faculty-of-Commerce/BCom/Sem6/CMBCXO6004_Organizational-Behaviour/Unit-1/Notes_Foundations-of-Group-Behavior_2023-24_p03.jpg"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB574_Organizational-Behaviour/Unit-1/Notes_Foundations-of-Group-Behavior_2023-24_p04.jpg",
+   "to": "Faculty-of-Commerce/BCom/Sem6/CMBCXO6004_Organizational-Behaviour/Unit-1/Notes_Foundations-of-Group-Behavior_2023-24_p04.jpg"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB574_Organizational-Behaviour/Unit-1/Notes_Foundations-of-Group-Behavior_2023-24_p05.jpg",
+   "to": "Faculty-of-Commerce/BCom/Sem6/CMBCXO6004_Organizational-Behaviour/Unit-1/Notes_Foundations-of-Group-Behavior_2023-24_p05.jpg"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB574_Organizational-Behaviour/Unit-1/Notes_Foundations-of-Group-Behavior_2023-24_p06.jpg",
+   "to": "Faculty-of-Commerce/BCom/Sem6/CMBCXO6004_Organizational-Behaviour/Unit-1/Notes_Foundations-of-Group-Behavior_2023-24_p06.jpg"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB574_Organizational-Behaviour/Unit-1/Notes_Foundations-of-Group-Behavior_2023-24_p07.jpg",
+   "to": "Faculty-of-Commerce/BCom/Sem6/CMBCXO6004_Organizational-Behaviour/Unit-1/Notes_Foundations-of-Group-Behavior_2023-24_p07.jpg"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB574_Organizational-Behaviour/Unit-1/Notes_Foundations-of-Group-Behavior_2023-24_p08.jpg",
+   "to": "Faculty-of-Commerce/BCom/Sem6/CMBCXO6004_Organizational-Behaviour/Unit-1/Notes_Foundations-of-Group-Behavior_2023-24_p08.jpg"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB574_Organizational-Behaviour/Unit-1/Notes_Foundations-of-Group-Behavior_2023-24_p09.jpg",
+   "to": "Faculty-of-Commerce/BCom/Sem6/CMBCXO6004_Organizational-Behaviour/Unit-1/Notes_Foundations-of-Group-Behavior_2023-24_p09.jpg"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB574_Organizational-Behaviour/Unit-1/Notes_Foundations-of-Group-Behavior_2023-24_p13.jpg",
+   "to": "Faculty-of-Commerce/BCom/Sem6/CMBCXO6004_Organizational-Behaviour/Unit-1/Notes_Foundations-of-Group-Behavior_2023-24_p13.jpg"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB574_Organizational-Behaviour/Unit-1/Notes_Foundations-of-Group-Behavior_2023-24_p14.jpg",
+   "to": "Faculty-of-Commerce/BCom/Sem6/CMBCXO6004_Organizational-Behaviour/Unit-1/Notes_Foundations-of-Group-Behavior_2023-24_p14.jpg"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB574_Organizational-Behaviour/Unit-2/Notes_Leadership_2023-24_p01.jpg",
+   "to": "Faculty-of-Commerce/BCom/Sem6/CMBCXO6004_Organizational-Behaviour/Unit-2/Notes_Leadership_2023-24_p01.jpg"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB574_Organizational-Behaviour/Unit-2/Notes_Leadership_2023-24_p02.jpg",
+   "to": "Faculty-of-Commerce/BCom/Sem6/CMBCXO6004_Organizational-Behaviour/Unit-2/Notes_Leadership_2023-24_p02.jpg"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB574_Organizational-Behaviour/Unit-2/Notes_Leadership_2023-24_p03.jpg",
+   "to": "Faculty-of-Commerce/BCom/Sem6/CMBCXO6004_Organizational-Behaviour/Unit-2/Notes_Leadership_2023-24_p03.jpg"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB663_Data-Mining/Books-and-Resources/Book_Survey-of-Text-Mining.link",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8002_Data-Science-and-Applications/Books-and-Resources/Book_Survey-of-Text-Mining.link"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB663_Data-Mining/Books-and-Resources/Library_Data-Mining-Concepts-and-Techniques_3e.link",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8002_Data-Science-and-Applications/Books-and-Resources/Library_Data-Mining-Concepts-and-Techniques_3e.link"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB663_Data-Mining/Books-and-Resources/Library_Fundamentals-of-Database-Systems_7e.link",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8002_Data-Science-and-Applications/Books-and-Resources/Library_Fundamentals-of-Database-Systems_7e.link"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB663_Data-Mining/Complete-Notes/Complete-Lectures_CCB663.pdf",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8002_Data-Science-and-Applications/Complete-Notes/Complete-Lectures_CCB663.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB663_Data-Mining/PYQs-and-Assignments/Sem-End_2022-23.pdf",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8002_Data-Science-and-Applications/PYQs-and-Assignments/Sem-End_2022-23_CCB-663.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB663_Data-Mining/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8002_Data-Science-and-Applications/PYQs-and-Assignments/Sem-End_2023-24_CCB-663.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB663_Data-Mining/PYQs-and-Assignments/Z_Practice-Questions_2023-24_Data-Mining.pdf",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8002_Data-Science-and-Applications/PYQs-and-Assignments/Z_Practice-Questions_2023-24_Data-Mining_CCB-663.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB663_Data-Mining/PYQs-and-Assignments/Z_Practice-Questions_2023-24_Data-Mining_Solution.pdf",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8002_Data-Science-and-Applications/PYQs-and-Assignments/Z_Practice-Questions_2023-24_Data-Mining_Solution_CCB-663.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB663_Data-Mining/Syllabus/CCB663_Syllabus_2023-24.pdf",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8002_Data-Science-and-Applications/Syllabus/CCB663_Old-Syllabus_2023-24.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB663_Data-Mining/Unit-1/Lecture-Slides_Introduction.pdf",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8002_Data-Science-and-Applications/Unit-1/Lecture-Slides_Introduction.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB663_Data-Mining/Unit-1/Week13-Q2a_KNN-Classifier.py",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8002_Data-Science-and-Applications/Unit-1/Week13-Q2a_KNN-Classifier.py"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Electives/CCB663_Data-Mining/Unit-1/Week13-Q2b_KMeans-Clustering.py",
+   "to": "Faculty-of-Science/BCA/Sem8/CABSMJ8002_Data-Science-and-Applications/Unit-1/Week13-Q2b_KMeans-Clustering.py"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem1/MMB151_Calculus/Books-and-Resources/Library_Differential-and-Integral-Calculus.link",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem1/MMBSMJ1001_Calculus/Books-and-Resources/Library_Differential-and-Integral-Calculus.link"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem1/MMB151_Calculus/Books-and-Resources/Library_Text-Book-on-Differential-Calculus.link",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem1/MMBSMJ1001_Calculus/Books-and-Resources/Library_Text-Book-on-Differential-Calculus.link"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem1/MMB151_Calculus/Books-and-Resources/Library_Text-Book-on-Integral-Calculus.link",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem1/MMBSMJ1001_Calculus/Books-and-Resources/Library_Text-Book-on-Integral-Calculus.link"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem1/MMB151_Calculus/PYQs-and-Assignments/Z_Assignment-1_2021-22.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem1/MMBSMJ1001_Calculus/PYQs-and-Assignments/Z_Assignment-1_2021-22_MMB-151.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem1/MMB151_Calculus/PYQs-and-Assignments/Z_Assignment-2_2021-22.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem1/MMBSMJ1001_Calculus/PYQs-and-Assignments/Z_Assignment-2_2021-22_MMB-151.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem1/MMB151_Calculus/Syllabus/MMB151_Syllabus_2019-20.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem1/MMBSMJ1001_Calculus/Syllabus/MMB151_Old-Syllabus_2019-20.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem1/MMB151_Calculus/Syllabus/MMB151_Teaching-Plan_2014-15.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem1/MMBSMJ1001_Calculus/Syllabus/MMB151_Teaching-Plan_2014-15.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem1/MMB151_Calculus/Unit-1/Class-Notes_Unit-1_2021-22.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem1/MMBSMJ1001_Calculus/Unit-1/Class-Notes_Unit-1_2021-22.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem1/MMB151_Calculus/Unit-2/Class-Notes_Unit-2_2021-22.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem1/MMBSMJ1001_Calculus/Unit-2/Class-Notes_Unit-2_2021-22.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem1/MMB151_Calculus/Unit-3/Class-Notes_Unit-3_2021-22.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem1/MMBSMJ1001_Calculus/Unit-3/Class-Notes_Unit-3_2021-22.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem1/MMB151_Calculus/Unit-4/Class-Notes_Unit-4_2021-22.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem1/MMBSMJ1001_Calculus/Unit-4/Class-Notes_Unit-4_2021-22.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem1/MMB153_Two-Dimensional-Coordinate-Geometry/PYQs-and-Assignments/Z_Assignment-1_2021-22_MMB-153.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem1/MMBSMJ1002_Two-dimensional-Coordinate-Geometry/PYQs-and-Assignments/Z_Assignment-1_2021-22_MMB-153.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem1/MMB153_Two-Dimensional-Coordinate-Geometry/PYQs-and-Assignments/Z_Assignment-2_2021-22_MMB-153.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem1/MMBSMJ1002_Two-dimensional-Coordinate-Geometry/PYQs-and-Assignments/Z_Assignment-2_2021-22_MMB-153.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem1/MMB153_Two-Dimensional-Coordinate-Geometry/Syllabus/MMB153_Syllabus_2021-22.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem1/MMBSMJ1002_Two-dimensional-Coordinate-Geometry/Syllabus/MMB153_Old-Syllabus_2021-22.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem1/MMB153_Two-Dimensional-Coordinate-Geometry/Syllabus/Teaching-Plan_Geometry-I_2018-19.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem1/MMBSMJ1002_Two-dimensional-Coordinate-Geometry/Syllabus/MMB153_Old-Syllabus_Teaching-Plan_Geometry-I_2018-19.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem1/MMB153_Two-Dimensional-Coordinate-Geometry/Unit-1/Class-Notes_Unit-1_2021-22.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem1/MMBSMJ1002_Two-dimensional-Coordinate-Geometry/Unit-1/Class-Notes_Unit-1_2021-22.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem1/MMB153_Two-Dimensional-Coordinate-Geometry/Unit-2/Class-Notes_Unit-2_2021-22.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem1/MMBSMJ1002_Two-dimensional-Coordinate-Geometry/Unit-2/Class-Notes_Unit-2_2021-22.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem1/MMB153_Two-Dimensional-Coordinate-Geometry/Unit-3/Class-Notes_Unit-3_2021-22.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem1/MMBSMJ1002_Two-dimensional-Coordinate-Geometry/Unit-3/Class-Notes_Unit-3_2021-22.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem1/MMB153_Two-Dimensional-Coordinate-Geometry/Unit-4/Class-Notes_Unit-4_2021-22.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem1/MMBSMJ1002_Two-dimensional-Coordinate-Geometry/Unit-4/Class-Notes_Unit-4_2021-22.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem2/MMB251_Numerical-Analysis/Books-and-Resources/Z_Teaching-Plan_MMB-251_2021-22.jpg",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem2/MMBSMJ2003_Numerical-Methods/Books-and-Resources/Z_Teaching-Plan_MMB-251_2021-22.jpg"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem2/MMB251_Numerical-Analysis/PYQs-and-Assignments/Mid-Sem-1_2021-22.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem2/MMBSMJ2003_Numerical-Methods/PYQs-and-Assignments/Mid-Sem-1_2021-22_MMB-251.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem2/MMB251_Numerical-Analysis/PYQs-and-Assignments/Mid-Sem-2_2021-22.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem2/MMBSMJ2003_Numerical-Methods/PYQs-and-Assignments/Mid-Sem-2_2021-22_MMB-251.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem2/MMB251_Numerical-Analysis/PYQs-and-Assignments/Sem-End_2021-22.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem2/MMBSMJ2003_Numerical-Methods/PYQs-and-Assignments/Sem-End_2021-22_MMB-251.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem2/MMB251_Numerical-Analysis/Syllabus/MMB251_Syllabus_2021-22.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem2/MMBSMJ2003_Numerical-Methods/Syllabus/MMB251_Old-Syllabus_2021-22.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem2/MMB253_Three-Dimensional-Coordinate-Geometry/PYQs-and-Assignments/Sem-End_2021-22_MMB-255.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem2/MMBSMJ2002_Three-dimensional-Coordinate-Geometry/PYQs-and-Assignments/Sem-End_2021-22_MMB-255_MMB-253.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem2/MMB253_Three-Dimensional-Coordinate-Geometry/Syllabus/MMB-253_Syllabus_2021-22.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem2/MMBSMJ2002_Three-dimensional-Coordinate-Geometry/Syllabus/MMB253_Old-Syllabus_2021-22.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem2/MMB253_Three-Dimensional-Coordinate-Geometry/Syllabus/MMB-253_Teaching-Plan_2021-22.jpg",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem2/MMBSMJ2002_Three-dimensional-Coordinate-Geometry/Syllabus/MMB253_Old-Syllabus_MMB-253_Teaching-Plan_2021-22.jpg"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem2/MMB253_Three-Dimensional-Coordinate-Geometry/Unit-1/Notes_Unit-1_Straight-Line-Plane-and-Sphere.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem2/MMBSMJ2002_Three-dimensional-Coordinate-Geometry/Unit-1/Notes_Unit-1_Straight-Line-Plane-and-Sphere.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem2/MMB253_Three-Dimensional-Coordinate-Geometry/Unit-2/Notes_Unit-2.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem2/MMBSMJ2002_Three-dimensional-Coordinate-Geometry/Unit-2/Notes_Unit-2.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem2/MMB253_Three-Dimensional-Coordinate-Geometry/Unit-3/Notes_Unit-3_Central-Conicoids.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem2/MMBSMJ2002_Three-dimensional-Coordinate-Geometry/Unit-4/Notes_Unit-3_Central-Conicoids.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem2/MMB253_Three-Dimensional-Coordinate-Geometry/Unit-4/Notes_Unit-4_Central-Conicoids-and-Paraboloids.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem2/MMBSMJ2002_Three-dimensional-Coordinate-Geometry/Unit-4/Notes_Unit-4_Central-Conicoids-and-Paraboloids.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem3/MMB352_Ordinary-Differential-Equations/PYQs-and-Assignments/Mid-Sem-1_2022-23.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem3/MMBSMJ3002_Ordinary-Differential-Equations/PYQs-and-Assignments/Mid-Sem-1_2022-23_MMB-352.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem3/MMB352_Ordinary-Differential-Equations/PYQs-and-Assignments/Sem-End_2022-23_6671.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem3/MMBSMJ3002_Ordinary-Differential-Equations/PYQs-and-Assignments/Sem-End_2022-23_6671_MMB-352.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem3/MMB352_Ordinary-Differential-Equations/PYQs-and-Assignments/Z_Sessional-1_2022-23_MMB352.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem3/MMBSMJ3002_Ordinary-Differential-Equations/PYQs-and-Assignments/Z_Sessional-1_2022-23_MMB352.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem3/MMB352_Ordinary-Differential-Equations/Syllabus/MMB352_Syllabus_2019-20.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem3/MMBSMJ3002_Ordinary-Differential-Equations/Syllabus/MMB352_Old-Syllabus_2019-20.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem3/MMB352_Ordinary-Differential-Equations/Unit-1/Notes_Unit-1_2022-23.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem3/MMBSMJ3002_Ordinary-Differential-Equations/Unit-1/Notes_Unit-1_2022-23.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem3/MMB352_Ordinary-Differential-Equations/Unit-2/Notes_Unit-2_2022-23.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem3/MMBSMJ3002_Ordinary-Differential-Equations/Unit-2/Notes_Unit-2_2022-23.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem3/MMB352_Ordinary-Differential-Equations/Unit-3/Notes_Unit-3_2022-23.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem3/MMBSMJ3002_Ordinary-Differential-Equations/Unit-3/Notes_Unit-3_2022-23.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem3/MMB352_Ordinary-Differential-Equations/Unit-4/Notes_Unit-4_2022-23.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem3/MMBSMJ3002_Ordinary-Differential-Equations/Unit-4/Notes_Unit-4_2022-23.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem3/MMB353_Advanced-Calculus/Books-and-Resources/Library_Thomas-Calculus_12e.link",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem2/MMBSMJ2001_Advanced-Calculus/Books-and-Resources/Library_Thomas-Calculus_12e.link"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem3/MMB353_Advanced-Calculus/Books-and-Resources/Library_Thomas-Calculus_13e.link",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem2/MMBSMJ2001_Advanced-Calculus/Books-and-Resources/Library_Thomas-Calculus_13e.link"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem3/MMB353_Advanced-Calculus/PYQs-and-Assignments/Mid-Sem-1_2022-23.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem2/MMBSMJ2001_Advanced-Calculus/PYQs-and-Assignments/Mid-Sem-1_2022-23_MMB-353.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem3/MMB353_Advanced-Calculus/PYQs-and-Assignments/Mid-Sem-2_2022-23.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem2/MMBSMJ2001_Advanced-Calculus/PYQs-and-Assignments/Mid-Sem-2_2022-23_MMB-353.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem3/MMB353_Advanced-Calculus/PYQs-and-Assignments/Sem-End_2022-23_6669.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem2/MMBSMJ2001_Advanced-Calculus/PYQs-and-Assignments/Sem-End_2022-23_6669_MMB-353.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem3/MMB353_Advanced-Calculus/Syllabus/MMB-353_Syllabus_2022-23.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem2/MMBSMJ2001_Advanced-Calculus/Syllabus/MMB353_Old-Syllabus_2022-23.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem4/MMB452_Partial-Differential-Equations/PYQs-and-Assignments/Sem-End_2022-23_MMB452.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem4/MMBSMJ4002_Partial-Differential-Equations/PYQs-and-Assignments/Sem-End_2022-23_MMB452.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem4/MMB452_Partial-Differential-Equations/PYQs-and-Assignments/Z_Sessional-Test_2022-23_MMB-452.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem4/MMBSMJ4002_Partial-Differential-Equations/PYQs-and-Assignments/Z_Sessional-Test_2022-23_MMB-452.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem4/MMB452_Partial-Differential-Equations/Syllabus/MMB452_Syllabus.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem4/MMBSMJ4002_Partial-Differential-Equations/Syllabus/MMB452_Old-Syllabus.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem4/MMB452_Partial-Differential-Equations/Unit-1/Lecture-Notes_Unit-1_Partial-Differential-Equations.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem4/MMBSMJ4002_Partial-Differential-Equations/Unit-1/Lecture-Notes_Unit-1_Partial-Differential-Equations.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem4/MMB452_Partial-Differential-Equations/Unit-2/Lecture-Notes_Unit-2_Partial-Differential-Equations.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem4/MMBSMJ4002_Partial-Differential-Equations/Unit-2/Lecture-Notes_Unit-2_Partial-Differential-Equations.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem4/MMB452_Partial-Differential-Equations/Unit-3/Lecture-Notes_Unit-3_Partial-Differential-Equations.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem4/MMBSMJ4002_Partial-Differential-Equations/Unit-3/Lecture-Notes_Unit-3_Partial-Differential-Equations.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem4/MMB452_Partial-Differential-Equations/Unit-4/Lecture-Notes_Unit-4_Partial-Differential-Equations.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem4/MMBSMJ4002_Partial-Differential-Equations/Unit-4/Lecture-Notes_Unit-4_Partial-Differential-Equations.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem4/MMB453_Linear-Algebra/Books-and-Resources/Library_Introduction-to-Linear-Algebra.link",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem4/MMBSMJ4001_Linear-Algebra/Books-and-Resources/Library_Introduction-to-Linear-Algebra.link"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem4/MMB453_Linear-Algebra/PYQs-and-Assignments/Sem-End_2022-23_MMB453.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem4/MMBSMJ4001_Linear-Algebra/PYQs-and-Assignments/Sem-End_2022-23_MMB453.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem4/MMB453_Linear-Algebra/PYQs-and-Assignments/Z_Sessional-1_2022-23_MMB453.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem4/MMBSMJ4001_Linear-Algebra/PYQs-and-Assignments/Z_Sessional-1_2022-23_MMB453.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem4/MMB453_Linear-Algebra/Syllabus/MMB453_Syllabus.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem4/MMBSMJ4001_Linear-Algebra/Syllabus/MMB453_Old-Syllabus.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem4/MMB453_Linear-Algebra/Syllabus/MMB453_Teaching-Plan.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem4/MMBSMJ4001_Linear-Algebra/Syllabus/MMB453_Teaching-Plan.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem4/MMB453_Linear-Algebra/Unit-1/Class-Notes_Unit-1_2022-23.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem4/MMBSMJ4001_Linear-Algebra/Unit-1/Class-Notes_Unit-1_2022-23.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem4/MMB453_Linear-Algebra/Unit-2/Class-Notes_Unit-2_2022-23.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem4/MMBSMJ4001_Linear-Algebra/Unit-2/Class-Notes_Unit-2_2022-23.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem4/MMB453_Linear-Algebra/Unit-3/Class-Notes_Unit-3_2022-23.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem4/MMBSMJ4001_Linear-Algebra/Unit-3/Class-Notes_Unit-3_2022-23.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem4/MMB453_Linear-Algebra/Unit-3/Class-Notes_Unit-3_2022-23_Incomplete.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem4/MMBSMJ4001_Linear-Algebra/Unit-3/Class-Notes_Unit-3_2022-23_Incomplete.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem4/MMB453_Linear-Algebra/Unit-4/Class-Notes_Unit-4_2022-23.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem4/MMBSMJ4001_Linear-Algebra/Unit-4/Class-Notes_Unit-4_2022-23.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem4/MMB453_Linear-Algebra/Unit-4/Class-Notes_Unit-4_2022-23_Incomplete.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem4/MMBSMJ4001_Linear-Algebra/Unit-4/Class-Notes_Unit-4_2022-23_Incomplete.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem1/STB151_Descriptive-Statistics/PYQs-and-Assignments/Z_Assignment-1_2021-22_Theory.pdf",
+   "to": "Faculty-of-Science/BSc-Statistics/Sem1/STBSMJ1001_Descriptive-Statistics/PYQs-and-Assignments/Z_Assignment-1_2021-22_Theory_STB-151.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem1/STB151_Descriptive-Statistics/Syllabus/STB151_Syllabus_2015-16.pdf",
+   "to": "Faculty-of-Science/BSc-Statistics/Sem1/STBSMJ1001_Descriptive-Statistics/Syllabus/STB151_Old-Syllabus_2015-16.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem1/STB151_Descriptive-Statistics/Unit-1/Notes_Unit-1-Basic-Concepts-and-Presentation.pdf",
+   "to": "Faculty-of-Science/BSc-Statistics/Sem1/STBSMJ1001_Descriptive-Statistics/Unit-1/Notes_Unit-1-Basic-Concepts-and-Presentation.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem1/STB151_Descriptive-Statistics/Unit-1/Notes_Unit-1-Theory-of-Attributes.pdf",
+   "to": "Faculty-of-Science/BSc-Statistics/Sem1/STBSMJ1001_Descriptive-Statistics/Unit-4/Notes_Unit-1-Theory-of-Attributes.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem1/STB151_Descriptive-Statistics/Unit-2/Notes_Unit-2-Measures-of-Central-Tendency.pdf",
+   "to": "Faculty-of-Science/BSc-Statistics/Sem1/STBSMJ1001_Descriptive-Statistics/Unit-2/Notes_Unit-2-Measures-of-Central-Tendency.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem1/STB151_Descriptive-Statistics/Unit-2/Notes_Unit-2-Measures-of-Dispersion.pdf",
+   "to": "Faculty-of-Science/BSc-Statistics/Sem1/STBSMJ1001_Descriptive-Statistics/Unit-2/Notes_Unit-2-Measures-of-Dispersion.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem1/STB151_Descriptive-Statistics/Unit-2/Notes_Unit-2-Moments-Skewness-and-Kurtosis.pdf",
+   "to": "Faculty-of-Science/BSc-Statistics/Sem1/STBSMJ1001_Descriptive-Statistics/Unit-2/Notes_Unit-2-Moments-Skewness-and-Kurtosis.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem1/STB151_Descriptive-Statistics/Unit-3/Notes_Unit-3-Correlation.pdf",
+   "to": "Faculty-of-Science/BSc-Statistics/Sem1/STBSMJ1001_Descriptive-Statistics/Unit-3/Notes_Unit-3-Correlation.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem1/STB151_Descriptive-Statistics/Unit-3/Notes_Unit-3_Curve-Fitting.pdf",
+   "to": "Faculty-of-Science/BSc-Statistics/Sem1/STBSMJ1001_Descriptive-Statistics/Unit-4/Notes_Unit-3_Curve-Fitting.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem1/STB151_Descriptive-Statistics/Unit-3/Notes_Unit-3_Regression-Analysis.pdf",
+   "to": "Faculty-of-Science/BSc-Statistics/Sem1/STBSMJ1001_Descriptive-Statistics/Unit-4/Notes_Unit-3_Regression-Analysis.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem1/STB151_Descriptive-Statistics/Unit-4/Notes_Unit-4_Index-Numbers.pdf",
+   "to": "Faculty-of-Science/BSc-Statistics/Sem1/STBSMJ1001_Descriptive-Statistics/Unit-4/Notes_Unit-4_Index-Numbers.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem1/STB1P1_Lab-Course-Descriptive-Statistics/Records/Z_Assignment-1_2021-22_Unit-2.pdf",
+   "to": "Faculty-of-Science/BSc-Statistics/Sem1/STBSMJ1P01_LAB-I-STBSMJ1001/Records/Z_Assignment-1_2021-22_Unit-2.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem1/STB1P1_Lab-Course-Descriptive-Statistics/Records/Z_Assignment-1_2021-22_Unit-3.pdf",
+   "to": "Faculty-of-Science/BSc-Statistics/Sem1/STBSMJ1P01_LAB-I-STBSMJ1001/Records/Z_Assignment-1_2021-22_Unit-3.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem1/STB1P1_Lab-Course-Descriptive-Statistics/Records/Z_Assignment-1_2021-22_Unit-4.pdf",
+   "to": "Faculty-of-Science/BSc-Statistics/Sem1/STBSMJ1P01_LAB-I-STBSMJ1001/Records/Z_Assignment-1_2021-22_Unit-4.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem1/STB1P1_Lab-Course-Descriptive-Statistics/Records/Z_Assignment-2_2021-22_Unit-2.pdf",
+   "to": "Faculty-of-Science/BSc-Statistics/Sem1/STBSMJ1P01_LAB-I-STBSMJ1001/Records/Z_Assignment-2_2021-22_Unit-2.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem1/STB1P1_Lab-Course-Descriptive-Statistics/Records/Z_Assignment-2_2021-22_Unit-3.pdf",
+   "to": "Faculty-of-Science/BSc-Statistics/Sem1/STBSMJ1P01_LAB-I-STBSMJ1001/Records/Z_Assignment-2_2021-22_Unit-3.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem1/STB1P1_Lab-Course-Descriptive-Statistics/Records/Z_Assignment-3_2021-22_Unit-2.pdf",
+   "to": "Faculty-of-Science/BSc-Statistics/Sem1/STBSMJ1P01_LAB-I-STBSMJ1001/Records/Z_Assignment-3_2021-22_Unit-2.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem1/STB1P1_Lab-Course-Descriptive-Statistics/Records/Z_Assignment-4_2021-22_Unit-2.pdf",
+   "to": "Faculty-of-Science/BSc-Statistics/Sem1/STBSMJ1P01_LAB-I-STBSMJ1001/Records/Z_Assignment-4_2021-22_Unit-2.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem1/STB1P1_Lab-Course-Descriptive-Statistics/Records/Z_Assignment-5_2021-22_Unit-2.pdf",
+   "to": "Faculty-of-Science/BSc-Statistics/Sem1/STBSMJ1P01_LAB-I-STBSMJ1001/Records/Z_Assignment-5_2021-22_Unit-2.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem1/STB1P1_Lab-Course-Descriptive-Statistics/Records/Z_Lab-Assignment-1_2021-22_Unit-1.pdf",
+   "to": "Faculty-of-Science/BSc-Statistics/Sem1/STBSMJ1P01_LAB-I-STBSMJ1001/Records/Z_Lab-Assignment-1_2021-22_Unit-1.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem1/STB1P1_Lab-Course-Descriptive-Statistics/Records/Z_Lab-Assignment-2_2021-22_Unit-1.pdf",
+   "to": "Faculty-of-Science/BSc-Statistics/Sem1/STBSMJ1P01_LAB-I-STBSMJ1001/Records/Z_Lab-Assignment-2_2021-22_Unit-1.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem1/STB1P1_Lab-Course-Descriptive-Statistics/Syllabus/STB1P1_Syllabus_2015-16.pdf",
+   "to": "Faculty-of-Science/BSc-Statistics/Sem1/STBSMJ1P01_LAB-I-STBSMJ1001/Syllabus/STB1P1_Old-Syllabus_2015-16.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem2/STB251_Probability-and-Probability-Distributions/PYQs-and-Assignments/Mid-Sem-1_2021-22_Solution.pdf",
+   "to": "Faculty-of-Science/BSc-Statistics/Sem2/STBSMN2003_Probability-and-Probability-Distributions/PYQs-and-Assignments/Mid-Sem-1_2021-22_Solution_STB-251.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem2/STB251_Probability-and-Probability-Distributions/PYQs-and-Assignments/Mid-Sem-2_2021-22.pdf",
+   "to": "Faculty-of-Science/BSc-Statistics/Sem2/STBSMN2003_Probability-and-Probability-Distributions/PYQs-and-Assignments/Mid-Sem-2_2021-22_STB-251.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem2/STB251_Probability-and-Probability-Distributions/PYQs-and-Assignments/Sem-End_2021-22_STB-251.pdf",
+   "to": "Faculty-of-Science/BSc-Statistics/Sem2/STBSMN2003_Probability-and-Probability-Distributions/PYQs-and-Assignments/Sem-End_2021-22_STB-251.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem2/STB251_Probability-and-Probability-Distributions/Syllabus/STB251_Syllabus.pdf",
+   "to": "Faculty-of-Science/BSc-Statistics/Sem2/STBSMN2003_Probability-and-Probability-Distributions/Syllabus/STB251_Old-Syllabus.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem2/STB251_Probability-and-Probability-Distributions/Unit-1/Notes_Unit-1_Basic-Concepts-and-Definition-of-Probability.pdf",
+   "to": "Faculty-of-Science/BSc-Statistics/Sem2/STBSMN2003_Probability-and-Probability-Distributions/Unit-1/Notes_Unit-1_Basic-Concepts-and-Definition-of-Probability.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem2/STB251_Probability-and-Probability-Distributions/Unit-1/Notes_Unit-1_Conditional-Probability-and-Multiplication-Theorem.pdf",
+   "to": "Faculty-of-Science/BSc-Statistics/Sem2/STBSMN2003_Probability-and-Probability-Distributions/Unit-1/Notes_Unit-1_Conditional-Probability-and-Multiplication-Theorem.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem2/STB251_Probability-and-Probability-Distributions/Unit-1/Notes_Unit-1_Probability-of-Events.pdf",
+   "to": "Faculty-of-Science/BSc-Statistics/Sem2/STBSMN2003_Probability-and-Probability-Distributions/Unit-1/Notes_Unit-1_Probability-of-Events.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem2/STB251_Probability-and-Probability-Distributions/Unit-1/Notes_Unit-1_Total-Probability-and-Bayes-Theorem.pdf",
+   "to": "Faculty-of-Science/BSc-Statistics/Sem2/STBSMN2003_Probability-and-Probability-Distributions/Unit-1/Notes_Unit-1_Total-Probability-and-Bayes-Theorem.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem2/STB251_Probability-and-Probability-Distributions/Unit-2/Notes_Unit-2_One-Dimensional-Random-Variable.pdf",
+   "to": "Faculty-of-Science/BSc-Statistics/Sem2/STBSMN2003_Probability-and-Probability-Distributions/Unit-2/Notes_Unit-2_One-Dimensional-Random-Variable.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem2/STB251_Probability-and-Probability-Distributions/Unit-2/Notes_Unit-2_Two-Dimensional-Random-Variable.pdf",
+   "to": "Faculty-of-Science/BSc-Statistics/Sem2/STBSMN2003_Probability-and-Probability-Distributions/Unit-2/Notes_Unit-2_Two-Dimensional-Random-Variable.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem2/STB251_Probability-and-Probability-Distributions/Unit-3/Notes_Unit-3_Expectation-of-Two-Dimensional-Random-Variables.pdf",
+   "to": "Faculty-of-Science/BSc-Statistics/Sem2/STBSMN2003_Probability-and-Probability-Distributions/Unit-3/Notes_Unit-3_Expectation-of-Two-Dimensional-Random-Variables.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem2/STB251_Probability-and-Probability-Distributions/Unit-3/Notes_Unit-3_Generating-Functions.pdf",
+   "to": "Faculty-of-Science/BSc-Statistics/Sem2/STBSMN2003_Probability-and-Probability-Distributions/Unit-3/Notes_Unit-3_Generating-Functions.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem2/STB251_Probability-and-Probability-Distributions/Unit-3/Notes_Unit-3_Mathematical-Expectation.pdf",
+   "to": "Faculty-of-Science/BSc-Statistics/Sem2/STBSMN2003_Probability-and-Probability-Distributions/Unit-3/Notes_Unit-3_Mathematical-Expectation.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem2/STB251_Probability-and-Probability-Distributions/Unit-4/Notes_Unit-4-Beta-Distribution.pdf",
+   "to": "Faculty-of-Science/BSc-Statistics/Sem2/STBSMN2003_Probability-and-Probability-Distributions/Unit-4/Notes_Unit-4-Beta-Distribution.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem2/STB251_Probability-and-Probability-Distributions/Unit-4/Notes_Unit-4-Gamma-Distribution.pdf",
+   "to": "Faculty-of-Science/BSc-Statistics/Sem2/STBSMN2003_Probability-and-Probability-Distributions/Unit-4/Notes_Unit-4-Gamma-Distribution.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem2/STB251_Probability-and-Probability-Distributions/Unit-4/Notes_Unit-4-Hypergeometric-Distribution.pdf",
+   "to": "Faculty-of-Science/BSc-Statistics/Sem2/STBSMN2003_Probability-and-Probability-Distributions/Unit-4/Notes_Unit-4-Hypergeometric-Distribution.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem2/STB251_Probability-and-Probability-Distributions/Unit-4/Notes_Unit-4-Normal-Distribution.pdf",
+   "to": "Faculty-of-Science/BSc-Statistics/Sem2/STBSMN2003_Probability-and-Probability-Distributions/Unit-4/Notes_Unit-4-Normal-Distribution.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem2/STB251_Probability-and-Probability-Distributions/Unit-4/Notes_Unit-4-Poisson-Distribution.pdf",
+   "to": "Faculty-of-Science/BSc-Statistics/Sem2/STBSMN2003_Probability-and-Probability-Distributions/Unit-4/Notes_Unit-4-Poisson-Distribution.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem2/STB251_Probability-and-Probability-Distributions/Unit-4/Notes_Unit-4-Uniform-Distribution.pdf",
+   "to": "Faculty-of-Science/BSc-Statistics/Sem2/STBSMN2003_Probability-and-Probability-Distributions/Unit-4/Notes_Unit-4-Uniform-Distribution.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem2/STB251_Probability-and-Probability-Distributions/Unit-4/Notes_Unit-4_Binomial-Distribution.pdf",
+   "to": "Faculty-of-Science/BSc-Statistics/Sem2/STBSMN2003_Probability-and-Probability-Distributions/Unit-4/Notes_Unit-4_Binomial-Distribution.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem2/STB251_Probability-and-Probability-Distributions/Unit-4/Notes_Unit-4_Exponential-Distribution.pdf",
+   "to": "Faculty-of-Science/BSc-Statistics/Sem2/STBSMN2003_Probability-and-Probability-Distributions/Unit-4/Notes_Unit-4_Exponential-Distribution.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem2/STB251_Probability-and-Probability-Distributions/Unit-4/Notes_Unit-4_Geometric-Distribution.pdf",
+   "to": "Faculty-of-Science/BSc-Statistics/Sem2/STBSMN2003_Probability-and-Probability-Distributions/Unit-4/Notes_Unit-4_Geometric-Distribution.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem2/STB251_Probability-and-Probability-Distributions/Unit-4/Notes_Unit-4_Negative-Binomial-Distribution.pdf",
+   "to": "Faculty-of-Science/BSc-Statistics/Sem2/STBSMN2003_Probability-and-Probability-Distributions/Unit-4/Notes_Unit-4_Negative-Binomial-Distribution.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem2/STB2P1_Lab-Course-Probability/PYQs-and-Assignments/Mid-Sem-2_2021-22_Practical.pdf",
+   "to": "Faculty-of-Science/BSc-Statistics/Sem2/STBSMN2P02_LAB-II-STBSMN2003/PYQs-and-Assignments/Mid-Sem-2_2021-22_Practical_STB-2P1.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem2/STB2P1_Lab-Course-Probability/Syllabus/STB2P1_Syllabus.pdf",
+   "to": "Faculty-of-Science/BSc-Statistics/Sem2/STBSMN2P02_LAB-II-STBSMN2003/Syllabus/STB2P1_Old-Syllabus.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem3/STB351_Sampling-Distributions/PYQs-and-Assignments/Sem-End_2022-23_6689.pdf",
+   "to": "Faculty-of-Science/BSc-Statistics/Sem3/STBSMJ3001_Statistical-Inference/PYQs-and-Assignments/Sem-End_2022-23_6689_STB-351.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem3/STB351_Sampling-Distributions/PYQs-and-Assignments/Z_Sessional-1_2022-23_STB351.pdf",
+   "to": "Faculty-of-Science/BSc-Statistics/Sem3/STBSMJ3001_Statistical-Inference/PYQs-and-Assignments/Z_Sessional-1_2022-23_STB351.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem3/STB351_Sampling-Distributions/PYQs-and-Assignments/Z_Sessional-2_2022-23_STB351.pdf",
+   "to": "Faculty-of-Science/BSc-Statistics/Sem3/STBSMJ3001_Statistical-Inference/PYQs-and-Assignments/Z_Sessional-2_2022-23_STB351.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem3/STB351_Sampling-Distributions/Syllabus/STB351_Syllabus_2020-21.pdf",
+   "to": "Faculty-of-Science/BSc-Statistics/Sem3/STBSMJ3001_Statistical-Inference/Syllabus/STB351_Old-Syllabus_2020-21.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem3/STB351_Sampling-Distributions/Unit-1/Notes_Unit-1_2022-23.pdf",
+   "to": "Faculty-of-Science/BSc-Statistics/Sem3/STBSMJ3001_Statistical-Inference/Unit-1/Notes_Unit-1_2022-23.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem3/STB351_Sampling-Distributions/Unit-2/Class-Notes_Unit-2.pdf",
+   "to": "Faculty-of-Science/BSc-Statistics/Sem3/STBSMJ3001_Statistical-Inference/Unit-2/Class-Notes_Unit-2.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem3/STB351_Sampling-Distributions/Unit-3/Class-Notes_Unit-3.pdf",
+   "to": "Faculty-of-Science/BSc-Statistics/Sem3/STBSMJ3001_Statistical-Inference/Unit-3/Class-Notes_Unit-3.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem3/STB351_Sampling-Distributions/Unit-4/Class-Notes_Unit-4.pdf",
+   "to": "Faculty-of-Science/BSc-Statistics/Sem3/STBSMJ3001_Statistical-Inference/Unit-4/Class-Notes_Unit-4.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem3/STB3P1_Lab-Course-Sampling-Distributions/PYQs-and-Assignments/Z_Sessional_2022-23_STB3P1.pdf",
+   "to": "Faculty-of-Science/BSc-Statistics/Sem3/STBSMJ3P03_LAB-III-STBSMJ3001/PYQs-and-Assignments/Z_Sessional_2022-23_STB3P1.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem3/STB3P1_Lab-Course-Sampling-Distributions/Syllabus/STB3P1_Syllabus_2020-21.pdf",
+   "to": "Faculty-of-Science/BSc-Statistics/Sem3/STBSMJ3P03_LAB-III-STBSMJ3001/Syllabus/STB3P1_Old-Syllabus_2020-21.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem4/STB451_Survey-Sampling-and-Indian-Official-Statistics/PYQs-and-Assignments/Sem-End_2022-23_STB451.pdf",
+   "to": "Faculty-of-Science/BSc-Statistics/Sem4/STBSMN4003_Sampling-Techniques-and-Indian-Official-Statistics/PYQs-and-Assignments/Sem-End_2022-23_STB451.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem4/STB451_Survey-Sampling-and-Indian-Official-Statistics/PYQs-and-Assignments/Z_Sessional-Test-1_2022-23_STB-451.pdf",
+   "to": "Faculty-of-Science/BSc-Statistics/Sem4/STBSMN4003_Sampling-Techniques-and-Indian-Official-Statistics/PYQs-and-Assignments/Z_Sessional-Test-1_2022-23_STB-451.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem4/STB451_Survey-Sampling-and-Indian-Official-Statistics/Syllabus/STB451_Syllabus.pdf",
+   "to": "Faculty-of-Science/BSc-Statistics/Sem4/STBSMN4003_Sampling-Techniques-and-Indian-Official-Statistics/Syllabus/STB451_Old-Syllabus.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem4/STB451_Survey-Sampling-and-Indian-Official-Statistics/Unit-1/Notes_Unit-1_2022-23.pdf",
+   "to": "Faculty-of-Science/BSc-Statistics/Sem4/STBSMN4003_Sampling-Techniques-and-Indian-Official-Statistics/Unit-1/Notes_Unit-1_2022-23.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem4/STB451_Survey-Sampling-and-Indian-Official-Statistics/Unit-2/Notes_Unit-2_2022-23.pdf",
+   "to": "Faculty-of-Science/BSc-Statistics/Sem4/STBSMN4003_Sampling-Techniques-and-Indian-Official-Statistics/Unit-2/Notes_Unit-2_2022-23.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem4/STB451_Survey-Sampling-and-Indian-Official-Statistics/Unit-3/Notes_Unit-3_2022-23.pdf",
+   "to": "Faculty-of-Science/BSc-Statistics/Sem4/STBSMN4003_Sampling-Techniques-and-Indian-Official-Statistics/Unit-3/Notes_Unit-3_2022-23.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem4/STB451_Survey-Sampling-and-Indian-Official-Statistics/Unit-4/Notes_Unit-4_2022-23.pdf",
+   "to": "Faculty-of-Science/BSc-Statistics/Sem4/STBSMN4003_Sampling-Techniques-and-Indian-Official-Statistics/Unit-4/Notes_Unit-4_2022-23.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem4/STB4P1_Lab-Course-Survey-Sampling/Syllabus/STB4P1_Syllabus.pdf",
+   "to": "Faculty-of-Science/BSc-Statistics/Sem4/STBSMN4P04_LAB-IV-STBSMN4003/Syllabus/STB4P1_Old-Syllabus.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem4/GGB491_Basics-of-Geography/Complete-Notes/Notes_All-4-Units.pdf",
+   "to": "Faculty-of-Science/BSc-Geography/Sem1/GGBSGE1004_Basics-of-Geography/Complete-Notes/Notes_All-4-Units.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem4/GGB491_Basics-of-Geography/PYQs-and-Assignments/Sem-End_2022-23.pdf",
+   "to": "Faculty-of-Science/BSc-Geography/Sem1/GGBSGE1004_Basics-of-Geography/PYQs-and-Assignments/Sem-End_2022-23_GGB-491.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem4/GGB491_Basics-of-Geography/Syllabus/GGB491_Syllabus.jpg",
+   "to": "Faculty-of-Science/BSc-Geography/Sem1/GGBSGE1004_Basics-of-Geography/Syllabus/GGB491_Old-Syllabus.jpg"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem1/EUB152_Urdu-Course-B1/Syllabus/EUB152-EUB252_Syllabus.pdf",
+   "to": "Faculty-of-Science/BCA/_Old-Syllabus-Subjects/EUB152_Urdu-Course-B1/Syllabus/EUB152-EUB252_Syllabus.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem2/EUB252_Urdu-Course-B2/PYQs-and-Assignments/Sem-End_2021-22.pdf",
+   "to": "Faculty-of-Science/BCA/_Old-Syllabus-Subjects/EUB252_Urdu-Course-B2/PYQs-and-Assignments/Sem-End_2021-22_EUB-252.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem1/SUB199_Sunni-Theology-I/Syllabus/SUB199_Syllabus.pdf",
+   "to": "Faculty-of-Science/BCA/_Old-Syllabus-Subjects/SUB199_Sunni-Theology-I/Syllabus/SUB199_Old-Syllabus.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem2/SUB299_Sunni-Theology-II/PYQs-and-Assignments/Sem-End_2021-22.pdf",
+   "to": "Faculty-of-Science/BCA/_Old-Syllabus-Subjects/SUB299_Sunni-Theology-II/PYQs-and-Assignments/Sem-End_2021-22_SUB-299.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem3/EVB351_Environmental-Studies/Complete-Notes/Notes_All-4-Units.pdf",
+   "to": "Faculty-of-Science/BCA/_Old-Syllabus-Subjects/EVB351_Environmental-Studies/Complete-Notes/Notes_All-4-Units.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem3/EVB351_Environmental-Studies/PYQs-and-Assignments/Sem-End_2022-23.pdf",
+   "to": "Faculty-of-Science/BCA/_Old-Syllabus-Subjects/EVB351_Environmental-Studies/PYQs-and-Assignments/Sem-End_2022-23_EVB-351.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BCA/Sem3/EVB351_Environmental-Studies/Syllabus/EVB351_Syllabus.pdf",
+   "to": "Faculty-of-Science/BCA/_Old-Syllabus-Subjects/EVB351_Environmental-Studies/Syllabus/EVB351_Old-Syllabus.pdf"
+  }
+ ]
+}

@@ -287,8 +287,8 @@ def job_publish(_sid=None, mode=None):
     cfg = settings()
     try:
         log(f"Publishing {', '.join(s['id'] for s in subs) or 'the archive and site as they are'}" + (f" + {len(merged)} duplicate merge(s)" if merged else ""))
-        run([PY, "tools/hf_publish.py", "scan"], log)
         for _ in range(30):
+            run([PY, "tools/hf_publish.py", "scan"], log)   # each round: files added meanwhile get checked too
             _, out = run([PY, "tools/hf_publish.py", "push", "--batch-mb", "80", "--no-delete", "--budget", "900"], log)
             if "in sync" in out:
                 break

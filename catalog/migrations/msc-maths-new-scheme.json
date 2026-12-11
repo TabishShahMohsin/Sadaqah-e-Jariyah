@@ -1,0 +1,25 @@
+{
+ "tag": "msc-maths-new-scheme",
+ "drop": [
+  "msc-maths-cbcs"
+ ],
+ "map": {
+  "Faculty-of-Science/MSc-Mathematics/Sem1/MMM1006_Ordinary-Differential-Equations": "Faculty-of-Science/BSc-Mathematics/Sem7/MMBSMJ7101_Theory-of-Ordinary-Differential-Equations",
+  "Faculty-of-Science/MSc-Mathematics/Sem1/MMM1008_Advanced-Real-Analysis": "Faculty-of-Science/BSc-Mathematics/Sem5/MMBSMJ5003_Mathematical-Analysis",
+  "Faculty-of-Science/MSc-Mathematics/Sem1/MMM1009_General-Topology": "Faculty-of-Science/BSc-Mathematics/Sem8/MMBSMJ8001_General-Topology",
+  "Faculty-of-Science/MSc-Mathematics/Sem1/MMM1011_Functional-Analysis": "Faculty-of-Science/BSc-Mathematics/Sem7/MMBSMJ7002_Functional-Analysis",
+  "Faculty-of-Science/MSc-Mathematics/Sem1/MMM1013_Advanced-Linear-Algebra": "Faculty-of-Science/BSc-Mathematics/Sem7/MMBSMJ7001_Advanced-Group-Theory-and-Linear-Algebra",
+  "Faculty-of-Science/MSc-Mathematics/Sem2/MMM2005_Partial-Differential-Equations": "Faculty-of-Science/MSc-Mathematics/Electives/MMMSMJ1E01_Advanced-Partial-Differential-Equations",
+  "Faculty-of-Science/MSc-Mathematics/Sem2/MMM2010_Differentiable-Manifolds": "Faculty-of-Science/BSc-Mathematics/Sem8/MMBSMJ8002_Differentiable-Manifolds",
+  "Faculty-of-Science/MSc-Mathematics/Sem2/MMM2011_Advanced-Theory-of-Groups-and-Fields": "Faculty-of-Science/BSc-Mathematics/Sem8/MMBSMJ8003_Advanced-Field-Theory",
+  "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics": "Faculty-of-Science/BSc-Mathematics/Sem6/MMBSXO6005_Mechanics",
+  "Faculty-of-Science/MSc-Mathematics/Electives/MMM4016_Structures-on-Manifolds": "Faculty-of-Science/MSc-Mathematics/Electives/MMMSMJ1E05_Riemannian-Geometry",
+  "Faculty-of-Science/MSc-Mathematics/Electives/MMM4017_Special-Functions-and-Lie-Theory": "Faculty-of-Science/BSc-Mathematics/Sem7/MMBSMJ7E03_Orthogonal-Polynomial-and-Special-Functions",
+  "Faculty-of-Science/MSc-Mathematics/Sem2/MMM2008_Algebraic-Topology": "Faculty-of-Science/MSc-Mathematics/_Old-Syllabus-Subjects/MMM2008_Algebraic-Topology",
+  "Faculty-of-Science/MSc-Mathematics/Electives/MMM3016_Wavelet-Analysis": "Faculty-of-Science/MSc-Mathematics/_Old-Syllabus-Subjects/MMM3016_Wavelet-Analysis",
+  "Faculty-of-Science/MSc-Mathematics/Electives/MMM4021_Advanced-Discrete-Mathematics": "Faculty-of-Science/MSc-Mathematics/_Old-Syllabus-Subjects/MMM4021_Advanced-Discrete-Mathematics",
+  "Faculty-of-Science/MSc-Mathematics/Sem4/MMM4071_Project": "Faculty-of-Science/MSc-Mathematics/_Old-Syllabus-Subjects/MMM4071_Project",
+  "Faculty-of-Science/MSc-Mathematics/Sem4/MMM4072_Viva-Voce": "Faculty-of-Science/MSc-Mathematics/_Old-Syllabus-Subjects/MMM4072_Viva-Voce"
+ },
+ "note": "The two-year M.A./M.Sc. Mathematics (CBCS, MMM-xxxx) is replaced by the 2026 structure. Material of its courses is carried into today's course on the same topic: the M.Sc. course, else the 4th-year B.Sc. (Hons.) course, else the B.Sc. course that teaches it; courses with no successor stay under _Old-Syllabus-Subjects."
+}

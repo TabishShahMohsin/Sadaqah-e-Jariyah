@@ -504,6 +504,14 @@ def recent_contributions(pub, limit=12):
     return out[:limit]
 
 
+def live_programmes(pg, view):
+    """A programme's official PDFs are linked only once they are published (else the link would be 'Entry not found')."""
+    if pg:
+        for p in pg.get("programmes", []):
+            p["official"] = [o for o in p.get("official", []) if o in view]
+    return pg
+
+
 def build_index(state, scan, repo_id, root=REPO, ref=None):
     import build_index as bi
     pub, left, unscanned = select(state, scan, root)
@@ -517,7 +525,7 @@ def build_index(state, scan, repo_id, root=REPO, ref=None):
             view[p] = e
     idx = {"name": "Sadaqah-e-Jariyah", "version": 1, "generated": sej.now_iso(),
            "fileBase": f"https://huggingface.co/datasets/{repo_id}/resolve/{ref or pinned_ref(repo_id)}/",
-           "programmes": bi.programmes(root), "sources": bi.sources(root), "root": sej.build_tree(view)}
+           "programmes": live_programmes(bi.programmes(root), view), "sources": bi.sources(root), "root": sej.build_tree(view)}
     idx["contribs"] = recent_contributions(pub)
     try:                                         # merged duplicates: their old addresses lead to the kept file
         import dupes

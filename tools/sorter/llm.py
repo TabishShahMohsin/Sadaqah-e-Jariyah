@@ -49,7 +49,7 @@ def client(**over):
     if prov == "anthropic":
         return AnthropicClient(key, model)
     c = OpenAIClient(cfg.get("base_url") or BASES[prov], key, model, prov)
-    c.vision = cfg.get("vision", not ((prov == "groq" and "gpt-oss" in model) or (prov == "deepseek" and "flash" not in model)))
+    c.vision = cfg.get("vision", not (prov == "groq" and "gpt-oss" in model))   # DeepSeek V4 (deepseek-chat) reads images
     c.lean = cfg.get("lean", prov == "groq")                     # free tiers: short prompts
     c.budget = int(cfg.get("max_request_tokens", 7000 if prov == "groq" else 0))
     return c

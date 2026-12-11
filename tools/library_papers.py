@@ -9,6 +9,7 @@ to <course>/PYQs-and-Assignments/Sem-End_<YYYY-YY>[_<CODE>].pdf.
     python3 tools/library_papers.py ocr      # read page headers (resumable, stops after --budget seconds)
     python3 tools/library_papers.py plan     # decide where every paper goes  -> .sej-cache/library-plan.json + report
     python3 tools/library_papers.py apply    # write the papers (never overwrites; skips years a course already has)
+    python3 tools/library_papers.py sets --write   # also keep each source file whole in <programme>/_General-PYQs
 
 Source PDFs: _Sources/Library-Papers/SEJPYQ_<BT|BE|BA>_<prog>_S<sem>_<YYYY-YY>.pdf   (BA_ARCH: B.Arch)
 """
@@ -379,14 +380,59 @@ def cmd_apply(a):
     print(f"wrote {made} papers")
 
 
+DEG_LABEL = {"BT": "B-Tech", "BE": "B-E", "BA": "B-Arch", "MT": "M-Tech", "MA": "M-Arch", "MP": "M-Plan", "MS": "M-Sc"}
+
+
+def cmd_sets(a):
+    """Every library file as it was posted (all papers of one semester's exam together), next to the per-course
+    papers: <programme>/_General-PYQs/<Degree>-<prog>_Sem<N>_Sem-End_<YYYY-YY>_All-Papers.pdf."""
+    import hashlib
+    import shutil
+    sys.path.insert(0, HERE)
+    import sej
+    st = sej.load_state()
+    ops = []
+    for f in sorted(os.listdir(SRC)):
+        m = re.match(r"SEJPYQ_(BT|BE|BA|MT|MA|MP|MS)_(.+?)_S(\d+)_(\d{4}-\d{2}|unknown)(?:-(\d+))?\.pdf$", f)
+        if not m:
+            continue
+        deg, prog, sem, year, k = m.groups()
+        branch = PROG_BRANCH.get(prog, "")
+        if deg not in ("MT", "MA", "MP", "MS") and prog != "ARCH" and not branch:
+            continue
+        base = base_of(prog, branch, deg)
+        label = DEG_LABEL[deg] if deg in ("BA", "MA", "MP", "MS") else f"{DEG_LABEL[deg]}-{prog}"
+        dst = f"{base}/_General-PYQs/{label}_Sem{sem}_Sem-End_{year if year != 'unknown' else 'Year-Unknown'}{'_Set-' + k if k else ''}_All-Papers.pdf"
+        if dst in st:
+            continue
+        src = os.path.join(SRC, f)
+        b = open(src, "rb").read()
+        ops.append({"op": "add", "p": dst, "s": len(b), "h": hashlib.sha256(b).hexdigest(), "t": int(time.time()),
+                    "meta": {"credit": "Engineering College Library", "rights": "permission: Engineering College Library",
+                             "note": "The library's scan of this semester's end-semester papers, all courses together; each "
+                                     "paper is also in its course's PYQs-and-Assignments."}})
+        if a.write:
+            full = os.path.join(REPO, dst)
+            os.makedirs(os.path.dirname(full), exist_ok=True)
+            if not os.path.exists(full):
+                shutil.copyfile(src, full)
+        st[dst] = {}
+    print(len(ops), "whole-semester paper sets", "" if a.write else "(dry run: --write to add them)")
+    if a.write and ops:
+        print(sej.write_change(ops, {"kind": "official", "by": "maintainer", "credit": "Engineering College Library",
+                                     "note": "Whole-semester question-paper sets from the Engineering College Library"},
+                               "library-paper-sets"))
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", choices=["ocr", "plan", "apply"])
+    ap.add_argument("cmd", choices=["ocr", "plan", "apply", "sets"])
+    ap.add_argument("--write", action="store_true", help="sets: add the files (else a dry run)")
     ap.add_argument("--budget", type=float, default=150, help="seconds per ocr run")
     ap.add_argument("--workers", type=int, default=os.cpu_count() or 2)
     ap.add_argument("--only", default="", help="plan only source files whose name starts with this (e.g. SEJPYQ_BA_)")
     a = ap.parse_args()
-    {"ocr": cmd_ocr, "plan": cmd_plan, "apply": cmd_apply}[a.cmd](a)
+    {"ocr": cmd_ocr, "plan": cmd_plan, "apply": cmd_apply, "sets": cmd_sets}[a.cmd](a)
 
 
 if __name__ == "__main__":

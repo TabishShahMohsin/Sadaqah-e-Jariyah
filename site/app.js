@@ -142,7 +142,16 @@ const MOVED = [['BTech-and-BE', 'Faculty-of-Engineering-and-Technology/BTech-and
   ['Faculty-of-Science/BSc/Sem1/MMBSMN', 'Faculty-of-Science/BSc-Mathematics/Sem1/MMBSMN'],
   ['Faculty-of-Science/BSc/Sem1/STBSMJ', 'Faculty-of-Science/BSc-Statistics/Sem1/STBSMJ'],
   ['Faculty-of-Science/BSc', 'Faculty-of-Science/BSc-Statistics']];
-const moved = p => { for (const [a, b] of MOVED) if (p === a || p.startsWith(a + '/') || (a.endsWith('MN') || a.endsWith('MJ')) && p.startsWith(a)) return b + p.slice(a.length); return null; };
+const moved = p => {
+  for (const [a, b] of MOVED) if (p === a || p.startsWith(a + '/') || (a.endsWith('MN') || a.endsWith('MJ')) && p.startsWith(a)) return b + p.slice(a.length);
+  // an old scheme's course, carried into today's course (catalog/programmes.json "moved"): the same file if it kept
+  // its place, else the new course
+  for (const [a, b] of Object.entries(S.pg?.moved || {})) if (p === a || p.startsWith(a + '/')) {
+    const q = b + p.slice(a.length);
+    return S.nodes.has(q) || S.files.has(q) ? q : b;
+  }
+  return null;
+};
 const ancestors = node => { const a = []; for (let n = node; n && n.parent; n = n.parent) a.unshift(n); return a; };
 const courseOf = node => { for (let n = node; n; n = n.parent) if (n.course) return n; return null; };
 const hasCourses = node => node.d.some(d => d.course);
@@ -325,6 +334,17 @@ function card(d, i, kindLabel, small = false) {
   </a>`;
 }
 
+// the home page lists programmes compactly: degree, subject and files, many to a row
+function tile(d) {
+  const progs = progsOf(d).filter(p => p.published);
+  const listed = new Set(progs.flatMap(p => Object.values(p.semesters).flat().map(it => it.p)));
+  const cross = [...listed].filter(x => !x.startsWith(d.p + '/')).map(x => S.nodes.get(x)).filter(Boolean);
+  const nFiles = d.count + cross.reduce((a, n) => a + n.count, 0);
+  const [deg, ...rest] = label(d.n).split(' · ');
+  const name = rest.join(' · ');
+  return `<a class="ptile" href="${href(d.p)}">${name ? `<span class="pd">${esc(deg)}</span><span class="pn">${esc(name)}</span>` : `<span class="pn">${esc(deg)}</span>`}<span class="pf">${fmtNum(nFiles)} file${nFiles === 1 ? '' : 's'}</span></a>`;
+}
+
 /* ── views ──────────────────────────────────────────── */
 function homeView() {
   const r = S.root;
@@ -334,7 +354,10 @@ function homeView() {
   const umbrellas = tops.filter(d => !d.course && !hasCourses(d) && d.d.some(x => !x.course && x.d.length));
   const branches = tops.filter(d => !umbrellas.includes(d));
   const others = r.d.filter(d => d.n.startsWith('_'));
-  const recent = [...S.all].sort((a, b) => b.m - a.m).slice(0, 8);
+  // recently added: course files only (not whole-semester paper sets or curricula), one per course
+  const seen = new Set();
+  const recent = [...S.all].filter(f => !/\/_|\/Syllabus\//.test(f.p)).sort((a, b) => b.m - a.m)
+    .filter(f => { const c = courseOf(f.parent); const k = c ? c.p : f.parent.p; if (seen.has(k)) return false; seen.add(k); return true; }).slice(0, 8);
   return `
   <section class="hero">
     <div class="ripples" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
@@ -354,10 +377,12 @@ function homeView() {
     <div class="stat"><div class="num">${fmtNum(pyqs)}</div><div class="cap">PYQs & Assignments</div></div>
     <div class="stat"><div class="num">${(r.size / 1e9).toFixed(1)}<small>GB</small></div><div class="cap">${fmtNum(videos)} lecture videos</div></div>
   </section>
-  ${umbrellas.map(u => `<h2 class="label"><a href="${href(u.p)}">${esc(label(u.n))}</a></h2>
-  <div class="cards">${u.d.filter(d => !d.n.startsWith('_')).sort(branchOrder).map((d, i) => card(d, i, 'Programme')).join('')}</div>`).join('')}
-  ${branches.length ? `<h2 class="label">Branches</h2><div class="cards">${branches.map((d, i) => card(d, i, 'Branch')).join('')}</div>` : ''}
-  ${others.length ? `<h2 class="label">Other</h2><div class="cards">${others.map((d, i) => card(d, i, 'Folder', true)).join('')}</div>` : ''}
+  <section class="faculties">
+  ${umbrellas.map(u => `<div class="fac"><h2 class="label"><a href="${href(u.p)}">${esc(label(u.n))}</a></h2>
+  <div class="ptiles">${u.d.filter(d => !d.n.startsWith('_')).sort(branchOrder).map(tile).join('')}</div></div>`).join('')}
+  ${branches.length ? `<div class="fac"><h2 class="label">Branches</h2><div class="ptiles">${branches.map(tile).join('')}</div></div>` : ''}
+  </section>
+  ${others.length ? `<p class="others">Also: ${others.map(d => `<a href="${href(d.p)}">${esc(label(d.n))}</a>`).join(' · ')}</p>` : ''}
   <a class="cta hud" href="${href('contribute')}"><span class="eyebrow"><span class="pulse"></span> Contribute</span><span class="cta-t">Have notes, past papers or lab work? Drop them here and they’ll be sorted into the right course.</span><span class="go">→</span></a>
   <h2 class="label">Recently added</h2>
   ${fileRows(recent, { ctx: true })}`;

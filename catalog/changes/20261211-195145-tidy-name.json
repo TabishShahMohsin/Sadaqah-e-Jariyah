@@ -1,0 +1,16 @@
+{
+ "id": "20261211-195145-tidy-name",
+ "created": "2026-12-11T19:51:45+00:00",
+ "source": {
+  "kind": "reorganise",
+  "by": "maintainer",
+  "note": "a converted deck's name kept its old .pptx"
+ },
+ "ops": [
+  {
+   "op": "move",
+   "from": "Faculty-of-Commerce/BCom/Sem6/CMBCXO6004_Organizational-Behaviour/Unit-1/Lecture-Slides_Groups.pptx.pdf",
+   "to": "Faculty-of-Commerce/BCom/Sem6/CMBCXO6004_Organizational-Behaviour/Unit-1/Lecture-Slides_Groups.pdf"
+  }
+ ]
+}

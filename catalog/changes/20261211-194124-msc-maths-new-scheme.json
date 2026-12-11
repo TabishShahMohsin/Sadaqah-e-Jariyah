@@ -1,0 +1,321 @@
+{
+ "id": "20261211-194124-msc-maths-new-scheme",
+ "created": "2026-12-11T19:41:24+00:00",
+ "source": {
+  "kind": "reorganise",
+  "by": "maintainer",
+  "note": "The two-year M.A./M.Sc. Mathematics (CBCS, MMM-xxxx) is replaced by the 2026 structure. Material of its courses is carried into today's course on the same topic: the M.Sc. course, else the 4th-year B.Sc. (Hons.) course, else the B.Sc. course that teaches it; courses with no successor stay under _Old-Syllabus-Subjects."
+ },
+ "ops": [
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MSc-Mathematics/Sem1/MMM1006_Ordinary-Differential-Equations/Syllabus/MMM1006_Syllabus_2019-20.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem7/MMBSMJ7101_Theory-of-Ordinary-Differential-Equations/Syllabus/MMM1006_Old-Syllabus_2019-20.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MSc-Mathematics/Sem1/MMM1008_Advanced-Real-Analysis/Complete-Notes/Lecture-01_Real-Analysis_page-2.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem5/MMBSMJ5003_Mathematical-Analysis/Unit-4/Lecture-01_Real-Analysis_page-2.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MSc-Mathematics/Sem1/MMM1008_Advanced-Real-Analysis/Complete-Notes/Lecture-01_Real-Analysis_page-3.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem5/MMBSMJ5003_Mathematical-Analysis/Unit-4/Lecture-01_Real-Analysis_page-3.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MSc-Mathematics/Sem1/MMM1008_Advanced-Real-Analysis/Complete-Notes/Lecture-01_Real-Analysis_page-4.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem5/MMBSMJ5003_Mathematical-Analysis/Unit-4/Lecture-01_Real-Analysis_page-4.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MSc-Mathematics/Sem1/MMM1008_Advanced-Real-Analysis/Complete-Notes/Lecture-02_Real-Analysis_page-1.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem5/MMBSMJ5003_Mathematical-Analysis/Unit-4/Lecture-02_Real-Analysis_page-1.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MSc-Mathematics/Sem1/MMM1008_Advanced-Real-Analysis/Complete-Notes/Lecture-02_Real-Analysis_page-2.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem5/MMBSMJ5003_Mathematical-Analysis/Unit-4/Lecture-02_Real-Analysis_page-2.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MSc-Mathematics/Sem1/MMM1008_Advanced-Real-Analysis/Complete-Notes/Lecture-02_Real-Analysis_page-3.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem5/MMBSMJ5003_Mathematical-Analysis/Unit-4/Lecture-02_Real-Analysis_page-3.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MSc-Mathematics/Sem1/MMM1008_Advanced-Real-Analysis/Complete-Notes/Lecture-02_Real-Analysis_page-4.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem5/MMBSMJ5003_Mathematical-Analysis/Unit-4/Lecture-02_Real-Analysis_page-4.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MSc-Mathematics/Sem1/MMM1008_Advanced-Real-Analysis/Complete-Notes/Lecture-03_Real-Analysis_page-1.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem5/MMBSMJ5003_Mathematical-Analysis/Unit-4/Lecture-03_Real-Analysis_page-1.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MSc-Mathematics/Sem1/MMM1008_Advanced-Real-Analysis/Complete-Notes/Lecture-03_Real-Analysis_page-2.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem5/MMBSMJ5003_Mathematical-Analysis/Unit-4/Lecture-03_Real-Analysis_page-2.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MSc-Mathematics/Sem1/MMM1008_Advanced-Real-Analysis/Complete-Notes/Lecture-03_Real-Analysis_page-3.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem5/MMBSMJ5003_Mathematical-Analysis/Unit-4/Lecture-03_Real-Analysis_page-3.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MSc-Mathematics/Sem1/MMM1008_Advanced-Real-Analysis/Complete-Notes/Lecture-03_Real-Analysis_page-4.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem5/MMBSMJ5003_Mathematical-Analysis/Unit-4/Lecture-03_Real-Analysis_page-4.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MSc-Mathematics/Sem1/MMM1008_Advanced-Real-Analysis/Complete-Notes/Lecture-03_Real-Analysis_page-5.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem5/MMBSMJ5003_Mathematical-Analysis/Unit-4/Lecture-03_Real-Analysis_page-5.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MSc-Mathematics/Sem1/MMM1008_Advanced-Real-Analysis/Complete-Notes/Lecture-03_Real-Analysis_page-6.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem5/MMBSMJ5003_Mathematical-Analysis/Unit-4/Lecture-03_Real-Analysis_page-6.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MSc-Mathematics/Sem1/MMM1008_Advanced-Real-Analysis/Complete-Notes/Lecture-04_Real-Analysis_page-1.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem5/MMBSMJ5003_Mathematical-Analysis/Unit-4/Lecture-04_Real-Analysis_page-1.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MSc-Mathematics/Sem1/MMM1008_Advanced-Real-Analysis/Complete-Notes/Lecture-04_Real-Analysis_page-2.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem5/MMBSMJ5003_Mathematical-Analysis/Unit-4/Lecture-04_Real-Analysis_page-2.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MSc-Mathematics/Sem1/MMM1008_Advanced-Real-Analysis/Complete-Notes/Lecture-04_Real-Analysis_page-3.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem5/MMBSMJ5003_Mathematical-Analysis/Unit-4/Lecture-04_Real-Analysis_page-3.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MSc-Mathematics/Sem1/MMM1013_Advanced-Linear-Algebra/Complete-Notes/Notes_Advanced-Linear-Algebra_2019-20.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem7/MMBSMJ7001_Advanced-Group-Theory-and-Linear-Algebra/Complete-Notes/Notes_Advanced-Linear-Algebra_2019-20.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MSc-Mathematics/Sem1/MMM1013_Advanced-Linear-Algebra/Unit-1/Notes_Unit-1_2019-20.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem7/MMBSMJ7001_Advanced-Group-Theory-and-Linear-Algebra/Unit-1/Notes_Unit-1_2019-20.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MSc-Mathematics/Sem2/MMM2005_Partial-Differential-Equations/Complete-Notes/Lecture-01_Partial-Differential-Equations.pdf",
+   "to": "Faculty-of-Science/MSc-Mathematics/Electives/MMMSMJ1E01_Advanced-Partial-Differential-Equations/Complete-Notes/Lecture-01_Partial-Differential-Equations.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MSc-Mathematics/Sem2/MMM2005_Partial-Differential-Equations/Complete-Notes/Lecture-02_Partial-Differential-Equations.pdf",
+   "to": "Faculty-of-Science/MSc-Mathematics/Electives/MMMSMJ1E01_Advanced-Partial-Differential-Equations/Complete-Notes/Lecture-02_Partial-Differential-Equations.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MSc-Mathematics/Sem2/MMM2005_Partial-Differential-Equations/Syllabus/MMM-2005_Syllabus_2020-21.pdf",
+   "to": "Faculty-of-Science/MSc-Mathematics/Electives/MMMSMJ1E01_Advanced-Partial-Differential-Equations/Syllabus/MMM2005_Old-Syllabus_2020-21.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/PYQs-and-Assignments/Z_Problem-Set-1_Unit-1.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem6/MMBSXO6005_Mechanics/PYQs-and-Assignments/Z_Problem-Set-1_Unit-1_MMM-3003.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/PYQs-and-Assignments/Z_Problem-Set-2_Moment-of-Inertia.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem6/MMBSXO6005_Mechanics/PYQs-and-Assignments/Z_Problem-Set-2_Moment-of-Inertia_MMM-3003.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/Unit-1/Class-Notes_Angular-Momentum-of-a-System.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem6/MMBSXO6005_Mechanics/Unit-1/Class-Notes_Angular-Momentum-of-a-System.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/Unit-1/Lecture-1.10_Unit-1.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem6/MMBSXO6005_Mechanics/Unit-1/Lecture-1.10_Unit-1.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/Unit-1/Lecture-1.11_Unit-1.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem6/MMBSXO6005_Mechanics/Unit-1/Lecture-1.11_Unit-1.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/Unit-1/Lecture-1.1_Introduction.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem6/MMBSXO6005_Mechanics/Unit-1/Lecture-1.1_Introduction.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/Unit-1/Lecture-1.2_Moment-Equipollent-Couple.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem6/MMBSXO6005_Mechanics/Unit-1/Lecture-1.2_Moment-Equipollent-Couple.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/Unit-1/Lecture-1.2_Unit-1.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem6/MMBSXO6005_Mechanics/Unit-1/Lecture-1.2_Unit-1.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/Unit-1/Lecture-1.3_Problems-and-Wrench.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem6/MMBSXO6005_Mechanics/Unit-1/Lecture-1.3_Problems-and-Wrench.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/Unit-1/Lecture-1.3_Unit-1.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem6/MMBSXO6005_Mechanics/Unit-1/Lecture-1.3_Unit-1.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/Unit-1/Lecture-1.4_Unit-1.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem6/MMBSXO6005_Mechanics/Unit-1/Lecture-1.4_Unit-1.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/Unit-1/Lecture-1.4_Wrench-and-Moment-of-Inertia.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem6/MMBSXO6005_Mechanics/Unit-1/Lecture-1.4_Wrench-and-Moment-of-Inertia.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/Unit-1/Lecture-1.5_Moment-of-a-Couple-and-Equilibrium.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem6/MMBSXO6005_Mechanics/Unit-1/Lecture-1.5_Moment-of-a-Couple-and-Equilibrium.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/Unit-1/Lecture-1.6_Moment-of-Inertia-and-KE.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem6/MMBSXO6005_Mechanics/Unit-1/Lecture-1.6_Moment-of-Inertia-and-KE.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/Unit-1/Lecture-1.6_Unit-1.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem6/MMBSXO6005_Mechanics/Unit-1/Lecture-1.6_Unit-1.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/Unit-1/Lecture-1.7_Unit-1.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem6/MMBSXO6005_Mechanics/Unit-1/Lecture-1.7_Unit-1.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/Unit-1/Lecture-1.8_Unit-1.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem6/MMBSXO6005_Mechanics/Unit-1/Lecture-1.8_Unit-1.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/Unit-1/Lecture-1.9_Unit-1.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem6/MMBSXO6005_Mechanics/Unit-1/Lecture-1.9_Unit-1.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/Unit-2/Lecture-2.1_Frame-of-Reference-and-EDE.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem6/MMBSXO6005_Mechanics/Unit-2/Lecture-2.1_Frame-of-Reference-and-EDE.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/Unit-2/Lecture-2.1_Unit-2.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem6/MMBSXO6005_Mechanics/Unit-2/Lecture-2.1_Unit-2.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/Unit-2/Lecture-2.2_Problems-on-Euler-Equations.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem6/MMBSXO6005_Mechanics/Unit-2/Lecture-2.2_Problems-on-Euler-Equations.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/Unit-2/Lecture-2.2_Unit-2.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem6/MMBSXO6005_Mechanics/Unit-2/Lecture-2.2_Unit-2.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/Unit-2/Lecture-2.3-2.4_Unit-2.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem6/MMBSXO6005_Mechanics/Unit-2/Lecture-2.3-2.4_Unit-2.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/Unit-2/Lecture-2.3_Constraints.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem6/MMBSXO6005_Mechanics/Unit-2/Lecture-2.3_Constraints.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/Unit-2/Lecture-2.4_Lagranges-Equation-of-Motion.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem6/MMBSXO6005_Mechanics/Unit-2/Lecture-2.4_Lagranges-Equation-of-Motion.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/Unit-2/Lecture-2.5_Problems-on-Lagrange-Equations.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem6/MMBSXO6005_Mechanics/Unit-2/Lecture-2.5_Problems-on-Lagrange-Equations.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/Unit-2/Lecture-2.5_Unit-2.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem6/MMBSXO6005_Mechanics/Unit-2/Lecture-2.5_Unit-2.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/Unit-2/Lecture-2.6_Unit-2.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem6/MMBSXO6005_Mechanics/Unit-2/Lecture-2.6_Unit-2.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/Unit-2/Lecture-2.7_Unit-2.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem6/MMBSXO6005_Mechanics/Unit-2/Lecture-2.7_Unit-2.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/Unit-2/Lecture-2.8_Unit-2.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem6/MMBSXO6005_Mechanics/Unit-2/Lecture-2.8_Unit-2.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/Unit-3/Lecture-3.1_Hamiltons-Variational-Principle.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem6/MMBSXO6005_Mechanics/Unit-3/Lecture-3.1_Hamiltons-Variational-Principle.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/Unit-3/Lecture-3.2_Lagrangian-Depends-on-Higher-Derivatives.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem6/MMBSXO6005_Mechanics/Unit-3/Lecture-3.2_Lagrangian-Depends-on-Higher-Derivatives.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/Unit-3/Lecture-3.3_Conservation-Theorems.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem6/MMBSXO6005_Mechanics/Unit-3/Lecture-3.3_Conservation-Theorems.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/Unit-3/Lecture-3.4_Hamiltonian-Formulation.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem6/MMBSXO6005_Mechanics/Unit-3/Lecture-3.4_Hamiltonian-Formulation.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/Unit-3/Lecture-3.5_Problems-on-Hamiltonian-Formulation.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem6/MMBSXO6005_Mechanics/Unit-3/Lecture-3.5_Problems-on-Hamiltonian-Formulation.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/Unit-4/Lecture-4.1_Relative-Motion-and-Transformation-Laws.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem6/MMBSXO6005_Mechanics/Unit-4/Lecture-4.1_Relative-Motion-and-Transformation-Laws.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/Unit-4/Lecture-4.2_Relativistic-Laws-of-Addition-of-Velocities.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem6/MMBSXO6005_Mechanics/Unit-4/Lecture-4.2_Relativistic-Laws-of-Addition-of-Velocities.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/Unit-4/Lecture-4.3-4.4_Equivalence-of-Mass-and-Energy.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem6/MMBSXO6005_Mechanics/Unit-4/Lecture-4.3-4.4_Equivalence-of-Mass-and-Energy.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/Unit-4/Lecture-4.5-4.6_Maxwells-Equations-and-Lorentz-Transformation.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem6/MMBSXO6005_Mechanics/Unit-4/Lecture-4.5-4.6_Maxwells-Equations-and-Lorentz-Transformation.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MSc-Mathematics/Electives/MMM4017_Special-Functions-and-Lie-Theory/Syllabus/MMM-4017_Syllabus_2019-20.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem7/MMBSMJ7E03_Orthogonal-Polynomial-and-Special-Functions/Syllabus/MMM4017_Old-Syllabus_2019-20.pdf"
+  }
+ ]
+}

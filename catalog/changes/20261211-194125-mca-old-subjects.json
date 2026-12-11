@@ -1,0 +1,16 @@
+{
+ "id": "20261211-194125-mca-old-subjects",
+ "created": "2026-12-11T19:41:25+00:00",
+ "source": {
+  "kind": "reorganise",
+  "by": "maintainer",
+  "note": "Old MCA course CSM-2205 Design and Analysis of Algorithms: today's MCA has no algorithms course, so its material joins B.Sc. (Hons.) Computer Science and Applications CABSMJ6002 Algorithms using Python."
+ },
+ "ops": [
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MCA/_Old-Syllabus-Subjects/CSM2205_Design-and-Analysis-of-Algorithms/PYQs-and-Assignments/Sem-End_CSM2205.pdf",
+   "to": "Faculty-of-Science/BCA/Sem6/CABSMJ6002_Algorithms-using-Python/PYQs-and-Assignments/Sem-End_CSM2205.pdf"
+  }
+ ]
+}

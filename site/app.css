@@ -172,6 +172,19 @@ main { width: 100%; max-width: var(--w); margin: 0 auto; padding-block: 0 120px;
 .card.small { min-height: 190px; padding: 28px; }
 .card.small h3 { font-size: 26px; }
 
+/* home: programmes by faculty, compact */
+.faculties { display: grid; gap: 8px 48px; }
+.fac .label { margin-bottom: 14px; }
+.ptiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 10px; }
+.ptile { display: flex; flex-direction: column; gap: 2px; padding: 16px 18px; border-radius: 16px; background: var(--fog); transition: background .25s, transform .35s var(--ease); min-width: 0; }
+.ptile:hover { background: var(--fog2); transform: translateY(-1px); }
+.ptile .pd { font-size: 12px; font-weight: 500; color: var(--mute); letter-spacing: .02em; }
+.ptile .pn { font: 500 17px/1.25 var(--display); letter-spacing: -.015em; color: var(--ink); overflow-wrap: anywhere; }
+.ptile .pf { margin-top: 6px; font-size: 13px; color: var(--mute); }
+.others { margin-top: 28px; font-size: 14px; color: var(--mute); }
+.others a { color: var(--ink2); }
+.others a:hover { color: var(--accent-ink); }
+
 /* ── page header ───────────────────────── */
 .page-head { padding: clamp(56px, 10vh, 104px) 0 36px; }
 .page-head h1 { font: 500 clamp(38px, 6.4vw, 80px)/1.02 var(--display); letter-spacing: -.045em; margin: 14px 0 0; max-width: 18ch; text-wrap: balance; }

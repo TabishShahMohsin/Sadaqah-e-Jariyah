@@ -1,0 +1,33 @@
+{
+ "id": "20261211-193049-mca-official",
+ "created": "2026-12-11T19:30:49+00:00",
+ "source": {
+  "kind": "official",
+  "by": "maintainer",
+  "note": "MCA official curriculum and syllabus"
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/_Curriculum/Official/MCA_Curriculum.pdf",
+   "s": 830728,
+   "h": "e4c062446835f5cafbeb3c1df3d1b2d9973b99e3ae915039fe2736e66c3939b3",
+   "t": 1797017449,
+   "meta": {
+    "credit": "AMU website (official)",
+    "note": "Downloaded from https://api.amu.ac.in/storage/file/3/post-graduate/currl/1722497351.pdf"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/_Curriculum/Official/MCA_Syllabus.pdf",
+   "s": 1020652,
+   "h": "d2ee52cee1a3375a0337ac7125b59cfaac54b56a4e275b881979b6d77a0d4584",
+   "t": 1797017449,
+   "meta": {
+    "credit": "AMU website (official)",
+    "note": "Downloaded from https://api.amu.ac.in/storage/file/3/post-graduate/syll/1780576793.pdf"
+   }
+  }
+ ]
+}
