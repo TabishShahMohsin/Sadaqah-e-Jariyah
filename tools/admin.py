@@ -273,7 +273,7 @@ def job_approve(sid):
     enqueue("publish", None)
 
 
-def job_publish(mode=None):
+def job_publish(_sid=None, mode=None):
     """Everything applied but not yet live: upload, build, deploy, commit, push, purge.
     mode 'force' (the Publish site button): also when nothing is pending, e.g. after catalog or site changes made by hand."""
     log = Log(os.path.join(STATE_DIR, "publish.log"))
@@ -1225,7 +1225,7 @@ class Handler(BaseHTTPRequestHandler):
                 dupes_ignore(body.get("members") or [])
                 return self._send(200, {"ok": True})
             if u.path == "/api/publish":
-                enqueue("publish", "force" if body.get("force") else None)
+                enqueue("publish", None, *(["force"] if body.get("force") else []))
                 return self._send(200, {"ok": True})
             m = re.fullmatch(r"/api/subs/([a-z0-9]+)/(sort|resort|decisions|approve|reject|ask|discard)", u.path)
             if not m:
