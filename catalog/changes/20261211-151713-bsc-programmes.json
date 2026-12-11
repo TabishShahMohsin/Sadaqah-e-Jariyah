@@ -1,0 +1,287 @@
+{
+ "id": "20261211-151713-bsc-programmes",
+ "created": "2026-12-11T15:17:13+00:00",
+ "source": {
+  "kind": "official",
+  "by": "maintainer",
+  "note": "B.Sc. (Hons.) four-year programmes: one per subject, official curricula from amu.ac.in; the first B.Sc. courses move into their subjects"
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/_Curriculum/Official/BSc_Mathematics_Curriculum.pdf",
+   "s": 275952,
+   "h": "f768cf50ca765d68ebf19e2ad6cb45c468f59b7f6ca6144d4a151e7d6787e38e",
+   "t": 1797002226,
+   "meta": {
+    "credit": "AMU website (official)",
+    "note": "Downloaded from https://api.amu.ac.in/storage/file/6/under-graduate/currl/1754545877.pdf"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/_Curriculum/Official/BSc_Mathematics_Syllabus.pdf",
+   "s": 1908781,
+   "h": "be6f9dcdb0b188507a5496ce90e216ffe86cf24621fbe87c86d8cce91b354a7b",
+   "t": 1797002226,
+   "meta": {
+    "credit": "AMU website (official)",
+    "note": "Downloaded from https://api.amu.ac.in/storage/file/6/under-graduate/syll/1784786658.pdf"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Statistics/_Curriculum/Official/BSc_Statistics_Syllabus.pdf",
+   "s": 1192561,
+   "h": "a03dcc43db2778fcf0bd2b69582dd6768e5127519deef9d72cd211369b160b00",
+   "t": 1797002227,
+   "meta": {
+    "credit": "AMU website (official)",
+    "note": "Downloaded from https://api.amu.ac.in/storage/file/7/under-graduate/syll/1791270997.pdf"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/_Curriculum/Official/BSc_Physics_Curriculum.pdf",
+   "s": 321281,
+   "h": "f4c32979bbde7bd44b9d2a17821caef907681baa45e0fc56279418f76f1477de",
+   "t": 1797002229,
+   "meta": {
+    "credit": "AMU website (official)",
+    "note": "Downloaded from https://api.amu.ac.in/storage/file/1/under-graduate/currl/1780633656.pdf"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/_Curriculum/Official/BSc_Physics_Syllabus.pdf",
+   "s": 4285738,
+   "h": "dc7555989b1cb2cc6d1a29eca712f2db3a8071b860f9b807fb24fd9545647abb",
+   "t": 1797002229,
+   "meta": {
+    "credit": "AMU website (official)",
+    "note": "Downloaded from https://api.amu.ac.in/storage/file/1/under-graduate/syll/1780635090.pdf"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Chemistry/_Curriculum/Official/BSc_Chemistry_Curriculum.pdf",
+   "s": 527881,
+   "h": "c0fab57a9e9ad051cc44e27601c242c6bd6d2b4b3addf9c7f949d296fd660741",
+   "t": 1797002229,
+   "meta": {
+    "credit": "AMU website (official)",
+    "note": "Downloaded from https://api.amu.ac.in/storage/file/2/under-graduate/currl/1768895100.pdf"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Industrial-Chemistry/_Curriculum/Official/BSc_Industrial-Chemistry_Curriculum.pdf",
+   "s": 267427,
+   "h": "50c44e8fb08c7385829f88b657117bffce24b61bbec400d4323fd0683a105aa8",
+   "t": 1797002230,
+   "meta": {
+    "credit": "AMU website (official)",
+    "note": "Downloaded from https://api.amu.ac.in/storage/file/10359/under-graduate/currl/1780730044.pdf"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Industrial-Chemistry/_Curriculum/Official/BSc_Industrial-Chemistry_Syllabus.pdf",
+   "s": 1432948,
+   "h": "6ca0a5d08638c4204e522f8b34dbc51b90b9017722b41cf5d8a641638c49db97",
+   "t": 1797002230,
+   "meta": {
+    "credit": "AMU website (official)",
+    "note": "Downloaded from https://api.amu.ac.in/storage/file/10359/under-graduate/syll/1780720223.pdf"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/_Curriculum/Official/BSc_Geology_Curriculum.pdf",
+   "s": 341699,
+   "h": "bbfe1734ea37cea6c5354d0c83c83d487974f849cf5dce090ba0d19df8f60717",
+   "t": 1797002230,
+   "meta": {
+    "credit": "AMU website (official)",
+    "note": "Downloaded from https://api.amu.ac.in/storage/file/4/under-graduate/currl/1785745128.pdf"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geography/_Curriculum/Official/BSc_Geography_Curriculum.pdf",
+   "s": 90819,
+   "h": "5d6a95d8ce11e2bc55b0bd02b92b031d1beb43ce8f421dc06670d559c8e81a32",
+   "t": 1797002230,
+   "meta": {
+    "credit": "AMU website (official)",
+    "note": "Downloaded from https://api.amu.ac.in/storage/file/5/under-graduate/currl/1783161945.pdf"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/_Curriculum/Official/BSc_Computer-Science-and-Applications_Curriculum.pdf",
+   "s": 191450,
+   "h": "3498bf17afce836dff18b4fea251c5524643a39e3a1f7b253a8d9339450d6e60",
+   "t": 1797002231,
+   "meta": {
+    "credit": "AMU website (official)",
+    "note": "Downloaded from https://api.amu.ac.in/storage/file/3/under-graduate/currl/1773813538.pdf"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/_Curriculum/Official/BSc_Botany_Curriculum.pdf",
+   "s": 486614,
+   "h": "82797462fa64e3371dd0f3c220863488fc51d2c874912548843314b223202ccd",
+   "t": 1797002231,
+   "meta": {
+    "credit": "AMU website (official)",
+    "note": "Downloaded from https://api.amu.ac.in/storage/file/40/under-graduate/currl/1779505995.pdf"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Zoology/_Curriculum/Official/BSc_Zoology_Curriculum.pdf",
+   "s": 120896,
+   "h": "5eb5a21aa80d2878314457e14bcc05672234f6893fbfc639f612de17b4ce992e",
+   "t": 1797002232,
+   "meta": {
+    "credit": "AMU website (official)",
+    "note": "Downloaded from https://api.amu.ac.in/storage/file/43/under-graduate/currl/1753871941.pdf"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Zoology/_Curriculum/Official/BSc_Zoology_Syllabus.pdf",
+   "s": 513045,
+   "h": "bc5025f644cb65b596fccb3f187920015d9bd6a349e009dccece3b73da3ac4d8",
+   "t": 1797002232,
+   "meta": {
+    "credit": "AMU website (official)",
+    "note": "Downloaded from https://api.amu.ac.in/storage/file/43/under-graduate/syll/1753871941.pdf"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Biochemistry/_Curriculum/Official/BSc_Biochemistry_Curriculum.pdf",
+   "s": 111941,
+   "h": "ca83cb9d1c8decb1be975fa471129017e1337356cf90676cbc2cb98371377d19",
+   "t": 1797002233,
+   "meta": {
+    "credit": "AMU website (official)",
+    "note": "Downloaded from https://api.amu.ac.in/storage/file/38/under-graduate/currl/1763367992.pdf"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Biochemistry/_Curriculum/Official/BSc_Biochemistry_Syllabus.pdf",
+   "s": 640301,
+   "h": "f64f10bae73145f472afbccb6aedf622d5b63aaeecd442371b15094ed9d23010",
+   "t": 1797002233,
+   "meta": {
+    "credit": "AMU website (official)",
+    "note": "Downloaded from https://api.amu.ac.in/storage/file/38/under-graduate/syll/1778214069.pdf"
+   }
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BSc/Sem1/MMBSMN1004_Calculus-of-Single-Variable/Unit-1/Class-Notes_Unit-1_2026-27.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem1/MMBSMN1004_Calculus-of-Single-Variable/Unit-1/Class-Notes_Unit-1_2026-27.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BSc/Sem1/MMBSMN1004_Calculus-of-Single-Variable/Unit-2/Class-Notes_Unit-2_2026-27.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem1/MMBSMN1004_Calculus-of-Single-Variable/Unit-2/Class-Notes_Unit-2_2026-27.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BSc/Sem1/MMBSMN1004_Calculus-of-Single-Variable/Unit-3/Class-Notes_Unit-3_2026-27.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem1/MMBSMN1004_Calculus-of-Single-Variable/Unit-3/Class-Notes_Unit-3_2026-27.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BSc/Sem1/MMBSMN1004_Calculus-of-Single-Variable/Unit-4/Class-Notes_Unit-4_2026-27.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem1/MMBSMN1004_Calculus-of-Single-Variable/Unit-4/Class-Notes_Unit-4_2026-27.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BSc/Sem1/MMBSMN1004_Calculus-of-Single-Variable/Syllabus/MMBSMN1004_Syllabus_2025-26.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem1/MMBSMN1004_Calculus-of-Single-Variable/Syllabus/MMBSMN1004_Syllabus_2025-26.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BSc/Sem1/MMBSMN1005_Basic-Coordinate-Geometry/Unit-1/Class-Notes_Unit-1_2026-27.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem1/MMBSMN1005_Basic-Coordinate-Geometry/Unit-1/Class-Notes_Unit-1_2026-27.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BSc/Sem1/MMBSMN1005_Basic-Coordinate-Geometry/Unit-2/Class-Notes_Unit-2_2026-27.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem1/MMBSMN1005_Basic-Coordinate-Geometry/Unit-2/Class-Notes_Unit-2_2026-27.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BSc/Sem1/MMBSMN1005_Basic-Coordinate-Geometry/Unit-3/Class-Notes_Unit-3_2026-27.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem1/MMBSMN1005_Basic-Coordinate-Geometry/Unit-3/Class-Notes_Unit-3_2026-27.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BSc/Sem1/MMBSMN1005_Basic-Coordinate-Geometry/Unit-4/Class-Notes_Unit-4_2026-27.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem1/MMBSMN1005_Basic-Coordinate-Geometry/Unit-4/Class-Notes_Unit-4_2026-27.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BSc/Sem1/MMBSMN1005_Basic-Coordinate-Geometry/Syllabus/MMBSMN1005_Syllabus_2025-26.pdf",
+   "to": "Faculty-of-Science/BSc-Mathematics/Sem1/MMBSMN1005_Basic-Coordinate-Geometry/Syllabus/MMBSMN1005_Syllabus_2025-26.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BSc/Sem1/STBSMJ1001_Descriptive-Statistics/Unit-1/Class-Notes_Unit-1_2026-27.pdf",
+   "to": "Faculty-of-Science/BSc-Statistics/Sem1/STBSMJ1001_Descriptive-Statistics/Unit-1/Class-Notes_Unit-1_2026-27.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BSc/Sem1/STBSMJ1001_Descriptive-Statistics/Unit-2/Class-Notes_Unit-2_2026-27.pdf",
+   "to": "Faculty-of-Science/BSc-Statistics/Sem1/STBSMJ1001_Descriptive-Statistics/Unit-2/Class-Notes_Unit-2_2026-27.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BSc/Sem1/STBSMJ1001_Descriptive-Statistics/Unit-3/Class-Notes_Unit-3_2026-27.pdf",
+   "to": "Faculty-of-Science/BSc-Statistics/Sem1/STBSMJ1001_Descriptive-Statistics/Unit-3/Class-Notes_Unit-3_2026-27.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BSc/Sem1/STBSMJ1001_Descriptive-Statistics/Unit-4/Class-Notes_Unit-4_2026-27.pdf",
+   "to": "Faculty-of-Science/BSc-Statistics/Sem1/STBSMJ1001_Descriptive-Statistics/Unit-4/Class-Notes_Unit-4_2026-27.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BSc/Sem1/STBSMJ1001_Descriptive-Statistics/Syllabus/STBSMJ1001_Syllabus_2025-26.pdf",
+   "to": "Faculty-of-Science/BSc-Statistics/Sem1/STBSMJ1001_Descriptive-Statistics/Syllabus/STBSMJ1001_Syllabus_2025-26.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BSc/Sem1/STBSMJ1002_Analysis-of-Categorical-Data-and-Index-Numbers/Unit-1/Class-Notes_Unit-1_2026-27.pdf",
+   "to": "Faculty-of-Science/BSc-Statistics/Sem1/STBSMJ1002_Analysis-of-Categorical-Data-and-Index-Numbers/Unit-1/Class-Notes_Unit-1_2026-27.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BSc/Sem1/STBSMJ1002_Analysis-of-Categorical-Data-and-Index-Numbers/Unit-2/Class-Notes_Unit-2_2026-27.pdf",
+   "to": "Faculty-of-Science/BSc-Statistics/Sem1/STBSMJ1002_Analysis-of-Categorical-Data-and-Index-Numbers/Unit-2/Class-Notes_Unit-2_2026-27.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BSc/Sem1/STBSMJ1002_Analysis-of-Categorical-Data-and-Index-Numbers/Unit-3/Class-Notes_Unit-3_2026-27.pdf",
+   "to": "Faculty-of-Science/BSc-Statistics/Sem1/STBSMJ1002_Analysis-of-Categorical-Data-and-Index-Numbers/Unit-3/Class-Notes_Unit-3_2026-27.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BSc/Sem1/STBSMJ1002_Analysis-of-Categorical-Data-and-Index-Numbers/Unit-4/Class-Notes_Unit-4_2026-27.pdf",
+   "to": "Faculty-of-Science/BSc-Statistics/Sem1/STBSMJ1002_Analysis-of-Categorical-Data-and-Index-Numbers/Unit-4/Class-Notes_Unit-4_2026-27.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BSc/Sem1/STBSMJ1002_Analysis-of-Categorical-Data-and-Index-Numbers/Syllabus/STBSMJ1002_Syllabus_2025-26.pdf",
+   "to": "Faculty-of-Science/BSc-Statistics/Sem1/STBSMJ1002_Analysis-of-Categorical-Data-and-Index-Numbers/Syllabus/STBSMJ1002_Syllabus_2025-26.pdf"
+  }
+ ]
+}

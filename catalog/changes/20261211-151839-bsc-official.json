@@ -1,0 +1,66 @@
+{
+ "id": "20261211-151839-bsc-official",
+ "created": "2026-12-11T15:18:39+00:00",
+ "source": {
+  "kind": "official",
+  "by": "maintainer",
+  "note": "B.Sc. (Hons.): the official syllabi beside the curricula"
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Chemistry/_Curriculum/Official/BSc_Chemistry_Syllabus.pdf",
+   "s": 1802846,
+   "h": "84156c766051d4bff669cc4ccfe5c679263b560b2722aa91a36336a702a67d0b",
+   "t": 1797002319,
+   "meta": {
+    "credit": "AMU website (official)",
+    "note": "Downloaded from https://api.amu.ac.in/storage/file/2/under-graduate/syll/1786000197.pdf"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/_Curriculum/Official/BSc_Geology_Syllabus.pdf",
+   "s": 1097193,
+   "h": "516303cecc5bc3afd24a62a943a41f7a32928fdcbe3970e780c90607982eb943",
+   "t": 1797002319,
+   "meta": {
+    "credit": "AMU website (official)",
+    "note": "Downloaded from https://api.amu.ac.in/storage/file/4/under-graduate/syll/1786604709.pdf"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geography/_Curriculum/Official/BSc_Geography_Syllabus.pdf",
+   "s": 1056509,
+   "h": "784eb67ee651881b0212c3ca4dd832e00869bff9e5c56b1cefe74b331cc5fe50",
+   "t": 1797002319,
+   "meta": {
+    "credit": "AMU website (official)",
+    "note": "Downloaded from https://api.amu.ac.in/storage/file/5/under-graduate/syll/1783161455.pdf"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/_Curriculum/Official/BSc_Computer-Science-and-Applications_Syllabus.pdf",
+   "s": 1528901,
+   "h": "30fa6546fedac328d05e9ec0a3e2de63d9a335929d9715c3918dacc2b30ce179",
+   "t": 1797002319,
+   "meta": {
+    "credit": "AMU website (official)",
+    "note": "Downloaded from https://api.amu.ac.in/storage/file/3/under-graduate/syll/1780576839.pdf"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/_Curriculum/Official/BSc_Botany_Syllabus.pdf",
+   "s": 754646,
+   "h": "12d4265c5a1b8e92d1b93eba64fe1e344b4455f69032d86704191bf416b43d9a",
+   "t": 1797002319,
+   "meta": {
+    "credit": "AMU website (official)",
+    "note": "Downloaded from https://api.amu.ac.in/storage/file/40/under-graduate/syll/1773901529.pdf"
+   }
+  }
+ ]
+}

@@ -137,8 +137,12 @@ function prep(node, path, parent) {
   S.nodes.set(path, node);
 }
 // B.Tech & B.E. moved under its faculty on 2026-11-17: links to the old BTech-and-BE/… paths still open
-const MOVED = [['BTech-and-BE', 'Faculty-of-Engineering-and-Technology/BTech-and-BE']];
-const moved = p => { for (const [a, b] of MOVED) if (p === a || p.startsWith(a + '/')) return b + p.slice(a.length); return null; };
+const MOVED = [['BTech-and-BE', 'Faculty-of-Engineering-and-Technology/BTech-and-BE'],
+  // the first B.Sc. courses, now in their subjects' programmes (B.Sc. is one programme per subject)
+  ['Faculty-of-Science/BSc/Sem1/MMBSMN', 'Faculty-of-Science/BSc-Mathematics/Sem1/MMBSMN'],
+  ['Faculty-of-Science/BSc/Sem1/STBSMJ', 'Faculty-of-Science/BSc-Statistics/Sem1/STBSMJ'],
+  ['Faculty-of-Science/BSc', 'Faculty-of-Science/BSc-Statistics']];
+const moved = p => { for (const [a, b] of MOVED) if (p === a || p.startsWith(a + '/') || (a.endsWith('MN') || a.endsWith('MJ')) && p.startsWith(a)) return b + p.slice(a.length); return null; };
 const ancestors = node => { const a = []; for (let n = node; n && n.parent; n = n.parent) a.unshift(n); return a; };
 const courseOf = node => { for (let n = node; n; n = n.parent) if (n.course) return n; return null; };
 const hasCourses = node => node.d.some(d => d.course);

@@ -31,6 +31,13 @@ Faculty-of-Engineering-and-Technology/BTech-and-BE/
                                 B.Tech & B.E. (ZHCET); the umbrella is these two folders, branches sit inside
 Faculty-of-Science/             BCA, MCA: each programme sits where a B.Tech branch does
 Faculty-of-Medicine/            MBBS at JNMC: MBBS/Prof-1 … Prof-4 (professional years) in place of semesters
+Faculty-of-Science/BSc-<Subject>/, Faculty-of-Life-Sciences/BSc-<Subject>/
+                                four-year B.Sc. (Hons.), one programme folder per subject (BSc-Mathematics, BSc-Statistics,
+                                BSc-Physics, BSc-Chemistry, BSc-Industrial-Chemistry, BSc-Geology, BSc-Geography; BSc-Botany,
+                                BSc-Zoology, BSc-Biochemistry). A subject's folder holds every course its department teaches
+                                (Major MJ, Minor MN, Generic Elective GE, Value-Added VA, Vocational VO, Open Elective XO), so a
+                                student's Minor sits under the Minor subject. B.Sc. (Hons.) Computer Science and Applications
+                                (CABS…) shares Faculty-of-Science/BCA with the older BCA.
 Faculty-of-Commerce/            BCom (B.Com. (Hons.), CMBC… codes) and BBA (BABC… codes), Sem1 … Sem8
 Faculty-of-Engineering-and-Technology/BArch/
                                 B.Arch (Department of Architecture, ZHCET): Sem1 … Sem10, departmental and open
