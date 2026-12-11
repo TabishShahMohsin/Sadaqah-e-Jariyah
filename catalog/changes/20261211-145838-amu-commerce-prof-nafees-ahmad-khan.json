@@ -1,0 +1,58 @@
+{
+ "id": "20261211-145838-amu-commerce-prof-nafees-ahmad-khan",
+ "created": "2026-12-11T14:58:37+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Prof. Nafees Ahmad Khan",
+  "note": "Study material that Prof. Nafees Ahmad Khan (Department of Commerce, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/100019021.COM V.pdf, https://api.amu.ac.in/storage/file/study_material/100001873.pdf, https://api.amu.ac.in/storage/file/study_material/100001033.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/BCom/Sem5/CMBCMJ5003_Income-Tax-I/Unit-3/Class-Notes_Unit-3_Income-under-the-Head-House-Property.pdf",
+   "s": 1629324,
+   "h": "955e1a281c8b7c01c5bbb5fa9664048a1136a286e4dc3a3c18bbeb5cee447256",
+   "t": 1797001117,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Nafees Ahmad Khan",
+    "title": "Unit 3 notes · Income under the Head House Property",
+    "summary": "Typed notes on section 22, annual value, and computation of income from house property for B.Com V semester Income Tax.",
+    "kind": "typed",
+    "credit": "Prof. Nafees Ahmad Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/BCom/Sem7/CMBCMJ7002_Security-Analysis-and-Portfolio-Management/Unit-2/Class-Notes_Unit-2_Secondary-Market.pdf",
+   "s": 635362,
+   "h": "00634e6bfd576f1ea5176252feabaa30f936207f8e5b66175a9c9b8190105d33",
+   "t": 1797001117,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Nafees Ahmad Khan",
+    "title": "Unit 2 notes · Secondary Market",
+    "summary": "Typed notes on the secondary market: meaning, participants, trading and settlement in the Indian securities market.",
+    "kind": "typed",
+    "credit": "Prof. Nafees Ahmad Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/BCom/Sem7/CMBCMJ7002_Security-Analysis-and-Portfolio-Management/Unit-1/Class-Notes_Unit-1_Indian-Securities-Market-Overview.pdf",
+   "s": 728257,
+   "h": "b209a3194d46913a64af338f6e8f39a8181dccdfbb566fb9b9e6eddbe5d140b8",
+   "t": 1797001117,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Nafees Ahmad Khan",
+    "title": "Unit 1 notes · Overview of the Indian Securities Market",
+    "summary": "Typed notes on BSE and NSE, trading mechanism, markets and participants in the Indian securities market.",
+    "kind": "typed",
+    "credit": "Prof. Nafees Ahmad Khan"
+   }
+  }
+ ]
+}

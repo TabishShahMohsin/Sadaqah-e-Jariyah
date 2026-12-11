@@ -10,7 +10,7 @@ to <course>/PYQs-and-Assignments/Sem-End_<YYYY-YY>[_<CODE>].pdf.
     python3 tools/library_papers.py plan     # decide where every paper goes  -> .sej-cache/library-plan.json + report
     python3 tools/library_papers.py apply    # write the papers (never overwrites; skips years a course already has)
 
-Source PDFs: _Sources/Library-Papers/SEJPYQ_<BT|BE>_<prog>_S<sem>_<YYYY-YY>.pdf
+Source PDFs: _Sources/Library-Papers/SEJPYQ_<BT|BE|BA>_<prog>_S<sem>_<YYYY-YY>.pdf   (BA_ARCH: B.Arch)
 """
 import argparse
 import difflib
@@ -35,6 +35,18 @@ PROG_BRANCH = {"AI": "Computer-Engineering", "CoE": "Computer-Engineering", "Aut
                "EE": "Electrical-Engineering", "ECE": "Electronics-Engineering", "VLSI": "Electronics-Engineering",
                "FT": "Food-Technology", "PK": "Chemical-Technology", "FY": "First-Year-Common",
                "OE-Odd": "Shared-Courses", "OE-Even": "Shared-Courses"}
+BARCH = "Faculty-of-Engineering-and-Technology/BArch"
+
+
+def base_of(prog, branch):
+    """the programme folder a library file's papers belong to"""
+    return BARCH if prog == "ARCH" else f"{UMB}/{branch}"
+
+
+def branch_of(path):
+    """the branch a course folder sits in: Computer-Engineering, Shared-Courses … or BArch"""
+    parts = path.split("/")
+    return parts[2] if path.startswith(UMB + "/") else parts[1]
 
 
 def save(path, data):
@@ -127,8 +139,11 @@ def course_index():
     for path, c in pg.get("courses", {}).items():
         for code in c.get("codes", []) + c.get("be", []) + c.get("old", []):
             idx.setdefault(code, path)
+        for code in c.get("old", []):                 # B.Arch's revised studio codes (AR251N) are printed without the N
+            if re.fullmatch(r"[A-Z]{2,4}\d{3}[A-Z]", code):
+                idx.setdefault(code[:-1], path)
     cre = re.compile(r"^((?:[A-Z]{2,4}\d{3,4})(?:-[A-Z]{2,4}\d{3,4})*)_")
-    for dirpath, dirnames, _ in os.walk(os.path.join(REPO, UMB)):
+    for dirpath, dirnames, _ in [w for root in (UMB, BARCH) for w in os.walk(os.path.join(REPO, root))]:
         for d in dirnames:
             m = cre.match(d)
             if m:
@@ -187,8 +202,7 @@ def title_index():
     out = {}
     pg = load(os.path.join(REPO, "catalog", "programmes.json"), {})
     for path, c in pg.get("courses", {}).items():
-        br = path.split("/")[1]
-        out.setdefault((br, norm_title(c.get("title", ""))), path)
+        out.setdefault((branch_of(path), norm_title(c.get("title", ""))), path)
     return out
 
 
@@ -213,10 +227,12 @@ def cmd_plan(a):
     tidx = title_index()
     plan, report = [], []
     for f, v in sorted(data.items()):
+        if a.only and not f.startswith(a.only):
+            continue
         if "pages" not in v:
             report.append(f"SKIP {f}: {v.get('error')}")
             continue
-        m = re.match(r"SEJPYQ_(BT|BE)_(.+?)_S(\d)_(\d{4}-\d{2}|unknown)", f)
+        m = re.match(r"SEJPYQ_(BT|BE|BA)_(.+?)_S(\d+)_(\d{4}-\d{2}|unknown)", f)
         if not m:
             continue
         deg, prog, sem, year = m.groups()
@@ -241,10 +257,11 @@ def cmd_plan(a):
                 if dest:
                     code = c
                     break
-            branch = PROG_BRANCH.get(prog, "Shared-Courses")
+            branch = "BArch" if prog == "ARCH" else PROG_BRANCH.get(prog, "Shared-Courses")
+            base = base_of(prog, branch)
             title = title_near(heads[i], codes[0]) if codes else ""
-            if codes and re.match(r"E?AR", codes[0]):              # B.Arch papers bound into the first-year files
-                continue
+            if codes and re.match(r"E?AR", codes[0]) and prog != "ARCH":   # B.Arch papers bound into the first-year files
+                branch, base = "BArch", BARCH
             if not dest and title:                                   # older codes: match the printed title
                 for br in (branch, "Shared-Courses", "First-Year-Common"):
                     lab = "lab" in norm_title(title).split()
@@ -261,28 +278,28 @@ def cmd_plan(a):
                 out = f"{dest}/PYQs-and-Assignments/Sem-End_{year}{suffix}.pdf"
             elif codes and title:                                    # a course from an older scheme: its own folder
                 old = f"{codes[0]}_{re.sub(r'[^A-Za-z0-9]+', '-', title).strip('-')[:70]}"
-                out = f"{UMB}/{branch}/_Old-Syllabus-Subjects/{old}/PYQs-and-Assignments/Sem-End_{year}.pdf"
+                out = f"{base}/_Old-Syllabus-Subjects/{old}/PYQs-and-Assignments/Sem-End_{year}.pdf"
                 how = "old-course"
             else:
                 label = f"{deg}_{prog}_S{sem}_{year}"
                 guess = codes[0] if codes else "unread"
-                out = f"{UMB}/{branch}/_Library-Papers-Unsorted/{label}_{guess}_p{i + 1}-{end + 1}.pdf"
+                out = f"{base}/_Library-Papers-Unsorted/{label}_{guess}_p{i + 1}-{end + 1}.pdf"
             plan.append({"src": f, "pages": [i, end], "dst": out, "code": code or (codes[0] if codes else None), "title": title, "how": how or "unsorted", "year": year})
     # one folder per old code, named with the title most papers agree on
     JUNK = re.compile(r"(?i)course|department|faculty|university|engineering$|^[a-z]{1,3}$")
     votes = {}
     for p in plan:
         if p["how"] == "old-course" and p["title"] and not JUNK.search(p["title"]):
-            key = (p["dst"].split("/")[1], p["code"])
+            key = (p["dst"].split("/_Old-Syllabus-Subjects/")[0], p["code"])
             votes.setdefault(key, []).append(p["title"])
     for p in plan:
         if p["how"] != "old-course":
             continue
-        br = p["dst"].split("/")[1]
-        ts = votes.get((br, p["code"]))
+        root = p["dst"].split("/_Old-Syllabus-Subjects/")[0]
+        ts = votes.get((root, p["code"]))
         best = max(set(ts), key=ts.count) if ts else p["title"]
         name = f"{p['code']}_{re.sub(r'[^A-Za-z0-9]+', '-', best).strip('-')[:70]}"
-        p["dst"] = f"{UMB}/{br}/_Old-Syllabus-Subjects/{name}/PYQs-and-Assignments/Sem-End_{p['year']}.pdf"
+        p["dst"] = f"{root}/_Old-Syllabus-Subjects/{name}/PYQs-and-Assignments/Sem-End_{p['year']}.pdf"
     # skip years a course already has from earlier collections
     for p in plan:
         if p["how"] == "unsorted":
@@ -343,6 +360,7 @@ def main():
     ap.add_argument("cmd", choices=["ocr", "plan", "apply"])
     ap.add_argument("--budget", type=float, default=150, help="seconds per ocr run")
     ap.add_argument("--workers", type=int, default=os.cpu_count() or 2)
+    ap.add_argument("--only", default="", help="plan only source files whose name starts with this (e.g. SEJPYQ_BA_)")
     a = ap.parse_args()
     {"ocr": cmd_ocr, "plan": cmd_plan, "apply": cmd_apply}[a.cmd](a)
 

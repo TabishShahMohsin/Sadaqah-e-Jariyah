@@ -1,0 +1,43 @@
+{
+ "id": "20261211-145824-amu-commerce-dr-mohammad-shahid",
+ "created": "2026-12-11T14:58:24+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Mohammad Shahid",
+  "note": "Study material that Dr. Mohammad Shahid (Department of Commerce, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/678352159_10060260.pdf, https://api.amu.ac.in/storage/file/study_material/532594631_10060260.pdf, https://api.amu.ac.in/storage/file/study_material/1091866278_10060260.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem2/CAMS2002_Data-Communication-and-Computer-Networks/Complete-Notes/Lecture-Slides_Data-Communication-and-Computer-Networks.pdf",
+   "s": 26289709,
+   "h": "bc9522d5785c22fd3687ac6389a5c98f241b72f431454f2514f90a50a3b7274a",
+   "t": 1797001104,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Dr. Mohammad Shahid",
+    "title": "Data Communication and Computer Networks · full slide deck",
+    "summary": "77-slide deck covering networks, LAN/WAN/MAN categories, intranet and extranet, and the World Wide Web.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Shahid"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/BBA/Sem5/BABCAE5013_Management-Information-System/Complete-Notes/Lecture-Slides_Overview-of-MIS.pdf",
+   "s": 988332,
+   "h": "75c86f4942664b8ce5c2a7c8d2479947f839225a9571ab09b95ae6c59731a503",
+   "t": 1797001104,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Dr. Mohammad Shahid",
+    "title": "Overview of MIS · full slide deck",
+    "summary": "Slides on data, information and systems, types and components of information systems, MIS definitions, impact, competitive intelligence and Porter's five forces.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Shahid"
+   }
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "id": "20261211-145825-amu-commerce-dr-mohd-nayyer-rahman",
+ "created": "2026-12-11T14:58:25+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Mohd Nayyer Rahman",
+  "note": "Study material that Dr. Mohd Nayyer Rahman (Department of Commerce, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/464297312_10074697.pdf, https://api.amu.ac.in/storage/file/study_material/99994169.pdf, https://api.amu.ac.in/storage/file/study_material/838652500_10074697.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/BCom/Sem5/CMBCXO5005_Business-Ethics-and-Corporate-Governance/Unit-3/Z_Reading-List_Unit-3.pdf",
+   "s": 192695,
+   "h": "6428560da17803609617c840544c61ef5260e5fe7607a7724ec56bba492fcc52",
+   "t": 1797001105,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Dr. Mohd Nayyer Rahman",
+    "title": "Unit 3 reading list · Corporate Governance",
+    "summary": "Reading list and web links for Unit 3: meanings, principles, models and significance of corporate governance.",
+    "kind": "typed",
+    "credit": "Dr. Mohd Nayyer Rahman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/BCom/Sem4/CMBCGE4006_EXIM-Procedures-and-Documentation/Unit-3/Z_Reading-List_Unit-3.pdf",
+   "s": 142853,
+   "h": "b8abbc473e368e624d805582e34f993f7cd3e8bec430e76484427859b5aeef55",
+   "t": 1797001105,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Dr. Mohd Nayyer Rahman",
+    "title": "Unit 3 reading list · EXIM Documentation",
+    "summary": "Reading list of links for Unit 3: types of documentation, aligned documentation system and commercial documents.",
+    "kind": "typed",
+    "credit": "Dr. Mohd Nayyer Rahman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/BCom/Sem2/CMBCMN2003_Fundamentals-of-Economics/Unit-1/Z_Reading-List_Unit-1.pdf",
+   "s": 188700,
+   "h": "0b16174316f73c6595306036845199be3029d4c12f1df7455c85ee40e16e835c",
+   "t": 1797001105,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Dr. Mohd Nayyer Rahman",
+    "title": "Unit 1 reading list · Principles of Economics",
+    "summary": "Reading list of links for Unit 1: why study economics, scope and method, scarcity and choice.",
+    "kind": "typed",
+    "credit": "Dr. Mohd Nayyer Rahman"
+   }
+  }
+ ]
+}

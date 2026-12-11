@@ -1,0 +1,157 @@
+{
+ "id": "20261211-145833-amu-commerce-prof-mohammad-shadab-khan",
+ "created": "2026-12-11T14:58:33+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Prof. Mohammad Shadab Khan",
+  "note": "Study material that Prof. Mohammad Shadab Khan (Department of Commerce, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/1931741956_9952.pdf, https://api.amu.ac.in/storage/file/study_material/1830941880_9952.pdf, https://api.amu.ac.in/storage/file/study_material/434620850_9952.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/BCom/Sem6/CMBCMJ6001_Business-Statistics/Complete-Notes/Notes_Analysis-of-Variance.pdf",
+   "s": 703713,
+   "h": "a4a17b17dfd53c474b8c5ea6bbfb3539b39d32902846a24adf92c628d5847bf9",
+   "t": 1797001113,
+   "meta": {
+    "source": "AMU website (official) — Prof. Mohammad Shadab Khan's facult",
+    "professor": "Mohammad Shadab Khan",
+    "title": "Analysis of Variance (ANOVA) notes",
+    "summary": "Typed notes on ANOVA: assumptions, one-way and two-way classification of variance, with worked tests.",
+    "kind": "typed",
+    "year": "2025-26",
+    "credit": "Prof. Mohammad Shadab Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/BCom/Sem6/CMBCMJ6001_Business-Statistics/Complete-Notes/Notes_Binomial-Distribution.pdf",
+   "s": 686636,
+   "h": "fb16752ff44be253b9d459309b33b5f694ebe0954730e8c65d98f1320601838d",
+   "t": 1797001113,
+   "meta": {
+    "source": "AMU website (official) — Prof. Mohammad Shadab Khan's facult",
+    "professor": "Mohammad Shadab Khan",
+    "title": "Binomial Distribution notes",
+    "summary": "Slides covering random variables and the binomial distribution with its probability function and examples.",
+    "kind": "slides",
+    "year": "2025-26",
+    "credit": "Prof. Mohammad Shadab Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/BCom/Sem6/CMBCMJ6001_Business-Statistics/Complete-Notes/Notes_Non-parametric-Tests.pdf",
+   "s": 858734,
+   "h": "cd2d7705b6c2e0352cadac0d1802ada9da44ba2793f1481902c432358c93de1a",
+   "t": 1797001113,
+   "meta": {
+    "author": "Mohammad Hammad",
+    "source": "AMU website (official) — Prof. Mohammad Shadab Khan's facult",
+    "professor": "Mohammad Shadab Khan",
+    "title": "Non-parametric Tests notes",
+    "summary": "Notes on non-parametric tests (median test, run test) with worked examples of hypothesis testing.",
+    "kind": "typed",
+    "year": "2025-26",
+    "credit": "Prof. Mohammad Shadab Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/BCom/Sem6/CMBCMJ6001_Business-Statistics/Complete-Notes/Notes_Normal-Distribution.pdf",
+   "s": 927617,
+   "h": "ce31e418ee28643c670dee05b80a976ab920ef20d2ecf8ec333bc4a1db1a7794",
+   "t": 1797001113,
+   "meta": {
+    "source": "AMU website (official) — Prof. Mohammad Shadab Khan's facult",
+    "professor": "Mohammad Shadab Khan",
+    "title": "Normal Distribution notes",
+    "summary": "Notes defining the normal distribution and its probability function, properties, examples and standard-normal areas.",
+    "kind": "typed",
+    "year": "2025-26",
+    "credit": "Prof. Mohammad Shadab Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/BCom/Sem6/CMBCMJ6001_Business-Statistics/Complete-Notes/Notes_Poisson-Distribution.pdf",
+   "s": 365800,
+   "h": "40888793f10834b3eef28262ca7e1542ecc476c37845d3eded9e6c02d9b665d7",
+   "t": 1797001113,
+   "meta": {
+    "source": "AMU website (official) — Prof. Mohammad Shadab Khan's facult",
+    "professor": "Mohammad Shadab Khan",
+    "title": "Poisson Distribution notes",
+    "summary": "Slides on the Poisson distribution as a limiting case of the binomial, with examples and properties.",
+    "kind": "slides",
+    "year": "2025-26",
+    "credit": "Prof. Mohammad Shadab Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/BCom/Sem6/CMBCMJ6001_Business-Statistics/Complete-Notes/Notes_Probability-Distribution.pdf",
+   "s": 396658,
+   "h": "49a01574476c4ce8321f117f19d01590b3ec703e7bd5d9d2d61d3b6220bc6753",
+   "t": 1797001113,
+   "meta": {
+    "source": "AMU website (official) — Prof. Mohammad Shadab Khan's facult",
+    "professor": "Mohammad Shadab Khan",
+    "title": "Probability Distribution notes",
+    "summary": "Long typed notes on random variables and probability distributions, discrete and continuous, with examples.",
+    "kind": "typed",
+    "credit": "Prof. Mohammad Shadab Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/BCom/Sem6/CMBCMJ6001_Business-Statistics/Complete-Notes/Notes_Random-Variable-and-Expectation.pdf",
+   "s": 585626,
+   "h": "799096dcefc686d528c804897a8524858b8ae4b4baa3a8a579cbd88b08209f29",
+   "t": 1797001113,
+   "meta": {
+    "source": "AMU website (official) — Prof. Mohammad Shadab Khan's facult",
+    "professor": "Mohammad Shadab Khan",
+    "title": "Random Variable & Expectation notes",
+    "summary": "Notes on random variables and mathematical expectation, with worked examples.",
+    "kind": "typed",
+    "year": "2025-26",
+    "credit": "Prof. Mohammad Shadab Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/BCom/Sem6/CMBCMJ6001_Business-Statistics/Complete-Notes/Notes_Sampling.pdf",
+   "s": 378400,
+   "h": "be3e599fd22213ec9d258970abe9f330b09e1ba1c6532654daee36e27892da86",
+   "t": 1797001113,
+   "meta": {
+    "source": "AMU website (official) — Prof. Mohammad Shadab Khan's facult",
+    "professor": "Mohammad Shadab Khan",
+    "title": "Sampling notes",
+    "summary": "Notes on census versus sampling, laws and essentials of sampling and probability/non-probability sampling methods.",
+    "kind": "typed",
+    "year": "2025-26",
+    "credit": "Prof. Mohammad Shadab Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/BCom/Sem6/CMBCMJ6001_Business-Statistics/Complete-Notes/Notes_t-Test.pdf",
+   "s": 518976,
+   "h": "4fdcca5b09fd3108a4ee2af240091997ef5e6bc4247e638d4d1def15e20bd870",
+   "t": 1797001113,
+   "meta": {
+    "source": "AMU website (official) — Prof. Mohammad Shadab Khan's facult",
+    "professor": "Mohammad Shadab Khan",
+    "title": "t-Test (and degrees of freedom) notes",
+    "summary": "Notes on degrees of freedom and the t-test for small samples, with a worked example.",
+    "kind": "typed",
+    "year": "2025-26",
+    "credit": "Prof. Mohammad Shadab Khan"
+   }
+  }
+ ]
+}

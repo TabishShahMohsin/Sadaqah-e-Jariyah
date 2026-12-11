@@ -1,0 +1,55 @@
+{
+ "id": "20261211-145827-amu-commerce-dr-mohd-shoeb",
+ "created": "2026-12-11T14:58:27+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Mohd Shoeb",
+  "note": "Study material that Dr. Mohd Shoeb (Department of Commerce, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/1526334970_10059648.pdf, https://api.amu.ac.in/storage/file/study_material/99994071.pdf, https://api.amu.ac.in/storage/file/study_material/99994075.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/BCom/Sem4/CMBCMJ4001_Cost-Accounting/Unit-4/Notes_Marginal-Costing.pdf",
+   "s": 2811538,
+   "h": "1f304a27512e530410da318a2c64431bcec5b26294f3338a31b6b83c71e70cb3",
+   "t": 1797001107,
+   "meta": {
+    "professor": "Mohd Shoeb",
+    "title": "Marginal Costing (B.Com IV Semester, Group A)",
+    "summary": "Eight-page scanned notes on marginal costing for Management Accounting, B.Com IV Semester Group A (marginal costing sits in the cost-accounting syllabus; no separate Management Accounting course for Sem4 exists).",
+    "kind": "scan-printed",
+    "credit": "Dr. Mohd Shoeb"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/BCom/Sem5/CMBCMJ5001_Management-Accounting/Unit-1/Notes_Funds-Flow-Statement.pdf",
+   "s": 4202066,
+   "h": "b50bca4a27659c8e822acbe2b8145a2f38af282405463611e2ac3752d9bdeee9",
+   "t": 1797001107,
+   "meta": {
+    "professor": "Mohd Shoeb",
+    "title": "Funds Flow Statement (Unit I)",
+    "summary": "Twelve-page scanned notes on funds flow statements for Management Accounting, B.Com IV Semester Group A (Unit I); also listed by the faculty for PGDBF II Semester Unit II.",
+    "kind": "scan-printed",
+    "credit": "Dr. Mohd Shoeb"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/BCom/Sem3/CMBCMJ3001_Specialized-Accounting/Unit-3/Notes_Branch-Accounting.pdf",
+   "s": 3501842,
+   "h": "efc8904af657164f1f0027eb267805c3d58a9c8b7ab56d77546b8f5faa4d64b5",
+   "t": 1797001107,
+   "meta": {
+    "professor": "Mohd Shoeb",
+    "title": "Unit III notes · Branch Accounting",
+    "summary": "Eleven-page scanned notes on branch accounting (Unit III) for Specialised Accounting, B.Com II Semester, Groups A and B.",
+    "kind": "scan-printed",
+    "credit": "Dr. Mohd Shoeb"
+   }
+  }
+ ]
+}
