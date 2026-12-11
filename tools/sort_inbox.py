@@ -296,7 +296,7 @@ def recheck(items, state, archive, permission):
 SETTLED = ("place", "duplicate", "credit", "twin", "ignored", "unpacked", "link")
 
 
-def settle_originals(items, plan, work, keep_all=False):
+def settle_originals(items, plan, work, keep_all=False, leave=False):
     """After a successful apply: an inbox file whose content is now in the archive (placed, already there, a copy of a
     kept file, or system junk) is removed, and recorded in originals.json (name, size, sha256, where it went). Files
     that were rejected, need review, or weren't settled are moved to inbox-merged-originals/<slug>/ for a person.
@@ -323,6 +323,8 @@ def settle_originals(items, plan, work, keep_all=False):
         rel = os.path.relpath(src, inbox)
         record.append({"src": rel, "size": it.get("size"), "sha256": it.get("orig_sha"), "action": o.get("action"),
                        "to": o.get("path") or o.get("target") or o.get("of")})
+        if leave:                     # a reference collection (the AMU scrape): its files stay where they are
+            continue
         if settled(it) and not keep_all:
             try:
                 os.remove(src)
@@ -336,7 +338,7 @@ def settle_originals(items, plan, work, keep_all=False):
         parked += 1
     with open(os.path.join(work, "originals.json"), "w", encoding="utf-8") as fh:
         json.dump(record, fh, ensure_ascii=False, indent=1)
-    for src in plan["inputs"]:        # drop the now-empty inbox folders
+    for src in ([] if leave else plan["inputs"]):        # drop the now-empty inbox folders
         if os.path.isdir(src):
             for dp, dns, fns in os.walk(src, topdown=False):
                 for f in fns:
@@ -432,7 +434,7 @@ def cmd_apply(a):
         source["new_courses"] = sorted(new)
     path = sej.write_change(ops, source, re.sub(r"[^a-z0-9-]", "", plan["slug"].lower())[:40] or "sort")
     report.dump(items, os.path.join(work, "manifest.json"))
-    removed, parked = settle_originals(items, plan, work, keep_all=a.keep_originals)
+    removed, parked = settle_originals(items, plan, work, keep_all=a.keep_originals, leave=a.leave_originals)
     clear_workdir(work)
     with open(os.path.join(work, "applied.json"), "w") as fh:
         json.dump({"change": os.path.basename(path), "ops": len(ops)}, fh)
@@ -470,6 +472,7 @@ def main():
     s.add_argument("slug")
     s.add_argument("--dry-run", action="store_true")
     s.add_argument("--keep-originals", action="store_true", help="move every inbox original aside instead of removing settled ones")
+    s.add_argument("--leave-originals", action="store_true", help="leave every original where it is (a reference collection such as the AMU scrape)")
     s.add_argument("--budget", type=float, default=0, help="stop copying after N seconds (run again to continue)")
     a = ap.parse_args()
     if a.cmd == "plan":
