@@ -24,7 +24,7 @@ ALLOWED_EXT = {"pdf", "zip"} | OFFICE_EXT | SHEET_EXT | PHOTO_EXT | VIDEO_EXT | 
 ARCHIVE_EXT = {"pdf", "jpg", "jpeg", "png", "csv", "mp4", "txt"} | CODE_EXT | LAB_EXT
 # umbrellas above the branch / programme folders, one per AMU faculty. B.Tech & B.E. (ZHCET) is a programme of the
 # Faculty of Engineering & Technology whose next level is the branch, so its umbrella is two folders deep.
-UMBRELLAS = {"Faculty-of-Engineering-and-Technology/BTech-and-BE", "Faculty-of-Science", "Faculty-of-Medicine"}
+UMBRELLAS = {"Faculty-of-Engineering-and-Technology/BTech-and-BE", "Faculty-of-Engineering-and-Technology/MTech", "Faculty-of-Science", "Faculty-of-Medicine"}
 
 
 FACULTY_RE = re.compile(r"^Faculty-of-[A-Z][A-Za-z]+(?:-(?:and|of|[A-Z][A-Za-z]+)){0,5}$")  # a new AMU faculty is an umbrella too

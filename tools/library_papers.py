@@ -36,17 +36,28 @@ PROG_BRANCH = {"AI": "Computer-Engineering", "CoE": "Computer-Engineering", "Aut
                "FT": "Food-Technology", "PK": "Chemical-Technology", "FY": "First-Year-Common",
                "OE-Odd": "Shared-Courses", "OE-Even": "Shared-Courses"}
 BARCH = "Faculty-of-Engineering-and-Technology/BArch"
+FET = "Faculty-of-Engineering-and-Technology"
+MT = f"{FET}/MTech"
+# postgraduate files: SEJPYQ_<MT|MA|MP|MS>_<prog>_…  -> the programme folder their unplaced papers go to
+PG_BASE = {"Civil": f"{MT}/Civil-Engineering", "Computer": f"{MT}/Computer-Engineering", "AI": f"{MT}/Computer-Engineering",
+           "Electrical": f"{MT}/Electrical-Engineering", "Electronics": f"{MT}/Electronics-Engineering",
+           "Mechanical": f"{MT}/Mechanical-Engineering", "Chemical": f"{MT}/Chemical-Engineering",
+           "Petrochemical": f"{MT}/Chemical-Technology", "MST": f"{MT}/Applied-Physics", "Green": f"{MT}/Green-Energy",
+           "Biomed": f"{MT}/Biomedical-Engineering", "Nano": f"{MT}/Nanotechnology", "OE": f"{MT}/Shared-Courses",
+           "ARCH": f"{FET}/MArch", "PLAN": f"{FET}/MPlan", "POLY": f"{FET}/MSc-Polymer-Science"}
 
 
-def base_of(prog, branch):
+def base_of(prog, branch, deg="BT"):
     """the programme folder a library file's papers belong to"""
+    if deg in ("MT", "MA", "MP", "MS"):
+        return PG_BASE[prog]
     return BARCH if prog == "ARCH" else f"{UMB}/{branch}"
 
 
 def branch_of(path):
     """the branch a course folder sits in: Computer-Engineering, Shared-Courses … or BArch"""
     parts = path.split("/")
-    return parts[2] if path.startswith(UMB + "/") else parts[1]
+    return parts[2] if path.startswith(UMB + "/") or path.startswith(MT + "/") else parts[1]
 
 
 def save(path, data):
@@ -178,6 +189,8 @@ ROMAN = {"i": "1", "ii": "2", "iii": "3", "iv": "4", "1": "1", "2": "2", "3": "3
 def norm_title(t):
     """lower-case words without filler; a trailing part number (I, II, -1…) is kept as one token: '#2'"""
     t = t.lower().replace("&", " and ")
+    for a, b in ((r"\bengg\b\.?", "engineering"), (r"\bmgmt\b", "management"), (r"\btech\b\.?", "technology")):
+        t = re.sub(a, b, t)
     t = re.sub(r"\blab(oratory)?\b", "lab", t)
     t = re.sub(r"[^a-z0-9 ]", " ", t)
     ws = [w for w in t.split() if w not in ("and", "of", "the", "old", "new")]
@@ -194,7 +207,12 @@ def same_course(a, b):
     pb = b.split()[-1] if b.split() and b.split()[-1].startswith("#") else ""
     if pa != pb or "#?" in (pa, pb):
         return False
-    return difflib.SequenceMatcher(None, a, b).ratio() >= 0.88
+    if difflib.SequenceMatcher(None, a, b).ratio() < 0.88:
+        return False
+    # every word must have a near-identical partner: 'organic' is not 'inorganic', 'thermal' is not 'thermodynamics'
+    wa, wb = [w for w in a.split() if not w.startswith("#")], [w for w in b.split() if not w.startswith("#")]
+    near = lambda w, ws: any(difflib.SequenceMatcher(None, w, x).ratio() >= 0.9 for x in ws)
+    return all(near(w, wb) for w in wa) and all(near(w, wa) for w in wb)
 
 
 def title_index():
@@ -232,7 +250,7 @@ def cmd_plan(a):
         if "pages" not in v:
             report.append(f"SKIP {f}: {v.get('error')}")
             continue
-        m = re.match(r"SEJPYQ_(BT|BE|BA)_(.+?)_S(\d+)_(\d{4}-\d{2}|unknown)", f)
+        m = re.match(r"SEJPYQ_(BT|BE|BA|MT|MA|MP|MS)_(.+?)_S(\d+)_(\d{4}-\d{2}|unknown)", f)
         if not m:
             continue
         deg, prog, sem, year = m.groups()
@@ -257,10 +275,12 @@ def cmd_plan(a):
                 if dest:
                     code = c
                     break
-            branch = "BArch" if prog == "ARCH" else PROG_BRANCH.get(prog, "Shared-Courses")
-            base = base_of(prog, branch)
+            branch = "BArch" if prog == "ARCH" and deg == "BA" else PROG_BRANCH.get(prog, "Shared-Courses")
+            base = base_of(prog, branch, deg)
+            if deg in ("MT", "MA", "MP", "MS"):
+                branch = base.split("/")[-1]
             title = title_near(heads[i], codes[0]) if codes else ""
-            if codes and re.match(r"E?AR", codes[0]) and prog != "ARCH":   # B.Arch papers bound into the first-year files
+            if codes and re.match(r"E?AR", codes[0]) and deg in ("BT", "BE"):   # B.Arch papers bound into the first-year files
                 branch, base = "BArch", BARCH
             if not dest and title:                                   # older codes: match the printed title
                 for br in (branch, "Shared-Courses", "First-Year-Common"):
@@ -286,7 +306,7 @@ def cmd_plan(a):
                 out = f"{base}/_Library-Papers-Unsorted/{label}_{guess}_p{i + 1}-{end + 1}.pdf"
             plan.append({"src": f, "pages": [i, end], "dst": out, "code": code or (codes[0] if codes else None), "title": title, "how": how or "unsorted", "year": year})
     # one folder per old code, named with the title most papers agree on
-    JUNK = re.compile(r"(?i)course|department|faculty|university|engineering$|^[a-z]{1,3}$")
+    JUNK = re.compile(r"(?i)course|department|faculty|university|engineering$|^[a-z]{1,3}$|m\.?\s?tech|m\.?\s?sc|semester|examination|session")
     votes = {}
     for p in plan:
         if p["how"] == "old-course" and p["title"] and not JUNK.search(p["title"]):
@@ -298,6 +318,10 @@ def cmd_plan(a):
         root = p["dst"].split("/_Old-Syllabus-Subjects/")[0]
         ts = votes.get((root, p["code"]))
         best = max(set(ts), key=ts.count) if ts else p["title"]
+        if JUNK.search(best or ""):                  # only a page heading was read, not the course title
+            p["how"] = "unsorted"
+            p["dst"] = f"{root}/_Library-Papers-Unsorted/{p['src'][7:-4]}_{p['code']}_p{p['pages'][0] + 1}-{p['pages'][1] + 1}.pdf"
+            continue
         name = f"{p['code']}_{re.sub(r'[^A-Za-z0-9]+', '-', best).strip('-')[:70]}"
         p["dst"] = f"{root}/_Old-Syllabus-Subjects/{name}/PYQs-and-Assignments/Sem-End_{p['year']}.pdf"
     # skip years a course already has from earlier collections

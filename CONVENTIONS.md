@@ -39,6 +39,14 @@ Faculty-of-Science/BSc-<Subject>/, Faculty-of-Life-Sciences/BSc-<Subject>/
                                 student's Minor sits under the Minor subject. B.Sc. (Hons.) Computer Science and Applications
                                 (CABS…) shares Faculty-of-Science/BCA with the older BCA.
 Faculty-of-Commerce/            BCom (B.Com. (Hons.), CMBC… codes) and BBA (BABC… codes), Sem1 … Sem8
+Faculty-of-Engineering-and-Technology/MTech/
+                                M.Tech (ZHCET and its centres): one branch folder per department (Civil-Engineering,
+                                Computer-Engineering, Electrical-Engineering, Electronics-Engineering, Mechanical-Engineering,
+                                Chemical-Engineering, Chemical-Technology, Applied-Physics, Green-Energy, Biomedical-Engineering,
+                                Nanotechnology, Shared-Courses); each specialisation is a programme of its department's branch
+                                (Structural, Geotechnical … all under Civil-Engineering), Sem1 … Sem4, electives in Electives/
+Faculty-of-Engineering-and-Technology/MArch/, MPlan/, MSc-Polymer-Science/
+                                M.Arch (and M.Arch Construction Management), Master of Planning, M.Sc. Polymer Science & Technology
 Faculty-of-Engineering-and-Technology/BArch/
                                 B.Arch (Department of Architecture, ZHCET): Sem1 … Sem10, departmental and open
                                 electives in Electives/; its first-year service courses are the B.Tech first-year folders
