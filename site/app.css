@@ -172,18 +172,31 @@ main { width: 100%; max-width: var(--w); margin: 0 auto; padding-block: 0 120px;
 .card.small { min-height: 190px; padding: 28px; }
 .card.small h3 { font-size: 26px; }
 
-/* home: programmes by faculty, compact */
-.faculties { display: grid; gap: 8px 48px; }
-.fac .label { margin-bottom: 14px; }
-.ptiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 10px; }
-.ptile { display: flex; flex-direction: column; gap: 2px; padding: 16px 18px; border-radius: 16px; background: var(--fog); transition: background .25s, transform .35s var(--ease); min-width: 0; }
-.ptile:hover { background: var(--fog2); transform: translateY(-1px); }
-.ptile .pd { font-size: 12px; font-weight: 500; color: var(--mute); letter-spacing: .02em; }
-.ptile .pn { font: 500 17px/1.25 var(--display); letter-spacing: -.015em; color: var(--ink); overflow-wrap: anywhere; }
-.ptile .pf { margin-top: 6px; font-size: 13px; color: var(--mute); }
+/* home: one card per faculty */
+.fcards { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.fcard.lead { grid-column: span 2; }
+.fcard.lead h3 { max-width: none; }
+.fcard.lead .fstats { grid-template-columns: repeat(4, auto); justify-content: start; gap: 18px 48px; }
+@media (max-width: 1020px) { .fcards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.fcard { min-height: 380px; }
+.fcard h3 { margin-top: 6px; max-width: 12ch; text-wrap: balance; }
+.fchips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 18px; padding-right: 8px; }
+.fchips i { font: 500 12.5px/1 var(--sans); font-style: normal; letter-spacing: .01em; padding: 7px 11px; border-radius: 999px; background: var(--bg); color: var(--ink2); box-shadow: inset 0 0 0 1px var(--line); }
+.fmix { display: flex; gap: 2px; height: 6px; margin-top: 22px; border-radius: 3px; overflow: hidden; }
+.fmix i { background: var(--ink); min-width: 3px; }
+.flegend { display: flex; flex-wrap: wrap; gap: 6px 20px; margin-top: 12px; font-size: 13px; color: var(--mute); }
+.flegend span { display: inline-flex; align-items: center; gap: 7px; }
+.flegend i { width: 8px; height: 8px; border-radius: 2px; background: var(--ink); }
+.flegend b { color: var(--ink2); font-weight: 500; }
+.fstats { margin-top: auto; padding-top: 34px; padding-right: 48px; display: grid; grid-template-columns: 1fr 1fr; gap: 18px 20px; }
+.fs { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.fs b { font: 300 clamp(26px, 2.6vw, 32px)/1 var(--display); letter-spacing: -.03em; color: var(--ink); white-space: nowrap; }
+.fs b .u { font-size: .5em; color: var(--mute); margin-left: 3px; letter-spacing: 0; }
+.fs small { font-size: 13px; color: var(--mute); line-height: 1.3; }
 .others { margin-top: 28px; font-size: 14px; color: var(--mute); }
 .others a { color: var(--ink2); }
 .others a:hover { color: var(--accent-ink); }
+@media (max-width: 640px) { .fcards { grid-template-columns: 1fr; } .fcard.lead { grid-column: auto; } .fcard.lead .fstats { grid-template-columns: 1fr 1fr; gap: 18px 20px; } .fcard { min-height: 0; padding: 28px 24px 26px; } }
 
 /* ── page header ───────────────────────── */
 .page-head { padding: clamp(56px, 10vh, 104px) 0 36px; }
