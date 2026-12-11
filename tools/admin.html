@@ -129,6 +129,7 @@ a{color:var(--acc)}
     <label title="Deploy staging and production with wrangler after publishing"><input type="checkbox" data-set="deploy"> Deploy</label>
     <label title="git push the catalog commit"><input type="checkbox" data-set="push"> Push</label>
   </div>
+  <button id="pubSite" title="Upload new files, build the site and deploy (and push, if ticked), even when nothing in the panel is waiting">Publish site</button>
   <button id="pubLog">Publish log</button>
 </header>
 <main>
@@ -704,6 +705,11 @@ function preview(id, pages) {
   draw();
   document.body.appendChild(m);
 }
+$('#pubSite').addEventListener('click', async e => {
+  e.target.disabled = true;
+  try { await api('/api/publish', { force: true }); e.target.textContent = 'Publishing…'; setTimeout(() => { e.target.disabled = false; e.target.textContent = 'Publish site'; }, 8000); }
+  catch (err) { e.target.disabled = false; alert(err.message); }
+});
 $('#pubLog').addEventListener('click', async () => {
   const l = await api('/api/publish-log');
   const m = document.createElement('div');

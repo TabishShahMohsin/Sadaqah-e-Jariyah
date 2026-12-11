@@ -273,18 +273,20 @@ def job_approve(sid):
     enqueue("publish", None)
 
 
-def job_publish(_):
-    """Everything applied but not yet live: upload, build, deploy, commit, push, purge."""
+def job_publish(mode=None):
+    """Everything applied but not yet live: upload, build, deploy, commit, push, purge.
+    mode 'force' (the Publish site button): also when nothing is pending, e.g. after catalog or site changes made by hand."""
     log = Log(os.path.join(STATE_DIR, "publish.log"))
     subs = [s for s in all_states() if s.get("stage") in ("applied", "publishing")]
     merged = load(DUPES_PENDING, [])                      # change sets of merged duplicates, not yet live
-    if not subs and not merged:
+    force = mode == "force"
+    if not subs and not merged and not force:
         return
     for s in subs:
         set_state(s["id"], stage="publishing", error=None)
     cfg = settings()
     try:
-        log(f"Publishing {', '.join(s['id'] for s in subs)}" + (f" + {len(merged)} duplicate merge(s)" if merged else ""))
+        log(f"Publishing {', '.join(s['id'] for s in subs) or 'the archive and site as they are'}" + (f" + {len(merged)} duplicate merge(s)" if merged else ""))
         run([PY, "tools/hf_publish.py", "scan"], log)
         for _ in range(30):
             _, out = run([PY, "tools/hf_publish.py", "push", "--batch-mb", "80", "--no-delete", "--budget", "900"], log)
@@ -311,13 +313,13 @@ def job_publish(_):
             who = ", ".join(sorted({s.get("credit") or "?" for s in subs}))
             kinds = {s.get("kind") or "contrib" for s in subs}
             head = (f"Publish {'contributions' if kinds == {'contrib'} else 'sorted material'} from {who}" if subs else
-                    "Merge duplicates")
+                    "Merge duplicates" if merged else "Update the catalog")
             msg = (head + "\n\n" + "\n".join(f"- {s['id']}: {s.get('change', '')}" for s in subs) +
                    "".join(f"\n- duplicates merged: {c}" for c in merged) +
                    "\n\nApproved by the maintainer in tools/admin.py.")
             run(["git", "commit", "-q", "-m", msg, "--"] + paths, log)
-            if cfg["push"]:
-                run(["git", "push"], log, env={"GIT_TERMINAL_PROMPT": "0"})
+        if cfg["push"] and (code == 1 or force):
+            run(["git", "push"], log, env={"GIT_TERMINAL_PROMPT": "0"})
         for s in subs:
             if s.get("kind") != "inbox":
                 try:
@@ -1223,7 +1225,7 @@ class Handler(BaseHTTPRequestHandler):
                 dupes_ignore(body.get("members") or [])
                 return self._send(200, {"ok": True})
             if u.path == "/api/publish":
-                enqueue("publish", None)
+                enqueue("publish", "force" if body.get("force") else None)
                 return self._send(200, {"ok": True})
             m = re.fullmatch(r"/api/subs/([a-z0-9]+)/(sort|resort|decisions|approve|reject|ask|discard)", u.path)
             if not m:
