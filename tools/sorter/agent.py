@@ -18,6 +18,13 @@ TOOLS = [
      "specialisation codes, e.g. MEC2132, EMEC2130, ME221) or by title words (e.g. 'machine design', 'kinematics'). "
      "Returns the exact course path to use in decisions, all its codes, which programmes/semesters take it, and its sections.",
      "input_schema": {"type": "object", "properties": {"query": {"type": "string"}}, "required": ["query"]}},
+    {"name": "syllabus", "description": "The official syllabus text of a course (units and topics), to check that a file's "
+     "topic is really taught there and to pick the unit. Use it before placing material whose course isn't named on it.",
+     "input_schema": {"type": "object", "properties": {"course": {"type": "string"}}, "required": ["course"]}},
+    {"name": "find_topic", "description": "Search every course syllabus for a topic (e.g. 'applied geomorphology', "
+     "'placentation', 'Darcy law'): returns the courses whose syllabus teaches it, best first, with the unit. Optionally only "
+     "inside a folder (e.g. 'Faculty-of-Science/BSc-Geology'). Use it when a file names a topic, not a course.",
+     "input_schema": {"type": "object", "properties": {"topic": {"type": "string"}, "within": {"type": "string"}}, "required": ["topic"]}},
     {"name": "programmes", "description": "Every programme the archive has: id, name, its folder (where its semester folders "
      "go) and which semesters list courses. Use it before proposing a new course, to put it in the right programme folder.",
      "input_schema": {"type": "object", "properties": {}}},
@@ -85,6 +92,12 @@ Every file you are given must end with exactly one decision. Work like a careful
    the course and section. Then the content (paper headers, course codes, unit titles, teacher names). When they disagree,
    trust the content and say so.
 2. Find the course with find_courses and use the exact path it returns. Courses come from the official curricula.
+2a. When a file names a topic but no course code (lecture notes, slides, a chapter), check where that topic is taught:
+   find_topic (search every course syllabus, optionally within the programme's folder) and syllabus (one course's units).
+   Place it in the course whose syllabus actually teaches the topic, in the unit that teaches it. The topic decides,
+   not a semester number or label on an old file: schemes change, and "4th semester open elective" of 2019 may be a
+   different course today. Prefer a course of the programme and level (UG/PG) the file is for; if no syllabus at that
+   level covers the topic, decide review rather than forcing it into a loosely related course.
 2b. New courses. The archive grows to cover every AMU programme, so a course may genuinely be missing. Propose it only
    when the course is certain from the files themselves or the course the contributor picked: a course code and title
    on a syllabus, question paper or assignment header, or a contributor's pick that the content agrees with. Then place
@@ -219,6 +232,22 @@ class Session:
 
     def t_find_courses(self, query):
         return {"results": self.archive.find(query)}
+
+    def _syllabi(self):
+        if not getattr(self, "_syl", None):
+            from . import syllabi
+            self._syl = syllabi.Syllabi(self.archive.repo, self.archive.state, self.archive.known)
+        return self._syl
+
+    def t_syllabus(self, course):
+        if course not in self.archive.known:
+            return {"error": "unknown course path; use find_courses"}
+        t = self._syllabi().text(course)
+        self._syllabi().save()
+        return {"course": course, "syllabus": t[:4000] if t else "(no syllabus file in this course yet)"}
+
+    def t_find_topic(self, topic, within=None):
+        return {"results": self._syllabi().find(topic, within)}
 
     def t_programmes(self):
         out = [{"id": p["id"], "name": f"{p.get('short') or p.get('degree', '')} {p.get('name', '')}".strip(),

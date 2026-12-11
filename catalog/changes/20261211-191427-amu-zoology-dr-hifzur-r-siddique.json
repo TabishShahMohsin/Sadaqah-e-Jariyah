@@ -1,0 +1,193 @@
+{
+ "id": "20261211-191427-amu-zoology-dr-hifzur-r-siddique",
+ "created": "2026-12-11T19:14:27+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Hifzur R Siddique",
+  "note": "Study material that Dr. Hifzur R Siddique (Department of Zoology, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/99995798.pptx, https://api.amu.ac.in/storage/file/study_material/99995806.pptx, https://api.amu.ac.in/storage/file/study_material/99995805.pptx). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Sc. (Hons.) Zoology (programme id bsc-zoology, folder Faculty-of-Life-Sciences/BSc-Zoology, 8 semesters); M.Sc. Zoology (one year) (programme id msc-zoology, folder Faculty-of-Life-Sciences/MSc-Zoology, 2 semesters). Today's M.Sc. Zoology (one year) is one year; for old two-year M.A./M.Sc. material (its semesters I-IV), use the M.Sc. course that teaches the same topic, else the 4th-year (Sem7 or Sem8) B.Sc. (Hons.) course that does (the fourth year took over the old M.Sc. first year), never a Sem1-Sem6 course unless no M.Sc. or 4th-year course teaches the topic: then the B.Sc. (Hons.) course that does, saying in the reason that it was old M.A./M.Sc. material. Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Zoology/Electives/ZYMLMJ2E32_Developmental-Genetics/Complete-Notes/Lecture-Slides_Cell-Reprogramming-and-Pluripotent-Stem-Cells.pdf",
+   "s": 677842,
+   "h": "71ffd0f3e9372cc09fe2a3b9b3cb97d5ae10b328173fdbff39365c8b69441ca1",
+   "t": 1797016467,
+   "meta": {
+    "professor": "Dr. Hifzur R Siddique",
+    "title": "Cell Reprogramming and Pluripotent Stem Cells",
+    "summary": "Slides on nuclear reprogramming, epigenetic changes and pluripotent stem cells, from the M.Sc. Genetics paper on Developmental Genetics.",
+    "kind": "slides",
+    "year": "2025-26",
+    "credit": "Dr. Hifzur R Siddique"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Zoology/Sem6/ZYBLMJ6002_Molecular-Biology/Unit-1/Lecture-Slides_Chemistry-of-DNA-Synthesis-and-Origin-of-Replication.pdf",
+   "s": 444875,
+   "h": "4dae57298325cf0b4cd1869b5f2d652c4dba5a253f5b595581fad8ca71730e95",
+   "t": 1797016467,
+   "meta": {
+    "professor": "Dr. Hifzur R Siddique",
+    "title": "Chemistry of DNA Synthesis, DNA Self Propagation and Origin of Replication",
+    "summary": "Slides on dNTP substrates, the primer–template junction and origin of replication in DNA synthesis.",
+    "kind": "slides",
+    "year": "2025-26",
+    "credit": "Dr. Hifzur R Siddique"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Zoology/Electives/ZYMLMJ2E31_Molecular-Mutagenesis/Unit-4/Lecture-Slides_Chromosomal-Mutation.pdf",
+   "s": 2160487,
+   "h": "f44107919b73d3c3586d097db698befb2974756bcc18fcf4ad62f853d17297a5",
+   "t": 1797016467,
+   "meta": {
+    "professor": "Dr. Hifzur R Siddique",
+    "title": "Chromosomal Mutation",
+    "summary": "Slides on structural and numerical chromosomal mutations (polyploidy, aneuploidies, rearrangements).",
+    "kind": "slides",
+    "year": "2025-26",
+    "credit": "Dr. Hifzur R Siddique"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Zoology/Sem6/ZYBLMJ6002_Molecular-Biology/Unit-1/Lecture-Slides_DNA-End-Replication.pdf",
+   "s": 641799,
+   "h": "44bcf490fb82fdd43e750bebfaf0529f52a18c8a3a67892e7a24d4699eef9a89",
+   "t": 1797016467,
+   "meta": {
+    "professor": "Dr. Hifzur R Siddique",
+    "title": "DNA End Replication",
+    "summary": "Slides on the lagging-strand end-replication problem, telomeres and telomerase.",
+    "kind": "slides",
+    "year": "2025-26",
+    "credit": "Dr. Hifzur R Siddique"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Zoology/Electives/ZYMLMJ2E32_Developmental-Genetics/Complete-Notes/Lecture-Slides_Fibroblasts-and-Their-Transformations.pdf",
+   "s": 608526,
+   "h": "ed5fbea18cdf6662039014fca59004c959ab698fe95ff9e537600d21b72b14db",
+   "t": 1797016467,
+   "meta": {
+    "professor": "Dr. Hifzur R Siddique",
+    "title": "Fibroblasts and Their Transformations",
+    "summary": "Slides on connective-tissue cells, the fibroblast family and their transformation potentials.",
+    "kind": "slides",
+    "year": "2025-26",
+    "credit": "Dr. Hifzur R Siddique"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Zoology/Electives/ZYMLMJ2E32_Developmental-Genetics/Unit-4/Lecture-Slides_Genesis-and-Regeneration-of-Skeletal-Muscle.pdf",
+   "s": 1135812,
+   "h": "04ce2720ef7b87db051e7726a5b05434bb58c99675969086915f0aa696ee29ac",
+   "t": 1797016467,
+   "meta": {
+    "professor": "Dr. Hifzur R Siddique",
+    "title": "Genesis and Regeneration of Skeletal Muscle",
+    "summary": "Slides on muscle cell types, myogenesis and regeneration of skeletal muscle.",
+    "kind": "slides",
+    "year": "2025-26",
+    "credit": "Dr. Hifzur R Siddique"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Zoology/Electives/ZYMLMJ2E31_Molecular-Mutagenesis/Unit-4/Lecture-Slides_Mechanism-of-Deletion-Insertion-and-Transposable-Elements.pdf",
+   "s": 840209,
+   "h": "7d2324fb8999ae33af3f30147b9729e1351e557a357a55cb0b981667d5f5bcf2",
+   "t": 1797016467,
+   "meta": {
+    "professor": "Dr. Hifzur R Siddique",
+    "title": "Mechanism of Deletion & Insertion, Transposable Elements & Chromosome Mutations",
+    "summary": "Slides on indels, transposable elements and chromosomal mutations.",
+    "kind": "slides",
+    "year": "2025-26",
+    "credit": "Dr. Hifzur R Siddique"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Zoology/Electives/ZYMLMJ2E31_Molecular-Mutagenesis/Unit-4/Lecture-Slides_Qualitative-Aspects-of-Mutation-Nonsense-and-Transcriptional-Mutation.pdf",
+   "s": 370501,
+   "h": "02d2f557a87b93ac14c92565a323a617cfde7271173e5e655414928e2636d1c7",
+   "t": 1797016467,
+   "meta": {
+    "professor": "Dr. Hifzur R Siddique",
+    "title": "Qualitative Aspects of Mutation: Nonsense and Transcriptional Mutation",
+    "summary": "Slides on nonsense mutations, premature stop codons and transcriptional mutations.",
+    "kind": "slides",
+    "year": "2025-26",
+    "credit": "Dr. Hifzur R Siddique"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Zoology/Electives/ZYMLMJ2E32_Developmental-Genetics/Unit-3/Lecture-Slides_Regeneration-and-Repair.pdf",
+   "s": 679910,
+   "h": "8de8d67f891a63ac56833e20e708bfda212e5204147bebd5fd666cdd9bb971ea",
+   "t": 1797016467,
+   "meta": {
+    "professor": "Dr. Hifzur R Siddique",
+    "title": "Regeneration and Repair",
+    "summary": "Slides on tissue regeneration and repair by stem cells, and regeneration across animal groups.",
+    "kind": "slides",
+    "year": "2025-26",
+    "credit": "Dr. Hifzur R Siddique"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Zoology/Sem6/ZYBLMJ6002_Molecular-Biology/Unit-1/Lecture-Slides_Antiparallel-Arrangement-Primer-and-Exonuclease-Activity-of-DNA-Pol-III.pdf",
+   "s": 822739,
+   "h": "4261ad88a79e1a63c9f3ad55070870419e7f2ad4f6478761517c1ef5cc63b278",
+   "t": 1797016467,
+   "meta": {
+    "professor": "Dr. Hifzur R Siddique",
+    "title": "Significance of Antiparallel Arrangement, Role of Primer, Exonuclease Activity of DNA Pol ",
+    "summary": "Slides on exonuclease proofreading, primer requirement and antiparallel strand arrangement in DNA replication.",
+    "kind": "slides",
+    "year": "2025-26",
+    "credit": "Dr. Hifzur R Siddique"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Zoology/Sem6/ZYBLMJ6002_Molecular-Biology/Unit-1/Lecture-Slides_Antiparallel-Arrangement-Primer-and-Exonuclease-Activity-of-DNA-Pol-III-2.pdf",
+   "s": 616541,
+   "h": "783422c6ccaaf661d10d7ffdbdf438f70f77ae1ea1f0b4c34a439bad110e0494",
+   "t": 1797016467,
+   "meta": {
+    "professor": "Dr. Hifzur R Siddique",
+    "title": "Significance of Antiparallel Arrangement, Role of Primer, Exonuclease Activity of DNA Pol ",
+    "summary": "Earlier-class slides on the single active site of DNA polymerase, proofreading and the antiparallel arrangement of strands.",
+    "kind": "slides",
+    "year": "2025-26",
+    "credit": "Dr. Hifzur R Siddique"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Zoology/Electives/ZYMLMJ2E31_Molecular-Mutagenesis/Unit-4/Lecture-Slides_Splice-Sites-Consensus-Sequence-Substitution-and-Mutation-Affecting-Translation.pdf",
+   "s": 548811,
+   "h": "4fa6b73e120f22c91a24842b7473774a70a962cb4eb5251c26973ac16ab005c0",
+   "t": 1797016467,
+   "meta": {
+    "professor": "Dr. Hifzur R Siddique",
+    "title": "Splice Sites, Consensus Sequence Substitution and Mutation Affecting Translation",
+    "summary": "Slides on donor/acceptor splice-site mutations, consensus sequences and mutations affecting translation.",
+    "kind": "slides",
+    "year": "2025-26",
+    "credit": "Dr. Hifzur R Siddique"
+   }
+  }
+ ]
+}

@@ -1,0 +1,223 @@
+{
+ "id": "20261211-191529-amu-botany-prof-qazi-fariduddin",
+ "created": "2026-12-11T19:15:29+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Prof. Qazi Fariduddin",
+  "note": "Study material that Prof. Qazi Fariduddin (Department of Botany, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/5816.pdf, https://api.amu.ac.in/storage/file/study_material/99997572.pdf, https://api.amu.ac.in/storage/file/study_material/5814.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Sc. (Hons.) Botany (programme id bsc-botany, folder Faculty-of-Life-Sciences/BSc-Botany, 8 semesters); M.Sc. Botany (programme id msc-botany, folder Faculty-of-Life-Sciences/MSc-Botany, 2 semesters). Today's M.Sc. Botany is one year; for old two-year M.A./M.Sc. material (its semesters I-IV), use the M.Sc. course that teaches the same topic, else the 4th-year (Sem7 or Sem8) B.Sc. (Hons.) course that does (the fourth year took over the old M.Sc. first year), never a Sem1-Sem6 course unless no M.Sc. or 4th-year course teaches the topic: then the B.Sc. (Hons.) course that does, saying in the reason that it was old M.A./M.Sc. material. Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem1/BTBLMJ1002_Basic-Plant-Biochemistry/Unit-1/Lecture-Slides_Isoelectric-Point-and-Buffers.pdf",
+   "s": 476507,
+   "h": "23489e6cd561ad5d58b394b5dbba49265354ca55173fbfe371cfed491992e3ac",
+   "t": 1797016529,
+   "meta": {
+    "professor": "Qazi Fariduddin",
+    "title": "Lecture slides · Isoelectric Point and Buffers",
+    "summary": "Slides on the isoelectric point (pI), zwitterions and net charge of amphoteric molecules, buffers and their importance.",
+    "kind": "slides",
+    "credit": "Prof. Qazi Fariduddin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem7/BTBLMJ7E01_Plant-Tissue-Culture/Unit-1/Lecture-Slides_Cellular-Differentiation-and-Totipotency.pdf",
+   "s": 806690,
+   "h": "6fe9542201171480b98abd4245b6510b04f532a8d2106da52f80ca36518b403c",
+   "t": 1797016529,
+   "meta": {
+    "professor": "Qazi Fariduddin",
+    "title": "Lecture slides · Cellular Differentiation and Totipotency",
+    "summary": "Slides on differentiation, dedifferentiation and redifferentiation of plant cells, permanent tissues and totipotency in tissue culture.",
+    "kind": "slides",
+    "credit": "Prof. Qazi Fariduddin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem1/BTBLMJ1002_Basic-Plant-Biochemistry/Unit-2/Lecture-Slides_Cell-Fractionation-and-Centrifugation.pdf",
+   "s": 606747,
+   "h": "7a50034a0554c2650ddf67c2b707f7f3e629e1b1510b9feb46f22ef7e7511a85",
+   "t": 1797016529,
+   "meta": {
+    "professor": "Qazi Fariduddin",
+    "title": "Lecture slides · Cell Fractionation and Centrifugation",
+    "summary": "Slides on subcellular fractionation: homogenisation of cells, centrifugation and separation of cell organelles.",
+    "kind": "slides",
+    "credit": "Prof. Qazi Fariduddin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem1/BTBLMJ1002_Basic-Plant-Biochemistry/Unit-2/Lecture-Slides_Chromatography_2.pdf",
+   "s": 344148,
+   "h": "12c8d4e1995f7bc93c161bd65b44b4535a7e22f14a538bd11c5613972efcf394",
+   "t": 1797016529,
+   "meta": {
+    "professor": "Qazi Fariduddin",
+    "title": "Lecture slides · Chromatography",
+    "summary": "Slides on chromatography: stationary and mobile phases, the separation process and types such as paper and TLC.",
+    "kind": "slides",
+    "credit": "Prof. Qazi Fariduddin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Botany/Sem2/BTMLMJ2121_Advanced-Plant-Physiology-I/Unit-1/Lecture-Slides_Factors-Affecting-Availability-of-Nutrients.pdf",
+   "s": 507793,
+   "h": "2b759f1bd9650dfbe24788270beaa46dccbc806907bcd969dc78560150447cdd",
+   "t": 1797016529,
+   "meta": {
+    "professor": "Qazi Fariduddin",
+    "title": "Lecture slides · Factors Affecting Availability of Nutrients",
+    "summary": "Slides on endogenous and exogenous factors affecting mineral nutrient availability: soil, pH, cation exchange, light, temperature and mycorrhiza.",
+    "kind": "slides",
+    "credit": "Prof. Qazi Fariduddin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Botany/Sem2/BTMLMJ2132_Plant-Biotechnology-II/Unit-1/Lecture-Slides_Gene-Transfer-Agrobacterium-Mediated.pdf",
+   "s": 1125940,
+   "h": "1fb589daab3dccb6c99498bdf6209704e308a2bc35b51697d4c8bc76572e5c39",
+   "t": 1797016529,
+   "meta": {
+    "professor": "Qazi Fariduddin",
+    "title": "Lecture slides · Gene Transfer: Agrobacterium-Mediated",
+    "summary": "Slides on vector-mediated and direct gene transfer in plants, with detail on Agrobacterium tumefaciens, Ti plasmid and co-integration strategies.",
+    "kind": "slides",
+    "credit": "Prof. Qazi Fariduddin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Botany/Sem2/BTMLMJ2132_Plant-Biotechnology-II/Unit-1/Lecture-Slides_Genetic-Engineering.pdf",
+   "s": 296960,
+   "h": "f1cc6c17f08f2f04398210320e2f153af66a6c623465c0ae0e63d6c887e791eb",
+   "t": 1797016529,
+   "meta": {
+    "professor": "Qazi Fariduddin",
+    "title": "Lecture slides · Genetic Engineering (Recombinant DNA Technology)",
+    "summary": "Slides on the basic steps of genetic engineering and gene cloning: inserting a DNA fragment into a circular vector to make recombinant DNA.",
+    "kind": "slides",
+    "credit": "Prof. Qazi Fariduddin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Botany/Sem2/BTMLMJ2132_Plant-Biotechnology-II/Unit-1/Lecture-Slides_Methods-of-Gene-Transfer-in-Plants.pdf",
+   "s": 394612,
+   "h": "47b0e28c9f25cebefc214b04716968a9adaad8840cac6c3370cecba376182e9e",
+   "t": 1797016529,
+   "meta": {
+    "professor": "Qazi Fariduddin",
+    "title": "Lecture slides · Methods of Gene Transfer in Plants",
+    "summary": "Typed notes listing plant gene transfer methods: vector-mediated (Agrobacterium, plant viruses) and direct DNA transfer.",
+    "kind": "typed",
+    "credit": "Prof. Qazi Fariduddin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem1/BTBLMJ1002_Basic-Plant-Biochemistry/Unit-2/Lecture-Slides_Light-Microscopy.pdf",
+   "s": 621098,
+   "h": "d3685cea3802ba5f6c93b68a328fe7aba9dd90be521df7603ccf637a0ef9a141",
+   "t": 1797016529,
+   "meta": {
+    "professor": "Qazi Fariduddin",
+    "title": "Lecture slides · Light Microscopy",
+    "summary": "Slides on light (compound) microscopy: optics of the compound microscope, resolution limits and related techniques.",
+    "kind": "slides",
+    "credit": "Prof. Qazi Fariduddin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Botany/Sem2/BTMLMJ2131_Plant-Biotechnology-I/Unit-3/Lecture-Slides_Protoplast-Isolation-and-Culture.pdf",
+   "s": 789107,
+   "h": "96c79a9f45bfaf76520eb005c37c172cd2ba94843ca1c99370f3e6818322d73f",
+   "t": 1797016529,
+   "meta": {
+    "professor": "Qazi Fariduddin",
+    "title": "Lecture slides · Protoplast Isolation and Culture",
+    "summary": "Slides on protoplasts: history, mechanical and enzymatic isolation, purification, viability testing and methods of protoplast culture.",
+    "kind": "slides",
+    "credit": "Prof. Qazi Fariduddin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Botany/Sem2/BTMLMJ2121_Advanced-Plant-Physiology-I/Unit-1/Lecture-Slides_Routes-of-Absorption-of-Mineral-Elements.pdf",
+   "s": 158061,
+   "h": "819970c7fcd59b50ef6f309a5e5d0a1f0b0f63aeb0591fa62ac6a06868c63a6f",
+   "t": 1797016529,
+   "meta": {
+    "professor": "Qazi Fariduddin",
+    "title": "Lecture slides · Routes/Pathways of Absorption of Mineral Elements",
+    "summary": "Slides on how mineral ions reach roots by bulk flow and diffusion and move through root cells via apoplastic and symplastic pathways.",
+    "kind": "slides",
+    "credit": "Prof. Qazi Fariduddin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Botany/Sem2/BTMLMJ2131_Plant-Biotechnology-I/Unit-4/Lecture-Slides_Somatic-Hybridization.pdf",
+   "s": 599608,
+   "h": "fbb571967ca95f4a9edeb0ef880fbfa47dbcdfb580be6efee5ae8ebeb5511ef2",
+   "t": 1797016529,
+   "meta": {
+    "professor": "Qazi Fariduddin",
+    "title": "Lecture slides · Somatic Hybridization",
+    "summary": "Slides on somatic hybridization: protoplast fusion, selection and identification of hybrid cells, cybrids and applications.",
+    "kind": "slides",
+    "credit": "Prof. Qazi Fariduddin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem1/BTBLMJ1002_Basic-Plant-Biochemistry/Unit-2/Lecture-Slides_Spectrophotometry_2.pdf",
+   "s": 252758,
+   "h": "d77bed96074cdf8620cd3741f16f4d97dc182e7920ac198e7e1228ca8c2317b6",
+   "t": 1797016529,
+   "meta": {
+    "professor": "Qazi Fariduddin",
+    "title": "Lecture slides · Spectrophotometry",
+    "summary": "Slides on spectrophotometry: principle, Beer-Lambert law and measurement of light absorption by solutions.",
+    "kind": "slides",
+    "credit": "Prof. Qazi Fariduddin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Botany/Sem2/BTMLMJ2121_Advanced-Plant-Physiology-I/Unit-1/Lecture-Slides_Uptake-of-Ions-by-Cells-and-Roots.pdf",
+   "s": 473539,
+   "h": "862ccc9253534c9fa06cafed3bb20f26983419e0e635e8ab19ff61d88a358bd4",
+   "t": 1797016529,
+   "meta": {
+    "professor": "Qazi Fariduddin",
+    "title": "Lecture slides · Uptake of Ions or Mineral Nutrients by Individual Cells and Roots",
+    "summary": "Slides on passive and active mineral absorption: diffusion, ion exchange, Donnan equilibrium and mass flow hypotheses.",
+    "kind": "slides",
+    "credit": "Prof. Qazi Fariduddin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Botany/Sem2/BTMLMJ2132_Plant-Biotechnology-II/Unit-1/Lecture-Slides_Vectors-for-Gene-Delivery.pdf",
+   "s": 772876,
+   "h": "64c2762956a3cc5367b5c70ddcdb8b3f7acdea2b19390e77a13f91948ceff357",
+   "t": 1797016529,
+   "meta": {
+    "professor": "Qazi Fariduddin",
+    "title": "Lecture slides · Vectors for Gene Delivery",
+    "summary": "Slides on vectors: cloning and expression vectors, features such as origin of replication, restriction sites, selectable markers and promoters.",
+    "kind": "slides",
+    "credit": "Prof. Qazi Fariduddin"
+   }
+  }
+ ]
+}

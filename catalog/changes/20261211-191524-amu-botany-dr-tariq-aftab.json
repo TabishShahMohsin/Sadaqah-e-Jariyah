@@ -1,0 +1,229 @@
+{
+ "id": "20261211-191524-amu-botany-dr-tariq-aftab",
+ "created": "2026-12-11T19:15:24+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Tariq Aftab",
+  "note": "Study material that Dr. Tariq Aftab (Department of Botany, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/3463.pdf, https://api.amu.ac.in/storage/file/study_material/7796.pdf, https://api.amu.ac.in/storage/file/study_material/7797.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Sc. (Hons.) Botany (programme id bsc-botany, folder Faculty-of-Life-Sciences/BSc-Botany, 8 semesters); M.Sc. Botany (programme id msc-botany, folder Faculty-of-Life-Sciences/MSc-Botany, 2 semesters). Today's M.Sc. Botany is one year; for old two-year M.A./M.Sc. material (its semesters I-IV), use the M.Sc. course that teaches the same topic, else the 4th-year (Sem7 or Sem8) B.Sc. (Hons.) course that does (the fourth year took over the old M.Sc. first year), never a Sem1-Sem6 course unless no M.Sc. or 4th-year course teaches the topic: then the B.Sc. (Hons.) course that does, saying in the reason that it was old M.A./M.Sc. material. Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem8/BTBLMJ8001_Plant-Physiology-and-Metabolism/Unit-2/Lecture-Slides_ATP-The-Energy-Currency-of-Cell.pdf",
+   "s": 2042484,
+   "h": "cbcbe3cd706d79800bc178ad99dd343107be42ce2aa304792f340e55b62e14e2",
+   "t": 1797016524,
+   "meta": {
+    "professor": "Tariq Aftab",
+    "title": "ATP · The Energy Currency of Cell",
+    "summary": "Slides on ATP as the cell's energy currency and on cellular respiration with and without oxygen.",
+    "kind": "slides",
+    "credit": "Dr. Tariq Aftab"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem4/BTBLMJ4007_Biology-of-Cryptogams-and-Gymnosperm/Unit-3/Lecture-Slides_Anthoceros_2.pdf",
+   "s": 1952845,
+   "h": "34440f085d36ef0cb2c7b8e22c528988f048f126d02b75598d74df938f94222f",
+   "t": 1797016524,
+   "meta": {
+    "title": "Anthoceros (Anthocerotopsida)",
+    "summary": "Slides on the morphology, anatomy and reproduction of the hornwort Anthoceros.",
+    "kind": "slides",
+    "credit": "Dr. Tariq Aftab"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem4/BTBLMJ4007_Biology-of-Cryptogams-and-Gymnosperm/Unit-3/Lecture-Slides_Bryophyta.pdf",
+   "s": 1895102,
+   "h": "0eb111cb6ec2cd243f99725558f168cd6500fcf8d1343a589ede05f1e0dbebd6",
+   "t": 1797016524,
+   "meta": {
+    "title": "Bryophyta · general characters (Hepaticopsida)",
+    "summary": "Slides on the general characters of bryophytes, the gametophytic plant body and liverworts.",
+    "kind": "slides",
+    "credit": "Dr. Tariq Aftab"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem5/BTBLMJ5008_Systematics-of-Angiosperms-and-Economic-Botany/Unit-4/Notes_Cotton_Unit-IV.pdf",
+   "s": 397128,
+   "h": "fda887d99137d3b9361d13a34e72775342367ee1bad19edaae260ef39167343d",
+   "t": 1797016524,
+   "meta": {
+    "title": "Cotton · fibre plant notes",
+    "summary": "Typed notes on cotton: origin, history, cultivation and fibre uses.",
+    "kind": "typed",
+    "credit": "Dr. Tariq Aftab"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem4/BTBLMJ4007_Biology-of-Cryptogams-and-Gymnosperm/Unit-4/Lecture-Slides_Cycas.pdf",
+   "s": 1541265,
+   "h": "afc627b5223a6ed08a701237b5d3a2a92067dfe94747c7ea34957dcb78085687",
+   "t": 1797016524,
+   "meta": {
+    "title": "Cycas (Cycadales)",
+    "summary": "Slides on the morphology, anatomy and reproduction of Cycas.",
+    "kind": "slides",
+    "credit": "Dr. Tariq Aftab"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem8/BTBLMJ8001_Plant-Physiology-and-Metabolism/Unit-1/Lecture-Slides_Enzyme-Nomenclature-and-Classification.pdf",
+   "s": 188065,
+   "h": "91930c73cecc4d08f834d6e0aee81823f274ea7e6e7fa1059e0ca64a8d9833e7",
+   "t": 1797016524,
+   "meta": {
+    "professor": "Tariq Aftab",
+    "title": "Enzyme Nomenclature and Classification",
+    "summary": "Slides on trivial, systematic and IUBMB enzyme nomenclature and the classes of enzymes.",
+    "kind": "slides",
+    "credit": "Dr. Tariq Aftab"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem4/BTBLMJ4007_Biology-of-Cryptogams-and-Gymnosperm/Unit-4/Lecture-Slides_Equisetum.pdf",
+   "s": 1527740,
+   "h": "c9e6ad39a2f0caba9a072081afd68d37b5cdf8d42ae6d82acef489db55e5cff3",
+   "t": 1797016524,
+   "meta": {
+    "title": "Equisetum (Sphenopsida)",
+    "summary": "Slides on the general characters, morphology, anatomy and reproduction of Equisetum.",
+    "kind": "slides",
+    "credit": "Dr. Tariq Aftab"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem4/BTBLMJ4007_Biology-of-Cryptogams-and-Gymnosperm/Unit-3/Lecture-Slides_Funaria_2.pdf",
+   "s": 2486659,
+   "h": "590a0b7f441b1da0eaf6f36b9b75c5b103457af9291fae9b4ce95189205371b0",
+   "t": 1797016524,
+   "meta": {
+    "title": "Funaria",
+    "summary": "Slides on the habit, habitat, gametophyte and reproduction of the moss Funaria.",
+    "kind": "slides",
+    "credit": "Dr. Tariq Aftab"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem4/BTBLMJ4007_Biology-of-Cryptogams-and-Gymnosperm/Unit-1/Lecture-Slides_General-Characteristics-of-Algae.pdf",
+   "s": 1044580,
+   "h": "1b1d18e7f2da573ce6806ed976f3536852b9a6be6ec9a243b0d67f9b80905ddd",
+   "t": 1797016524,
+   "meta": {
+    "professor": "Tariq Aftab",
+    "title": "General Characteristics of Algae",
+    "summary": "Slides on the general characters of algae: pigments, storage products, flagella and thallus types.",
+    "kind": "slides",
+    "credit": "Dr. Tariq Aftab"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem4/BTBLMJ4007_Biology-of-Cryptogams-and-Gymnosperm/Unit-1/Lecture-Slides_General-Features-of-Chlorophyceae.pdf",
+   "s": 3130389,
+   "h": "6aee5f1ae19ad302fb5f7d954c7d4ca45698e3ac836a3e59ca632913482e1935",
+   "t": 1797016524,
+   "meta": {
+    "professor": "Tariq Aftab",
+    "title": "General Features of Chlorophyceae (Green Algae)",
+    "summary": "Slides on the pigmentation, storage products, morphology and reproduction of green algae.",
+    "kind": "slides",
+    "credit": "Dr. Tariq Aftab"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem4/BTBLMJ4007_Biology-of-Cryptogams-and-Gymnosperm/Unit-4/Lecture-Slides_Lycopodium.pdf",
+   "s": 1331261,
+   "h": "5c9cbe479544fa9976fa9d21139129c2a274baf0d27943c5e78918e2e91d0cd6",
+   "t": 1797016524,
+   "meta": {
+    "title": "Lycopodium (Lycopsida)",
+    "summary": "Slides on general characters, morphology, anatomy and reproduction of Lycopodium.",
+    "kind": "slides",
+    "credit": "Dr. Tariq Aftab"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem5/BTBLMJ5008_Systematics-of-Angiosperms-and-Economic-Botany/Unit-4/Notes_Neem_Unit-IV.pdf",
+   "s": 400859,
+   "h": "bb2896c177b8b68d2ba13a149cb389d1d6ef54841070f9bf42da35fc226c832d",
+   "t": 1797016524,
+   "meta": {
+    "title": "Neem · medicinal and insecticidal uses",
+    "summary": "Typed notes on Azadirachta indica: description, uses, seed viability and insecticidal value.",
+    "kind": "typed",
+    "credit": "Dr. Tariq Aftab"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem5/BTBLMJ5008_Systematics-of-Angiosperms-and-Economic-Botany/Unit-4/Notes_Opium-Poppy_Unit-IV.pdf",
+   "s": 500979,
+   "h": "fc563e8e83f8701f16a077e5769fc4d2ced51895d90ea85dcf254886d64bbb05",
+   "t": 1797016524,
+   "meta": {
+    "title": "Opium Poppy (Papaver somniferum)",
+    "summary": "Typed notes on the opium poppy: morphology, cultivation and the opiates obtained from it.",
+    "kind": "typed",
+    "credit": "Dr. Tariq Aftab"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem4/BTBLMJ4007_Biology-of-Cryptogams-and-Gymnosperm/Unit-1/Lecture-Slides_Phaeophyceae.pdf",
+   "s": 1059276,
+   "h": "276b42622ed982aa6e7cbb3d2fd4ee801f0d8d55b7ac9a0e1aecd07469fa7d48",
+   "t": 1797016524,
+   "meta": {
+    "professor": "Tariq Aftab",
+    "title": "Phaeophyceae (Brown Algae)",
+    "summary": "Slides on the pigmentation, reserve food, reproduction and features of the brown algae.",
+    "kind": "slides",
+    "credit": "Dr. Tariq Aftab"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem4/BTBLMJ4007_Biology-of-Cryptogams-and-Gymnosperm/Unit-1/Lecture-Slides_Rhodophyceae.pdf",
+   "s": 4457182,
+   "h": "9130210d2045e16dcdc574e46f9b8842a5cd597f8c11982bcefdcca6a5dce5a4",
+   "t": 1797016524,
+   "meta": {
+    "professor": "Tariq Aftab",
+    "title": "Rhodophyceae (Red Algae)",
+    "summary": "Slides on the pigments, floridean starch, reproduction and features of the red algae.",
+    "kind": "slides",
+    "credit": "Dr. Tariq Aftab"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem4/BTBLMJ4007_Biology-of-Cryptogams-and-Gymnosperm/PYQs-and-Assignments/Class-Notes_Teaching-Plan_2014-15.pdf",
+   "s": 31630,
+   "h": "a9218e41b6f45a5cb478f65f2a68dbd38466e61a31ab9cc439b7454b648de1de",
+   "t": 1797016524,
+   "meta": {
+    "professor": "Tariq Aftab",
+    "title": "Teaching plan · B.Sc. II and IV semester Botany",
+    "summary": "Month-wise teaching plan for the old B.Sc. II semester paper on diversity and classification of the plant kingdom and the B.Sc. IV semester paper on plant development and utilization.",
+    "kind": "typed",
+    "year": "2014-15",
+    "credit": "Dr. Tariq Aftab"
+   }
+  }
+ ]
+}

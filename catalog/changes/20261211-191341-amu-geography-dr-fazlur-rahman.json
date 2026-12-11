@@ -1,0 +1,405 @@
+{
+ "id": "20261211-191341-amu-geography-dr-fazlur-rahman",
+ "created": "2026-12-11T19:13:41+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Fazlur Rahman",
+  "note": "Study material that Dr. Fazlur Rahman (Department of Geography, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/568768438_10063825.pdf, https://api.amu.ac.in/storage/file/study_material/1828545271_10063825.pdf, https://api.amu.ac.in/storage/file/study_material/760347950_10063825.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Sc. (Hons.) Geography (programme id bsc-geography, folder Faculty-of-Science/BSc-Geography, 8 semesters); M.Sc. Geography (M.A./M.Sc., one year) (programme id msc-geography, folder Faculty-of-Science/MSc-Geography, 1 semesters). Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected. B.A. Geography uses the same courses as B.Sc. Geography (FYUP B.A.-B.Sc.)"
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geography/Sem7/GGBSMJ7V01_Research-Methodology-Hons/Unit-1/Lecture-Slides_Approaches-to-Research.pdf",
+   "s": 445363,
+   "h": "e384b4f05893be5261a070b3fc84bc1e4558dd8147973e33320c7baf955e73a4",
+   "t": 1797016421,
+   "meta": {
+    "professor": "Fazlur Rahman",
+    "title": "Approaches to Research · regional, systematic and quantitative approaches",
+    "summary": "Slides on the regional, systematic and quantitative approaches to geographical research, within the introduction to research.",
+    "kind": "slides",
+    "credit": "Dr. Fazlur Rahman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geography/Sem7/GGBSMJ7V01_Research-Methodology-Hons/Unit-1/Lecture-Slides_Types-and-Characteristics-of-Research.pdf",
+   "s": 280272,
+   "h": "ee89d7e8b9b1e458583aae6c2d4407d4192394378dfee07468596ba2a88768b6",
+   "t": 1797016421,
+   "meta": {
+    "professor": "Fazlur Rahman",
+    "title": "Types and Characteristics of Research",
+    "summary": "Slides defining research, its methods, types and characteristics, as taught in the introduction to research.",
+    "kind": "slides",
+    "credit": "Dr. Fazlur Rahman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geography/Sem5/GGBSMJ5P05_Advanced-Statistical-Techniques/Manuals/Lecture-Slides_Chi-Square-Test.pdf",
+   "s": 1048613,
+   "h": "a567e31a7f5cb564c1d1bc897df39821e457cf2645e9d2eaae1d3b9acee16497",
+   "t": 1797016421,
+   "meta": {
+    "professor": "Fazlur Rahman",
+    "title": "Chi-square test",
+    "summary": "Slides on the chi-square test of independence, its assumptions and worked use in geographical statistics.",
+    "kind": "slides",
+    "credit": "Dr. Fazlur Rahman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geography/Sem5/GGBSMJ5P05_Advanced-Statistical-Techniques/Manuals/Lecture-Slides_Coefficient-of-Variation.pdf",
+   "s": 663884,
+   "h": "fd48059470e954ac92262f9089652120d2fd1d7005b2f4782440e1040b66bccb",
+   "t": 1797016421,
+   "meta": {
+    "professor": "Fazlur Rahman",
+    "title": "Coefficient of Variation",
+    "summary": "Slides on the coefficient of variation as a relative measure of dispersion and comparative consistency.",
+    "kind": "slides",
+    "credit": "Dr. Fazlur Rahman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geography/Sem5/GGBSMJ5P05_Advanced-Statistical-Techniques/Manuals/Lecture-Slides_Ginis-Coefficient.pdf",
+   "s": 621563,
+   "h": "13e2027ae7e80a7158b6328cfd9a7275460d85a9f38ec608d032c8a8febd9a13",
+   "t": 1797016421,
+   "meta": {
+    "professor": "Fazlur Rahman",
+    "title": "Gini's coefficient",
+    "summary": "Slides on the Gini coefficient as a measure of inequality and its computation from the Lorenz curve.",
+    "kind": "slides",
+    "credit": "Dr. Fazlur Rahman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geography/Sem5/GGBSMJ5P05_Advanced-Statistical-Techniques/Manuals/Lecture-Slides_Lorenz-Curve.pdf",
+   "s": 575818,
+   "h": "ec1bebe4ae651475adbfe28a1dc0d990dce5749afa4b30c1706afa18cb8145ac",
+   "t": 1797016421,
+   "meta": {
+    "professor": "Fazlur Rahman",
+    "title": "Lorenz curve",
+    "summary": "Slides on the Lorenz curve as a graphical measure of income/wealth inequality.",
+    "kind": "slides",
+    "credit": "Dr. Fazlur Rahman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geography/Sem5/GGBSMJ5P05_Advanced-Statistical-Techniques/Manuals/Lecture-Slides_Correlation-Analysis.pdf",
+   "s": 708910,
+   "h": "7f534129c15e8b07977c0477bd530c06b6019a55308f7a6c0b0b4e4a7385d7d8",
+   "t": 1797016421,
+   "meta": {
+    "professor": "Fazlur Rahman",
+    "title": "Correlation analysis · definition and coefficient",
+    "summary": "Slides on correlation: concept, degree of relationship, coefficient and its interpretation.",
+    "kind": "slides",
+    "credit": "Dr. Fazlur Rahman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geography/Sem5/GGBSMJ5P05_Advanced-Statistical-Techniques/Manuals/Lecture-Slides_Regression-Equation.pdf",
+   "s": 663070,
+   "h": "5eae8f753a32411e28fcb714ba5db04a9b4ceb1dffbcbed2296470c267739878",
+   "t": 1797016421,
+   "meta": {
+    "professor": "Fazlur Rahman",
+    "title": "Regression equation analysis",
+    "summary": "Slides on regression: concept, independent and dependent variables and estimating one variable from another.",
+    "kind": "slides",
+    "credit": "Dr. Fazlur Rahman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geography/Sem5/GGBSMJ5P05_Advanced-Statistical-Techniques/Manuals/Notes_Spatial-and-Non-Spatial-Data.pdf",
+   "s": 608481,
+   "h": "dc68184f6444ccdc66ffc71683b844f1d4c207db6fe1119fb2f0f7e78b8ea77f",
+   "t": 1797016421,
+   "meta": {
+    "professor": "Fazlur Rahman",
+    "title": "Spatial and non-spatial data and measures of inequality",
+    "summary": "Typed note on spatial versus non-spatial data and the indices of inequality used in geographical statistics.",
+    "kind": "typed",
+    "credit": "Dr. Fazlur Rahman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geography/Sem5/GGBSMJ5P05_Advanced-Statistical-Techniques/Manuals/Lecture-Slides_Measures-of-Inequality-and-CV.pdf",
+   "s": 659798,
+   "h": "4c0c1676ac32e786badceda5c67c8022e4e5c14e2ade0b2948176b55b5186b9a",
+   "t": 1797016421,
+   "meta": {
+    "professor": "Fazlur Rahman",
+    "title": "Indices of inequality and measure of variation",
+    "summary": "Slides on measures of dispersion – range, quartile and mean deviation, standard deviation, coefficient of variation, Gini coefficient and Lorenz curve.",
+    "kind": "slides",
+    "credit": "Dr. Fazlur Rahman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geography/Sem1/GGBSMJ1002_Climatology/Unit-4/Lecture-Slides_Air-Masses-Cyclones-Polar-Front-and-Koppens-Classification.pdf",
+   "s": 1297639,
+   "h": "101f87c883451d14b9f9d937eb0ae4c76c35d77ed65329e34bdaa3c0b2270a3e",
+   "t": 1797016421,
+   "meta": {
+    "professor": "Fazlur Rahman",
+    "title": "Air masses, cyclones, polar front theory and Koppen's classification",
+    "summary": "Slides on air mass classification, tropical and temperate cyclones with polar front theory, and the bases of Koppen's climatic classification.",
+    "kind": "slides",
+    "credit": "Dr. Fazlur Rahman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geography/Sem1/GGBSMJ1002_Climatology/Unit-2/Lecture-Slides_Distribution-of-Pressure.pdf",
+   "s": 600511,
+   "h": "c1e23bc029165c82601a4040594ae12413be36cbe86bf747416efea65f48b230",
+   "t": 1797016421,
+   "meta": {
+    "professor": "Fazlur Rahman",
+    "title": "Global distribution of pressure · horizontal and vertical",
+    "summary": "Slides on the horizontal and vertical distribution of atmospheric pressure with January/July maps.",
+    "kind": "slides",
+    "credit": "Dr. Fazlur Rahman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geography/Sem1/GGBSMJ1002_Climatology/Unit-2/Lecture-Slides_Distribution-of-Temperature.pdf",
+   "s": 600172,
+   "h": "d45973d4d0cc915ca8cccf275ee44f2c65afac86659a8fb4c0dd2cfde4b19d32",
+   "t": 1797016421,
+   "meta": {
+    "professor": "Fazlur Rahman",
+    "title": "Global distribution of temperature · horizontal and vertical",
+    "summary": "Slides on the horizontal and vertical distribution of atmospheric temperature.",
+    "kind": "slides",
+    "credit": "Dr. Fazlur Rahman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geography/Sem1/GGBSMJ1002_Climatology/Unit-3/Lecture-Slides_Distribution-of-Winds.pdf",
+   "s": 927787,
+   "h": "9bbaa333dd61770a92a92f9627dd13c0d9e1706c7079cf1e4e9d389ca9e9061b",
+   "t": 1797016421,
+   "meta": {
+    "professor": "Fazlur Rahman",
+    "title": "Wind systems · planetary, periodic and local winds",
+    "summary": "Slides on the definition and factors of wind, and the classification of planetary, periodic and local winds.",
+    "kind": "slides",
+    "credit": "Dr. Fazlur Rahman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geography/Sem1/GGBSMJ1002_Climatology/Unit-4/Lecture-Slides_Koppens-Classification.pdf",
+   "s": 309425,
+   "h": "13bdd3db6b3c90403bb83bc2f18d7fc7c5f40a5127c8161d6f8a9e6049f7315f",
+   "t": 1797016421,
+   "meta": {
+    "professor": "Fazlur Rahman",
+    "title": "Koppen's classification of climate",
+    "summary": "Slides on the bases of Koppen's classification, its five climatic zones and subdivisions, with reference to India.",
+    "kind": "slides",
+    "credit": "Dr. Fazlur Rahman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geography/Sem1/GGBSMJ1002_Climatology/Unit-3/Lecture-Slides_Mechanism-of-Monsoon.pdf",
+   "s": 844520,
+   "h": "263b24bb884fa88d7c421de84ee965d4bc1a1dbd8ad354c56bb290fdaa0ce781",
+   "t": 1797016421,
+   "meta": {
+    "professor": "Fazlur Rahman",
+    "title": "Mechanism of the monsoon",
+    "summary": "Slides on the origin and mechanism of the Indian monsoon, the monsoon lands of the world and the role of jet streams.",
+    "kind": "slides",
+    "credit": "Dr. Fazlur Rahman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geography/Sem1/GGBSMJ1002_Climatology/Unit-2/Lecture-Slides_Moisture-and-Types-of-Precipitation.pdf",
+   "s": 652693,
+   "h": "14bd8d9ca77e44a569ca40c6a93c2e6a47762e5aa3f78260716a36eea1a96e7d",
+   "t": 1797016421,
+   "meta": {
+    "professor": "Fazlur Rahman",
+    "title": "Moisture in the atmosphere and types of precipitation",
+    "summary": "Slides on atmospheric moisture, forms of precipitation and types of rainfall.",
+    "kind": "slides",
+    "credit": "Dr. Fazlur Rahman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geography/Sem3/GGBSGE3004_People-and-Economy-of-the-World/Unit-1/Lecture-Slides_Factors-of-Population-Growth.pdf",
+   "s": 722100,
+   "h": "bbe4352bdf4ffe75be0ac4aa087cfb331786c96a989f13aad54d7397a315d2d0",
+   "t": 1797016421,
+   "meta": {
+    "professor": "Fazlur Rahman",
+    "title": "Factors of population growth · concepts of fertility and mortality",
+    "summary": "Slides on population facts and figures, fertility, birth and death rates and the factors of population growth.",
+    "kind": "slides",
+    "credit": "Dr. Fazlur Rahman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geography/Sem3/GGBSGE3004_People-and-Economy-of-the-World/Unit-1/Lecture-Slides_Factors-of-Population-Distribution.pdf",
+   "s": 335683,
+   "h": "4c2e32ade8c9ac0d205b873e32ca7c35142b91c1c1acb485123d96d12557f516",
+   "t": 1797016421,
+   "meta": {
+    "professor": "Fazlur Rahman",
+    "title": "Factors affecting population distribution and density",
+    "summary": "Slides on the physical, economic, social, political and demographic factors affecting population distribution and density.",
+    "kind": "slides",
+    "credit": "Dr. Fazlur Rahman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geography/Sem3/GGBSGE3004_People-and-Economy-of-the-World/Unit-1/Notes_Population-Composition-Age-Structure.pdf",
+   "s": 302558,
+   "h": "6f77cc630379f57903af6bc74ac1741e74cd8063bd94e6f54ef1337b0fe389b2",
+   "t": 1797016421,
+   "meta": {
+    "professor": "Fazlur Rahman",
+    "title": "Population composition · age structure and dependency ratio",
+    "summary": "Typed note on population composition: age structure types, dependency ratio and sex and rural-urban composition.",
+    "kind": "typed",
+    "credit": "Dr. Fazlur Rahman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geography/Sem3/GGBSGE3004_People-and-Economy-of-the-World/Unit-1/Lecture-Slides_Migration-Types-and-Concepts.pdf",
+   "s": 106718,
+   "h": "0b812676d6fa61526510cf9064c516eb99be12a9b6f5b3dcfdfda2a93ab49fd0",
+   "t": 1797016421,
+   "meta": {
+    "professor": "Fazlur Rahman",
+    "title": "Migration · definitions, types and concepts",
+    "summary": "Slides defining migration, its types and characteristics after Lee and Bogue, and its causes and consequences.",
+    "kind": "slides",
+    "credit": "Dr. Fazlur Rahman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geography/Sem3/GGBSGE3004_People-and-Economy-of-the-World/Unit-1/Lecture-Slides_World-Population-Distribution-Characteristics.pdf",
+   "s": 505091,
+   "h": "05114cc694c5628dfc5f8c208d6892a296a543e521b5eb04135b9e24136c46a0",
+   "t": 1797016421,
+   "meta": {
+    "professor": "Fazlur Rahman",
+    "title": "World population distribution · characteristics",
+    "summary": "Slides on the characteristics of world population distribution and its uneven pattern (first slide is a stray 'Leadership' slide).",
+    "kind": "slides",
+    "credit": "Dr. Fazlur Rahman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geography/Sem3/GGBSGE3004_People-and-Economy-of-the-World/Unit-1/Lecture-Slides_Density-and-Distribution-of-Population.pdf",
+   "s": 499866,
+   "h": "3c5318405d999bc10447bd92df40aa532d35b376ba643d1d18765c4560481350",
+   "t": 1797016421,
+   "meta": {
+    "professor": "Fazlur Rahman",
+    "title": "Density of population and its distribution",
+    "summary": "Slides on areas of high, moderate and low population density and the world's main population concentrations.",
+    "kind": "slides",
+    "credit": "Dr. Fazlur Rahman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geography/Sem3/GGBSGE3004_People-and-Economy-of-the-World/Unit-1/Lecture-Slides_HDI-and-Malthusian-Theory.pdf",
+   "s": 588959,
+   "h": "d97d695d2b37a00a688e8f7c11abc838bd0d7c3f551f0894ed75dc30ac10d22e",
+   "t": 1797016421,
+   "meta": {
+    "professor": "Fazlur Rahman",
+    "title": "Human Development Index and Malthusian theory",
+    "summary": "Slides on the UNDP concept of human development, the Human Development Index and the Malthusian theory of population.",
+    "kind": "slides",
+    "credit": "Dr. Fazlur Rahman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geography/Sem3/GGBSGE3004_People-and-Economy-of-the-World/Unit-2/Lecture-Slides_Classification-of-Urban-Settlement.pdf",
+   "s": 389879,
+   "h": "c4461870c71b89f0d54cbcaa6ae0059ffa15bf5b0d639aa859e42b80cadfa3db",
+   "t": 1797016421,
+   "meta": {
+    "professor": "Fazlur Rahman",
+    "title": "Urban settlements · types and classification",
+    "summary": "Slides on the definition of a town and the classification of urban settlements by size and function in India.",
+    "kind": "slides",
+    "credit": "Dr. Fazlur Rahman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geography/Sem3/GGBSGE3004_People-and-Economy-of-the-World/Unit-2/Class-Notes_Unit-2_Process-of-Urbanization.pdf",
+   "s": 68772,
+   "h": "16f0d94e97c1fb4a8a6e05e446004bc7020b3a33cf540b91247b99fa36ba99d5",
+   "t": 1797016421,
+   "meta": {
+    "professor": "Fazlur Rahman",
+    "title": "Unit 2 notes · Trends and Patterns of World Urbanization",
+    "summary": "Trends and patterns of world urbanization with a table of urban population shares from 1900 to 2040 and discussion of uneven growth.",
+    "kind": "typed",
+    "credit": "Dr. Fazlur Rahman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geography/Sem3/GGBSGE3004_People-and-Economy-of-the-World/Unit-2/Class-Notes_Unit-2_Types-and-Patterns-of-Rural-Settlement-II.pdf",
+   "s": 1202540,
+   "h": "583a18d43622b73f835a4c44bbf2bf77977a01fb23486ce519b5852c60c151e9",
+   "t": 1797016421,
+   "meta": {
+    "professor": "Fazlur Rahman",
+    "title": "Unit 2 notes · Types and Patterns of Rural Settlement (part 2)",
+    "summary": "Second part of the unit on definitions, common types and patterns of rural settlements (villages, hamlets, farms) and their occupations.",
+    "kind": "typed",
+    "credit": "Dr. Fazlur Rahman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geography/Sem3/GGBSGE3004_People-and-Economy-of-the-World/Unit-2/Class-Notes_Unit-2_Types-and-Patterns-of-Rural-Settlement.pdf",
+   "s": 1026568,
+   "h": "4a134e8b738829a0d04f4648773eef468847686dd5aa3bac1232ad10624b3c1b",
+   "t": 1797016421,
+   "meta": {
+    "professor": "Fazlur Rahman",
+    "title": "Unit 2 notes · Types and Patterns of Rural Settlement",
+    "summary": "Sixteen-page unit notes on human settlements, factors influencing them, and types and patterns of rural and urban settlement in India and the world.",
+    "kind": "typed",
+    "credit": "Dr. Fazlur Rahman"
+   }
+  }
+ ]
+}

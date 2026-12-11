@@ -1,0 +1,819 @@
+{
+ "id": "20261211-180932-amu-geology-dr-sarfaraz-ahmad",
+ "created": "2026-12-11T18:09:32+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Sarfaraz Ahmad",
+  "note": "Study material that Dr. Sarfaraz Ahmad (Department of Geology, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/99998833.pdf, https://api.amu.ac.in/storage/file/study_material/100006003.pdf, https://api.amu.ac.in/storage/file/study_material/59272814_411.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Sc. (Hons.) Geology (programme id bsc-geology, folder Faculty-of-Science/BSc-Geology, 8 semesters); M.Sc. Applied Geology (programme id msc-geology, folder Faculty-of-Science/MSc-Geology, 2 semesters); M.Sc. Applied Geology (Hydrogeology) (programme id msc-hydrogeology, folder Faculty-of-Science/MSc-Geology, 2 semesters). Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem6/GLBSMJ6003_Applied-Geology/Unit-3/Lecture-Slides_Hydrological-Properties-of-Earth-Materials.pdf",
+   "s": 695703,
+   "h": "38ea1bd6ffc92a2ea2d123ccfbc2b3a2d5257452e55b8b5683acd733656982cb",
+   "t": 1797012572,
+   "meta": {
+    "professor": "Sarfaraz Ahmad",
+    "title": "Unit 4 slides · Hydrological properties of earth materials: porosity and permeability",
+    "summary": "Definitions and measurement of porosity and permeability of earth materials, with aquifer examples.",
+    "kind": "slides",
+    "credit": "Dr. Sarfaraz Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem5/GLBSMJ5003_Natural-Environment-and-Remote-Sensing/Unit-1/Lecture-Slides_Ecosystem-Characteristics.pdf",
+   "s": 2033677,
+   "h": "4835dfa5069c85e706f080971be1c14a999936514d597cc476c7330facc60737",
+   "t": 1797012572,
+   "meta": {
+    "professor": "Sarfaraz Ahmad",
+    "title": "Unit 1 slides · Characteristics of the ecosystem",
+    "summary": "What an ecosystem is and its main characteristics, part of the natural ecosystems topic.",
+    "kind": "slides",
+    "credit": "Dr. Sarfaraz Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem6/GLBSMJ6003_Applied-Geology/Unit-3/Lecture-Slides_Types-of-Aquifers-and-Wells.pdf",
+   "s": 3240427,
+   "h": "f4b3ae28f46c68acd98cf02027940aed722542d7a45768b893117079feed7293",
+   "t": 1797012572,
+   "meta": {
+    "professor": "Sarfaraz Ahmad",
+    "title": "Unit 4 slides · Types of aquifers and well hydraulics",
+    "summary": "Geological formations in saturation (aquifer, aquitard, aquiclude, aquifuge), aquifer classification and well hydraulics.",
+    "kind": "slides",
+    "credit": "Dr. Sarfaraz Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem6/GLBSMJ6003_Applied-Geology/Unit-3/Lecture-Slides_Vertical-Distribution-of-Groundwater.pdf",
+   "s": 352544,
+   "h": "aca79bf42866221d0a742f697b18b753028ad2e72b0c35b603d48be25e2771f6",
+   "t": 1797012572,
+   "meta": {
+    "professor": "Sarfaraz Ahmad",
+    "title": "Unit 3 slides · Vertical distribution of groundwater",
+    "summary": "Sub-surface water: zone of aeration and zone of saturation, the water table and the vertical distribution of groundwater.",
+    "kind": "slides",
+    "credit": "Dr. Sarfaraz Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem7/GLBSMJ7002_Hydrogeology/Unit-3/Notes_Groundwater-Development-and-Management.pdf",
+   "s": 1129657,
+   "h": "f4816376242ce39aee43f1ac928c4e08bbdd170383a028b936041081e208ead0",
+   "t": 1797012572,
+   "meta": {
+    "title": "Chapter 11 scan · Groundwater development and management",
+    "summary": "Scanned pages of a groundwater hydrology text on dynamic equilibrium in aquifers, development and management, and conjunctive use of surface and groundwater.",
+    "kind": "scan-printed",
+    "credit": "Dr. Sarfaraz Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem5/GLBSMJ5003_Natural-Environment-and-Remote-Sensing/Unit-1/Lecture-Slides_Interaction-of-Atmosphere-Biosphere-Lithosphere-Hydrosphere.pdf",
+   "s": 2272608,
+   "h": "e37acda6de30bb4507c3fec1b05b7ad1d5bf965cbd72debbdafb3cfda0cf9afd",
+   "t": 1797012572,
+   "meta": {
+    "professor": "Sarfaraz Ahmad",
+    "title": "Unit 1 slides · Interaction between atmosphere, lithosphere and hydrosphere",
+    "summary": "Interactions among the atmosphere, biosphere, lithosphere and hydrosphere and the characteristics of the atmosphere.",
+    "kind": "slides",
+    "credit": "Dr. Sarfaraz Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem5/GLBSMJ5003_Natural-Environment-and-Remote-Sensing/Unit-1/Lecture-Slides_Abiotic-Components-of-Ecosystem.pdf",
+   "s": 1935522,
+   "h": "ba0556d4534c6bac3eaf68b113997df8a48235966a451ed4df8aae599c5e86c7",
+   "t": 1797012572,
+   "meta": {
+    "professor": "Sarfaraz Ahmad",
+    "title": "Unit 1 slides · Abiotic components of an ecosystem",
+    "summary": "Abiotic (non-living) components of the environment: habitat, soil and water as media and abiotic factors.",
+    "kind": "slides",
+    "credit": "Dr. Sarfaraz Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem7/GLBSMJ7002_Hydrogeology/Unit-2/Notes_Darcys-Law.pdf",
+   "s": 138632,
+   "h": "0a5dce4e8e5ed5a9f0e3e96c9f010de8ad8363a802ee6e19e7c6235b05c17e3e",
+   "t": 1797012572,
+   "meta": {
+    "professor": "Sarfaraz Ahmad",
+    "title": "Notes · Darcy's law and its applications",
+    "summary": "Darcy's law for flow through porous media, its validity and applications to groundwater flow.",
+    "kind": "typed",
+    "credit": "Dr. Sarfaraz Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem7/GLBSMJ7002_Hydrogeology/Unit-3/Lecture-Slides_Water-Table-Maps-Practical.pdf",
+   "s": 23420,
+   "h": "c1b5dce9a3649783aa26a661ae87bc788927c5f46a82901deafb4f91e1c2d8d1",
+   "t": 1797012572,
+   "meta": {
+    "professor": "Sarfaraz Ahmad",
+    "title": "Practical BL-8 · Preparation and interpretation of water table maps",
+    "summary": "One-slide practical instruction on preparing and interpreting water table maps, with a video link.",
+    "kind": "slides",
+    "credit": "Dr. Sarfaraz Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem7/GLBSMJ7002_Hydrogeology/Unit-2/Lecture-Slides_Laboratory-Methods-of-Permeability-Measurement.pdf",
+   "s": 24161,
+   "h": "df17d3e3ee7109f34222d2f2bf2936e6c67e6fd483729b9186bf4b069291cd0f",
+   "t": 1797012572,
+   "meta": {
+    "professor": "Sarfaraz Ahmad",
+    "title": "Unit 3 slides · Laboratory methods of measuring permeability",
+    "summary": "One-slide pointer to constant-head and variable-head laboratory methods for measuring permeability, with video links.",
+    "kind": "slides",
+    "credit": "Dr. Sarfaraz Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem5/GLBSMJ5003_Natural-Environment-and-Remote-Sensing/Unit-2/Lecture-Slides_Soil.pdf",
+   "s": 902995,
+   "h": "4b7a3e4afb10556f06f182c7f89ee1a18eae04702bfafbb5662101c24b3f5445",
+   "t": 1797012572,
+   "meta": {
+    "professor": "Sarfaraz Ahmad",
+    "title": "Unit 2 slides · Soil: formation, profile and development",
+    "summary": "The soil, the soil profile and soil profile development.",
+    "kind": "slides",
+    "credit": "Dr. Sarfaraz Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem6/GLBSMJ6003_Applied-Geology/Unit-3/Lecture-Slides_Hydrologic-Cycle-and-Components.pdf",
+   "s": 273401,
+   "h": "e460d9d016c7ebb923297294bc165b109da54487008544cae8c1df582985c5c0",
+   "t": 1797012572,
+   "meta": {
+    "professor": "Sarfaraz Ahmad",
+    "title": "Unit 3 slides · Introduction to hydrogeology: the hydrologic cycle and its components",
+    "summary": "The hydrologic cycle, its components (infiltration, runoff, evaporation, transpiration) and the exchange of water between air, land, sea and living beings.",
+    "kind": "slides",
+    "credit": "Dr. Sarfaraz Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem6/GLBSMJ6003_Applied-Geology/Unit-3/Lecture-Slides_Porosity-of-Earth-Materials.pdf",
+   "s": 710508,
+   "h": "8b4340f4be7d8e4e4e561eab7a6187d046f49a7b8f4d4111bda23017ec38867c",
+   "t": 1797012572,
+   "meta": {
+    "title": "Unit 4 slides · Porosity of earth materials",
+    "summary": "Definition and formula of porosity of rocks, pore volume versus bulk volume, with diagrams of grains, cement and pores.",
+    "kind": "slides",
+    "credit": "Dr. Sarfaraz Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Geology/Sem2/HGMSMJ2001_Groundwater-Modelling/Complete-Notes/Notes_Description-of-MINTEQ-and-PHREEQC-Programs.pdf",
+   "s": 63026,
+   "h": "16eb558f39a0d5a92aa5764f3502418c02c2d7302dc5acde39d8cafd64b084d2",
+   "t": 1797012572,
+   "meta": {
+    "professor": "Sarfaraz Ahmad",
+    "title": "Notes · MINTEQ and PHREEQC: hydrogenochemical modelling programs",
+    "summary": "Descriptions of the MINTEQ and PHREEQC geochemical programs used to model aqueous solutions, speciation and precipitation/dissolution.",
+    "kind": "typed",
+    "credit": "Dr. Sarfaraz Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem5/GLBSMJ5003_Natural-Environment-and-Remote-Sensing/Unit-2/Lecture-Slides_Floods.pdf",
+   "s": 836552,
+   "h": "011937ef180f0e8918abbd8ec1849a968f8e7669cbc34cbf01797dd6e28dcee0",
+   "t": 1797012572,
+   "meta": {
+    "title": "Unit 2 slides · Floods: causes, impact and mitigation",
+    "summary": "Floods as a hydrological hazard: causes in drainage basins, environmental effects and mitigation.",
+    "kind": "slides",
+    "credit": "Dr. Sarfaraz Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Geology/Sem1/HGMSMJ1003_Hydrochemistry/Unit-4/Notes_Durov-Diagram-Hydrochemical-Processes.pdf",
+   "s": 51500,
+   "h": "2b2b5d5b56372de35b615147584bc4207707bbd155f8a1afa8ff621f8821eb62",
+   "t": 1797012572,
+   "meta": {
+    "professor": "Sarfaraz Ahmad",
+    "title": "Unit 1 notes · Durov diagram and hydrochemical processes",
+    "summary": "Use of the Durov plot to interpret hydrochemical processes: mixing, dissolution and reverse ion exchange, after Lloyd and Heathcoat (1985).",
+    "kind": "typed",
+    "credit": "Dr. Sarfaraz Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Geology/Electives/GLMSMJ1E07_Advanced-Hydrogeology/Unit-1/Lecture-Slides_Springs-Types.pdf",
+   "s": 200842,
+   "h": "556169493ce2f3c6118efd8e682f1b013cf96a88d2b75da25b5a4205eaa3a3e9",
+   "t": 1797012572,
+   "meta": {
+    "source": "AMU website (official) — Dr. Sarfaraz Ahmad's faculty profil",
+    "professor": "Sarfaraz Ahmad",
+    "title": "Hydrogeology Unit 1 slides · Springs and their types",
+    "summary": "Three slides on the types of springs, from the M.Sc. (Applied) Geology hydrogeology unit on springs.",
+    "kind": "slides",
+    "credit": "Dr. Sarfaraz Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Geology/Sem1/HGMSMJ1003_Hydrochemistry/Unit-2/Notes_REE-In-Water.pdf",
+   "s": 702120,
+   "h": "b0bbc6974b5c924553623320156ad58e2b3383c6b31eb634f86a8093761ca80c",
+   "t": 1797012572,
+   "meta": {
+    "source": "AMU website (official) — Dr. Sarfaraz Ahmad's faculty profil",
+    "title": "Hydrochemistry notes · Rare earth elements in water",
+    "summary": "Characteristics and fractionation of REE in rivers and natural waters, used in the PG hydrochemistry course.",
+    "kind": "typed",
+    "credit": "Dr. Sarfaraz Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Geology/Sem1/HGMSMJ1003_Hydrochemistry/Unit-2/Notes_Water-Chemistry.pdf",
+   "s": 2771071,
+   "h": "e25bfb2ee4566a71731fdd99536e3f204a1b894eb8b1b822b570f268e6d7e302",
+   "t": 1797012572,
+   "meta": {
+    "source": "AMU website (official) — Dr. Sarfaraz Ahmad's faculty profil",
+    "title": "Hydrochemistry notes · Water Chemistry (scanned chapter)",
+    "summary": "Scanned chapter 'Water Chemistry' read for the PG hydrogeochemistry course.",
+    "kind": "scan-printed",
+    "credit": "Dr. Sarfaraz Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Geology/Sem2/GLMSMJ2006_Geospatial-Science-and-Environmental-Hazards/Unit-4/Lecture-Slides_Floods.pdf",
+   "s": 9968613,
+   "h": "957cabb9e014113a1a51e73c009bf16c6f22444bb882cc8afffbf6dee45be5c7",
+   "t": 1797012572,
+   "meta": {
+    "source": "AMU website (official) — Dr. Sarfaraz Ahmad's faculty profil",
+    "professor": "Sarfaraz Ahmad",
+    "title": "Unit 4 slides · Floods: causes, distribution and management",
+    "summary": "Slides on the causes, distribution and management of floods, part of the environmental hazards unit.",
+    "kind": "slides",
+    "credit": "Dr. Sarfaraz Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Geology/Sem2/GLMSMJ2006_Geospatial-Science-and-Environmental-Hazards/Unit-4/Notes_Rivers-and-Flooding.pdf",
+   "s": 10370099,
+   "h": "5bd6cf7c715f1e666c75b502f15121f71466b03a453fc05690b3706c7734e23a",
+   "t": 1797012572,
+   "meta": {
+    "source": "AMU website (official) — Dr. Sarfaraz Ahmad's faculty profil",
+    "title": "Unit 4 notes · Rivers and Flooding (book chapter extract)",
+    "summary": "Extract of the chapter 'Rivers and Flooding' covering flood causes and cases such as the Pakistan floods of 2010.",
+    "kind": "typed",
+    "credit": "Dr. Sarfaraz Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Geology/Electives/GLMSMJ2E13_Glaciology/Unit-1/Notes_Glacier-Retreat-Climate-Change-Mass-Balance.pdf",
+   "s": 123411,
+   "h": "7ef852bc9e674d92523380cf825f3b31ab29ed2a390631069542cc137930ff47",
+   "t": 1797012572,
+   "meta": {
+    "source": "AMU website (official) — Dr. Sarfaraz Ahmad's faculty profil",
+    "title": "Unit 1 notes · Glacier advance and retreat, climate response and mass balance",
+    "summary": "Notes on glacier retreat and advance records, response to climate change and glacier mass-balance studies.",
+    "kind": "typed",
+    "credit": "Dr. Sarfaraz Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Geology/Electives/GLMSMJ2E13_Glaciology/Unit-2/Notes_Surging-Glacier.pdf",
+   "s": 125161,
+   "h": "39745aae248d708a3550e1c9231dac598e974ff4ff62b9f95c510549583a6c47",
+   "t": 1797012572,
+   "meta": {
+    "source": "AMU website (official) — Dr. Sarfaraz Ahmad's faculty profil",
+    "title": "Unit 2 notes · Surging glaciers (glacier motion extract)",
+    "summary": "Extract on glacier motion, basal drag and the conditions that make surging self-sustaining.",
+    "kind": "typed",
+    "credit": "Dr. Sarfaraz Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Geology/Electives/GLMSMJ2E13_Glaciology/Complete-Notes/Notes_Unit-2_Glaciological-Techniques.pdf",
+   "s": 272413,
+   "h": "3d6ce30b82c78f3b33c87f1a8a43590589cc8622382a13ccf49bbd5a93cd6b83",
+   "t": 1797012572,
+   "meta": {
+    "source": "AMU website (official) — Dr. Sarfaraz Ahmad's faculty profil",
+    "title": "Unit 2 notes · Glaciological techniques and dating methods",
+    "summary": "Notes on palynology, lichenometry, tree rings, OSL, GPR and ice-core studies used in glacio-climatic reconstruction.",
+    "kind": "typed",
+    "credit": "Dr. Sarfaraz Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Geology/Electives/GLMSMJ2E13_Glaciology/Unit-1/Lecture-Slides_Snow-Ice-Permafrost.pdf",
+   "s": 936748,
+   "h": "c95d83371a1b7e1a407cd216589d952c104bd002da90cafe5e656f1e6075b4b5",
+   "t": 1797012572,
+   "meta": {
+    "source": "AMU website (official) — Dr. Sarfaraz Ahmad's faculty profil",
+    "title": "Unit 1 slides · Snow, ice and permafrost",
+    "summary": "Slides on snowfall, metamorphism of snow on the ground, snow versus ice and an introduction to permafrost.",
+    "kind": "slides",
+    "credit": "Dr. Sarfaraz Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Geology/Electives/GLMSMJ2E13_Glaciology/Unit-4/Notes_Remote-Sensing-and-GIS-in-Glaciology.pdf",
+   "s": 78240,
+   "h": "2d0bbc48f0fb3eebf7030e8f93707ec0237bf702c01bf10c9c5cf2e67bff399c",
+   "t": 1797012572,
+   "meta": {
+    "source": "AMU website (official) — Dr. Sarfaraz Ahmad's faculty profil",
+    "title": "Unit 4 notes · Remote sensing, GIS and GPS in Himalayan glaciology",
+    "summary": "One-page unit outline with links on remote sensing, glacier inventory and mapping, snow/ice differentiation and DEM change detection.",
+    "kind": "typed",
+    "credit": "Dr. Sarfaraz Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Geology/Electives/GLMSMJ2E13_Glaciology/Unit-3/Notes_Glacier-Hydrology.pdf",
+   "s": 1388664,
+   "h": "b96a7438cba61b6dffb9fec2699b1c57da0d105f24efed19a4fd9d1985bf02ac",
+   "t": 1797012572,
+   "meta": {
+    "source": "AMU website (official) — Dr. Sarfaraz Ahmad's faculty profil",
+    "title": "Unit 3 notes · Glacial hydrology",
+    "summary": "Extract on effective pressure and the features of a glacier's hydrological system, from surface to bed.",
+    "kind": "typed",
+    "credit": "Dr. Sarfaraz Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Geology/Electives/GLMSMJ2E13_Glaciology/Unit-3/Notes_Hydrochemistry-of-Glacial-Meltwater.pdf",
+   "s": 3023044,
+   "h": "99ffc158063c8d8efc9cebd4d0598d74332df3ed82dcb6092dba2b6ee54c84e2",
+   "t": 1797012572,
+   "meta": {
+    "source": "AMU website (official) — Dr. Sarfaraz Ahmad's faculty profil",
+    "title": "Unit 3 notes · Hydrochemistry of glacial meltwaters",
+    "summary": "Scanned extract on solute acquisition in glacial meltwaters: ion exchange and chemical weathering.",
+    "kind": "scan-printed",
+    "credit": "Dr. Sarfaraz Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Geology/Sem1/HGMSMJ1003_Hydrochemistry/Unit-2/Lecture-Slides_Hydrochemistry-Unit-1.pdf",
+   "s": 713593,
+   "h": "dfcd2dc52cc9933b474c3df77033b27936d714e85088ce60065451effc654f62",
+   "t": 1797012572,
+   "meta": {
+    "source": "AMU website (official) — Dr. Sarfaraz Ahmad's faculty profil",
+    "professor": "Sarfaraz Ahmad",
+    "title": "Unit 2 slides · Chemical reactions, mass action and ion exchange",
+    "summary": "Slides on types of chemical reaction, the law of mass action, common-ion effect and ion exchange in groundwater.",
+    "kind": "slides",
+    "credit": "Dr. Sarfaraz Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Geology/Electives/GLMSMJ1E07_Advanced-Hydrogeology/Unit-1/Lecture-Slides_Water-Table-Contour-Map.pdf",
+   "s": 343260,
+   "h": "ddc899f8125396c6bd9ad4f0762b8d5eaa97aedd9c140360855497d3a8286fb7",
+   "t": 1797012572,
+   "meta": {
+    "source": "AMU website (official) — Dr. Sarfaraz Ahmad's faculty profil",
+    "professor": "Sarfaraz Ahmad",
+    "title": "Unit 2 slides · Groundwater table contour maps",
+    "summary": "How to draw and interpret groundwater table and potentiometric contour maps and flow directions.",
+    "kind": "slides",
+    "year": "2020-21",
+    "credit": "Dr. Sarfaraz Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Geology/Electives/GLMSMJ1E07_Advanced-Hydrogeology/Unit-1/Lecture-Slides_Rainwater-Harvesting-and-Groundwater-Recharge.pdf",
+   "s": 1641180,
+   "h": "06481a5363508ed452cbca7c841d5655223fa8c45b623c075da9d7a65ff8ad1a",
+   "t": 1797012572,
+   "meta": {
+    "source": "AMU website (official) — Dr. Sarfaraz Ahmad's faculty profil",
+    "professor": "Sarfaraz Ahmad",
+    "title": "Unit 2 slides · Rainwater harvesting and artificial groundwater recharge",
+    "summary": "Slides on artificial recharge: need, site identification, source-water quality and recharge methods.",
+    "kind": "slides",
+    "credit": "Dr. Sarfaraz Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Geology/Sem2/GLMSMJ2006_Geospatial-Science-and-Environmental-Hazards/Unit-3/Lecture-Slides_Water-Quality-Contamination.pdf",
+   "s": 958027,
+   "h": "656136d1f0bfca54814630a922440789bef889a0585e47228c6b6ba0f6df30cc",
+   "t": 1797012572,
+   "meta": {
+    "source": "AMU website (official) — Dr. Sarfaraz Ahmad's faculty profil",
+    "professor": "Sarfaraz Ahmad",
+    "title": "Unit 1 slides · Water quality contamination from industrialisation and urbanisation",
+    "summary": "Slides on pollutants and sources of surface and groundwater contamination and their assessment.",
+    "kind": "slides",
+    "credit": "Dr. Sarfaraz Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Geology/Electives/GLMSMJ1E07_Advanced-Hydrogeology/Unit-1/Notes_Cation-Exchange-Capacity.pdf",
+   "s": 401297,
+   "h": "3b523886f22aedc467441d2bf7896dc98b19e9632cedebf77b9c19a74c4863ed",
+   "t": 1797012572,
+   "meta": {
+    "source": "AMU website (official) — Dr. Sarfaraz Ahmad's faculty profil",
+    "title": "Notes · Ion exchange and cation-exchange capacity in groundwater",
+    "summary": "Scanned pages on cation-exchange capacity, the ion-exchange distribution coefficient and solute concentration relations.",
+    "kind": "scan-printed",
+    "credit": "Dr. Sarfaraz Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Geology/Electives/GLMSMJ1E07_Advanced-Hydrogeology/Unit-1/Lecture-Slides_Recharge-Estimation-Methods.pdf",
+   "s": 130179,
+   "h": "1c5340c30b63a45efbac68cc9c17e0023142816672bcb0d0140f19ead2dc3af8",
+   "t": 1797012572,
+   "meta": {
+    "source": "AMU website (official) — Dr. Sarfaraz Ahmad's faculty profil",
+    "title": "Unit 1 slides · Methods of groundwater recharge estimation",
+    "summary": "Methods used to estimate natural and artificial recharge, following Scanlon et al. (2002).",
+    "kind": "slides",
+    "credit": "Dr. Sarfaraz Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Geology/Electives/GLMSMJ1E07_Advanced-Hydrogeology/Unit-1/Lecture-Slides_Groundwater-Occurrence-and-Geology.pdf",
+   "s": 1132271,
+   "h": "93befd051bb50d32df9601c0f77b3c0d1d34ce43cc11142a08aa92beaf22c34b",
+   "t": 1797012572,
+   "meta": {
+    "source": "AMU website (official) — Dr. Sarfaraz Ahmad's faculty profil",
+    "title": "Unit 1 slides · Groundwater occurrence in geological formations",
+    "summary": "Groundwater in unconsolidated material such as alluvium, glacial drift and sand dunes.",
+    "kind": "slides",
+    "credit": "Dr. Sarfaraz Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Geology/Electives/GLMSMJ1E07_Advanced-Hydrogeology/Unit-1/Lecture-Slides_Hydrostratigraphy.pdf",
+   "s": 1353867,
+   "h": "da7bc1f344cd55033d9ff64121103a7234a2071143c874fc8d073f5017eda26d",
+   "t": 1797012572,
+   "meta": {
+    "source": "AMU website (official) — Dr. Sarfaraz Ahmad's faculty profil",
+    "title": "Unit 1 slides · Hydrostratigraphy and aquifer mapping",
+    "summary": "Slides on hydrostratigraphic units and aquifer mapping.",
+    "kind": "slides",
+    "credit": "Dr. Sarfaraz Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Geology/Electives/GLMSMJ1E07_Advanced-Hydrogeology/Unit-3/Lecture-Slides_Bacteriological-Analysis-of-Groundwater.pdf",
+   "s": 99728,
+   "h": "ed7cfbbe416e9067a7911e7b898d52ea1049b2eea5e8ec1ea430898374bb0135",
+   "t": 1797012572,
+   "meta": {
+    "source": "AMU website (official) — Dr. Sarfaraz Ahmad's faculty profil",
+    "title": "Unit 3 slides · Bacteriological analysis of groundwater",
+    "summary": "Slides on bacteriological testing of water for faecal-pollution indicators and interpretation of results.",
+    "kind": "slides",
+    "credit": "Dr. Sarfaraz Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Geology/Sem1/HGMSMJ1003_Hydrochemistry/Unit-2/Lecture-Slides_Isotope-Hydrology.pdf",
+   "s": 2848717,
+   "h": "865148dc8b5582fc40d1a3913486b549665a536dd19c6eccba8d20bcaa84b250",
+   "t": 1797012572,
+   "meta": {
+    "source": "AMU website (official) — Dr. Sarfaraz Ahmad's faculty profil",
+    "title": "Unit 2 slides · Isotope hydrology",
+    "summary": "Slides on stable and radioactive isotopes (oxygen, hydrogen) and their use in hydrology.",
+    "kind": "slides",
+    "credit": "Dr. Sarfaraz Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Geology/Sem1/HGMSMJ1003_Hydrochemistry/Unit-2/Lecture-Slides_Age-Determination-of-Groundwater.pdf",
+   "s": 412726,
+   "h": "c288ae7b204cd187af71c2592d343a52513f0930cd8497ae78ee45b8e59e7205",
+   "t": 1797012572,
+   "meta": {
+    "source": "AMU website (official) — Dr. Sarfaraz Ahmad's faculty profil",
+    "title": "Unit 2 slides · Determining groundwater age",
+    "summary": "Age tracers in groundwater: decaying isotopes, nuclear-test isotopes and manufactured gases.",
+    "kind": "slides",
+    "credit": "Dr. Sarfaraz Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Geology/Electives/GLMSMJ1E07_Advanced-Hydrogeology/Unit-1/Lecture-Slides_Hydrograph-Analysis.pdf",
+   "s": 660602,
+   "h": "2182d20fa10a889399756efc0f713bb036c592e6fcffcacc94934752bd547ee7",
+   "t": 1797012572,
+   "meta": {
+    "source": "AMU website (official) — Dr. Sarfaraz Ahmad's faculty profil",
+    "title": "Unit 1 slides · Storm hydrographs and hydrograph analysis",
+    "summary": "What a hydrograph and a storm hydrograph show, and how discharge is calculated for a rainfall event.",
+    "kind": "slides",
+    "credit": "Dr. Sarfaraz Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Geology/Electives/GLMSMJ1E07_Advanced-Hydrogeology/Unit-1/Lecture-Slides_Groundwater-Balance_Unit-3.pdf",
+   "s": 78842,
+   "h": "daa23945b90a83a30c7574620bb65cf61c6793f2c9033445b119c1cc4fe77d9a",
+   "t": 1797012572,
+   "meta": {
+    "professor": "Sarfaraz Ahmad",
+    "title": "Groundwater balance · water balance methods (Unit 3)",
+    "summary": "Slides on the groundwater balance equation for unconfined aquifers and how water-balance methods are used to estimate recharge, including lateral inflow and outflow.",
+    "kind": "slides",
+    "credit": "Dr. Sarfaraz Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Geology/Electives/GLMSMJ2E08_Natural-Resources-and-Sustainable-Development/Unit-1/Lecture-Slides_Groundwater-Over-Exploitation_Unit-3.pdf",
+   "s": 140213,
+   "h": "8b137aa066e17455ca0a6ea1769a5fe7b9005f604aea74f697f2288f3a88b88f",
+   "t": 1797012572,
+   "meta": {
+    "professor": "Sarfaraz Ahmad",
+    "title": "Causes, impact and solution of groundwater over-exploitation (Unit 3)",
+    "summary": "Slides on the causes of groundwater depletion and over-exploitation, its impacts and possible solutions.",
+    "kind": "slides",
+    "credit": "Dr. Sarfaraz Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Geology/Sem1/HGMSMJ1003_Hydrochemistry/Unit-2/Lecture-Slides_Structure-and-Properties-of-Water.pdf",
+   "s": 2003369,
+   "h": "f5f0b012ec9ad3ec574e48b45bdef3407af22ea18c048dd843908c69800816e3",
+   "t": 1797012572,
+   "meta": {
+    "title": "Structure and properties of water",
+    "summary": "Slides on the water molecule, hydrogen bonding and the physical properties of water, and the chemical nature of natural water.",
+    "kind": "slides",
+    "credit": "Dr. Sarfaraz Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Geology/Electives/HGMSMJ1E02_Hydrology-and-Hydrometeorology/Unit-3/Lecture-Slides_Atmospheric-Humidity-Adiabatic-Lapse-Rate-and-Types-of-Cloud.pdf",
+   "s": 2050810,
+   "h": "eaaade925abbcff4882b1eb2d683871dcca88a51d7141bb19f5ef218a22788f9",
+   "t": 1797012572,
+   "meta": {
+    "title": "Atmospheric humidity, adiabatic lapse rate and types of cloud",
+    "summary": "Slides on specific and relative humidity, adiabatic lapse rates and the formation and types of clouds.",
+    "kind": "slides",
+    "credit": "Dr. Sarfaraz Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Geology/Electives/HGMSMJ1E02_Hydrology-and-Hydrometeorology/Unit-3/Lecture-Slides_Insolation-and-Heat.pdf",
+   "s": 2335593,
+   "h": "3c0adf45232cac8df1e77c115c4de1b32f10e89700ae7251aa2ef6ad47220b24",
+   "t": 1797012572,
+   "meta": {
+    "title": "Insolation and heat",
+    "summary": "Slides on the atmosphere as an open energy system, solar insolation, its spectrum and the heat balance of the earth-atmosphere system.",
+    "kind": "slides",
+    "credit": "Dr. Sarfaraz Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Geology/Electives/HGMSMJ1E02_Hydrology-and-Hydrometeorology/Unit-1/Lecture-Slides_Precipitation-Types-Forms-and-Measurement.pdf",
+   "s": 23803,
+   "h": "4f3f53606ec5d9e8db92569d4e884a4f890bc2653674bb94f321e1b7b6bb4c1f",
+   "t": 1797012572,
+   "meta": {
+    "professor": "Sarfaraz Ahmad",
+    "title": "Precipitation · processes, types, forms and measurement",
+    "summary": "Short slide with linked video lectures on condensation processes, types and forms of precipitation, precipitation measurement and types of rain gauges.",
+    "kind": "slides",
+    "credit": "Dr. Sarfaraz Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Geology/Electives/HGMSMJ1E02_Hydrology-and-Hydrometeorology/Unit-4/Lecture-Slides_Air-Masses.pdf",
+   "s": 35377,
+   "h": "4e1cf6fa213e0d30cbeb6631f6a40cad0c84d41a4c7cdcc2144839ba8b0c3bc7",
+   "t": 1797012572,
+   "meta": {
+    "professor": "Sarfaraz Ahmad",
+    "title": "Characteristics of air masses",
+    "summary": "Slide listing links (Wikipedia and YouTube) on air masses and their characteristics.",
+    "kind": "slides",
+    "credit": "Dr. Sarfaraz Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Geology/Sem1/HGMSMJ1003_Hydrochemistry/Unit-2/Lecture-Slides_Acidity-pH-and-Buffer-Solutions_Unit-2.pdf",
+   "s": 3779700,
+   "h": "0ef8481822d1b01bb993b4b3cf6915b1ff9ddf44780a9304a9056a984df25f49",
+   "t": 1797012572,
+   "meta": {
+    "title": "Acidity (pH) and buffer solutions (Unit 2)",
+    "summary": "Slides on acidity, pH and buffer solutions in natural waters.",
+    "kind": "slides",
+    "credit": "Dr. Sarfaraz Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem5/GLBSMJ5003_Natural-Environment-and-Remote-Sensing/Unit-1/Lecture-Slides_Carbon-Cycle.pdf",
+   "s": 168105,
+   "h": "a534c9c32ee9e652c4b2fa173136c9e5e92f53e168bc13b48b459cfb04d01917",
+   "t": 1797012572,
+   "meta": {
+    "title": "The carbon cycle",
+    "summary": "Slides on the carbon cycle: movement of carbon between atmosphere, plants, animals, soils, rocks and seawater.",
+    "kind": "slides",
+    "credit": "Dr. Sarfaraz Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem7/GLBSMJ7E06_Pleistocene-Geology/Unit-3/Lecture-Slides_Astronomical-Theory-of-Glaciation.pdf",
+   "s": 316203,
+   "h": "5b9b5aa381e926d1a5c861936b1e74313252dba1323cb3200dfcbe65757a10f9",
+   "t": 1797012572,
+   "meta": {
+    "title": "Causes of glaciation · astronomical (Milankovitch) theory",
+    "summary": "Slides explaining the astronomical theory of glacial and interglacial ages: orbital eccentricity, obliquity and precession of equinoxes.",
+    "kind": "slides",
+    "credit": "Dr. Sarfaraz Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem7/GLBSMJ7E06_Pleistocene-Geology/Unit-4/Lecture-Slides_Climate-Change-and-Human-Evolution.pdf",
+   "s": 397190,
+   "h": "0e8b68b6730529bfe2d5de2d7428be4889cdd6559fe92dd22b52a8664c07bd1a",
+   "t": 1797012572,
+   "meta": {
+    "title": "Impact of climate change and human evolution",
+    "summary": "Slides based on Rick Potts (Smithsonian Human Origins Program) on human adaptations evolving in response to environmental instability in the Pleistocene.",
+    "kind": "slides",
+    "credit": "Dr. Sarfaraz Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem7/GLBSMJ7E06_Pleistocene-Geology/Unit-4/Lecture-Slides_Climate-in-Holocene.pdf",
+   "s": 223903,
+   "h": "cc72846c402c764360c2fa9e05ea669f1b4d8c1758347cb4bea726943ab5eb4e",
+   "t": 1797012572,
+   "meta": {
+    "title": "Climate in the Holocene",
+    "summary": "Slides on post-glacial climate: retreat of ice sheets, the Younger Dryas and climate of the early Holocene.",
+    "kind": "slides",
+    "credit": "Dr. Sarfaraz Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Geology/Sem1/HGMSMJ1003_Hydrochemistry/Unit-4/Lecture-Slides_Water-Quality-and-Groundwater-Quality-Protection.pdf",
+   "s": 2563737,
+   "h": "78d99f9b60edcb5b88bc71f4677daf312b2dec971522e181f7e6061ea3c2987d",
+   "t": 1797012572,
+   "meta": {
+    "professor": "Sarfaraz Ahmad",
+    "title": "Water quality for various uses and groundwater quality protection",
+    "summary": "Slides on water quality criteria for different uses, groundwater quality protection, its implications and prevention measures.",
+    "kind": "slides",
+    "credit": "Dr. Sarfaraz Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem7/GLBSMJ7E06_Pleistocene-Geology/Unit-3/Lecture-Slides_Ice-Ages.pdf",
+   "s": 1212640,
+   "h": "73704abada719772722d4d91fb178efb59cb1dbada03a3802ebe6ba46d7db1e5",
+   "t": 1797012572,
+   "meta": {
+    "title": "What are ice ages",
+    "summary": "Slides on what ice ages are, glacial ages in geological time and hypotheses for the causes of ice ages.",
+    "kind": "slides",
+    "credit": "Dr. Sarfaraz Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem7/GLBSMJ7E06_Pleistocene-Geology/Unit-1/Lecture-Slides_Ice-Cores-and-Climate-History.pdf",
+   "s": 737773,
+   "h": "e0e03da337e9003d02dbee0ec786f424f4f9aaf3f216684207eb5073a3f64c4b",
+   "t": 1797012572,
+   "meta": {
+    "title": "Construction of climate through ice cores",
+    "summary": "Slides on reconstructing past climate from ice-core records.",
+    "kind": "slides",
+    "credit": "Dr. Sarfaraz Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem8/GLBSMJ8E05_Quaternary-Geology/Complete-Notes/Lecture-Slides_Speleothems-as-Paleoclimate-Proxies.pdf",
+   "s": 138539,
+   "h": "991e2d6b7be0854228998afd338f2875f7af2ac9a155e7da9d0f875f55910588",
+   "t": 1797012572,
+   "meta": {
+    "professor": "Sarfaraz Ahmad",
+    "title": "Slides · Speleothems, limestone deposits and palaeoclimate",
+    "summary": "Slides on speleothem formation in limestone/dolomite caves, their types and chemistry, and their use as Quaternary climate proxies; matches the cave-sediment and Quaternary palaeoclimate content of Quaternary Geology.",
+    "kind": "slides",
+    "credit": "Dr. Sarfaraz Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Geology/Electives/GLMSMJ2E08_Natural-Resources-and-Sustainable-Development/Unit-4/Lecture-Slides_Soil-and-Water-Conservation-Structures.pdf",
+   "s": 405722,
+   "h": "2cb3a0ef692ac2c8217d03f6a0c31f356001344d926d2105f34c215971557bcf",
+   "t": 1797012572,
+   "meta": {
+    "professor": "Sarfaraz Ahmad",
+    "title": "Unit 4 slides · Soil and water conservation structures (watershed management)",
+    "summary": "Slides on soil and water conservation structures used in watershed management: broad beds and furrows, contour bunds and related measures. Old M.Sc. Paper GLM1014 (Watershed Management).",
+    "kind": "slides",
+    "credit": "Dr. Sarfaraz Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Geology/Sem2/HGMSMJ2002_Groundwater-Exploration/Unit-1/Lecture-Slides_Hydrogeomorphological-Mapping-and-Groundwater-Exploration-Reading-List.pdf",
+   "s": 50544,
+   "h": "dd503287cac02518e0c325352fd0f7a2c9d75576ce205036be54f0eb783ce1b1",
+   "t": 1797012572,
+   "meta": {
+    "professor": "Sarfaraz Ahmad",
+    "title": "Slides · Hydrogeomorphological mapping and groundwater exploration — reading list",
+    "summary": "One-slide pointer to three published papers/links on hydrogeomorphological mapping and remote-sensing-based groundwater exploration, for the remote-sensing unit of Groundwater Exploration.",
+    "kind": "slides",
+    "credit": "Dr. Sarfaraz Ahmad"
+   }
+  }
+ ]
+}

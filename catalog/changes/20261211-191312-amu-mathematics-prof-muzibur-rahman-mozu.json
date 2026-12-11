@@ -1,0 +1,127 @@
+{
+ "id": "20261211-191312-amu-mathematics-prof-muzibur-rahman-mozu",
+ "created": "2026-12-11T19:13:12+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Prof. Muzibur Rahman Mozumder",
+  "note": "Study material that Prof. Muzibur Rahman Mozumder (Department of Mathematics, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/99997610.ppt, https://api.amu.ac.in/storage/file/study_material/99997614.ppt, https://api.amu.ac.in/storage/file/study_material/99997617.ppt). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Sc. (Hons.) Mathematics (programme id bsc-maths, folder Faculty-of-Science/BSc-Mathematics, 8 semesters); M.Sc. Mathematics (M.A./M.Sc.) (programme id msc-maths, folder Faculty-of-Science/MSc-Mathematics, 2 semesters); M.Sc. Mathematics (M.A./M.Sc., two-year CBCS, older scheme) (programme id msc-maths-cbcs, folder Faculty-of-Science/MSc-Mathematics, 4 semesters). Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem7/MMBSMJ7001_Advanced-Group-Theory-and-Linear-Algebra/Unit-1/Notes_Unit-1_Advanced-Group-Theory-and-Linear-Algebra.pdf",
+   "s": 14484745,
+   "h": "84c685f24fe68c1d2a5eca6362472eddef0d7986576e7daecfff3a6cc035d595",
+   "t": 1797016392,
+   "meta": {
+    "professor": "Muzibur Rahman Mozumder",
+    "title": "Unit 1 notes · Advanced Group Theory and Linear Algebra",
+    "summary": "Handwritten unit-wise notes for Unit I (conjugate classes and Sylow's theorems) of Advanced Group Theory and Linear Algebra.",
+    "kind": "scan-handwritten",
+    "credit": "Prof. Muzibur Rahman Mozumder"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem7/MMBSMJ7001_Advanced-Group-Theory-and-Linear-Algebra/Unit-2/Notes_Unit-2_Advanced-Group-Theory-and-Linear-Algebra.pdf",
+   "s": 19599415,
+   "h": "c109089d753d1a4851750ed5a9cf334fee3379dab8a52baa9b7e814e2f7b939c",
+   "t": 1797016392,
+   "meta": {
+    "professor": "Muzibur Rahman Mozumder",
+    "title": "Unit 2 notes · Advanced Group Theory and Linear Algebra",
+    "summary": "Notes for Unit II (direct products and finite abelian groups) of Advanced Group Theory and Linear Algebra (MMBSMJ-7001).",
+    "kind": "scan",
+    "credit": "Prof. Muzibur Rahman Mozumder"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem7/MMBSMJ7001_Advanced-Group-Theory-and-Linear-Algebra/Unit-3/Notes_Unit-3_Advanced-Group-Theory-and-Linear-Algebra.pdf",
+   "s": 5686604,
+   "h": "2848ae84c1880a3942ca2f54707cfafdc7f364e3ef32c65c806c105aadda1402",
+   "t": 1797016392,
+   "meta": {
+    "professor": "Muzibur Rahman Mozumder",
+    "title": "Unit 3 notes · Advanced Group Theory and Linear Algebra",
+    "summary": "Notes for Unit III (series of groups, solvable and nilpotent groups, composition series) of Advanced Group Theory and Linear Algebra.",
+    "kind": "scan",
+    "credit": "Prof. Muzibur Rahman Mozumder"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem3/MMBSMJ3003_Number-Theory/Complete-Notes/Notes_Number-Theory_Part-A.pdf",
+   "s": 15914946,
+   "h": "49ecba1c7662b1a30204907b2c624be2058a11744c336133d4c732e46f7e5454",
+   "t": 1797016392,
+   "meta": {
+    "professor": "Muzibur Rahman Mozumder",
+    "title": "Number Theory notes · Part A",
+    "summary": "Handwritten notes covering the first part of the Number Theory course (divisibility, primes, factorization and arithmetic functions).",
+    "kind": "scan-handwritten",
+    "credit": "Prof. Muzibur Rahman Mozumder"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem3/MMBSMJ3003_Number-Theory/Complete-Notes/Notes_Number-Theory_Part-B.pdf",
+   "s": 23012624,
+   "h": "dd465476908bab0055963690cd2b6febd725707878c3bd09b5a6235538d3c27e",
+   "t": 1797016392,
+   "meta": {
+    "professor": "Muzibur Rahman Mozumder",
+    "title": "Number Theory notes · Part B",
+    "summary": "Handwritten notes covering the second part of the Number Theory course (congruences, Chinese remainder theorem, algebraic congruences).",
+    "kind": "scan-handwritten",
+    "credit": "Prof. Muzibur Rahman Mozumder"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem6/MMBSMJ6001_Ring-Theory/Complete-Notes/Complete-Notes_Ring-Theory_2025-26.pdf",
+   "s": 533706,
+   "h": "4bcd407051f0fc89e0903ad7d09cc20353db8584dff499860a089ba2bc0f1a6b",
+   "t": 1797016392,
+   "meta": {
+    "author": "Muzibur Rahman Mozumder",
+    "professor": "Muzibur Rahman Mozumder",
+    "title": "Ring Theory (MMBSMJ-6001) — complete revised notes, Units I–IV",
+    "summary": "Typed revised notes by the teacher covering all four units of Ring Theory: rings and ideals, homomorphisms, factorization in integral domains, and polynomial rings.",
+    "kind": "typed",
+    "year": "2025-26",
+    "credit": "Prof. Muzibur Rahman Mozumder"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem1/MMBSMJ1003_Set-Theory/Unit-1/Notes_Unit-1_Set-Theory.pdf",
+   "s": 11163939,
+   "h": "0aa241cd7e7508d7c798d2cff65ded1311d878456cfaad43553ffe72e04268b0",
+   "t": 1797016392,
+   "meta": {
+    "professor": "Muzibur Rahman Mozumder",
+    "title": "Unit 1 notes · Set Theory",
+    "summary": "Handwritten notes for Unit I (relations and functions) of Set Theory.",
+    "kind": "scan-handwritten",
+    "credit": "Prof. Muzibur Rahman Mozumder"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem1/MMBSMJ1003_Set-Theory/Unit-3/Notes_Unit-3_Set-Theory.pdf",
+   "s": 7864198,
+   "h": "c4f4e4c3adbc65d9c3737347472aef264f28355069fba13f13bf994d62047962",
+   "t": 1797016392,
+   "meta": {
+    "professor": "Muzibur Rahman Mozumder",
+    "title": "Unit 3 notes · Denumerable sets and cardinality",
+    "summary": "Slides on denumerable sets, countable sets and cardinality for Set Theory.",
+    "kind": "slides",
+    "credit": "Prof. Muzibur Rahman Mozumder"
+   }
+  }
+ ]
+}

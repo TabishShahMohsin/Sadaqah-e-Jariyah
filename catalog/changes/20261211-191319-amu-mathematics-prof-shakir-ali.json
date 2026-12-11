@@ -1,0 +1,86 @@
+{
+ "id": "20261211-191319-amu-mathematics-prof-shakir-ali",
+ "created": "2026-12-11T19:13:19+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Prof. Shakir Ali",
+  "note": "Study material that Prof. Shakir Ali (Department of Mathematics, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/510429325_613.pdf, https://api.amu.ac.in/storage/file/study_material/1885328444_613.pdf, https://api.amu.ac.in/storage/file/study_material/507780231_613.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Sc. (Hons.) Mathematics (programme id bsc-maths, folder Faculty-of-Science/BSc-Mathematics, 8 semesters); M.Sc. Mathematics (M.A./M.Sc.) (programme id msc-maths, folder Faculty-of-Science/MSc-Mathematics, 2 semesters); M.Sc. Mathematics (M.A./M.Sc., two-year CBCS, older scheme) (programme id msc-maths-cbcs, folder Faculty-of-Science/MSc-Mathematics, 4 semesters). Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Mathematics/Sem2/MMMSMJ2006_Module-Theory-and-Homological-Algebra/Unit-1/Lecture-01-02_Modules.pdf",
+   "s": 144018,
+   "h": "6709cd3b6af380ab84217216cc91b0a70c9fc4af6f185cad59d6d820064477ae",
+   "t": 1797016399,
+   "meta": {
+    "professor": "Dr. Shakir Ali",
+    "title": "Lectures 1–2 · Modules",
+    "summary": "First lectures of Module Theory: vector spaces versus modules, definition of a left R-module and basic examples.",
+    "kind": "typed",
+    "year": "2021-22",
+    "credit": "Prof. Shakir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem3/MMBSMJ3003_Number-Theory/Unit-3/Class-Notes_Unit-3_Number-Theory.pdf",
+   "s": 6959091,
+   "h": "ac198f4f88591b1e753bf716e02b2e9f2b5bece2c9895beea4a032eabfef1214",
+   "t": 1797016399,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Prof. Shakir Ali)",
+    "professor": "Dr. Shakir Ali",
+    "title": "Unit 3 notes · Number Theory (handwritten)",
+    "summary": "Handwritten class notes for Unit 3 of the Number Theory course (Congruences, Euler's and Fermat's theorems, linear congruences, primitive roots), labelled by the teacher as Number Theory Unit III.",
+    "kind": "scan-handwritten",
+    "credit": "Prof. Shakir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Mathematics/Sem2/MMMSMJ2006_Module-Theory-and-Homological-Algebra/Unit-1/Lecture-03-05_Bimodules-Submodules-and-Simple-Modules.pdf",
+   "s": 165114,
+   "h": "95a07914b776d38c6fac9e6b858f8a472349fcfd104a277172d645f5d529bb06",
+   "t": 1797016399,
+   "meta": {
+    "professor": "Dr. Shakir Ali",
+    "title": "Lectures 3–5 · Bimodules, Submodules and Simple Modules",
+    "summary": "Bimodules, submodules and simple modules with related problems, continuing Unit 1 of Module Theory.",
+    "kind": "typed",
+    "year": "2021-22",
+    "credit": "Prof. Shakir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Mathematics/Sem2/MMMSMJ2006_Module-Theory-and-Homological-Algebra/Syllabus/MMM-3021_Old-Syllabus_2020-21.pdf",
+   "s": 112043,
+   "h": "6ef2f4370ce320d295ec2e090325c2a33766a5fb5278b3b3104996d6445a7a62",
+   "t": 1797016399,
+   "meta": {
+    "title": "Old syllabus · MMM-3021 Homological Algebra and Module Theory (M.Sc. III sem, 2020-21)",
+    "summary": "Revised 2020-21 syllabus of the optional course Homological Algebra and Module Theory (MMM-3021) for M.A./M.Sc. III semester.",
+    "kind": "typed",
+    "year": "2020-21",
+    "credit": "Prof. Shakir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/_Curriculum/MMB-553_Old-Syllabus_Set-Theory-and-Number-Theory_2019-20.pdf",
+   "s": 361332,
+   "h": "b6f3a559ad92c2089faa851ee363f9f310f851e0149b053ea6d4742e1e01736f",
+   "t": 1797016399,
+   "meta": {
+    "title": "Old syllabus · MMB-553 Set Theory and Number Theory (B.A./B.Sc. V sem, 2019)",
+    "summary": "Approved 2019 syllabus of the combined B.A./B.Sc. fifth-semester course Set Theory and Number Theory (MMB-553), predecessor of today's separate Set Theory and Number Theory courses.",
+    "kind": "typed",
+    "year": "2019-20",
+    "credit": "Prof. Shakir Ali"
+   }
+  }
+ ]
+}

@@ -1,0 +1,396 @@
+{
+ "id": "20261211-191255-amu-mathematics-dr-musavvir-ali-p6",
+ "created": "2026-12-11T19:12:55+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Musavvir Ali",
+  "note": "Study material that Dr. Musavvir Ali (Department of Mathematics, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/1128249665_10055793.pdf, https://api.amu.ac.in/storage/file/study_material/1937426465_10055793.pdf, https://api.amu.ac.in/storage/file/study_material/1295112461_10055793.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Sc. (Hons.) Mathematics (programme id bsc-maths, folder Faculty-of-Science/BSc-Mathematics, 8 semesters); M.Sc. Mathematics (M.A./M.Sc.) (programme id msc-maths, folder Faculty-of-Science/MSc-Mathematics, 2 semesters); M.Sc. Mathematics (M.A./M.Sc., two-year CBCS, older scheme) (programme id msc-maths-cbcs, folder Faculty-of-Science/MSc-Mathematics, 4 semesters). Today's M.Sc. Mathematics (M.A./M.Sc.) is one year; for old two-year M.A./M.Sc. material (its semesters I-IV), use the M.Sc. course that teaches the same topic, else the 4th-year (Sem7 or Sem8) B.Sc. (Hons.) course that does (the fourth year took over the old M.Sc. first year), never a Sem1-Sem6 course unless no M.Sc. or 4th-year course teaches the topic: then the B.Sc. (Hons.) course that does, saying in the reason that it was old M.A./M.Sc. material. Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem8/MMBSMJ8E03_Tensor-Analysis-and-General-Relativity/Unit-1/Lecture-01_Introduction.pdf",
+   "s": 11181427,
+   "h": "4144f2265bf32c7f47f974fd526de6bf5a7aab8fc263e28bd138307baf1f32e0",
+   "t": 1797016375,
+   "meta": {
+    "professor": "Musavvir Ali",
+    "title": "Unit 1 · Introduction to tensor analysis",
+    "summary": "Opening lecture of the tensor analysis unit: preliminary concepts (indices, coordinates) introducing tensors.",
+    "kind": "scan-handwritten",
+    "year": "2021-22",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem8/MMBSMJ8E03_Tensor-Analysis-and-General-Relativity/Unit-1/Lecture-02_Kronecker-Delta.pdf",
+   "s": 34802525,
+   "h": "e1e2bab42913c1e5889f7bf38d81e4559fc8d3c0b85251608b79a9db806789ea",
+   "t": 1797016375,
+   "meta": {
+    "professor": "Musavvir Ali",
+    "title": "Unit 1 · The Kronecker delta",
+    "summary": "Notes on the Kronecker symbol and summation convention in Unit I of the tensor analysis syllabus.",
+    "kind": "scan-handwritten",
+    "year": "2021-22",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem8/MMBSMJ8E03_Tensor-Analysis-and-General-Relativity/Unit-1/Lecture-03_Determinants-and-Cramers-Rule.pdf",
+   "s": 4515260,
+   "h": "123a0b9c627b8fa6184eda6a86e7c156dbd151e8860ffdae45f70dab47fb0bdd",
+   "t": 1797016375,
+   "meta": {
+    "professor": "Musavvir Ali",
+    "title": "Unit 1 · Determinants and Cramer's rule",
+    "summary": "Notes on differentiation of a determinant, systems of linear equations and Cramer's rule.",
+    "kind": "scan-handwritten",
+    "year": "2021-22",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem8/MMBSMJ8E03_Tensor-Analysis-and-General-Relativity/Unit-1/Lecture-04_Functional-Determinants.pdf",
+   "s": 3045761,
+   "h": "5d0be3a7b4625afc88eb9287a65fe3bedfc3879ca2abec65378ee1c3a3ac1757",
+   "t": 1797016375,
+   "meta": {
+    "professor": "Musavvir Ali",
+    "title": "Unit 1 · Functional determinants",
+    "summary": "Notes on functional (Jacobian) determinants, a Unit I topic of the tensor analysis syllabus.",
+    "kind": "scan-handwritten",
+    "year": "2021-22",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem8/MMBSMJ8E03_Tensor-Analysis-and-General-Relativity/Unit-1/Lecture-05_Functional-Matrices-and-Dual-Spaces.pdf",
+   "s": 7442050,
+   "h": "f36639ff1140072d0c3b47de6d6aaf2aff936d62d465fe614a6adc4cef57231e",
+   "t": 1797016375,
+   "meta": {
+    "professor": "Musavvir Ali",
+    "title": "Unit 1 · Functional matrices and dual spaces",
+    "summary": "Notes on functional matrices, dual spaces, dual basis and bilinear forms.",
+    "kind": "scan-handwritten",
+    "year": "2021-22",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem8/MMBSMJ8E03_Tensor-Analysis-and-General-Relativity/Unit-1/Lecture-06_Quadratic-Forms.pdf",
+   "s": 4941677,
+   "h": "1dbc1fe0e6e0bb5c242c0cd0e57c0fc9e9ea3e59a053b6d1c40a2cc8c49a096b",
+   "t": 1797016375,
+   "meta": {
+    "professor": "Musavvir Ali",
+    "title": "Unit 1 · Quadratic forms",
+    "summary": "Notes on real quadratic forms, their signature, index and nature, and pairs of quadratic forms.",
+    "kind": "scan-handwritten",
+    "year": "2021-22",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem8/MMBSMJ8E03_Tensor-Analysis-and-General-Relativity/Unit-1/Lecture-07_Coordinate-Transformations.pdf",
+   "s": 21219133,
+   "h": "6fa6f74d55dc823d6fb4a4f885950edbf7e7d6d0c1a08af566410d068ce7b008",
+   "t": 1797016375,
+   "meta": {
+    "professor": "Musavvir Ali",
+    "title": "Unit 1 · Coordinate transformations",
+    "summary": "Notes on transformations of coordinates and the idea of tensors from multilinear maps (end of Unit I).",
+    "kind": "scan-handwritten",
+    "year": "2021-22",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem8/MMBSMJ8E03_Tensor-Analysis-and-General-Relativity/Unit-2/Lecture-08_Tensors-and-their-Transformation-Law.pdf",
+   "s": 4713176,
+   "h": "f3efb40ed70802085d7000ee0dd50a5379c53818ba650d677d4e0b1f51a29216",
+   "t": 1797016375,
+   "meta": {
+    "professor": "Musavvir Ali",
+    "title": "Unit 2 · Tensors and their transformation law",
+    "summary": "Notes on the transformation law defining contravariant and covariant tensors of rank two and higher.",
+    "kind": "scan-handwritten",
+    "year": "2021-22",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem8/MMBSMJ8E03_Tensor-Analysis-and-General-Relativity/Unit-2/Lecture-09_Tensor-Algebra.pdf",
+   "s": 6105355,
+   "h": "0a604bbb8224fd5c95cf6276e6405ac4855e1e174f7c4a5ac0b28450aa9e05e6",
+   "t": 1797016375,
+   "meta": {
+    "professor": "Musavvir Ali",
+    "title": "Unit 2 · Algebra of tensors",
+    "summary": "Notes on addition, multiplication, contraction, quotient law and related algebra of tensors.",
+    "kind": "scan-handwritten",
+    "year": "2021-22",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem8/MMBSMJ8E03_Tensor-Analysis-and-General-Relativity/Unit-2/Lecture-10_Problems-on-Tensors.pdf",
+   "s": 12470651,
+   "h": "bd1382c0d57a3e4587913055b9665f146caaf37d4b0c7b342f3892d3f1dc533c",
+   "t": 1797016375,
+   "meta": {
+    "professor": "Musavvir Ali",
+    "title": "Unit 2 · More problems on tensors",
+    "summary": "Worked problems on tensor algebra and the transformation laws in Unit II.",
+    "kind": "scan-handwritten",
+    "year": "2021-22",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem8/MMBSMJ8E03_Tensor-Analysis-and-General-Relativity/Unit-2/Lecture-11_Riemannian-Spaces.pdf",
+   "s": 21633778,
+   "h": "077a4dc32c2b7eaed9887d7662ed7aa4e0f929bc71f170fb542628bcdcda7416",
+   "t": 1797016375,
+   "meta": {
+    "professor": "Musavvir Ali",
+    "title": "Unit 2 · Riemannian spaces and the metric tensor",
+    "summary": "Notes on Riemannian space, the metric tensor, raising and lowering of indices and associated tensors.",
+    "kind": "scan-handwritten",
+    "year": "2021-22",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem8/MMBSMJ8E03_Tensor-Analysis-and-General-Relativity/Unit-2/Lecture-12_Problems-on-Riemannian-Spaces.pdf",
+   "s": 49229752,
+   "h": "2d373e6c09911b5f6b881e2941c1e15f4270da87b69fbdb68da8e4344ace64f7",
+   "t": 1797016375,
+   "meta": {
+    "professor": "Musavvir Ali",
+    "title": "Unit 2 · Problems and derivations on Riemannian spaces",
+    "summary": "Worked problems and derivations on the metric tensor and Riemannian space.",
+    "kind": "scan-handwritten",
+    "year": "2021-22",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem8/MMBSMJ8E03_Tensor-Analysis-and-General-Relativity/Unit-2/Lecture-13_Problems-on-Riemannian-Spaces-II.pdf",
+   "s": 2635390,
+   "h": "141c02f79caa1a9f0c85a75091b700332c1c547b9f7dd656403eab776c159058",
+   "t": 1797016375,
+   "meta": {
+    "professor": "Musavvir Ali",
+    "title": "Unit 2 · More problems on Riemannian spaces",
+    "summary": "A further set of worked problems on Riemannian spaces and the metric tensor.",
+    "kind": "scan-handwritten",
+    "year": "2021-22",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem8/MMBSMJ8E03_Tensor-Analysis-and-General-Relativity/Unit-3/Lecture-14_Christoffel-Symbols-and-Geodesic-Equation.pdf",
+   "s": 26692814,
+   "h": "1541afec18f8df53c10e200003235e82d09c3442a049fa101be14c8b27198455",
+   "t": 1797016375,
+   "meta": {
+    "professor": "Musavvir Ali",
+    "title": "Unit 3 · Christoffel symbols and the geodesic equation",
+    "summary": "Notes on Christoffel symbols, their transformation laws and the equation of geodesics.",
+    "kind": "scan-handwritten",
+    "year": "2021-22",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem8/MMBSMJ8E03_Tensor-Analysis-and-General-Relativity/Unit-3/Lecture-15_Covariant-Differentiation.pdf",
+   "s": 12334087,
+   "h": "0bdfc783ad92ee565439a4e4bd80719029e568ae74d73567ba3ed5ceffdaecae",
+   "t": 1797016375,
+   "meta": {
+    "professor": "Musavvir Ali",
+    "title": "Unit 3 · Covariant differentiation",
+    "summary": "Notes on covariant differentiation of vectors and higher rank tensors and the rules for it.",
+    "kind": "scan-handwritten",
+    "year": "2021-22",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem8/MMBSMJ8E03_Tensor-Analysis-and-General-Relativity/Unit-3/Lecture-16_Divergence-and-Curl.pdf",
+   "s": 19197611,
+   "h": "796738df159f07784372fea9dc881f4497aa8a456c9f31769892463a4f1f23bb",
+   "t": 1797016375,
+   "meta": {
+    "professor": "Musavvir Ali",
+    "title": "Unit 3 · Divergence and curl of vector fields",
+    "summary": "Notes on divergence of a vector, gradient of a scalar, Laplacian and curl of a vector.",
+    "kind": "scan-handwritten",
+    "year": "2021-22",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem8/MMBSMJ8E03_Tensor-Analysis-and-General-Relativity/Unit-3/Lecture-17_Riemann-Curvature-Tensor-and-Einstein-Tensor.pdf",
+   "s": 9771062,
+   "h": "f656b3782bef662be2dc4701a5fa35d0cd518d9d2201425abb27aa98a8780000",
+   "t": 1797016375,
+   "meta": {
+    "professor": "Musavvir Ali",
+    "title": "Unit 3 · Riemann curvature tensor and problems",
+    "summary": "Notes on the Riemann curvature tensor, its covariant form and properties, and the Einstein tensor.",
+    "kind": "scan-handwritten",
+    "year": "2021-22",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem1/MMBSGE1006_Elementary-Calculus/Unit-1/Lecture-01_Sets-Introduction.pdf",
+   "s": 479277,
+   "h": "a4e1e2d907fd6cb00fea8023f57a43cbb4b77711975f3434896aedd968f50acf",
+   "t": 1797016375,
+   "meta": {
+    "professor": "Musavvir Ali",
+    "title": "Open elective · Sets: introduction",
+    "summary": "Introduction to sets, roster and set-builder notation and operations on sets, as taught in the open elective.",
+    "kind": "typed",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem1/MMBSGE1006_Elementary-Calculus/Unit-1/Lecture-02_Sets-Roster-and-Set-Builder-Form.pdf",
+   "s": 397901,
+   "h": "c60d5c48575206c92faecefe54e25edf9a7f19d7c23a0495d5edff7e3cecf55e",
+   "t": 1797016375,
+   "meta": {
+    "professor": "Musavvir Ali",
+    "title": "Open elective · Roster and set-builder form",
+    "summary": "Continuation of the sets notes: roster and set-builder forms, subsets and equal sets.",
+    "kind": "typed",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem1/MMBSGE1006_Elementary-Calculus/Unit-1/Lecture-03_Sets-Exercises.pdf",
+   "s": 395917,
+   "h": "d3dfa541f3870e1a3b796e51a2a4cbb57f225a0004a769c67861957c78a1e75f",
+   "t": 1797016375,
+   "meta": {
+    "professor": "Musavvir Ali",
+    "title": "Open elective · Sets: exercises",
+    "summary": "Exercise set on writing sets in roster and set-builder form from the sets chapter.",
+    "kind": "typed",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem1/MMBSGE1006_Elementary-Calculus/Unit-1/Lecture-04_Sets-Equal-Sets-and-Subsets.pdf",
+   "s": 414180,
+   "h": "f485243d1c852c193de4b0583f0037d4874c4e13436c9ec3b9b4e8762d35e158",
+   "t": 1797016375,
+   "meta": {
+    "professor": "Musavvir Ali",
+    "title": "Open elective · Sets: equal sets and subsets",
+    "summary": "Notes and exercises on equality of sets, subsets and intervals.",
+    "kind": "typed",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem1/MMBSGE1006_Elementary-Calculus/Unit-1/Lecture-05_Sets-Power-Set.pdf",
+   "s": 474670,
+   "h": "2672205053c6f4d03481950f5ceac2b34363a83197cafcdab133968c6fcd32c1",
+   "t": 1797016375,
+   "meta": {
+    "professor": "Musavvir Ali",
+    "title": "Open elective · Sets: power set",
+    "summary": "Notes on subsets and the power set of a set, with universal set and intervals.",
+    "kind": "typed",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem1/MMBSGE1006_Elementary-Calculus/Unit-1/Lecture-06_Sets-Union-of-Sets.pdf",
+   "s": 422565,
+   "h": "5dc7f837dd14d00b2663fa2fc00d4dfe177e9f57bb530c3e5c7e2035b5067656",
+   "t": 1797016375,
+   "meta": {
+    "professor": "Musavvir Ali",
+    "title": "Open elective · Sets: union of sets",
+    "summary": "Notes on the union of sets, its properties and Venn-diagram representation, and intersection.",
+    "kind": "typed",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem1/MMBSGE1006_Elementary-Calculus/Unit-1/Lecture-07_Sets-Difference-of-Sets.pdf",
+   "s": 458018,
+   "h": "cb68f55e0de2a5a93d96ffdc4117745b78b761a4e6c0604ca45ebdfb6d7ffc99",
+   "t": 1797016375,
+   "meta": {
+    "professor": "Musavvir Ali",
+    "title": "Open elective · Sets: difference of sets",
+    "summary": "Notes on the difference of sets, disjoint sets and exercises on unions and intersections.",
+    "kind": "typed",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem1/MMBSGE1006_Elementary-Calculus/Unit-1/Lecture-08_Sets-Complement-of-a-Set.pdf",
+   "s": 348744,
+   "h": "91cea0f9755a639d3310505d6f7ce871bd60d474c19f39f5e7cce44a7bde213f",
+   "t": 1797016375,
+   "meta": {
+    "professor": "Musavvir Ali",
+    "title": "Open elective · Sets: complement of a set",
+    "summary": "Notes on the complement of a set with respect to a universal set, with examples.",
+    "kind": "typed",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem6/MMBSMJ6002_Complex-Analysis/Unit-1/Lecture-Slides_Complex-Numbers_1.9-1.11.pdf",
+   "s": 1235600,
+   "h": "336d9c2f279a0bfabdf381215507f819274ef1d07c535df17f8f0cc45bc21ec3",
+   "t": 1797016375,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Musavvir Ali",
+    "title": "Open elective lecture notes · Complex Numbers (sections 1.9–1.11)",
+    "summary": "Scanned printed notes on complex numbers covering sections 1.9–1.11: geometry of complex numbers, powers and roots.",
+    "kind": "scan-printed",
+    "year": "2024-25",
+    "credit": "Dr. Musavvir Ali"
+   }
+  }
+ ]
+}

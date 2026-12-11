@@ -1,0 +1,418 @@
+{
+ "id": "20261211-191243-amu-mathematics-dr-musavvir-ali-p5",
+ "created": "2026-12-11T19:12:43+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Musavvir Ali",
+  "note": "Study material that Dr. Musavvir Ali (Department of Mathematics, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/553129646_10055793.pdf, https://api.amu.ac.in/storage/file/study_material/1070212656_10055793.pdf, https://api.amu.ac.in/storage/file/study_material/1333772813_10055793.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Sc. (Hons.) Mathematics (programme id bsc-maths, folder Faculty-of-Science/BSc-Mathematics, 8 semesters); M.Sc. Mathematics (M.A./M.Sc.) (programme id msc-maths, folder Faculty-of-Science/MSc-Mathematics, 2 semesters); M.Sc. Mathematics (M.A./M.Sc., two-year CBCS, older scheme) (programme id msc-maths-cbcs, folder Faculty-of-Science/MSc-Mathematics, 4 semesters). Today's M.Sc. Mathematics (M.A./M.Sc.) is one year; for old two-year M.A./M.Sc. material (its semesters I-IV), use the M.Sc. course that teaches the same topic, else the 4th-year (Sem7 or Sem8) B.Sc. (Hons.) course that does (the fourth year took over the old M.Sc. first year), never a Sem1-Sem6 course unless no M.Sc. or 4th-year course teaches the topic: then the B.Sc. (Hons.) course that does, saying in the reason that it was old M.A./M.Sc. material. Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/Unit-4/Lecture-4.1_Relative-Motion-and-Transformation-Laws.pdf",
+   "s": 24721894,
+   "h": "f7fe1f922803fc00c630f44a088f1c7dd692ebb1dc33c4f3e9e1bd1fb279c861",
+   "t": 1797016363,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Dr. Musavvir Ali)",
+    "professor": "Musavvir Ali",
+    "title": "Lecture 4.1 · Relative Motion and Transformation Laws",
+    "summary": "Handwritten lecture notes on relative motion and the transformation laws of relativistic mechanics.",
+    "kind": "scan-handwritten",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/Unit-4/Lecture-4.2_Relativistic-Laws-of-Addition-of-Velocities.pdf",
+   "s": 4117205,
+   "h": "05d7147177ec3ecb4679680dd39fc26f5015cb10a3e095b9f44d2f5a8f0cd597",
+   "t": 1797016363,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Dr. Musavvir Ali)",
+    "professor": "Musavvir Ali",
+    "title": "Lecture 4.2 · Relativistic Laws of Addition of Velocities",
+    "summary": "Handwritten lecture notes on the relativistic law of addition of velocities.",
+    "kind": "scan-handwritten",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/Unit-4/Lecture-4.3-4.4_Equivalence-of-Mass-and-Energy.pdf",
+   "s": 16136477,
+   "h": "5fd6b4c0e731da09dc076ffaa5e6ec55ae5b6ec26e3ce51927c7b5e625e308b0",
+   "t": 1797016363,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Dr. Musavvir Ali)",
+    "professor": "Musavvir Ali",
+    "title": "Lectures 4.3–4.4 · Equivalence of Mass and Energy",
+    "summary": "Handwritten lecture notes deriving the equivalence of mass and energy (E = mc²).",
+    "kind": "scan-handwritten",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/Unit-4/Lecture-4.5-4.6_Maxwells-Equations-and-Lorentz-Transformation.pdf",
+   "s": 328820,
+   "h": "b01efa705765b1ad226f4e2af4212ec29cd7ca7190a11920ea300073e03dd4e5",
+   "t": 1797016363,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Dr. Musavvir Ali)",
+    "professor": "Musavvir Ali",
+    "title": "Lectures 4.5–4.6 · Maxwell's Equations and Lorentz Transformation",
+    "summary": "Lecture notes on Maxwell's equations and their invariance under the Lorentz transformation.",
+    "kind": "scan",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/Unit-1/Lecture-1.10_Unit-1.pdf",
+   "s": 1926919,
+   "h": "fb581d59789f10d3476c134b95861618c5bd35e60b67c9fa49f16c2884a507ec",
+   "t": 1797016363,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Dr. Musavvir Ali)",
+    "professor": "Musavvir Ali",
+    "title": "Lecture 1.10 · Unit 1 notes",
+    "summary": "Handwritten lecture notes 1.10 of the Mechanics course, Unit 1.",
+    "kind": "scan-handwritten",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/Unit-1/Lecture-1.5_Moment-of-a-Couple-and-Equilibrium.pdf",
+   "s": 57598,
+   "h": "deae20cdc47dce1442fa88e0b4f349d71ec07e3d9f0854240af71e3f0efa8357",
+   "t": 1797016363,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Dr. Musavvir Ali)",
+    "professor": "Musavvir Ali",
+    "title": "Lecture 1.5 · Moment of a Couple and Equilibrium",
+    "summary": "Typed lecture notes with solved problems on Varignon's theorem, moment of a couple and equilibrium of systems of forces.",
+    "kind": "typed",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/Unit-1/Lecture-1.7_Unit-1.pdf",
+   "s": 1728823,
+   "h": "4927e2854b16c5aaee16461fa65e9464a834fba745a65cece53fc1eeb5530102",
+   "t": 1797016363,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Dr. Musavvir Ali)",
+    "professor": "Musavvir Ali",
+    "title": "Lecture 1.7 · Unit 1 notes",
+    "summary": "Handwritten lecture notes 1.7 of the Mechanics course, Unit 1.",
+    "kind": "scan-handwritten",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/Unit-1/Lecture-1.9_Unit-1.pdf",
+   "s": 1551230,
+   "h": "d58ff083ab743904c78c92db397f60dea4e928bb467ca6af897189a4878fc8ac",
+   "t": 1797016363,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Dr. Musavvir Ali)",
+    "professor": "Musavvir Ali",
+    "title": "Lecture 1.9 · Unit 1 notes",
+    "summary": "Handwritten lecture notes 1.9 of the Mechanics course, Unit 1.",
+    "kind": "scan-handwritten",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/Unit-2/Lecture-2.2_Unit-2.pdf",
+   "s": 166717,
+   "h": "b2c3572119aa17494f046d64d253e7964c82b774c43222891b256a9dd706a29a",
+   "t": 1797016363,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Dr. Musavvir Ali)",
+    "professor": "Musavvir Ali",
+    "title": "Lecture 2.2 · Unit 2 notes",
+    "summary": "Handwritten lecture notes 2.2 of the Mechanics course, Unit 2.",
+    "kind": "scan-handwritten",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/Unit-2/Lecture-2.3-2.4_Unit-2.pdf",
+   "s": 238364,
+   "h": "f926324f0ccb5cbe72612bcb5116f516119906d2cb142f25adfa9abbf6ab45ea",
+   "t": 1797016363,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Dr. Musavvir Ali)",
+    "professor": "Musavvir Ali",
+    "title": "Lectures 2.3–2.4 · Unit 2 notes",
+    "summary": "Handwritten lecture notes 2.3 and 2.4 of the Mechanics course, Unit 2.",
+    "kind": "scan-handwritten",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/Unit-2/Lecture-2.5_Unit-2.pdf",
+   "s": 262782,
+   "h": "77cd5617125c011ca9a55e43aed2b5a802a134b55ea9496dc9d378ad417b072b",
+   "t": 1797016363,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Dr. Musavvir Ali)",
+    "professor": "Musavvir Ali",
+    "title": "Lecture 2.5 · Unit 2 notes",
+    "summary": "Handwritten lecture notes 2.5 of the Mechanics course, Unit 2.",
+    "kind": "scan-handwritten",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/Unit-2/Lecture-2.6_Unit-2.pdf",
+   "s": 152045,
+   "h": "b53ad21eefcce348f99e702596f564bed4f0115b1ed02f3839720c138b7182a7",
+   "t": 1797016363,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Dr. Musavvir Ali)",
+    "professor": "Musavvir Ali",
+    "title": "Lecture 2.6 · Unit 2 notes",
+    "summary": "Handwritten lecture notes 2.6 of the Mechanics course, Unit 2.",
+    "kind": "scan-handwritten",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/Unit-2/Lecture-2.7_Unit-2.pdf",
+   "s": 480037,
+   "h": "acae7f8f8bb8de4a257ac78b0548933228f6fdfb6c0deae623113f5c9c9f2eac",
+   "t": 1797016363,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Dr. Musavvir Ali)",
+    "professor": "Musavvir Ali",
+    "title": "Lecture 2.7 · Unit 2 notes",
+    "summary": "Handwritten lecture notes 2.7 of the Mechanics course, Unit 2.",
+    "kind": "scan-handwritten",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/Unit-2/Lecture-2.8_Unit-2.pdf",
+   "s": 130676,
+   "h": "cfec3c5364c0d1332d51ed3228f96dd4ba4884bd3a32992af81108fb3e8791f0",
+   "t": 1797016363,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Dr. Musavvir Ali)",
+    "professor": "Musavvir Ali",
+    "title": "Lecture 2.8 · Unit 2 notes",
+    "summary": "Handwritten lecture notes 2.8 of the Mechanics course, Unit 2.",
+    "kind": "scan-handwritten",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/PYQs-and-Assignments/Z_Problem-Set-1_Unit-1.pdf",
+   "s": 91081,
+   "h": "74ef24d69e8ff999a41c57e097483e1cfc797f428069f423cdc1b16edf0787cc",
+   "t": 1797016363,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Dr. Musavvir Ali)",
+    "professor": "Musavvir Ali",
+    "title": "Problem Set 1 · Unit 1 (for discussion)",
+    "summary": "Typed problem sheet on Mechanics Unit 1: statics, moment of a force, couples, equipollent systems, equilibrium conditions and wrench.",
+    "kind": "typed",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/Unit-1/Lecture-1.6_Unit-1.pdf",
+   "s": 1656141,
+   "h": "11d67b5d8fd1a8e9a60183d9f0539e6d2d5d0d2419863e3657618d3281b45c77",
+   "t": 1797016363,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Dr. Musavvir Ali)",
+    "professor": "Musavvir Ali",
+    "title": "Lecture 1.6 · Unit 1 notes",
+    "summary": "Handwritten lecture notes 1.6 of the Mechanics course, Unit 1.",
+    "kind": "scan-handwritten",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/Unit-1/Lecture-1.11_Unit-1.pdf",
+   "s": 1443981,
+   "h": "88c5592d284ae285edfc5cdde2af350e199ccddf7e6262544f1045eeb14fbaf1",
+   "t": 1797016363,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Dr. Musavvir Ali)",
+    "professor": "Musavvir Ali",
+    "title": "Lecture 1.11 · Unit 1 notes",
+    "summary": "Handwritten lecture notes 1.11 of the Mechanics course, Unit 1.",
+    "kind": "scan-handwritten",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/Unit-2/Lecture-2.1_Unit-2.pdf",
+   "s": 313205,
+   "h": "4f3855588a38ffa6f3d95f0443d0bb96808c77e491833ab3286fd328e6f49b23",
+   "t": 1797016363,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Dr. Musavvir Ali)",
+    "professor": "Musavvir Ali",
+    "title": "Lecture 2.1 · Unit 2 notes",
+    "summary": "Handwritten lecture notes 2.1 of the Mechanics course, Unit 2.",
+    "kind": "scan-handwritten",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/Unit-1/Lecture-1.2_Unit-1.pdf",
+   "s": 3128637,
+   "h": "ec8d907b954dbee32cec0be6a30c2d939a326b67f8913cb9f2f3667ee6a2ac4d",
+   "t": 1797016363,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Dr. Musavvir Ali)",
+    "professor": "Musavvir Ali",
+    "title": "Lecture 1.2 · Unit 1 notes",
+    "summary": "Handwritten lecture notes 1.2 of the Mechanics course, Unit 1.",
+    "kind": "scan-handwritten",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/Unit-1/Lecture-1.3_Unit-1.pdf",
+   "s": 5420886,
+   "h": "f01a1ccf483a46fd61cd3656b9182a073c15727d26530f34f0ca76e3dec8bf3a",
+   "t": 1797016363,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Dr. Musavvir Ali)",
+    "professor": "Musavvir Ali",
+    "title": "Lecture 1.3 · Unit 1 notes",
+    "summary": "Handwritten lecture notes 1.3 of the Mechanics course, Unit 1.",
+    "kind": "scan-handwritten",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/Unit-1/Lecture-1.4_Unit-1.pdf",
+   "s": 3356359,
+   "h": "9681c79dcfc730c2e4aca633b627aa743dbc926b9003a20ed10d7b97074bce12",
+   "t": 1797016363,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Dr. Musavvir Ali)",
+    "professor": "Musavvir Ali",
+    "title": "Lecture 1.4 · Unit 1 notes",
+    "summary": "Handwritten lecture notes 1.4 of the Mechanics course, Unit 1.",
+    "kind": "scan-handwritten",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/Unit-1/Lecture-1.8_Unit-1.pdf",
+   "s": 1293369,
+   "h": "3b0212736bc864ec5407322997d139f3ee093b8fcc3558e8fa1cd770686a67d0",
+   "t": 1797016363,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Dr. Musavvir Ali)",
+    "professor": "Musavvir Ali",
+    "title": "Lecture 1.8 · Unit 1 notes",
+    "summary": "Handwritten lecture notes 1.8 of the Mechanics course, Unit 1.",
+    "kind": "scan-handwritten",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/PYQs-and-Assignments/Z_Problem-Set-2_Moment-of-Inertia.pdf",
+   "s": 569139,
+   "h": "871c18dc9588e544cce8da5a8e8bc51d3f15437b5634b14055ad030b62187410",
+   "t": 1797016363,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Dr. Musavvir Ali)",
+    "professor": "Musavvir Ali",
+    "title": "Problem Set 2 · Moment of Inertia (for discussion)",
+    "summary": "One-page problem sheet asking for the moment of inertia of given figures and solids about the shown axes.",
+    "kind": "slides",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem1/MMBSMJ1002_Two-dimensional-Coordinate-Geometry/Unit-1/Lecture-Notes_Unit-1_Pair-of-Straight-Lines-and-Change-of-Axes.pdf",
+   "s": 277756,
+   "h": "d12e5911d575e523332ad917fc8e1a2e30f132f03db889de1318f9faa19ef887",
+   "t": 1797016363,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Dr. Musavvir Ali)",
+    "professor": "Musavvir Ali",
+    "title": "Unit 1 · Pair of Straight Lines and Change of Axes",
+    "summary": "Typed lecture notes on pairs of straight lines through the origin, homogeneous quadratic equations, angle between lines, and translation and rotation of axes.",
+    "kind": "typed",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem8/MMBSMJ8E03_Tensor-Analysis-and-General-Relativity/Complete-Notes/Class-Notes_Algebra-of-Tensors_2024-25.pdf",
+   "s": 1369682,
+   "h": "875d1377a997fd1b1d17c1d0a45f49922ed8bd322b0eaed9839e959afb6f8d54",
+   "t": 1797016363,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Dr. Musavvir Ali)",
+    "professor": "Musavvir Ali",
+    "title": "Tensor Analysis · notes on the algebra of tensors (MMB 556)",
+    "summary": "Handwritten notes covering the opening lectures (1.1–1.5) on indices, summation convention and the algebra of tensors.",
+    "kind": "scan-handwritten",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem8/MMBSMJ8E03_Tensor-Analysis-and-General-Relativity/Unit-1/Class-Notes_Sections-1.6-1.12_MMB-556.pdf",
+   "s": 728931,
+   "h": "54b4d6ebe4fe1c3bf81346de407ca37424fcef92f50597f1e67e258d67052670",
+   "t": 1797016363,
+   "meta": {
+    "source": "AMU website (official) — Dr. Musavvir Ali's faculty profile ",
+    "professor": "Musavvir Ali",
+    "title": "Lecture notes 1.6–1.12 · Tensor Analysis and General Relativity",
+    "summary": "Handwritten lecture notes for sections 1.6 to 1.12 of the MMB-556 tensor analysis course (preliminary concepts of tensor algebra).",
+    "kind": "scan-handwritten",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem8/MMBSMJ8E03_Tensor-Analysis-and-General-Relativity/Unit-2/Class-Notes_Sections-2.1-2.13_MMB-556.pdf",
+   "s": 8074082,
+   "h": "0840771560afdea1502a0815b202f2391f81ff59a17b914bfcf6d484cfa0d7dd",
+   "t": 1797016363,
+   "meta": {
+    "source": "AMU website (official) — Dr. Musavvir Ali's faculty profile ",
+    "professor": "Musavvir Ali",
+    "title": "Lecture notes 2.1–2.13 · Tensor Analysis and General Relativity",
+    "summary": "Handwritten lecture notes for sections 2.1 to 2.13 of the MMB-556 tensor analysis course (algebra of tensors).",
+    "kind": "scan-handwritten",
+    "credit": "Dr. Musavvir Ali"
+   }
+  }
+ ]
+}

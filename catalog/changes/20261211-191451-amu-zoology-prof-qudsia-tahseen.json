@@ -1,0 +1,195 @@
+{
+ "id": "20261211-191451-amu-zoology-prof-qudsia-tahseen",
+ "created": "2026-12-11T19:14:51+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Prof. Qudsia Tahseen",
+  "note": "Study material that Prof. Qudsia Tahseen (Department of Zoology, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/99997611.pdf, https://api.amu.ac.in/storage/file/study_material/99997860.pdf, https://api.amu.ac.in/storage/file/study_material/99997616.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Sc. (Hons.) Zoology (programme id bsc-zoology, folder Faculty-of-Life-Sciences/BSc-Zoology, 8 semesters); M.Sc. Zoology (one year) (programme id msc-zoology, folder Faculty-of-Life-Sciences/MSc-Zoology, 2 semesters). Today's M.Sc. Zoology (one year) is one year; for old two-year M.A./M.Sc. material (its semesters I-IV), use the M.Sc. course that teaches the same topic, else the 4th-year (Sem7 or Sem8) B.Sc. (Hons.) course that does (the fourth year took over the old M.Sc. first year), never a Sem1-Sem6 course unless no M.Sc. or 4th-year course teaches the topic: then the B.Sc. (Hons.) course that does, saying in the reason that it was old M.A./M.Sc. material. Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Zoology/Sem2/ZYMLMJ2999_Biological-Models/Unit-1/Lecture-Slides_Biological-Models.pdf",
+   "s": 574045,
+   "h": "d5605901aa3e8710f385397b24451c387ee420ac4126862b3a6df0ce4c126c9f",
+   "t": 1797016491,
+   "meta": {
+    "professor": "Qudsia Tahseen",
+    "title": "Unit 1 slides · Biological models",
+    "summary": "What a biological model is, kinds of models and model organisms, and why models are needed for testing hypotheses.",
+    "kind": "slides",
+    "credit": "Prof. Qudsia Tahseen"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Zoology/Sem2/ZYMLMJ2999_Biological-Models/Unit-1/Lecture-Slides_Ecotoxicological-Models.pdf",
+   "s": 248931,
+   "h": "3435a2d65f85cc26974af38fa5fb2f8648315c8f5579d70405b15acf8b0d3cd3",
+   "t": 1797016491,
+   "meta": {
+    "professor": "Qudsia Tahseen",
+    "title": "Unit 1 slides · Ecotoxicological models",
+    "summary": "Ecotoxicological models and bioindicators (lichens, birds, canaries in mines) that signal pollution before humans notice it.",
+    "kind": "slides",
+    "credit": "Prof. Qudsia Tahseen"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Zoology/Sem2/ZYMLMJ2999_Biological-Models/Unit-1/Lecture-Slides_Introduction-to-Toxicology.pdf",
+   "s": 896101,
+   "h": "660486d7aa70414739fb7e3556c081f0003ed9f2e7203d42f496994f09fd55d3",
+   "t": 1797016491,
+   "meta": {
+    "professor": "Qudsia Tahseen",
+    "title": "Unit 1 slides · Introduction to toxicology and ethics in animal research",
+    "summary": "Limits of non-animal models, animal welfare law and IACUC approval, and ethics in using animals for research and education. Label 'Introduction to Toxicology'; content is the ethics/extrapolation part of Unit 1.",
+    "kind": "slides",
+    "credit": "Prof. Qudsia Tahseen"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Zoology/Sem2/ZYMLMJ2999_Biological-Models/Unit-2/Lecture-Slides_Nematodes-as-Ecotoxicological-Models.pdf",
+   "s": 793889,
+   "h": "77e6021b441ae5f0fcaa0fd1991b3fb2d8514befd5e6125294734f9936dad6f1",
+   "t": 1797016491,
+   "meta": {
+    "professor": "Qudsia Tahseen",
+    "title": "Unit 2 slides · Nematodes as ecotoxicological models",
+    "summary": "Free-living nematodes as ecotoxicological models: nitrogen mineralisation, grazing on soil microflora and ecosystem interactions.",
+    "kind": "slides",
+    "credit": "Prof. Qudsia Tahseen"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Zoology/Sem2/ZYMLMJ2999_Biological-Models/Unit-2/Lecture-Slides_Dauer-Larva.pdf",
+   "s": 300232,
+   "h": "33ac4989eef62f4850c58c14844df7efbc3f16d2476b739c8af0b3ae811ddd6d",
+   "t": 1797016491,
+   "meta": {
+    "professor": "Qudsia Tahseen",
+    "title": "Unit 2 slides · Dauer larva",
+    "summary": "The dauer larva of C. elegans: induction by temperature, food and pheromone signals, and its equivalence to infective larvae of parasites.",
+    "kind": "slides",
+    "credit": "Prof. Qudsia Tahseen"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Zoology/Sem2/ZYMLMJ2999_Biological-Models/Unit-2/Lecture-Slides_Post-embryonic-Development-in-C-elegans.pdf",
+   "s": 3076615,
+   "h": "e3bd8074e49b8630e414acd61ae7132d768d02b200ef00e1ea7df982ac7559d4",
+   "t": 1797016491,
+   "meta": {
+    "professor": "Qudsia Tahseen",
+    "title": "Unit 2 slides · Post-embryonic lineage and gonad development in C. elegans",
+    "summary": "Cell lineage and gonad development in C. elegans, with Parascaris equorum as a nematode model and C. elegans as a model system.",
+    "kind": "slides",
+    "credit": "Prof. Qudsia Tahseen"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Zoology/Sem2/ZYMLMJ2041_Nematode-Biology-Diseases-and-Management/Unit-1/Lecture-Slides_Parasitic-Adaptations-in-Plant-Parasitic-Nematodes.pdf",
+   "s": 1337180,
+   "h": "34ebf023fe7d950f88e8dc4c7c83977cede4815d67e5b8b31d1f523db2ca4c6c",
+   "t": 1797016491,
+   "meta": {
+    "professor": "Qudsia Tahseen",
+    "title": "Unit 1 slides · Parasitic adaptations in plant parasitic nematodes",
+    "summary": "Diversity and adaptations of plant parasitic nematodes, including invertebrate parasites used in biological control.",
+    "kind": "slides",
+    "credit": "Prof. Qudsia Tahseen"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Zoology/Sem2/ZYMLMJ2041_Nematode-Biology-Diseases-and-Management/Unit-1/Lecture-Slides_Anguina-tritici.pdf",
+   "s": 735804,
+   "h": "8595b7dbd84d3025d99c26f2a33af735052c4d59185e69472264543de9cddf95",
+   "t": 1797016491,
+   "meta": {
+    "professor": "Qudsia Tahseen",
+    "title": "Unit 1 slides · Anguina tritici (wheat seed gall nematode)",
+    "summary": "Classification, distribution and biology of Anguina tritici, the wheat seed gall (ear cockle) nematode.",
+    "kind": "slides",
+    "credit": "Prof. Qudsia Tahseen"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Zoology/Sem1/ZYMLMJ1053_Fundamentals-of-Parasitology/Complete-Notes/Lecture-Slides_Parasitism.pdf",
+   "s": 428356,
+   "h": "49a95ccc4a3d4666ee1cf19607638edbb848f6b91b477c423b63acc92233922e",
+   "t": 1797016491,
+   "meta": {
+    "professor": "Qudsia Tahseen",
+    "title": "Slides · Species interactions: parasitism",
+    "summary": "Parasitism as a species interaction: definition, harm to the host and how parasites differ from true predators.",
+    "kind": "slides",
+    "credit": "Prof. Qudsia Tahseen"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Zoology/Sem2/ZYMLMJ2041_Nematode-Biology-Diseases-and-Management/Unit-1/Lecture-Slides_Evolution-of-Plant-Parasitism.pdf",
+   "s": 134641,
+   "h": "3c579ee58c385db0a1da3c93b0988ee0e580facc0d1f91ae804c53d2c0c1685e",
+   "t": 1797016491,
+   "meta": {
+    "professor": "Qudsia Tahseen",
+    "title": "Unit 1 slides · Evolution of plant parasitism in nematodes",
+    "summary": "Origin and evolution of nematodes and of plant parasitism, with fossil and molecular evidence and current hypotheses.",
+    "kind": "slides",
+    "credit": "Prof. Qudsia Tahseen"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Zoology/Electives/ZYMLMJ2E42_Behaviour-and-Physiology-of-Nematodes/Unit-3/Lecture-Slides_Hatching-in-Nematodes.pdf",
+   "s": 725772,
+   "h": "d4b3f50e6e4843acdb41d8adcb5ddd78684f4044651fa4a1b48264ae1dcfa942",
+   "t": 1797016491,
+   "meta": {
+    "professor": "Qudsia Tahseen",
+    "title": "Unit 3 slides · Hatching in nematodes",
+    "summary": "Requirements for and mechanism of hatching in nematodes, especially cyst nematodes, including the role of the stylet.",
+    "kind": "slides",
+    "credit": "Prof. Qudsia Tahseen"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Zoology/Electives/ZYMLMJ2E42_Behaviour-and-Physiology-of-Nematodes/Unit-3/Lecture-Slides_Moulting-in-Nematodes.pdf",
+   "s": 1583106,
+   "h": "9601f1eb855b73f521e76fe1410e113883d5bb9f0cf433d7080571034bae81fd",
+   "t": 1797016491,
+   "meta": {
+    "professor": "Qudsia Tahseen",
+    "title": "Unit 3 slides · Physiology of moulting in nematodes",
+    "summary": "The ecdysozoan moulting cycle: cuticle structure, ecdysis and hormonal (ecdysone) regulation in nematodes.",
+    "kind": "slides",
+    "credit": "Prof. Qudsia Tahseen"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Zoology/Electives/ZYMLMJ2E42_Behaviour-and-Physiology-of-Nematodes/Unit-3/Lecture-Slides_Egg-Laying-in-Nematodes.pdf",
+   "s": 75507,
+   "h": "42d5ad5d814a6f0e8b0434761c08fdb1b63a341cdb6f5f6de662aaed1c8a21dc",
+   "t": 1797016491,
+   "meta": {
+    "professor": "Qudsia Tahseen",
+    "title": "Unit 3 slides · Egg laying in nematodes",
+    "summary": "Egg-laying behaviour in nematodes: vulval muscles, timing and spatial control, and active and inactive phases.",
+    "kind": "slides",
+    "credit": "Prof. Qudsia Tahseen"
+   }
+  }
+ ]
+}

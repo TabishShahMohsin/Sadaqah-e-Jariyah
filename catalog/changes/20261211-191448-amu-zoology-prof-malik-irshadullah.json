@@ -1,0 +1,254 @@
+{
+ "id": "20261211-191448-amu-zoology-prof-malik-irshadullah",
+ "created": "2026-12-11T19:14:48+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Prof. Malik Irshadullah",
+  "note": "Study material that Prof. Malik Irshadullah (Department of Zoology, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/8876.pdf, https://api.amu.ac.in/storage/file/study_material/8853.pdf, https://api.amu.ac.in/storage/file/study_material/8848.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Sc. (Hons.) Zoology (programme id bsc-zoology, folder Faculty-of-Life-Sciences/BSc-Zoology, 8 semesters); M.Sc. Zoology (one year) (programme id msc-zoology, folder Faculty-of-Life-Sciences/MSc-Zoology, 2 semesters). Today's M.Sc. Zoology (one year) is one year; for old two-year M.A./M.Sc. material (its semesters I-IV), use the M.Sc. course that teaches the same topic, else the 4th-year (Sem7 or Sem8) B.Sc. (Hons.) course that does (the fourth year took over the old M.Sc. first year), never a Sem1-Sem6 course unless no M.Sc. or 4th-year course teaches the topic: then the B.Sc. (Hons.) course that does, saying in the reason that it was old M.A./M.Sc. material. Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Zoology/Sem4/ZYBLMJ4002_Essentials-of-Biological-Chemistry/Unit-3/Notes_Amino-Acids-Classification-and-Protein-Structure.pdf",
+   "s": 524571,
+   "h": "c2313d717b2e911122de866d6b8622e65f5923333ef71a6544ae1fca0a26c061",
+   "t": 1797016488,
+   "meta": {
+    "professor": "Malik Irshadullah",
+    "title": "Amino acids · classification, properties, peptide bond and protein structure",
+    "summary": "Typed notes on classification and properties of amino acids, the peptide bond and levels of protein structure.",
+    "kind": "typed",
+    "credit": "Prof. Malik Irshadullah"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Zoology/Sem2/ZYMLMJ2051_Parasite-Physiology-Biochemistry-and-In-vitro-culture/Unit-1/Class-Notes_Unit-1_Starvation-and-Autophagy_2019-20.pdf",
+   "s": 191660,
+   "h": "d8c3616e6c8cb11335085e215705e52457ef846ac6a5b3d72b129dfdad65e1fb",
+   "t": 1797016488,
+   "meta": {
+    "professor": "Malik Irshadullah",
+    "title": "Unit 1 notes · Starvation and Autophagy",
+    "summary": "Notes on autophagy and starvation in eukaryotic cells, lysosomal digestion and cellular remodelling (old M.Sc. Parasitology IV Sem Paper III Unit I).",
+    "kind": "typed",
+    "year": "2019-20",
+    "credit": "Prof. Malik Irshadullah"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Zoology/Electives/ZYMLMJ2E52_Parasite-Immunology/Complete-Notes/Class-Notes_Antigen-Recognition-by-T-and-B-Lymphocytes.pdf",
+   "s": 233826,
+   "h": "a6a009c61d8c96ac2e4bf6fc3695ba2a6d0e1b450098ec0283893da06db19eb9",
+   "t": 1797016488,
+   "meta": {
+    "professor": "Malik Irshadullah",
+    "title": "Notes · Recognition of antigen by T and B lymphocytes",
+    "summary": "Notes on how T and B lymphocytes recognise antigen: epitopes/antigenic determinants, direct B-cell recognition and MHC-restricted T-cell recognition.",
+    "kind": "typed",
+    "credit": "Prof. Malik Irshadullah"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Zoology/Electives/ZYMLMJ2E52_Parasite-Immunology/Complete-Notes/Class-Notes_Mechanism-of-Action-of-Cytotoxic-T-Cells.pdf",
+   "s": 907496,
+   "h": "97f79e2010ade90d0f008c7dd9704cd584af140017f135b1d31ab9d29f688a7a",
+   "t": 1797016488,
+   "meta": {
+    "professor": "Malik Irshadullah",
+    "title": "Notes · Mechanism of action of cytotoxic T-cells (CTL)",
+    "summary": "Notes on CTL activation, differentiation and effector mechanisms, MHC class I restriction and target cell lysis.",
+    "kind": "typed",
+    "credit": "Prof. Malik Irshadullah"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Zoology/Electives/ZYMLMJ2E52_Parasite-Immunology/Complete-Notes/Class-Notes_Complement-System-and-its-Activation.pdf",
+   "s": 759179,
+   "h": "55561eb8ef2b1848337bab777e22243e61832450d0a93c6a0caa3e56c419f153",
+   "t": 1797016488,
+   "meta": {
+    "professor": "Malik Irshadullah",
+    "title": "Notes · Complement system and its activation",
+    "summary": "Notes on the complement system: component proteins, zymogens and the classical, alternative and lectin activation pathways.",
+    "kind": "typed",
+    "credit": "Prof. Malik Irshadullah"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Zoology/Electives/ZYMLMJ2E52_Parasite-Immunology/Complete-Notes/Class-Notes_Major-Histocompatibility-Complex.pdf",
+   "s": 991595,
+   "h": "052f8899743d6fbd531a70a88f04080d0674bdfd2290d6bf0e4fae21fb4e9dff",
+   "t": 1797016488,
+   "meta": {
+    "professor": "Malik Irshadullah",
+    "title": "Notes · Major Histocompatibility Complex",
+    "summary": "Notes on the MHC: gene organisation, inheritance and the role of MHC molecules in self/non-self discrimination and T-cell antigen recognition.",
+    "kind": "typed",
+    "credit": "Prof. Malik Irshadullah"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Zoology/Sem2/ZYMLMJ2051_Parasite-Physiology-Biochemistry-and-In-vitro-culture/Unit-1/Class-Notes_Unit-1_PK-PEPCK-Ratio-and-Carbohydrate-Metabolism.pdf",
+   "s": 122723,
+   "h": "fc9a520922acbc8a740d5fbfe76e22d925421c6f30e53315921c8c5e13b509ff",
+   "t": 1797016488,
+   "meta": {
+    "professor": "Malik Irshadullah",
+    "title": "Unit 1 notes · PK-PEPCK ratio and regulation of carbohydrate metabolism",
+    "summary": "Notes on the pyruvate kinase / PEPCK ratio and how it determines the end products of carbohydrate metabolism in helminth parasites.",
+    "kind": "typed",
+    "credit": "Prof. Malik Irshadullah"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Zoology/Sem2/ZYMLMJ2051_Parasite-Physiology-Biochemistry-and-In-vitro-culture/Unit-1/Class-Notes_Unit-1_Volatile-Acid-Production.pdf",
+   "s": 266035,
+   "h": "7afc2dc77378580a82cc6fca3e18f12b3044b7289a80ce3478b2511cd1a7bda3",
+   "t": 1797016488,
+   "meta": {
+    "professor": "Malik Irshadullah",
+    "title": "Unit 1 notes · Volatile acid production (end products of carbohydrate metabolism)",
+    "summary": "Notes on end products of carbohydrate breakdown in parasitic helminths: succinate, lactate and volatile fatty acids.",
+    "kind": "typed",
+    "credit": "Prof. Malik Irshadullah"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Zoology/Sem2/ZYMLMJ2051_Parasite-Physiology-Biochemistry-and-In-vitro-culture/Unit-1/Class-Notes_Unit-1_Tegument-Features_2019-20.pdf",
+   "s": 905401,
+   "h": "b7cc863d02a244b4c95a552b6cb21bc88ef5866dca04c0cc8e267f9a8301e61e",
+   "t": 1797016488,
+   "meta": {
+    "professor": "Malik Irshadullah",
+    "title": "Unit 1 notes · Absorptive, synthetic, secretory and excretory features of tegument",
+    "summary": "Notes on the syncytial tegument of trematodes and cestodes and its absorptive, synthetic, secretory and excretory functions (old M.Sc. Paper III, code 4054).",
+    "kind": "typed",
+    "year": "2019-20",
+    "credit": "Prof. Malik Irshadullah"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Zoology/Sem2/ZYMLMJ2051_Parasite-Physiology-Biochemistry-and-In-vitro-culture/Unit-1/Class-Notes_Unit-1_Carbohydrate-Metabolism_2019-20.pdf",
+   "s": 639923,
+   "h": "7e3fa0a0887540e882c88420368c7faaa9360accbd1a4f4abf21e27e5af74dfc",
+   "t": 1797016488,
+   "meta": {
+    "professor": "Malik Irshadullah",
+    "title": "Unit 1 notes · Carbohydrate metabolism in parasites",
+    "summary": "Notes on catabolism and anabolism in parasites: functions of catabolic pathways and carbohydrate breakdown (old M.Sc. IV Sem Paper III, code 4054).",
+    "kind": "typed",
+    "year": "2019-20",
+    "credit": "Prof. Malik Irshadullah"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Zoology/Sem4/ZYBLMJ4002_Essentials-of-Biological-Chemistry/Complete-Notes/Notes_Biological-and-Biochemical-Significance-of-Lipids.pdf",
+   "s": 269765,
+   "h": "183571e3370bba478480cf496f9e83a2f95dd7165bcdc87cf08022e721032736",
+   "t": 1797016488,
+   "meta": {
+    "professor": "Malik Irshadullah",
+    "title": "Biological and biochemical significance of lipids",
+    "summary": "Notes on lipid functions: storage triglycerides and waxes, amphipathic soaps and detergents, membrane lipids and liposomes.",
+    "kind": "typed",
+    "credit": "Prof. Malik Irshadullah"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Zoology/Sem4/ZYBLMJ4002_Essentials-of-Biological-Chemistry/Unit-4/Notes_Unit-4_Fatty-Acid-Biosynthesis.pdf",
+   "s": 425758,
+   "h": "35eb5dd3023b300948047d700be80a5b03d19c6f0219ce14eceaa82585076296",
+   "t": 1797016488,
+   "meta": {
+    "professor": "Malik Irshadullah",
+    "title": "Unit 4 notes · Fatty acid biosynthesis",
+    "summary": "Notes on de novo fatty acid synthesis: malonyl-CoA formation by acetyl-CoA carboxylase and the fatty acid synthase reaction pathway.",
+    "kind": "typed",
+    "credit": "Prof. Malik Irshadullah"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Zoology/Sem4/ZYBLMJ4002_Essentials-of-Biological-Chemistry/Unit-3/Class-Notes_Biosynthesis-of-Non-Essential-Amino-Acids-and-Amino-Acid-Derivatives.pdf",
+   "s": 674354,
+   "h": "b07df6fe9730a57a761f7ab8b173b7e271a4f38009bcc3d8f2e359448d23f5b3",
+   "t": 1797016488,
+   "meta": {
+    "professor": "Malik Irshadullah",
+    "title": "Biosynthesis of non-essential amino acids and amino acid derivatives",
+    "summary": "Glutamate and aspartate biosynthesis by transamination, and the synthesis of amino acid derivatives such as catecholamines and GABA.",
+    "kind": "typed",
+    "credit": "Prof. Malik Irshadullah"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Zoology/Sem4/ZYBLMJ4002_Essentials-of-Biological-Chemistry/Unit-3/Class-Notes_Metabolic-Defects-in-Amino-Acid-Metabolism.pdf",
+   "s": 196193,
+   "h": "94f86289e71098e111021e706a33fa98e395c831d5676863e82faef6e23c4280",
+   "t": 1797016488,
+   "meta": {
+    "professor": "Malik Irshadullah",
+    "title": "Metabolic defects in amino acid metabolism",
+    "summary": "Inborn errors of amino acid metabolism: enzyme deficiencies, accumulation of metabolites and the resulting clinical disorders.",
+    "kind": "typed",
+    "credit": "Prof. Malik Irshadullah"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Zoology/Sem4/ZYBLMJ4002_Essentials-of-Biological-Chemistry/Unit-4/Class-Notes_Mobilization-and-Oxidation-of-Fatty-Acids-Ketogenesis.pdf",
+   "s": 838143,
+   "h": "542091ab41965532961966e68479bfff9878543b135ec95c36829954351e39b9",
+   "t": 1797016488,
+   "meta": {
+    "professor": "Malik Irshadullah",
+    "title": "Mobilization and oxidation of fatty acids, ketogenesis and utilization of ketone bodies",
+    "summary": "Digestion and mobilization of stored fats, beta-oxidation of fatty acids, ketogenesis, use of ketone bodies and their regulation.",
+    "kind": "typed",
+    "credit": "Prof. Malik Irshadullah"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Zoology/Sem1/ZYMLMJ1053_Fundamentals-of-Parasitology/Syllabus/ZYMLMJ1053_Syllabus_2.pdf",
+   "s": 61692,
+   "h": "2e7cce63181cd8a63a7c8be6443cc78571aa80b38f8616ac00b4c8c116d4c25f",
+   "t": 1797016488,
+   "meta": {
+    "professor": "Malik Irshadullah",
+    "title": "Teaching plan · Fundamentals of Parasitology (old ZYM-9034)",
+    "summary": "Lecture-wise teaching plan for the parasitology course (old M.Sc. Final Semester III, Paper IV, ZYM-9034): parasitism, animal associations, adaptations, invasion and escape.",
+    "kind": "typed",
+    "credit": "Prof. Malik Irshadullah"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Zoology/Sem4/ZYBLMJ4002_Essentials-of-Biological-Chemistry/Unit-4/Class-Notes_Types-of-Fatty-Acids.pdf",
+   "s": 262652,
+   "h": "90dde5dc4d929edf606632d7b6be38c0edfbff881f39c1bed9a3749a4674dc44",
+   "t": 1797016488,
+   "meta": {
+    "professor": "Malik Irshadullah",
+    "title": "Types of fatty acids",
+    "summary": "Major roles of biological lipids and the structure and types of fatty acids, including saturated and unsaturated fatty acids.",
+    "kind": "typed",
+    "credit": "Prof. Malik Irshadullah"
+   }
+  }
+ ]
+}

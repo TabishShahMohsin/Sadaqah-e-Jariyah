@@ -1,0 +1,274 @@
+{
+ "id": "20261211-191225-amu-mathematics-dr-musavvir-ali-p3",
+ "created": "2026-12-11T19:12:25+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Musavvir Ali",
+  "note": "Study material that Dr. Musavvir Ali (Department of Mathematics, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/83913568_10055793.pdf, https://api.amu.ac.in/storage/file/study_material/1391951740_10055793.pdf, https://api.amu.ac.in/storage/file/study_material/2022773721_10055793.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Sc. (Hons.) Mathematics (programme id bsc-maths, folder Faculty-of-Science/BSc-Mathematics, 8 semesters); M.Sc. Mathematics (M.A./M.Sc.) (programme id msc-maths, folder Faculty-of-Science/MSc-Mathematics, 2 semesters); M.Sc. Mathematics (M.A./M.Sc., two-year CBCS, older scheme) (programme id msc-maths-cbcs, folder Faculty-of-Science/MSc-Mathematics, 4 semesters). Today's M.Sc. Mathematics (M.A./M.Sc.) is one year; for old two-year M.A./M.Sc. material (its semesters I-IV), use the M.Sc. course that teaches the same topic, else the 4th-year (Sem7 or Sem8) B.Sc. (Hons.) course that does (the fourth year took over the old M.Sc. first year), never a Sem1-Sem6 course unless no M.Sc. or 4th-year course teaches the topic: then the B.Sc. (Hons.) course that does, saying in the reason that it was old M.A./M.Sc. material. Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem2/MMBSMJ2002_Three-dimensional-Coordinate-Geometry/Complete-Notes/Class-Notes_3D-Geometry-Lecture-2-7_2021-22_ZAQ.pdf",
+   "s": 683777,
+   "h": "271f4cbcaea2f3d26a27412c4eaa4f56a6a376ebc3e7e746095cf7cb405afb10",
+   "t": 1797016345,
+   "meta": {
+    "author": "ZAQ",
+    "professor": "Musavvir Ali",
+    "title": "3D Geometry lecture notes 2.7",
+    "summary": "Handwritten lecture notes (labelled 2.7, Unit 2) on three-dimensional coordinate geometry.",
+    "kind": "scan-handwritten",
+    "year": "2021-22",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem2/MMBSMJ2002_Three-dimensional-Coordinate-Geometry/Complete-Notes/Class-Notes_3D-Geometry-Lecture-2-8_2021-22_ZAQ.pdf",
+   "s": 405661,
+   "h": "ab8079b1dee0589399d71f97fc671558344ce02535a1c5d550ff598bb81253dd",
+   "t": 1797016345,
+   "meta": {
+    "author": "ZAQ",
+    "professor": "Musavvir Ali",
+    "title": "3D Geometry lecture notes 2.8",
+    "summary": "Handwritten lecture notes (labelled 2.8, Unit 2) on conicoids and related surfaces.",
+    "kind": "scan-handwritten",
+    "year": "2021-22",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem2/MMBSMJ2002_Three-dimensional-Coordinate-Geometry/Complete-Notes/Class-Notes_3D-Geometry-Lecture-2-9-2-10_2021-22_ZAQ.pdf",
+   "s": 344235,
+   "h": "e138a6c6d46d2d860070ad33ceedf9619d632a8107268662f4c059265d8a7223",
+   "t": 1797016345,
+   "meta": {
+    "author": "ZAQ",
+    "professor": "Musavvir Ali",
+    "title": "3D Geometry lecture notes 2.9 & 2.10",
+    "summary": "Handwritten lecture notes (labels 2.9 and 2.10, Unit 2) on three-dimensional coordinate geometry.",
+    "kind": "scan-handwritten",
+    "year": "2021-22",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem2/MMBSMJ2002_Three-dimensional-Coordinate-Geometry/Unit-3/Class-Notes_Unit-3-3-1_2021-22_ZAQ.pdf",
+   "s": 3019169,
+   "h": "b99a7e5715574334bbf7cc98fdb47a80e8783d64b775adec9b57e9fb2aa8e87a",
+   "t": 1797016345,
+   "meta": {
+    "author": "ZAQ",
+    "professor": "Musavvir Ali",
+    "title": "3D Geometry Unit 3 · lecture notes 3.1",
+    "summary": "Handwritten notes labelled Unit 3, part 3.1, on the general equation of second degree and conicoids.",
+    "kind": "scan-handwritten",
+    "year": "2021-22",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem2/MMBSMJ2002_Three-dimensional-Coordinate-Geometry/Complete-Notes/Class-Notes_Problems-on-Central-Conicoids_2021-22_ZAQ.pdf",
+   "s": 16517672,
+   "h": "45bc724fbf45dbb06c459f43966e63efc2b023192dfb4c6c954b060c11fe8e4d",
+   "t": 1797016345,
+   "meta": {
+    "author": "ZAQ",
+    "professor": "Musavvir Ali",
+    "title": "3D Geometry Unit 3 · problems on central conicoids",
+    "summary": "Handwritten solved problems on central conicoids (lecture notes 3.2), September 2021.",
+    "kind": "scan-handwritten",
+    "year": "2021-22",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem2/MMBSMJ2002_Three-dimensional-Coordinate-Geometry/Complete-Notes/Class-Notes_Central-Conicoids_2021-22_ZAQ.pdf",
+   "s": 12905144,
+   "h": "e6d12d3f5fcc6b918da0b740a4b8d6ca983c6717f6260a0b8f86b39fb4352e1d",
+   "t": 1797016345,
+   "meta": {
+    "author": "ZAQ",
+    "professor": "Musavvir Ali",
+    "title": "3D Geometry Unit 3 · central conicoids and derivations",
+    "summary": "Handwritten notes with derivations on central conicoids (lecture notes 3.1), September 2021.",
+    "kind": "scan-handwritten",
+    "year": "2021-22",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem2/MMBSMJ2002_Three-dimensional-Coordinate-Geometry/Unit-2/Class-Notes_Paraboloid_2021-22_ZAQ.pdf",
+   "s": 6185218,
+   "h": "0d3072a8fe2eca45ecda678abbdc818f8a4144acedfe48fb234aae7f82965015",
+   "t": 1797016345,
+   "meta": {
+    "author": "ZAQ",
+    "professor": "Musavvir Ali",
+    "title": "3D Geometry · paraboloid (lecture notes 4.4)",
+    "summary": "Handwritten notes on elliptic and hyperbolic paraboloids.",
+    "kind": "scan-handwritten",
+    "year": "2021-22",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem2/MMBSMJ2002_Three-dimensional-Coordinate-Geometry/Unit-3/Class-Notes_Polar-Line-and-Enveloping-Cone_2021-22_ZAQ.pdf",
+   "s": 4372619,
+   "h": "40df661de4b5bec3257df54dbd35c9f85da3d2aa30d68be08c1e7fcadd63a3a0",
+   "t": 1797016345,
+   "meta": {
+    "author": "ZAQ",
+    "professor": "Musavvir Ali",
+    "title": "3D Geometry Unit 3 · polar line and enveloping cone",
+    "summary": "Handwritten notes on polar lines, polar planes and the enveloping cone of a conicoid.",
+    "kind": "scan-handwritten",
+    "year": "2021-22",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem2/MMBSMJ2002_Three-dimensional-Coordinate-Geometry/Unit-4/Class-Notes_Problems-on-Central-Conicoid_2021-22_ZAQ.pdf",
+   "s": 2367265,
+   "h": "3353b5c893e108ba6bdd24413c6f6e51c4a090ef881b64c4209468a8a96f548d",
+   "t": 1797016345,
+   "meta": {
+    "author": "ZAQ",
+    "professor": "Musavvir Ali",
+    "title": "3D Geometry Unit 3 · more problems on central conicoid",
+    "summary": "Handwritten worked problems on central conicoids, October 2021.",
+    "kind": "scan-handwritten",
+    "year": "2021-22",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem2/MMBSMJ2002_Three-dimensional-Coordinate-Geometry/Unit-4/Class-Notes_Central-Conicoid-Continued_2021-22_ZAQ.pdf",
+   "s": 20784705,
+   "h": "1583758cbf1f862ea1a10c1bc72a5dd73788ef62f387d4be94bc6518e50e190d",
+   "t": 1797016345,
+   "meta": {
+    "author": "ZAQ",
+    "professor": "Musavvir Ali",
+    "title": "3D Geometry Unit 4 · central conicoid (continued)",
+    "summary": "Handwritten continuation notes on central conicoids, diameters and diametral planes.",
+    "kind": "scan-handwritten",
+    "year": "2021-22",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem2/MMBSMJ2002_Three-dimensional-Coordinate-Geometry/Unit-4/Class-Notes_Problems-on-Ellipsoid_2021-22_ZAQ.pdf",
+   "s": 8112439,
+   "h": "537f115de36dfb149825011f580bb34ddd12c46051169c8fa63ce127efca8773",
+   "t": 1797016345,
+   "meta": {
+    "author": "ZAQ",
+    "professor": "Musavvir Ali",
+    "title": "3D Geometry Unit 4 · problems on ellipsoid",
+    "summary": "Handwritten solved problems on the ellipsoid, October 2021.",
+    "kind": "scan-handwritten",
+    "year": "2021-22",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem2/MMBSMJ2002_Three-dimensional-Coordinate-Geometry/Unit-4/Class-Notes_Conjugate-Diametral-Planes_2021-22_ZAQ.pdf",
+   "s": 7329363,
+   "h": "e7b47fb50b318d02c76fda618a1e43e435ce988831fbd9c6d2e2bc9c79eed7b8",
+   "t": 1797016345,
+   "meta": {
+    "author": "ZAQ",
+    "professor": "Musavvir Ali",
+    "title": "3D Geometry Unit 4 · conjugate diametral planes",
+    "summary": "Handwritten notes on conjugate diameters and diametral planes of a central conicoid.",
+    "kind": "scan-handwritten",
+    "year": "2021-22",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem2/MMBSMJ2002_Three-dimensional-Coordinate-Geometry/Unit-1/Class-Notes_Unit-1_Lectures-1-4_2021-22.pdf",
+   "s": 2808232,
+   "h": "1fe4c932289ef54a9f7c4e4eddc6d263991e9663a8467f7026bb1de79b9639ce",
+   "t": 1797016345,
+   "meta": {
+    "professor": "Musavvir Ali",
+    "title": "3D Geometry Unit 1 · lecture notes 1–4",
+    "summary": "Handwritten notes on coordinate systems, octants, direction cosines and the general equation of a plane.",
+    "kind": "scan-handwritten",
+    "year": "2021-22",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem2/MMBSMJ2002_Three-dimensional-Coordinate-Geometry/Unit-1/Class-Notes_Unit-1_Lectures-5-7_2021-22.pdf",
+   "s": 1599399,
+   "h": "ae42db63fb76403614f00103fa2e1635d56207564fffd3875c5e6254206a296f",
+   "t": 1797016345,
+   "meta": {
+    "professor": "Musavvir Ali",
+    "title": "3D Geometry Unit 1 · lecture notes 5–7",
+    "summary": "Handwritten notes on planes, angles between planes in general form and bisector planes.",
+    "kind": "scan-handwritten",
+    "year": "2021-22",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem4/MMB453_Linear-Algebra/Unit-1/Class-Notes_Unit-1_2022-23.pdf",
+   "meta": {
+    "aka": [
+     "BSc Linear Algebra unit 1- Lecture notes 1.1.pdf",
+     "BSc Linear Algebra unit 1- Lecture notes 1.2.pdf",
+     "BSc Linear Algebra unit 1- Lecture notes 1.3 VS.pdf",
+     "BSc Linear Algebra unit 1- Lecture notes 1.4 Subspace.pdf",
+     "Linear Algebra Lecture Notes 1.pdf",
+     "Linear Algebra Lecture Notes 2.pdf",
+     "Linear Algebra Lecture Notes 3.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem4/MMB453_Linear-Algebra/Unit-3/Class-Notes_Unit-3_2022-23_Incomplete.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Musavvir Ali",
+    "aka": [
+     "Linear Algebra Lecture Notes 16, 17, 18 (Unit 3).pdf",
+     "Linear Algebra Lecture Notes 19, 20 (Unit 3).pdf",
+     "Linear Algebra Lecture Notes 21, 22, 23 (Unit 3).pdf",
+     "Linear Algebra Lecture Notes 24, 25(Unit 3).pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem4/MMB453_Linear-Algebra/Unit-4/Class-Notes_Unit-4_2022-23_Incomplete.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Musavvir Ali",
+    "aka": [
+     "Linear Algebra Lecture Notes 32, 33, 34 (Unit 4).pdf",
+     "Linear Algebra Lecture Notes 35, 36, 37 (Unit 4).pdf"
+    ]
+   }
+  }
+ ]
+}

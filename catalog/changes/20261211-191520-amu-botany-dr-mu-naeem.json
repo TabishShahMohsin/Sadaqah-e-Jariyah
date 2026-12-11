@@ -1,0 +1,917 @@
+{
+ "id": "20261211-191520-amu-botany-dr-mu-naeem",
+ "created": "2026-12-11T19:15:20+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Mu. Naeem",
+  "note": "Study material that Dr. Mu. Naeem (Department of Botany, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/1613835119_10069966.pdf, https://api.amu.ac.in/storage/file/study_material/41143577_10069966.pdf, https://api.amu.ac.in/storage/file/study_material/99997024.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Sc. (Hons.) Botany (programme id bsc-botany, folder Faculty-of-Life-Sciences/BSc-Botany, 8 semesters); M.Sc. Botany (programme id msc-botany, folder Faculty-of-Life-Sciences/MSc-Botany, 2 semesters). Today's M.Sc. Botany is one year; for old two-year M.A./M.Sc. material (its semesters I-IV), use the M.Sc. course that teaches the same topic, else the 4th-year (Sem7 or Sem8) B.Sc. (Hons.) course that does (the fourth year took over the old M.Sc. first year), never a Sem1-Sem6 course unless no M.Sc. or 4th-year course teaches the topic: then the B.Sc. (Hons.) course that does, saying in the reason that it was old M.A./M.Sc. material. Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem3/BTBLMJ3001_Plant-Physiology/Unit-1/Lecture-Slides_Absorption-of-Water-by-Plants.pdf",
+   "s": 1477731,
+   "h": "7611b515b1a5a4d2627e64d324a17b92faddedb4e76ff200707e5ded88568261",
+   "t": 1797016520,
+   "meta": {
+    "source": "amu.ac.in faculty profile (study material)",
+    "professor": "Mu. Naeem",
+    "title": "Absorption of water by plants",
+    "summary": "Slides on availability of soil water and the absorption of water by cells and roots.",
+    "kind": "slides",
+    "credit": "Dr. Mu. Naeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem8/BTBLMJ8001_Plant-Physiology-and-Metabolism/Unit-3/Lecture-Slides_Amino-Acid-Biosynthesis.pdf",
+   "s": 1234665,
+   "h": "0b96981865e2b47db76cf46d066c9e2dff1e15be76c57cd51bd110a65988993a",
+   "t": 1797016520,
+   "meta": {
+    "source": "amu.ac.in faculty profile (study material)",
+    "professor": "Mu. Naeem",
+    "title": "Amino acid biosynthesis",
+    "summary": "Slides on the biosynthetic families of amino acids (glutamate, histidine, serine, aromatic, pyruvate, aspartate) and their importance in plants.",
+    "kind": "slides",
+    "credit": "Dr. Mu. Naeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem4/BTBLMJ4007_Biology-of-Cryptogams-and-Gymnosperm/Unit-3/Lecture-Slides_Anthoceros.pdf",
+   "s": 1735633,
+   "h": "b6f63ddfee160810543b5c16b0d6be1eeab1675ee5cd425599db8ebd058aaaf9",
+   "t": 1797016520,
+   "meta": {
+    "source": "amu.ac.in faculty profile (study material)",
+    "professor": "Mu. Naeem",
+    "title": "Anthoceros (Anthocerotopsida)",
+    "summary": "Slides on the morphology, anatomy, reproduction and sporophyte of the bryophyte genus Anthoceros.",
+    "kind": "slides",
+    "credit": "Dr. Mu. Naeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem4/BTBLMJ4007_Biology-of-Cryptogams-and-Gymnosperm/Unit-1/Lecture-Slides_Batrachospermum.pdf",
+   "s": 2683251,
+   "h": "bf441abc4d3a0a01cf2af84a71ad82f8575c4a1ea8c6d686e8595b5827ed2ff2",
+   "t": 1797016520,
+   "meta": {
+    "source": "amu.ac.in faculty profile (study material)",
+    "professor": "Mu. Naeem",
+    "title": "Batrachospermum",
+    "summary": "Slides on the freshwater red alga Batrachospermum: habit, thallus structure, prostrate and erect systems, and reproduction.",
+    "kind": "slides",
+    "credit": "Dr. Mu. Naeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem2/BTBLGE2004_Organic-Farming/Unit-3/Lecture-Slides_Biocontrol-Agents-in-Organic-Farming.pdf",
+   "s": 2524010,
+   "h": "2a4240a9ba0e04284795c64f5bb55eed20e0e406345863fa17273b89a9ae20c3",
+   "t": 1797016520,
+   "meta": {
+    "source": "amu.ac.in faculty profile (study material)",
+    "professor": "Mu. Naeem",
+    "title": "Biocontrol agents in organic farming",
+    "summary": "Slides on biological control agents - predators, parasitoids and pathogens - used against plant insect pests and diseases in organic farming.",
+    "kind": "slides",
+    "credit": "Dr. Mu. Naeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem2/BTBLGE2004_Organic-Farming/Unit-1/Lecture-Slides_Biodynamic-Farming.pdf",
+   "s": 851213,
+   "h": "b8335e3c33146614cf2297e0696dc91f3c3cce313e1f3c538f551922e40c8934",
+   "t": 1797016520,
+   "meta": {
+    "source": "amu.ac.in faculty profile (study material)",
+    "professor": "Mu. Naeem",
+    "title": "Biodynamic farming",
+    "summary": "Slides on biodynamic farming: anthroposophy, principles, preparations, methods, advantages and conclusions.",
+    "kind": "slides",
+    "credit": "Dr. Mu. Naeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem3/BTBLMJ3001_Plant-Physiology/Unit-3/Lecture-Slides_Biological-Nitrogen-Fixation.pdf",
+   "s": 3433400,
+   "h": "b00f3ea5079953f2c9e2b9319624c15e5e8c80c5d75c97a0c5273d608082806b",
+   "t": 1797016520,
+   "meta": {
+    "source": "amu.ac.in faculty profile (study material)",
+    "professor": "Masroor A. Khan",
+    "title": "Biological nitrogen fixation (BNF)",
+    "summary": "Slides on biological nitrogen fixation by free-living and symbiotic bacteria and its place in the nitrogen cycle.",
+    "kind": "slides",
+    "credit": "Dr. Mu. Naeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem1/BTBLMJ1002_Basic-Plant-Biochemistry/Unit-1/Lecture-Slides_Buffers.pdf",
+   "s": 1008785,
+   "h": "9e62f7ec3c13061c07aa1b244cf58badcd05e7f2a17eac79fd0bc8c486faeba8",
+   "t": 1797016520,
+   "meta": {
+    "source": "amu.ac.in faculty profile (study material)",
+    "professor": "Mu. Naeem",
+    "title": "Buffers",
+    "summary": "Slides on buffer solutions, the Henderson-Hasselbalch relation and the biological importance of pH buffers.",
+    "kind": "slides",
+    "credit": "Dr. Mu. Naeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem1/BTBLMJ1002_Basic-Plant-Biochemistry/Unit-2/Lecture-Slides_Centrifugation.pdf",
+   "s": 1372524,
+   "h": "c0da300fa1b65afc503a3e050315cd3b8c8d8388d2e59e631234cdae22925760",
+   "t": 1797016520,
+   "meta": {
+    "source": "amu.ac.in faculty profile (study material)",
+    "professor": "Masroor A. Khan",
+    "title": "Centrifugation",
+    "summary": "Slides on the principle and types of centrifugation used to separate cells, organelles and macromolecules.",
+    "kind": "slides",
+    "credit": "Dr. Mu. Naeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem4/BTBLMJ4007_Biology-of-Cryptogams-and-Gymnosperm/Unit-1/Lecture-Slides_Chara.pdf",
+   "s": 1093758,
+   "h": "1820492a6adeb9649aed657915ae23af422b55dd7c2ec2b85b8c489a25fee775",
+   "t": 1797016520,
+   "meta": {
+    "source": "amu.ac.in faculty profile (study material)",
+    "professor": "Mu. Naeem",
+    "title": "Chara (Charophyta)",
+    "summary": "Slides on the stonewort Chara: characters of Charophyta, thallus, pigmentation and reproduction.",
+    "kind": "slides",
+    "credit": "Dr. Mu. Naeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem1/BTBLMJ1002_Basic-Plant-Biochemistry/Unit-2/Lecture-Slides_Chromatography.pdf",
+   "s": 1019847,
+   "h": "2d8ab7dc693e22165c23dbd3f001ea37e6b7ad6a47d8aca05b0d2a2e84f95812",
+   "t": 1797016520,
+   "meta": {
+    "source": "amu.ac.in faculty profile (study material)",
+    "professor": "Mu. Naeem",
+    "title": "Chromatography",
+    "summary": "Slides on chromatography: stationary and mobile phases, separation principles, and TLC/HPTLC applications.",
+    "kind": "slides",
+    "credit": "Dr. Mu. Naeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem4/BTBLMJ4007_Biology-of-Cryptogams-and-Gymnosperm/Unit-1/Lecture-Slides_Classification-of-Algae.pdf",
+   "s": 956500,
+   "h": "180acddb76cf5fcfc1b1e737e56110632ce6e9f7c0327065b0ad1eb41143cdc4",
+   "t": 1797016520,
+   "meta": {
+    "source": "amu.ac.in faculty profile (study material)",
+    "professor": "Mu. Naeem",
+    "title": "Classification of algae",
+    "summary": "Slides on the criteria used to classify algae and the classifications of Fritsch, Smith, Round, and Bold & Wynne.",
+    "kind": "slides",
+    "credit": "Dr. Mu. Naeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem4/BTBLMJ4007_Biology-of-Cryptogams-and-Gymnosperm/Unit-1/Lecture-Slides_Classification-of-Algae-Fritsch.pdf",
+   "s": 1167069,
+   "h": "f4414241e9cd1b5a17a7093cc351a7897771b2e74c676dceeabad797d51c38fb",
+   "t": 1797016520,
+   "meta": {
+    "source": "amu.ac.in faculty profile (study material)",
+    "professor": "Mu. Naeem",
+    "title": "Classification of algae (Fritsch, 1935)",
+    "summary": "Slides giving Fritsch's classification of algae into eleven classes with their characters.",
+    "kind": "slides",
+    "credit": "Dr. Mu. Naeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem1/BTBLMJ1002_Basic-Plant-Biochemistry/Unit-1/Lecture-Slides_Colloidal-Systems-and-Properties.pdf",
+   "s": 663603,
+   "h": "3029c3b420fbfd0255392a56ebc131d6b734aa0d10faca1d94a67bdd14aa9dba",
+   "t": 1797016520,
+   "meta": {
+    "source": "amu.ac.in faculty profile (study material)",
+    "professor": "Mu. Naeem",
+    "title": "Colloidal systems and their properties",
+    "summary": "Slides on colloids: dispersed phase and medium, types of colloidal systems and their properties (Tyndall effect, Brownian movement, dialysis).",
+    "kind": "slides",
+    "credit": "Dr. Mu. Naeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem1/BTBLMJ1002_Basic-Plant-Biochemistry/Unit-1/Lecture-Slides_Colloidal-Systems.pdf",
+   "s": 682387,
+   "h": "cadd5da2188a64dfebcef2e7a26f24a75b1000147d75a05a3524a78e324a932e",
+   "t": 1797016520,
+   "meta": {
+    "source": "amu.ac.in faculty profile (study material)",
+    "professor": "Mu. Naeem",
+    "title": "Colloidal systems and their properties",
+    "summary": "Slides on colloids: definition, dispersed phase and medium, properties, and preparation/purification such as dialysis.",
+    "kind": "slides",
+    "credit": "Dr. Mu. Naeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem3/BTBLMJ3001_Plant-Physiology/Unit-2/Lecture-Slides_Components-of-Phloem.pdf",
+   "s": 313515,
+   "h": "a19c5b4970e21ed5b2bfac93639a0b57d29b96bee28c8fc97ec4d36305f9abb9",
+   "t": 1797016520,
+   "meta": {
+    "source": "amu.ac.in faculty profile (study material)",
+    "professor": "Mu. Naeem",
+    "title": "Components of phloem and translocation of photosynthates",
+    "summary": "Slides on sieve elements, companion cells, phloem parenchyma and fibres, and their role in translocating photosynthates.",
+    "kind": "slides",
+    "credit": "Dr. Mu. Naeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem7/BTBLMJ7V01_Research-Methodology/Unit-3/Lecture-Slides_Confocal-Microscopy.pdf",
+   "s": 1488761,
+   "h": "e828a1f68e3767ff5045ff05aae56bcb2bfef85ae2e2b7f791d704f396f697e0",
+   "t": 1797016520,
+   "meta": {
+    "source": "amu.ac.in faculty profile (study material)",
+    "professor": "Sana Rao",
+    "title": "Confocal microscopy",
+    "summary": "Slides on confocal (laser scanning) microscopy: principle, advantages over fluorescence microscopy and applications.",
+    "kind": "slides",
+    "credit": "Dr. Mu. Naeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem3/BTBLMJ3001_Plant-Physiology/Unit-1/Lecture-Slides_Diffusion.pdf",
+   "s": 805870,
+   "h": "c2c632595992d3d2e6ea578c47ca3abede75bb5f7cf90013051f05ed67f3fcdb",
+   "t": 1797016520,
+   "meta": {
+    "source": "amu.ac.in faculty profile (study material)",
+    "professor": "Mu. Naeem",
+    "title": "Diffusion",
+    "summary": "Slides on diffusion, molecular motion and its role among the methods by which water enters plants.",
+    "kind": "slides",
+    "credit": "Dr. Mu. Naeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem2/BTBLMJ2002_Plant-Ecology-and-Dynamics/Complete-Notes/Lecture-Slides_Characteristics-of-Ecological-Community.pdf",
+   "s": 1190739,
+   "h": "bfdab05c5d8062486edca8b4a01e9d939fcfff74471f67285b16e6e5a85e8b33",
+   "t": 1797016520,
+   "meta": {
+    "source": "amu.ac.in faculty profile (study material)",
+    "professor": "Mu. Naeem",
+    "title": "Characteristics of ecological community",
+    "summary": "Slides on the ecological community: species diversity, abundance, structure and environmental relations.",
+    "kind": "slides",
+    "credit": "Dr. Mu. Naeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem2/BTBLMJ2002_Plant-Ecology-and-Dynamics/Unit-4/Lecture-Slides_Ecological-Succession.pdf",
+   "s": 2870660,
+   "h": "206621f38d69eea104b10fb543ad0ebe07ba729f6d2edc0d083668a1480f2ac4",
+   "t": 1797016520,
+   "meta": {
+    "source": "amu.ac.in faculty profile (study material)",
+    "professor": "Mu. Naeem",
+    "title": "Ecological succession",
+    "summary": "Slides on ecological succession: definition, types, mechanism, hydrosere/lithosere and the climax concept.",
+    "kind": "slides",
+    "credit": "Dr. Mu. Naeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem4/BTBLMJ4007_Biology-of-Cryptogams-and-Gymnosperm/Unit-1/Lecture-Slides_Ectocarpus.pdf",
+   "s": 1822666,
+   "h": "4c68bca2465e7f866a2385e3e9eea4ef086c4b4506a5b87743826ab8f3014f96",
+   "t": 1797016520,
+   "meta": {
+    "source": "amu.ac.in faculty profile (study material)",
+    "professor": "Mu. Naeem",
+    "title": "Ectocarpus",
+    "summary": "Slides on the brown alga Ectocarpus: habit, heterotrichous thallus, sporangia and oogamous sexual reproduction.",
+    "kind": "slides",
+    "credit": "Dr. Mu. Naeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem1/BTBLMJ1002_Basic-Plant-Biochemistry/Unit-2/Class-Notes_Electron-Microscopy.pdf",
+   "s": 205840,
+   "h": "ce00a5e231f5b05080a13d8e3a37140f9f774531b70d37a4d5c8480905b8ac12",
+   "t": 1797016520,
+   "meta": {
+    "source": "amu.ac.in faculty profile (study material)",
+    "professor": "Mu. Naeem",
+    "title": "Electron microscopy (SEM and TEM)",
+    "summary": "Short typed notes on scanning and transmission electron microscopy and their resolving power.",
+    "kind": "typed",
+    "credit": "Dr. Mu. Naeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Botany/Sem2/BTMLMJ2151_Environmental-Botany-I/Unit-1/Lecture-Slides_Environmental-Pollution.pdf",
+   "s": 1486042,
+   "h": "a203e4ecdeaea0888db1777de0fcae42e6e77fb8ab41a1ccfcc4bd922aa713cd",
+   "t": 1797016520,
+   "meta": {
+    "source": "amu.ac.in faculty profile (study material)",
+    "professor": "Mu. Naeem",
+    "title": "Environmental pollution",
+    "summary": "Slides on environmental pollution: definitions of pollutant, and types of pollution - air, water, land and noise.",
+    "kind": "slides",
+    "credit": "Dr. Mu. Naeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem3/BTBLMJ3002_Plant-Anatomy/Unit-2/Class-Notes_Epidermis.pdf",
+   "s": 58899,
+   "h": "df6c9f66623f26de810457a60da077e06617e99436d084a274caa066ce969eec",
+   "t": 1797016520,
+   "meta": {
+    "source": "amu.ac.in faculty profile (study material)",
+    "professor": "Mu. Naeem",
+    "title": "Epidermis",
+    "summary": "Typed notes on the epidermis: cuticle, stomata, root hairs and the structural features linked to its functions.",
+    "kind": "typed",
+    "credit": "Dr. Mu. Naeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem6/BTBLMJ6002_Plant-Biochemistry-and-Molecular-Biology/Unit-2/Lecture-Slides_Fatty-Acid-Synthesis.pdf",
+   "s": 2098526,
+   "h": "4049a31144c80eb94a700d24980af517610974c6a622c91f37397d1cfc420d23",
+   "t": 1797016520,
+   "meta": {
+    "source": "amu.ac.in faculty profile (study material)",
+    "professor": "Sana Rao",
+    "title": "Fatty acid synthesis",
+    "summary": "Slides on fatty acids - structure, physical properties and their biosynthesis.",
+    "kind": "slides",
+    "credit": "Dr. Mu. Naeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem7/BTBLMJ7V02_Research-Methodology/Unit-3/Lecture-Slides_Flow-Cytometry.pdf",
+   "s": 1876699,
+   "h": "ee28002be1338b5959ee844c8339d7ba655d321135ad9ae6dd6d47bb61be82be",
+   "t": 1797016520,
+   "meta": {
+    "title": "Flow cytometry and plant genome size estimation",
+    "summary": "Slides on flow cytometry: fluorescence of stained nuclei, instrumentation and use in estimating plant genome size.",
+    "kind": "slides",
+    "year": "2024-25",
+    "credit": "Dr. Mu. Naeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem4/BTBLMJ4007_Biology-of-Cryptogams-and-Gymnosperm/Unit-3/Lecture-Slides_Funaria.pdf",
+   "s": 2486659,
+   "h": "590a0b7f441b1da0eaf6f36b9b75c5b103457af9291fae9b4ce95189205371b0",
+   "t": 1797016520,
+   "meta": {
+    "title": "Funaria: habit, habitat and morphology",
+    "summary": "Slides on the moss Funaria — habit, habitat, gametophyte structure and rhizoids.",
+    "kind": "slides",
+    "credit": "Dr. Mu. Naeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem6/BTBLMJ6001_Plant-Breeding/Unit-2/Notes_Gamma-Garden_2024-25.pdf",
+   "s": 304655,
+   "h": "5f77d02d4217c389ff74c9d8b9163c2088177d986cabc510790c0ab9365cd97b",
+   "t": 1797016520,
+   "meta": {
+    "professor": "Masroor A. Khan",
+    "title": "Gamma garden (atomic garden) and mutation breeding",
+    "summary": "Short typed note on gamma/atomic gardens, their sectors and their use in induced mutation breeding for crop improvement.",
+    "kind": "typed",
+    "year": "2024-25",
+    "credit": "Dr. Mu. Naeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem7/BTBLMJ7V02_Research-Methodology/Unit-3/Lecture-Slides_Gas-Chromatography.pdf",
+   "s": 1243755,
+   "h": "cbb4af08dc211922aa65ede688779e5a7d3c72283b9ffa9292c012a86221fe51",
+   "t": 1797016520,
+   "meta": {
+    "title": "Gas chromatography: principle and instrumentation",
+    "summary": "Slides on gas (gas-liquid) chromatography — history, principle, instrumentation and applications.",
+    "kind": "slides",
+    "year": "2024-25",
+    "credit": "Dr. Mu. Naeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem4/BTBLMJ4007_Biology-of-Cryptogams-and-Gymnosperm/Unit-3/Lecture-Slides_Bryophytes-General-Characters-and-Classification.pdf",
+   "s": 1498367,
+   "h": "814ed1324e3194fadb2ec1d54e871b8a6fffaf42d1e309715199438e1a2c6e14",
+   "t": 1797016520,
+   "meta": {
+    "title": "Bryophytes: general characters and outline classification",
+    "summary": "Slides on general characters of bryophytes and their outline classification, with the gametophytic plant body.",
+    "kind": "slides",
+    "credit": "Dr. Mu. Naeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem7/BTBLMJ7V02_Research-Methodology/Unit-3/Lecture-Slides_HPLC.pdf",
+   "s": 1173518,
+   "h": "999c2a5a742e1474a8338d937c294d02b0b978bb1104f772c5abbaab93c8eceb",
+   "t": 1797016520,
+   "meta": {
+    "title": "High performance liquid chromatography (HPLC)",
+    "summary": "Slides on HPLC — principle, development from column chromatography, instrumentation and applications.",
+    "kind": "slides",
+    "year": "2024-25",
+    "credit": "Dr. Mu. Naeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem6/BTBLMJ6001_Plant-Breeding/Unit-1/Lecture-Slides_Hybridization.pdf",
+   "s": 1123605,
+   "h": "51f062230b31b096b67de2d7be9826927abe5a48c7632053bbce1e6beb3e5b35",
+   "t": 1797016520,
+   "meta": {
+    "title": "Hybridization: types, techniques and importance",
+    "summary": "Slides on hybridization — definition, history, types of crosses and methods used in crop improvement.",
+    "kind": "slides",
+    "year": "2024-25",
+    "credit": "Dr. Mu. Naeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem6/BTBLMJ6001_Plant-Breeding/Unit-1/Notes_Hybridization_2024-25.pdf",
+   "s": 174496,
+   "h": "1f3ccab56d95eaf577ea81c73597a57e47931f7362680e7a574034720ce3ea79",
+   "t": 1797016520,
+   "meta": {
+    "professor": "Mu. Naeem",
+    "title": "Hybridization and its methods of crop improvement",
+    "summary": "Typed note on hybridization: definition, hybrid, history, types and methods of crop improvement by crossing.",
+    "kind": "typed",
+    "year": "2024-25",
+    "credit": "Dr. Mu. Naeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem3/BTBLMJ3001_Plant-Physiology/Unit-1/Lecture-Slides_Imbibition.pdf",
+   "s": 921045,
+   "h": "8d2a319be81689d667be52a2817ec6868ab3ff660aa7e8283a045a6a662a905e",
+   "t": 1797016520,
+   "meta": {
+    "title": "Imbibition: conditions and significance",
+    "summary": "Slides on imbibition — definition, conditions necessary for it and its role in plant water relations.",
+    "kind": "slides",
+    "credit": "Dr. Mu. Naeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem1/BTBLMJ1002_Basic-Plant-Biochemistry/Unit-1/Notes_Isoelectric-Point.pdf",
+   "s": 364373,
+   "h": "d6bb16e1f56e2d2191a70439cba12bf173c378955d5f6a970c00a923e061f8a8",
+   "t": 1797016520,
+   "meta": {
+    "title": "The isoelectric point",
+    "summary": "One-page scanned note on the isoelectric point of proteins, their charged residues and ion-exchange chromatography.",
+    "kind": "scan-printed",
+    "credit": "Dr. Mu. Naeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem7/BTBLMJ7V02_Research-Methodology/Unit-3/Lecture-Slides_LC-MS.pdf",
+   "s": 1446715,
+   "h": "2895ffdfa429ac05dcb00c72d3ea7970d7f7e3d9618b90253d397d89e507f507",
+   "t": 1797016520,
+   "meta": {
+    "title": "Liquid chromatography–mass spectrometry (LC-MS)",
+    "summary": "Slides on LC-MS — principle, instrumentation, molecular weight and metabolite analysis applications.",
+    "kind": "slides",
+    "year": "2024-25",
+    "credit": "Dr. Mu. Naeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem3/BTBLMJ3001_Plant-Physiology/Unit-1/Lecture-Slides_Mechanism-of-Mineral-Nutrient-Uptake.pdf",
+   "s": 835870,
+   "h": "558ff537f3df133b644e3610404de1d097114936581b9d068257b3a92fd9a620",
+   "t": 1797016520,
+   "meta": {
+    "professor": "Masroor A. Khan",
+    "title": "Mechanism of mineral nutrient uptake in plants",
+    "summary": "Slides on how plants absorb mineral nutrients — root uptake pathways, diffusion and active uptake, and transport.",
+    "kind": "slides",
+    "credit": "Dr. Mu. Naeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem3/BTBLMJ3002_Plant-Anatomy/Unit-1/Notes_Mesophyll-and-Epidermal-Tissue-System.pdf",
+   "s": 181981,
+   "h": "34c4c8d426f40647671f053b991b591dd19a9514c329bc6ed947dda319a683fc",
+   "t": 1797016520,
+   "meta": {
+    "title": "Epidermal tissue system and the mesophyll",
+    "summary": "Typed note on the epidermal tissue system and the palisade and spongy mesophyll of the leaf blade.",
+    "kind": "typed",
+    "credit": "Dr. Mu. Naeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem1/BTBLMJ1002_Basic-Plant-Biochemistry/Unit-2/Notes_Microscopy_2024-25.pdf",
+   "s": 194361,
+   "h": "30d104864c29dfbcdd07da8e1e04e6b3aa71fc0957d015d28e785d0cfad05055",
+   "t": 1797016520,
+   "meta": {
+    "author": "Mu. Naeem",
+    "title": "Microscopy: principle and types of microscopes",
+    "summary": "Typed note on the principle of microscopy and the types of microscopes — light, compound, stereo, confocal, SEM and TEM.",
+    "kind": "typed",
+    "credit": "Dr. Mu. Naeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Botany/Sem2/BTMLMJ2121_Advanced-Plant-Physiology-I/Unit-1/Notes_Mineral-Nutrition.pdf",
+   "s": 115637,
+   "h": "595946913b5bf5b5c1dcd2f3c7517941cffb37132d0ddec0eb3f9590d8b35a77",
+   "t": 1797016520,
+   "meta": {
+    "professor": "Masroor A. Khan",
+    "title": "Mineral nutrition: essential elements and their history",
+    "summary": "Typed note on mineral nutrition of plants, the essential elements and the historical experiments on plant nutrition.",
+    "kind": "typed",
+    "credit": "Dr. Mu. Naeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem6/BTBLMJ6001_Plant-Breeding/Unit-2/Lecture-Slides_Mutation.pdf",
+   "s": 894621,
+   "h": "c97dbac226962080c70cfc68243c9baf181a2059b8d7de8dbc5ac6fe91bd8fb0",
+   "t": 1797016520,
+   "meta": {
+    "title": "Mutation: types and mutation breeding",
+    "summary": "Slides on mutation — definition, spontaneous and induced mutations, mutagen types and mutation breeding.",
+    "kind": "slides",
+    "year": "2024-25",
+    "credit": "Dr. Mu. Naeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem6/BTBLMJ6001_Plant-Breeding/Unit-2/Notes_Mutation.pdf",
+   "s": 126494,
+   "h": "c0de21e08b24a5b1b58276c888980d551183abd278b8d8150929e84b11fb1724",
+   "t": 1797016520,
+   "meta": {
+    "professor": "Masroor A. Khan",
+    "title": "Mutation: gene, chromosomal and induced mutations",
+    "summary": "Typed note on mutation — gene (point) mutations, chromosomal changes and their role in crop improvement.",
+    "kind": "typed",
+    "credit": "Dr. Mu. Naeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem7/BTBLMJ7V02_Research-Methodology/Unit-3/Lecture-Slides_NMR-Spectroscopy.pdf",
+   "s": 2600791,
+   "h": "89cc2fcf76b6e5156c65d812f6dd32f4359c4978a34ca671de275435c4bea016",
+   "t": 1797016520,
+   "meta": {
+    "title": "Nuclear magnetic resonance (NMR) spectroscopy",
+    "summary": "Slides on NMR spectroscopy — spin states, chemical environment, instrumentation and structure determination of organic compounds.",
+    "kind": "slides",
+    "year": "2024-25",
+    "credit": "Dr. Mu. Naeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem3/BTBLMN3007_General-Botany/Unit-1/Lecture-Slides_Nostoc.pdf",
+   "s": 1519304,
+   "h": "6684f2faac990d315377264ad8ba407457c02d0a7437b81024f66224277977a0",
+   "t": 1797016520,
+   "meta": {
+    "title": "Nostoc: classification, occurrence and structure",
+    "summary": "Slides on the blue-green alga Nostoc — classification, occurrence, thallus structure and reproduction.",
+    "kind": "slides",
+    "credit": "Dr. Mu. Naeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem2/BTBLGE2004_Organic-Farming/Unit-1/Lecture-Slides_Organic-Farming-Part-1.pdf",
+   "s": 3277422,
+   "h": "e530484c2b27a7f3ab6abbeff49b8e289ca21b8b5f631d45056b47c5a9d245f9",
+   "t": 1797016520,
+   "meta": {
+    "professor": "Mu. Naeem",
+    "title": "Organic farming: concept, principles and types",
+    "summary": "Slides on the concept and development of organic farming, its principles and types, benefits and need.",
+    "kind": "slides",
+    "year": "2024-25",
+    "credit": "Dr. Mu. Naeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem2/BTBLGE2004_Organic-Farming/Unit-1/Lecture-Slides_Organic-Farming-Part-2.pdf",
+   "s": 594069,
+   "h": "437edcb114b2041fc3a996a3157be175f60ca5cc1e068e128c67fdc68beb7c7c",
+   "t": 1797016520,
+   "meta": {
+    "professor": "Mu. Naeem",
+    "title": "Importance and need of organic farming",
+    "summary": "Slides on the importance and need of organic farming for soil health, food quality and sustainable livelihoods.",
+    "kind": "slides",
+    "year": "2024-25",
+    "credit": "Dr. Mu. Naeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem3/BTBLMJ3001_Plant-Physiology/Unit-2/Lecture-Slides_Photorespiration.pdf",
+   "s": 422257,
+   "h": "e2b1a3cae6060e73ace22048f94fae4bcbd4978e818b0827793a26c4b42f2a7f",
+   "t": 1797016520,
+   "meta": {
+    "title": "Photorespiration",
+    "summary": "Slides on photorespiration — the C2/oxidative photosynthetic carbon cycle, RuBisCO oxygenase activity and the Warburg effect.",
+    "kind": "slides",
+    "credit": "Dr. Mu. Naeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem1/BTBLMN1005_Introduction-of-Plant-Morphology-and-Taxonomy-of-Angiosperms/Unit-1/Lecture-Slides_Phyllotaxy.pdf",
+   "s": 648420,
+   "h": "a9334c7a455991b003bfcf88034eaac5ab67d082705cc604f6b4151ab0f17202",
+   "t": 1797016520,
+   "meta": {
+    "professor": "Mu. Naeem",
+    "title": "Phyllotaxy: arrangement of leaves on the stem",
+    "summary": "Slides on phyllotaxy — cyclic and spiral (alternate) leaf arrangement, cauline and radical leaves.",
+    "kind": "slides",
+    "credit": "Dr. Mu. Naeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem4/BTBLMJ4007_Biology-of-Cryptogams-and-Gymnosperm/Unit-1/Lecture-Slides_Range-of-Thallus-Organization.pdf",
+   "s": 2796314,
+   "h": "6bcf23c05cea23cd8c3068f865ca49fef97da1711ac844a13bdc53dfed1beb37",
+   "t": 1797016520,
+   "meta": {
+    "professor": "Mu. Naeem",
+    "title": "Range of thallus organization in algae",
+    "summary": "Slides on algal thallus types, from non-motile and motile unicells (Chlorella, Chlamydomonas, Euglena) upwards.",
+    "kind": "slides",
+    "credit": "Dr. Mu. Naeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem3/BTBLMJ3001_Plant-Physiology/Unit-3/Lecture-Slides_Respiration.pdf",
+   "s": 823682,
+   "h": "55645b8f7ae597759a0420417138d6ac3c72a5df7d1c0d164bf7ba5bf24eaf20",
+   "t": 1797016520,
+   "meta": {
+    "professor": "Mu. Naeem",
+    "title": "Respiration",
+    "summary": "Slides on cellular respiration: exergonic breakdown of organic compounds, respiration versus fermentation, energy release for metabolism.",
+    "kind": "slides",
+    "credit": "Dr. Mu. Naeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem4/BTBLMJ4007_Biology-of-Cryptogams-and-Gymnosperm/Unit-1/Lecture-Slides_Riccia.pdf",
+   "s": 2092884,
+   "h": "2734db3914a94c6132a1b017856ea17b5bd05ee2a803143fc090fd6fa106c8e1",
+   "t": 1797016520,
+   "meta": {
+    "professor": "Mu. Naeem",
+    "title": "Riccia: morphology and reproduction",
+    "summary": "Slides on Riccia — systematic position, occurrence, gametophytic thallus, rhizoids and scales.",
+    "kind": "slides",
+    "credit": "Dr. Mu. Naeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem4/BTBLMJ4007_Biology-of-Cryptogams-and-Gymnosperm/Unit-1/Notes_Role-of-Algae-in-Human-Welfare.pdf",
+   "s": 1105093,
+   "h": "d07428d1ebca9fdb5472ec7891b40021021ae7b3987fe711bc9ba8d1b0d5fc97",
+   "t": 1797016520,
+   "meta": {
+    "professor": "Mu. Naeem",
+    "title": "Role of algae in human welfare",
+    "summary": "Two-page handout on algae in aquatic ecology, phytoplankton food chains, algal blooms and their economic uses.",
+    "kind": "scan-printed",
+    "credit": "Dr. Mu. Naeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem3/BTBLMJ3001_Plant-Physiology/Unit-1/Lecture-Slides_Role-of-Mineral-Nutrients-and-Deficiency-Symptoms.pdf",
+   "s": 1277076,
+   "h": "e65540f28a5fb322dfc573e8ce8193f860674673b75fbc1e7654ab0ff949ebf5",
+   "t": 1797016520,
+   "meta": {
+    "professor": "Mu. Naeem",
+    "title": "Role of mineral nutrients and their deficiency symptoms",
+    "summary": "Slides on macro- and micronutrient roles (N, etc.), deficiency symptoms such as chlorosis, and related plant disorders.",
+    "kind": "slides",
+    "credit": "Dr. Mu. Naeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem3/BTBLMJ3002_Plant-Anatomy/Unit-1/Lecture-Slides_Secretory-Structures.pdf",
+   "s": 2666557,
+   "h": "a61c177353e1b9b7e2a281353dfe841215181e220c3cd7388e5ef1d573ae8d1f",
+   "t": 1797016520,
+   "meta": {
+    "professor": "Mu. Naeem",
+    "title": "Secretory structures in plants",
+    "summary": "Slides on secretory tissues: glandular tissues, trichomes, laticifers, ducts, and types of secretion and excretion.",
+    "kind": "slides",
+    "credit": "Dr. Mu. Naeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem3/BTBLMJ3001_Plant-Physiology/Unit-1/Lecture-Slides_Significance-of-Transpiration.pdf",
+   "s": 205896,
+   "h": "9a13a68530a546d60422ca352dd64b1c348df2fe8a29d4075d96b28307ce6ec6",
+   "t": 1797016520,
+   "meta": {
+    "professor": "Mu. Naeem",
+    "title": "Significance of transpiration",
+    "summary": "Slides on the beneficial roles of transpiration: gaseous exchange, cooling effect and water loss from aerial parts.",
+    "kind": "slides",
+    "credit": "Dr. Mu. Naeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem1/BTBLMJ1002_Basic-Plant-Biochemistry/Unit-2/Lecture-Slides_Spectrophotometry.pdf",
+   "s": 1547001,
+   "h": "6af775b871a6264c27d72df60c1b1723e280c0fca2a0a83d1160557e440b603c",
+   "t": 1797016520,
+   "meta": {
+    "professor": "Mu. Naeem",
+    "title": "Spectrophotometry",
+    "summary": "Slides on the spectrophotometer, absorption and transmission of electromagnetic radiation, and determination of concentration, reactivity or identity of molecules.",
+    "kind": "slides",
+    "credit": "Dr. Mu. Naeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem3/BTBLMJ3002_Plant-Anatomy/Unit-2/Lecture-Slides_Stomata-and-Trichomes.pdf",
+   "s": 1572771,
+   "h": "a2004488ab05142154afd80a01e8e6937719b37be1da52b597e3699320aa96aa",
+   "t": 1797016520,
+   "meta": {
+    "professor": "Mu. Naeem",
+    "title": "Stomata and trichomes",
+    "summary": "Slides on stomata and trichomes of the epidermal tissue system.",
+    "kind": "slides",
+    "credit": "Dr. Mu. Naeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem3/BTBLMJ3001_Plant-Physiology/Unit-1/Lecture-Slides_Transpiration-and-Mechanism-of-Stomatal-Movement.pdf",
+   "s": 4477389,
+   "h": "3d5b859be02b5874b83afdab9d2e42b009d34b6b4db20b7722ec59c01e969ec3",
+   "t": 1797016520,
+   "meta": {
+    "professor": "Mu. Naeem",
+    "title": "Transpiration and mechanism of stomatal movement",
+    "summary": "Slides on types of transpiration (cuticular, lenticular, stomatal) and the mechanism of stomatal movement.",
+    "kind": "slides",
+    "credit": "Dr. Mu. Naeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem4/BTBLMJ4007_Biology-of-Cryptogams-and-Gymnosperm/Unit-1/Lecture-Slides_Vaucheria.pdf",
+   "s": 1532362,
+   "h": "dc56eddd3c5ae8683a8c712ca1769e91fc44c8b980383f54dd33ccec58784215",
+   "t": 1797016520,
+   "meta": {
+    "professor": "Mu. Naeem",
+    "title": "Vaucheria",
+    "summary": "Slides on Vaucheria (Xanthophyceae): occurrence, siphonaceous coenocytic thallus and morphology.",
+    "kind": "slides",
+    "credit": "Dr. Mu. Naeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem4/BTBLMJ4007_Biology-of-Cryptogams-and-Gymnosperm/Unit-1/Lecture-Slides_Volvox.pdf",
+   "s": 774374,
+   "h": "24d555ec0609ee592dfda7bf55ec20fafbdd867718a8ece44ed80157dc573336",
+   "t": 1797016520,
+   "meta": {
+    "professor": "Mu. Naeem",
+    "title": "Volvox",
+    "summary": "Slides on Volvox: colonial green alga, cell structure, cytoplasmic strands and daughter colonies.",
+    "kind": "slides",
+    "credit": "Dr. Mu. Naeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem1/BTBLMJ1002_Basic-Plant-Biochemistry/Unit-1/Notes_Water-and-Its-Biological-Significance.pdf",
+   "s": 1119843,
+   "h": "37ea77536b4ca82aeed654816d49095d1b354d586caf260d7a18493ddc712770",
+   "t": 1797016520,
+   "meta": {
+    "professor": "Mu. Naeem",
+    "title": "Water and its biological significance",
+    "summary": "Notes on the properties of water: polarity, hydrogen bonding, its role in organisms and as a limiting resource.",
+    "kind": "scan-printed",
+    "credit": "Dr. Mu. Naeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem1/BTBLMJ1002_Basic-Plant-Biochemistry/Unit-1/Lecture-Slides_Waxes-and-Triglycerides.pdf",
+   "s": 1169980,
+   "h": "d4ac02c289738708137ef9bb0e53cda6886dadb57ef555c3331a58abc432aa53",
+   "t": 1797016520,
+   "meta": {
+    "professor": "Mu. Naeem",
+    "title": "Waxes and triglycerides",
+    "summary": "Slides on waxes as long-chain esters of fatty acids and alcohols, plant and animal waxes, and triglycerides.",
+    "kind": "slides",
+    "credit": "Dr. Mu. Naeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem1/BTBLMJ1002_Basic-Plant-Biochemistry/Unit-1/Lecture-Slides_pH-and-Buffers.pdf",
+   "s": 1318161,
+   "h": "4c2bdc1c21531aa01580d8924a4177ac903165579fc80e24333382bf52e8716c",
+   "t": 1797016520,
+   "meta": {
+    "professor": "Mu. Naeem",
+    "title": "pH and buffers",
+    "summary": "Slides on pH, acids and bases, and buffers (inorganic and organic) and their importance in living systems.",
+    "kind": "slides",
+    "credit": "Dr. Mu. Naeem"
+   }
+  }
+ ]
+}

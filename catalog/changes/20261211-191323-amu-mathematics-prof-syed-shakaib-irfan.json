@@ -1,0 +1,83 @@
+{
+ "id": "20261211-191323-amu-mathematics-prof-syed-shakaib-irfan",
+ "created": "2026-12-11T19:13:23+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Prof. Syed Shakaib Irfan",
+  "note": "Study material that Prof. Syed Shakaib Irfan (Department of Mathematics, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/812239009_10078575.pdf, https://api.amu.ac.in/storage/file/study_material/1400702884_10078575.pdf, https://api.amu.ac.in/storage/file/study_material/1094930240_10078575.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Sc. (Hons.) Mathematics (programme id bsc-maths, folder Faculty-of-Science/BSc-Mathematics, 8 semesters); M.Sc. Mathematics (M.A./M.Sc.) (programme id msc-maths, folder Faculty-of-Science/MSc-Mathematics, 2 semesters); M.Sc. Mathematics (M.A./M.Sc., two-year CBCS, older scheme) (programme id msc-maths-cbcs, folder Faculty-of-Science/MSc-Mathematics, 4 semesters). Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Mathematics/Electives/MMMSMJ2E05_Nonlinear-Functional-Analysis/Complete-Notes/Scan_MMM-3005_Handwritten-Notes.pdf",
+   "s": 19845246,
+   "h": "f570a0be40a3c5c95d2bb29ab731104f46e68bfd9f24775b953efaf38bcaad22",
+   "t": 1797016403,
+   "meta": {
+    "source": "AMU website (official), Prof. Syed Shakaib Irfan's faculty p",
+    "professor": "Syed Shakaib Irfan",
+    "title": "MMM-3005 handwritten notes (scan)",
+    "summary": "Eleven-page handwritten scan labelled as study material for MMM-3005; pages are image-only and could not be read to confirm the unit.",
+    "kind": "scan-handwritten",
+    "credit": "Prof. Syed Shakaib Irfan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Mathematics/Electives/MMMSMJ2E05_Nonlinear-Functional-Analysis/Complete-Notes/Complete-Notes_MMM-3005_Nonlinear-Functional-Analysis.pdf",
+   "s": 772529,
+   "h": "d6a93610bce8b9a350e89e66a40e3d89c25c3a218e3972abde535f4c41f9ba4e",
+   "t": 1797016403,
+   "meta": {
+    "source": "AMU website (official), Prof. Syed Shakaib Irfan's faculty p",
+    "professor": "Qamrul Hasan Ansari",
+    "title": "MMM-3005 Nonlinear Functional Analysis · full slides (Q.H. Ansari)",
+    "summary": "129-page slide set covering the whole MMM-3005 course: variational principles, set-valued fixed point theorems, nonexpansive maps and iterative methods.",
+    "kind": "slides",
+    "credit": "Prof. Syed Shakaib Irfan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Mathematics/Electives/MMMSMJ2E05_Nonlinear-Functional-Analysis/Syllabus/MMM-3005_Syllabus_2019-20.pdf",
+   "s": 155528,
+   "h": "77dcaba74f07ffdbad87435d4e9910edde069f557e942421b9528ba4c7d91c64",
+   "t": 1797016403,
+   "meta": {
+    "source": "AMU website (official), Prof. Syed Shakaib Irfan's faculty p",
+    "title": "MMM-3005 syllabus (BOS 01-08-2019)",
+    "summary": "Scanned official syllabus of M.A./M.Sc. III Semester Nonlinear Functional Analysis (MMM-3005), approved by the BOS on 01-08-2019.",
+    "kind": "scan-printed",
+    "year": "2019-20",
+    "credit": "Prof. Syed Shakaib Irfan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Mathematics/Electives/MMMSMJ2E02_Variational-Analysis-and-Optimization/Unit-1/Class-Notes_Unit-1_Variational-Analysis-and-Optimization.pdf",
+   "s": 790031,
+   "h": "475e7af9a85b53ad6e77278dcd72d153908e8b6986d9e69047065bf5a825fa34",
+   "t": 1797016403,
+   "meta": {
+    "source": "AMU website (official), Prof. Syed Shakaib Irfan's faculty p",
+    "professor": "Qamrul Hasan Ansari",
+    "title": "Unit 1 notes · Prerequisites of Convex Analysis",
+    "summary": "Typed notes for Unit I of MMM-4020: convex sets, generalized convex functions and Kuhn–Tucker optimality criteria.",
+    "kind": "typed",
+    "credit": "Prof. Syed Shakaib Irfan"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem1/MMB151_Calculus/Syllabus/MMB151_Syllabus_2019-20.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Prof. Syed Shakaib Irfan",
+    "aka": [
+     "MMB 151 Course Syllabus.pdf"
+    ]
+   }
+  }
+ ]
+}

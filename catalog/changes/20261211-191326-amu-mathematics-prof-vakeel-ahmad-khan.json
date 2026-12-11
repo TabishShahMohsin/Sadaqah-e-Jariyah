@@ -1,0 +1,101 @@
+{
+ "id": "20261211-191326-amu-mathematics-prof-vakeel-ahmad-khan",
+ "created": "2026-12-11T19:13:26+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Prof. Vakeel Ahmad Khan",
+  "note": "Study material that Prof. Vakeel Ahmad Khan (Department of Mathematics, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/109904121_606.pdf, https://api.amu.ac.in/storage/file/study_material/698594012_606.pdf, https://api.amu.ac.in/storage/file/study_material/14635203_606.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Sc. (Hons.) Mathematics (programme id bsc-maths, folder Faculty-of-Science/BSc-Mathematics, 8 semesters); M.Sc. Mathematics (M.A./M.Sc.) (programme id msc-maths, folder Faculty-of-Science/MSc-Mathematics, 2 semesters); M.Sc. Mathematics (M.A./M.Sc., two-year CBCS, older scheme) (programme id msc-maths-cbcs, folder Faculty-of-Science/MSc-Mathematics, 4 semesters). Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/_Curriculum/BSc-Hons-Mathematics_Course-Structure-and-Syllabus_CBCS.pdf",
+   "s": 1234990,
+   "h": "fe6f22676bb6ab4a4249168eba6d54214ff211f1c447e65faa72c614da86bf51",
+   "t": 1797016406,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Vakeel Ahmad Khan",
+    "title": "B.A./B.Sc. (Hons.) Mathematics (Main & Subsidiary) — course structure and syllabi, CBCS",
+    "summary": "Three-year CBCS course structure and semester-wise syllabi (MMB-151 Calculus, MMB-153 Two-dimensional Coordinate Geometry …) for B.A./B.Sc. (Hons.) Mathematics from the AMU Department of Mathematics.",
+    "kind": "typed",
+    "credit": "Prof. Vakeel Ahmad Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem4/MMBSMJ4002_Partial-Differential-Equations/Unit-2/Class-Notes_Unit-2_Integral-Surfaces.pdf",
+   "s": 4604212,
+   "h": "fdd203299f4e278789112a97d3922384cfa2c027392b37dde79bc08b2aadd8a1",
+   "t": 1797016406,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Vakeel Ahmad Khan",
+    "title": "Unit 2 notes · Integral surfaces of first-order PDEs",
+    "summary": "Lecture notes (scanned) on finding the integral surface of a first-order PDE Pp+Qq=R passing through a given curve, with worked examples; the file's own label names Unit 2.",
+    "kind": "scan-printed",
+    "credit": "Prof. Vakeel Ahmad Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem4/MMBSMJ4002_Partial-Differential-Equations/Unit-4/Class-Notes_Unit-4_Higher-Order-Linear-PDEs.pdf",
+   "s": 2971528,
+   "h": "8b21bdb52d8c76ece0b6ff37435d1ee59060fb78a58960a8b7055ca5e7f02e54",
+   "t": 1797016406,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Vakeel Ahmad Khan",
+    "title": "Unit 3 notes · Homogeneous linear PDEs with constant coefficients",
+    "summary": "Lecture notes (scanned) on homogeneous linear PDEs with constant coefficients, complementary function and particular integral for various forms of F(x,y).",
+    "kind": "scan-printed",
+    "credit": "Prof. Vakeel Ahmad Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem6/MMBSXO6005_Mechanics/Syllabus/Syllabus_Mechanics_MMB-555_2019-20.pdf",
+   "s": 386931,
+   "h": "34824c539fb9dd90fb78041e6ba7da4b6b81063936e4876356b31a6f618aa36e",
+   "t": 1797016406,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Vakeel Ahmad Khan",
+    "title": "Syllabus of B.A./B.Sc. V Semester Mechanics (MMB-555), BOS 2019",
+    "summary": "One-page syllabus of the old fifth-semester paper Mechanics (MMB-555): objectives, outcomes and four units on statics, virtual work, kinematics and plane dynamics.",
+    "kind": "typed",
+    "year": "2019-20",
+    "credit": "Prof. Vakeel Ahmad Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Mathematics/Sem1/MMM1006_Ordinary-Differential-Equations/Syllabus/MMM1006_Syllabus_2019-20.pdf",
+   "s": 321651,
+   "h": "c7ffde37191ced3d30726e0aa462b6c3290a1225d0e2f581693af21a0b0891f2",
+   "t": 1797016406,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Vakeel Ahmad Khan",
+    "title": "Syllabus of M.A./M.Sc. I Semester Ordinary Differential Equations (MMM-1006), BOS 2019",
+    "summary": "One-page syllabus of the P.G. first-semester paper Ordinary Differential Equations (MMM-1006) with objectives, outcomes and course assessment.",
+    "kind": "typed",
+    "year": "2019-20",
+    "credit": "Prof. Vakeel Ahmad Khan"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem4/MMB452_Partial-Differential-Equations/Syllabus/MMB452_Syllabus.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Qamrul Haq Khan, Prof. Vakeel Ahmad Khan",
+    "aka": [
+     "Syllabus PDE.pdf",
+     "Syllabus of B.A.-B.Sc. IV ( Partial Differential Equations).pdf"
+    ]
+   }
+  }
+ ]
+}

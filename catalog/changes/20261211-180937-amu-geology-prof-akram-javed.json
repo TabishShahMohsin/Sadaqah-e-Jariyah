@@ -1,0 +1,398 @@
+{
+ "id": "20261211-180937-amu-geology-prof-akram-javed",
+ "created": "2026-12-11T18:09:37+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Prof. Akram Javed",
+  "note": "Study material that Prof. Akram Javed (Department of Geology, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/1712555211_407.pptx, https://api.amu.ac.in/storage/file/study_material/244502258_407.pdf, https://api.amu.ac.in/storage/file/study_material/573602286_407.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Sc. (Hons.) Geology (programme id bsc-geology, folder Faculty-of-Science/BSc-Geology, 8 semesters); M.Sc. Applied Geology (programme id msc-geology, folder Faculty-of-Science/MSc-Geology, 2 semesters); M.Sc. Applied Geology (Hydrogeology) (programme id msc-hydrogeology, folder Faculty-of-Science/MSc-Geology, 2 semesters). Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem5/GLBSMJ5003_Natural-Environment-and-Remote-Sensing/Unit-3/Lecture-Slides_Types-of-Aerial-Photographs.pdf",
+   "s": 2647995,
+   "h": "220aa273797c8e52a393079fe91eb87fe7c479434f8bf651bef82cc7e6506fca",
+   "t": 1797012577,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Prof. Akram Javed)",
+    "professor": "Akram Javed",
+    "title": "Types of aerial photographs",
+    "summary": "Slides on the classification and geometry of aerial photographs (vertical, oblique) used in photo-geology.",
+    "kind": "slides",
+    "credit": "Prof. Akram Javed"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem5/GLBSMJ5003_Natural-Environment-and-Remote-Sensing/Unit-4/Notes_Map-Projections.pdf",
+   "s": 53056,
+   "h": "e3539b39f5164eaeb2b53eb33a1a0d52a97b8f05a69afcc241a40c5c77c9c0a9",
+   "t": 1797012577,
+   "meta": {
+    "professor": "Akram Javed",
+    "title": "Map projections",
+    "summary": "Typed notes on map projections: graticule, distortions, and conical, cylindrical and azimuthal projections.",
+    "kind": "typed",
+    "credit": "Prof. Akram Javed"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem5/GLBSMJ5003_Natural-Environment-and-Remote-Sensing/Unit-3/Notes_Basics-of-Remote-Sensing.pdf",
+   "s": 493075,
+   "h": "ae99467d7a444e055d4b292aa2e0d85fc1c8e729ef81cc3238a2ddc0ee7277ee",
+   "t": 1797012577,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Prof. Akram Javed)",
+    "professor": "Akram Javed",
+    "title": "Basics of remote sensing",
+    "summary": "Notes on remote sensing fundamentals: sensors, platforms, EMR, resolutions and types of satellites.",
+    "kind": "typed",
+    "credit": "Prof. Akram Javed"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem5/GLBSMJ5003_Natural-Environment-and-Remote-Sensing/Unit-3/Lecture-Slides_Basics-of-Remote-Sensing.pdf",
+   "s": 6193592,
+   "h": "77cbe4ad94641ecb1c30449b68dc8949e4fb05a50f511a7df1278580ff326149",
+   "t": 1797012577,
+   "meta": {
+    "professor": "Akram Javed",
+    "title": "Basics of remote sensing (B.Sc. V semester)",
+    "summary": "Slides for B.Sc. V semester paper B8: space science, satellites, sensors, platforms, EMR and resolutions.",
+    "kind": "slides",
+    "credit": "Prof. Akram Javed"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem5/GLBSMJ5003_Natural-Environment-and-Remote-Sensing/Unit-3/Lecture-Slides_Drainage-Patterns.pdf",
+   "s": 2039906,
+   "h": "481ba4269927567cb33d07840a454f00b824cba370217e99bca9c2fd58aab363",
+   "t": 1797012577,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Prof. Akram Javed)",
+    "professor": "Akram Javed",
+    "title": "Drainage patterns and their characteristics",
+    "summary": "Slides on drainage patterns - dendritic, parallel, trellis, rectangular, radial, centripetal, deranged and annular - and what controls them.",
+    "kind": "slides",
+    "credit": "Prof. Akram Javed"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem5/GLBSMJ5003_Natural-Environment-and-Remote-Sensing/Unit-3/Lecture-Slides_EMR-Interaction-with-Atmosphere-and-Earth-Surface.pdf",
+   "s": 5625182,
+   "h": "f98a2dbdfcbc73e7d09b678cb6444155cd8e5705564333d2293698c698fd271d",
+   "t": 1797012577,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Prof. Akram Javed)",
+    "professor": "Akram Javed",
+    "title": "EMR interaction with atmosphere and earth's surface",
+    "summary": "Slides on the stages of remote sensing and how electromagnetic radiation interacts with the atmosphere and the earth's surface.",
+    "kind": "slides",
+    "credit": "Prof. Akram Javed"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem7/GLBSMJ7E05_Environmental-Impact-Assessment/Unit-4/Lecture-Slides_Environmental-Security-and-Hazard-Zoning.pdf",
+   "s": 674641,
+   "h": "b004d0d92d48dbc738238a30925b1b6769521591af6baaf116decea017a91cd1",
+   "t": 1797012577,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Prof. Akram Javed)",
+    "professor": "Akram Javed",
+    "title": "Environmental security & hazardous zoning",
+    "summary": "Slides defining environmental security and discussing hazard zoning, threats from natural and anthropogenic impacts.",
+    "kind": "slides",
+    "credit": "Prof. Akram Javed"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem5/GLBSMJ5003_Natural-Environment-and-Remote-Sensing/Unit-3/Lecture-Slides_Framing-and-Scanning-Systems.pdf",
+   "s": 351223,
+   "h": "311e83a7593643205b1cb9ff2ea11041fdee82c1efe7b67851b21b87f9498ad9",
+   "t": 1797012577,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Prof. Akram Javed)",
+    "professor": "Akram Javed",
+    "title": "Framing and scanning systems",
+    "summary": "Slides comparing framing (instant) and scanning (bit-by-bit) image acquisition systems and their four scanning types.",
+    "kind": "slides",
+    "credit": "Prof. Akram Javed"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem5/GLBSMJ5003_Natural-Environment-and-Remote-Sensing/Unit-4/Notes_Overview-of-GIS.pdf",
+   "s": 535200,
+   "h": "6dfd19d40fc1cf450608af8e41c7e19b66beab4d9503e7c5cf51c37b9abadcb1",
+   "t": 1797012577,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Prof. Akram Javed)",
+    "professor": "Akram Javed",
+    "title": "Overview of GIS",
+    "summary": "Typed notes introducing GIS: digital representation of geographic features, components, data models and functions.",
+    "kind": "typed",
+    "credit": "Prof. Akram Javed"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem5/GLBSMJ5003_Natural-Environment-and-Remote-Sensing/Unit-4/Notes_Global-Positioning-System.pdf",
+   "s": 78674,
+   "h": "468f34f28a84d7adac8bec30fe309faf35d965265d3ed0b7891d41aec6c9ccb6",
+   "t": 1797012577,
+   "meta": {
+    "professor": "Akram Javed",
+    "title": "Global Positioning System",
+    "summary": "Short notes on GPS: satellite constellation, orbits, segments and the operating principle of position determination.",
+    "kind": "typed",
+    "credit": "Prof. Akram Javed"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem5/GLBSMJ5003_Natural-Environment-and-Remote-Sensing/Unit-4/Lecture-Slides_Map-Projections.pdf",
+   "s": 349335,
+   "h": "de8a5b29c5c56051cdc00fc066b8c7051dfbdfc0aa1141a1fa212ab168ae79f3",
+   "t": 1797012577,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Prof. Akram Javed)",
+    "professor": "Akram Javed",
+    "title": "Map projections (B.Sc. V semester)",
+    "summary": "Slides on map projections: the distortion problem, and conical, cylindrical and azimuthal projections with their uses.",
+    "kind": "slides",
+    "credit": "Prof. Akram Javed"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem6/GLBSMJ6002_Energy-Resources-and-Mineral-Exploration/Unit-1/Lecture-Slides_Hydrocarbon-Exploration-Methods.pdf",
+   "s": 989428,
+   "h": "7a824b10cf991028109c1514a3077e9365337ae5301ce3ce1a4dc1ca653803b5",
+   "t": 1797012577,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Prof. Akram Javed)",
+    "professor": "Akram Javed",
+    "title": "Hydrocarbon exploration methods",
+    "summary": "Slides on methods of hydrocarbon exploration: geological mapping, geochemical prospecting, geophysical (seismic, magnetic, electrical, gravity) surveys and drilling.",
+    "kind": "slides",
+    "credit": "Prof. Akram Javed"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Geology/Sem2/GLMSMJ2006_Geospatial-Science-and-Environmental-Hazards/Unit-4/Notes_Application-of-Remote-Sensing-and-GIS-in-Natural-Hazards.pdf",
+   "s": 195301,
+   "h": "9791ece4c1e90e9603911760ae0d18e34ca90e0d9062100cb7589bdaf9aa3781",
+   "t": 1797012577,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Prof. Akram Javed)",
+    "professor": "Akram Javed",
+    "title": "Application of remote sensing and GIS in natural hazards",
+    "summary": "Notes on RS and GIS applications to floods, earthquakes, landslides, volcanic eruptions, cyclones and drought.",
+    "kind": "typed",
+    "credit": "Prof. Akram Javed"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem6/GLBSMJ6002_Energy-Resources-and-Mineral-Exploration/Unit-1/Lecture-Slides_Origin-Migration-Accumulation-of-Petroleum-and-Oil-Traps.pdf",
+   "s": 4117236,
+   "h": "fbedeaf4fed6530ec38bdae24b9fafba490d3d83bd40f5d16063ab4c671482b6",
+   "t": 1797012577,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Prof. Akram Javed)",
+    "professor": "Akram Javed",
+    "title": "Origin, migration and accumulation of petroleum · types of oil traps",
+    "summary": "Slides on the origin and migration of petroleum, accumulation in reservoirs, and structural, stratigraphic and mixed traps.",
+    "kind": "slides",
+    "credit": "Prof. Akram Javed"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem6/GLBSMJ6002_Energy-Resources-and-Mineral-Exploration/Unit-1/Lecture-Slides_Petroliferous-Basins-of-India.pdf",
+   "s": 1983529,
+   "h": "6fc3c4cd17441997d96f28542247da163576143f26fd5a90121af8f01222f3b2",
+   "t": 1797012577,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Prof. Akram Javed)",
+    "professor": "Akram Javed",
+    "title": "Petroliferous basins of India",
+    "summary": "Slides on the onshore and offshore petroliferous basins of India and their hydrocarbon potential.",
+    "kind": "slides",
+    "credit": "Prof. Akram Javed"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem5/GLBSMJ5003_Natural-Environment-and-Remote-Sensing/Unit-4/Lecture-Slides_Concept-of-Scale.pdf",
+   "s": 77443,
+   "h": "a9a941288c400599fc4e3aa7c4ff67b37f473e2ab767b9378133cbf8ca60fa48",
+   "t": 1797012577,
+   "meta": {
+    "professor": "Akram Javed",
+    "title": "Concept of scale (BL6 lab, Natural Environment)",
+    "summary": "Slides on map scale: scale as map-to-ground ratio and its verbal, representative-fraction and graphical representations.",
+    "kind": "slides",
+    "credit": "Prof. Akram Javed"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem7/GLBSMJ7E05_Environmental-Impact-Assessment/Unit-4/Lecture-Slides_Seismicity-in-North-East-India.pdf",
+   "s": 2936540,
+   "h": "5a4525d87f522a220d10730ddab4733584388e0f94b111e856eb985f307d67f9",
+   "t": 1797012577,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Prof. Akram Javed)",
+    "title": "Seismicity in north-east India",
+    "summary": "Slides on the seismic environment of NE India, seismotectonic zones, Gutenberg-Richter relation and seismic hazard analysis.",
+    "kind": "slides",
+    "credit": "Prof. Akram Javed"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem5/GLBSMJ5003_Natural-Environment-and-Remote-Sensing/Unit-3/Lecture-Slides_Sensors-and-their-Characteristics.pdf",
+   "s": 179668,
+   "h": "e32573c84fbc318b40da26dbb479e0ad321c618200e6bff8ac64d467d5b730df",
+   "t": 1797012577,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Prof. Akram Javed)",
+    "professor": "Akram Javed",
+    "title": "Sensors and their characteristics",
+    "summary": "Slides on active and passive sensors and on spatial, spectral, temporal and radiometric resolution.",
+    "kind": "slides",
+    "credit": "Prof. Akram Javed"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem7/GLBSMJ7E05_Environmental-Impact-Assessment/Unit-1/Notes_Vertical-Structure-of-the-Atmosphere.pdf",
+   "s": 383612,
+   "h": "38cf3db2ee81af3c89be267b5359de8cbdffd4bffc7f8ade88ff6cccb5c87b4c",
+   "t": 1797012577,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Prof. Akram Javed)",
+    "professor": "Akram Javed",
+    "title": "Atmospheric structure: vertical distribution of temperature, pressure and density",
+    "summary": "Notes on the division of the atmosphere into layers by temperature and on the vertical distribution of pressure and density.",
+    "kind": "typed",
+    "credit": "Prof. Akram Javed"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem7/GLBSMJ7E05_Environmental-Impact-Assessment/Unit-1/Lecture-Slides_Vertical-Structure-of-the-Atmosphere.pdf",
+   "s": 797686,
+   "h": "d2430a5c4d46801bae8aeaa49a143f483efd3b22cf3ce25583e15dd79289bdb2",
+   "t": 1797012577,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Prof. Akram Javed)",
+    "professor": "Akram Javed",
+    "title": "Vertical structure of the atmosphere",
+    "summary": "Slides on the four atmospheric layers (troposphere, stratosphere, mesosphere, thermosphere) and how temperature and pressure vary with height.",
+    "kind": "slides",
+    "credit": "Prof. Akram Javed"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Geology/Electives/GLMSMJ1E11_Dynamics-of-Climate-Change/Unit-1/Lecture-Slides_Climate-Change-Causes-Evidences-and-Impacts.pdf",
+   "s": 2360381,
+   "h": "4472463ff433785dc54ec242128bd0762e2a9c93be643cfb343f1443c06df443",
+   "t": 1797012577,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Prof. Akram Javed)",
+    "professor": "Akram Javed",
+    "title": "Climate change: causes, evidences and impacts",
+    "summary": "Slides on the causes of climate change, evidence from ice volume, sea surface temperature and atmospheric composition, and its impacts.",
+    "kind": "slides",
+    "credit": "Prof. Akram Javed"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Geology/Electives/GLMSMJ1E11_Dynamics-of-Climate-Change/Unit-2/Lecture-Slides_Climate-Change-Impacts-on-Water-Resources.pdf",
+   "s": 1749295,
+   "h": "463148d77434b5ee89f4e9cb362f340096185caac113c88313069ed8787ab05e",
+   "t": 1797012577,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Prof. Akram Javed)",
+    "professor": "Akram Javed",
+    "title": "Climate change impacts on water resources",
+    "summary": "Slides on climate change impacts on Indian water resources, the National Action Plan on Climate Change and SWAT-based basin studies.",
+    "kind": "slides",
+    "credit": "Prof. Akram Javed"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem8/GLBSMJ8E03_Coal-Petrology/Books-and-Resources/IBM_Coal-and-Lignite_Indian-Minerals-Yearbook-2018.pdf",
+   "s": 247470,
+   "h": "447ec4c7bf12392475c44714860d2ae0059898a5b06e0f66d8ad3cf970b3f106",
+   "t": 1797012577,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Akram Javed",
+    "title": "Indian Bureau of Mines · Coal and Lignite (Indian Minerals Yearbook 2018)",
+    "summary": "Government coal and lignite production, resources and state-wise data from the Indian Minerals Yearbook 2018, used as reference data for coal resources of India.",
+    "kind": "typed",
+    "credit": "Prof. Akram Javed"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem8/GLBSMJ8E03_Coal-Petrology/Unit-1/Lecture-Slides_Basics-of-Coal.pdf",
+   "s": 3184757,
+   "h": "3a9cc77788dab12bfdf043f58018720576761ffbbdd37207a642a415fd17f2de",
+   "t": 1797012577,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Akram Javed",
+    "title": "Lecture slides · Basics of coal",
+    "summary": "Slides defining coal as a sedimentary rock, its composition, and its formation from peat by heat and pressure (old B.Sc. coal course, UNIT 1 formation of coal).",
+    "kind": "slides",
+    "credit": "Prof. Akram Javed"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem8/GLBSMJ8E03_Coal-Petrology/Unit-2/Notes_Coal-Petrology_2pp.pdf",
+   "s": 71324,
+   "h": "985d0bd440977c01b2497f1607ecdb829dfe16ac640ec6a01ed08b09287f32a9",
+   "t": 1797012577,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Akram Javed",
+    "title": "Coal petrology: petrographic components of coal",
+    "summary": "Two-page note on coal petrology: scope and applications, megascopic coal components (vitrain, clarain, durain, fusain) and petrographic analysis (old B.Sc. coal course, petrography/macerals).",
+    "kind": "typed",
+    "credit": "Prof. Akram Javed"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem6/GLBSMJ6002_Energy-Resources-and-Mineral-Exploration/Unit-1/Lecture-Slides_Gondwana-and-Tertiary-Coalfields-of-India.pdf",
+   "s": 2592293,
+   "h": "ca10a1599b1e86e4a3cea6eae8400898602b9804f6b39553ba676984adb7c756",
+   "t": 1797012577,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Akram Javed",
+    "title": "Lecture slides · Gondwana and Tertiary coalfields of India",
+    "summary": "Slides on the distribution and maps of Gondwana and Tertiary coalfields of India, a Unit 1 topic of Energy Resources.",
+    "kind": "slides",
+    "credit": "Prof. Akram Javed"
+   }
+  }
+ ]
+}

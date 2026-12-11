@@ -1,0 +1,57 @@
+{
+ "id": "20261211-191201-amu-mathematics-dr-asif-khan",
+ "created": "2026-12-11T19:12:01+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Asif Khan",
+  "note": "Study material that Dr. Asif Khan (Department of Mathematics, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/99992721.pdf, https://api.amu.ac.in/storage/file/study_material/461391766_10055792.pdf, https://api.amu.ac.in/storage/file/study_material/1175562329_10055792.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Sc. (Hons.) Mathematics (programme id bsc-maths, folder Faculty-of-Science/BSc-Mathematics, 8 semesters); M.Sc. Mathematics (programme id msc-maths, folder Faculty-of-Science/MSc-Mathematics, 4 semesters). Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem8/MMBSMJ8E02_Approximation-Theory-and-Sequence-Spaces/Syllabus/MMBSMJ8E02_Syllabus_2.pdf",
+   "s": 128930,
+   "h": "8d7ab3adc9f8a39f70e6c15db832ffb9d985f532420f0f5480e52335cb58bd81",
+   "t": 1797016321,
+   "meta": {
+    "professor": "Asif Khan",
+    "title": "Approximation Theory (Paper-II) — course outline",
+    "summary": "Unit-wise syllabus of Approximation Theory: basics, best approximation, Weierstrass theorems, Bernstein operators, modulus of continuity and statistical convergence.",
+    "kind": "typed",
+    "credit": "Dr. Asif Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem3/MMBSMJ3001_Real-Analysis/Complete-Notes/Class-Notes_Real-Analysis_2021-22.pdf",
+   "s": 38679236,
+   "h": "b044f16e339f82460d4f5761e2f48470c72a79f0e91ecbcc98525c87a4e4a710",
+   "t": 1797016321,
+   "meta": {
+    "professor": "Asif Khan",
+    "title": "Real Analysis class notes (B.Sc.)",
+    "summary": "223 pages of handwritten class notes on Real Analysis for B.Sc., covering the whole course: real line, point-set topology, sequences and series.",
+    "kind": "typed",
+    "year": "2021-22",
+    "credit": "Dr. Asif Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem2/MMBSMJ2002_Three-dimensional-Coordinate-Geometry/Complete-Notes/Class-Notes_Three-dimensional-Geometry_2021-22.pdf",
+   "s": 20517819,
+   "h": "d25d5e00ab025735cf7b3526d39dab0a9663105f36d9c6422522501dd5eb121d",
+   "t": 1797016321,
+   "meta": {
+    "professor": "Asif Khan",
+    "title": "Three-dimensional Geometry class notes",
+    "summary": "Handwritten notes on 3D geometry: lines, planes, spheres, cones, cylinders and other conicoids, with tangents, normals and diameters.",
+    "kind": "typed",
+    "year": "2021-22",
+    "credit": "Dr. Asif Khan"
+   }
+  }
+ ]
+}

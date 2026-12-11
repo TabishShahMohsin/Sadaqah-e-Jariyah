@@ -1,0 +1,358 @@
+{
+ "id": "20261211-180927-amu-geology-dr-mohd-shaif",
+ "created": "2026-12-11T18:09:27+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Mohd Shaif",
+  "note": "Study material that Dr. Mohd Shaif (Department of Geology, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/1282538046_10074941.pdf, https://api.amu.ac.in/storage/file/study_material/1401671275_10074941.pdf, https://api.amu.ac.in/storage/file/study_material/1913867564_10074941.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Sc. (Hons.) Geology (programme id bsc-geology, folder Faculty-of-Science/BSc-Geology, 8 semesters); M.Sc. Applied Geology (programme id msc-geology, folder Faculty-of-Science/MSc-Geology, 2 semesters); M.Sc. Applied Geology (Hydrogeology) (programme id msc-hydrogeology, folder Faculty-of-Science/MSc-Geology, 2 semesters). Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem8/GLBSMJ8E07_Neotectonics/Unit-2/Lecture-05_Active-Tectonics-Fluvial-Responses.pdf",
+   "s": 852528,
+   "h": "e842feb7a6bc82a8dbf956af62423f0dbd36e53d8820bf79960ed798e7c09dc4",
+   "t": 1797012567,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Mohd Shaif",
+    "title": "Lecture 5 · Active Tectonics: Fluvial Responses to Tectonic Activity",
+    "summary": "Slides on how river systems record active tectonic deformation: channel pattern, sinuosity and fluvial responses to uplift, compared with geodetic measurements.",
+    "kind": "slides",
+    "credit": "Dr. Mohd Shaif"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem8/GLBSMJ8E07_Neotectonics/Unit-2/Lecture-04_Active-Tectonics-Mountain-Fronts.pdf",
+   "s": 727989,
+   "h": "8f030cae8592dea375fb8d2825035e8647129560a7fbf781549483c8251fb369",
+   "t": 1797012567,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Mohd Shaif",
+    "title": "Lecture 4 · Active Tectonics: Mountain Fronts and Alluvial Fans",
+    "summary": "Slides on mountain-front geomorphology in arid regions: alluvial fan morphology, debris-flow deposits and tectonic control of fan development.",
+    "kind": "slides",
+    "credit": "Dr. Mohd Shaif"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem8/GLBSMJ8E07_Neotectonics/Unit-2/Lecture-01_Landscape-Evolution-and-Tectonic-Geomorphology.pdf",
+   "s": 2505208,
+   "h": "24bf44255fa061b681e79306d2fd68aa77d82dd1346a069936135195191e07bd",
+   "t": 1797012567,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Mohd Shaif",
+    "title": "Lecture 1 · Landscape Evolution and Tectonic Geomorphology",
+    "summary": "Opening slides of the lecture series introducing landscape evolution and tectonic geomorphology.",
+    "kind": "slides",
+    "credit": "Dr. Mohd Shaif"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem8/GLBSMJ8E07_Neotectonics/Unit-2/Lecture-06_Active-Tectonics-Channel-Parameters.pdf",
+   "s": 972202,
+   "h": "aa4d1268972688b3aeffd848beca014d925607fb84d3e46906363201ed968253",
+   "t": 1797012567,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Mohd Shaif",
+    "title": "Lecture 6 · Active Tectonics: Lateral Tilting and Channel Responses",
+    "summary": "Slides on responses to lateral tilting, models of tectonic adjustment and channel parameters (pattern, sinuosity, hydrology) as indicators of deformation.",
+    "kind": "slides",
+    "credit": "Dr. Mohd Shaif"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem8/GLBSMJ8E07_Neotectonics/Unit-2/Lecture-03_Active-Tectonics-Morphometric-Analysis.pdf",
+   "s": 1713721,
+   "h": "11b565fd2aa5bb5f84775b02e18474900587d861431ac48c0ddc65b9cf61b63e",
+   "t": 1797012567,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Mohd Shaif",
+    "title": "Lecture 3 · Active Tectonics: Morphometric Analysis and Geomorphic Indices",
+    "summary": "Slides defining morphometry and geomorphic indices used to assess the level of tectonic activity of landforms and drainage basins.",
+    "kind": "slides",
+    "credit": "Dr. Mohd Shaif"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem8/GLBSMJ8E07_Neotectonics/Unit-2/Lecture-02_Form-and-Process-Fault-Landforms.pdf",
+   "s": 3416427,
+   "h": "554180dd3fe9e1193da7c92ec29b1c9c5a079cb760c10d18c5cc0dcdc8d7e62d",
+   "t": 1797012567,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Mohd Shaif",
+    "title": "Lecture 2 · Form and Process, and Landforms Produced by Faulting",
+    "summary": "Slides on the relationship between geomorphic form and process, and on geomorphic features and landforms associated with faulting.",
+    "kind": "slides",
+    "credit": "Dr. Mohd Shaif"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem7/GLBSMJ7001_Economic-Geology/Unit-2/Notes_Ore-Deposits-in-a-Global-Tectonic-Context.pdf",
+   "s": 223966,
+   "h": "1ea1891cba326049f452288346e1be378a6548452c6858dfd084126c2b5550e1",
+   "t": 1797012567,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Mohd Shaif",
+    "title": "Notes · Ore Deposits in a Global Tectonic Context",
+    "summary": "Typed notes on relating ore formation to global tectonics and continental evolution, with the secular and tectonic-environment approaches.",
+    "kind": "typed",
+    "credit": "Dr. Mohd Shaif"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Geology/Sem2/GLMSMJ2007_Geochemistry-and-Economic-Geology/Unit-3/Lecture-Slides_Controls-of-Ore-Localization.pdf",
+   "s": 494274,
+   "h": "9406d1cc0259505248179d6b3796a56a91e969e0cb5fc2a75b1d2a1e2d4088e8",
+   "t": 1797012567,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Mohd Shaif",
+    "title": "Slides · Controls of Ore Localization",
+    "summary": "Slides on structural, stratigraphic and host-rock controls on the localization of ore-bearing fluids and ore minerals (M.Sc. syllabus Unit 3).",
+    "kind": "slides",
+    "credit": "Dr. Mohd Shaif"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Geology/Sem2/GLMSMJ2007_Geochemistry-and-Economic-Geology/Unit-4/Notes_Dispersion-Associated-with-Hydrothermal-Deposits.pdf",
+   "s": 156029,
+   "h": "4696fff28de5a8090a34b0049f2479a37d424b0b701400b7d46877b25e9ed7e5",
+   "t": 1797012567,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Mohd Shaif",
+    "title": "Notes · Dispersion Associated with Hydrothermal Deposits",
+    "summary": "Notes on vein/stockwork and replacement hydrothermal deposits and the primary dispersion patterns they produce.",
+    "kind": "typed",
+    "credit": "Dr. Mohd Shaif"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem6/GLBSMJ6002_Energy-Resources-and-Mineral-Exploration/Unit-2/Lecture-Slides_Gas-Hydrates.pdf",
+   "s": 577180,
+   "h": "78267489a5084fbb5267706179876f5c3ca2ec26316dfb9aadff95202bd6e1ea",
+   "t": 1797012567,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Mohd Shaif",
+    "title": "Slides · Gas Hydrates: Origin, Distribution and Economic Potential",
+    "summary": "Slides on gas hydrates — global energy context, history, origin, distribution and economic potential.",
+    "kind": "slides",
+    "credit": "Dr. Mohd Shaif"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem7/GLBSMJ7001_Economic-Geology/Unit-2/Notes_Metallogeny-through-Time.pdf",
+   "s": 42611,
+   "h": "b47725188b2db7aff2c5bb60d190076a1c8cd4c11f94c3943b08c019c94f19be",
+   "t": 1797012567,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Mohd Shaif",
+    "title": "Notes · Metallogeny through Time",
+    "summary": "Short notes on how crust and mantle evolution through geological time controls the nature and extent of mineralization.",
+    "kind": "typed",
+    "credit": "Dr. Mohd Shaif"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Geology/Sem2/GLMSMJ2007_Geochemistry-and-Economic-Geology/Unit-4/Notes_Mineral-Deposits-at-Terrestrial-Impact-Structures.pdf",
+   "s": 216513,
+   "h": "6ccce55176f81f3ad5b7264ba0fd6bbef099b522df361756ab989cf52d1b463b",
+   "t": 1797012567,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Mohd Shaif",
+    "title": "Notes · Mineral Deposits at Terrestrial Impact Structures",
+    "summary": "Notes on impact-related ore deposits, shock metamorphism and the structural/thermal readjustment of impact structures.",
+    "kind": "typed",
+    "credit": "Dr. Mohd Shaif"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem7/GLBSMJ7001_Economic-Geology/Unit-2/Notes_Ore-Deposits-and-Plate-Tectonics.pdf",
+   "s": 185344,
+   "h": "2983bda1e685ed7f521f8483e05f098d9546d19ee58e52d1f97f48d4d99bb532",
+   "t": 1797012567,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Mohd Shaif",
+    "title": "Notes · Ore Deposits and Plate Tectonics",
+    "summary": "Typed notes on how plate-boundary processes and tectonic settings control mineral deposition and continental-scale exploration.",
+    "kind": "typed",
+    "credit": "Dr. Mohd Shaif"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem7/GLBSMJ7001_Economic-Geology/Unit-2/Notes_Ore-Mineralization-through-Geological-Time.pdf",
+   "s": 201416,
+   "h": "165188729ce47eab00c79c192db28f3e5c949f0370c1fad39f988f08d5ca2979",
+   "t": 1797012567,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Mohd Shaif",
+    "title": "Notes · Ore Mineralization through Geological Time",
+    "summary": "Notes on the Archaean, Proterozoic and Phanerozoic mineralization record, e.g. BIF, nickel and VMS deposits.",
+    "kind": "typed",
+    "credit": "Dr. Mohd Shaif"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem7/GLBSMJ7001_Economic-Geology/Unit-1/Notes_Primary-Expressions-of-Ore-Deposits.pdf",
+   "s": 398153,
+   "h": "36081963d8efd390fcbe5ecd45f3c94b373f949f4f8101cf8e74964818262170",
+   "t": 1797012567,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Mohd Shaif",
+    "title": "Notes · Primary Expressions of Ore Deposits",
+    "summary": "Notes on ore-host rock associations, geophysical and geochemical expressions of ore bodies and dispersion haloes.",
+    "kind": "typed",
+    "credit": "Dr. Mohd Shaif"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem3/GLBSMJ3002_Paleobiology/PYQs-and-Assignments/Z_Assignment_Paleontology-Lab-Exercises-1-3.pdf",
+   "s": 1840128,
+   "h": "dd72155535eb20ad0a4b7e1b045a70665eb57807601ae4617dbd8c885dbc4837",
+   "t": 1797012567,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Mohd Shaif",
+    "title": "Palaeontology lab exercises 1–3 (fossil diagrams and descriptions)",
+    "summary": "Lab exercise sheet: draw and describe the labelled diagrams of invertebrate fossils for exercises 1 to 3.",
+    "kind": "scan-printed",
+    "credit": "Dr. Mohd Shaif"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem3/GLBSMJ3002_Paleobiology/PYQs-and-Assignments/Z_Assignment_Paleontology-Lab-Exercises-4-6.pdf",
+   "s": 2164570,
+   "h": "d43e823f90be7382820cf89fac15131e43e90eb90a58771849be0ec419763365",
+   "t": 1797012567,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Mohd Shaif",
+    "title": "Palaeontology lab exercises 4–6 (fossil and plant-fossil diagrams)",
+    "summary": "Lab exercise sheet: draw and describe the labelled diagrams of invertebrate and plant fossils for exercises 4 to 6.",
+    "kind": "scan-printed",
+    "credit": "Dr. Mohd Shaif"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem3/GLBSMJ3001_Stratigraphy/PYQs-and-Assignments/Z_Assignment_Stratigraphy-Exercises-7-9.pdf",
+   "s": 500390,
+   "h": "14b5ed73e98134a22785474abaf68a768aedeec33169406c9e2a1d6094e12b0f",
+   "t": 1797012567,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Mohd Shaif",
+    "title": "Stratigraphy lab exercises 7–9 (cratons, Proterozoic and Gondwana basins)",
+    "summary": "Lab exercise sheet: outline maps and stratigraphy of Indian cratons, Proterozoic basins and Gondwana basins (Stratigraphy units 3–4).",
+    "kind": "typed",
+    "credit": "Dr. Mohd Shaif"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Geology/Sem2/GLMSMJ2007_Geochemistry-and-Economic-Geology/Unit-4/Notes_SedEx-Base-Metal-Deposits.pdf",
+   "s": 221976,
+   "h": "8aa97e3f245f2373f4c086192580ccc502f2d42870517c8f710abdbd7ba76260",
+   "t": 1797012567,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Mohd Shaif",
+    "title": "Notes · Sediment-Hosted Submarine-Exhalative (SEDEX) Base Metal Deposits",
+    "summary": "Notes on SEDEX lead-zinc deposits: syngenetic origin, depositional setting and their position relative to VMS deposits.",
+    "kind": "typed",
+    "credit": "Dr. Mohd Shaif"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem3/GLBSVO3006_Industrial-Minerals/Unit-1/Unit-1_Industrial-Minerals.pdf",
+   "s": 3540249,
+   "h": "7cd2bc0f178d9c428ff41a038ba1c9f320610b26f796060e3da578acef143846",
+   "t": 1797012567,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Mohd Shaif",
+    "title": "Unit 1 slides · Minerals, mineral deposits and gemstones",
+    "summary": "Slides for Unit 1: mineral definition and types, classification of mineral deposits, industrial minerals and gemstones.",
+    "kind": "slides",
+    "credit": "Dr. Mohd Shaif"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem3/GLBSVO3006_Industrial-Minerals/Unit-2/Unit-2_Industrial-Minerals.pdf",
+   "s": 4552345,
+   "h": "26b124e1c50e173c336f2200286127e00300946363f0af11804eb3a2a4e1de6f",
+   "t": 1797012567,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Mohd Shaif",
+    "title": "Unit 2 slides · Raw materials for industries",
+    "summary": "Slides for Unit 2: raw materials used in ceramic, glass, refractory, abrasive, fertiliser, cement, aluminium and iron-steel industries.",
+    "kind": "slides",
+    "credit": "Dr. Mohd Shaif"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem3/GLBSVO3006_Industrial-Minerals/Unit-3/Unit-3_Industrial-Minerals.pdf",
+   "s": 4178676,
+   "h": "218abd455ba95a73eea03c3705afab30fab9eb3b7e4b80e1b6334cc94a0adb2b",
+   "t": 1797012567,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Mohd Shaif",
+    "title": "Unit 3 slides · Specifications, uses and Indian distribution",
+    "summary": "Slides for Unit 3: specifications, uses and Indian distribution of limestone, dolomite, magnesite, gypsum, building stones and mica.",
+    "kind": "slides",
+    "credit": "Dr. Mohd Shaif"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem3/GLBSVO3006_Industrial-Minerals/Unit-4/Unit-4_Industrial-Minerals.pdf",
+   "s": 2865924,
+   "h": "c79c1396a70f8114d6dfa821cf392a4015fcdb42d869d5e9e558cc0a9ececf8a",
+   "t": 1797012567,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Mohd Shaif",
+    "title": "Unit 4 slides · Barytes, bentonite, graphite, atomic minerals and REE",
+    "summary": "Slides for Unit 4: specifications and Indian distribution of barytes, bentonite, graphite, talc, atomic minerals and rare-earth and platinum-group elements.",
+    "kind": "slides",
+    "credit": "Dr. Mohd Shaif"
+   }
+  }
+ ]
+}

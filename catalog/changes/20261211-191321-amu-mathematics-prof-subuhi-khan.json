@@ -1,0 +1,53 @@
+{
+ "id": "20261211-191321-amu-mathematics-prof-subuhi-khan",
+ "created": "2026-12-11T19:13:21+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Prof. Subuhi Khan",
+  "note": "Study material that Prof. Subuhi Khan (Department of Mathematics, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/1221448587_619.pdf, https://api.amu.ac.in/storage/file/study_material/1138232160_619.pdf, https://api.amu.ac.in/storage/file/study_material/1574096741_619.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Sc. (Hons.) Mathematics (programme id bsc-maths, folder Faculty-of-Science/BSc-Mathematics, 8 semesters); M.Sc. Mathematics (M.A./M.Sc.) (programme id msc-maths, folder Faculty-of-Science/MSc-Mathematics, 2 semesters); M.Sc. Mathematics (M.A./M.Sc., two-year CBCS, older scheme) (programme id msc-maths-cbcs, folder Faculty-of-Science/MSc-Mathematics, 4 semesters). Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Mathematics/Sem2/MMM2005_Partial-Differential-Equations/Syllabus/MMM-2005_Syllabus_2020-21.pdf",
+   "s": 347854,
+   "h": "6f6046551eab6082241c6b0a4ac8877227b231574e77209663352a70466b2463",
+   "t": 1797016401,
+   "meta": {
+    "professor": "Subuhi Khan",
+    "title": "MMM-2005 Partial Differential Equations — syllabus (2020-21)",
+    "summary": "Official PG syllabus of Partial Differential Equations (MMM-2005): classification of second-order PDEs, Cauchy problems, one-dimensional and higher-dimensional initial BVPs, polar/cylindrical/spherical coordinates.",
+    "kind": "typed",
+    "year": "2020-21",
+    "credit": "Prof. Subuhi Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Mathematics/Electives/MMM4017_Special-Functions-and-Lie-Theory/Syllabus/MMM-4017_Syllabus_2019-20.pdf",
+   "s": 328634,
+   "h": "85788c53eff71c81cb17ac47e08a6e6ded5a8038d03d79b0d4e72aa7d82fb0f7",
+   "t": 1797016401,
+   "meta": {
+    "professor": "Subuhi Khan",
+    "title": "MMM-4017 Special Functions and Lie Theory — syllabus (2019-20)",
+    "summary": "Official PG syllabus of the optional course Special Functions and Lie Theory (MMM-4017): gamma, hypergeometric and Bessel functions, Legendre/Hermite/Laguerre polynomials, orthogonal polynomials and Lie theory.",
+    "kind": "typed",
+    "year": "2019-20",
+    "credit": "Prof. Subuhi Khan"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/MSc-Mathematics/Sem2/MMMSMJ2005_Advanced-Complex-Analysis/Syllabus/MMMSMJ2005_Syllabus.pdf",
+   "meta": {
+    "credit": "AMU website (official), Prof. Subuhi Khan",
+    "aka": [
+     "Syllabus_Advanced Complex Analysis.pdf"
+    ]
+   }
+  }
+ ]
+}

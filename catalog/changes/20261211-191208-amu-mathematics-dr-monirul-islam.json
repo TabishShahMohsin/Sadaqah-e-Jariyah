@@ -1,0 +1,168 @@
+{
+ "id": "20261211-191208-amu-mathematics-dr-monirul-islam",
+ "created": "2026-12-11T19:12:08+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Monirul Islam",
+  "note": "Study material that Dr. Monirul Islam (Department of Mathematics, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/2123249155_10077481.pdf, https://api.amu.ac.in/storage/file/study_material/303992538_10077481.pdf, https://api.amu.ac.in/storage/file/study_material/1999639866_10077481.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Sc. (Hons.) Mathematics (programme id bsc-maths, folder Faculty-of-Science/BSc-Mathematics, 8 semesters); M.Sc. Mathematics (programme id msc-maths, folder Faculty-of-Science/MSc-Mathematics, 4 semesters). Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem2/MMBSMJ2001_Advanced-Calculus/Syllabus/MMB-353_Old-Syllabus_2020-21_2.pdf",
+   "s": 112706,
+   "h": "89ce061f3b15e5e8e7314fb6e094f3847e8e7c4a4af84cd4d67816a0639df5ae",
+   "t": 1797016328,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Monirul Islam",
+    "title": "Old-syllabus MMB-353 Advanced Calculus (B.A./B.Sc. III Sem, 2020-21)",
+    "summary": "Departmental syllabus for the old B.A./B.Sc. III semester course Advanced Calculus MMB-353 (limits, directional derivatives, multiple/line/surface integrals).",
+    "kind": "typed",
+    "year": "2020-21",
+    "credit": "Dr. Monirul Islam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem2/MMBSMJ2001_Advanced-Calculus/Unit-1/Class-Notes_Unit-1_2021-22.pdf",
+   "s": 11503245,
+   "h": "19329f46c40cf316d1d400c2413ad5b18e5967e9e93f29ad3b66534732b96ffc",
+   "t": 1797016328,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Monirul Islam",
+    "title": "Unit 1 class sketch · Advanced Calculus (lectures 1-3)",
+    "summary": "Handwritten class notes for the first lectures of Advanced Calculus Unit 1, dated November 2021.",
+    "kind": "scan-handwritten",
+    "year": "2021-22",
+    "credit": "Dr. Monirul Islam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem3/MMBSMJ3002_Ordinary-Differential-Equations/Unit-1/Class-Notes_Unit-1_2021-22.pdf",
+   "s": 22603910,
+   "h": "868591c7fc24a25a4e2c26518f765808aece7702fd9919a027b58ca46b6a17a2",
+   "t": 1797016328,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Monirul Islam",
+    "title": "Unit 1 class sketch · Ordinary Differential Equations (lectures 1-3)",
+    "summary": "Handwritten class notes for the first lectures of the ODE course Unit 1, dated November 2021.",
+    "kind": "scan-handwritten",
+    "year": "2021-22",
+    "credit": "Dr. Monirul Islam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem3/MMBSMJ3002_Ordinary-Differential-Equations/Unit-1/Notes_Unit-1_First-Order-Differential-Equations.pdf",
+   "s": 439443,
+   "h": "f037651a8847b65da5803707b8b6007235ecbe76c8e9138f963698760430ddbf",
+   "t": 1797016328,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Monirul Islam",
+    "title": "Unit 1 lecture notes · First Order Differential Equations",
+    "summary": "Typed lecture notes (64 pages) on Unit 1 of the ODE course: preliminaries, formation and elementary methods for first-order equations, based on MMB-352.",
+    "kind": "typed",
+    "credit": "Dr. Monirul Islam"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem3/MMB352_Ordinary-Differential-Equations/Syllabus/MMB352_Syllabus_2019-20.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Abdur Raheem, Dr. Ghulam Mohammad, Dr. Monirul Islam",
+    "aka": [
+     "Syllabus of ODE.pdf",
+     "Syllabus of Ordinary Differential Equation.pdf",
+     "ODE Syllabus.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem1/MMB151_Calculus/Unit-1/Class-Notes_Unit-1_2021-22.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Monirul Islam",
+    "aka": [
+     "Unit 1 MMB151.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem1/MMB153_Two-Dimensional-Coordinate-Geometry/Unit-1/Class-Notes_Unit-1_2021-22.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Monirul Islam",
+    "aka": [
+     "Unit 1 MMB153.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem1/MMB151_Calculus/Unit-2/Class-Notes_Unit-2_2021-22.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Monirul Islam",
+    "aka": [
+     "Unit 2 MMB151.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem1/MMB153_Two-Dimensional-Coordinate-Geometry/Unit-2/Class-Notes_Unit-2_2021-22.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Monirul Islam",
+    "aka": [
+     "Unit 2 MMB153.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem1/MMB151_Calculus/Unit-3/Class-Notes_Unit-3_2021-22.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Monirul Islam",
+    "aka": [
+     "Unit 3 MMB151.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem1/MMB153_Two-Dimensional-Coordinate-Geometry/Unit-3/Class-Notes_Unit-3_2021-22.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Monirul Islam",
+    "aka": [
+     "Unit 3 MMB153.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem1/MMB151_Calculus/Unit-4/Class-Notes_Unit-4_2021-22.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Monirul Islam",
+    "aka": [
+     "Unit 4 MMB151.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem1/MMB153_Two-Dimensional-Coordinate-Geometry/Unit-4/Class-Notes_Unit-4_2021-22.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Monirul Islam",
+    "aka": [
+     "Unit 4 MMB153.pdf"
+    ]
+   }
+  }
+ ]
+}

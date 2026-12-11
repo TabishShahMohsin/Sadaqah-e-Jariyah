@@ -1,0 +1,139 @@
+{
+ "id": "20261211-191533-amu-botany-prof-zaki-anwar-siddiqui",
+ "created": "2026-12-11T19:15:33+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Prof. Zaki Anwar Siddiqui",
+  "note": "Study material that Prof. Zaki Anwar Siddiqui (Department of Botany, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/677879095_4017.pptx, https://api.amu.ac.in/storage/file/study_material/1470659936_4017.pptx, https://api.amu.ac.in/storage/file/study_material/2060073329_4017.pptx). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Sc. (Hons.) Botany (programme id bsc-botany, folder Faculty-of-Life-Sciences/BSc-Botany, 8 semesters); M.Sc. Botany (programme id msc-botany, folder Faculty-of-Life-Sciences/MSc-Botany, 2 semesters). Today's M.Sc. Botany is one year; for old two-year M.A./M.Sc. material (its semesters I-IV), use the M.Sc. course that teaches the same topic, else the 4th-year (Sem7 or Sem8) B.Sc. (Hons.) course that does (the fourth year took over the old M.Sc. first year), never a Sem1-Sem6 course unless no M.Sc. or 4th-year course teaches the topic: then the B.Sc. (Hons.) course that does, saying in the reason that it was old M.A./M.Sc. material. Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem4/BTBLMJ4008_Fundamentals-of-Plant-Pathology-and-Nematology/Unit-4/Lecture-Slides_Bacillus.pdf",
+   "s": 545731,
+   "h": "b88a099d5d43529a6c8c11233a365aca19785bcfb1ed1b052ef13183babc3b97",
+   "t": 1797016533,
+   "meta": {
+    "professor": "Zaki Anwar Siddiqui",
+    "title": "Slides · Bacillus as a biocontrol agent",
+    "summary": "Slides on the genus Bacillus: characteristics and its role among biological control agents of plant pathogens.",
+    "kind": "slides",
+    "credit": "Prof. Zaki Anwar Siddiqui"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem4/BTBLMJ4007_Biology-of-Cryptogams-and-Gymnosperm/Unit-2/Lecture-Slides_Characteristics-of-Fungi.pdf",
+   "s": 959794,
+   "h": "a7ed9efb0fa3ad356c4601ee0e4b40007ade0f6921afdf0498ae3a68b281966b",
+   "t": 1797016533,
+   "meta": {
+    "professor": "Zaki Anwar Siddiqui",
+    "title": "Slides · Characteristics of fungi",
+    "summary": "Slides on the meaning and definitions of fungi, their thallus, nutrition, habitats, diversity, reproduction and economic importance.",
+    "kind": "slides",
+    "credit": "Prof. Zaki Anwar Siddiqui"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem7/BTBLMJ7001_Plant-Pathology-and-Nematology/Unit-1/Lecture-Slides_General-Account-of-Bacteria.pdf",
+   "s": 151356,
+   "h": "4d0cae17c8001c60a05c4536cc72f940ccc19092cea0a8c8829f5428f612d4da",
+   "t": 1797016533,
+   "meta": {
+    "professor": "Zaki Anwar Siddiqui",
+    "title": "Slides · General account of bacteria",
+    "summary": "Slides on the discovery, naming, shapes and general characters of bacteria as plant pathogenic organisms.",
+    "kind": "slides",
+    "credit": "Prof. Zaki Anwar Siddiqui"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Botany/Sem2/BTMLMJ2112_Plant-Pathology-II/Unit-4/Lecture-Slides_Leaf-Curl-of-Papaya.pdf",
+   "s": 323079,
+   "h": "aed4970304d194e231c1bfe82f4c2b454a881da012c42096b22b97d6fc275e6a",
+   "t": 1797016533,
+   "meta": {
+    "professor": "Zaki Anwar Siddiqui",
+    "title": "Slides · Leaf curl of papaya",
+    "summary": "Slides on papaya leaf curl virus: host crop, symptoms, spread and significance of the disease.",
+    "kind": "slides",
+    "credit": "Prof. Zaki Anwar Siddiqui"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Botany/Sem2/BTMLMJ2112_Plant-Pathology-II/Unit-2/Lecture-Slides_Plant-Parasitic-Nematodes.pdf",
+   "s": 2159862,
+   "h": "3a4528598c9aa82e5f9d674561b640b9501bc4f9c2e099237aeb41a9dcd9c3b4",
+   "t": 1797016533,
+   "meta": {
+    "professor": "Zaki Anwar Siddiqui",
+    "title": "Slides · Plant parasitic nematodes",
+    "summary": "Slides on plant-parasitic nematodes: morphology, anatomy, life cycle and classification of major genera.",
+    "kind": "slides",
+    "credit": "Prof. Zaki Anwar Siddiqui"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Botany/Sem2/BTMLMJ2112_Plant-Pathology-II/Unit-3/Lecture-Slides_Powdery-Mildew-of-Cucurbits.pdf",
+   "s": 576681,
+   "h": "f30bdc2fa19d6c59e9639e8d011b8b64690045c09e4e62da657fe3214c96a158",
+   "t": 1797016533,
+   "meta": {
+    "professor": "Zaki Anwar Siddiqui",
+    "title": "Slides · Powdery mildew of cucurbits",
+    "summary": "Slides on powdery mildew of cucurbit crops: symptoms, causal pathogen, disease cycle and yield losses.",
+    "kind": "slides",
+    "credit": "Prof. Zaki Anwar Siddiqui"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem4/BTBLMJ4008_Fundamentals-of-Plant-Pathology-and-Nematology/Unit-2/Lecture-Slides_Tobacco-Mosaic-Virus.pdf",
+   "s": 235483,
+   "h": "a5ded282a6b53b4d9a577397ee3d66d2c0352e4b61075d4ea44d76a60d4da884",
+   "t": 1797016533,
+   "meta": {
+    "professor": "Zaki Anwar Siddiqui",
+    "title": "Slides · Tobacco mosaic virus",
+    "summary": "Slides on tobacco mosaic virus: hosts, symptoms, pathogen biology, transmission and management.",
+    "kind": "slides",
+    "credit": "Prof. Zaki Anwar Siddiqui"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem4/BTBLMJ4007_Biology-of-Cryptogams-and-Gymnosperm/Unit-2/Lecture-Slides_White-Rust-of-Crucifers.pdf",
+   "s": 806372,
+   "h": "28ae6970d5846355c4d070543de9f552d49eaccb9621fdbeceb4e2b2466421c8",
+   "t": 1797016533,
+   "meta": {
+    "professor": "Zaki Anwar Siddiqui",
+    "title": "Slides · White rust of crucifers",
+    "summary": "Slides on Albugo candida causing white rust of crucifers: systematic position, mycelium, symptoms, life cycle and management.",
+    "kind": "slides",
+    "credit": "Prof. Zaki Anwar Siddiqui"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Botany/Sem2/BTMLMJ2112_Plant-Pathology-II/Unit-4/Lecture-Slides_Wilt-of-Pigeon-Pea.pdf",
+   "s": 1413724,
+   "h": "15d5e998740b26ebc7d187ee39586f8684668e2df6b896da167ebe3e79c94b93",
+   "t": 1797016533,
+   "meta": {
+    "professor": "Zaki Anwar Siddiqui",
+    "title": "Slides · Wilt of pigeon pea",
+    "summary": "Slides on Fusarium udum wilt of pigeon pea: systematic position, symptoms, disease development and management.",
+    "kind": "slides",
+    "credit": "Prof. Zaki Anwar Siddiqui"
+   }
+  }
+ ]
+}

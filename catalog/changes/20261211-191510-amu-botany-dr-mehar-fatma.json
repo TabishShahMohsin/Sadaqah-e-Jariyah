@@ -1,0 +1,28 @@
+{
+ "id": "20261211-191510-amu-botany-dr-mehar-fatma",
+ "created": "2026-12-11T19:15:10+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Mehar Fatma",
+  "note": "Study material that Dr. Mehar Fatma (Department of Botany, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/2018467689_10077415.pdf, https://api.amu.ac.in/storage/file/study_material/1893043638_10077415.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Sc. (Hons.) Botany (programme id bsc-botany, folder Faculty-of-Life-Sciences/BSc-Botany, 8 semesters); M.Sc. Botany (programme id msc-botany, folder Faculty-of-Life-Sciences/MSc-Botany, 2 semesters). Today's M.Sc. Botany is one year; for old two-year M.A./M.Sc. material (its semesters I-IV), use the M.Sc. course that teaches the same topic, else the 4th-year (Sem7 or Sem8) B.Sc. (Hons.) course that does (the fourth year took over the old M.Sc. first year), never a Sem1-Sem6 course unless no M.Sc. or 4th-year course teaches the topic: then the B.Sc. (Hons.) course that does, saying in the reason that it was old M.A./M.Sc. material. Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem2/BTBLMJ2002_Plant-Ecology-and-Dynamics/Complete-Notes/Class-Notes_Biotic-Factors.pdf",
+   "s": 7175025,
+   "h": "c61f82d48160d54e0b56fdbc8c46913066b473b0bd2cb66b6d1abe041f1d61a7",
+   "t": 1797016510,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Dr. Mehar Fatma)",
+    "professor": "Mehar Fatma",
+    "title": "Notes · Biotic factors and organism interactions",
+    "summary": "Scanned notes on biotic factors: intraspecific and interspecific interactions (pollination, dispersal, grazing, parasitism, symbiosis) and human impact on vegetation.",
+    "kind": "scan-printed",
+    "credit": "Dr. Mehar Fatma"
+   }
+  }
+ ]
+}

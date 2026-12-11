@@ -1,0 +1,73 @@
+{
+ "id": "20261211-191307-amu-mathematics-prof-mohammad-aslam-sidd",
+ "created": "2026-12-11T19:13:07+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Prof. Mohammad Aslam Siddeeque",
+  "note": "Study material that Prof. Mohammad Aslam Siddeeque (Department of Mathematics, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/263525728_10060659.pdf, https://api.amu.ac.in/storage/file/study_material/1636664448_10060659.pdf, https://api.amu.ac.in/storage/file/study_material/166492513_10060659.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Sc. (Hons.) Mathematics (programme id bsc-maths, folder Faculty-of-Science/BSc-Mathematics, 8 semesters); M.Sc. Mathematics (M.A./M.Sc.) (programme id msc-maths, folder Faculty-of-Science/MSc-Mathematics, 2 semesters); M.Sc. Mathematics (M.A./M.Sc., two-year CBCS, older scheme) (programme id msc-maths-cbcs, folder Faculty-of-Science/MSc-Mathematics, 4 semesters). Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem5/MMBSMJ5001_Group-Theory/PYQs-and-Assignments/Z_Assignment-1_2021-22_MMB-552.pdf",
+   "s": 93659,
+   "h": "1bda80442cb1e76b72a54ade3abe2f31220f9365c8fab77e07baa4274d0c6c76",
+   "t": 1797016387,
+   "meta": {
+    "professor": "Mohammad Aslam Siddeeque",
+    "title": "Assignment 1 · Group Theory (MMB-552), 2021-22",
+    "summary": "Assignment sheet for B.A./B.Sc.(H) V Semester Group Theory: identities, homomorphisms, orders of elements, inverses and subgroups.",
+    "kind": "typed",
+    "year": "2021-22",
+    "credit": "Prof. Mohammad Aslam Siddeeque"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem5/MMBSMJ5001_Group-Theory/PYQs-and-Assignments/Z_Assignment-2_2021-22_MMB-552.pdf",
+   "s": 101043,
+   "h": "91b42c4cc8accc74930f5be0337a56394464f169cc6913369fdc16060390a7da",
+   "t": 1797016387,
+   "meta": {
+    "professor": "Mohammad Aslam Siddeeque",
+    "title": "Assignment 2 · Group Theory (MMB-552), 2021-22",
+    "summary": "Assignment sheet on cosets, quotient groups, commutator subgroup, first isomorphism theorem and permutations.",
+    "kind": "typed",
+    "year": "2021-22",
+    "credit": "Prof. Mohammad Aslam Siddeeque"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem5/MMBSMJ5001_Group-Theory/Syllabus/MMBSMJ5001_Syllabus_2021-22.pdf",
+   "s": 282640,
+   "h": "34536710ee40ac94878e89302e60a3a8e2e225eb49981471679c6426c88d6d59",
+   "t": 1797016387,
+   "meta": {
+    "professor": "Mohammad Aslam Siddeeque",
+    "title": "Group Theory (MMB-552) syllabus, B.Sc. V Semester 2021-22",
+    "summary": "Scanned copy of the 2021-22 syllabus for B.Sc. V Semester Group Theory (MMB-552); the image itself could not be read, placed by the file's label.",
+    "kind": "typed",
+    "year": "2021-22",
+    "credit": "Prof. Mohammad Aslam Siddeeque"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Mathematics/Sem2/MMMSMJ2006_Module-Theory-and-Homological-Algebra/Syllabus/MMM-3021_Old-Syllabus_2021-22.pdf",
+   "s": 93914,
+   "h": "1b1645bf1c6d4763b71999fb5d7343ad14b5efec56853c4a6dd56be5e5528036",
+   "t": 1797016387,
+   "meta": {
+    "professor": "Mohammad Aslam Siddeeque",
+    "title": "Homological Algebra and Module Theory (MMM-3021) syllabus, M.Sc. III Semester 2021-22",
+    "summary": "Official Department of Mathematics syllabus (w.e.f. 2020-21) for the optional M.Sc. III Semester course Homological Algebra and Module Theory, MMM-3021.",
+    "kind": "typed",
+    "year": "2021-22",
+    "credit": "Prof. Mohammad Aslam Siddeeque"
+   }
+  }
+ ]
+}

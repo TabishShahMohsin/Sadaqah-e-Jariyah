@@ -1,0 +1,175 @@
+{
+ "id": "20261211-191203-amu-mathematics-dr-ghulam-mohammad",
+ "created": "2026-12-11T19:12:03+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Ghulam Mohammad",
+  "note": "Study material that Dr. Ghulam Mohammad (Department of Mathematics, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/99996100.ppt, https://api.amu.ac.in/storage/file/study_material/99996101.ppt, https://api.amu.ac.in/storage/file/study_material/99996102.ppt). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Sc. (Hons.) Mathematics (programme id bsc-maths, folder Faculty-of-Science/BSc-Mathematics, 8 semesters); M.Sc. Mathematics (programme id msc-maths, folder Faculty-of-Science/MSc-Mathematics, 4 semesters). Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem2/MMBSMJ2001_Advanced-Calculus/PYQs-and-Assignments/Z_Assignment-1_2019-20_Unit-1_MMB-451.pdf",
+   "s": 431354,
+   "h": "39db0b3e08332d40fcafd539cfe0d44ad4c1b194dbc0073f61c2eed6d4f99fbb",
+   "t": 1797016323,
+   "meta": {
+    "professor": "Javid Ali",
+    "title": "Assignment 1 · Unit 1 (2019-20)",
+    "summary": "Assignment sheet on interior/boundary points, domain and range, level curves and ε-δ continuity of functions of several variables.",
+    "kind": "typed",
+    "year": "2019-20",
+    "credit": "Dr. Ghulam Mohammad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem2/MMBSMJ2003_Numerical-Methods/Unit-3/Class-Notes_Unit-3-Part-2_Numerical-Analysis.pdf",
+   "s": 2335396,
+   "h": "da1470d1131261004878a24bf999f6241dc48780ad5ffec8b1658de107425515",
+   "t": 1797016323,
+   "meta": {
+    "professor": "Dr. Ghulam Mohammad",
+    "title": "Unit 3 notes (Part 2) · Numerical Analysis",
+    "summary": "Handwritten notes covering the later part of the numerical differentiation and integration unit.",
+    "kind": "scan-handwritten",
+    "credit": "Dr. Ghulam Mohammad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem3/MMBSMJ3002_Ordinary-Differential-Equations/Unit-1/Notes_Unit-1_2023-24.pdf",
+   "s": 433310,
+   "h": "361a67ee878469e6acf4b95fc79c2863f57af3bc6653d323877ceda8f7049490",
+   "t": 1797016323,
+   "meta": {
+    "author": "Dr. Ghulam Muhammad",
+    "professor": "Dr. Ghulam Muhammad",
+    "title": "Unit 1 notes · Ordinary Differential Equations",
+    "summary": "Lecture notes on first-order ordinary differential equations: preliminaries, definitions, order and degree, and first-order solution methods.",
+    "kind": "typed",
+    "credit": "Dr. Ghulam Mohammad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem3/MMBSMJ3002_Ordinary-Differential-Equations/Unit-2/Notes_Unit-2_2023-24.pdf",
+   "s": 420152,
+   "h": "ff9fa44d073112337f25672b86f5f7fe03309fab859e0d1ad6de3d8f3b04c6c9",
+   "t": 1797016323,
+   "meta": {
+    "author": "Dr. Ghulam Muhammad",
+    "professor": "Dr. Ghulam Muhammad",
+    "title": "Unit 2 notes · Ordinary Differential Equations",
+    "summary": "Lecture notes on higher-order linear differential equations: homogeneous equations, complementary functions and particular integrals.",
+    "kind": "typed",
+    "credit": "Dr. Ghulam Mohammad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem3/MMBSMJ3002_Ordinary-Differential-Equations/Unit-4/Notes_Unit-3_2023-24.pdf",
+   "s": 294900,
+   "h": "1a36ca65fbd31675edccb44eced9d43ce0c8ec0525be1ab79607cc0df9488832",
+   "t": 1797016323,
+   "meta": {
+    "author": "Dr. Ghulam Muhammad",
+    "professor": "Dr. Ghulam Muhammad",
+    "title": "Unit 3 notes · Ordinary Differential Equations (total differential equations)",
+    "summary": "Lecture notes on total (Pfaffian) differential equations, condition of integrability and simultaneous total differential equations.",
+    "kind": "typed",
+    "credit": "Dr. Ghulam Mohammad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem4/MMBSMJ4002_Partial-Differential-Equations/Unit-3/Class-Notes_Unit-2-Classification-of-Second-Order-PDE.pdf",
+   "s": 9386787,
+   "h": "a004e6fe3ddc0f80953cdcf687c8d354fa79b3aafd4606911bae0fcfc42bb89e",
+   "t": 1797016323,
+   "meta": {
+    "professor": "Dr. Ghulam Mohammad",
+    "title": "Unit 2 notes · Classification of second order PDE",
+    "summary": "Scanned handwritten notes on classification of second order partial differential equations (hyperbolic, parabolic, elliptic) and canonical forms.",
+    "kind": "scan",
+    "credit": "Dr. Ghulam Mohammad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem2/MMBSMJ2001_Advanced-Calculus/Syllabus/MMB-451_Old-Syllabus_2019-20_2.pdf",
+   "s": 281165,
+   "h": "b123008d50dec87734ee2feef230bae9f79047942f2259c48678c78ca978344c",
+   "t": 1797016323,
+   "meta": {
+    "title": "Advanced Calculus — old syllabus (MMB-451, 2019-20)",
+    "summary": "Official B.Sc. IV Semester syllabus (2019-20) of Advanced Calculus, course MMB-451, with objectives and outcomes.",
+    "kind": "typed",
+    "year": "2019-20",
+    "credit": "Dr. Ghulam Mohammad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem4/MMBSMJ4002_Partial-Differential-Equations/Unit-2/Notes_Unit-2_Part-A_MMB-452.pdf",
+   "s": 168716,
+   "h": "2115475ebbff0bc1e471626e610114054006167e5c20857d103546485f9aaa66",
+   "t": 1797016323,
+   "meta": {
+    "author": "Dr. Aftab Alam",
+    "professor": "Dr. Aftab Alam",
+    "title": "Unit 2 notes (Part A) · Partial Differential Equations",
+    "summary": "Typed notes on Cauchy's method of characteristics for first-order PDEs and compatible systems of first order partial differential equations.",
+    "kind": "typed",
+    "credit": "Dr. Ghulam Mohammad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem4/MMBSMJ4002_Partial-Differential-Equations/Unit-3/Notes_Unit-3_Part-A_Partial-Differential-Equations.pdf",
+   "s": 6335297,
+   "h": "da364031923fffec79d882322d374552edb4f800691c5e63d2123add4b1fa567",
+   "t": 1797016323,
+   "meta": {
+    "professor": "Dr. Ghulam Mohammad",
+    "title": "Unit 3 notes (Part A) · Partial Differential Equations",
+    "summary": "Scanned notes for the second order partial differential equations unit (Part A).",
+    "kind": "scan",
+    "credit": "Dr. Ghulam Mohammad"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering/_Old-Syllabus-Subjects/AM252_Higher-Mathematics-II/Unit-3/Lecture-3_Divided-Differences.pdf",
+   "meta": {
+    "credit": "AMUPedia, Dr. Ghulam Mohammad",
+    "aka": [
+     "Numerical Analysis Unit 2 Part D.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering/_Old-Syllabus-Subjects/AM252_Higher-Mathematics-II/Unit-3/Lecture-4_Numerical-Differentiation-and-Integration.pdf",
+   "meta": {
+    "credit": "AMUPedia, Dr. Ghulam Mohammad",
+    "aka": [
+     "Numerical Analysis Unit 3 Part 1.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem3/MMB352_Ordinary-Differential-Equations/Syllabus/MMB352_Syllabus_2019-20.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Abdur Raheem, Dr. Ghulam Mohammad",
+    "aka": [
+     "Syllabus of ODE.pdf",
+     "Syllabus of Ordinary Differential Equation.pdf"
+    ]
+   }
+  }
+ ]
+}

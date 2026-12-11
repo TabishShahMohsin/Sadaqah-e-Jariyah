@@ -1,0 +1,97 @@
+{
+ "id": "20261211-191317-amu-mathematics-prof-rais-ahmad",
+ "created": "2026-12-11T19:13:17+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Prof. Rais Ahmad",
+  "note": "Study material that Prof. Rais Ahmad (Department of Mathematics, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/1365154043_602.pdf, https://api.amu.ac.in/storage/file/study_material/1683381755_602.pdf, https://api.amu.ac.in/storage/file/study_material/978250796_602.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Sc. (Hons.) Mathematics (programme id bsc-maths, folder Faculty-of-Science/BSc-Mathematics, 8 semesters); M.Sc. Mathematics (M.A./M.Sc.) (programme id msc-maths, folder Faculty-of-Science/MSc-Mathematics, 2 semesters); M.Sc. Mathematics (M.A./M.Sc., two-year CBCS, older scheme) (programme id msc-maths-cbcs, folder Faculty-of-Science/MSc-Mathematics, 4 semesters). Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Mathematics/Sem1/MMMSMJ1007_Measure-Theory/Syllabus/Aims-and-Objectives_Measure-Theory.pdf",
+   "s": 406355,
+   "h": "4c06b133631f1c9eba9529f5a252371d41420ece9f06bf6916c3ef0402b511fa",
+   "t": 1797016397,
+   "meta": {
+    "professor": "Rais Ahmad",
+    "title": "Aims and Objectives of Measure Theory",
+    "summary": "Course objectives and expected learning outcomes of the Measure Theory course, with knowledge, reflection and transferable-skill outcomes.",
+    "kind": "typed",
+    "credit": "Prof. Rais Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Mathematics/Sem1/MMMSMJ1007_Measure-Theory/Syllabus/MMM-2002_Old-Syllabus.pdf",
+   "s": 285629,
+   "h": "e2342ee4514a92cb0610a338ef7d5b811c2a0f1d4a61d5d83727bc15b295b22c",
+   "t": 1797016397,
+   "meta": {
+    "professor": "Rais Ahmad",
+    "title": "Measure Theory syllabus (MMM-2002), revised by Prof. Rais Ahmad",
+    "summary": "Old-scheme M.A./M.Sc. I Semester Measure Theory syllabus (MMM-2002) covering set functions, Lebesgue measure and integration, and abstract measure.",
+    "kind": "scan-printed",
+    "credit": "Prof. Rais Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Mathematics/Sem1/MMMSMJ1007_Measure-Theory/Unit-1/Class-Notes_Unit-1_Measure-Theory.pdf",
+   "s": 2960445,
+   "h": "9564333fc0c42ca26b06132aa04ec981269247c0f424871bb8801a829efc8e8a",
+   "t": 1797016397,
+   "meta": {
+    "professor": "Rais Ahmad",
+    "title": "Unit 1 notes · Lebesgue measure",
+    "summary": "Handwritten notes for Unit 1 of Measure Theory on Lebesgue outer measure, measurable sets and measurable functions.",
+    "kind": "scan-handwritten",
+    "credit": "Prof. Rais Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Mathematics/Sem1/MMMSMJ1007_Measure-Theory/Unit-2/Class-Notes_Unit-2_Lebesgue-Integral.pdf",
+   "s": 266739,
+   "h": "66b87dd99b216996454e832a94d0c054c2322d81864b5dc79a9b4ea1b127d7fc",
+   "t": 1797016397,
+   "meta": {
+    "professor": "Rais Ahmad",
+    "title": "Unit 2 notes · Lebesgue integral",
+    "summary": "Typed Unit 2 notes beginning with monotonic functions and leading into the Riemann and Lebesgue integral, differentiable functions and convergence theorems.",
+    "kind": "typed",
+    "credit": "Prof. Rais Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Mathematics/Sem1/MMMSMJ1007_Measure-Theory/Unit-3/Class-Notes_Unit-3_Abstract-Measure.pdf",
+   "s": 206831,
+   "h": "3c246db97facb1d04a5f9720f95182dd2692a2ed705b546d448674c9ad29fd4e",
+   "t": 1797016397,
+   "meta": {
+    "professor": "Rais Ahmad",
+    "title": "Unit 3 notes · Abstract measure",
+    "summary": "Typed Unit 3 notes on rings and σ-rings, measures, extension of a measure and outer measures.",
+    "kind": "typed",
+    "credit": "Prof. Rais Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Mathematics/Sem1/MMMSMJ1007_Measure-Theory/Unit-4/Class-Notes_Unit-4-Spaces-of-Lebesgue-Integrable-Functions.pdf",
+   "s": 188690,
+   "h": "8ac45e402375ee16d4e3d1074c43ba8db4f83de6f8b5110108fd5f75266da122",
+   "t": 1797016397,
+   "meta": {
+    "professor": "Rais Ahmad",
+    "title": "Unit 4 notes · Spaces of Lebesgue integrable functions",
+    "summary": "Typed Unit 4 notes on Lp-spaces, conjugate numbers, norms, and Hölder and Minkowski inequalities.",
+    "kind": "typed",
+    "credit": "Prof. Rais Ahmad"
+   }
+  }
+ ]
+}

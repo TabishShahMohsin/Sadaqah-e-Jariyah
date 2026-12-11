@@ -1,0 +1,406 @@
+{
+ "id": "20261211-180924-amu-geology-dr-mohammad-irfan-ahmad",
+ "created": "2026-12-11T18:09:24+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Mohammad Irfan Ahmad",
+  "note": "Study material that Dr. Mohammad Irfan Ahmad (Department of Geology, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/2446.pdf, https://api.amu.ac.in/storage/file/study_material/2975.pdf, https://api.amu.ac.in/storage/file/study_material/1968.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Sc. (Hons.) Geology (programme id bsc-geology, folder Faculty-of-Science/BSc-Geology, 8 semesters); M.Sc. Applied Geology (programme id msc-geology, folder Faculty-of-Science/MSc-Geology, 2 semesters); M.Sc. Applied Geology (Hydrogeology) (programme id msc-hydrogeology, folder Faculty-of-Science/MSc-Geology, 2 semesters). Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem6/GLBSMJ6002_Energy-Resources-and-Mineral-Exploration/Unit-3/Lecture-Slides_Airborne-Geophysical-Methods.pdf",
+   "s": 673823,
+   "h": "a415efbee78ebae4e415566e89c362b5ff54d3f7fbe2aa52d41d579ba8ba95d9",
+   "t": 1797012564,
+   "meta": {
+    "professor": "Mohammad Irfan Ahmad",
+    "title": "Unit 3 · Airborne geophysical methods",
+    "summary": "Exploration geophysics: airborne versus ground surveys, principles and interpretation of subsurface geology.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Irfan Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem1/GLBSGE1004_Fundamentals-of-Geology/Unit-3/Lecture-Slides_Formation-of-Metamorphic-Rocks.pdf",
+   "s": 3234353,
+   "h": "9783c1932b1c8c7f16d9219712f5fcef98d24bda99b62f01fd756e9b3f7df47d",
+   "t": 1797012564,
+   "meta": {
+    "professor": "Mohammad Irfan Ahmad",
+    "title": "Unit 3 · Formation of metamorphic rocks",
+    "summary": "Metamorphism by heat and pressure, contact and regional metamorphism, foliated and non-foliated metamorphic rocks.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Irfan Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Geology/Electives/GLMSMJ1E09_Exploration-Geology/Unit-1/Lecture-Slides_Mineral-Deposits-and-Exploration.pdf",
+   "s": 932614,
+   "h": "f7611b1af65079d6c7a000dd1258fd79fc0d02d0831bb6c4e7b575b517137ec9",
+   "t": 1797012564,
+   "meta": {
+    "professor": "Mohammad Irfan Ahmad",
+    "title": "Mineral deposits and exploration",
+    "summary": "Definitions of mineral, ore and ore deposit, beneficiation and the economics of mineral deposits.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Irfan Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem6/GLBSMJ6002_Energy-Resources-and-Mineral-Exploration/Unit-3/Lecture-Slides_Ground-Surface-Geophysical-Methods.pdf",
+   "s": 1835906,
+   "h": "6d42b941d0f5da9127d8db0dc633398603dd2ed094904354bda2c848a8a3c039",
+   "t": 1797012564,
+   "meta": {
+    "professor": "Mohammad Irfan Ahmad",
+    "title": "Unit 3 · Ground-surface geophysical methods",
+    "summary": "Gravity, magnetic, electrical and seismic ground methods used in mineral exploration.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Irfan Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Geology/Electives/GLMSMJ1E09_Exploration-Geology/Unit-4/Lecture-Slides_Common-Depth-Point-Method.pdf",
+   "s": 217431,
+   "h": "0fc803d568c5fd5f5df4ff62b6ff45b784af7d4e6d4ec59b1abe9220ad93cfdf",
+   "t": 1797012564,
+   "meta": {
+    "professor": "Mohammad Irfan Ahmad",
+    "title": "Common depth point (CDP) method",
+    "summary": "CMP/CDP gathers, fold of coverage and enhancing signal-to-noise ratio in reflection seismic surveys (old M.Sc. Paper M-9, Unit IV).",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Irfan Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Geology/Electives/GLMSMJ1E09_Exploration-Geology/Unit-4/Lecture-Slides_Well-Logging-Instruments-and-Techniques.pdf",
+   "s": 629865,
+   "h": "40f5dc14a9f26e3fe5b4af0bb595a799bc0796af852f665bf9237b3ccf3ace3c",
+   "t": 1797012564,
+   "meta": {
+    "professor": "Mohammad Irfan Ahmad",
+    "title": "Well logging instruments and techniques",
+    "summary": "Wireline logging tools, acquisition and recording of a physical parameter against depth in a borehole.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Irfan Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem6/GLBSMJ6002_Energy-Resources-and-Mineral-Exploration/Unit-3/Lecture-Slides_Methods-of-Drilling.pdf",
+   "s": 2097873,
+   "h": "c14f8ac3838824988b95daaf122236e47627cb4c5a2dea3cabefa0db5f9e6b25",
+   "t": 1797012564,
+   "meta": {
+    "professor": "Mohammad Irfan Ahmad",
+    "title": "Unit 3 · Methods of drilling",
+    "summary": "Purposes of drilling and types of drill mechanisms used to bore holes in exploration.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Irfan Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Geology/Electives/GLMSMJ1E09_Exploration-Geology/Unit-4/Lecture-Slides_Borehole-Environment.pdf",
+   "s": 2253531,
+   "h": "6917989f541f2961a28d33758d5fbb068dc93803cc1f873393cf95ca4ae4e052",
+   "t": 1797012564,
+   "meta": {
+    "professor": "Mohammad Irfan Ahmad",
+    "title": "Borehole environment",
+    "summary": "Borehole purposes and the borehole environment for geophysical logging (old M.Sc. Paper M-9, Unit III).",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Irfan Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem6/GLBSMJ6002_Energy-Resources-and-Mineral-Exploration/Unit-3/Lecture-Slides_Methods-of-Sampling.pdf",
+   "s": 51375,
+   "h": "084a743e7b9b5e221aab54eeb6ac826a0a89f32faa5537c9520716ce5241e955",
+   "t": 1797012564,
+   "meta": {
+    "professor": "Mohammad Irfan Ahmad",
+    "title": "Unit 3 · Methods of sampling",
+    "summary": "Sampling of mineral deposits for resource evaluation and ore-grade control: types of sampling.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Irfan Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem6/GLBSMJ6002_Energy-Resources-and-Mineral-Exploration/Unit-3/Lecture-Slides_Assaying-and-Ore-Reserve-Estimation.pdf",
+   "s": 259559,
+   "h": "6c47a762597bf2741f5c5eac47bfb1018966465edc5c12d49de9054767f0ed84",
+   "t": 1797012564,
+   "meta": {
+    "professor": "Mohammad Irfan Ahmad",
+    "title": "Unit 3 · Assaying and ore reserve estimation",
+    "summary": "Estimation of ore quantity, grade and tonnage and assaying after a deposit is proved by exploration.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Irfan Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem6/GLBSMJ6002_Energy-Resources-and-Mineral-Exploration/Unit-3/Lecture-Slides_Various-Methods-of-Well-Logging.pdf",
+   "s": 629888,
+   "h": "ec8c6e042a3fb5112334b82d31476e6501ead800559aebcd35df07556ecc2075",
+   "t": 1797012564,
+   "meta": {
+    "professor": "Mohammad Irfan Ahmad",
+    "title": "Unit 3 · Various methods of well logging",
+    "summary": "Definition of well logging and the methods of logging a borehole, with logging tools.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Irfan Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem6/GLBSMJ6002_Energy-Resources-and-Mineral-Exploration/Unit-3/Lecture-Slides_Geobotanical-and-Geochemical-Exploration.pdf",
+   "s": 74973,
+   "h": "60ed6042b1b83bd1dbd9c05851ec3f48df6a3495d309267080f9f941014a50e0",
+   "t": 1797012564,
+   "meta": {
+    "professor": "Mohammad Irfan Ahmad",
+    "title": "Unit 3 · Geobotanical and geochemical methods of exploration",
+    "summary": "Plant-based indicators (dwarfism, gigantism, chlorosis, mutation) and geochemical methods of mineral exploration.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Irfan Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem6/GLBSMJ6001_Metamorphic-Petrology-and-Geochemistry/Unit-2/Lecture-Slides_Metamorphism-and-Plate-Tectonics.pdf",
+   "s": 940414,
+   "h": "d32fc5ec5d3fa4ad36ed28cf33a760d070baa53cf2e88ab1eac4c29ab64bbdf5",
+   "t": 1797012564,
+   "meta": {
+    "professor": "Mohammad Irfan Ahmad",
+    "title": "Unit 2 · Metamorphism in relation to plate tectonics; paired metamorphic belts",
+    "summary": "Metamorphism at convergent, divergent and transform plate margins, paired metamorphic belts and Rosenbusch's thermal zones (old Paper B9).",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Irfan Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem6/GLBSMJ6001_Metamorphic-Petrology-and-Geochemistry/Unit-2/Lecture-Slides_Regional-Metamorphism-of-Pelitic-Rocks.pdf",
+   "s": 602215,
+   "h": "48345e425b15d0b0c0c3abf19f654547d60d79609937cccb01f9d884bac27501",
+   "t": 1797012564,
+   "meta": {
+    "professor": "Mohammad Irfan Ahmad",
+    "title": "Unit 2 · Regional metamorphism of pelitic rocks",
+    "summary": "Protolith groups and the regional metamorphism of pelitic/argillaceous rocks (old Paper B9, Unit 2).",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Irfan Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem1/GLBSMJ1001_Earth-System-Science/Unit-3/Lecture-Slides_Orogeny-and-Mountain-Building-Processes.pdf",
+   "s": 944395,
+   "h": "e4fbf809c62a0c876de76df6d2902b5015c17cdf5f389e25d84d70a436361a17",
+   "t": 1797012564,
+   "meta": {
+    "professor": "Mohammad Irfan Ahmad",
+    "title": "Unit 3 slides · Orogeny and Mountain Building Processes",
+    "summary": "Slides on orogeny: mountain building by collision of tectonic plates, continental, oceanic-continental and ocean-ocean collision, and orogenic belts.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Irfan Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem1/GLBSMJ1001_Earth-System-Science/Unit-3/Lecture-Slides_Principles-of-Geodesy.pdf",
+   "s": 254665,
+   "h": "763d83b4610a18af7b34bd75023b26a72c2ee6eff5a0749b1b4ff29eceddeece",
+   "t": 1797012564,
+   "meta": {
+    "professor": "Mohammad Irfan Ahmad",
+    "title": "Unit 3 slides · Principles of Geodesy",
+    "summary": "Slides defining geodesy, its types and uses, reference systems, map projections, geoid models and global navigation networks.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Irfan Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem5/GLBSMJ5P06_LAB-VI-GLBSMJ5001-5002-and-5003/Records/Maps_Structural-Geology-Lab.pdf",
+   "s": 5348171,
+   "h": "843daca33a39547cf2079e9f854a256a23ebbbce1019110207a7c5331267b2d0",
+   "t": 1797012564,
+   "meta": {
+    "author": "Mohammad Irfan Ahmad",
+    "title": "Structural Geology Lab · maps (handwritten record)",
+    "summary": "Handwritten solutions to structural geology map exercises: profile sections and interpretation of folds and faults.",
+    "kind": "scan-handwritten",
+    "credit": "Dr. Mohammad Irfan Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem6/GLBSMJ6001_Metamorphic-Petrology-and-Geochemistry/Unit-1/Lecture-Slides_Texture-and-Structures-of-Metamorphic-Rocks.pdf",
+   "s": 6360010,
+   "h": "a52d4682e19b605a61cdddb52b1584a1a83ca84bbeeb8c4008a0f8dde7151cd1",
+   "t": 1797012564,
+   "meta": {
+    "professor": "Mohammad Irfan Ahmad",
+    "title": "Unit 1 slides · Texture and structures of metamorphic rocks",
+    "summary": "Slides on fabric, texture and structures of metamorphic rocks, foliated and non-foliated types, and their significance.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Irfan Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem6/GLBSMJ6001_Metamorphic-Petrology-and-Geochemistry/Unit-1/Lecture-Slides_Agents-and-Types-of-Metamorphism.pdf",
+   "s": 2562398,
+   "h": "212e74b52c9895f3207d37c881696e3c3305c1be3b344772e9f2f412dd00b95a",
+   "t": 1797012564,
+   "meta": {
+    "professor": "Mohammad Irfan Ahmad",
+    "title": "Unit 1 slides · Agents and types of metamorphism",
+    "summary": "Slides on the processes, agents (heat, pressure, fluids) and types of metamorphism.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Irfan Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem6/GLBSMJ6001_Metamorphic-Petrology-and-Geochemistry/Unit-1/Lecture-Slides_Barrovian-Zones-and-Isograd-Mapping_2020-21.pdf",
+   "s": 833773,
+   "h": "6901dedc98b24bfd2dc13129efeb09275a4ac939377e8c5c2b3bc892b91ea9d1",
+   "t": 1797012564,
+   "meta": {
+    "professor": "Mohammad Irfan Ahmad",
+    "title": "Unit 1 slides · Barrovian zones of regional metamorphism and isograd mapping",
+    "summary": "Slides on metamorphic grade and index minerals, Barrovian zones of regional metamorphism and the principles of isograd mapping.",
+    "kind": "slides",
+    "year": "2020-21",
+    "credit": "Dr. Mohammad Irfan Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem6/GLBSMJ6001_Metamorphic-Petrology-and-Geochemistry/Unit-1/Lecture-Slides_Contact-Aureole-and-Contact-Metamorphism-of-Carbonate-Rocks.pdf",
+   "s": 425477,
+   "h": "3493830ebdc5fbad6e306e8ebabe4caa008d6c83251cff7a99eccd87e14fe2dd",
+   "t": 1797012564,
+   "meta": {
+    "professor": "Mohammad Irfan Ahmad",
+    "title": "Unit 1 slides · Contact aureole and contact metamorphism of carbonate rocks",
+    "summary": "Slides on contact aureoles around igneous intrusions and the zones of contact metamorphism developed in carbonate rocks.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Irfan Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Geology/Sem2/GLMSMJ2007_Geochemistry-and-Economic-Geology/Unit-4/Lecture-Slides_Rock-Mechanics.pdf",
+   "s": 1059148,
+   "h": "1d64fad14bdb7b435eaa2db27d886f7c3ba993cd09dc449b3826b50b1187a1b4",
+   "t": 1797012564,
+   "meta": {
+    "professor": "Mohammad Irfan Ahmad",
+    "title": "Unit 4 slides · Rock mechanics",
+    "summary": "Slides on the mechanical properties and behaviour of rocks and their role in mining method selection, slope design and support.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Irfan Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Geology/Electives/GLMSMJ1E09_Exploration-Geology/Unit-1/Lecture-Slides_Planning-Exploration-and-Exploratory-Mining.pdf",
+   "s": 3398113,
+   "h": "126b7707d7b83b7cc051766a7f1b1c48d833b0e1bae0e41dcc2c683e08fc403b",
+   "t": 1797012564,
+   "meta": {
+    "professor": "Mohammad Irfan Ahmad",
+    "title": "Unit 1 slides · Planning, exploration and exploratory mining of mineral deposits",
+    "summary": "Slides on ore and ore deposits, grade and assaying, permits, and planning exploration and exploratory mining of surface and underground deposits.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Irfan Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Geology/Electives/GLMSMJ1E09_Exploration-Geology/Unit-1/Lecture-Slides_Mining-Operations-and-Placer-Deposit-Exploration.pdf",
+   "s": 1496150,
+   "h": "f56c090a829ec303188871976d64a1ac35f676067b7d3cf109b77a9a01709859",
+   "t": 1797012564,
+   "meta": {
+    "professor": "Mohammad Irfan Ahmad",
+    "title": "Unit 1 slides · Cycles of mining operations and exploration for placer deposits",
+    "summary": "Slides on prospecting versus exploration, the cycle of surface and underground mining operations and exploration for placer deposits.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Irfan Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Geology/Electives/GLMSMJ1E09_Exploration-Geology/Unit-1/Lecture-Slides_Open-Pit-and-Ocean-Bottom-Mining.pdf",
+   "s": 1100975,
+   "h": "69aa4009eefad36c0fa87eb1fb11562e2ef221d07b3cf6cc6494435557c94009",
+   "t": 1797012564,
+   "meta": {
+    "professor": "Mohammad Irfan Ahmad",
+    "title": "Unit 1 slides · Open-pit mining and ocean bottom mining",
+    "summary": "Slides on open-pit surface mining — layout, blasting, recovery and economics — and on mining of ocean-bottom deposits.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Irfan Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Geology/Electives/GLMSMJ1E09_Exploration-Geology/Unit-1/Lecture-Slides_Types-of-Drilling-Methods.pdf",
+   "s": 1780868,
+   "h": "0d6413842cee44005683c460fb2b0e5c88b8528bd7b9a4b02875bb1dee2b01a1",
+   "t": 1797012564,
+   "meta": {
+    "professor": "Mohammad Irfan Ahmad",
+    "title": "Unit 1 slides · Types of drilling methods",
+    "summary": "Slides on purposes of drilling and the main borehole drilling methods, their depth capability, samples, cost and penetration rates.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Irfan Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Geology/Sem2/GLMSMJ2006_Geospatial-Science-and-Environmental-Hazards/Unit-4/Lecture-Slides_Mining-Hazards-Inundation-Fire-and-Rock-Burst.pdf",
+   "s": 1001900,
+   "h": "c84621ad8f178de3b46e43af12252389ed620f348be94e5b63b8bd777dff6735",
+   "t": 1797012564,
+   "meta": {
+    "professor": "Mohammad Irfan Ahmad",
+    "title": "Unit 4 slides · Mining hazards: inundation, fire and rock burst",
+    "summary": "Slides on hazards faced in mines: cave-ins, rock fall, gas explosions, fires, inundation, rock bursts and their mitigation.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Irfan Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem5/GLBSMJ5P06_LAB-VI-GLBSMJ5001-5002-and-5003/Records/Maps-1-and-2_Structural-Geology-Lab.pdf",
+   "s": 1963560,
+   "h": "7c0b3df4694cc172f6c43e409f4f3e9e44bc3ad71f6a4980515c2eb1e3fa40e7",
+   "t": 1797012564,
+   "meta": {
+    "author": "Mohammad Irfan Ahmad",
+    "title": "Structural Geology Lab · maps 1 and 2 (handwritten record)",
+    "summary": "Two handwritten solved geological map exercises for the Structural Geology lab.",
+    "kind": "scan-handwritten",
+    "credit": "Dr. Mohammad Irfan Ahmad"
+   }
+  }
+ ]
+}

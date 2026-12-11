@@ -1,0 +1,97 @@
+{
+ "id": "20261211-180922-amu-geology-dr-mohammad-adnan-quasim",
+ "created": "2026-12-11T18:09:22+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Mohammad Adnan Quasim",
+  "note": "Study material that Dr. Mohammad Adnan Quasim (Department of Geology, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/745754167_10077402.pdf, https://api.amu.ac.in/storage/file/study_material/311954633_10077402.pdf, https://api.amu.ac.in/storage/file/study_material/1218493971_10077402.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Sc. (Hons.) Geology (programme id bsc-geology, folder Faculty-of-Science/BSc-Geology, 8 semesters); M.Sc. Applied Geology (programme id msc-geology, folder Faculty-of-Science/MSc-Geology, 2 semesters); M.Sc. Applied Geology (Hydrogeology) (programme id msc-hydrogeology, folder Faculty-of-Science/MSc-Geology, 2 semesters). Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem5/GLBSMJ5001_Igneous-and-Sedimentary-Petrology/Unit-4/Lecture-Slides_Classification-of-Carbonate-Rocks.pdf",
+   "s": 1352379,
+   "h": "68764eb65cd7386a3f683c1d36aac8b08ad523ec0d29a73be5c39521970cdc88",
+   "t": 1797012562,
+   "meta": {
+    "professor": "M. Adnan Quasim",
+    "title": "Classification of carbonate rocks",
+    "summary": "Slides on carbonate rock classification systems: grain size (calcirudite, calcarenite, calcilutite), Folk's compositional scheme and Dunham's textural classification.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Adnan Quasim"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem3/GLBSMJ3002_Paleobiology/Unit-1/Lecture-Slides_Fossils-and-Identification.pdf",
+   "s": 769950,
+   "h": "b37ef2e9c903d417d1009660ce3a6bf7a7e4b4d2a4535825d41e1ba84893583f",
+   "t": 1797012562,
+   "meta": {
+    "professor": "M. Adnan Quasim",
+    "title": "Fossils and their identification",
+    "summary": "Slides defining fossils, fossilization and the methods and criteria used to identify and describe fossil remains.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Adnan Quasim"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem5/GLBSMJ5001_Igneous-and-Sedimentary-Petrology/Unit-4/Lecture-Slides_Heavy-Minerals-and-Significance.pdf",
+   "s": 949396,
+   "h": "4c5d9f1246a48f14a2f2ef0cc3f2ef776b69e5790060039ebc0c90d9c37a7ded",
+   "t": 1797012562,
+   "meta": {
+    "professor": "M. Adnan Quasim",
+    "title": "Heavy minerals and their significance",
+    "summary": "Slides on heavy accessory minerals in sediments: specific gravity, separation by heavy liquids and their geological significance.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Adnan Quasim"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem5/GLBSMJ5001_Igneous-and-Sedimentary-Petrology/Unit-4/Lecture-Slides_Origin-of-Carbonates.pdf",
+   "s": 2962259,
+   "h": "5710d3fe306482a63fd3e92e39030e6db7933bb2201330c650710518e843e941",
+   "t": 1797012562,
+   "meta": {
+    "professor": "M. Adnan Quasim",
+    "title": "Origin of carbonates",
+    "summary": "Slides on the origin of carbonate rocks and sediments, their geological distribution, Precambrian dolomites and stromatolites and carbonate deposition.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Adnan Quasim"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem5/GLBSMJ5001_Igneous-and-Sedimentary-Petrology/Unit-4/Lecture-Slides_Sandstone-Framework-Mineralogy.pdf",
+   "s": 3890443,
+   "h": "e7a02292cce39253c878ef6aacf0488e3074ea2a39d9adf77e6c396f556a081a",
+   "t": 1797012562,
+   "meta": {
+    "professor": "M. Adnan Quasim",
+    "title": "Sandstone: framework mineralogy",
+    "summary": "Slides on the framework grains, matrix and cements of sandstones, their origin from weathering and the minerals that dominate sandstone composition.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Adnan Quasim"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geology/Sem5/GLBSMJ5001_Igneous-and-Sedimentary-Petrology/Unit-4/Lecture-Slides_Sandstone-Classification-and-Origin.pdf",
+   "s": 849494,
+   "h": "659281c76bb328b306c10627fb52bdd57af779467300f100259de50eb9e7a65e",
+   "t": 1797012562,
+   "meta": {
+    "professor": "M. Adnan Quasim",
+    "title": "Sandstone: classification and origin",
+    "summary": "Slides on sandstone classification (Friedman and others), matrix content and the origin of sandstones from framework grains.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Adnan Quasim"
+   }
+  }
+ ]
+}

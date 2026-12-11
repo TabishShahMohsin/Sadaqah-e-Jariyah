@@ -1,0 +1,388 @@
+{
+ "id": "20261211-191238-amu-mathematics-dr-musavvir-ali-p4",
+ "created": "2026-12-11T19:12:38+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Musavvir Ali",
+  "note": "Study material that Dr. Musavvir Ali (Department of Mathematics, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/1061844939_10055793.pdf, https://api.amu.ac.in/storage/file/study_material/472442852_10055793.pdf, https://api.amu.ac.in/storage/file/study_material/1065574651_10055793.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Sc. (Hons.) Mathematics (programme id bsc-maths, folder Faculty-of-Science/BSc-Mathematics, 8 semesters); M.Sc. Mathematics (M.A./M.Sc.) (programme id msc-maths, folder Faculty-of-Science/MSc-Mathematics, 2 semesters); M.Sc. Mathematics (M.A./M.Sc., two-year CBCS, older scheme) (programme id msc-maths-cbcs, folder Faculty-of-Science/MSc-Mathematics, 4 semesters). Today's M.Sc. Mathematics (M.A./M.Sc.) is one year; for old two-year M.A./M.Sc. material (its semesters I-IV), use the M.Sc. course that teaches the same topic, else the 4th-year (Sem7 or Sem8) B.Sc. (Hons.) course that does (the fourth year took over the old M.Sc. first year), never a Sem1-Sem6 course unless no M.Sc. or 4th-year course teaches the topic: then the B.Sc. (Hons.) course that does, saying in the reason that it was old M.A./M.Sc. material. Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem4/MMBSMJ4001_Linear-Algebra/Unit-1/Class-Notes_Vector-Spaces-Part-04.pdf",
+   "s": 11009451,
+   "h": "5d474378b3ee17326785a19665dd22e10ab10f3480d87a112a96a8830e08b7dc",
+   "t": 1797016358,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Musavvir Ali",
+    "title": "Linear Algebra lecture notes 4 · Vector spaces",
+    "summary": "Handwritten lecture notes 4 on vector spaces (MMB453 teaching plan), part of the Unit 1 series.",
+    "kind": "scan-handwritten",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem4/MMBSMJ4001_Linear-Algebra/Unit-1/Class-Notes_Linear-Combinations-and-Span-Part-05.pdf",
+   "s": 1999433,
+   "h": "c72747ba8c9beadb975b01b6ed343da7cfdfe696ddff838f2d5ecca7ada1fca5",
+   "t": 1797016358,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Musavvir Ali",
+    "title": "Linear Algebra lecture notes 5 · Linear combinations and span",
+    "summary": "Handwritten notes on linear combinations, the span of a set and the subspace spanned by a set.",
+    "kind": "scan-handwritten",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem4/MMBSMJ4001_Linear-Algebra/Unit-1/Class-Notes_Vector-Spaces-Part-06b.pdf",
+   "s": 4587370,
+   "h": "c4d489c603bb1ab3ad05ff65e5e4d272e30be68f18ab271c021ef6316b21361c",
+   "t": 1797016358,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Musavvir Ali",
+    "title": "Linear Algebra lecture notes 6 (part 2) · Vector spaces",
+    "summary": "Handwritten notes, second part of lecture 6 in the vector-space unit.",
+    "kind": "scan-handwritten",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem4/MMBSMJ4001_Linear-Algebra/Unit-1/Class-Notes_Vector-Spaces-Part-06a.pdf",
+   "s": 3839548,
+   "h": "51169a5829461435aded8bb117c6e58c76b2bfd366bd14150df7226b9cd313a0",
+   "t": 1797016358,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Musavvir Ali",
+    "title": "Linear Algebra lecture notes 6 (part 1) · Vector spaces",
+    "summary": "Handwritten notes, first part of lecture 6 in the vector-space unit.",
+    "kind": "scan-handwritten",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem4/MMBSMJ4001_Linear-Algebra/Unit-1/Class-Notes_Basis-and-Dimension-Part-07a.pdf",
+   "s": 1395928,
+   "h": "67ae4b35bd578261ae70d3b5b156202610818365bfde4c179750b5da88f3d49a",
+   "t": 1797016358,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Musavvir Ali",
+    "title": "Linear Algebra lecture notes 7 (part 1) · Basis of a vector space",
+    "summary": "Handwritten notes giving bases and dimension of vector spaces with worked examples.",
+    "kind": "scan-handwritten",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem4/MMBSMJ4001_Linear-Algebra/Unit-1/Class-Notes_Coordinates-and-Dimension-Part-07c.pdf",
+   "s": 1056785,
+   "h": "2a6320f00cfaf8fcaccbe5a4640ba004ddfc084d9e5c5eb6d4e18b557667ab08",
+   "t": 1797016358,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Musavvir Ali",
+    "title": "Linear Algebra lecture notes 7 (part 3) · Coordinates and dimension theorems",
+    "summary": "Handwritten notes on coordinates of a vector relative to an ordered basis and dimension theorems.",
+    "kind": "scan-handwritten",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem4/MMBSMJ4001_Linear-Algebra/Unit-1/Class-Notes_Basis-and-Dimension-Part-07b.pdf",
+   "s": 535908,
+   "h": "8b90eb7b6ab167c70be359ba626c12149e9f5e4dfb0ab8bb64f0ad81750c5c72",
+   "t": 1797016358,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Musavvir Ali",
+    "title": "Linear Algebra lecture notes 7 (part 2) · Basis and dimension theorems",
+    "summary": "Handwritten notes on showing a set is a basis and on dimension theorems for subspaces.",
+    "kind": "scan-handwritten",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem4/MMBSMJ4001_Linear-Algebra/Unit-1/Class-Notes_Unit-1_Vector-Spaces-End.pdf",
+   "s": 13661727,
+   "h": "02219b00c797b0f617b9dd34558a6df78286571b755121c559b0e1bfc1b5aaf6",
+   "t": 1797016358,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Musavvir Ali",
+    "title": "Linear Algebra lecture notes 8 · End of Unit 1 (vector spaces)",
+    "summary": "Handwritten notes completing Unit 1 on vector spaces, subspaces, basis and dimension.",
+    "kind": "scan-handwritten",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem4/MMBSMJ4001_Linear-Algebra/Unit-2/Class-Notes_Linear-Transformations-Part-09-11.pdf",
+   "s": 2975528,
+   "h": "07d61e8f66b396a1ca6a43dae56b7e67d81e8ec6844955d6a54e1e40d816723c",
+   "t": 1797016358,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Musavvir Ali",
+    "title": "Linear Algebra lecture notes 9–11 · Linear transformations",
+    "summary": "Handwritten notes (lectures 9, 10, 11) on linear transformations, the section the label gives as Unit 2.",
+    "kind": "scan-handwritten",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/Unit-1/Class-Notes_Angular-Momentum-of-a-System.pdf",
+   "s": 8075077,
+   "h": "2e3b86ce8be9d3e1bfc942aa209382d2fb69be7ec707136dddb0acf1586acdce",
+   "t": 1797016358,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Musavvir Ali",
+    "title": "Mechanics Unit 1, lecture 1.7 · Angular momentum of a system",
+    "summary": "Handwritten lecture notes on the angular momentum of a system of particles.",
+    "kind": "scan-handwritten",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/Unit-1/Lecture-1.1_Introduction.pdf",
+   "s": 9714869,
+   "h": "fa9923ae9189c1a57d6166cf0c4b21caa3325a683f63b6a85b2de57b5eafa816",
+   "t": 1797016358,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Musavvir Ali",
+    "title": "Mechanics Unit 1, lecture 1.1 · Introduction",
+    "summary": "Handwritten introductory lecture on the mechanics course, its scope and basic concepts.",
+    "kind": "scan-handwritten",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/Unit-1/Lecture-1.2_Moment-Equipollent-Couple.pdf",
+   "s": 9437732,
+   "h": "29e8157d862d6f625e2ebae36293646b66c299d1e83409febd7d911f34ff3e35",
+   "t": 1797016358,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Musavvir Ali",
+    "title": "Mechanics Unit 1, lecture 1.2 · Moment, equipollent and couple",
+    "summary": "Handwritten notes on equipollent force systems, moments and couples.",
+    "kind": "scan-handwritten",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/Unit-1/Lecture-1.3_Problems-and-Wrench.pdf",
+   "s": 11068019,
+   "h": "239c012f54ec46a248cf2ccd643b36b3015127155102f62928408c9e5a668353",
+   "t": 1797016358,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Musavvir Ali",
+    "title": "Mechanics Unit 1, lecture 1.3 · Problems and wrench",
+    "summary": "Handwritten problems on moments and force systems, ending with the wrench concept.",
+    "kind": "scan-handwritten",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/Unit-1/Lecture-1.4_Wrench-and-Moment-of-Inertia.pdf",
+   "s": 5877402,
+   "h": "f5dae255a9427cd8c5789b421061db42d9316ecbc73531807db493843c87ed4e",
+   "t": 1797016358,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Musavvir Ali",
+    "title": "Mechanics Unit 1, lecture 1.4 · Wrench and moment of inertia",
+    "summary": "Handwritten notes on wrench and problems on the moment of inertia.",
+    "kind": "scan-handwritten",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/Unit-1/Lecture-1.6_Moment-of-Inertia-and-KE.pdf",
+   "s": 5634177,
+   "h": "d06151747ae922d89d0e7dd369bd751fdd67e0d8ec84a00428c9c87dc370d1c1",
+   "t": 1797016358,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Musavvir Ali",
+    "title": "Mechanics Unit 1, lecture 1.6 · Concept of M.I. and kinetic energy",
+    "summary": "Handwritten notes giving different definitions related to the moment of inertia and kinetic energy.",
+    "kind": "scan-handwritten",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/Unit-2/Lecture-2.1_Frame-of-Reference-and-EDE.pdf",
+   "s": 9849378,
+   "h": "2c647e8d8029b105b6c0b1bf5a10692e26f7b7746d3f6a2eee69551557c09c1a",
+   "t": 1797016358,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Musavvir Ali",
+    "title": "Mechanics Unit 2, lecture 2.1 · Frame of reference and Euler equations",
+    "summary": "Handwritten notes on reference frames and the Euler equations of motion.",
+    "kind": "scan-handwritten",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/Unit-2/Lecture-2.2_Problems-on-Euler-Equations.pdf",
+   "s": 10764762,
+   "h": "9de163f15ee85120df5d4287788b8da045cb90eacc2b7470a1fa7b360cff6acc",
+   "t": 1797016358,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Musavvir Ali",
+    "title": "Mechanics Unit 2, lecture 2.2 · Problems on Euler equations",
+    "summary": "Handwritten worked problems on the Euler equations of motion.",
+    "kind": "scan-handwritten",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/Unit-2/Lecture-2.3_Constraints.pdf",
+   "s": 15863065,
+   "h": "ea82d2b3836127c1de0d33c1a23e3bfe39e7b23920af2e126d28e06abd63653a",
+   "t": 1797016358,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Musavvir Ali",
+    "title": "Mechanics Unit 2, lecture 2.3 · Constraints",
+    "summary": "Handwritten notes on holonomic and non-holonomic constraints and generalized coordinates.",
+    "kind": "scan-handwritten",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/Unit-2/Lecture-2.4_Lagranges-Equation-of-Motion.pdf",
+   "s": 13822502,
+   "h": "b250e4ce269e135096c2e1e30e1ccf1a3207783a0c5e687cdf4f2fff5972dcfb",
+   "t": 1797016358,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Musavvir Ali",
+    "title": "Mechanics Unit 2, lecture 2.4 · Lagrange's equations of motion",
+    "summary": "Handwritten derivation and discussion of Lagrange's equations of motion.",
+    "kind": "scan-handwritten",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/Unit-2/Lecture-2.5_Problems-on-Lagrange-Equations.pdf",
+   "s": 8571076,
+   "h": "c5f0ff1b00c89140656fc842da635d29e4d87254511ccc40928cdf0c384df071",
+   "t": 1797016358,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Musavvir Ali",
+    "title": "Mechanics Unit 2, lecture 2.5 · Problems on Lagrange's equations",
+    "summary": "Handwritten worked problems applying Lagrange's equations of motion.",
+    "kind": "scan-handwritten",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/Unit-3/Lecture-3.3_Conservation-Theorems.pdf",
+   "s": 19248277,
+   "h": "ee8a0f6b67c685db0fb0b142f60dd529ef6d9490cd72947c61e572046d2e253e",
+   "t": 1797016358,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Musavvir Ali",
+    "title": "Mechanics Unit 3, lecture 3.3 · Conservation theorems",
+    "summary": "Handwritten notes on conservation theorems for energy, linear and angular momentum.",
+    "kind": "scan-handwritten",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/Unit-3/Lecture-3.4_Hamiltonian-Formulation.pdf",
+   "s": 8380326,
+   "h": "b2a22581252ec36bb2a6ac78c9eed594e329d09aec7f975cf0c944c93ef5e6a7",
+   "t": 1797016358,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Musavvir Ali",
+    "title": "Mechanics Unit 3, lecture 3.4 · Hamiltonian formulation",
+    "summary": "Handwritten notes on Hamilton's equations and the Hamiltonian formulation of mechanics.",
+    "kind": "scan",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/Unit-3/Lecture-3.1_Hamiltons-Variational-Principle.pdf",
+   "s": 9865265,
+   "h": "8ceb063fcc28d1696ec19109d4e34f7f8a5cbc8ec571d1885d76076e587f8a5d",
+   "t": 1797016358,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Musavvir Ali",
+    "title": "Mechanics Unit 3, lecture 3.1 · Hamilton's variational principle",
+    "summary": "Handwritten notes on the calculus of variations and Hamilton's variational principle.",
+    "kind": "scan-handwritten",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/Unit-3/Lecture-3.2_Lagrangian-Depends-on-Higher-Derivatives.pdf",
+   "s": 49823830,
+   "h": "fd839362fae7daffec92629652fbc3e82dc15a653b21e27205ed4f7b79936526",
+   "t": 1797016358,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Musavvir Ali",
+    "title": "Mechanics Unit 3, lecture 3.2 · Lagrangian depending on higher derivatives",
+    "summary": "Handwritten notes on Lagrangians depending on higher-order derivatives.",
+    "kind": "scan-handwritten",
+    "credit": "Dr. Musavvir Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics/Unit-3/Lecture-3.5_Problems-on-Hamiltonian-Formulation.pdf",
+   "s": 4160402,
+   "h": "d982a955b8afce492ad10cb1607276f98565bc147e33c659538951edff01f921",
+   "t": 1797016358,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Musavvir Ali",
+    "title": "Mechanics Unit 3, lecture 3.5 · Problems on Hamiltonian formulation",
+    "summary": "Handwritten worked problems on the Hamiltonian formulation of mechanics.",
+    "kind": "scan-handwritten",
+    "credit": "Dr. Musavvir Ali"
+   }
+  }
+ ]
+}

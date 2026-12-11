@@ -10241,7 +10241,85 @@
   {
    "id": "msc-maths",
    "degree": "M.Sc.",
-   "name": "Mathematics",
+   "name": "Mathematics (M.A./M.Sc.)",
+   "short": "M.Sc.",
+   "branch": "Faculty-of-Science/MSc-Mathematics",
+   "semesters": {
+    "1": [
+     {
+      "p": "Faculty-of-Science/MSc-Mathematics/Sem1/MMMSMJ1005_Advanced-Ring-Theory",
+      "c": "MMMSMJ1005"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Mathematics/Sem1/MMMSMJ1006_Advanced-Functional-Analysis",
+      "c": "MMMSMJ1006"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Mathematics/Sem1/MMMSMJ1007_Measure-Theory",
+      "c": "MMMSMJ1007"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Mathematics/Electives/MMMSMJ1E01_Advanced-Partial-Differential-Equations",
+      "c": "MMMSMJ1E01"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Mathematics/Electives/MMMSMJ1E02_Algebraic-Theory-of-Semigroups",
+      "c": "MMMSMJ1E02"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Mathematics/Electives/MMMSMJ1E03_Topological-Vector-Space",
+      "c": "MMMSMJ1E03"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Mathematics/Electives/MMMSMJ1E04_Functional-Identities-in-Rings",
+      "c": "MMMSMJ1E04"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Mathematics/Electives/MMMSMJ1E05_Riemannian-Geometry",
+      "c": "MMMSMJ1E05"
+     }
+    ],
+    "2": [
+     {
+      "p": "Faculty-of-Science/MSc-Mathematics/Sem2/MMMSMJ2005_Advanced-Complex-Analysis",
+      "c": "MMMSMJ2005"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Mathematics/Sem2/MMMSMJ2006_Module-Theory-and-Homological-Algebra",
+      "c": "MMMSMJ2006"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Mathematics/Electives/MMMSMJ2E01_Non-Commutative-Rings",
+      "c": "MMMSMJ2E01"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Mathematics/Electives/MMMSMJ2E02_Variational-Analysis-and-Optimization",
+      "c": "MMMSMJ2E02"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Mathematics/Electives/MMMSMJ2E03_Mathematical-Cryptography",
+      "c": "MMMSMJ2E03"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Mathematics/Electives/MMMSMJ2E04_Quantum-Calculus-with-Applications",
+      "c": "MMMSMJ2E04"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Mathematics/Electives/MMMSMJ2E05_Nonlinear-Functional-Analysis",
+      "c": "MMMSMJ2E05"
+     }
+    ]
+   },
+   "official": [
+    "Faculty-of-Science/MSc-Mathematics/_Curriculum/Official/MSc_Mathematics_Syllabus.pdf"
+   ],
+   "published": true,
+   "note": "M.Sc. Mathematics, course structure approved by the Board of Studies on 13-05-2026 (Semesters I and II, from the official syllabus). Electives are listed in the semester they are offered; each sits once in the branch's Electives folder."
+  },
+  {
+   "id": "msc-maths-cbcs",
+   "degree": "M.Sc.",
+   "name": "Mathematics (M.A./M.Sc., two-year CBCS, older scheme)",
    "short": "M.Sc.",
    "branch": "Faculty-of-Science/MSc-Mathematics",
    "semesters": {
@@ -10259,7 +10337,7 @@
       "c": "MMM1009"
      },
      {
-      "p": "Faculty-of-Science/MSc-Mathematics/Sem1/MMM1010_Advanced-Complex-Analysis",
+      "p": "Faculty-of-Science/MSc-Mathematics/Sem2/MMMSMJ2005_Advanced-Complex-Analysis",
       "c": "MMM1010"
      },
      {
@@ -10273,7 +10351,7 @@
     ],
     "2": [
      {
-      "p": "Faculty-of-Science/MSc-Mathematics/Sem2/MMM2002_Measure-Theory",
+      "p": "Faculty-of-Science/MSc-Mathematics/Sem1/MMMSMJ1007_Measure-Theory",
       "c": "MMM2002"
      },
      {
@@ -10285,7 +10363,7 @@
       "c": "MMM2008"
      },
      {
-      "p": "Faculty-of-Science/MSc-Mathematics/Sem2/MMM2009_Advanced-Functional-Analysis",
+      "p": "Faculty-of-Science/MSc-Mathematics/Sem1/MMMSMJ1006_Advanced-Functional-Analysis",
       "c": "MMM2009"
      },
      {
@@ -10303,15 +10381,15 @@
       "c": "MMM3003"
      },
      {
-      "p": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3005_Nonlinear-Functional-Analysis",
+      "p": "Faculty-of-Science/MSc-Mathematics/Electives/MMMSMJ2E05_Nonlinear-Functional-Analysis",
       "c": "MMM3005"
      },
      {
-      "p": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3006_Advanced-Ring-Theory",
+      "p": "Faculty-of-Science/MSc-Mathematics/Sem1/MMMSMJ1005_Advanced-Ring-Theory",
       "c": "MMM3006"
      },
      {
-      "p": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3007_Riemannian-Geometry-and-Submanifolds",
+      "p": "Faculty-of-Science/MSc-Mathematics/Electives/MMMSMJ1E05_Riemannian-Geometry",
       "c": "MMM3007"
      },
      {
@@ -10319,15 +10397,15 @@
       "c": "MMM3016"
      },
      {
-      "p": "Faculty-of-Science/MSc-Mathematics/Electives/MMM3018_Theory-of-Semigroups",
+      "p": "Faculty-of-Science/MSc-Mathematics/Electives/MMMSMJ1E02_Algebraic-Theory-of-Semigroups",
       "c": "MMM3018"
      },
      {
-      "p": "Faculty-of-Science/MSc-Mathematics/Electives/MMM3019_Topological-Vector-Spaces",
+      "p": "Faculty-of-Science/MSc-Mathematics/Electives/MMMSMJ1E03_Topological-Vector-Space",
       "c": "MMM3019"
      },
      {
-      "p": "Faculty-of-Science/MSc-Mathematics/Electives/MMM3021_Homological-Algebra-and-Module-Theory",
+      "p": "Faculty-of-Science/MSc-Mathematics/Sem2/MMMSMJ2006_Module-Theory-and-Homological-Algebra",
       "c": "MMM3021"
      }
     ],
@@ -10341,11 +10419,11 @@
       "c": "MMM4017"
      },
      {
-      "p": "Faculty-of-Science/MSc-Mathematics/Electives/MMM4018_Non-commutative-Rings",
+      "p": "Faculty-of-Science/MSc-Mathematics/Electives/MMMSMJ2E01_Non-Commutative-Rings",
       "c": "MMM4018"
      },
      {
-      "p": "Faculty-of-Science/MSc-Mathematics/Electives/MMM4020_Variational-Analysis-and-Optimization",
+      "p": "Faculty-of-Science/MSc-Mathematics/Electives/MMMSMJ2E02_Variational-Analysis-and-Optimization",
       "c": "MMM4020"
      },
      {
@@ -10367,7 +10445,7 @@
     "Faculty-of-Science/MSc-Mathematics/_Curriculum/Official/MSc_Mathematics_Syllabus.pdf"
    ],
    "published": true,
-   "note": "M.Sc. Mathematics. Electives are listed in the semester they are offered; each sits once in the branch's Electives folder."
+   "note": "The older two-year M.A./M.Sc. Mathematics course structure (CBCS, course numbers MMM-xxxx), from the official course-structure PDF. Courses still taught in the 2026 structure are listed under their new codes."
   },
   {
    "id": "msc-geology",
@@ -42406,7 +42484,7 @@
    "be": [],
    "old": [],
    "progs": {
-    "msc-maths": [
+    "msc-maths-cbcs": [
      1
     ]
    },
@@ -42420,7 +42498,7 @@
    "be": [],
    "old": [],
    "progs": {
-    "msc-maths": [
+    "msc-maths-cbcs": [
      1
     ]
    },
@@ -42434,21 +42512,7 @@
    "be": [],
    "old": [],
    "progs": {
-    "msc-maths": [
-     1
-    ]
-   },
-   "kind": "core"
-  },
-  "Faculty-of-Science/MSc-Mathematics/Sem1/MMM1010_Advanced-Complex-Analysis": {
-   "title": "Advanced Complex Analysis",
-   "codes": [
-    "MMM1010"
-   ],
-   "be": [],
-   "old": [],
-   "progs": {
-    "msc-maths": [
+    "msc-maths-cbcs": [
      1
     ]
    },
@@ -42462,7 +42526,7 @@
    "be": [],
    "old": [],
    "progs": {
-    "msc-maths": [
+    "msc-maths-cbcs": [
      1
     ]
    },
@@ -42476,22 +42540,8 @@
    "be": [],
    "old": [],
    "progs": {
-    "msc-maths": [
+    "msc-maths-cbcs": [
      1
-    ]
-   },
-   "kind": "core"
-  },
-  "Faculty-of-Science/MSc-Mathematics/Sem2/MMM2002_Measure-Theory": {
-   "title": "Measure Theory",
-   "codes": [
-    "MMM2002"
-   ],
-   "be": [],
-   "old": [],
-   "progs": {
-    "msc-maths": [
-     2
     ]
    },
    "kind": "core"
@@ -42504,7 +42554,7 @@
    "be": [],
    "old": [],
    "progs": {
-    "msc-maths": [
+    "msc-maths-cbcs": [
      2
     ]
    },
@@ -42518,21 +42568,7 @@
    "be": [],
    "old": [],
    "progs": {
-    "msc-maths": [
-     2
-    ]
-   },
-   "kind": "core"
-  },
-  "Faculty-of-Science/MSc-Mathematics/Sem2/MMM2009_Advanced-Functional-Analysis": {
-   "title": "Advanced Functional Analysis",
-   "codes": [
-    "MMM2009"
-   ],
-   "be": [],
-   "old": [],
-   "progs": {
-    "msc-maths": [
+    "msc-maths-cbcs": [
      2
     ]
    },
@@ -42546,7 +42582,7 @@
    "be": [],
    "old": [],
    "progs": {
-    "msc-maths": [
+    "msc-maths-cbcs": [
      2
     ]
    },
@@ -42560,7 +42596,7 @@
    "be": [],
    "old": [],
    "progs": {
-    "msc-maths": [
+    "msc-maths-cbcs": [
      2
     ]
    },
@@ -42574,49 +42610,7 @@
    "be": [],
    "old": [],
    "progs": {
-    "msc-maths": [
-     3
-    ]
-   },
-   "kind": "core"
-  },
-  "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3005_Nonlinear-Functional-Analysis": {
-   "title": "Nonlinear Functional Analysis",
-   "codes": [
-    "MMM3005"
-   ],
-   "be": [],
-   "old": [],
-   "progs": {
-    "msc-maths": [
-     3
-    ]
-   },
-   "kind": "core"
-  },
-  "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3006_Advanced-Ring-Theory": {
-   "title": "Advanced Ring Theory",
-   "codes": [
-    "MMM3006"
-   ],
-   "be": [],
-   "old": [],
-   "progs": {
-    "msc-maths": [
-     3
-    ]
-   },
-   "kind": "core"
-  },
-  "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3007_Riemannian-Geometry-and-Submanifolds": {
-   "title": "Riemannian Geometry and Submanifolds",
-   "codes": [
-    "MMM3007"
-   ],
-   "be": [],
-   "old": [],
-   "progs": {
-    "msc-maths": [
+    "msc-maths-cbcs": [
      3
     ]
    },
@@ -42630,52 +42624,7 @@
    "be": [],
    "old": [],
    "progs": {
-    "msc-maths": [
-     3
-    ]
-   },
-   "kind": "elective",
-   "pool": "Elective (Opt any TWO)"
-  },
-  "Faculty-of-Science/MSc-Mathematics/Electives/MMM3018_Theory-of-Semigroups": {
-   "title": "Theory of Semigroups",
-   "codes": [
-    "MMM3018"
-   ],
-   "be": [],
-   "old": [],
-   "progs": {
-    "msc-maths": [
-     3
-    ]
-   },
-   "kind": "elective",
-   "pool": "Elective (Opt any TWO)"
-  },
-  "Faculty-of-Science/MSc-Mathematics/Electives/MMM3019_Topological-Vector-Spaces": {
-   "title": "Topological Vector Spaces",
-   "codes": [
-    "MMM3019"
-   ],
-   "be": [],
-   "old": [],
-   "progs": {
-    "msc-maths": [
-     3
-    ]
-   },
-   "kind": "elective",
-   "pool": "Elective (Opt any TWO)"
-  },
-  "Faculty-of-Science/MSc-Mathematics/Electives/MMM3021_Homological-Algebra-and-Module-Theory": {
-   "title": "Homological Algebra and Module Theory",
-   "codes": [
-    "MMM3021"
-   ],
-   "be": [],
-   "old": [],
-   "progs": {
-    "msc-maths": [
+    "msc-maths-cbcs": [
      3
     ]
    },
@@ -42690,7 +42639,7 @@
    "be": [],
    "old": [],
    "progs": {
-    "msc-maths": [
+    "msc-maths-cbcs": [
      4
     ]
    },
@@ -42705,37 +42654,7 @@
    "be": [],
    "old": [],
    "progs": {
-    "msc-maths": [
-     4
-    ]
-   },
-   "kind": "elective",
-   "pool": "Elective (Opt any THREE)"
-  },
-  "Faculty-of-Science/MSc-Mathematics/Electives/MMM4018_Non-commutative-Rings": {
-   "title": "Non-commutative Rings",
-   "codes": [
-    "MMM4018"
-   ],
-   "be": [],
-   "old": [],
-   "progs": {
-    "msc-maths": [
-     4
-    ]
-   },
-   "kind": "elective",
-   "pool": "Elective (Opt any THREE)"
-  },
-  "Faculty-of-Science/MSc-Mathematics/Electives/MMM4020_Variational-Analysis-and-Optimization": {
-   "title": "Variational Analysis and Optimization",
-   "codes": [
-    "MMM4020"
-   ],
-   "be": [],
-   "old": [],
-   "progs": {
-    "msc-maths": [
+    "msc-maths-cbcs": [
      4
     ]
    },
@@ -42750,7 +42669,7 @@
    "be": [],
    "old": [],
    "progs": {
-    "msc-maths": [
+    "msc-maths-cbcs": [
      4
     ]
    },
@@ -42765,7 +42684,7 @@
    "be": [],
    "old": [],
    "progs": {
-    "msc-maths": [
+    "msc-maths-cbcs": [
      4
     ]
    },
@@ -42779,7 +42698,7 @@
    "be": [],
    "old": [],
    "progs": {
-    "msc-maths": [
+    "msc-maths-cbcs": [
      4
     ]
    },
@@ -45337,6 +45256,271 @@
    },
    "kind": "lab",
    "pool": "DSE-3&4"
+  },
+  "Faculty-of-Science/MSc-Mathematics/Sem1/MMMSMJ1005_Advanced-Ring-Theory": {
+   "title": "Advanced Ring Theory",
+   "codes": [
+    "MMMSMJ1005"
+   ],
+   "be": [],
+   "old": [
+    "MMM-3006"
+   ],
+   "progs": {
+    "msc-maths": [
+     1
+    ],
+    "msc-maths-cbcs": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Mathematics/Sem1/MMMSMJ1006_Advanced-Functional-Analysis": {
+   "title": "Advanced Functional Analysis",
+   "codes": [
+    "MMMSMJ1006"
+   ],
+   "be": [],
+   "old": [
+    "MMM-2009"
+   ],
+   "progs": {
+    "msc-maths": [
+     1
+    ],
+    "msc-maths-cbcs": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Mathematics/Sem1/MMMSMJ1007_Measure-Theory": {
+   "title": "Measure Theory",
+   "codes": [
+    "MMMSMJ1007"
+   ],
+   "be": [],
+   "old": [
+    "MMM-2002"
+   ],
+   "progs": {
+    "msc-maths": [
+     1
+    ],
+    "msc-maths-cbcs": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Mathematics/Electives/MMMSMJ1E01_Advanced-Partial-Differential-Equations": {
+   "title": "Advanced Partial Differential Equations",
+   "codes": [
+    "MMMSMJ1E01"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-maths": [
+     1
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Science/MSc-Mathematics/Electives/MMMSMJ1E02_Algebraic-Theory-of-Semigroups": {
+   "title": "Algebraic Theory of Semigroups",
+   "codes": [
+    "MMMSMJ1E02"
+   ],
+   "be": [],
+   "old": [
+    "MMM-3018"
+   ],
+   "progs": {
+    "msc-maths": [
+     1
+    ],
+    "msc-maths-cbcs": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Science/MSc-Mathematics/Electives/MMMSMJ1E03_Topological-Vector-Space": {
+   "title": "Topological Vector Space",
+   "codes": [
+    "MMMSMJ1E03"
+   ],
+   "be": [],
+   "old": [
+    "MMM-3019"
+   ],
+   "progs": {
+    "msc-maths": [
+     1
+    ],
+    "msc-maths-cbcs": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Science/MSc-Mathematics/Electives/MMMSMJ1E04_Functional-Identities-in-Rings": {
+   "title": "Functional Identities in Rings",
+   "codes": [
+    "MMMSMJ1E04"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-maths": [
+     1
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Science/MSc-Mathematics/Electives/MMMSMJ1E05_Riemannian-Geometry": {
+   "title": "Riemannian Geometry",
+   "codes": [
+    "MMMSMJ1E05"
+   ],
+   "be": [],
+   "old": [
+    "MMM-3007"
+   ],
+   "progs": {
+    "msc-maths": [
+     1
+    ],
+    "msc-maths-cbcs": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Science/MSc-Mathematics/Sem2/MMMSMJ2005_Advanced-Complex-Analysis": {
+   "title": "Advanced Complex Analysis",
+   "codes": [
+    "MMMSMJ2005"
+   ],
+   "be": [],
+   "old": [
+    "MMM-1010"
+   ],
+   "progs": {
+    "msc-maths": [
+     2
+    ],
+    "msc-maths-cbcs": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Mathematics/Sem2/MMMSMJ2006_Module-Theory-and-Homological-Algebra": {
+   "title": "Module Theory and Homological Algebra",
+   "codes": [
+    "MMMSMJ2006"
+   ],
+   "be": [],
+   "old": [
+    "MMM-3021"
+   ],
+   "progs": {
+    "msc-maths": [
+     2
+    ],
+    "msc-maths-cbcs": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Mathematics/Electives/MMMSMJ2E01_Non-Commutative-Rings": {
+   "title": "Non Commutative Rings",
+   "codes": [
+    "MMMSMJ2E01"
+   ],
+   "be": [],
+   "old": [
+    "MMM-4018"
+   ],
+   "progs": {
+    "msc-maths": [
+     2
+    ],
+    "msc-maths-cbcs": [
+     4
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Science/MSc-Mathematics/Electives/MMMSMJ2E02_Variational-Analysis-and-Optimization": {
+   "title": "Variational Analysis and Optimization",
+   "codes": [
+    "MMMSMJ2E02"
+   ],
+   "be": [],
+   "old": [
+    "MMM-4020"
+   ],
+   "progs": {
+    "msc-maths": [
+     2
+    ],
+    "msc-maths-cbcs": [
+     4
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Science/MSc-Mathematics/Electives/MMMSMJ2E03_Mathematical-Cryptography": {
+   "title": "Mathematical Cryptography",
+   "codes": [
+    "MMMSMJ2E03"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-maths": [
+     2
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Science/MSc-Mathematics/Electives/MMMSMJ2E04_Quantum-Calculus-with-Applications": {
+   "title": "Quantum Calculus with Applications",
+   "codes": [
+    "MMMSMJ2E04"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-maths": [
+     2
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Science/MSc-Mathematics/Electives/MMMSMJ2E05_Nonlinear-Functional-Analysis": {
+   "title": "Nonlinear Functional Analysis",
+   "codes": [
+    "MMMSMJ2E05"
+   ],
+   "be": [],
+   "old": [
+    "MMM-3005"
+   ],
+   "progs": {
+    "msc-maths": [
+     2
+    ],
+    "msc-maths-cbcs": [
+     3
+    ]
+   },
+   "kind": "elective"
   }
  },
  "umbrellas": {

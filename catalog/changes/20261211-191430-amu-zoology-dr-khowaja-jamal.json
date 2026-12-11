@@ -1,0 +1,69 @@
+{
+ "id": "20261211-191430-amu-zoology-dr-khowaja-jamal",
+ "created": "2026-12-11T19:14:30+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Khowaja Jamal",
+  "note": "Study material that Dr. Khowaja Jamal (Department of Zoology, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/100000326.pdf, https://api.amu.ac.in/storage/file/study_material/100000327.pdf, https://api.amu.ac.in/storage/file/study_material/8796.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Sc. (Hons.) Zoology (programme id bsc-zoology, folder Faculty-of-Life-Sciences/BSc-Zoology, 8 semesters); M.Sc. Zoology (one year) (programme id msc-zoology, folder Faculty-of-Life-Sciences/MSc-Zoology, 2 semesters). Today's M.Sc. Zoology (one year) is one year; for old two-year M.A./M.Sc. material (its semesters I-IV), use the M.Sc. course that teaches the same topic, else the 4th-year (Sem7 or Sem8) B.Sc. (Hons.) course that does (the fourth year took over the old M.Sc. first year), never a Sem1-Sem6 course unless no M.Sc. or 4th-year course teaches the topic: then the B.Sc. (Hons.) course that does, saying in the reason that it was old M.A./M.Sc. material. Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Zoology/Sem6/ZYBLMJ6003_Cell-Biology-and-Histology/Unit-1/Z_Assignment-1_Cell-Biology-and-Histology_General-Structure-of-Prokaryotic-and-Eukaryotic-Cells.pdf",
+   "s": 12321,
+   "h": "48e83fd74739733b187636adff75e3e19277c13087959e5379447ba9c475aa67",
+   "t": 1797016470,
+   "meta": {
+    "professor": "Dr. Khowaja Jamal",
+    "title": "Home assignment · General structure of prokaryotic and eukaryotic cells and their constitu",
+    "summary": "Home assignment for old B.Sc. (Hons.) Zoology VI sem Cell Biology and Histology (ZYB-652) on prokaryotic and eukaryotic cell structure and their organic and inorganic constituents.",
+    "kind": "typed",
+    "credit": "Dr. Khowaja Jamal"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Zoology/Sem6/ZYBLMJ6003_Cell-Biology-and-Histology/Unit-1/Z_Assignment-2_Evolutionary-Biology_Origin-of-Life-Endosymbiosis.pdf",
+   "s": 36845,
+   "h": "aeeb066b221e8d5b9eada70fc6ed8b1085f94755211fc3ec3a8a33d4936a84a8",
+   "t": 1797016470,
+   "meta": {
+    "professor": "Dr. Khowaja Jamal",
+    "title": "Home assignment · Origin of life, evolution of prokaryotes and eukaryotes, endosymbiosis",
+    "summary": "Home assignment asking for theories of the origin of life, the evolution of prokaryotes and eukaryotes and Margulis's endosymbiotic theory.",
+    "kind": "typed",
+    "credit": "Dr. Khowaja Jamal"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Zoology/Electives/ZYMLMJ2E12_Insect-Toxicology-and-Pest-Control/Unit-1/Z_Assignment-1_Insect-Toxicology-and-Pest-Control_Brief-History-and-Principles.pdf",
+   "s": 10628,
+   "h": "5a0ee2cfdcb0e044f2f6b02570698b22988a79ce24b3f6a8e46de59a5c0011a8",
+   "t": 1797016470,
+   "meta": {
+    "professor": "Dr. Khowaja Jamal",
+    "title": "Home assignment · Brief history and principles of insect pest control",
+    "summary": "Home assignment on the brief history and principles of insect pest control for old M.Sc. IV semester Insect Toxicology and Pest Control.",
+    "kind": "typed",
+    "credit": "Dr. Khowaja Jamal"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Zoology/Electives/ZYMLMJ2E12_Insect-Toxicology-and-Pest-Control/Unit-1/Z_Assignment-2_Insect-Toxicology-and-Pest-Control_Classification-and-Formulations.pdf",
+   "s": 82563,
+   "h": "1ca75d9d53bd5f6a862992ba3835bb628b2c678a56de7a888c92dc4fc3e65cd2",
+   "t": 1797016470,
+   "meta": {
+    "professor": "Dr. Khowaja Jamal",
+    "title": "Second home assignment · Criteria for classifying insecticides and insecticide formulation",
+    "summary": "Second home assignment (30 marks) on the criteria used to classify insecticides and on insecticide formulations and their efficient, accurate and economical delivery.",
+    "kind": "typed",
+    "credit": "Dr. Khowaja Jamal"
+   }
+  }
+ ]
+}

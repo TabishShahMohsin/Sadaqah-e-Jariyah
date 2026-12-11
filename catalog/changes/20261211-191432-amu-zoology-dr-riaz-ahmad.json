@@ -1,0 +1,84 @@
+{
+ "id": "20261211-191432-amu-zoology-dr-riaz-ahmad",
+ "created": "2026-12-11T19:14:32+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Riaz Ahmad",
+  "note": "Study material that Dr. Riaz Ahmad (Department of Zoology, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/74759874_4301.ppt, https://api.amu.ac.in/storage/file/study_material/1904630401_4301.ppt, https://api.amu.ac.in/storage/file/study_material/1921514700_4301.pptx). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Sc. (Hons.) Zoology (programme id bsc-zoology, folder Faculty-of-Life-Sciences/BSc-Zoology, 8 semesters); M.Sc. Zoology (one year) (programme id msc-zoology, folder Faculty-of-Life-Sciences/MSc-Zoology, 2 semesters). Today's M.Sc. Zoology (one year) is one year; for old two-year M.A./M.Sc. material (its semesters I-IV), use the M.Sc. course that teaches the same topic, else the 4th-year (Sem7 or Sem8) B.Sc. (Hons.) course that does (the fourth year took over the old M.Sc. first year), never a Sem1-Sem6 course unless no M.Sc. or 4th-year course teaches the topic: then the B.Sc. (Hons.) course that does, saying in the reason that it was old M.A./M.Sc. material. Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Zoology/Sem6/ZYBLMJ6002_Molecular-Biology/Unit-4/Lecture-Slides_Gene-Cloning-and-DNA-Libraries.pdf",
+   "s": 460652,
+   "h": "2e9e4161b533f5bd8c7d709db1227951b675764a6f5193f4ff703a22438ff3b3",
+   "t": 1797016472,
+   "meta": {
+    "professor": "Dr. Riaz Ahmad",
+    "title": "Gene cloning and creating DNA libraries",
+    "summary": "Slides on molecular cloning: vectors, steps in cloning a eukaryotic gene, cDNA construction and genomic DNA libraries.",
+    "kind": "slides",
+    "credit": "Dr. Riaz Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Zoology/Sem6/ZYBLMJ6002_Molecular-Biology/Unit-4/Lecture-Slides_Gene-Transfer-Methods.pdf",
+   "s": 1631822,
+   "h": "2408a60e0c80ac8c7fae48f9c3acd67a2c194e8748eed10f8c876d698e2cde87",
+   "t": 1797016472,
+   "meta": {
+    "professor": "Dr. Riaz Ahmad",
+    "title": "Gene transfer methods",
+    "summary": "Slides on transfection/gene transfer methods in animals and plants, including vectors used for introducing genes into embryos and cells.",
+    "kind": "slides",
+    "credit": "Dr. Riaz Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Zoology/Sem6/ZYBLMJ6002_Molecular-Biology/Unit-4/Lecture-Slides_Gene-Libraries.pdf",
+   "s": 1896807,
+   "h": "5f3213d0509131a28d40e95db78d5317d346c6d75b399975baf1e9a7d9fc5512",
+   "t": 1797016472,
+   "meta": {
+    "professor": "Dr. Riaz Ahmad",
+    "title": "Gene libraries and screening",
+    "summary": "Slides defining gene libraries, screening by phenotype and antibodies (IPTG/X-gal), and genomic versus cDNA libraries.",
+    "kind": "slides",
+    "credit": "Dr. Riaz Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Zoology/Sem6/ZYBLMJ6002_Molecular-Biology/Unit-4/Lecture-Slides_Restriction-Enzymes.pdf",
+   "s": 438087,
+   "h": "a1635ad6ac6fd8670c7a3f4d39e3c6ec9933ca20828c3bb136803c3682c98d2f",
+   "t": 1797016472,
+   "meta": {
+    "professor": "Dr. Riaz Ahmad",
+    "title": "Restriction enzymes",
+    "summary": "Slides on restriction endonucleases: discovery, properties, recognition sites, types and nomenclature (EcoRI).",
+    "kind": "slides",
+    "credit": "Dr. Riaz Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Zoology/Sem2/ZYBLMJ2001_Animal-Diversity-II/Syllabus/ZYBLMJ2001_Syllabus_sample-lecture-schedule-2013-14.pdf",
+   "s": 76781,
+   "h": "d1223ece5569011e476b548da25361eed8910f2fc0879cd6a14b46296e0f1dfc",
+   "t": 1797016472,
+   "meta": {
+    "professor": "Dr. Riaz Ahmad",
+    "title": "Sample lecture schedule · Animal Diversity-II (B.Sc. II Year, old scheme)",
+    "summary": "Sample lecture-wise schedule for the old B.Sc. II Year Zoology Paper Animal Diversity-II: chordates, protochordates, Agnatha, fishes and amphibians.",
+    "kind": "typed",
+    "year": "2013-14",
+    "credit": "Dr. Riaz Ahmad"
+   }
+  }
+ ]
+}
