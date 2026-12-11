@@ -34,7 +34,12 @@
   "MSc-Polymer-Science": "M.Sc. · Polymer Science and Technology",
   "Applied-Physics": "Applied Physics (Materials Science & Technology)",
   "Green-Energy": "Green Energy & Sustainable Development",
-  "Biomedical-Engineering": "Biomedical Engineering"
+  "Biomedical-Engineering": "Biomedical Engineering",
+  "MSc-Mathematics": "M.Sc. · Mathematics",
+  "MSc-Geology": "M.Sc. · Applied Geology",
+  "MSc-Geography": "M.A./M.Sc. · Geography",
+  "MSc-Zoology": "M.Sc. · Zoology",
+  "MSc-Botany": "M.Sc. · Botany"
  },
  "programmes": [
   {
@@ -10163,6 +10168,990 @@
    ],
    "published": true,
    "note": "M.Tech Communication and Signal Processing, course structure effective 2024-25. Electives are listed in the semester they are offered; each sits once in the branch's Electives folder."
+  },
+  {
+   "id": "msc-geography",
+   "degree": "M.Sc.",
+   "name": "Geography (M.A./M.Sc., one year)",
+   "short": "M.Sc.",
+   "branch": "Faculty-of-Science/MSc-Geography",
+   "semesters": {
+    "1": [
+     {
+      "p": "Faculty-of-Science/MSc-Geography/Sem1/GGMSMJ1005_Advanced-Physical-Geography",
+      "c": "GGMSMJ1005"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Geography/Sem1/GGMSMJ1006_Environmental-System-and-Ecology",
+      "c": "GGMSMJ1006"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Geography/Sem1/GGMSMJ1P07_Advance-Field-Work-and-Training",
+      "c": "GGMSMJ1P07"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Geography/Sem1/GGMSMJ1P05_Remote-Sensing-Lab",
+      "c": "GGMSMJ1P05"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Geography/Sem1/GGMSMJ1P06_Geographical-Information-System-Lab",
+      "c": "GGMSMJ1P06"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Geography/Electives/GGMSMJ1E11_Biogeography-and-Landscape-Ecology",
+      "c": "GGMSMJ1E11"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Geography/Electives/GGMSMJ1E12_Fundamentals-of-Hazards-and-Disaster-Management",
+      "c": "GGMSMJ1E12"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Geography/Electives/GGMSMJ1E13_Geography-of-Culture-and-Ethics",
+      "c": "GGMSMJ1E13"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Geography/Electives/GGMSMJ1E21_Agricultural-System-and-Food-Security",
+      "c": "GGMSMJ1E21"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Geography/Electives/GGMSMJ1E22_Urban-Development-and-Planning",
+      "c": "GGMSMJ1E22"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Geography/Electives/GGMSMJ1E23_Geography-of-Social-Wellbeing",
+      "c": "GGMSMJ1E23"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Geography/Electives/GGMSMJ1E99_Geospatial-Research-and-AI-Applications",
+      "c": "GGMSMJ1E99"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Geography/Sem1/GGMSMJ1D05_Dissertation-Phase-I",
+      "c": "GGMSMJ1D05"
+     }
+    ]
+   },
+   "official": [
+    "Faculty-of-Science/MSc-Geography/_Curriculum/Official/MSc_Geography-M-A-M-Sc-one-year_Curriculum.pdf",
+    "Faculty-of-Science/MSc-Geography/_Curriculum/Official/MSc_Geography-M-A-M-Sc-one-year_Syllabus.pdf"
+   ],
+   "published": true,
+   "note": "M.Sc. Geography (M.A./M.Sc., one year), course structure effective 2026-2027. Electives are listed in the semester they are offered; each sits once in the branch's Electives folder."
+  },
+  {
+   "id": "msc-maths",
+   "degree": "M.Sc.",
+   "name": "Mathematics",
+   "short": "M.Sc.",
+   "branch": "Faculty-of-Science/MSc-Mathematics",
+   "semesters": {
+    "1": [
+     {
+      "p": "Faculty-of-Science/MSc-Mathematics/Sem1/MMM1006_Ordinary-Differential-Equations",
+      "c": "MMM1006"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Mathematics/Sem1/MMM1008_Advanced-Real-Analysis",
+      "c": "MMM1008"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Mathematics/Sem1/MMM1009_General-Topology",
+      "c": "MMM1009"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Mathematics/Sem1/MMM1010_Advanced-Complex-Analysis",
+      "c": "MMM1010"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Mathematics/Sem1/MMM1011_Functional-Analysis",
+      "c": "MMM1011"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Mathematics/Sem1/MMM1013_Advanced-Linear-Algebra",
+      "c": "MMM1013"
+     }
+    ],
+    "2": [
+     {
+      "p": "Faculty-of-Science/MSc-Mathematics/Sem2/MMM2002_Measure-Theory",
+      "c": "MMM2002"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Mathematics/Sem2/MMM2005_Partial-Differential-Equations",
+      "c": "MMM2005"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Mathematics/Sem2/MMM2008_Algebraic-Topology",
+      "c": "MMM2008"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Mathematics/Sem2/MMM2009_Advanced-Functional-Analysis",
+      "c": "MMM2009"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Mathematics/Sem2/MMM2010_Differentiable-Manifolds",
+      "c": "MMM2010"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Mathematics/Sem2/MMM2011_Advanced-Theory-of-Groups-and-Fields",
+      "c": "MMM2011"
+     }
+    ],
+    "3": [
+     {
+      "p": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics",
+      "c": "MMM3003"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3005_Nonlinear-Functional-Analysis",
+      "c": "MMM3005"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3006_Advanced-Ring-Theory",
+      "c": "MMM3006"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3007_Riemannian-Geometry-and-Submanifolds",
+      "c": "MMM3007"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Mathematics/Electives/MMM3016_Wavelet-Analysis",
+      "c": "MMM3016"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Mathematics/Electives/MMM3018_Theory-of-Semigroups",
+      "c": "MMM3018"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Mathematics/Electives/MMM3019_Topological-Vector-Spaces",
+      "c": "MMM3019"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Mathematics/Electives/MMM3021_Homological-Algebra-and-Module-Theory",
+      "c": "MMM3021"
+     }
+    ],
+    "4": [
+     {
+      "p": "Faculty-of-Science/MSc-Mathematics/Electives/MMM4016_Structures-on-Manifolds",
+      "c": "MMM4016"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Mathematics/Electives/MMM4017_Special-Functions-and-Lie-Theory",
+      "c": "MMM4017"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Mathematics/Electives/MMM4018_Non-commutative-Rings",
+      "c": "MMM4018"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Mathematics/Electives/MMM4020_Variational-Analysis-and-Optimization",
+      "c": "MMM4020"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Mathematics/Electives/MMM4021_Advanced-Discrete-Mathematics",
+      "c": "MMM4021"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Mathematics/Sem4/MMM4071_Project",
+      "c": "MMM4071"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Mathematics/Sem4/MMM4072_Viva-Voce",
+      "c": "MMM4072"
+     }
+    ]
+   },
+   "official": [
+    "Faculty-of-Science/MSc-Mathematics/_Curriculum/Official/MSc_Mathematics_Curriculum.pdf",
+    "Faculty-of-Science/MSc-Mathematics/_Curriculum/Official/MSc_Mathematics_Syllabus.pdf"
+   ],
+   "published": true,
+   "note": "M.Sc. Mathematics. Electives are listed in the semester they are offered; each sits once in the branch's Electives folder."
+  },
+  {
+   "id": "msc-geology",
+   "degree": "M.Sc.",
+   "name": "Applied Geology",
+   "short": "M.Sc.",
+   "branch": "Faculty-of-Science/MSc-Geology",
+   "semesters": {
+    "1": [
+     {
+      "p": "Faculty-of-Science/MSc-Geology/Sem1/GLMSMJ1005_Well-Hydraulics-and-Water-Chemistry",
+      "c": "GLMSMJ1005"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Geology/Sem1/GLMSMJ1006_Structural-Geology-and-Geotectonics",
+      "c": "GLMSMJ1006"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Geology/Sem1/GLMSMJ1007_Igneous-and-Metamorphic-Petrology",
+      "c": "GLMSMJ1007"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Geology/Sem1/GLMSMJ1008_Sedimentology-and-Sequence-Stratigraphy",
+      "c": "GLMSMJ1008"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Geology/Sem1/GLMSMJ1P05_LAB-I-GLMSMJ1005-1006-1007-and-1008",
+      "c": "GLMSMJ1P05"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Geology/Sem1/GLMSMJ1P06_LAB-II-Geological-Field-Industrial-Laboratory-Training",
+      "c": "GLMSMJ1P06"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Geology/Electives/GLMSMJ1E07_Advanced-Hydrogeology",
+      "c": "GLMSMJ1E07"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Geology/Electives/GLMSMJ1E08_Engineering-Geology-and-Geotechniques",
+      "c": "GLMSMJ1E08"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Geology/Electives/GLMSMJ1E09_Exploration-Geology",
+      "c": "GLMSMJ1E09"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Geology/Electives/GLMSMJ1E10_Sedimentary-Environments-and-Sedimentary-Basins",
+      "c": "GLMSMJ1E10"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Geology/Electives/GLMSMJ1E11_Dynamics-of-Climate-Change",
+      "c": "GLMSMJ1E11"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Geology/Electives/GLMSMJ1E12_Research-Techniques-and-AI-in-Geosciences",
+      "c": "GLMSMJ1E12"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Geology/Sem1/GLMSMJ1D05_Dissertation-Phase-I-Sedimentology",
+      "c": "GLMSMJ1D05"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Geology/Sem1/GLMSMJ1D06_Dissertation-Phase-I-Geochemistry",
+      "c": "GLMSMJ1D06"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Geology/Sem1/GLMSMJ1D07_Dissertation-Phase-I-Hydrogeology",
+      "c": "GLMSMJ1D07"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Geology/Sem1/GLMSMJ1D08_Dissertation-Phase-I-Environmental-Geology",
+      "c": "GLMSMJ1D08"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Geology/Sem1/GLMSMJ1D09_Dissertation-Phase-I-Economic-Geology",
+      "c": "GLMSMJ1D09"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Geology/Sem1/GLMSMJ1D10_Dissertation-Phase-I-Structural-Geology",
+      "c": "GLMSMJ1D10"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Geology/Sem1/GLMSMJ1D11_Dissertation-Phase-I-Remote-Sensing-and-GIS",
+      "c": "GLMSMJ1D11"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Geology/Sem1/GLMSMJ1D12_Dissertation-Phase-I-Engineering-Geology",
+      "c": "GLMSMJ1D12"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Geology/Sem1/GLMSMJ1D13_Dissertation-Phase-I-Paleontology",
+      "c": "GLMSMJ1D13"
+     }
+    ],
+    "2": [
+     {
+      "p": "Faculty-of-Science/MSc-Geology/Sem2/GLMSMJ2005_Stratigraphy-and-Paleontology",
+      "c": "GLMSMJ2005"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Geology/Sem2/GLMSMJ2006_Geospatial-Science-and-Environmental-Hazards",
+      "c": "GLMSMJ2006"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Geology/Sem2/GLMSMJ2007_Geochemistry-and-Economic-Geology",
+      "c": "GLMSMJ2007"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Geology/Sem2/GLMSMJ2P07_LAB-III-GLMSMJ2005-2006-and-2007",
+      "c": "GLMSMJ2P07"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Geology/Electives/GLMSMJ2E08_Natural-Resources-and-Sustainable-Development",
+      "c": "GLMSMJ2E08"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Geology/Electives/GLMSMJ2E09_Micropaleontology",
+      "c": "GLMSMJ2E09"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Geology/Electives/GLMSMJ2E10_Fuel-Geology",
+      "c": "GLMSMJ2E10"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Geology/Electives/GLMSMJ2E11_Quaternary-Geology",
+      "c": "GLMSMJ2E11"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Geology/Electives/GLMSMJ2E12_Impact-of-Geology-on-Environment",
+      "c": "GLMSMJ2E12"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Geology/Electives/GLMSMJ2E13_Glaciology",
+      "c": "GLMSMJ2E13"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Geology/Electives/GLMSMJ2E14_Applied-Geochemistry",
+      "c": "GLMSMJ2E14"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Geology/Electives/GLMSMJ2E15_Applied-Structural-Geology",
+      "c": "GLMSMJ2E15"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Geology/Sem2/GLMSMJ2D05_Dissertation-Phase-II-Sedimentology",
+      "c": "GLMSMJ2D05"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Geology/Sem2/GLMSMJ2D06_Dissertation-Phase-II-Geochemistry",
+      "c": "GLMSMJ2D06"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Geology/Sem2/GLMSMJ2D07_Dissertation-Phase-II-Hydrogeology",
+      "c": "GLMSMJ2D07"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Geology/Sem2/GLMSMJ2D08_Dissertation-Phase-II-Environmental-Geology",
+      "c": "GLMSMJ2D08"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Geology/Sem2/GLMSMJ2D09_Dissertation-Phase-II-Economic-Geology",
+      "c": "GLMSMJ2D09"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Geology/Sem2/GLMSMJ2D10_Dissertation-Phase-II-Structural-Geology",
+      "c": "GLMSMJ2D10"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Geology/Sem2/GLMSMJ2D11_Dissertation-Phase-II-Remote-Sensing-and-GIS",
+      "c": "GLMSMJ2D11"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Geology/Sem2/GLMSMJ2D12_Dissertation-Phase-II-Engineering-Geology",
+      "c": "GLMSMJ2D12"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Geology/Sem2/GLMSMJ2D13_Dissertation-Phase-II-Paleontology",
+      "c": "GLMSMJ2D13"
+     }
+    ]
+   },
+   "official": [
+    "Faculty-of-Science/MSc-Geology/_Curriculum/Official/MSc_Applied-Geology_Curriculum.pdf",
+    "Faculty-of-Science/MSc-Geology/_Curriculum/Official/MSc_Applied-Geology_Syllabus.pdf"
+   ],
+   "published": true,
+   "note": "M.Sc. Applied Geology, course structure effective 2026-27. Electives are listed in the semester they are offered; each sits once in the branch's Electives folder."
+  },
+  {
+   "id": "msc-zoology",
+   "degree": "M.Sc.",
+   "name": "Zoology (one year)",
+   "short": "M.Sc.",
+   "branch": "Faculty-of-Life-Sciences/MSc-Zoology",
+   "semesters": {
+    "1": [
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Zoology/Sem1/ZYMLMJ1011_Insect-Biosystematics-and-Taxonomy",
+      "c": "ZYMLMJ1011"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Zoology/Sem1/ZYMLMJ1P11_Lab-E1-ZYMLMJ1011",
+      "c": "ZYMLMJ1P11"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Zoology/Sem1/ZYMLMJ1012_Insect-Morphology-and-Physiology",
+      "c": "ZYMLMJ1012"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Zoology/Sem1/ZYMLMJ1013_Insect-Ecology-and-Behaviour",
+      "c": "ZYMLMJ1013"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Zoology/Sem1/ZYMLMJ1P12_Lab-E2-ZYMLMJ1012-1013",
+      "c": "ZYMLMJ1P12"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Zoology/Electives/ZYMLMJ1E11_Medical-Veterinary-and-Forensic-Entomology",
+      "c": "ZYMLMJ1E11"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Zoology/Sem1/ZYMLMJ1P13_Lab-E3-ZYMLMJ1E11",
+      "c": "ZYMLMJ1P13"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Zoology/Electives/ZYMLMJ1999_Research-Techniques",
+      "c": "ZYMLMJ1999"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Zoology/Sem1/ZYMLMJ1D05_Entomology-Dissertation-I",
+      "c": "ZYMLMJ1D05"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Zoology/Sem1/ZYMLMJ1021_Fish-Biology",
+      "c": "ZYMLMJ1021"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Zoology/Sem1/ZYMLMJ1P21_Lab-F1-ZYMLMJ1021",
+      "c": "ZYMLMJ1P21"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Zoology/Sem1/ZYMLMJ1022_Aquaculture",
+      "c": "ZYMLMJ1022"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Zoology/Sem1/ZYMLMJ1023_Ichthyology-and-Fish-Diseases",
+      "c": "ZYMLMJ1023"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Zoology/Sem1/ZYMLMJ1P22_Lab-F2-ZYMLMJ1022-1023",
+      "c": "ZYMLMJ1P22"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Zoology/Electives/ZYMLMJ1E21_Limnology-and-Oceanography",
+      "c": "ZYMLMJ1E21"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Zoology/Sem1/ZYMLMJ1P23_Lab-F3-ZYMLMJ1E21",
+      "c": "ZYMLMJ1P23"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Zoology/Sem1/ZYMLMJ1D06_Fishery-Science-and-Aquaculture-Dissertation-I",
+      "c": "ZYMLMJ1D06"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Zoology/Sem1/ZYMLMJ1031_Human-Molecular-Genetics",
+      "c": "ZYMLMJ1031"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Zoology/Sem1/ZYMLMJ1P31_Lab-G1-ZYMLMJ1031",
+      "c": "ZYMLMJ1P31"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Zoology/Sem1/ZYMLMJ1032_Population-and-Statistical-Genetics",
+      "c": "ZYMLMJ1032"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Zoology/Sem1/ZYMLMJ1033_Genomics-and-Proteomics",
+      "c": "ZYMLMJ1033"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Zoology/Sem1/ZYMLMJ1P32_Lab-G2-ZYMLMJ1032-1033",
+      "c": "ZYMLMJ1P32"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Zoology/Electives/ZYMLMJ1E31_Microbial-Genetics",
+      "c": "ZYMLMJ1E31"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Zoology/Sem1/ZYMLMJ1P33_Lab-G3-ZYMLMJ1E31",
+      "c": "ZYMLMJ1P33"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Zoology/Sem1/ZYMLMJ1D07_Genetics-Dissertation-I",
+      "c": "ZYMLMJ1D07"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Zoology/Sem1/ZYMLMJ1041_Nematode-Structure",
+      "c": "ZYMLMJ1041"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Zoology/Sem1/ZYMLMJ1P41_Lab-N1-ZYMLMJ1041",
+      "c": "ZYMLMJ1P41"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Zoology/Sem1/ZYMLMJ1042_Nematode-Diversity-I",
+      "c": "ZYMLMJ1042"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Zoology/Sem1/ZYMLMJ1043_Techniques-in-Nematology",
+      "c": "ZYMLMJ1043"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Zoology/Sem1/ZYMLMJ1P42_Lab-N2-ZYMLMJ1042-1043",
+      "c": "ZYMLMJ1P42"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Zoology/Electives/ZYMLMJ1E41_Nematode-Ecology",
+      "c": "ZYMLMJ1E41"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Zoology/Sem1/ZYMLMJ1P43_Lab-N3-ZYMLMJ1E41",
+      "c": "ZYMLMJ1P43"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Zoology/Sem1/ZYMLMJ1D08_Nematology-Dissertation-I",
+      "c": "ZYMLMJ1D08"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Zoology/Sem1/ZYMLMJ1051_Medical-and-Veterinary-Protozoology",
+      "c": "ZYMLMJ1051"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Zoology/Sem1/ZYMLMJ1P51_Lab-P1-ZYMLMJ1051",
+      "c": "ZYMLMJ1P51"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Zoology/Sem1/ZYMLMJ1052_Medical-and-Veterinary-Helminthology",
+      "c": "ZYMLMJ1052"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Zoology/Sem1/ZYMLMJ1053_Fundamentals-of-Parasitology",
+      "c": "ZYMLMJ1053"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Zoology/Sem1/ZYMLMJ1P52_Lab-P2-ZYMLMJ1052-1053",
+      "c": "ZYMLMJ1P52"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Zoology/Electives/ZYMLMJ1E51_Medical-and-Veterinary-Entomology-and-Vector-Control",
+      "c": "ZYMLMJ1E51"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Zoology/Sem1/ZYMLMJ1P53_Lab-P3-ZYMLMJ1E51",
+      "c": "ZYMLMJ1P53"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Zoology/Sem1/ZYMLMJ1D09_Parasitology-Dissertation-I",
+      "c": "ZYMLMJ1D09"
+     }
+    ],
+    "2": [
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Zoology/Sem2/ZYMLMJ2999_Biological-Models",
+      "c": "ZYMLMJ2999"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Zoology/Sem2/ZYMLMJ2P99_Lab-C1-ZYMLMJ2999",
+      "c": "ZYMLMJ2P99"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Zoology/Sem2/ZYMLMJ2011_Insect-Embryology-and-Pathology",
+      "c": "ZYMLMJ2011"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Zoology/Sem2/ZYMLMJ2P11_Lab-E4-ZYMLMJ2011",
+      "c": "ZYMLMJ2P11"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Zoology/Electives/ZYMLMJ2E11_Economic-and-Industrial-Entomology",
+      "c": "ZYMLMJ2E11"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Zoology/Electives/ZYMLMJ2E12_Insect-Toxicology-and-Pest-Control",
+      "c": "ZYMLMJ2E12"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Zoology/Sem2/ZYMLMJ2P12_Lab-E5-ZYMLMJ2E11-2E12",
+      "c": "ZYMLMJ2P12"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Zoology/Sem2/ZYMLMJ2D05_Entomology-Dissertation-II",
+      "c": "ZYMLMJ2D05"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Zoology/Sem2/ZYMLMJ2021_Fish-Nutrition-and-Feed-Technology",
+      "c": "ZYMLMJ2021"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Zoology/Sem2/ZYMLMJ2P21_Lab-F4-ZYMLMJ2021",
+      "c": "ZYMLMJ2P21"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Zoology/Electives/ZYMLMJ2E21_Fish-Physiology-Genetics-and-Breeding",
+      "c": "ZYMLMJ2E21"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Zoology/Electives/ZYMLMJ2E22_Fish-Processing-Technology",
+      "c": "ZYMLMJ2E22"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Zoology/Sem2/ZYMLMJ2P22_Lab-F5-ZYMLMJ2E21-2E22",
+      "c": "ZYMLMJ2P22"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Zoology/Sem2/ZYMLMJ2D06_Fishery-Science-and-Aquaculture-Dissertation-II",
+      "c": "ZYMLMJ2D06"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Zoology/Sem2/ZYMLMJ2031_Medical-Genetics",
+      "c": "ZYMLMJ2031"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Zoology/Sem2/ZYMLMJ2P31_Lab-G4-ZYMLMJ2031",
+      "c": "ZYMLMJ2P31"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Zoology/Electives/ZYMLMJ2E31_Molecular-Mutagenesis",
+      "c": "ZYMLMJ2E31"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Zoology/Electives/ZYMLMJ2E32_Developmental-Genetics",
+      "c": "ZYMLMJ2E32"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Zoology/Sem2/ZYMLMJ2P32_Lab-G5-ZYMLMJ2E31-2E32",
+      "c": "ZYMLMJ2P32"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Zoology/Sem2/ZYMLMJ2D07_Genetics-Dissertation-II",
+      "c": "ZYMLMJ2D07"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Zoology/Sem2/ZYMLMJ2041_Nematode-Biology-Diseases-and-Management",
+      "c": "ZYMLMJ2041"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Zoology/Sem2/ZYMLMJ2P41_Lab-N4-ZYMLMJ2041",
+      "c": "ZYMLMJ2P41"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Zoology/Electives/ZYMLMJ2E41_Nematode-Diversity-II",
+      "c": "ZYMLMJ2E41"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Zoology/Electives/ZYMLMJ2E42_Behaviour-and-Physiology-of-Nematodes",
+      "c": "ZYMLMJ2E42"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Zoology/Sem2/ZYMLMJ2P42_Lab-N5-ZYMLMJ2E41-2E42",
+      "c": "ZYMLMJ2P42"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Zoology/Sem2/ZYMLMJ2D08_Nematology-Dissertation-II",
+      "c": "ZYMLMJ2D08"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Zoology/Sem2/ZYMLMJ2051_Parasite-Physiology-Biochemistry-and-In-vitro-culture",
+      "c": "ZYMLMJ2051"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Zoology/Sem2/ZYMLMJ2P51_Lab-P4-ZYMLMJ2051",
+      "c": "ZYMLMJ2P51"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Zoology/Electives/ZYMLMJ2E51_Molecular-Parasitology-and-Bioinformatics",
+      "c": "ZYMLMJ2E51"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Zoology/Electives/ZYMLMJ2E52_Parasite-Immunology",
+      "c": "ZYMLMJ2E52"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Zoology/Sem2/ZYMLMJ2P52_Lab-P5-ZYMLMJ2E51-2E52",
+      "c": "ZYMLMJ2P52"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Zoology/Sem2/ZYMLMJ2D09_Parasitology-Dissertation-II",
+      "c": "ZYMLMJ2D09"
+     }
+    ]
+   },
+   "official": [
+    "Faculty-of-Life-Sciences/MSc-Zoology/_Curriculum/Official/MSc_Zoology-one-year_Curriculum.pdf",
+    "Faculty-of-Life-Sciences/MSc-Zoology/_Curriculum/Official/MSc_Zoology-one-year_Syllabus.pdf"
+   ],
+   "published": true,
+   "note": "M.Sc. Zoology (one year), course structure effective 2026. Electives are listed in the semester they are offered; each sits once in the branch's Electives folder."
+  },
+  {
+   "id": "msc-hydrogeology",
+   "degree": "M.Sc.",
+   "name": "Applied Geology (Hydrogeology)",
+   "short": "M.Sc.",
+   "branch": "Faculty-of-Science/MSc-Geology",
+   "semesters": {
+    "1": [
+     {
+      "p": "Faculty-of-Science/MSc-Geology/Sem1/HGMSMJ1001_Mathematics-and-Statistics",
+      "c": "HGMSMJ1001"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Geology/Sem1/HGMSMJ1002_Well-Hydraulics",
+      "c": "HGMSMJ1002"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Geology/Sem1/HGMSMJ1003_Hydrochemistry",
+      "c": "HGMSMJ1003"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Geology/Sem1/HGMSMJ1004_Igneous-and-Metamorphic-Petrology",
+      "c": "HGMSMJ1004"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Geology/Sem1/HGMSMJ1P01_LAB-I-HGMSMJ1002-1003-and-1004",
+      "c": "HGMSMJ1P01"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Geology/Sem1/HGMSMJ1P02_LAB-II-Field-Training",
+      "c": "HGMSMJ1P02"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Geology/Electives/HGMSMJ1E01_Structural-Geology-and-Geotectonics",
+      "c": "HGMSMJ1E01"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Geology/Electives/HGMSMJ1E02_Hydrology-and-Hydrometeorology",
+      "c": "HGMSMJ1E02"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Geology/Electives/HGMSMJ1E03_Research-Techniques-and-AI-in-Hydrogeology",
+      "c": "HGMSMJ1E03"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Geology/Sem1/HGMSMJ1D01_Dissertation-Phase-I-in-Hydrogeology",
+      "c": "HGMSMJ1D01"
+     }
+    ],
+    "2": [
+     {
+      "p": "Faculty-of-Science/MSc-Geology/Sem2/HGMSMJ2001_Groundwater-Modelling",
+      "c": "HGMSMJ2001"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Geology/Sem2/HGMSMJ2002_Groundwater-Exploration",
+      "c": "HGMSMJ2002"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Geology/Sem2/HGMSMJ2003_Geochemistry-and-Economic-Geology",
+      "c": "HGMSMJ2003"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Geology/Sem2/HGMSMJ2P01_LAB-III-HGMSMJ2001-2002-and-2003",
+      "c": "HGMSMJ2P01"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Geology/Electives/HGMSMJ2E01_Geochemical-Survey-and-Water-Quality",
+      "c": "HGMSMJ2E01"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Geology/Electives/HGMSMJ2E02_Urban-Hydrogeology",
+      "c": "HGMSMJ2E02"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Geology/Electives/HGMSMJ2E03_Sedimentology",
+      "c": "HGMSMJ2E03"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Geology/Electives/HGMSMJ2E04_Quaternary-Geology",
+      "c": "HGMSMJ2E04"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Geology/Sem2/HGMSMJ2D02_Dissertation-Phase-II-in-Hydrogeology",
+      "c": "HGMSMJ2D02"
+     }
+    ]
+   },
+   "official": [
+    "Faculty-of-Science/MSc-Geology/_Curriculum/Official/MSc_Applied-Geology-Hydrogeology_Curriculum.pdf",
+    "Faculty-of-Science/MSc-Geology/_Curriculum/Official/MSc_Applied-Geology-Hydrogeology_Syllabus.pdf"
+   ],
+   "published": true,
+   "note": "M.Sc. Applied Geology (Hydrogeology), course structure effective 2026-27. Electives are listed in the semester they are offered; each sits once in the branch's Electives folder."
+  },
+  {
+   "id": "msc-botany",
+   "degree": "M.Sc.",
+   "name": "Botany",
+   "short": "M.Sc.",
+   "branch": "Faculty-of-Life-Sciences/MSc-Botany",
+   "semesters": {
+    "1": [
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Botany/Sem1/BTMLMJ1004_Algae-and-Bryophytes",
+      "c": "BTMLMJ1004"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Botany/Sem1/BTMLMJ1P04_Lab-I",
+      "c": "BTMLMJ1P04"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Botany/Sem1/BTMLMJ1005_Pteridophytes-and-Gymnosperm",
+      "c": "BTMLMJ1005"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Botany/Sem1/BTMLMJ1P05_Lab-II",
+      "c": "BTMLMJ1P05"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Botany/Sem1/BTMLMJ1006_Reproduction-in-Flowering-plants",
+      "c": "BTMLMJ1006"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Botany/Sem1/BTMLMJ1P06_Lab-III",
+      "c": "BTMLMJ1P06"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Botany/Sem1/BTMLMJ1D05_Dissertation-I",
+      "c": "BTMLMJ1D05"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Botany/Electives/BTMLMJ1E01_Research-Techniques-in-botany-with-AI-tools",
+      "c": "BTMLMJ1E01"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Botany/Electives/BTMLMJ1E02_Plant-Anatomy-and-Development",
+      "c": "BTMLMJ1E02"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Botany/Sem1/BTMLMJ1P07_Lab-IV",
+      "c": "BTMLMJ1P07"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Botany/Electives/BTMLMJ1E03_Plant-Resource-Utilization",
+      "c": "BTMLMJ1E03"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Botany/Sem1/BTMLMJ1P08_Lab-V",
+      "c": "BTMLMJ1P08"
+     }
+    ],
+    "2": [
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Botany/Sem2/BTMLMJ2111_Plant-Pathology-I",
+      "c": "BTMLMJ2111"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Botany/Sem2/BTMLMJ2112_Plant-Pathology-II",
+      "c": "BTMLMJ2112"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Botany/Sem2/BTMLMJ2P11_Plant-Pathology-Lab-PP-I",
+      "c": "BTMLMJ2P11"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Botany/Electives/BTMLMJ2E13_Plant-Pathology-III",
+      "c": "BTMLMJ2E13"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Botany/Electives/BTMLMJ2E14_Plant-Pathology-IV",
+      "c": "BTMLMJ2E14"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Botany/Sem2/BTMLMJ2P12_Plant-Pathology-Lab-PP-II",
+      "c": "BTMLMJ2P12"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Botany/Sem2/BTMLMJ2D06_Dissertation-II",
+      "c": "BTMLMJ2D06"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Botany/Sem2/BTMLMJ2121_Advanced-Plant-Physiology-I",
+      "c": "BTMLMJ2121"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Botany/Sem2/BTMLMJ2122_Advanced-Plant-Physiology-II",
+      "c": "BTMLMJ2122"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Botany/Sem2/BTMLMJ2P21_Advanced-Plant-Physiology-Lab-AP-I",
+      "c": "BTMLMJ2P21"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Botany/Electives/BTMLMJ2E23_Advanced-Plant-Physiology-III",
+      "c": "BTMLMJ2E23"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Botany/Electives/BTMLMJ2E24_Advanced-Plant-Physiology-IV",
+      "c": "BTMLMJ2E24"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Botany/Sem2/BTMLMJ2P22_Advanced-Plant-Physiology-Lab-AP-II",
+      "c": "BTMLMJ2P22"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Botany/Sem2/BTMLMJ2131_Plant-Biotechnology-I",
+      "c": "BTMLMJ2131"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Botany/Sem2/BTMLMJ2132_Plant-Biotechnology-II",
+      "c": "BTMLMJ2132"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Botany/Sem2/BTMLMJ2P31_Plant-Biotechnology-Lab-PB-I",
+      "c": "BTMLMJ2P31"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Botany/Electives/BTMLMJ2E33_Plant-Biotechnology-III",
+      "c": "BTMLMJ2E33"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Botany/Electives/BTMLMJ2E34_Plant-Biotechnology-IV",
+      "c": "BTMLMJ2E34"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Botany/Sem2/BTMLMJ2P32_Plant-Biotechnology-Lab-PB-II",
+      "c": "BTMLMJ2P32"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Botany/Sem2/BTMLMJ2141_Cytogenetics-and-Plant-Breeding-I",
+      "c": "BTMLMJ2141"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Botany/Sem2/BTMLMJ2142_Cytogenetics-and-Plant-Breeding-II",
+      "c": "BTMLMJ2142"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Botany/Sem2/BTMLMJ2P41_Cytogenetics-and-Plant-Breeding-Lab-CP-I",
+      "c": "BTMLMJ2P41"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Botany/Electives/BTMLMJ2E43_Cytogenetics-and-Plant-Breeding-III",
+      "c": "BTMLMJ2E43"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Botany/Electives/BTMLMJ2E44_Cytogenetics-and-Plant-Breeding-IV",
+      "c": "BTMLMJ2E44"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Botany/Sem2/BTMLMJ2P42_Cytogenetics-and-Plant-Breeding-Lab-CP-II",
+      "c": "BTMLMJ2P42"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Botany/Sem2/BTMLMJ2151_Environmental-Botany-I",
+      "c": "BTMLMJ2151"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Botany/Sem2/BTMLMJ2152_Environmental-Botany-II",
+      "c": "BTMLMJ2152"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Botany/Sem2/BTMLMJ2P51_Environmental-Botany-Lab-EB-I",
+      "c": "BTMLMJ2P51"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Botany/Electives/BTMLMJ2E53_Environmental-Botany-III",
+      "c": "BTMLMJ2E53"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Botany/Electives/BTMLMJ2E54_Environmental-Botany-IV",
+      "c": "BTMLMJ2E54"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Botany/Sem2/BTMLMJ2P52_Environmental-Botany-Lab-EB-II",
+      "c": "BTMLMJ2P52"
+     }
+    ]
+   },
+   "official": [
+    "Faculty-of-Life-Sciences/MSc-Botany/_Curriculum/Official/MSc_Botany_Curriculum.pdf",
+    "Faculty-of-Life-Sciences/MSc-Botany/_Curriculum/Official/MSc_Botany_Syllabus.pdf"
+   ],
+   "published": true,
+   "note": "M.Sc. Botany, course structure effective 2026-27. Electives are listed in the semester they are offered; each sits once in the branch's Electives folder."
   }
  ],
  "courses": {
@@ -41219,6 +42208,3135 @@
    },
    "kind": "elective",
    "pool": "Open Elective"
+  },
+  "Faculty-of-Science/MSc-Geography/Sem1/GGMSMJ1005_Advanced-Physical-Geography": {
+   "title": "Advanced Physical Geography",
+   "codes": [
+    "GGMSMJ1005"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-geography": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Geography/Sem1/GGMSMJ1006_Environmental-System-and-Ecology": {
+   "title": "Environmental System and Ecology",
+   "codes": [
+    "GGMSMJ1006"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-geography": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Geography/Sem1/GGMSMJ1P07_Advance-Field-Work-and-Training": {
+   "title": "Advance Field Work and Training",
+   "codes": [
+    "GGMSMJ1P07"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-geography": [
+     1
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Science/MSc-Geography/Sem1/GGMSMJ1P05_Remote-Sensing-Lab": {
+   "title": "Remote Sensing Lab",
+   "codes": [
+    "GGMSMJ1P05"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-geography": [
+     1
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Science/MSc-Geography/Sem1/GGMSMJ1P06_Geographical-Information-System-Lab": {
+   "title": "Geographical Information System Lab",
+   "codes": [
+    "GGMSMJ1P06"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-geography": [
+     1
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Science/MSc-Geography/Electives/GGMSMJ1E11_Biogeography-and-Landscape-Ecology": {
+   "title": "Biogeography and Landscape Ecology",
+   "codes": [
+    "GGMSMJ1E11"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-geography": [
+     1
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-11"
+  },
+  "Faculty-of-Science/MSc-Geography/Electives/GGMSMJ1E12_Fundamentals-of-Hazards-and-Disaster-Management": {
+   "title": "Fundamentals of Hazards & Disaster Management",
+   "codes": [
+    "GGMSMJ1E12"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-geography": [
+     1
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-11"
+  },
+  "Faculty-of-Science/MSc-Geography/Electives/GGMSMJ1E13_Geography-of-Culture-and-Ethics": {
+   "title": "Geography of Culture & Ethics",
+   "codes": [
+    "GGMSMJ1E13"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-geography": [
+     1
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-11"
+  },
+  "Faculty-of-Science/MSc-Geography/Electives/GGMSMJ1E21_Agricultural-System-and-Food-Security": {
+   "title": "Agricultural System and Food Security",
+   "codes": [
+    "GGMSMJ1E21"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-geography": [
+     1
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-12"
+  },
+  "Faculty-of-Science/MSc-Geography/Electives/GGMSMJ1E22_Urban-Development-and-Planning": {
+   "title": "Urban Development and Planning",
+   "codes": [
+    "GGMSMJ1E22"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-geography": [
+     1
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-12"
+  },
+  "Faculty-of-Science/MSc-Geography/Electives/GGMSMJ1E23_Geography-of-Social-Wellbeing": {
+   "title": "Geography of Social Wellbeing",
+   "codes": [
+    "GGMSMJ1E23"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-geography": [
+     1
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-12"
+  },
+  "Faculty-of-Science/MSc-Geography/Electives/GGMSMJ1E99_Geospatial-Research-and-AI-Applications": {
+   "title": "Geospatial Research & AI Applications",
+   "codes": [
+    "GGMSMJ1E99"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-geography": [
+     1
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-2"
+  },
+  "Faculty-of-Science/MSc-Geography/Sem1/GGMSMJ1D05_Dissertation-Phase-I": {
+   "title": "Dissertation Phase-I",
+   "codes": [
+    "GGMSMJ1D05"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-geography": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Mathematics/Sem1/MMM1006_Ordinary-Differential-Equations": {
+   "title": "Ordinary Differential Equations",
+   "codes": [
+    "MMM1006"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-maths": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Mathematics/Sem1/MMM1008_Advanced-Real-Analysis": {
+   "title": "Advanced Real Analysis",
+   "codes": [
+    "MMM1008"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-maths": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Mathematics/Sem1/MMM1009_General-Topology": {
+   "title": "General Topology",
+   "codes": [
+    "MMM1009"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-maths": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Mathematics/Sem1/MMM1010_Advanced-Complex-Analysis": {
+   "title": "Advanced Complex Analysis",
+   "codes": [
+    "MMM1010"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-maths": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Mathematics/Sem1/MMM1011_Functional-Analysis": {
+   "title": "Functional Analysis",
+   "codes": [
+    "MMM1011"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-maths": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Mathematics/Sem1/MMM1013_Advanced-Linear-Algebra": {
+   "title": "Advanced Linear Algebra",
+   "codes": [
+    "MMM1013"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-maths": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Mathematics/Sem2/MMM2002_Measure-Theory": {
+   "title": "Measure Theory",
+   "codes": [
+    "MMM2002"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-maths": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Mathematics/Sem2/MMM2005_Partial-Differential-Equations": {
+   "title": "Partial Differential Equations",
+   "codes": [
+    "MMM2005"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-maths": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Mathematics/Sem2/MMM2008_Algebraic-Topology": {
+   "title": "Algebraic Topology",
+   "codes": [
+    "MMM2008"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-maths": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Mathematics/Sem2/MMM2009_Advanced-Functional-Analysis": {
+   "title": "Advanced Functional Analysis",
+   "codes": [
+    "MMM2009"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-maths": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Mathematics/Sem2/MMM2010_Differentiable-Manifolds": {
+   "title": "Differentiable Manifolds",
+   "codes": [
+    "MMM2010"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-maths": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Mathematics/Sem2/MMM2011_Advanced-Theory-of-Groups-and-Fields": {
+   "title": "Advanced Theory of Groups and Fields",
+   "codes": [
+    "MMM2011"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-maths": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3003_Mechanics": {
+   "title": "Mechanics",
+   "codes": [
+    "MMM3003"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-maths": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3005_Nonlinear-Functional-Analysis": {
+   "title": "Nonlinear Functional Analysis",
+   "codes": [
+    "MMM3005"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-maths": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3006_Advanced-Ring-Theory": {
+   "title": "Advanced Ring Theory",
+   "codes": [
+    "MMM3006"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-maths": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Mathematics/Sem3/MMM3007_Riemannian-Geometry-and-Submanifolds": {
+   "title": "Riemannian Geometry and Submanifolds",
+   "codes": [
+    "MMM3007"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-maths": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Mathematics/Electives/MMM3016_Wavelet-Analysis": {
+   "title": "Wavelet Analysis",
+   "codes": [
+    "MMM3016"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-maths": [
+     3
+    ]
+   },
+   "kind": "elective",
+   "pool": "Elective (Opt any TWO)"
+  },
+  "Faculty-of-Science/MSc-Mathematics/Electives/MMM3018_Theory-of-Semigroups": {
+   "title": "Theory of Semigroups",
+   "codes": [
+    "MMM3018"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-maths": [
+     3
+    ]
+   },
+   "kind": "elective",
+   "pool": "Elective (Opt any TWO)"
+  },
+  "Faculty-of-Science/MSc-Mathematics/Electives/MMM3019_Topological-Vector-Spaces": {
+   "title": "Topological Vector Spaces",
+   "codes": [
+    "MMM3019"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-maths": [
+     3
+    ]
+   },
+   "kind": "elective",
+   "pool": "Elective (Opt any TWO)"
+  },
+  "Faculty-of-Science/MSc-Mathematics/Electives/MMM3021_Homological-Algebra-and-Module-Theory": {
+   "title": "Homological Algebra and Module Theory",
+   "codes": [
+    "MMM3021"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-maths": [
+     3
+    ]
+   },
+   "kind": "elective",
+   "pool": "Elective (Opt any TWO)"
+  },
+  "Faculty-of-Science/MSc-Mathematics/Electives/MMM4016_Structures-on-Manifolds": {
+   "title": "Structures on Manifolds",
+   "codes": [
+    "MMM4016"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-maths": [
+     4
+    ]
+   },
+   "kind": "elective",
+   "pool": "Elective (Opt any THREE)"
+  },
+  "Faculty-of-Science/MSc-Mathematics/Electives/MMM4017_Special-Functions-and-Lie-Theory": {
+   "title": "Special Functions and Lie Theory",
+   "codes": [
+    "MMM4017"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-maths": [
+     4
+    ]
+   },
+   "kind": "elective",
+   "pool": "Elective (Opt any THREE)"
+  },
+  "Faculty-of-Science/MSc-Mathematics/Electives/MMM4018_Non-commutative-Rings": {
+   "title": "Non-commutative Rings",
+   "codes": [
+    "MMM4018"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-maths": [
+     4
+    ]
+   },
+   "kind": "elective",
+   "pool": "Elective (Opt any THREE)"
+  },
+  "Faculty-of-Science/MSc-Mathematics/Electives/MMM4020_Variational-Analysis-and-Optimization": {
+   "title": "Variational Analysis and Optimization",
+   "codes": [
+    "MMM4020"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-maths": [
+     4
+    ]
+   },
+   "kind": "elective",
+   "pool": "Elective (Opt any THREE)"
+  },
+  "Faculty-of-Science/MSc-Mathematics/Electives/MMM4021_Advanced-Discrete-Mathematics": {
+   "title": "Advanced Discrete Mathematics",
+   "codes": [
+    "MMM4021"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-maths": [
+     4
+    ]
+   },
+   "kind": "elective",
+   "pool": "Elective (Opt any THREE)"
+  },
+  "Faculty-of-Science/MSc-Mathematics/Sem4/MMM4071_Project": {
+   "title": "Project",
+   "codes": [
+    "MMM4071"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-maths": [
+     4
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Mathematics/Sem4/MMM4072_Viva-Voce": {
+   "title": "Viva-Voce",
+   "codes": [
+    "MMM4072"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-maths": [
+     4
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Geology/Sem1/GLMSMJ1005_Well-Hydraulics-and-Water-Chemistry": {
+   "title": "Well Hydraulics and Water Chemistry",
+   "codes": [
+    "GLMSMJ1005"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-geology": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Geology/Sem1/GLMSMJ1006_Structural-Geology-and-Geotectonics": {
+   "title": "Structural Geology and Geotectonics",
+   "codes": [
+    "GLMSMJ1006"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-geology": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Geology/Sem1/GLMSMJ1007_Igneous-and-Metamorphic-Petrology": {
+   "title": "Igneous and Metamorphic Petrology",
+   "codes": [
+    "GLMSMJ1007"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-geology": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Geology/Sem1/GLMSMJ1008_Sedimentology-and-Sequence-Stratigraphy": {
+   "title": "Sedimentology and Sequence Stratigraphy",
+   "codes": [
+    "GLMSMJ1008"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-geology": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Geology/Sem1/GLMSMJ1P05_LAB-I-GLMSMJ1005-1006-1007-and-1008": {
+   "title": "LAB-I (GLMSMJ1005, 1006, 1007 & 1008)",
+   "codes": [
+    "GLMSMJ1P05"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-geology": [
+     1
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Science/MSc-Geology/Sem1/GLMSMJ1P06_LAB-II-Geological-Field-Industrial-Laboratory-Training": {
+   "title": "LAB-II Geological Field / Industrial / Laboratory Training",
+   "codes": [
+    "GLMSMJ1P06"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-geology": [
+     1
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Science/MSc-Geology/Electives/GLMSMJ1E07_Advanced-Hydrogeology": {
+   "title": "Advanced Hydrogeology",
+   "codes": [
+    "GLMSMJ1E07"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-geology": [
+     1
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-1"
+  },
+  "Faculty-of-Science/MSc-Geology/Electives/GLMSMJ1E08_Engineering-Geology-and-Geotechniques": {
+   "title": "Engineering Geology and Geotechniques",
+   "codes": [
+    "GLMSMJ1E08"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-geology": [
+     1
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-1"
+  },
+  "Faculty-of-Science/MSc-Geology/Electives/GLMSMJ1E09_Exploration-Geology": {
+   "title": "Exploration Geology",
+   "codes": [
+    "GLMSMJ1E09"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-geology": [
+     1
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-1"
+  },
+  "Faculty-of-Science/MSc-Geology/Electives/GLMSMJ1E10_Sedimentary-Environments-and-Sedimentary-Basins": {
+   "title": "Sedimentary Environments and Sedimentary Basins",
+   "codes": [
+    "GLMSMJ1E10"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-geology": [
+     1
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-1"
+  },
+  "Faculty-of-Science/MSc-Geology/Electives/GLMSMJ1E11_Dynamics-of-Climate-Change": {
+   "title": "Dynamics of Climate Change",
+   "codes": [
+    "GLMSMJ1E11"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-geology": [
+     1
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-1"
+  },
+  "Faculty-of-Science/MSc-Geology/Electives/GLMSMJ1E12_Research-Techniques-and-AI-in-Geosciences": {
+   "title": "Research Techniques and AI in Geosciences",
+   "codes": [
+    "GLMSMJ1E12"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-geology": [
+     1
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-2"
+  },
+  "Faculty-of-Science/MSc-Geology/Sem1/GLMSMJ1D05_Dissertation-Phase-I-Sedimentology": {
+   "title": "Dissertation Phase-I (Sedimentology)",
+   "codes": [
+    "GLMSMJ1D05"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-geology": [
+     1
+    ]
+   },
+   "kind": "core",
+   "pool": "DISS-1"
+  },
+  "Faculty-of-Science/MSc-Geology/Sem1/GLMSMJ1D06_Dissertation-Phase-I-Geochemistry": {
+   "title": "Dissertation Phase-I (Geochemistry)",
+   "codes": [
+    "GLMSMJ1D06"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-geology": [
+     1
+    ]
+   },
+   "kind": "core",
+   "pool": "DISS-1"
+  },
+  "Faculty-of-Science/MSc-Geology/Sem1/GLMSMJ1D07_Dissertation-Phase-I-Hydrogeology": {
+   "title": "Dissertation Phase-I (Hydrogeology)",
+   "codes": [
+    "GLMSMJ1D07"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-geology": [
+     1
+    ]
+   },
+   "kind": "core",
+   "pool": "DISS-1"
+  },
+  "Faculty-of-Science/MSc-Geology/Sem1/GLMSMJ1D08_Dissertation-Phase-I-Environmental-Geology": {
+   "title": "Dissertation Phase-I (Environmental Geology)",
+   "codes": [
+    "GLMSMJ1D08"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-geology": [
+     1
+    ]
+   },
+   "kind": "core",
+   "pool": "DISS-1"
+  },
+  "Faculty-of-Science/MSc-Geology/Sem1/GLMSMJ1D09_Dissertation-Phase-I-Economic-Geology": {
+   "title": "Dissertation Phase-I (Economic Geology)",
+   "codes": [
+    "GLMSMJ1D09"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-geology": [
+     1
+    ]
+   },
+   "kind": "core",
+   "pool": "DISS-1"
+  },
+  "Faculty-of-Science/MSc-Geology/Sem1/GLMSMJ1D10_Dissertation-Phase-I-Structural-Geology": {
+   "title": "Dissertation Phase-I (Structural Geology)",
+   "codes": [
+    "GLMSMJ1D10"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-geology": [
+     1
+    ]
+   },
+   "kind": "core",
+   "pool": "DISS-1"
+  },
+  "Faculty-of-Science/MSc-Geology/Sem1/GLMSMJ1D11_Dissertation-Phase-I-Remote-Sensing-and-GIS": {
+   "title": "Dissertation Phase-I (Remote Sensing & GIS)",
+   "codes": [
+    "GLMSMJ1D11"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-geology": [
+     1
+    ]
+   },
+   "kind": "core",
+   "pool": "DISS-1"
+  },
+  "Faculty-of-Science/MSc-Geology/Sem1/GLMSMJ1D12_Dissertation-Phase-I-Engineering-Geology": {
+   "title": "Dissertation Phase-I (Engineering Geology)",
+   "codes": [
+    "GLMSMJ1D12"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-geology": [
+     1
+    ]
+   },
+   "kind": "core",
+   "pool": "DISS-1"
+  },
+  "Faculty-of-Science/MSc-Geology/Sem1/GLMSMJ1D13_Dissertation-Phase-I-Paleontology": {
+   "title": "Dissertation Phase-I (Paleontology)",
+   "codes": [
+    "GLMSMJ1D13"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-geology": [
+     1
+    ]
+   },
+   "kind": "core",
+   "pool": "DISS-1"
+  },
+  "Faculty-of-Science/MSc-Geology/Sem2/GLMSMJ2005_Stratigraphy-and-Paleontology": {
+   "title": "Stratigraphy and Paleontology",
+   "codes": [
+    "GLMSMJ2005"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-geology": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Geology/Sem2/GLMSMJ2006_Geospatial-Science-and-Environmental-Hazards": {
+   "title": "Geospatial Science and Environmental Hazards",
+   "codes": [
+    "GLMSMJ2006"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-geology": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Geology/Sem2/GLMSMJ2007_Geochemistry-and-Economic-Geology": {
+   "title": "Geochemistry and Economic Geology",
+   "codes": [
+    "GLMSMJ2007"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-geology": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Geology/Sem2/GLMSMJ2P07_LAB-III-GLMSMJ2005-2006-and-2007": {
+   "title": "LAB-III (GLMSMJ2005, 2006 & 2007)",
+   "codes": [
+    "GLMSMJ2P07"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-geology": [
+     2
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Science/MSc-Geology/Electives/GLMSMJ2E08_Natural-Resources-and-Sustainable-Development": {
+   "title": "Natural Resources & Sustainable Development",
+   "codes": [
+    "GLMSMJ2E08"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-geology": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-3"
+  },
+  "Faculty-of-Science/MSc-Geology/Electives/GLMSMJ2E09_Micropaleontology": {
+   "title": "Micropaleontology",
+   "codes": [
+    "GLMSMJ2E09"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-geology": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-3"
+  },
+  "Faculty-of-Science/MSc-Geology/Electives/GLMSMJ2E10_Fuel-Geology": {
+   "title": "Fuel Geology",
+   "codes": [
+    "GLMSMJ2E10"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-geology": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-3"
+  },
+  "Faculty-of-Science/MSc-Geology/Electives/GLMSMJ2E11_Quaternary-Geology": {
+   "title": "Quaternary Geology",
+   "codes": [
+    "GLMSMJ2E11"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-geology": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-3"
+  },
+  "Faculty-of-Science/MSc-Geology/Electives/GLMSMJ2E12_Impact-of-Geology-on-Environment": {
+   "title": "Impact of Geology on Environment",
+   "codes": [
+    "GLMSMJ2E12"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-geology": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-4"
+  },
+  "Faculty-of-Science/MSc-Geology/Electives/GLMSMJ2E13_Glaciology": {
+   "title": "Glaciology",
+   "codes": [
+    "GLMSMJ2E13"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-geology": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-4"
+  },
+  "Faculty-of-Science/MSc-Geology/Electives/GLMSMJ2E14_Applied-Geochemistry": {
+   "title": "Applied Geochemistry",
+   "codes": [
+    "GLMSMJ2E14"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-geology": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-4"
+  },
+  "Faculty-of-Science/MSc-Geology/Electives/GLMSMJ2E15_Applied-Structural-Geology": {
+   "title": "Applied Structural Geology",
+   "codes": [
+    "GLMSMJ2E15"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-geology": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-4"
+  },
+  "Faculty-of-Science/MSc-Geology/Sem2/GLMSMJ2D05_Dissertation-Phase-II-Sedimentology": {
+   "title": "Dissertation Phase-II (Sedimentology)",
+   "codes": [
+    "GLMSMJ2D05"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-geology": [
+     2
+    ]
+   },
+   "kind": "core",
+   "pool": "DISS-2"
+  },
+  "Faculty-of-Science/MSc-Geology/Sem2/GLMSMJ2D06_Dissertation-Phase-II-Geochemistry": {
+   "title": "Dissertation Phase-II (Geochemistry)",
+   "codes": [
+    "GLMSMJ2D06"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-geology": [
+     2
+    ]
+   },
+   "kind": "core",
+   "pool": "DISS-2"
+  },
+  "Faculty-of-Science/MSc-Geology/Sem2/GLMSMJ2D07_Dissertation-Phase-II-Hydrogeology": {
+   "title": "Dissertation Phase-II (Hydrogeology)",
+   "codes": [
+    "GLMSMJ2D07"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-geology": [
+     2
+    ]
+   },
+   "kind": "core",
+   "pool": "DISS-2"
+  },
+  "Faculty-of-Science/MSc-Geology/Sem2/GLMSMJ2D08_Dissertation-Phase-II-Environmental-Geology": {
+   "title": "Dissertation Phase-II (Environmental Geology)",
+   "codes": [
+    "GLMSMJ2D08"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-geology": [
+     2
+    ]
+   },
+   "kind": "core",
+   "pool": "DISS-2"
+  },
+  "Faculty-of-Science/MSc-Geology/Sem2/GLMSMJ2D09_Dissertation-Phase-II-Economic-Geology": {
+   "title": "Dissertation Phase-II (Economic Geology)",
+   "codes": [
+    "GLMSMJ2D09"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-geology": [
+     2
+    ]
+   },
+   "kind": "core",
+   "pool": "DISS-2"
+  },
+  "Faculty-of-Science/MSc-Geology/Sem2/GLMSMJ2D10_Dissertation-Phase-II-Structural-Geology": {
+   "title": "Dissertation Phase-II (Structural Geology)",
+   "codes": [
+    "GLMSMJ2D10"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-geology": [
+     2
+    ]
+   },
+   "kind": "core",
+   "pool": "DISS-2"
+  },
+  "Faculty-of-Science/MSc-Geology/Sem2/GLMSMJ2D11_Dissertation-Phase-II-Remote-Sensing-and-GIS": {
+   "title": "Dissertation Phase-II (Remote Sensing & GIS)",
+   "codes": [
+    "GLMSMJ2D11"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-geology": [
+     2
+    ]
+   },
+   "kind": "core",
+   "pool": "DISS-2"
+  },
+  "Faculty-of-Science/MSc-Geology/Sem2/GLMSMJ2D12_Dissertation-Phase-II-Engineering-Geology": {
+   "title": "Dissertation Phase-II (Engineering Geology)",
+   "codes": [
+    "GLMSMJ2D12"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-geology": [
+     2
+    ]
+   },
+   "kind": "core",
+   "pool": "DISS-2"
+  },
+  "Faculty-of-Science/MSc-Geology/Sem2/GLMSMJ2D13_Dissertation-Phase-II-Paleontology": {
+   "title": "Dissertation Phase-II (Paleontology)",
+   "codes": [
+    "GLMSMJ2D13"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-geology": [
+     2
+    ]
+   },
+   "kind": "core",
+   "pool": "DISS-2"
+  },
+  "Faculty-of-Life-Sciences/MSc-Zoology/Sem1/ZYMLMJ1011_Insect-Biosystematics-and-Taxonomy": {
+   "title": "Insect Biosystematics & Taxonomy",
+   "codes": [
+    "ZYMLMJ1011"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-zoology": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Zoology/Sem1/ZYMLMJ1P11_Lab-E1-ZYMLMJ1011": {
+   "title": "Lab-E1 (ZYMLMJ1011)",
+   "codes": [
+    "ZYMLMJ1P11"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-zoology": [
+     1
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Life-Sciences/MSc-Zoology/Sem1/ZYMLMJ1012_Insect-Morphology-and-Physiology": {
+   "title": "Insect Morphology & Physiology",
+   "codes": [
+    "ZYMLMJ1012"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-zoology": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Zoology/Sem1/ZYMLMJ1013_Insect-Ecology-and-Behaviour": {
+   "title": "Insect Ecology & Behaviour",
+   "codes": [
+    "ZYMLMJ1013"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-zoology": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Zoology/Sem1/ZYMLMJ1P12_Lab-E2-ZYMLMJ1012-1013": {
+   "title": "Lab-E2 (ZYMLMJ1012/1013)",
+   "codes": [
+    "ZYMLMJ1P12"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-zoology": [
+     1
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Life-Sciences/MSc-Zoology/Electives/ZYMLMJ1E11_Medical-Veterinary-and-Forensic-Entomology": {
+   "title": "Medical, Veterinary & Forensic Entomology",
+   "codes": [
+    "ZYMLMJ1E11"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-zoology": [
+     1
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-1"
+  },
+  "Faculty-of-Life-Sciences/MSc-Zoology/Sem1/ZYMLMJ1P13_Lab-E3-ZYMLMJ1E11": {
+   "title": "Lab-E3 (ZYMLMJ1E11)",
+   "codes": [
+    "ZYMLMJ1P13"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-zoology": [
+     1
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Life-Sciences/MSc-Zoology/Electives/ZYMLMJ1999_Research-Techniques": {
+   "title": "Research Techniques",
+   "codes": [
+    "ZYMLMJ1999"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-zoology": [
+     1
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-2"
+  },
+  "Faculty-of-Life-Sciences/MSc-Zoology/Sem1/ZYMLMJ1D05_Entomology-Dissertation-I": {
+   "title": "Entomology: Dissertation-I",
+   "codes": [
+    "ZYMLMJ1D05"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-zoology": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Zoology/Sem1/ZYMLMJ1021_Fish-Biology": {
+   "title": "Fish Biology",
+   "codes": [
+    "ZYMLMJ1021"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-zoology": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Zoology/Sem1/ZYMLMJ1P21_Lab-F1-ZYMLMJ1021": {
+   "title": "Lab-F1 (ZYMLMJ1021)",
+   "codes": [
+    "ZYMLMJ1P21"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-zoology": [
+     1
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Life-Sciences/MSc-Zoology/Sem1/ZYMLMJ1022_Aquaculture": {
+   "title": "Aquaculture",
+   "codes": [
+    "ZYMLMJ1022"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-zoology": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Zoology/Sem1/ZYMLMJ1023_Ichthyology-and-Fish-Diseases": {
+   "title": "Ichthyology and Fish Diseases",
+   "codes": [
+    "ZYMLMJ1023"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-zoology": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Zoology/Sem1/ZYMLMJ1P22_Lab-F2-ZYMLMJ1022-1023": {
+   "title": "Lab-F2 (ZYMLMJ1022/1023)",
+   "codes": [
+    "ZYMLMJ1P22"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-zoology": [
+     1
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Life-Sciences/MSc-Zoology/Electives/ZYMLMJ1E21_Limnology-and-Oceanography": {
+   "title": "Limnology & Oceanography",
+   "codes": [
+    "ZYMLMJ1E21"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-zoology": [
+     1
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-1"
+  },
+  "Faculty-of-Life-Sciences/MSc-Zoology/Sem1/ZYMLMJ1P23_Lab-F3-ZYMLMJ1E21": {
+   "title": "Lab-F3 (ZYMLMJ1E21)",
+   "codes": [
+    "ZYMLMJ1P23"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-zoology": [
+     1
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Life-Sciences/MSc-Zoology/Sem1/ZYMLMJ1D06_Fishery-Science-and-Aquaculture-Dissertation-I": {
+   "title": "Fishery Science & Aquaculture: Dissertation-I",
+   "codes": [
+    "ZYMLMJ1D06"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-zoology": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Zoology/Sem1/ZYMLMJ1031_Human-Molecular-Genetics": {
+   "title": "Human Molecular Genetics",
+   "codes": [
+    "ZYMLMJ1031"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-zoology": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Zoology/Sem1/ZYMLMJ1P31_Lab-G1-ZYMLMJ1031": {
+   "title": "Lab-G1 (ZYMLMJ1031)",
+   "codes": [
+    "ZYMLMJ1P31"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-zoology": [
+     1
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Life-Sciences/MSc-Zoology/Sem1/ZYMLMJ1032_Population-and-Statistical-Genetics": {
+   "title": "Population and Statistical Genetics",
+   "codes": [
+    "ZYMLMJ1032"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-zoology": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Zoology/Sem1/ZYMLMJ1033_Genomics-and-Proteomics": {
+   "title": "Genomics and Proteomics",
+   "codes": [
+    "ZYMLMJ1033"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-zoology": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Zoology/Sem1/ZYMLMJ1P32_Lab-G2-ZYMLMJ1032-1033": {
+   "title": "Lab-G2 (ZYMLMJ1032/1033)",
+   "codes": [
+    "ZYMLMJ1P32"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-zoology": [
+     1
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Life-Sciences/MSc-Zoology/Electives/ZYMLMJ1E31_Microbial-Genetics": {
+   "title": "Microbial Genetics",
+   "codes": [
+    "ZYMLMJ1E31"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-zoology": [
+     1
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-1"
+  },
+  "Faculty-of-Life-Sciences/MSc-Zoology/Sem1/ZYMLMJ1P33_Lab-G3-ZYMLMJ1E31": {
+   "title": "Lab-G3 (ZYMLMJ1E31)",
+   "codes": [
+    "ZYMLMJ1P33"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-zoology": [
+     1
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Life-Sciences/MSc-Zoology/Sem1/ZYMLMJ1D07_Genetics-Dissertation-I": {
+   "title": "Genetics: Dissertation-I",
+   "codes": [
+    "ZYMLMJ1D07"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-zoology": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Zoology/Sem1/ZYMLMJ1041_Nematode-Structure": {
+   "title": "Nematode Structure",
+   "codes": [
+    "ZYMLMJ1041"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-zoology": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Zoology/Sem1/ZYMLMJ1P41_Lab-N1-ZYMLMJ1041": {
+   "title": "Lab-N1 (ZYMLMJ1041)",
+   "codes": [
+    "ZYMLMJ1P41"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-zoology": [
+     1
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Life-Sciences/MSc-Zoology/Sem1/ZYMLMJ1042_Nematode-Diversity-I": {
+   "title": "Nematode Diversity-I",
+   "codes": [
+    "ZYMLMJ1042"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-zoology": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Zoology/Sem1/ZYMLMJ1043_Techniques-in-Nematology": {
+   "title": "Techniques in Nematology",
+   "codes": [
+    "ZYMLMJ1043"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-zoology": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Zoology/Sem1/ZYMLMJ1P42_Lab-N2-ZYMLMJ1042-1043": {
+   "title": "Lab-N2 (ZYMLMJ1042/1043)",
+   "codes": [
+    "ZYMLMJ1P42"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-zoology": [
+     1
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Life-Sciences/MSc-Zoology/Electives/ZYMLMJ1E41_Nematode-Ecology": {
+   "title": "Nematode Ecology",
+   "codes": [
+    "ZYMLMJ1E41"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-zoology": [
+     1
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-1"
+  },
+  "Faculty-of-Life-Sciences/MSc-Zoology/Sem1/ZYMLMJ1P43_Lab-N3-ZYMLMJ1E41": {
+   "title": "Lab-N3 (ZYMLMJ1E41)",
+   "codes": [
+    "ZYMLMJ1P43"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-zoology": [
+     1
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Life-Sciences/MSc-Zoology/Sem1/ZYMLMJ1D08_Nematology-Dissertation-I": {
+   "title": "Nematology: Dissertation-I",
+   "codes": [
+    "ZYMLMJ1D08"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-zoology": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Zoology/Sem1/ZYMLMJ1051_Medical-and-Veterinary-Protozoology": {
+   "title": "Medical & Veterinary Protozoology",
+   "codes": [
+    "ZYMLMJ1051"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-zoology": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Zoology/Sem1/ZYMLMJ1P51_Lab-P1-ZYMLMJ1051": {
+   "title": "Lab-P1 (ZYMLMJ1051)",
+   "codes": [
+    "ZYMLMJ1P51"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-zoology": [
+     1
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Life-Sciences/MSc-Zoology/Sem1/ZYMLMJ1052_Medical-and-Veterinary-Helminthology": {
+   "title": "Medical & Veterinary Helminthology",
+   "codes": [
+    "ZYMLMJ1052"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-zoology": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Zoology/Sem1/ZYMLMJ1053_Fundamentals-of-Parasitology": {
+   "title": "Fundamentals of Parasitology",
+   "codes": [
+    "ZYMLMJ1053"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-zoology": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Zoology/Sem1/ZYMLMJ1P52_Lab-P2-ZYMLMJ1052-1053": {
+   "title": "Lab-P2 (ZYMLMJ1052/1053)",
+   "codes": [
+    "ZYMLMJ1P52"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-zoology": [
+     1
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Life-Sciences/MSc-Zoology/Electives/ZYMLMJ1E51_Medical-and-Veterinary-Entomology-and-Vector-Control": {
+   "title": "Medical & Veterinary Entomology & Vector Control",
+   "codes": [
+    "ZYMLMJ1E51"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-zoology": [
+     1
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-1"
+  },
+  "Faculty-of-Life-Sciences/MSc-Zoology/Sem1/ZYMLMJ1P53_Lab-P3-ZYMLMJ1E51": {
+   "title": "Lab-P3 (ZYMLMJ1E51)",
+   "codes": [
+    "ZYMLMJ1P53"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-zoology": [
+     1
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Life-Sciences/MSc-Zoology/Sem1/ZYMLMJ1D09_Parasitology-Dissertation-I": {
+   "title": "Parasitology: Dissertation-I",
+   "codes": [
+    "ZYMLMJ1D09"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-zoology": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Zoology/Sem2/ZYMLMJ2999_Biological-Models": {
+   "title": "Biological Models",
+   "codes": [
+    "ZYMLMJ2999"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-zoology": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Zoology/Sem2/ZYMLMJ2P99_Lab-C1-ZYMLMJ2999": {
+   "title": "Lab-C1 (ZYMLMJ2999)",
+   "codes": [
+    "ZYMLMJ2P99"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-zoology": [
+     2
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Life-Sciences/MSc-Zoology/Sem2/ZYMLMJ2011_Insect-Embryology-and-Pathology": {
+   "title": "Insect Embryology & Pathology",
+   "codes": [
+    "ZYMLMJ2011"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-zoology": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Zoology/Sem2/ZYMLMJ2P11_Lab-E4-ZYMLMJ2011": {
+   "title": "Lab-E4 (ZYMLMJ2011)",
+   "codes": [
+    "ZYMLMJ2P11"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-zoology": [
+     2
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Life-Sciences/MSc-Zoology/Electives/ZYMLMJ2E11_Economic-and-Industrial-Entomology": {
+   "title": "Economic & Industrial Entomology",
+   "codes": [
+    "ZYMLMJ2E11"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-zoology": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-3"
+  },
+  "Faculty-of-Life-Sciences/MSc-Zoology/Electives/ZYMLMJ2E12_Insect-Toxicology-and-Pest-Control": {
+   "title": "Insect Toxicology & Pest Control",
+   "codes": [
+    "ZYMLMJ2E12"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-zoology": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-4"
+  },
+  "Faculty-of-Life-Sciences/MSc-Zoology/Sem2/ZYMLMJ2P12_Lab-E5-ZYMLMJ2E11-2E12": {
+   "title": "Lab-E5 (ZYMLMJ2E11/2E12)",
+   "codes": [
+    "ZYMLMJ2P12"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-zoology": [
+     2
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Life-Sciences/MSc-Zoology/Sem2/ZYMLMJ2D05_Entomology-Dissertation-II": {
+   "title": "Entomology: Dissertation-II",
+   "codes": [
+    "ZYMLMJ2D05"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-zoology": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Zoology/Sem2/ZYMLMJ2021_Fish-Nutrition-and-Feed-Technology": {
+   "title": "Fish Nutrition & Feed Technology",
+   "codes": [
+    "ZYMLMJ2021"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-zoology": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Zoology/Sem2/ZYMLMJ2P21_Lab-F4-ZYMLMJ2021": {
+   "title": "Lab-F4 (ZYMLMJ2021)",
+   "codes": [
+    "ZYMLMJ2P21"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-zoology": [
+     2
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Life-Sciences/MSc-Zoology/Electives/ZYMLMJ2E21_Fish-Physiology-Genetics-and-Breeding": {
+   "title": "Fish Physiology, Genetics & Breeding",
+   "codes": [
+    "ZYMLMJ2E21"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-zoology": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-3"
+  },
+  "Faculty-of-Life-Sciences/MSc-Zoology/Electives/ZYMLMJ2E22_Fish-Processing-Technology": {
+   "title": "Fish Processing Technology",
+   "codes": [
+    "ZYMLMJ2E22"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-zoology": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-4"
+  },
+  "Faculty-of-Life-Sciences/MSc-Zoology/Sem2/ZYMLMJ2P22_Lab-F5-ZYMLMJ2E21-2E22": {
+   "title": "Lab-F5 (ZYMLMJ2E21/2E22)",
+   "codes": [
+    "ZYMLMJ2P22"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-zoology": [
+     2
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Life-Sciences/MSc-Zoology/Sem2/ZYMLMJ2D06_Fishery-Science-and-Aquaculture-Dissertation-II": {
+   "title": "Fishery Science & Aquaculture: Dissertation-II",
+   "codes": [
+    "ZYMLMJ2D06"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-zoology": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Zoology/Sem2/ZYMLMJ2031_Medical-Genetics": {
+   "title": "Medical Genetics",
+   "codes": [
+    "ZYMLMJ2031"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-zoology": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Zoology/Sem2/ZYMLMJ2P31_Lab-G4-ZYMLMJ2031": {
+   "title": "Lab-G4 (ZYMLMJ2031)",
+   "codes": [
+    "ZYMLMJ2P31"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-zoology": [
+     2
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Life-Sciences/MSc-Zoology/Electives/ZYMLMJ2E31_Molecular-Mutagenesis": {
+   "title": "Molecular Mutagenesis",
+   "codes": [
+    "ZYMLMJ2E31"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-zoology": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-3"
+  },
+  "Faculty-of-Life-Sciences/MSc-Zoology/Electives/ZYMLMJ2E32_Developmental-Genetics": {
+   "title": "Developmental Genetics",
+   "codes": [
+    "ZYMLMJ2E32"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-zoology": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-4"
+  },
+  "Faculty-of-Life-Sciences/MSc-Zoology/Sem2/ZYMLMJ2P32_Lab-G5-ZYMLMJ2E31-2E32": {
+   "title": "Lab-G5 (ZYMLMJ2E31/2E32)",
+   "codes": [
+    "ZYMLMJ2P32"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-zoology": [
+     2
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Life-Sciences/MSc-Zoology/Sem2/ZYMLMJ2D07_Genetics-Dissertation-II": {
+   "title": "Genetics: Dissertation-II",
+   "codes": [
+    "ZYMLMJ2D07"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-zoology": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Zoology/Sem2/ZYMLMJ2041_Nematode-Biology-Diseases-and-Management": {
+   "title": "Nematode Biology, Diseases & Management",
+   "codes": [
+    "ZYMLMJ2041"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-zoology": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Zoology/Sem2/ZYMLMJ2P41_Lab-N4-ZYMLMJ2041": {
+   "title": "Lab-N4 (ZYMLMJ2041)",
+   "codes": [
+    "ZYMLMJ2P41"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-zoology": [
+     2
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Life-Sciences/MSc-Zoology/Electives/ZYMLMJ2E41_Nematode-Diversity-II": {
+   "title": "Nematode Diversity-II",
+   "codes": [
+    "ZYMLMJ2E41"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-zoology": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-3"
+  },
+  "Faculty-of-Life-Sciences/MSc-Zoology/Electives/ZYMLMJ2E42_Behaviour-and-Physiology-of-Nematodes": {
+   "title": "Behaviour & Physiology of Nematodes",
+   "codes": [
+    "ZYMLMJ2E42"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-zoology": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-4"
+  },
+  "Faculty-of-Life-Sciences/MSc-Zoology/Sem2/ZYMLMJ2P42_Lab-N5-ZYMLMJ2E41-2E42": {
+   "title": "Lab-N5 (ZYMLMJ2E41/2E42)",
+   "codes": [
+    "ZYMLMJ2P42"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-zoology": [
+     2
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Life-Sciences/MSc-Zoology/Sem2/ZYMLMJ2D08_Nematology-Dissertation-II": {
+   "title": "Nematology: Dissertation-II",
+   "codes": [
+    "ZYMLMJ2D08"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-zoology": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Zoology/Sem2/ZYMLMJ2051_Parasite-Physiology-Biochemistry-and-In-vitro-culture": {
+   "title": "Parasite Physiology, Biochemistry & In vitro culture",
+   "codes": [
+    "ZYMLMJ2051"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-zoology": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Zoology/Sem2/ZYMLMJ2P51_Lab-P4-ZYMLMJ2051": {
+   "title": "Lab-P4 (ZYMLMJ2051)",
+   "codes": [
+    "ZYMLMJ2P51"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-zoology": [
+     2
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Life-Sciences/MSc-Zoology/Electives/ZYMLMJ2E51_Molecular-Parasitology-and-Bioinformatics": {
+   "title": "Molecular Parasitology & Bioinformatics",
+   "codes": [
+    "ZYMLMJ2E51"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-zoology": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-3"
+  },
+  "Faculty-of-Life-Sciences/MSc-Zoology/Electives/ZYMLMJ2E52_Parasite-Immunology": {
+   "title": "Parasite Immunology",
+   "codes": [
+    "ZYMLMJ2E52"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-zoology": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-4"
+  },
+  "Faculty-of-Life-Sciences/MSc-Zoology/Sem2/ZYMLMJ2P52_Lab-P5-ZYMLMJ2E51-2E52": {
+   "title": "Lab-P5 (ZYMLMJ2E51/2E52)",
+   "codes": [
+    "ZYMLMJ2P52"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-zoology": [
+     2
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Life-Sciences/MSc-Zoology/Sem2/ZYMLMJ2D09_Parasitology-Dissertation-II": {
+   "title": "Parasitology: Dissertation-II",
+   "codes": [
+    "ZYMLMJ2D09"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-zoology": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Geology/Sem1/HGMSMJ1001_Mathematics-and-Statistics": {
+   "title": "Mathematics and Statistics",
+   "codes": [
+    "HGMSMJ1001"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-hydrogeology": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Geology/Sem1/HGMSMJ1002_Well-Hydraulics": {
+   "title": "Well Hydraulics",
+   "codes": [
+    "HGMSMJ1002"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-hydrogeology": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Geology/Sem1/HGMSMJ1003_Hydrochemistry": {
+   "title": "Hydrochemistry",
+   "codes": [
+    "HGMSMJ1003"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-hydrogeology": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Geology/Sem1/HGMSMJ1004_Igneous-and-Metamorphic-Petrology": {
+   "title": "Igneous and Metamorphic Petrology",
+   "codes": [
+    "HGMSMJ1004"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-hydrogeology": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Geology/Sem1/HGMSMJ1P01_LAB-I-HGMSMJ1002-1003-and-1004": {
+   "title": "LAB-I (HGMSMJ1002, 1003 & 1004)",
+   "codes": [
+    "HGMSMJ1P01"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-hydrogeology": [
+     1
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Science/MSc-Geology/Sem1/HGMSMJ1P02_LAB-II-Field-Training": {
+   "title": "LAB-II (Field Training)",
+   "codes": [
+    "HGMSMJ1P02"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-hydrogeology": [
+     1
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Science/MSc-Geology/Electives/HGMSMJ1E01_Structural-Geology-and-Geotectonics": {
+   "title": "Structural Geology and Geotectonics",
+   "codes": [
+    "HGMSMJ1E01"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-hydrogeology": [
+     1
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-1"
+  },
+  "Faculty-of-Science/MSc-Geology/Electives/HGMSMJ1E02_Hydrology-and-Hydrometeorology": {
+   "title": "Hydrology and Hydrometeorology",
+   "codes": [
+    "HGMSMJ1E02"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-hydrogeology": [
+     1
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-1"
+  },
+  "Faculty-of-Science/MSc-Geology/Electives/HGMSMJ1E03_Research-Techniques-and-AI-in-Hydrogeology": {
+   "title": "Research Techniques and AI in Hydrogeology",
+   "codes": [
+    "HGMSMJ1E03"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-hydrogeology": [
+     1
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-2"
+  },
+  "Faculty-of-Science/MSc-Geology/Sem1/HGMSMJ1D01_Dissertation-Phase-I-in-Hydrogeology": {
+   "title": "Dissertation Phase-I in Hydrogeology",
+   "codes": [
+    "HGMSMJ1D01"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-hydrogeology": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Geology/Sem2/HGMSMJ2001_Groundwater-Modelling": {
+   "title": "Groundwater Modelling",
+   "codes": [
+    "HGMSMJ2001"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-hydrogeology": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Geology/Sem2/HGMSMJ2002_Groundwater-Exploration": {
+   "title": "Groundwater Exploration",
+   "codes": [
+    "HGMSMJ2002"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-hydrogeology": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Geology/Sem2/HGMSMJ2003_Geochemistry-and-Economic-Geology": {
+   "title": "Geochemistry and Economic Geology",
+   "codes": [
+    "HGMSMJ2003"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-hydrogeology": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Geology/Sem2/HGMSMJ2P01_LAB-III-HGMSMJ2001-2002-and-2003": {
+   "title": "LAB-III (HGMSMJ2001, 2002 & 2003)",
+   "codes": [
+    "HGMSMJ2P01"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-hydrogeology": [
+     2
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Science/MSc-Geology/Electives/HGMSMJ2E01_Geochemical-Survey-and-Water-Quality": {
+   "title": "Geochemical Survey and Water Quality",
+   "codes": [
+    "HGMSMJ2E01"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-hydrogeology": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-3"
+  },
+  "Faculty-of-Science/MSc-Geology/Electives/HGMSMJ2E02_Urban-Hydrogeology": {
+   "title": "Urban Hydrogeology",
+   "codes": [
+    "HGMSMJ2E02"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-hydrogeology": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-3"
+  },
+  "Faculty-of-Science/MSc-Geology/Electives/HGMSMJ2E03_Sedimentology": {
+   "title": "Sedimentology",
+   "codes": [
+    "HGMSMJ2E03"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-hydrogeology": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-4"
+  },
+  "Faculty-of-Science/MSc-Geology/Electives/HGMSMJ2E04_Quaternary-Geology": {
+   "title": "Quaternary Geology",
+   "codes": [
+    "HGMSMJ2E04"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-hydrogeology": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-4"
+  },
+  "Faculty-of-Science/MSc-Geology/Sem2/HGMSMJ2D02_Dissertation-Phase-II-in-Hydrogeology": {
+   "title": "Dissertation Phase-II in Hydrogeology",
+   "codes": [
+    "HGMSMJ2D02"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-hydrogeology": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Botany/Sem1/BTMLMJ1004_Algae-and-Bryophytes": {
+   "title": "Algae & Bryophytes",
+   "codes": [
+    "BTMLMJ1004"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-botany": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Botany/Sem1/BTMLMJ1P04_Lab-I": {
+   "title": "Lab-I",
+   "codes": [
+    "BTMLMJ1P04"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-botany": [
+     1
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Life-Sciences/MSc-Botany/Sem1/BTMLMJ1005_Pteridophytes-and-Gymnosperm": {
+   "title": "Pteridophytes & Gymnosperm",
+   "codes": [
+    "BTMLMJ1005"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-botany": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Botany/Sem1/BTMLMJ1P05_Lab-II": {
+   "title": "Lab-II",
+   "codes": [
+    "BTMLMJ1P05"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-botany": [
+     1
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Life-Sciences/MSc-Botany/Sem1/BTMLMJ1006_Reproduction-in-Flowering-plants": {
+   "title": "Reproduction in Flowering plants",
+   "codes": [
+    "BTMLMJ1006"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-botany": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Botany/Sem1/BTMLMJ1P06_Lab-III": {
+   "title": "Lab-III",
+   "codes": [
+    "BTMLMJ1P06"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-botany": [
+     1
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Life-Sciences/MSc-Botany/Sem1/BTMLMJ1D05_Dissertation-I": {
+   "title": "Dissertation-I",
+   "codes": [
+    "BTMLMJ1D05"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-botany": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Botany/Electives/BTMLMJ1E01_Research-Techniques-in-botany-with-AI-tools": {
+   "title": "Research Techniques in botany with AI tools",
+   "codes": [
+    "BTMLMJ1E01"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-botany": [
+     1
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-1"
+  },
+  "Faculty-of-Life-Sciences/MSc-Botany/Electives/BTMLMJ1E02_Plant-Anatomy-and-Development": {
+   "title": "Plant Anatomy and Development",
+   "codes": [
+    "BTMLMJ1E02"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-botany": [
+     1
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-1"
+  },
+  "Faculty-of-Life-Sciences/MSc-Botany/Sem1/BTMLMJ1P07_Lab-IV": {
+   "title": "Lab-IV",
+   "codes": [
+    "BTMLMJ1P07"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-botany": [
+     1
+    ]
+   },
+   "kind": "lab",
+   "pool": "DSE-1"
+  },
+  "Faculty-of-Life-Sciences/MSc-Botany/Electives/BTMLMJ1E03_Plant-Resource-Utilization": {
+   "title": "Plant Resource Utilization",
+   "codes": [
+    "BTMLMJ1E03"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-botany": [
+     1
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-2"
+  },
+  "Faculty-of-Life-Sciences/MSc-Botany/Sem1/BTMLMJ1P08_Lab-V": {
+   "title": "Lab-V",
+   "codes": [
+    "BTMLMJ1P08"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-botany": [
+     1
+    ]
+   },
+   "kind": "lab",
+   "pool": "DSE-2"
+  },
+  "Faculty-of-Life-Sciences/MSc-Botany/Sem2/BTMLMJ2111_Plant-Pathology-I": {
+   "title": "Plant Pathology I",
+   "codes": [
+    "BTMLMJ2111"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-botany": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Botany/Sem2/BTMLMJ2112_Plant-Pathology-II": {
+   "title": "Plant Pathology II",
+   "codes": [
+    "BTMLMJ2112"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-botany": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Botany/Sem2/BTMLMJ2P11_Plant-Pathology-Lab-PP-I": {
+   "title": "Plant Pathology Lab.-PP-I",
+   "codes": [
+    "BTMLMJ2P11"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-botany": [
+     2
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Life-Sciences/MSc-Botany/Electives/BTMLMJ2E13_Plant-Pathology-III": {
+   "title": "Plant Pathology III",
+   "codes": [
+    "BTMLMJ2E13"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-botany": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-3"
+  },
+  "Faculty-of-Life-Sciences/MSc-Botany/Electives/BTMLMJ2E14_Plant-Pathology-IV": {
+   "title": "Plant Pathology IV",
+   "codes": [
+    "BTMLMJ2E14"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-botany": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-4"
+  },
+  "Faculty-of-Life-Sciences/MSc-Botany/Sem2/BTMLMJ2P12_Plant-Pathology-Lab-PP-II": {
+   "title": "Plant Pathology Lab.-PP-II",
+   "codes": [
+    "BTMLMJ2P12"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-botany": [
+     2
+    ]
+   },
+   "kind": "lab",
+   "pool": "DSE-3&4"
+  },
+  "Faculty-of-Life-Sciences/MSc-Botany/Sem2/BTMLMJ2D06_Dissertation-II": {
+   "title": "Dissertation-II",
+   "codes": [
+    "BTMLMJ2D06"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-botany": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Botany/Sem2/BTMLMJ2121_Advanced-Plant-Physiology-I": {
+   "title": "Advanced Plant Physiology I",
+   "codes": [
+    "BTMLMJ2121"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-botany": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Botany/Sem2/BTMLMJ2122_Advanced-Plant-Physiology-II": {
+   "title": "Advanced Plant Physiology II",
+   "codes": [
+    "BTMLMJ2122"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-botany": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Botany/Sem2/BTMLMJ2P21_Advanced-Plant-Physiology-Lab-AP-I": {
+   "title": "Advanced Plant Physiology Lab.-AP-I",
+   "codes": [
+    "BTMLMJ2P21"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-botany": [
+     2
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Life-Sciences/MSc-Botany/Electives/BTMLMJ2E23_Advanced-Plant-Physiology-III": {
+   "title": "Advanced Plant Physiology III",
+   "codes": [
+    "BTMLMJ2E23"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-botany": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-3"
+  },
+  "Faculty-of-Life-Sciences/MSc-Botany/Electives/BTMLMJ2E24_Advanced-Plant-Physiology-IV": {
+   "title": "Advanced Plant Physiology IV",
+   "codes": [
+    "BTMLMJ2E24"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-botany": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-4"
+  },
+  "Faculty-of-Life-Sciences/MSc-Botany/Sem2/BTMLMJ2P22_Advanced-Plant-Physiology-Lab-AP-II": {
+   "title": "Advanced Plant Physiology Lab.-AP-II",
+   "codes": [
+    "BTMLMJ2P22"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-botany": [
+     2
+    ]
+   },
+   "kind": "lab",
+   "pool": "DSE-3&4"
+  },
+  "Faculty-of-Life-Sciences/MSc-Botany/Sem2/BTMLMJ2131_Plant-Biotechnology-I": {
+   "title": "Plant Biotechnology I",
+   "codes": [
+    "BTMLMJ2131"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-botany": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Botany/Sem2/BTMLMJ2132_Plant-Biotechnology-II": {
+   "title": "Plant Biotechnology II",
+   "codes": [
+    "BTMLMJ2132"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-botany": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Botany/Sem2/BTMLMJ2P31_Plant-Biotechnology-Lab-PB-I": {
+   "title": "Plant Biotechnology Lab.-PB-I",
+   "codes": [
+    "BTMLMJ2P31"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-botany": [
+     2
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Life-Sciences/MSc-Botany/Electives/BTMLMJ2E33_Plant-Biotechnology-III": {
+   "title": "Plant Biotechnology III",
+   "codes": [
+    "BTMLMJ2E33"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-botany": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-3"
+  },
+  "Faculty-of-Life-Sciences/MSc-Botany/Electives/BTMLMJ2E34_Plant-Biotechnology-IV": {
+   "title": "Plant Biotechnology IV",
+   "codes": [
+    "BTMLMJ2E34"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-botany": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-4"
+  },
+  "Faculty-of-Life-Sciences/MSc-Botany/Sem2/BTMLMJ2P32_Plant-Biotechnology-Lab-PB-II": {
+   "title": "Plant Biotechnology Lab.-PB-II",
+   "codes": [
+    "BTMLMJ2P32"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-botany": [
+     2
+    ]
+   },
+   "kind": "lab",
+   "pool": "DSE-3&4"
+  },
+  "Faculty-of-Life-Sciences/MSc-Botany/Sem2/BTMLMJ2141_Cytogenetics-and-Plant-Breeding-I": {
+   "title": "Cytogenetics and Plant Breeding I",
+   "codes": [
+    "BTMLMJ2141"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-botany": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Botany/Sem2/BTMLMJ2142_Cytogenetics-and-Plant-Breeding-II": {
+   "title": "Cytogenetics and Plant Breeding II",
+   "codes": [
+    "BTMLMJ2142"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-botany": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Botany/Sem2/BTMLMJ2P41_Cytogenetics-and-Plant-Breeding-Lab-CP-I": {
+   "title": "Cytogenetics and Plant Breeding Lab.-CP-I",
+   "codes": [
+    "BTMLMJ2P41"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-botany": [
+     2
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Life-Sciences/MSc-Botany/Electives/BTMLMJ2E43_Cytogenetics-and-Plant-Breeding-III": {
+   "title": "Cytogenetics and Plant Breeding III",
+   "codes": [
+    "BTMLMJ2E43"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-botany": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-3"
+  },
+  "Faculty-of-Life-Sciences/MSc-Botany/Electives/BTMLMJ2E44_Cytogenetics-and-Plant-Breeding-IV": {
+   "title": "Cytogenetics and Plant Breeding IV",
+   "codes": [
+    "BTMLMJ2E44"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-botany": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-4"
+  },
+  "Faculty-of-Life-Sciences/MSc-Botany/Sem2/BTMLMJ2P42_Cytogenetics-and-Plant-Breeding-Lab-CP-II": {
+   "title": "Cytogenetics and Plant Breeding Lab.-CP-II",
+   "codes": [
+    "BTMLMJ2P42"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-botany": [
+     2
+    ]
+   },
+   "kind": "lab",
+   "pool": "DSE-3&4"
+  },
+  "Faculty-of-Life-Sciences/MSc-Botany/Sem2/BTMLMJ2151_Environmental-Botany-I": {
+   "title": "Environmental Botany I",
+   "codes": [
+    "BTMLMJ2151"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-botany": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Botany/Sem2/BTMLMJ2152_Environmental-Botany-II": {
+   "title": "Environmental Botany II",
+   "codes": [
+    "BTMLMJ2152"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-botany": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Botany/Sem2/BTMLMJ2P51_Environmental-Botany-Lab-EB-I": {
+   "title": "Environmental Botany Lab.-EB-I",
+   "codes": [
+    "BTMLMJ2P51"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-botany": [
+     2
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Life-Sciences/MSc-Botany/Electives/BTMLMJ2E53_Environmental-Botany-III": {
+   "title": "Environmental Botany III",
+   "codes": [
+    "BTMLMJ2E53"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-botany": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-3"
+  },
+  "Faculty-of-Life-Sciences/MSc-Botany/Electives/BTMLMJ2E54_Environmental-Botany-IV": {
+   "title": "Environmental Botany IV",
+   "codes": [
+    "BTMLMJ2E54"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-botany": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-4"
+  },
+  "Faculty-of-Life-Sciences/MSc-Botany/Sem2/BTMLMJ2P52_Environmental-Botany-Lab-EB-II": {
+   "title": "Environmental Botany Lab.-EB-II",
+   "codes": [
+    "BTMLMJ2P52"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-botany": [
+     2
+    ]
+   },
+   "kind": "lab",
+   "pool": "DSE-3&4"
   }
  },
  "umbrellas": {
