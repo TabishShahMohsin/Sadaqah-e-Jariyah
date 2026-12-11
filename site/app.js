@@ -298,8 +298,12 @@ function courseRow(d, i) {
 }
 
 function card(d, i, kindLabel, small = false) {
-  const courses = S.courses.filter(c => c.p.startsWith(d.p + '/')).length;
-  const sems = d.d.filter(x => hasCourses(x) && isTerm(x.n)).length;
+  // a programme's official curriculum lists its courses even before they have files; folders count what has arrived
+  const progs = progsOf(d).filter(p => p.published);
+  const listed = new Set(progs.flatMap(p => Object.values(p.semesters).flat().map(it => it.p)));
+  S.courses.forEach(c => { if (c.p.startsWith(d.p + '/')) listed.add(c.p); });
+  const courses = listed.size;
+  const sems = Math.max(d.d.filter(x => hasCourses(x) && isTerm(x.n)).length, ...progs.map(p => Object.keys(p.semesters).length));
   return `<a class="card hud${small ? ' small' : ''}" href="${href(d.p)}">
     <span class="scan"></span>
     <span class="idx">${small ? esc(kindLabel) : ''}</span>
@@ -308,7 +312,7 @@ function card(d, i, kindLabel, small = false) {
     <span class="sub">
       ${sems ? `<span><b>${sems}</b> ${d.d.some(x => /^Prof-/.test(x.n)) ? 'professional' : 'semester'}${sems === 1 ? '' : 's'}</span>` : ''}
       ${courses ? `<span><b>${courses}</b> course${courses === 1 ? '' : 's'}</span>` : ''}
-      <span><b>${fmtNum(d.count)}</b> files</span>
+      <span><b>${fmtNum(d.count)}</b> file${d.count === 1 ? '' : 's'}</span>
       <span>${fmtSize(d.size)}</span>
     </span>
   </a>`;
@@ -419,7 +423,7 @@ function dirView(node) {
   <header class="page-head">
     <div class="eyebrow">${esc(parent)}</div>
     <h1>${esc(label(node.n))}</h1>
-    <div class="meta"><span><b>${fmtNum(node.count)}</b> files</span><span>${fmtSize(node.size)}</span>${terms ? `<span><b>${terms}</b> semesters</span>` : ''}</div>
+    <div class="meta"><span><b>${fmtNum(node.count)}</b> file${node.count === 1 ? '' : 's'}</span><span>${fmtSize(node.size)}</span>${terms ? `<span><b>${terms}</b> semesters</span>` : ''}</div>
   </header>
   ${folders.length ? (node.parent === S.root && /^Faculty-of-/.test(node.n)
     ? `<h2 class="label">Programmes</h2><div class="cards">${folders.map((d, j) => card(d, j, 'Programme')).join('')}</div>`
@@ -456,7 +460,7 @@ function branchView(node, progs) {
   <header class="page-head">
     <div class="eyebrow">${esc(node.parent && node.parent !== S.root ? label(node.parent.n) : 'B.Tech')}</div>
     <h1>${esc(label(node.n))}</h1>
-    <div class="meta"><span><b>${fmtNum(node.count)}</b> files</span><span>${fmtSize(node.size)}</span><span><b>${nCourses}</b> courses</span></div>
+    <div class="meta"><span><b>${fmtNum(node.count)}</b> file${node.count === 1 ? '' : 's'}</span><span>${fmtSize(node.size)}</span><span><b>${nCourses}</b> courses</span></div>
   </header>
   <nav class="progs" aria-label="Programme">${progs.map(x => `<button type="button" class="prog${x === p ? ' on' : ''}" data-prog="${esc(x.id)}" aria-pressed="${x === p}"><b>${esc(x.degree)}</b> ${esc(x.name)}</button>`).join('')}</nav>
   <div id="progPanel">${progPanel(node, p)}</div>
@@ -494,7 +498,7 @@ function courseView(node) {
       return codes.length ? `<div class="codes" style="margin-top:22px">${codes.map(x => `<span class="code-chip">${esc(x)}</span>`).join('')}</div>` : '';
     })()}
     <h1>${esc(label(node.n))}</h1>
-    <div class="meta"><span><b>${fmtNum(node.count)}</b> files</span><span>${fmtSize(node.size)}</span><span><b>${filled}</b>/${sections.length} sections filled</span>${node.latest ? `<span>updated ${fmtDate(node.latest)}</span>` : ''}</div>
+    <div class="meta"><span><b>${fmtNum(node.count)}</b> file${node.count === 1 ? '' : 's'}</span><span>${fmtSize(node.size)}</span><span><b>${filled}</b>/${sections.length} sections filled</span>${node.latest ? `<span>updated ${fmtDate(node.latest)}</span>` : ''}</div>
     ${(() => {
       const meta = S.pg?.courses?.[node.p]; if (!meta) return '';
       const P = S.pg.programmes;
