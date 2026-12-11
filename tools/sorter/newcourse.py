@@ -52,7 +52,7 @@ def check(prop, course_path, archive, rules, pending=None):
         return None, f"programme folder '{branch.split('/')[-1]}' must be words joined by hyphens, e.g. BSc or BCom"
     if not rules.TERM_RE.match(term):
         return None, f"'{term}' is not a semester folder (Sem1 … Sem8, Electives)"
-    m = re.match(r"^Sem(\d)$", term)
+    m = re.match(r"^Sem(\d+)$", term)
     sem = int(m.group(1)) if m else None
     title = util.clean_text(prop.get("title"), 100)
     if not title or len(title) < 3:

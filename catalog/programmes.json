@@ -15,7 +15,10 @@
   "MCA": "MCA · Master of Computer Applications",
   "MBBS": "MBBS · Jawaharlal Nehru Medical College",
   "BTech-and-BE": "B.Tech & B.E.",
-  "BSc": "B.Sc. · Bachelor of Science (Hons.)"
+  "BSc": "B.Sc. · Bachelor of Science (Hons.)",
+  "BCom": "B.Com · Bachelor of Commerce (Hons.)",
+  "BBA": "BBA · Bachelor of Business Administration",
+  "BArch": "B.Arch · Bachelor of Architecture"
  },
  "programmes": [
   {
@@ -2441,6 +2444,764 @@
    "official": [],
    "published": true,
    "note": "Jawaharlal Nehru Medical College, Faculty of Medicine, AMU. Course codes from the university's question papers: MBBD-xxxx (CBME scheme, batches from 2019) and MBBS-xxx (older scheme). 3rd Professional = Final Part I, 4th = Final Part II."
+  },
+  {
+   "id": "bcom",
+   "degree": "B.Com ·",
+   "name": "Bachelor of Commerce (Hons.)",
+   "short": "B.Com",
+   "branch": "Faculty-of-Commerce/BCom",
+   "semesters": {
+    "1": [
+     {
+      "p": "Faculty-of-Commerce/BCom/Sem1/CMBCMJ1001_Financial-Accounting",
+      "c": "CMBCMJ1001"
+     },
+     {
+      "p": "Faculty-of-Commerce/BCom/Sem1/CMBCMJ1006_Business-Studies",
+      "c": "CMBCMJ1006"
+     },
+     {
+      "p": "Faculty-of-Commerce/BCom/Sem1/CMBCMN1008_Business-Laws",
+      "c": "CMBCMN1008"
+     },
+     {
+      "p": "Faculty-of-Commerce/BCom/Sem1/CMBCGE1010_Business-Economics",
+      "c": "CMBCGE1010"
+     },
+     {
+      "p": "Faculty-of-Commerce/BCom/Sem1/CMBCGE1009_Business-Mathematics",
+      "c": "CMBCGE1009"
+     }
+    ],
+    "2": [
+     {
+      "p": "Faculty-of-Commerce/BCom/Sem2/CMBCMJ2001_Corporate-Accounting",
+      "c": "CMBCMJ2001"
+     },
+     {
+      "p": "Faculty-of-Commerce/BCom/Sem2/CMBCMJ2002_Business-Mathematics",
+      "c": "CMBCMJ2002"
+     },
+     {
+      "p": "Faculty-of-Commerce/BCom/Sem2/CMBCMN2003_Fundamentals-of-Economics",
+      "c": "CMBCMN2003"
+     },
+     {
+      "p": "Faculty-of-Commerce/BCom/Sem2/CMBCMN2004_Funds-Management-in-Banks",
+      "c": "CMBCMN2004"
+     },
+     {
+      "p": "Faculty-of-Commerce/BCom/Sem2/CMBCGE2005_Fundamentals-of-Investment",
+      "c": "CMBCGE2005"
+     },
+     {
+      "p": "Faculty-of-Commerce/BCom/Sem2/CMBCVO2006_ICT-in-Business",
+      "c": "CMBCVO2006"
+     }
+    ],
+    "3": [
+     {
+      "p": "Faculty-of-Commerce/BCom/Sem3/CMBCMJ3001_Specialized-Accounting",
+      "c": "CMBCMJ3001"
+     },
+     {
+      "p": "Faculty-of-Commerce/BCom/Sem3/CMBCMJ3002_Business-Regulatory-Framework",
+      "c": "CMBCMJ3002"
+     },
+     {
+      "p": "Faculty-of-Commerce/BCom/Sem3/CMBCMJ3003_Insurance-Management",
+      "c": "CMBCMJ3003"
+     },
+     {
+      "p": "Faculty-of-Commerce/BCom/Sem3/CMBCMN3004_E-Commerce",
+      "c": "CMBCMN3004"
+     },
+     {
+      "p": "Faculty-of-Commerce/BCom/Sem3/CMBCMN3005_Talent-Management",
+      "c": "CMBCMN3005"
+     },
+     {
+      "p": "Faculty-of-Commerce/BCom/Sem3/CMBCGE3006_Accounting-for-Managerial-Decisions",
+      "c": "CMBCGE3006"
+     },
+     {
+      "p": "Faculty-of-Commerce/BCom/Sem3/CMBCVO3007_Business-Environment",
+      "c": "CMBCVO3007"
+     },
+     {
+      "p": "Faculty-of-Commerce/BCom/Sem3/CMBCVO3008_Personality-Development-Programme",
+      "c": "CMBCVO3008"
+     }
+    ],
+    "4": [
+     {
+      "p": "Faculty-of-Commerce/BCom/Sem4/CMBCMJ4001_Cost-Accounting",
+      "c": "CMBCMJ4001"
+     },
+     {
+      "p": "Faculty-of-Commerce/BCom/Sem4/CMBCMJ4002_Computerized-Accounting",
+      "c": "CMBCMJ4002"
+     },
+     {
+      "p": "Faculty-of-Commerce/BCom/Sem4/CMBCMJ4003_Marketing-Management",
+      "c": "CMBCMJ4003"
+     },
+     {
+      "p": "Faculty-of-Commerce/BCom/Sem4/CMBCMN4004_Monetary-Theory-and-Banking",
+      "c": "CMBCMN4004"
+     },
+     {
+      "p": "Faculty-of-Commerce/BCom/Sem4/CMBCMN4005_Consumer-Behaviour",
+      "c": "CMBCMN4005"
+     },
+     {
+      "p": "Faculty-of-Commerce/BCom/Sem4/CMBCGE4006_EXIM-Procedures-and-Documentation",
+      "c": "CMBCGE4006"
+     },
+     {
+      "p": "Faculty-of-Commerce/BCom/Sem4/CMBCVA4007_Public-Finance",
+      "c": "CMBCVA4007"
+     }
+    ],
+    "5": [
+     {
+      "p": "Faculty-of-Commerce/BCom/Sem5/CMBCMJ5001_Management-Accounting",
+      "c": "CMBCMJ5001"
+     },
+     {
+      "p": "Faculty-of-Commerce/BCom/Sem5/CMBCMJ5002_Auditing",
+      "c": "CMBCMJ5002"
+     },
+     {
+      "p": "Faculty-of-Commerce/BCom/Sem5/CMBCMJ5003_Income-Tax-I",
+      "c": "CMBCMJ5003"
+     },
+     {
+      "p": "Faculty-of-Commerce/BCom/Sem5/CMBCXO5004_Marketing-Research",
+      "c": "CMBCXO5004"
+     },
+     {
+      "p": "Faculty-of-Commerce/BCom/Sem5/CMBCXO5005_Business-Ethics-and-Corporate-Governance",
+      "c": "CMBCXO5005"
+     },
+     {
+      "p": "Faculty-of-Commerce/BCom/Sem5/CMBCXO5006_Industrial-Relations-Management",
+      "c": "CMBCXO5006"
+     },
+     {
+      "p": "Faculty-of-Commerce/BCom/Sem5/CMBCXO5007_Financial-Institutions-and-Markets",
+      "c": "CMBCXO5007"
+     },
+     {
+      "p": "Faculty-of-Commerce/BCom/Sem5/CMBCVO5008_Entrepreneurship-and-Startup-Management",
+      "c": "CMBCVO5008"
+     }
+    ],
+    "6": [
+     {
+      "p": "Faculty-of-Commerce/BCom/Sem6/CMBCMJ6001_Business-Statistics",
+      "c": "CMBCMJ6001"
+     },
+     {
+      "p": "Faculty-of-Commerce/BCom/Sem6/CMBCMJ6002_Financial-Management",
+      "c": "CMBCMJ6002"
+     },
+     {
+      "p": "Faculty-of-Commerce/BCom/Sem6/CMBCMJ6003_Income-Tax-II",
+      "c": "CMBCMJ6003"
+     },
+     {
+      "p": "Faculty-of-Commerce/BCom/Sem6/CMBCXO6004_Organizational-Behaviour",
+      "c": "CMBCXO6004"
+     },
+     {
+      "p": "Faculty-of-Commerce/BCom/Sem6/CMBCXO6005_Marketing-of-Services",
+      "c": "CMBCXO6005"
+     },
+     {
+      "p": "Faculty-of-Commerce/BCom/Sem6/CMBCXO6006_Financial-Analysis-and-Reporting",
+      "c": "CMBCXO6006"
+     },
+     {
+      "p": "Faculty-of-Commerce/BCom/Sem6/CMBCXO6007_Digital-Marketing",
+      "c": "CMBCXO6007"
+     },
+     {
+      "p": "Faculty-of-Commerce/BCom/Sem6/CMBCVO6008_Office-and-Personnel-Management",
+      "c": "CMBCVO6008"
+     }
+    ],
+    "7": [
+     {
+      "p": "Faculty-of-Commerce/BCom/Sem7/CMBCMJ7001_Advertising-Management",
+      "c": "CMBCMJ7001"
+     },
+     {
+      "p": "Faculty-of-Commerce/BCom/Sem7/CMBCMJ7002_Security-Analysis-and-Portfolio-Management",
+      "c": "CMBCMJ7002"
+     },
+     {
+      "p": "Faculty-of-Commerce/BCom/Sem7/CMBCMJ7V01_Advanced-Statistics-and-Research-Methods",
+      "c": "CMBCMJ7V01"
+     },
+     {
+      "p": "Faculty-of-Commerce/BCom/Sem7/CMBCMJ7V02_Marketing-and-Business-Research-Methods",
+      "c": "CMBCMJ7V02"
+     },
+     {
+      "p": "Faculty-of-Commerce/BCom/Sem7/CMBCMJ7003_Derivatives-and-Risk-Management",
+      "c": "CMBCMJ7003"
+     },
+     {
+      "p": "Faculty-of-Commerce/BCom/Sem7/CMBCMJ7101_Financial-Derivatives",
+      "c": "CMBCMJ7101"
+     },
+     {
+      "p": "Faculty-of-Commerce/BCom/Sem7/CMBCMJ7E01_Services-Marketing-and-Brand-Management",
+      "c": "CMBCMJ7E01"
+     },
+     {
+      "p": "Faculty-of-Commerce/BCom/Sem7/CMBCMJ7S01_Seminar",
+      "c": "CMBCMJ7S01"
+     },
+     {
+      "p": "Faculty-of-Commerce/BCom/Sem7/CMBCMJ7D01_Dissertation-I",
+      "c": "CMBCMJ7D01"
+     }
+    ],
+    "8": [
+     {
+      "p": "Faculty-of-Commerce/BCom/Sem8/CMBCMJ8001_International-Finance",
+      "c": "CMBCMJ8001"
+     },
+     {
+      "p": "Faculty-of-Commerce/BCom/Sem8/CMBCMJ8002_Export-Import-Management",
+      "c": "CMBCMJ8002"
+     },
+     {
+      "p": "Faculty-of-Commerce/BCom/Sem8/CMBCMJ8003_Export-Import-Management",
+      "c": "CMBCMJ8003"
+     },
+     {
+      "p": "Faculty-of-Commerce/BCom/Sem8/CMBCMJ8E01_Business-and-Financial-Analytics",
+      "c": "CMBCMJ8E01"
+     },
+     {
+      "p": "Faculty-of-Commerce/BCom/Sem8/CMBCMJ8E02_Business-Analytics",
+      "c": "CMBCMJ8E02"
+     },
+     {
+      "p": "Faculty-of-Commerce/BCom/Sem8/CMBCMJ8004_Forex-Management",
+      "c": "CMBCMJ8004"
+     },
+     {
+      "p": "Faculty-of-Commerce/BCom/Sem8/CMBCMJ8005_Forex-and-Risk-Management",
+      "c": "CMBCMJ8005"
+     },
+     {
+      "p": "Faculty-of-Commerce/BCom/Sem8/CMBCMJ8P01_Project",
+      "c": "CMBCMJ8P01"
+     },
+     {
+      "p": "Faculty-of-Commerce/BCom/Sem8/CMBCMJ8D01_Dissertation-II",
+      "c": "CMBCMJ8D01"
+     }
+    ]
+   },
+   "official": [
+    "Faculty-of-Commerce/BCom/_Curriculum/Official/BCom_Course-Structure-and-Syllabus.pdf"
+   ],
+   "published": true,
+   "note": "Department of Commerce, four-year (NEP) B.Com. (Hons.). Semester I from the 2026-27 scheme, semesters II-VIII from the 2022-23 scheme. Semesters VII and VIII list both tracks: Honours and Honours with Research."
+  },
+  {
+   "id": "bba",
+   "degree": "BBA ·",
+   "name": "Bachelor of Business Administration",
+   "short": "BBA",
+   "branch": "Faculty-of-Commerce/BBA",
+   "semesters": {
+    "1": [
+     {
+      "p": "Faculty-of-Commerce/BBA/Sem1/BABCCC1110_Financial-Accounting",
+      "c": "BABCCC1110"
+     },
+     {
+      "p": "Faculty-of-Commerce/BBA/Sem1/BABCCC1111_Business-Administration",
+      "c": "BABCCC1111"
+     },
+     {
+      "p": "Faculty-of-Commerce/BBA/Sem1/BABCCC1112_Business-Economics",
+      "c": "BABCCC1112"
+     },
+     {
+      "p": "Faculty-of-Commerce/BBA/Sem1/BABCVA1113_Business-Mathematics",
+      "c": "BABCVA1113"
+     },
+     {
+      "p": "Faculty-of-Commerce/BBA/Sem1/BABCMD1114_Business-Laws",
+      "c": "BABCMD1114"
+     },
+     {
+      "p": "Faculty-of-Commerce/BBA/Sem1/BABCAE1115_Communication-Skills-and-Verbal-Ability",
+      "c": "BABCAE1115"
+     },
+     {
+      "p": "Faculty-of-Commerce/BBA/Sem1/BABCSE1116_Muslim-Theology",
+      "c": "BABCSE1116"
+     },
+     {
+      "p": "Faculty-of-Commerce/BBA/Sem1/BABCSE1117_Aligarh-Movement",
+      "c": "BABCSE1117"
+     }
+    ],
+    "2": [
+     {
+      "p": "Faculty-of-Commerce/BBA/Sem2/BABCCC2010_Corporate-Accounting",
+      "c": "BABCCC2010"
+     },
+     {
+      "p": "Faculty-of-Commerce/BBA/Sem2/BABCCC2011_Specialized-Accounting-and-Auditing",
+      "c": "BABCCC2011"
+     },
+     {
+      "p": "Faculty-of-Commerce/BBA/Sem2/BABCCC2012_Advance-Business-Mathematics",
+      "c": "BABCCC2012"
+     },
+     {
+      "p": "Faculty-of-Commerce/BBA/Sem2/BABCCC2013_Concepts-and-Practices-of-Management",
+      "c": "BABCCC2013"
+     },
+     {
+      "p": "Faculty-of-Commerce/BBA/Sem2/BABCMD2014_Business-Statistics",
+      "c": "BABCMD2014"
+     },
+     {
+      "p": "Faculty-of-Commerce/BBA/Sem2/BABCSE2015_ICT-in-Business",
+      "c": "BABCSE2015"
+     },
+     {
+      "p": "Faculty-of-Commerce/BBA/Sem2/BABCVA2016_International-Language-Arabic",
+      "c": "BABCVA2016"
+     },
+     {
+      "p": "Faculty-of-Commerce/BBA/Sem2/BABCVA2017_International-Language-Russian",
+      "c": "BABCVA2017"
+     }
+    ],
+    "3": [
+     {
+      "p": "Faculty-of-Commerce/BBA/Sem3/BABCCC3009_Financial-Management",
+      "c": "BABCCC3009"
+     },
+     {
+      "p": "Faculty-of-Commerce/BBA/Sem3/BABCCC3010_Modern-Banking-and-Indian-Financial-System",
+      "c": "BABCCC3010"
+     },
+     {
+      "p": "Faculty-of-Commerce/BBA/Sem3/BABCCC30001_Cost-Accounting",
+      "c": "BABCCC30001"
+     },
+     {
+      "p": "Faculty-of-Commerce/BBA/Sem3/BABCCC3011_International-Business",
+      "c": "BABCCC3011"
+     },
+     {
+      "p": "Faculty-of-Commerce/BBA/Sem3/BABCCC3012_Insurance-and-Risk-Management",
+      "c": "BABCCC3012"
+     },
+     {
+      "p": "Faculty-of-Commerce/BBA/Sem3/BABCMD3013_Entrepreneurship-and-Small-Business-Management",
+      "c": "BABCMD3013"
+     },
+     {
+      "p": "Faculty-of-Commerce/BBA/Sem3/BABCVA3014_Business-Environment",
+      "c": "BABCVA3014"
+     },
+     {
+      "p": "Faculty-of-Commerce/BBA/Sem3/BABCSE3015_GST-and-Other-Indirect-Taxes",
+      "c": "BABCSE3015"
+     }
+    ],
+    "5": [
+     {
+      "p": "Faculty-of-Commerce/BBA/Sem5/BABCCC5008_Organizational-Development-and-Transformation",
+      "c": "BABCCC5008"
+     },
+     {
+      "p": "Faculty-of-Commerce/BBA/Sem5/BABCCC5009_Advanced-Marketing-Management",
+      "c": "BABCCC5009"
+     },
+     {
+      "p": "Faculty-of-Commerce/BBA/Sem5/BABCDS5010_Investment-Management",
+      "c": "BABCDS5010"
+     },
+     {
+      "p": "Faculty-of-Commerce/BBA/Sem5/BABCSE5011_Financial-Services-Marketing",
+      "c": "BABCSE5011"
+     },
+     {
+      "p": "Faculty-of-Commerce/BBA/Sem5/BABCSE5012_International-Marketing",
+      "c": "BABCSE5012"
+     },
+     {
+      "p": "Faculty-of-Commerce/BBA/Sem5/BABCAE5013_Management-Information-System",
+      "c": "BABCAE5013"
+     },
+     {
+      "p": "Faculty-of-Commerce/BBA/Sem5/BABCDS5014_Industrial-and-Company-Laws",
+      "c": "BABCDS5014"
+     }
+    ],
+    "6": [
+     {
+      "p": "Faculty-of-Commerce/BBA/Sem6/BABCCC6009_International-Finance",
+      "c": "BABCCC6009"
+     },
+     {
+      "p": "Faculty-of-Commerce/BBA/Sem6/BABCCC6010_Project-Planning-and-Evaluation",
+      "c": "BABCCC6010"
+     },
+     {
+      "p": "Faculty-of-Commerce/BBA/Sem6/BABCCC6011_Consumer-Behaviour",
+      "c": "BABCCC6011"
+     },
+     {
+      "p": "Faculty-of-Commerce/BBA/Sem6/BABCSE6012_E-Commerce-and-Digital-Marketing",
+      "c": "BABCSE6012"
+     },
+     {
+      "p": "Faculty-of-Commerce/BBA/Sem6/BABCSE6013_Customer-Relationship-Management",
+      "c": "BABCSE6013"
+     },
+     {
+      "p": "Faculty-of-Commerce/BBA/Sem6/BABCDS6014_Industrial-Relations-Management-and-Labour-Laws",
+      "c": "BABCDS6014"
+     },
+     {
+      "p": "Faculty-of-Commerce/BBA/Sem6/BABCDS6015_Export-Import-Management",
+      "c": "BABCDS6015"
+     }
+    ],
+    "7": [
+     {
+      "p": "Faculty-of-Commerce/BBA/Sem7/BABCCC7001_Advertising-Management",
+      "c": "BABCCC7001"
+     },
+     {
+      "p": "Faculty-of-Commerce/BBA/Sem7/BABCSE7004_Security-Analysis-and-Portfolio-Management",
+      "c": "BABCSE7004"
+     },
+     {
+      "p": "Faculty-of-Commerce/BBA/Sem7/BABCDS7006_Marketing-of-Services",
+      "c": "BABCDS7006"
+     },
+     {
+      "p": "Faculty-of-Commerce/BBA/Sem7/BABCDS7007_Research-Methodology",
+      "c": "BABCDS7007"
+     },
+     {
+      "p": "Faculty-of-Commerce/BBA/Sem7/BABCMD7008_Derivatives-and-Risk-Management",
+      "c": "BABCMD7008"
+     },
+     {
+      "p": "Faculty-of-Commerce/BBA/Sem7/BABCSE7005_Business-Analytics",
+      "c": "BABCSE7005"
+     },
+     {
+      "p": "Faculty-of-Commerce/BBA/Sem7/BABCCC7002_Business-Research-Methods",
+      "c": "BABCCC7002"
+     },
+     {
+      "p": "Faculty-of-Commerce/BBA/Sem7/BABCCC7003_Financial-Derivatives",
+      "c": "BABCCC7003"
+     },
+     {
+      "p": "Faculty-of-Commerce/BBA/Sem7/BABCDS7009_Business-and-Financial-Analytics",
+      "c": "BABCDS7009"
+     }
+    ]
+   },
+   "official": [
+    "Faculty-of-Commerce/BBA/_Curriculum/Official/BBA_Syllabus.pdf"
+   ],
+   "published": true,
+   "note": "Department of Commerce, four-year (NEP) BBA. The department's syllabus has no semester IV or VIII courses yet, so those are missing here. Semester VII lists both tracks: Honours and Honours with Research."
+  },
+  {
+   "id": "barch",
+   "degree": "B.Arch ·",
+   "name": "Bachelor of Architecture",
+   "short": "B.Arch",
+   "branch": "Faculty-of-Engineering-and-Technology/BArch",
+   "semesters": {
+    "1": [
+     {
+      "p": "Faculty-of-Engineering-and-Technology/BArch/Sem1/ARC1010_Principles-and-Philosophy-of-Architecture",
+      "c": "ARC1010"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/BArch/Sem1/ARC1310_Architectural-Drawing-I",
+      "c": "ARC1310"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/BArch/Sem1/ARC1610_Basic-Design-and-Visual-Appreciation",
+      "c": "ARC1610"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/EZH1112_English",
+      "c": "EZH1110"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_Old-Syllabus-Subjects/CEA1120_Strength-of-Materials",
+      "c": "CEA1120"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/AMS1112_Applied-Mathematics-I",
+      "c": "AMS1110"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_Old-Syllabus-Subjects/MEA1920_Manufacturing-Process-Lab",
+      "c": "MEA1920"
+     }
+    ],
+    "2": [
+     {
+      "p": "Faculty-of-Engineering-and-Technology/BArch/Sem2/ARH1020_Man-Society-and-Buildings",
+      "c": "ARH1020"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/BArch/Sem2/ARC1320_Construction-and-Materials-I",
+      "c": "ARC1320"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/BArch/Sem2/ARC1340_Architectural-Drawing-II",
+      "c": "ARC1340"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/BArch/Sem2/ARC1620_Architectural-Design-I",
+      "c": "ARC1620"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/BArch/Sem2/ARC1360_Arts-and-Graphics",
+      "c": "ARC1360"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_Old-Syllabus-Subjects/CEA1110_Environmental-Studies",
+      "c": "CEA1110"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/COA1912_Computer-Programming-Lab",
+      "c": "COA1910"
+     }
+    ],
+    "3": [
+     {
+      "p": "Faculty-of-Engineering-and-Technology/BArch/Sem3/ARC2030_Climate-and-Design",
+      "c": "ARC2030"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/BArch/Sem3/ARC2050_Building-Services-I-Water-Supply-and-Sanitation",
+      "c": "ARC2050"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/BArch/Sem3/ARC2070_Ancient-Architecture-Indian-and-Far-East",
+      "c": "ARC2070"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/BArch/Sem3/ARC2330_Construction-and-Materials-II",
+      "c": "ARC2330"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/BArch/Sem3/ARC2630_Architectural-Design-II",
+      "c": "ARC2630"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/BArch/Sem3/ARC2910_Model-Making-and-Photography",
+      "c": "ARC2910"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/BArch/Sem3/ARC2930_Computer-Application-in-Architecture-I",
+      "c": "ARC2930"
+     }
+    ],
+    "4": [
+     {
+      "p": "Faculty-of-Engineering-and-Technology/BArch/Sem4/ARC2040_Pre-Modern-Western-Architecture",
+      "c": "ARC2040"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/BArch/Sem4/ARC2060_Building-Services-II-Electrical-Illumination-and-Acoustics",
+      "c": "ARC2060"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/BArch/Sem4/CEA2180_Surveying",
+      "c": "CEA2180"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/BArch/Sem4/ARC2380_Construction-and-Materials-III",
+      "c": "ARC2380"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/BArch/Sem4/ARC2640_Architectural-Design-III",
+      "c": "ARC2640"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/BArch/Sem4/ARC2940_Computer-Application-in-Architecture-II",
+      "c": "ARC2940"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/BArch/Sem4/CEA2950_Surveying-Lab",
+      "c": "CEA2950"
+     }
+    ],
+    "5": [
+     {
+      "p": "Faculty-of-Engineering-and-Technology/BArch/Sem5/ARC3090_Building-Bye-Laws-and-Regulations",
+      "c": "ARC3090"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/BArch/Sem5/ARC3110_Islamic-Architecture",
+      "c": "ARC3110"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/BArch/Sem5/ARC3130_Specification-Estimating-and-Costing",
+      "c": "ARC3130"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/BArch/Sem5/ARC3150_Building-Services-III-Mechanical",
+      "c": "ARC3150"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/BArch/Sem5/CEA3110_Structural-Design-I",
+      "c": "CEA3110"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/BArch/Sem5/ARC3650_Architectural-Design-IV",
+      "c": "ARC3650"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/BArch/Sem5/ARC3950_Building-Study",
+      "c": "ARC3950"
+     }
+    ],
+    "6": [
+     {
+      "p": "Faculty-of-Engineering-and-Technology/BArch/Sem6/ARC3080_Town-Planning",
+      "c": "ARC3080"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/BArch/Sem6/CEA3180_Structural-Design-II",
+      "c": "CEA3180"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/BArch/Sem6/ARC3400_Construction-and-Materials-IV",
+      "c": "ARC3400"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/BArch/Sem6/ARC3420_Interior-Design",
+      "c": "ARC3420"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/BArch/Sem6/ARC3660_Architectural-Design-V",
+      "c": "ARC3660"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/BArch/Sem6/ARC3960_Working-Drawing",
+      "c": "ARC3960"
+     }
+    ],
+    "7": [
+     {
+      "p": "Faculty-of-Engineering-and-Technology/BArch/Sem7/ARC4170_Modern-and-Contemporary-Architecture",
+      "c": "ARC4170"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/BArch/Sem7/ARC4430_Construction-and-Materials-V",
+      "c": "ARC4430"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/BArch/Sem7/ARC4450_Landscape-Design",
+      "c": "ARC4450"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/BArch/Sem7/ARC4670_Architectural-Design-VI",
+      "c": "ARC4670"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/BArch/Sem7/ARC4810_Professional-Training-I",
+      "c": "ARC4810"
+     }
+    ],
+    "8": [
+     {
+      "p": "Faculty-of-Engineering-and-Technology/BArch/Sem8/ARC4180_Urban-Design",
+      "c": "ARC4180"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/BArch/Sem8/ARH4200_Building-Construction-Management-and-Economics",
+      "c": "ARH4200"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/BArch/Sem8/ARC4680_Architectural-Design-VII",
+      "c": "ARC4680"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/BArch/Sem8/ARC4980_Special-Study",
+      "c": "ARC4980"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/BArch/Electives/ARE4220_Architectural-Conservation",
+      "c": "ARE4220"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/BArch/Electives/ARE4240_Low-Cost-Buildings",
+      "c": "ARE4240"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/BArch/Electives/ARE4260_Design-for-Disaster-Mitigation",
+      "c": "ARE4260"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/BArch/Electives/ARO4280_Urban-and-Regional-Planning",
+      "c": "ARO4280"
+     }
+    ],
+    "9": [
+     {
+      "p": "Faculty-of-Engineering-and-Technology/BArch/Sem9/ARC5190_Professional-Practice-Valuation-and-Arbitration",
+      "c": "ARC5190"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/BArch/Sem9/ARC5300_Design-Thesis",
+      "c": "ARC5300"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/BArch/Electives/ARE5230_Housing-and-Community-Planning",
+      "c": "ARE5230"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/BArch/Electives/ARE5250_Intelligent-Buildings",
+      "c": "ARE5250"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/BArch/Electives/ARE5270_Sustainable-and-Green-Building-Design",
+      "c": "ARE5270"
+     }
+    ],
+    "10": [
+     {
+      "p": "Faculty-of-Engineering-and-Technology/BArch/Sem10/ARC5820_Professional-Training-II",
+      "c": "ARC5820"
+     }
+    ]
+   },
+   "official": [
+    "Faculty-of-Engineering-and-Technology/BArch/_Curriculum/Official/BArch_Curriculum-and-Syllabus.pdf"
+   ],
+   "published": true,
+   "note": "Department of Architecture, ZHCET: five years, ten semesters. Course structure effective from 2017-18, the latest the department has published; first-year service courses (Applied Mathematics, English, Strength of Materials …) are the B.Tech first-year courses. Open electives in semesters VII and VIII come from other departments."
   }
  ],
  "courses": {
@@ -3173,6 +3934,9 @@
     ],
     "btech-che": [
      1
+    ],
+    "barch": [
+     1
     ]
    },
    "kind": "core"
@@ -3341,6 +4105,9 @@
     "btech-che": [
      1,
      2
+    ],
+    "barch": [
+     1
     ]
    },
    "kind": "core"
@@ -3711,6 +4478,9 @@
     ],
     "btech-che": [
      1,
+     2
+    ],
+    "barch": [
      2
     ]
    },
@@ -9485,7 +10255,11 @@
     "1",
     "0"
    ],
-   "progs": {},
+   "progs": {
+    "barch": [
+     2
+    ]
+   },
    "kind": "old"
   },
   "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_Old-Syllabus-Subjects/MEA1110_Engineering-Thermodynamics": {
@@ -9517,7 +10291,11 @@
     "1",
     "0"
    ],
-   "progs": {},
+   "progs": {
+    "barch": [
+     1
+    ]
+   },
    "kind": "old"
   },
   "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_Old-Syllabus-Subjects/MEA1920_Manufacturing-Process-Lab": {
@@ -9533,7 +10311,11 @@
     "0",
     "3"
    ],
-   "progs": {},
+   "progs": {
+    "barch": [
+     1
+    ]
+   },
    "kind": "old"
   },
   "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Electives/EEE4132_Generalized-Theory-of-Electrical-Machines": {
@@ -11769,11 +12551,2581 @@
     ]
    },
    "kind": "core"
+  },
+  "Faculty-of-Commerce/BCom/Sem1/CMBCMJ1001_Financial-Accounting": {
+   "title": "Financial Accounting",
+   "codes": [
+    "CMBCMJ1001"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bcom": [
+     1
+    ]
+   },
+   "kind": "core",
+   "cr": "4",
+   "cat": "MJC"
+  },
+  "Faculty-of-Commerce/BCom/Sem1/CMBCMJ1006_Business-Studies": {
+   "title": "Business Studies",
+   "codes": [
+    "CMBCMJ1006"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bcom": [
+     1
+    ]
+   },
+   "kind": "core",
+   "cr": "4",
+   "cat": "MJC"
+  },
+  "Faculty-of-Commerce/BCom/Sem1/CMBCMN1008_Business-Laws": {
+   "title": "Business Laws",
+   "codes": [
+    "CMBCMN1008"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bcom": [
+     1
+    ]
+   },
+   "kind": "core",
+   "cr": "2",
+   "cat": "MNC"
+  },
+  "Faculty-of-Commerce/BCom/Sem1/CMBCGE1010_Business-Economics": {
+   "title": "Business Economics",
+   "codes": [
+    "CMBCGE1010"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bcom": [
+     1
+    ]
+   },
+   "kind": "core",
+   "cr": "4",
+   "cat": "GNE"
+  },
+  "Faculty-of-Commerce/BCom/Sem1/CMBCGE1009_Business-Mathematics": {
+   "title": "Business Mathematics",
+   "codes": [
+    "CMBCGE1009"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bcom": [
+     1
+    ]
+   },
+   "kind": "core",
+   "cr": "4",
+   "cat": "MNC"
+  },
+  "Faculty-of-Commerce/BCom/Sem2/CMBCMJ2001_Corporate-Accounting": {
+   "title": "Corporate Accounting",
+   "codes": [
+    "CMBCMJ2001"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bcom": [
+     2
+    ]
+   },
+   "kind": "core",
+   "cr": "4",
+   "cat": "MJC"
+  },
+  "Faculty-of-Commerce/BCom/Sem2/CMBCMJ2002_Business-Mathematics": {
+   "title": "Business Mathematics",
+   "codes": [
+    "CMBCMJ2002"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bcom": [
+     2
+    ]
+   },
+   "kind": "core",
+   "cr": "4",
+   "cat": "MJC"
+  },
+  "Faculty-of-Commerce/BCom/Sem2/CMBCMN2003_Fundamentals-of-Economics": {
+   "title": "Fundamentals of Economics",
+   "codes": [
+    "CMBCMN2003"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bcom": [
+     2
+    ]
+   },
+   "kind": "core",
+   "cr": "4",
+   "cat": "MNC"
+  },
+  "Faculty-of-Commerce/BCom/Sem2/CMBCMN2004_Funds-Management-in-Banks": {
+   "title": "Funds Management in Banks",
+   "codes": [
+    "CMBCMN2004"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bcom": [
+     2
+    ]
+   },
+   "kind": "core",
+   "cr": "2",
+   "cat": "MNC"
+  },
+  "Faculty-of-Commerce/BCom/Sem2/CMBCGE2005_Fundamentals-of-Investment": {
+   "title": "Fundamentals of Investment",
+   "codes": [
+    "CMBCGE2005"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bcom": [
+     2
+    ]
+   },
+   "kind": "core",
+   "cr": "4",
+   "cat": "GNE"
+  },
+  "Faculty-of-Commerce/BCom/Sem2/CMBCVO2006_ICT-in-Business": {
+   "title": "ICT in Business",
+   "codes": [
+    "CMBCVO2006"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bcom": [
+     2
+    ]
+   },
+   "kind": "core",
+   "cr": "2",
+   "cat": "VOC"
+  },
+  "Faculty-of-Commerce/BCom/Sem3/CMBCMJ3001_Specialized-Accounting": {
+   "title": "Specialized Accounting",
+   "codes": [
+    "CMBCMJ3001"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bcom": [
+     3
+    ]
+   },
+   "kind": "core",
+   "cr": "4",
+   "cat": "MJC"
+  },
+  "Faculty-of-Commerce/BCom/Sem3/CMBCMJ3002_Business-Regulatory-Framework": {
+   "title": "Business Regulatory Framework",
+   "codes": [
+    "CMBCMJ3002"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bcom": [
+     3
+    ]
+   },
+   "kind": "core",
+   "cr": "2",
+   "cat": "MJC"
+  },
+  "Faculty-of-Commerce/BCom/Sem3/CMBCMJ3003_Insurance-Management": {
+   "title": "Insurance Management",
+   "codes": [
+    "CMBCMJ3003"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bcom": [
+     3
+    ]
+   },
+   "kind": "core",
+   "cr": "2",
+   "cat": "MJC"
+  },
+  "Faculty-of-Commerce/BCom/Sem3/CMBCMN3004_E-Commerce": {
+   "title": "E-Commerce",
+   "codes": [
+    "CMBCMN3004"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bcom": [
+     3
+    ]
+   },
+   "kind": "core",
+   "cr": "4",
+   "cat": "MNC"
+  },
+  "Faculty-of-Commerce/BCom/Sem3/CMBCMN3005_Talent-Management": {
+   "title": "Talent Management",
+   "codes": [
+    "CMBCMN3005"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bcom": [
+     3
+    ]
+   },
+   "kind": "core",
+   "cr": "2",
+   "cat": "MNC"
+  },
+  "Faculty-of-Commerce/BCom/Sem3/CMBCGE3006_Accounting-for-Managerial-Decisions": {
+   "title": "Accounting for Managerial Decisions",
+   "codes": [
+    "CMBCGE3006"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bcom": [
+     3
+    ]
+   },
+   "kind": "core",
+   "cr": "4",
+   "cat": "GNE"
+  },
+  "Faculty-of-Commerce/BCom/Sem3/CMBCVO3007_Business-Environment": {
+   "title": "Business Environment",
+   "codes": [
+    "CMBCVO3007"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bcom": [
+     3
+    ]
+   },
+   "kind": "core",
+   "cr": "2",
+   "cat": "VOC"
+  },
+  "Faculty-of-Commerce/BCom/Sem3/CMBCVO3008_Personality-Development-Programme": {
+   "title": "Personality Development Programme",
+   "codes": [
+    "CMBCVO3008"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bcom": [
+     3
+    ]
+   },
+   "kind": "core",
+   "cr": "2",
+   "cat": "VOC"
+  },
+  "Faculty-of-Commerce/BCom/Sem4/CMBCMJ4001_Cost-Accounting": {
+   "title": "Cost Accounting",
+   "codes": [
+    "CMBCMJ4001"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bcom": [
+     4
+    ]
+   },
+   "kind": "core",
+   "cr": "4",
+   "cat": "MJC"
+  },
+  "Faculty-of-Commerce/BCom/Sem4/CMBCMJ4002_Computerized-Accounting": {
+   "title": "Computerized Accounting",
+   "codes": [
+    "CMBCMJ4002"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bcom": [
+     4
+    ]
+   },
+   "kind": "core",
+   "cr": "2",
+   "cat": "MJC"
+  },
+  "Faculty-of-Commerce/BCom/Sem4/CMBCMJ4003_Marketing-Management": {
+   "title": "Marketing Management",
+   "codes": [
+    "CMBCMJ4003"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bcom": [
+     4
+    ]
+   },
+   "kind": "core",
+   "cr": "2",
+   "cat": "MJC"
+  },
+  "Faculty-of-Commerce/BCom/Sem4/CMBCMN4004_Monetary-Theory-and-Banking": {
+   "title": "Monetary Theory and Banking",
+   "codes": [
+    "CMBCMN4004"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bcom": [
+     4
+    ]
+   },
+   "kind": "core",
+   "cr": "4",
+   "cat": "MNC"
+  },
+  "Faculty-of-Commerce/BCom/Sem4/CMBCMN4005_Consumer-Behaviour": {
+   "title": "Consumer Behaviour",
+   "codes": [
+    "CMBCMN4005"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bcom": [
+     4
+    ]
+   },
+   "kind": "core",
+   "cr": "2",
+   "cat": "MNC"
+  },
+  "Faculty-of-Commerce/BCom/Sem4/CMBCGE4006_EXIM-Procedures-and-Documentation": {
+   "title": "EXIM Procedures and Documentation",
+   "codes": [
+    "CMBCGE4006"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bcom": [
+     4
+    ]
+   },
+   "kind": "core",
+   "cr": "4",
+   "cat": "GNE"
+  },
+  "Faculty-of-Commerce/BCom/Sem4/CMBCVA4007_Public-Finance": {
+   "title": "Public Finance",
+   "codes": [
+    "CMBCVA4007"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bcom": [
+     4
+    ]
+   },
+   "kind": "core",
+   "cr": "2",
+   "cat": "VAC"
+  },
+  "Faculty-of-Commerce/BCom/Sem5/CMBCMJ5001_Management-Accounting": {
+   "title": "Management Accounting",
+   "codes": [
+    "CMBCMJ5001"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bcom": [
+     5
+    ]
+   },
+   "kind": "core",
+   "cr": "4",
+   "cat": "MJC"
+  },
+  "Faculty-of-Commerce/BCom/Sem5/CMBCMJ5002_Auditing": {
+   "title": "Auditing",
+   "codes": [
+    "CMBCMJ5002"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bcom": [
+     5
+    ]
+   },
+   "kind": "core",
+   "cr": "4",
+   "cat": "MJC"
+  },
+  "Faculty-of-Commerce/BCom/Sem5/CMBCMJ5003_Income-Tax-I": {
+   "title": "Income Tax-I",
+   "codes": [
+    "CMBCMJ5003"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bcom": [
+     5
+    ]
+   },
+   "kind": "core",
+   "cr": "4",
+   "cat": "MJC"
+  },
+  "Faculty-of-Commerce/BCom/Sem5/CMBCXO5004_Marketing-Research": {
+   "title": "Marketing Research",
+   "codes": [
+    "CMBCXO5004"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bcom": [
+     5
+    ]
+   },
+   "kind": "core",
+   "cr": "4",
+   "cat": "MNO"
+  },
+  "Faculty-of-Commerce/BCom/Sem5/CMBCXO5005_Business-Ethics-and-Corporate-Governance": {
+   "title": "Business Ethics and Corporate Governance",
+   "codes": [
+    "CMBCXO5005"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bcom": [
+     5
+    ]
+   },
+   "kind": "core",
+   "cr": "4",
+   "cat": "MNO"
+  },
+  "Faculty-of-Commerce/BCom/Sem5/CMBCXO5006_Industrial-Relations-Management": {
+   "title": "Industrial Relations Management",
+   "codes": [
+    "CMBCXO5006"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bcom": [
+     5
+    ]
+   },
+   "kind": "core",
+   "cr": "2",
+   "cat": "MNO"
+  },
+  "Faculty-of-Commerce/BCom/Sem5/CMBCXO5007_Financial-Institutions-and-Markets": {
+   "title": "Financial Institutions and Markets",
+   "codes": [
+    "CMBCXO5007"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bcom": [
+     5
+    ]
+   },
+   "kind": "core",
+   "cr": "2",
+   "cat": "MNO"
+  },
+  "Faculty-of-Commerce/BCom/Sem5/CMBCVO5008_Entrepreneurship-and-Startup-Management": {
+   "title": "Entrepreneurship and Startup Management",
+   "codes": [
+    "CMBCVO5008"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bcom": [
+     5
+    ]
+   },
+   "kind": "core",
+   "cr": "2",
+   "cat": "VOC"
+  },
+  "Faculty-of-Commerce/BCom/Sem6/CMBCMJ6001_Business-Statistics": {
+   "title": "Business Statistics",
+   "codes": [
+    "CMBCMJ6001"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bcom": [
+     6
+    ]
+   },
+   "kind": "core",
+   "cr": "4",
+   "cat": "MJC"
+  },
+  "Faculty-of-Commerce/BCom/Sem6/CMBCMJ6002_Financial-Management": {
+   "title": "Financial Management",
+   "codes": [
+    "CMBCMJ6002"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bcom": [
+     6
+    ]
+   },
+   "kind": "core",
+   "cr": "4",
+   "cat": "MJC"
+  },
+  "Faculty-of-Commerce/BCom/Sem6/CMBCMJ6003_Income-Tax-II": {
+   "title": "Income Tax-II",
+   "codes": [
+    "CMBCMJ6003"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bcom": [
+     6
+    ]
+   },
+   "kind": "core",
+   "cr": "4",
+   "cat": "MJC"
+  },
+  "Faculty-of-Commerce/BCom/Sem6/CMBCXO6004_Organizational-Behaviour": {
+   "title": "Organizational Behaviour",
+   "codes": [
+    "CMBCXO6004"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bcom": [
+     6
+    ]
+   },
+   "kind": "core",
+   "cr": "4",
+   "cat": "MNO"
+  },
+  "Faculty-of-Commerce/BCom/Sem6/CMBCXO6005_Marketing-of-Services": {
+   "title": "Marketing of Services",
+   "codes": [
+    "CMBCXO6005"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bcom": [
+     6
+    ]
+   },
+   "kind": "core",
+   "cr": "4",
+   "cat": "MNO"
+  },
+  "Faculty-of-Commerce/BCom/Sem6/CMBCXO6006_Financial-Analysis-and-Reporting": {
+   "title": "Financial Analysis and Reporting",
+   "codes": [
+    "CMBCXO6006"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bcom": [
+     6
+    ]
+   },
+   "kind": "core",
+   "cr": "2",
+   "cat": "MNO"
+  },
+  "Faculty-of-Commerce/BCom/Sem6/CMBCXO6007_Digital-Marketing": {
+   "title": "Digital Marketing",
+   "codes": [
+    "CMBCXO6007"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bcom": [
+     6
+    ]
+   },
+   "kind": "core",
+   "cr": "2",
+   "cat": "MNO"
+  },
+  "Faculty-of-Commerce/BCom/Sem6/CMBCVO6008_Office-and-Personnel-Management": {
+   "title": "Office and Personnel Management",
+   "codes": [
+    "CMBCVO6008"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bcom": [
+     6
+    ]
+   },
+   "kind": "core",
+   "cr": "2",
+   "cat": "CVO"
+  },
+  "Faculty-of-Commerce/BCom/Sem7/CMBCMJ7001_Advertising-Management": {
+   "title": "Advertising Management",
+   "codes": [
+    "CMBCMJ7001"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bcom": [
+     7
+    ]
+   },
+   "kind": "core",
+   "cr": "4",
+   "cat": "Hons/Res"
+  },
+  "Faculty-of-Commerce/BCom/Sem7/CMBCMJ7002_Security-Analysis-and-Portfolio-Management": {
+   "title": "Security Analysis and Portfolio Management",
+   "codes": [
+    "CMBCMJ7002"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bcom": [
+     7
+    ]
+   },
+   "kind": "core",
+   "cr": "4",
+   "cat": "Hons/Res"
+  },
+  "Faculty-of-Commerce/BCom/Sem7/CMBCMJ7V01_Advanced-Statistics-and-Research-Methods": {
+   "title": "Advanced Statistics and Research Methods",
+   "codes": [
+    "CMBCMJ7V01"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bcom": [
+     7
+    ]
+   },
+   "kind": "core",
+   "cr": "2",
+   "cat": "Hons"
+  },
+  "Faculty-of-Commerce/BCom/Sem7/CMBCMJ7V02_Marketing-and-Business-Research-Methods": {
+   "title": "Marketing and Business Research Methods",
+   "codes": [
+    "CMBCMJ7V02"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bcom": [
+     7
+    ]
+   },
+   "kind": "core",
+   "cr": "4",
+   "cat": "Res"
+  },
+  "Faculty-of-Commerce/BCom/Sem7/CMBCMJ7003_Derivatives-and-Risk-Management": {
+   "title": "Derivatives and Risk Management",
+   "codes": [
+    "CMBCMJ7003"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bcom": [
+     7
+    ]
+   },
+   "kind": "core",
+   "cr": "4",
+   "cat": "Hons"
+  },
+  "Faculty-of-Commerce/BCom/Sem7/CMBCMJ7101_Financial-Derivatives": {
+   "title": "Financial Derivatives",
+   "codes": [
+    "CMBCMJ7101"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bcom": [
+     7
+    ]
+   },
+   "kind": "core",
+   "cr": "2",
+   "cat": "Res"
+  },
+  "Faculty-of-Commerce/BCom/Sem7/CMBCMJ7E01_Services-Marketing-and-Brand-Management": {
+   "title": "Services Marketing and Brand Management",
+   "codes": [
+    "CMBCMJ7E01"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bcom": [
+     7
+    ]
+   },
+   "kind": "core",
+   "cr": "4",
+   "cat": "Hons/Res"
+  },
+  "Faculty-of-Commerce/BCom/Sem7/CMBCMJ7S01_Seminar": {
+   "title": "Seminar",
+   "codes": [
+    "CMBCMJ7S01"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bcom": [
+     7
+    ]
+   },
+   "kind": "core",
+   "cr": "4",
+   "cat": "Hons"
+  },
+  "Faculty-of-Commerce/BCom/Sem7/CMBCMJ7D01_Dissertation-I": {
+   "title": "Dissertation-I",
+   "codes": [
+    "CMBCMJ7D01"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bcom": [
+     7
+    ]
+   },
+   "kind": "core",
+   "cr": "4",
+   "cat": "Res"
+  },
+  "Faculty-of-Commerce/BCom/Sem8/CMBCMJ8001_International-Finance": {
+   "title": "International Finance",
+   "codes": [
+    "CMBCMJ8001"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bcom": [
+     8
+    ]
+   },
+   "kind": "core",
+   "cr": "4",
+   "cat": "Hons/Res"
+  },
+  "Faculty-of-Commerce/BCom/Sem8/CMBCMJ8002_Export-Import-Management": {
+   "title": "Export-Import Management",
+   "codes": [
+    "CMBCMJ8002"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bcom": [
+     8
+    ]
+   },
+   "kind": "core",
+   "cr": "4",
+   "cat": "Hons"
+  },
+  "Faculty-of-Commerce/BCom/Sem8/CMBCMJ8003_Export-Import-Management": {
+   "title": "Export-Import Management",
+   "codes": [
+    "CMBCMJ8003"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bcom": [
+     8
+    ]
+   },
+   "kind": "core",
+   "cr": "2",
+   "cat": "Res"
+  },
+  "Faculty-of-Commerce/BCom/Sem8/CMBCMJ8E01_Business-and-Financial-Analytics": {
+   "title": "Business and Financial Analytics",
+   "codes": [
+    "CMBCMJ8E01"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bcom": [
+     8
+    ]
+   },
+   "kind": "core",
+   "cr": "4",
+   "cat": "Hons"
+  },
+  "Faculty-of-Commerce/BCom/Sem8/CMBCMJ8E02_Business-Analytics": {
+   "title": "Business Analytics",
+   "codes": [
+    "CMBCMJ8E02"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bcom": [
+     8
+    ]
+   },
+   "kind": "core",
+   "cr": "4",
+   "cat": "Res"
+  },
+  "Faculty-of-Commerce/BCom/Sem8/CMBCMJ8004_Forex-Management": {
+   "title": "Forex Management",
+   "codes": [
+    "CMBCMJ8004"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bcom": [
+     8
+    ]
+   },
+   "kind": "core",
+   "cr": "4",
+   "cat": "Hons"
+  },
+  "Faculty-of-Commerce/BCom/Sem8/CMBCMJ8005_Forex-and-Risk-Management": {
+   "title": "Forex and Risk Management",
+   "codes": [
+    "CMBCMJ8005"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bcom": [
+     8
+    ]
+   },
+   "kind": "core",
+   "cr": "4",
+   "cat": "Res"
+  },
+  "Faculty-of-Commerce/BCom/Sem8/CMBCMJ8P01_Project": {
+   "title": "Project",
+   "codes": [
+    "CMBCMJ8P01"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bcom": [
+     8
+    ]
+   },
+   "kind": "core",
+   "cr": "6",
+   "cat": "Hons"
+  },
+  "Faculty-of-Commerce/BCom/Sem8/CMBCMJ8D01_Dissertation-II": {
+   "title": "Dissertation-II",
+   "codes": [
+    "CMBCMJ8D01"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bcom": [
+     8
+    ]
+   },
+   "kind": "core",
+   "cr": "8",
+   "cat": "Res"
+  },
+  "Faculty-of-Commerce/BBA/Sem1/BABCCC1110_Financial-Accounting": {
+   "title": "Financial Accounting",
+   "codes": [
+    "BABCCC1110"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bba": [
+     1
+    ]
+   },
+   "kind": "core",
+   "cr": "4",
+   "cat": "CC"
+  },
+  "Faculty-of-Commerce/BBA/Sem1/BABCCC1111_Business-Administration": {
+   "title": "Business Administration",
+   "codes": [
+    "BABCCC1111"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bba": [
+     1
+    ]
+   },
+   "kind": "core",
+   "cr": "4",
+   "cat": "CC"
+  },
+  "Faculty-of-Commerce/BBA/Sem1/BABCCC1112_Business-Economics": {
+   "title": "Business Economics",
+   "codes": [
+    "BABCCC1112"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bba": [
+     1
+    ]
+   },
+   "kind": "core",
+   "cr": "4",
+   "cat": "CC"
+  },
+  "Faculty-of-Commerce/BBA/Sem1/BABCVA1113_Business-Mathematics": {
+   "title": "Business Mathematics",
+   "codes": [
+    "BABCVA1113"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bba": [
+     1
+    ]
+   },
+   "kind": "core",
+   "cr": "4",
+   "cat": "VA"
+  },
+  "Faculty-of-Commerce/BBA/Sem1/BABCMD1114_Business-Laws": {
+   "title": "Business Laws",
+   "codes": [
+    "BABCMD1114"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bba": [
+     1
+    ]
+   },
+   "kind": "core",
+   "cr": "2",
+   "cat": "MD"
+  },
+  "Faculty-of-Commerce/BBA/Sem1/BABCAE1115_Communication-Skills-and-Verbal-Ability": {
+   "title": "Communication Skills and Verbal Ability",
+   "codes": [
+    "BABCAE1115"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bba": [
+     1
+    ]
+   },
+   "kind": "core",
+   "cr": "2",
+   "cat": "AE"
+  },
+  "Faculty-of-Commerce/BBA/Sem1/BABCSE1116_Muslim-Theology": {
+   "title": "Muslim Theology",
+   "codes": [
+    "BABCSE1116"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bba": [
+     1
+    ]
+   },
+   "kind": "core",
+   "cr": "2",
+   "cat": "SE"
+  },
+  "Faculty-of-Commerce/BBA/Sem1/BABCSE1117_Aligarh-Movement": {
+   "title": "Aligarh Movement",
+   "codes": [
+    "BABCSE1117"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bba": [
+     1
+    ]
+   },
+   "kind": "core",
+   "cr": "2",
+   "cat": "SE"
+  },
+  "Faculty-of-Commerce/BBA/Sem2/BABCCC2010_Corporate-Accounting": {
+   "title": "Corporate Accounting",
+   "codes": [
+    "BABCCC2010"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bba": [
+     2
+    ]
+   },
+   "kind": "core",
+   "cr": "4",
+   "cat": "CC"
+  },
+  "Faculty-of-Commerce/BBA/Sem2/BABCCC2011_Specialized-Accounting-and-Auditing": {
+   "title": "Specialized Accounting and Auditing",
+   "codes": [
+    "BABCCC2011"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bba": [
+     2
+    ]
+   },
+   "kind": "core",
+   "cr": "4",
+   "cat": "CC"
+  },
+  "Faculty-of-Commerce/BBA/Sem2/BABCCC2012_Advance-Business-Mathematics": {
+   "title": "Advance Business Mathematics",
+   "codes": [
+    "BABCCC2012"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bba": [
+     2
+    ]
+   },
+   "kind": "core",
+   "cr": "4",
+   "cat": "CC"
+  },
+  "Faculty-of-Commerce/BBA/Sem2/BABCCC2013_Concepts-and-Practices-of-Management": {
+   "title": "Concepts and Practices of Management",
+   "codes": [
+    "BABCCC2013"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bba": [
+     2
+    ]
+   },
+   "kind": "core",
+   "cr": "2",
+   "cat": "CC"
+  },
+  "Faculty-of-Commerce/BBA/Sem2/BABCMD2014_Business-Statistics": {
+   "title": "Business Statistics",
+   "codes": [
+    "BABCMD2014"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bba": [
+     2
+    ]
+   },
+   "kind": "core",
+   "cr": "4",
+   "cat": "MD"
+  },
+  "Faculty-of-Commerce/BBA/Sem2/BABCSE2015_ICT-in-Business": {
+   "title": "ICT in Business",
+   "codes": [
+    "BABCSE2015"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bba": [
+     2
+    ]
+   },
+   "kind": "core",
+   "cr": "2",
+   "cat": "SE"
+  },
+  "Faculty-of-Commerce/BBA/Sem2/BABCVA2016_International-Language-Arabic": {
+   "title": "International Language Arabic",
+   "codes": [
+    "BABCVA2016"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bba": [
+     2
+    ]
+   },
+   "kind": "core",
+   "cr": "2",
+   "cat": "VA"
+  },
+  "Faculty-of-Commerce/BBA/Sem2/BABCVA2017_International-Language-Russian": {
+   "title": "International Language Russian",
+   "codes": [
+    "BABCVA2017"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bba": [
+     2
+    ]
+   },
+   "kind": "core",
+   "cr": "2",
+   "cat": "VA"
+  },
+  "Faculty-of-Commerce/BBA/Sem3/BABCCC3009_Financial-Management": {
+   "title": "Financial Management",
+   "codes": [
+    "BABCCC3009"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bba": [
+     3
+    ]
+   },
+   "kind": "core",
+   "cat": "CC"
+  },
+  "Faculty-of-Commerce/BBA/Sem3/BABCCC3010_Modern-Banking-and-Indian-Financial-System": {
+   "title": "Modern Banking and Indian Financial System",
+   "codes": [
+    "BABCCC3010"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bba": [
+     3
+    ]
+   },
+   "kind": "core",
+   "cat": "CC"
+  },
+  "Faculty-of-Commerce/BBA/Sem3/BABCCC30001_Cost-Accounting": {
+   "title": "Cost Accounting",
+   "codes": [
+    "BABCCC30001"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bba": [
+     3
+    ]
+   },
+   "kind": "core",
+   "cat": "CC"
+  },
+  "Faculty-of-Commerce/BBA/Sem3/BABCCC3011_International-Business": {
+   "title": "International Business",
+   "codes": [
+    "BABCCC3011"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bba": [
+     3
+    ]
+   },
+   "kind": "core",
+   "cat": "CC"
+  },
+  "Faculty-of-Commerce/BBA/Sem3/BABCCC3012_Insurance-and-Risk-Management": {
+   "title": "Insurance and Risk Management",
+   "codes": [
+    "BABCCC3012"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bba": [
+     3
+    ]
+   },
+   "kind": "core",
+   "cat": "CC"
+  },
+  "Faculty-of-Commerce/BBA/Sem3/BABCMD3013_Entrepreneurship-and-Small-Business-Management": {
+   "title": "Entrepreneurship and Small Business Management",
+   "codes": [
+    "BABCMD3013"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bba": [
+     3
+    ]
+   },
+   "kind": "core",
+   "cr": "2",
+   "cat": "MD"
+  },
+  "Faculty-of-Commerce/BBA/Sem3/BABCVA3014_Business-Environment": {
+   "title": "Business Environment",
+   "codes": [
+    "BABCVA3014"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bba": [
+     3
+    ]
+   },
+   "kind": "core",
+   "cat": "VA"
+  },
+  "Faculty-of-Commerce/BBA/Sem3/BABCSE3015_GST-and-Other-Indirect-Taxes": {
+   "title": "GST and Other Indirect Taxes",
+   "codes": [
+    "BABCSE3015"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bba": [
+     3
+    ]
+   },
+   "kind": "core",
+   "cat": "SE"
+  },
+  "Faculty-of-Commerce/BBA/Sem5/BABCCC5008_Organizational-Development-and-Transformation": {
+   "title": "Organizational Development and Transformation",
+   "codes": [
+    "BABCCC5008"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bba": [
+     5
+    ]
+   },
+   "kind": "core",
+   "cr": "4",
+   "cat": "CC"
+  },
+  "Faculty-of-Commerce/BBA/Sem5/BABCCC5009_Advanced-Marketing-Management": {
+   "title": "Advanced Marketing Management",
+   "codes": [
+    "BABCCC5009"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bba": [
+     5
+    ]
+   },
+   "kind": "core",
+   "cr": "4",
+   "cat": "CC"
+  },
+  "Faculty-of-Commerce/BBA/Sem5/BABCDS5010_Investment-Management": {
+   "title": "Investment Management",
+   "codes": [
+    "BABCDS5010"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bba": [
+     5
+    ]
+   },
+   "kind": "core",
+   "cr": "4",
+   "cat": "DS"
+  },
+  "Faculty-of-Commerce/BBA/Sem5/BABCSE5011_Financial-Services-Marketing": {
+   "title": "Financial Services Marketing",
+   "codes": [
+    "BABCSE5011"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bba": [
+     5
+    ]
+   },
+   "kind": "core",
+   "cr": "4",
+   "cat": "SE"
+  },
+  "Faculty-of-Commerce/BBA/Sem5/BABCSE5012_International-Marketing": {
+   "title": "International Marketing",
+   "codes": [
+    "BABCSE5012"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bba": [
+     5
+    ]
+   },
+   "kind": "core",
+   "cr": "2",
+   "cat": "SE"
+  },
+  "Faculty-of-Commerce/BBA/Sem5/BABCAE5013_Management-Information-System": {
+   "title": "Management Information System",
+   "codes": [
+    "BABCAE5013"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bba": [
+     5
+    ]
+   },
+   "kind": "core",
+   "cr": "2",
+   "cat": "AE"
+  },
+  "Faculty-of-Commerce/BBA/Sem5/BABCDS5014_Industrial-and-Company-Laws": {
+   "title": "Industrial and Company Laws",
+   "codes": [
+    "BABCDS5014"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bba": [
+     5
+    ]
+   },
+   "kind": "core",
+   "cr": "2",
+   "cat": "DS"
+  },
+  "Faculty-of-Commerce/BBA/Sem6/BABCCC6009_International-Finance": {
+   "title": "International Finance",
+   "codes": [
+    "BABCCC6009"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bba": [
+     6
+    ]
+   },
+   "kind": "core",
+   "cr": "2",
+   "cat": "CC"
+  },
+  "Faculty-of-Commerce/BBA/Sem6/BABCCC6010_Project-Planning-and-Evaluation": {
+   "title": "Project Planning and Evaluation",
+   "codes": [
+    "BABCCC6010"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bba": [
+     6
+    ]
+   },
+   "kind": "core",
+   "cr": "4",
+   "cat": "CC"
+  },
+  "Faculty-of-Commerce/BBA/Sem6/BABCCC6011_Consumer-Behaviour": {
+   "title": "Consumer Behaviour",
+   "codes": [
+    "BABCCC6011"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bba": [
+     6
+    ]
+   },
+   "kind": "core",
+   "cr": "4",
+   "cat": "CC"
+  },
+  "Faculty-of-Commerce/BBA/Sem6/BABCSE6012_E-Commerce-and-Digital-Marketing": {
+   "title": "E-Commerce and Digital Marketing",
+   "codes": [
+    "BABCSE6012"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bba": [
+     6
+    ]
+   },
+   "kind": "core",
+   "cr": "4",
+   "cat": "SE"
+  },
+  "Faculty-of-Commerce/BBA/Sem6/BABCSE6013_Customer-Relationship-Management": {
+   "title": "Customer Relationship Management",
+   "codes": [
+    "BABCSE6013"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bba": [
+     6
+    ]
+   },
+   "kind": "core",
+   "cr": "2",
+   "cat": "SE"
+  },
+  "Faculty-of-Commerce/BBA/Sem6/BABCDS6014_Industrial-Relations-Management-and-Labour-Laws": {
+   "title": "Industrial Relations Management and Labour Laws",
+   "codes": [
+    "BABCDS6014"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bba": [
+     6
+    ]
+   },
+   "kind": "core",
+   "cr": "4",
+   "cat": "DS"
+  },
+  "Faculty-of-Commerce/BBA/Sem6/BABCDS6015_Export-Import-Management": {
+   "title": "Export-Import Management",
+   "codes": [
+    "BABCDS6015"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bba": [
+     6
+    ]
+   },
+   "kind": "core",
+   "cr": "4",
+   "cat": "DS"
+  },
+  "Faculty-of-Commerce/BBA/Sem7/BABCCC7001_Advertising-Management": {
+   "title": "Advertising Management",
+   "codes": [
+    "BABCCC7001"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bba": [
+     7
+    ]
+   },
+   "kind": "core",
+   "cr": "4",
+   "cat": "Hons/Res"
+  },
+  "Faculty-of-Commerce/BBA/Sem7/BABCSE7004_Security-Analysis-and-Portfolio-Management": {
+   "title": "Security Analysis and Portfolio Management",
+   "codes": [
+    "BABCSE7004"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bba": [
+     7
+    ]
+   },
+   "kind": "core",
+   "cr": "4",
+   "cat": "Hons/Res"
+  },
+  "Faculty-of-Commerce/BBA/Sem7/BABCDS7006_Marketing-of-Services": {
+   "title": "Marketing of Services",
+   "codes": [
+    "BABCDS7006"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bba": [
+     7
+    ]
+   },
+   "kind": "core",
+   "cr": "4",
+   "cat": "Hons/Res"
+  },
+  "Faculty-of-Commerce/BBA/Sem7/BABCDS7007_Research-Methodology": {
+   "title": "Research Methodology",
+   "codes": [
+    "BABCDS7007"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bba": [
+     7
+    ]
+   },
+   "kind": "core",
+   "cr": "2",
+   "cat": "Hons"
+  },
+  "Faculty-of-Commerce/BBA/Sem7/BABCMD7008_Derivatives-and-Risk-Management": {
+   "title": "Derivatives and Risk Management",
+   "codes": [
+    "BABCMD7008"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bba": [
+     7
+    ]
+   },
+   "kind": "core",
+   "cr": "4",
+   "cat": "Hons"
+  },
+  "Faculty-of-Commerce/BBA/Sem7/BABCSE7005_Business-Analytics": {
+   "title": "Business Analytics",
+   "codes": [
+    "BABCSE7005"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bba": [
+     7
+    ]
+   },
+   "kind": "core",
+   "cr": "4",
+   "cat": "Hons"
+  },
+  "Faculty-of-Commerce/BBA/Sem7/BABCCC7002_Business-Research-Methods": {
+   "title": "Business Research Methods",
+   "codes": [
+    "BABCCC7002"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bba": [
+     7
+    ]
+   },
+   "kind": "core",
+   "cr": "2",
+   "cat": "Res"
+  },
+  "Faculty-of-Commerce/BBA/Sem7/BABCCC7003_Financial-Derivatives": {
+   "title": "Financial Derivatives",
+   "codes": [
+    "BABCCC7003"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bba": [
+     7
+    ]
+   },
+   "kind": "core",
+   "cr": "4",
+   "cat": "Res"
+  },
+  "Faculty-of-Commerce/BBA/Sem7/BABCDS7009_Business-and-Financial-Analytics": {
+   "title": "Business and Financial Analytics",
+   "codes": [
+    "BABCDS7009"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bba": [
+     7
+    ]
+   },
+   "kind": "core",
+   "cr": "4",
+   "cat": "Res"
+  },
+  "Faculty-of-Engineering-and-Technology/BArch/Sem1/ARC1010_Principles-and-Philosophy-of-Architecture": {
+   "title": "Principles and Philosophy of Architecture",
+   "codes": [
+    "ARC1010"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "barch": [
+     1
+    ]
+   },
+   "kind": "core",
+   "cr": "4",
+   "cat": "DC"
+  },
+  "Faculty-of-Engineering-and-Technology/BArch/Sem1/ARC1310_Architectural-Drawing-I": {
+   "title": "Architectural Drawing-I",
+   "codes": [
+    "ARC1310"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "barch": [
+     1
+    ]
+   },
+   "kind": "core",
+   "cr": "5",
+   "cat": "DC"
+  },
+  "Faculty-of-Engineering-and-Technology/BArch/Sem1/ARC1610_Basic-Design-and-Visual-Appreciation": {
+   "title": "Basic Design and Visual Appreciation",
+   "codes": [
+    "ARC1610"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "barch": [
+     1
+    ]
+   },
+   "kind": "core",
+   "cr": "7",
+   "cat": "DC"
+  },
+  "Faculty-of-Engineering-and-Technology/BArch/Sem2/ARH1020_Man-Society-and-Buildings": {
+   "title": "Man Society and Buildings",
+   "codes": [
+    "ARH1020"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "barch": [
+     2
+    ]
+   },
+   "kind": "core",
+   "cr": "2",
+   "cat": "HM"
+  },
+  "Faculty-of-Engineering-and-Technology/BArch/Sem2/ARC1320_Construction-and-Materials-I": {
+   "title": "Construction and Materials-I",
+   "codes": [
+    "ARC1320"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "barch": [
+     2
+    ]
+   },
+   "kind": "core",
+   "cr": "5",
+   "cat": "DC"
+  },
+  "Faculty-of-Engineering-and-Technology/BArch/Sem2/ARC1340_Architectural-Drawing-II": {
+   "title": "Architectural Drawing-II",
+   "codes": [
+    "ARC1340"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "barch": [
+     2
+    ]
+   },
+   "kind": "core",
+   "cr": "5",
+   "cat": "DC"
+  },
+  "Faculty-of-Engineering-and-Technology/BArch/Sem2/ARC1620_Architectural-Design-I": {
+   "title": "Architectural Design-I",
+   "codes": [
+    "ARC1620"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "barch": [
+     2
+    ]
+   },
+   "kind": "core",
+   "cr": "7",
+   "cat": "DC"
+  },
+  "Faculty-of-Engineering-and-Technology/BArch/Sem2/ARC1360_Arts-and-Graphics": {
+   "title": "Arts and Graphics",
+   "codes": [
+    "ARC1360"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "barch": [
+     2
+    ]
+   },
+   "kind": "core",
+   "cr": "4",
+   "cat": "DC"
+  },
+  "Faculty-of-Engineering-and-Technology/BArch/Sem3/ARC2030_Climate-and-Design": {
+   "title": "Climate and Design",
+   "codes": [
+    "ARC2030"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "barch": [
+     3
+    ]
+   },
+   "kind": "core",
+   "cr": "4",
+   "cat": "DC"
+  },
+  "Faculty-of-Engineering-and-Technology/BArch/Sem3/ARC2050_Building-Services-I-Water-Supply-and-Sanitation": {
+   "title": "Building Services-I Water Supply and Sanitation",
+   "codes": [
+    "ARC2050"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "barch": [
+     3
+    ]
+   },
+   "kind": "core",
+   "cr": "3",
+   "cat": "DC"
+  },
+  "Faculty-of-Engineering-and-Technology/BArch/Sem3/ARC2070_Ancient-Architecture-Indian-and-Far-East": {
+   "title": "Ancient Architecture Indian and Far East",
+   "codes": [
+    "ARC2070"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "barch": [
+     3
+    ]
+   },
+   "kind": "core",
+   "cr": "3",
+   "cat": "DC"
+  },
+  "Faculty-of-Engineering-and-Technology/BArch/Sem3/ARC2330_Construction-and-Materials-II": {
+   "title": "Construction and Materials-II",
+   "codes": [
+    "ARC2330"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "barch": [
+     3
+    ]
+   },
+   "kind": "core",
+   "cr": "5",
+   "cat": "DC"
+  },
+  "Faculty-of-Engineering-and-Technology/BArch/Sem3/ARC2630_Architectural-Design-II": {
+   "title": "Architectural Design-II",
+   "codes": [
+    "ARC2630"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "barch": [
+     3
+    ]
+   },
+   "kind": "core",
+   "cr": "7",
+   "cat": "DC"
+  },
+  "Faculty-of-Engineering-and-Technology/BArch/Sem3/ARC2910_Model-Making-and-Photography": {
+   "title": "Model Making and Photography",
+   "codes": [
+    "ARC2910"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "barch": [
+     3
+    ]
+   },
+   "kind": "core",
+   "cr": "2",
+   "cat": "DC"
+  },
+  "Faculty-of-Engineering-and-Technology/BArch/Sem3/ARC2930_Computer-Application-in-Architecture-I": {
+   "title": "Computer Application in Architecture-I",
+   "codes": [
+    "ARC2930"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "barch": [
+     3
+    ]
+   },
+   "kind": "core",
+   "cr": "2",
+   "cat": "DC"
+  },
+  "Faculty-of-Engineering-and-Technology/BArch/Sem4/ARC2040_Pre-Modern-Western-Architecture": {
+   "title": "Pre-Modern Western Architecture",
+   "codes": [
+    "ARC2040"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "barch": [
+     4
+    ]
+   },
+   "kind": "core",
+   "cr": "3",
+   "cat": "DC"
+  },
+  "Faculty-of-Engineering-and-Technology/BArch/Sem4/ARC2060_Building-Services-II-Electrical-Illumination-and-Acoustics": {
+   "title": "Building Services-II Electrical Illumination and Acoustics",
+   "codes": [
+    "ARC2060"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "barch": [
+     4
+    ]
+   },
+   "kind": "core",
+   "cr": "3",
+   "cat": "DC"
+  },
+  "Faculty-of-Engineering-and-Technology/BArch/Sem4/CEA2180_Surveying": {
+   "title": "Surveying",
+   "codes": [
+    "CEA2180"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "barch": [
+     4
+    ]
+   },
+   "kind": "core",
+   "cr": "4",
+   "cat": "ESA"
+  },
+  "Faculty-of-Engineering-and-Technology/BArch/Sem4/ARC2380_Construction-and-Materials-III": {
+   "title": "Construction and Materials-III",
+   "codes": [
+    "ARC2380"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "barch": [
+     4
+    ]
+   },
+   "kind": "core",
+   "cr": "5",
+   "cat": "DC"
+  },
+  "Faculty-of-Engineering-and-Technology/BArch/Sem4/ARC2640_Architectural-Design-III": {
+   "title": "Architectural Design-III",
+   "codes": [
+    "ARC2640"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "barch": [
+     4
+    ]
+   },
+   "kind": "core",
+   "cr": "7",
+   "cat": "DC"
+  },
+  "Faculty-of-Engineering-and-Technology/BArch/Sem4/ARC2940_Computer-Application-in-Architecture-II": {
+   "title": "Computer Application in Architecture-II",
+   "codes": [
+    "ARC2940"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "barch": [
+     4
+    ]
+   },
+   "kind": "core",
+   "cr": "2",
+   "cat": "DC"
+  },
+  "Faculty-of-Engineering-and-Technology/BArch/Sem4/CEA2950_Surveying-Lab": {
+   "title": "Surveying Lab",
+   "codes": [
+    "CEA2950"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "barch": [
+     4
+    ]
+   },
+   "kind": "core",
+   "cr": "2",
+   "cat": "ESA"
+  },
+  "Faculty-of-Engineering-and-Technology/BArch/Sem5/ARC3090_Building-Bye-Laws-and-Regulations": {
+   "title": "Building Bye-Laws and Regulations",
+   "codes": [
+    "ARC3090"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "barch": [
+     5
+    ]
+   },
+   "kind": "core",
+   "cr": "3",
+   "cat": "DC"
+  },
+  "Faculty-of-Engineering-and-Technology/BArch/Sem5/ARC3110_Islamic-Architecture": {
+   "title": "Islamic Architecture",
+   "codes": [
+    "ARC3110"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "barch": [
+     5
+    ]
+   },
+   "kind": "core",
+   "cr": "3",
+   "cat": "DC"
+  },
+  "Faculty-of-Engineering-and-Technology/BArch/Sem5/ARC3130_Specification-Estimating-and-Costing": {
+   "title": "Specification Estimating and Costing",
+   "codes": [
+    "ARC3130"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "barch": [
+     5
+    ]
+   },
+   "kind": "core",
+   "cr": "4",
+   "cat": "DC"
+  },
+  "Faculty-of-Engineering-and-Technology/BArch/Sem5/ARC3150_Building-Services-III-Mechanical": {
+   "title": "Building Services-III Mechanical",
+   "codes": [
+    "ARC3150"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "barch": [
+     5
+    ]
+   },
+   "kind": "core",
+   "cr": "3",
+   "cat": "DC"
+  },
+  "Faculty-of-Engineering-and-Technology/BArch/Sem5/CEA3110_Structural-Design-I": {
+   "title": "Structural Design-I",
+   "codes": [
+    "CEA3110"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "barch": [
+     5
+    ]
+   },
+   "kind": "core",
+   "cr": "4",
+   "cat": "ESA"
+  },
+  "Faculty-of-Engineering-and-Technology/BArch/Sem5/ARC3650_Architectural-Design-IV": {
+   "title": "Architectural Design-IV",
+   "codes": [
+    "ARC3650"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "barch": [
+     5
+    ]
+   },
+   "kind": "core",
+   "cr": "7",
+   "cat": "DC"
+  },
+  "Faculty-of-Engineering-and-Technology/BArch/Sem5/ARC3950_Building-Study": {
+   "title": "Building Study",
+   "codes": [
+    "ARC3950"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "barch": [
+     5
+    ]
+   },
+   "kind": "core",
+   "cr": "2",
+   "cat": "DC"
+  },
+  "Faculty-of-Engineering-and-Technology/BArch/Sem6/ARC3080_Town-Planning": {
+   "title": "Town Planning",
+   "codes": [
+    "ARC3080"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "barch": [
+     6
+    ]
+   },
+   "kind": "core",
+   "cr": "4",
+   "cat": "DC"
+  },
+  "Faculty-of-Engineering-and-Technology/BArch/Sem6/CEA3180_Structural-Design-II": {
+   "title": "Structural Design-II",
+   "codes": [
+    "CEA3180"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "barch": [
+     6
+    ]
+   },
+   "kind": "core",
+   "cr": "4",
+   "cat": "ESA"
+  },
+  "Faculty-of-Engineering-and-Technology/BArch/Sem6/ARC3400_Construction-and-Materials-IV": {
+   "title": "Construction and Materials-IV",
+   "codes": [
+    "ARC3400"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "barch": [
+     6
+    ]
+   },
+   "kind": "core",
+   "cr": "5",
+   "cat": "DC"
+  },
+  "Faculty-of-Engineering-and-Technology/BArch/Sem6/ARC3420_Interior-Design": {
+   "title": "Interior Design",
+   "codes": [
+    "ARC3420"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "barch": [
+     6
+    ]
+   },
+   "kind": "core",
+   "cr": "4",
+   "cat": "DC"
+  },
+  "Faculty-of-Engineering-and-Technology/BArch/Sem6/ARC3660_Architectural-Design-V": {
+   "title": "Architectural Design-V",
+   "codes": [
+    "ARC3660"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "barch": [
+     6
+    ]
+   },
+   "kind": "core",
+   "cr": "7",
+   "cat": "DC"
+  },
+  "Faculty-of-Engineering-and-Technology/BArch/Sem6/ARC3960_Working-Drawing": {
+   "title": "Working Drawing",
+   "codes": [
+    "ARC3960"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "barch": [
+     6
+    ]
+   },
+   "kind": "core",
+   "cr": "2",
+   "cat": "DC"
+  },
+  "Faculty-of-Engineering-and-Technology/BArch/Sem7/ARC4170_Modern-and-Contemporary-Architecture": {
+   "title": "Modern and Contemporary Architecture",
+   "codes": [
+    "ARC4170"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "barch": [
+     7
+    ]
+   },
+   "kind": "core",
+   "cr": "3",
+   "cat": "DC"
+  },
+  "Faculty-of-Engineering-and-Technology/BArch/Sem7/ARC4430_Construction-and-Materials-V": {
+   "title": "Construction and Materials-V",
+   "codes": [
+    "ARC4430"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "barch": [
+     7
+    ]
+   },
+   "kind": "core",
+   "cr": "5",
+   "cat": "DC"
+  },
+  "Faculty-of-Engineering-and-Technology/BArch/Sem7/ARC4450_Landscape-Design": {
+   "title": "Landscape Design",
+   "codes": [
+    "ARC4450"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "barch": [
+     7
+    ]
+   },
+   "kind": "core",
+   "cr": "4",
+   "cat": "DC"
+  },
+  "Faculty-of-Engineering-and-Technology/BArch/Sem7/ARC4670_Architectural-Design-VI": {
+   "title": "Architectural Design-VI",
+   "codes": [
+    "ARC4670"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "barch": [
+     7
+    ]
+   },
+   "kind": "core",
+   "cr": "7",
+   "cat": "DC"
+  },
+  "Faculty-of-Engineering-and-Technology/BArch/Sem7/ARC4810_Professional-Training-I": {
+   "title": "Professional Training-I",
+   "codes": [
+    "ARC4810"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "barch": [
+     7
+    ]
+   },
+   "kind": "core",
+   "cr": "2",
+   "cat": "DC"
+  },
+  "Faculty-of-Engineering-and-Technology/BArch/Sem8/ARC4180_Urban-Design": {
+   "title": "Urban Design",
+   "codes": [
+    "ARC4180"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "barch": [
+     8
+    ]
+   },
+   "kind": "core",
+   "cr": "4",
+   "cat": "DC"
+  },
+  "Faculty-of-Engineering-and-Technology/BArch/Sem8/ARH4200_Building-Construction-Management-and-Economics": {
+   "title": "Building Construction Management and Economics",
+   "codes": [
+    "ARH4200"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "barch": [
+     8
+    ]
+   },
+   "kind": "core",
+   "cr": "4",
+   "cat": "HM"
+  },
+  "Faculty-of-Engineering-and-Technology/BArch/Sem8/ARC4680_Architectural-Design-VII": {
+   "title": "Architectural Design-VII",
+   "codes": [
+    "ARC4680"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "barch": [
+     8
+    ]
+   },
+   "kind": "core",
+   "cr": "7",
+   "cat": "DC"
+  },
+  "Faculty-of-Engineering-and-Technology/BArch/Sem8/ARC4980_Special-Study": {
+   "title": "Special Study",
+   "codes": [
+    "ARC4980"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "barch": [
+     8
+    ]
+   },
+   "kind": "core",
+   "cr": "2",
+   "cat": "DC"
+  },
+  "Faculty-of-Engineering-and-Technology/BArch/Electives/ARE4220_Architectural-Conservation": {
+   "title": "Architectural Conservation",
+   "codes": [
+    "ARE4220"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "barch": [
+     8
+    ]
+   },
+   "kind": "elective",
+   "cr": "4",
+   "cat": "DE"
+  },
+  "Faculty-of-Engineering-and-Technology/BArch/Electives/ARE4240_Low-Cost-Buildings": {
+   "title": "Low Cost Buildings",
+   "codes": [
+    "ARE4240"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "barch": [
+     8
+    ]
+   },
+   "kind": "elective",
+   "cr": "4",
+   "cat": "DE"
+  },
+  "Faculty-of-Engineering-and-Technology/BArch/Electives/ARE4260_Design-for-Disaster-Mitigation": {
+   "title": "Design for Disaster Mitigation",
+   "codes": [
+    "ARE4260"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "barch": [
+     8
+    ]
+   },
+   "kind": "elective",
+   "cr": "4",
+   "cat": "DE"
+  },
+  "Faculty-of-Engineering-and-Technology/BArch/Electives/ARO4280_Urban-and-Regional-Planning": {
+   "title": "Urban and Regional Planning",
+   "codes": [
+    "ARO4280"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "barch": [
+     8
+    ]
+   },
+   "kind": "elective",
+   "cr": "4",
+   "cat": "OE"
+  },
+  "Faculty-of-Engineering-and-Technology/BArch/Sem9/ARC5190_Professional-Practice-Valuation-and-Arbitration": {
+   "title": "Professional Practice Valuation and Arbitration",
+   "codes": [
+    "ARC5190"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "barch": [
+     9
+    ]
+   },
+   "kind": "core",
+   "cr": "4",
+   "cat": "DC"
+  },
+  "Faculty-of-Engineering-and-Technology/BArch/Sem9/ARC5300_Design-Thesis": {
+   "title": "Design Thesis",
+   "codes": [
+    "ARC5300"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "barch": [
+     9
+    ]
+   },
+   "kind": "core",
+   "cr": "15",
+   "cat": "DC"
+  },
+  "Faculty-of-Engineering-and-Technology/BArch/Electives/ARE5230_Housing-and-Community-Planning": {
+   "title": "Housing and Community Planning",
+   "codes": [
+    "ARE5230"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "barch": [
+     9
+    ]
+   },
+   "kind": "elective",
+   "cr": "4",
+   "cat": "DE"
+  },
+  "Faculty-of-Engineering-and-Technology/BArch/Electives/ARE5250_Intelligent-Buildings": {
+   "title": "Intelligent Buildings",
+   "codes": [
+    "ARE5250"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "barch": [
+     9
+    ]
+   },
+   "kind": "elective",
+   "cr": "4",
+   "cat": "DE"
+  },
+  "Faculty-of-Engineering-and-Technology/BArch/Electives/ARE5270_Sustainable-and-Green-Building-Design": {
+   "title": "Sustainable and Green Building Design",
+   "codes": [
+    "ARE5270"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "barch": [
+     9
+    ]
+   },
+   "kind": "elective",
+   "cr": "4",
+   "cat": "DE"
+  },
+  "Faculty-of-Engineering-and-Technology/BArch/Sem10/ARC5820_Professional-Training-II": {
+   "title": "Professional Training-II",
+   "codes": [
+    "ARC5820"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "barch": [
+     10
+    ]
+   },
+   "kind": "core",
+   "cr": "8",
+   "cat": "DC"
   }
  },
  "umbrellas": {
   "Faculty-of-Engineering-and-Technology": "Faculty of Engineering & Technology",
   "Faculty-of-Science": "Faculty of Science",
-  "Faculty-of-Medicine": "Faculty of Medicine"
+  "Faculty-of-Medicine": "Faculty of Medicine",
+  "Faculty-of-Commerce": "Faculty of Commerce"
  }
 }

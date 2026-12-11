@@ -31,6 +31,10 @@ Faculty-of-Engineering-and-Technology/BTech-and-BE/
                                 B.Tech & B.E. (ZHCET); the umbrella is these two folders, branches sit inside
 Faculty-of-Science/             BCA, MCA: each programme sits where a B.Tech branch does
 Faculty-of-Medicine/            MBBS at JNMC: MBBS/Prof-1 … Prof-4 (professional years) in place of semesters
+Faculty-of-Commerce/            BCom (B.Com. (Hons.), CMBC… codes) and BBA (BABC… codes), Sem1 … Sem8
+Faculty-of-Engineering-and-Technology/BArch/
+                                B.Arch (Department of Architecture, ZHCET): Sem1 … Sem10, departmental and open
+                                electives in Electives/; its first-year service courses are the B.Tech first-year folders
 Faculty-of-<Name>/              any other AMU faculty, a folder per programme (Faculty-of-Commerce/BCom); University
                                 Polytechnic diplomas: Faculty-of-Engineering-and-Technology/Diploma-<Branch>/Sem<N>
  <Branch>/
@@ -38,7 +42,7 @@ Faculty-of-<Name>/              any other AMU faculty, a folder per programme (F
   _General-PYQs/                papers that don't belong to one course
   _Old-Syllabus-Subjects/       courses no longer in the current scheme
   Electives/                    elective courses (one folder each)
-  Sem<N>/                       Sem3 … Sem8   (First Year uses Phys-Sem / Chem-Sem)
+  Sem<N>/                       Sem1 … Sem10, as the programme has them (B.Tech: Sem3 … Sem8; its First Year uses Phys-Sem / Chem-Sem)
     <Course>/
       Syllabus/
       Complete-Notes/

@@ -72,8 +72,10 @@ TOOLS = [
 ]
 
 SYSTEM = """You sort contributions to Sadaqah-e-Jariyah, an open archive of study material for AMU students: B.Tech/B.E. at ZHCET
-(under Faculty-of-Engineering-and-Technology/BTech-and-BE/) and, by faculty, other AMU programmes: BCA and MCA (under Faculty-of-Science/), MBBS at JNMC
-(under Faculty-of-Medicine/MBBS/Prof-<N>/, one folder per professional year).
+(under Faculty-of-Engineering-and-Technology/BTech-and-BE/) and, by faculty, other AMU programmes: B.Arch (Faculty-of-Engineering-and-Technology/BArch/,
+ten semesters), BCA, B.Sc. and MCA (under Faculty-of-Science/), B.Com and BBA (under Faculty-of-Commerce/), MBBS at JNMC
+(under Faculty-of-Medicine/MBBS/Prof-<N>/, one folder per professional year). Programmes whose official curriculum is in the
+catalog list every course, even ones with no files yet: find_courses finds them.
 Every file you are given must end with exactly one decision. Work like a careful librarian:
 
 1. Use the file's path inside the upload first: folders like "4th SEMESTER/Machine Design I/UNIT 3" or "PYQ_s" usually say

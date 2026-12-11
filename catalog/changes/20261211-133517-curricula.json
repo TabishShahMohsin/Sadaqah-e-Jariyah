@@ -1,0 +1,44 @@
+{
+ "id": "20261211-133517-curricula",
+ "created": "2026-12-11T13:35:17+00:00",
+ "source": {
+  "kind": "official",
+  "by": "maintainer",
+  "note": "official B.Com, BBA and B.Arch curricula from amu.ac.in"
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/BCom/_Curriculum/Official/BCom_Course-Structure-and-Syllabus.pdf",
+   "s": 1086226,
+   "h": "4d7ba5d3d0701f3cb13297f29dc8aa770673848b3d7892ff587e06c589dec2db",
+   "t": 1796996117,
+   "meta": {
+    "credit": "AMU website (official)",
+    "note": "Downloaded from https://api.amu.ac.in/storage/file/23/under-graduate/syll/1794293527.pdf"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/BBA/_Curriculum/Official/BBA_Syllabus.pdf",
+   "s": 914882,
+   "h": "781375bbf08d028e0f5f98aca0173e65d9ff322b9915d4191a3edf540f49196d",
+   "t": 1796996117,
+   "meta": {
+    "credit": "AMU website (official)",
+    "note": "Downloaded from https://api.amu.ac.in/storage/file/23/under-graduate/syll/1794464149.pdf"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BArch/_Curriculum/Official/BArch_Curriculum-and-Syllabus.pdf",
+   "s": 1988162,
+   "h": "8ef2a2945ff2d19948f9073805cbd215e95b99a234b0c7015ccbce946089b69c",
+   "t": 1796996117,
+   "meta": {
+    "credit": "AMU website (official)",
+    "note": "Downloaded from https://api.amu.ac.in/storage/file/27/under-graduate/currl/1644382657.pdf"
+   }
+  }
+ ]
+}
