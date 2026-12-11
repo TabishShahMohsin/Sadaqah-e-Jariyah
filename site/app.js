@@ -303,6 +303,9 @@ function card(d, i, kindLabel, small = false) {
   const listed = new Set(progs.flatMap(p => Object.values(p.semesters).flat().map(it => it.p)));
   S.courses.forEach(c => { if (c.p.startsWith(d.p + '/')) listed.add(c.p); });
   const courses = listed.size;
+  // files of the courses it takes from other folders count too (B.Arch's first-year courses live in B.Tech's First Year)
+  const cross = [...listed].filter(x => !x.startsWith(d.p + '/')).map(x => S.nodes.get(x)).filter(Boolean);
+  const nFiles = d.count + cross.reduce((a, n) => a + n.count, 0), nSize = d.size + cross.reduce((a, n) => a + n.size, 0);
   const sems = Math.max(d.d.filter(x => hasCourses(x) && isTerm(x.n)).length, ...progs.map(p => Object.keys(p.semesters).length));
   return `<a class="card hud${small ? ' small' : ''}" href="${href(d.p)}">
     <span class="scan"></span>
@@ -312,8 +315,8 @@ function card(d, i, kindLabel, small = false) {
     <span class="sub">
       ${sems ? `<span><b>${sems}</b> ${d.d.some(x => /^Prof-/.test(x.n)) ? 'professional' : 'semester'}${sems === 1 ? '' : 's'}</span>` : ''}
       ${courses ? `<span><b>${courses}</b> course${courses === 1 ? '' : 's'}</span>` : ''}
-      <span><b>${fmtNum(d.count)}</b> file${d.count === 1 ? '' : 's'}</span>
-      <span>${fmtSize(d.size)}</span>
+      <span><b>${fmtNum(nFiles)}</b> file${nFiles === 1 ? '' : 's'}</span>
+      <span>${fmtSize(nSize)}</span>
     </span>
   </a>`;
 }
@@ -455,12 +458,16 @@ function branchView(node, progs) {
   const elsewhere = g => S.courses.filter(c => c.p.startsWith(node.p + '/') && c.parent !== g && !c.p.includes('/_') && isElective(c));
   const extra = node.d.filter(d => !d.n.startsWith('_') || d.n === '_Old-Syllabus-Subjects').map(g => ({ g, cs: [...g.d.filter(d => d.course && !inProgs.has(d.p)), ...(g.n === 'Electives' ? elsewhere(g) : [])] })).filter(x => x.cs.length);
   const folders = node.d.filter(d => (d.n.startsWith('_') && d.n !== '_Old-Syllabus-Subjects') || (!d.course && !hasCourses(d) && !d.n.startsWith('_')));
-  const nCourses = S.courses.filter(c => c.p.startsWith(node.p + '/')).length;
+  const own = S.courses.filter(c => c.p.startsWith(node.p + '/')).map(c => c.p);
+  const crossP = [...inProgs].filter(x => !x.startsWith(node.p + '/'));
+  const nCourses = new Set([...own, ...inProgs]).size;
+  const crossN = crossP.map(x => S.nodes.get(x)).filter(Boolean);
+  const nFiles = node.count + crossN.reduce((a, n) => a + n.count, 0), nSize = node.size + crossN.reduce((a, n) => a + n.size, 0);
   return `
   <header class="page-head">
     <div class="eyebrow">${esc(node.parent && node.parent !== S.root ? label(node.parent.n) : 'B.Tech')}</div>
     <h1>${esc(label(node.n))}</h1>
-    <div class="meta"><span><b>${fmtNum(node.count)}</b> file${node.count === 1 ? '' : 's'}</span><span>${fmtSize(node.size)}</span><span><b>${nCourses}</b> courses</span></div>
+    <div class="meta"><span><b>${fmtNum(nFiles)}</b> file${nFiles === 1 ? '' : 's'}</span><span>${fmtSize(nSize)}</span><span><b>${nCourses}</b> courses</span></div>
   </header>
   <nav class="progs" aria-label="Programme">${progs.map(x => `<button type="button" class="prog${x === p ? ' on' : ''}" data-prog="${esc(x.id)}" aria-pressed="${x === p}"><b>${esc(x.degree)}</b> ${esc(x.name)}</button>`).join('')}</nav>
   <div id="progPanel">${progPanel(node, p)}</div>

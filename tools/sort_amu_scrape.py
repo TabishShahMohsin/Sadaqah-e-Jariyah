@@ -98,8 +98,44 @@ def cmd_plan(a):
             d = run("tools/sort_inbox.py", "decide", name)
             out = (d.stdout + d.stderr).strip().splitlines()
             print("  " + (out[-2] if len(out) > 1 else (out[-1] if out else "decided")))
+            if os.path.isfile(os.path.join(SORT, name, "plan.json")):
+                g = guard(name)
+                if g:
+                    print(f"  {g} placement(s) moved to review (postgraduate label, new course or low confidence)")
         if held:
             print(f"  held back {len(held)}: " + "; ".join(f"{os.path.basename(h['file'])} ({h['why']})" for h in held[:4]))
+
+
+# a postgraduate label on a file (the site's own title) means a postgraduate course, never an undergraduate one
+PG_LABEL = re.compile(r"(?i)\b(M\.?\s?Com|MBA|MHRM|MIRM|M\.?\s?Tech|M\.?\s?Arch|M\.?\s?Sc|M\.?\s?A\b|M\.?\s?Phil|Ph\.?\s?D|"
+                      r"Master\s+of|PG\s+Diploma|M\.?\s?Planning)")
+UG_PROGS = ("/BCom/", "/BBA/", "/BArch/", "/BTech-and-BE/", "/BCA/", "/BSc/")
+
+
+def guard(name):
+    """Hold back the sorter's riskier placements for this collection: a postgraduate-labelled file put in an
+    undergraduate course, any new course (codes must come from an official curriculum), and low-confidence picks."""
+    path = os.path.join(SORT, name, "plan.json")
+    plan = json.load(open(path))
+    n = 0
+    for it in plan["items"]:
+        o = it.get("outcome") or {}
+        if o.get("action") != "place":
+            continue
+        why = ""
+        if o.get("new_course"):
+            why = "a new course: for the AMU scrape, courses come only from official curricula"
+        elif PG_LABEL.search(it["name"]) and any(u in o.get("path", "") for u in UG_PROGS):
+            why = f"labelled '{PG_LABEL.search(it['name']).group(0)}' (a postgraduate course) but placed in an undergraduate one"
+        elif (o.get("confidence") or 1) < 0.5:
+            why = f"low confidence ({o.get('confidence')})"
+        if why:
+            it["outcome"] = {"action": "review", "auto": True, "reason": "held by sort_amu_scrape: " + why,
+                             "suggestion": o.get("path"), "was": o}
+            n += 1
+    if n:
+        json.dump(plan, open(path, "w"), ensure_ascii=False, indent=1)
+    return n
 
 
 def plans(dept):
@@ -121,6 +157,9 @@ def cmd_status(a):
 
 def cmd_apply(a):
     for n in plans(a.dept):
+        if os.path.exists(os.path.join(SORT, n, "applied.json")):
+            continue
+        guard(n)
         r = run("tools/sort_inbox.py", "apply", n, "--leave-originals")
         out = (r.stdout + r.stderr).strip().splitlines()
         print(f"{n}: {out[-1] if out else r.returncode}")
@@ -133,8 +172,10 @@ def main():
     s.add_argument("--budget", type=int, default=150)
     s = sp.add_parser("status"); s.add_argument("dept")
     s = sp.add_parser("apply"); s.add_argument("dept")
+    s = sp.add_parser("guard"); s.add_argument("dept")
     a = ap.parse_args()
-    {"plan": cmd_plan, "status": cmd_status, "apply": cmd_apply}[a.cmd](a)
+    {"plan": cmd_plan, "status": cmd_status, "apply": cmd_apply,
+     "guard": lambda a: [print(n, guard(n)) for n in plans(a.dept)]}[a.cmd](a)
 
 
 if __name__ == "__main__":
