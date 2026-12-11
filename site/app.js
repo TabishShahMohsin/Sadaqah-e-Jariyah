@@ -519,9 +519,21 @@ const PART_MAX = 5e8;
 const MEM_MAX = 3e9;
 const canStream = () => typeof window.showSaveFilePicker === 'function';
 const PK = { sel: new Set(), cnt: new Map(), files: new Map(), busy: null };
+// courses a programme takes from other folders (B.Arch's first-year courses in B.Tech's First Year, Shared-Courses …)
+// come with the programme or semester you tick, so a download matches the programme's course list
+function pkCross(node) {
+  const sem = node.n.match(/^Sem(\d+)$/);
+  const progs = (sem && node.parent ? progsOf(node.parent) : progsOf(node)).filter(p => p.published);
+  const paths = progs.flatMap(p => (sem ? p.semesters[sem[1]] || [] : Object.values(p.semesters).flat()).map(it => it.p));
+  return [...new Set(paths)].filter(x => !x.startsWith(node.p + '/')).map(x => S.nodes.get(x)).filter(Boolean);
+}
 function pkFiles(node) {
   let a = PK.files.get(node.p);
-  if (!a) { a = []; const w = n => { a.push(...n.f); n.d.forEach(w); }; w(node); PK.files.set(node.p, a); }
+  if (!a) {
+    a = []; const w = n => { a.push(...n.f); n.d.forEach(w); }; w(node);
+    if (!node.course) { const seen = new Set(a.map(f => f.p)); pkCross(node).forEach(c => pkFiles(c).forEach(f => { if (!seen.has(f.p)) { seen.add(f.p); a.push(f); } })); }
+    PK.files.set(node.p, a);
+  }
   return a;
 }
 const pkSize = files => files.reduce((a, f) => a + (f.k === 'link' ? 0 : f.s), 0);
@@ -543,14 +555,17 @@ function pkRow(item, depth, ctx) {
   return `<div class="pk-node"><div class="pk-row" style="--d:${depth}"><button type="button" class="pk-tog" data-pkt="${esc(item.p)}" aria-expanded="false" aria-label="Open ${esc(label(item.n))}">›</button><label class="pk-lab"><input type="checkbox" data-pkd="${esc(item.p)}"><span class="pk-name">${name}${ctx ? `<small>${esc(ancestors(item.parent).map(n => label(n.n)).slice(-3).join(' › '))}</small>` : ''}</span></label><span class="pk-meta"><span class="pk-n">${plural(files.length, 'file')} · </span>${fmtSize(pkSize(files))}</span></div><div class="pk-kids" hidden></div></div>`;
 }
 function pkKids(node, depth) {
+  const cross = node.course ? [] : pkCross(node).filter(c => c.count);
   const ds = node.d.filter(d => d.count);
+  if (cross.length) return ds.map(d => pkRow(d, depth)).join('') + cross.map(c => pkRow(c, depth, true)).join('') + node.f.map(f => pkRow(f, depth)).join('');
   if (node.course) ds.sort((a, b) => sectionRank(a.n) - sectionRank(b.n) || collator.compare(a.n, b.n));
   return ds.map(d => pkRow(d, depth)).join('') + node.f.map(f => pkRow(f, depth)).join('');
 }
 function pkSync(root = $('#pkTree')) {
   if (!root) return;
   $$('[data-pkd]', root).forEach(cb => {
-    const n = S.nodes.get(cb.dataset.pkd), sel = PK.cnt.get(n.p) || 0, tot = pkFiles(n).length;
+    const n = S.nodes.get(cb.dataset.pkd), fs = pkFiles(n), tot = fs.length;
+    const sel = n.course || !pkCross(n).length ? PK.cnt.get(n.p) || 0 : fs.filter(f => PK.sel.has(f.p)).length;
     cb.checked = sel > 0 && sel === tot; cb.indeterminate = sel > 0 && sel < tot;
   });
   $$('[data-pkf]', root).forEach(cb => { cb.checked = PK.sel.has(cb.dataset.pkf); });
