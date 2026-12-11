@@ -113,6 +113,10 @@ Duplicate folders are merged with `tools/merge_courses.py` (dry run first), whic
 | `Complete-Notes` | notes covering the whole course or several units |
 | `Unit-N` | slides, notes, lectures for one unit. Lecture videos go in `Unit-N/Video-Lectures/` |
 | `PYQs-and-Assignments` | past papers (mid-sem, sem-end, quizzes), assignments, tutorial sheets, with solutions |
+
+**One paper per file.** A scan of a whole semester's papers is cut into its courses, and a course's collection of
+several years' papers into single papers (`tools/split_papers.py`); only pages whose course can't be told stay
+together in `_General-PYQs` (`…_Unsorted-Pages.pdf`). The same paper is never kept twice.
 | `Books-and-Resources` | links lists, reference material, papers, **only material we may share** (see §4) |
 | `Manuals` | lab manuals, experiment sheets, viva questions |
 | `Records` | lab records, programs written in lab, outputs |
