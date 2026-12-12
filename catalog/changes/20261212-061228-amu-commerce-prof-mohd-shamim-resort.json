@@ -1,0 +1,129 @@
+{
+ "id": "20261212-061228-amu-commerce-prof-mohd-shamim-resort",
+ "created": "2026-12-12T06:12:28+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Prof. Mohd. Shamim",
+  "note": "Study material that Prof. Mohd. Shamim (Department of Commerce, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/99993849.pdf, https://api.amu.ac.in/storage/file/study_material/1422276919_2314.pdf, https://api.amu.ac.in/storage/file/study_material/99993914.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Com Bachelor of Commerce (Hons.) (programme id bcom, folder Faculty-of-Commerce/BCom, 8 semesters); BBA Bachelor of Business Administration (programme id bba, folder Faculty-of-Commerce/BBA, 6 semesters); M.Com Commerce (programme id mcom, folder Faculty-of-Commerce/MCom, 1 semesters); MBA Finance (programme id mba-fin, folder Faculty-of-Commerce/MBA-Finance, 3 semesters); MBA Human Resource (programme id mba-hr, folder Faculty-of-Commerce/MBA-Human-Resource, 3 semesters); MBA Insurance & Risk (programme id mba-irm, folder Faculty-of-Commerce/MBA-Insurance-Risk, 3 semesters); MBA Tourism & Travel (programme id mba-ttm, folder Faculty-of-Commerce/MBA-Tourism-Travel, 3 semesters). Only today's schemes are on the site. The department's older master's programmes became MBAs: MFC (Master of Finance & Control) is MBA (Finance), MHRM is MBA (Human Resource), MIRM is MBA (Insurance & Risk) and MTTM is MBA (Tourism & Travel), and MTA (Master of Tourism Administration) is MBA (Tourism & Travel) too; their material goes to the matching MBA course. PGDBF (PG Diploma in Business Finance) material goes to the MBA (Finance) course that teaches the topic; BRIM (the old bachelor's in risk and insurance) material to the B.Com. course that does. Old two-year M.Com. material goes to the one-year M.Com. course that teaches the topic, else the 4th-year (Sem7 or Sem8) B.Com. (Hons.) course that does, else the B.Com. course that does. Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Com/MBA/M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./B.Com/BBA/UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/BCom/Sem3/CMBCVO3007_Business-Environment/Unit-3/Lecture-Slides_Demonetisation.pdf",
+   "s": 9501311,
+   "h": "66f4321c6fcbbf9e2e97e37fc81338b697e681013e1edfff53091220eeb70b45",
+   "t": 1797055948,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Mohd. Shamim",
+    "credit": "Prof. Mohd. Shamim"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/MBA-Finance/Sem2/FMMC2004_Security-Market-Operations/Unit-3/Depositories-Act-1996.pdf",
+   "s": 85384,
+   "h": "f56c798a41fab9302c60a5771eccc09b1ccd1e36bc02e0f6e9c6c7f6ac52b4b5",
+   "t": 1797055948,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Prof. Mohd. Shamim",
+    "credit": "Prof. Mohd. Shamim"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/MBA-Finance/Sem2/FMMC2004_Security-Market-Operations/Unit-3/Class-Notes_Depository-System-and-Dematerialisation.pdf",
+   "s": 7190973,
+   "h": "5b0b29c2fc23f936932638943a8f223d35e47dd19018887f956d019c80c7bd9a",
+   "t": 1797055948,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Prof. Mohd. Shamim",
+    "credit": "Prof. Mohd. Shamim"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/MBA-Finance/Sem3/FMMC3004_Derivatives-and-Risk-Management/Complete-Notes/Lecture-Slides_Derivatives-Hedging-against-Risk.pdf",
+   "s": 11297329,
+   "h": "062797c8fd59322cd9a2fe5d27b3843b8331e6eea810d645369de32803f3064b",
+   "t": 1797055948,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Mohd. Shamim",
+    "credit": "Prof. Mohd. Shamim"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/MBA-Finance/Sem2/FMMC2005_Financial-Services-Marketing/Complete-Notes/Notes_Financial-Services-Marketing_Unit-1-to-5.pdf",
+   "s": 1845884,
+   "h": "2abab4916354c4ef868f66854a20c063afe145183e2ff1dc27eb5a69b8087ffd",
+   "t": 1797055948,
+   "meta": {
+    "professor": "Mohd. Shamim",
+    "year": "2023-24",
+    "credit": "Prof. Mohd. Shamim"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/BBA/Sem3/BABCSE3015_GST-and-Other-Indirect-Taxes/Complete-Notes/Notes_GST-The-Untold-Story.pdf",
+   "s": 4602346,
+   "h": "ea32315b824d21888ec50eb88c9ff6fe1b09d19c8854f435f6476de41010391d",
+   "t": 1797055948,
+   "meta": {
+    "professor": "Mohd. Shamim",
+    "credit": "Prof. Mohd. Shamim"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/MBA-Finance/Sem2/FMMC2004_Security-Market-Operations/Unit-4/Lecture-Slides_Significance-and-Computation-of-Stock-Index.pdf",
+   "s": 10730892,
+   "h": "40ee3ade6926ef11cb04c3e450c3ce9903d26d0a4918ef85bd7c326bc54d3d0f",
+   "t": 1797055948,
+   "meta": {
+    "professor": "Prof. Mohd. Shamim",
+    "credit": "Prof. Mohd. Shamim"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/BCom/Sem5/CMBCVO5008_Entrepreneurship-and-Startup-Management/Unit-4/Lecture-Slides_Start-up-Companies-Life-Cycle-and-Challenges.pdf",
+   "s": 18631432,
+   "h": "b852d07840814bd4fd3f9a7056202d9756f218902134cc75ed42818d3646d7d8",
+   "t": 1797055948,
+   "meta": {
+    "professor": "Prof. Mohd. Shamim",
+    "credit": "Prof. Mohd. Shamim"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/BCom/Sem4/CMBCVA4007_Public-Finance/Unit-1/Lecture-Slides_Union-Budget-2021-22.pdf",
+   "s": 13275140,
+   "h": "29189dc6566c4b434ac2bb1bf237be6f23937a78506cd1798d25407cace7b07c",
+   "t": 1797055948,
+   "meta": {
+    "professor": "Prof. Mohd. Shamim",
+    "year": "2020-21",
+    "credit": "Prof. Mohd. Shamim"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/BCom/Sem5/CMBCXO5007_Financial-Institutions-and-Markets/Unit-3/Lecture-Slides_Yes-Bank-Hidden-Story.pdf",
+   "s": 4045153,
+   "h": "56fdb530de9876d54ca8b3db84b55af54172d16215781e55fda4ef152ef25911",
+   "t": 1797055948,
+   "meta": {
+    "professor": "Prof. Mohd. Shamim",
+    "credit": "Prof. Mohd. Shamim"
+   }
+  }
+ ]
+}

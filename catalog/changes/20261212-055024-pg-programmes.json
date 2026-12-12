@@ -1,0 +1,143 @@
+{
+ "id": "20261212-055024-pg-programmes",
+ "created": "2026-12-12T05:50:24+00:00",
+ "source": {
+  "kind": "official",
+  "by": "maintainer",
+  "note": "Postgraduate course structures from the official curricula on amu.ac.in"
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/MCom/_Curriculum/Official/MCom_Commerce_Syllabus.pdf",
+   "s": 199084,
+   "h": "7216d9d52854c7e6774b76f9aad1c7d3bae2e6407094845a9f6cd955d250a6c1",
+   "t": 1797054623,
+   "meta": {
+    "credit": "AMU website (official)",
+    "note": "Downloaded from https://api.amu.ac.in/storage/file/23/post-graduate/syll/1794308571.pdf"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/MBA-Finance/_Curriculum/Official/MBA_Finance_Syllabus.pdf",
+   "s": 1204693,
+   "h": "152bab36fee1c41ae179f2148caa8342b5b80022f581fd98aa68bb27a761a3de",
+   "t": 1797054623,
+   "meta": {
+    "credit": "AMU website (official)",
+    "note": "Downloaded from https://api.amu.ac.in/storage/file/23/post-graduate/syll/1791875810.pdf"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/MBA-Human-Resource/_Curriculum/Official/MBA_Human-Resource_Syllabus.pdf",
+   "s": 1115290,
+   "h": "b9de4bd90405c4c4a66cda9299e4941f668d867e76e43d899a759cd22c91dfe3",
+   "t": 1797054623,
+   "meta": {
+    "credit": "AMU website (official)",
+    "note": "Downloaded from https://api.amu.ac.in/storage/file/23/post-graduate/syll/1791875872.pdf"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/MBA-Insurance-and-Risk/_Curriculum/Official/MBA_Insurance-Risk_Syllabus.pdf",
+   "s": 1063254,
+   "h": "6c4fba2eebf2c5c0ffe36c023caf8b6a2210da9526e930ec2b23d32bec5c28cb",
+   "t": 1797054623,
+   "meta": {
+    "credit": "AMU website (official)",
+    "note": "Downloaded from https://api.amu.ac.in/storage/file/23/post-graduate/syll/1791875892.pdf"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/MBA-Tourism-and-Travel/_Curriculum/Official/MBA_Tourism-Travel_Curriculum.pdf",
+   "s": 231066,
+   "h": "99254c840d7c224b64bdf38ab21982e5761484c68c37806bdba9e4df5827750f",
+   "t": 1797054623,
+   "meta": {
+    "credit": "AMU website (official)",
+    "note": "Downloaded from https://api.amu.ac.in/storage/file/23/post-graduate/currl/1633951842.pdf"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/MBA-Tourism-and-Travel/_Curriculum/Official/MBA_Tourism-Travel_Syllabus.pdf",
+   "s": 1056162,
+   "h": "1e648c446940190c986027dd5b11e6c5b6c4f56fbcf9c893e3091a9b2d698e0a",
+   "t": 1797054623,
+   "meta": {
+    "credit": "AMU website (official)",
+    "note": "Downloaded from https://api.amu.ac.in/storage/file/23/post-graduate/syll/1791875832.pdf"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Management-Studies-and-Research/MBA-International-Business/_Curriculum/Official/MBA_International-Business_Curriculum.pdf",
+   "s": 1208985,
+   "h": "c31b227cffe83ca4a529f3cf3202caf4949b1d7c74c0742383585a7fc775b12d",
+   "t": 1797054624,
+   "meta": {
+    "credit": "AMU website (official)",
+    "note": "Downloaded from https://api.amu.ac.in/storage/file/44/post-graduate/currl/1616478071.pdf"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Management-Studies-and-Research/MBA-International-Business/_Curriculum/Official/MBA_International-Business_Syllabus.pdf",
+   "s": 329641,
+   "h": "fc0eeed19800adeed31ebc9ad7d8d5f94c99d3e94a9d39bbdb0dbbd2cc19b667",
+   "t": 1797054624,
+   "meta": {
+    "credit": "AMU website (official)",
+    "note": "Downloaded from https://api.amu.ac.in/storage/file/course/syll/10056.pdf"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Management-Studies-and-Research/MBA/_Curriculum/Official/MBA_Business-Administration_Curriculum.pdf",
+   "s": 3318923,
+   "h": "9ef247677bd51379f4c95ea84317f252e332fe4189558ba8d96c9cc0ca5f00e4",
+   "t": 1797054624,
+   "meta": {
+    "credit": "AMU website (official)",
+    "note": "Downloaded from https://api.amu.ac.in/storage/file/course/currl/10057.pdf"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Management-Studies-and-Research/MBA/_Curriculum/Official/MBA_Business-Administration_Syllabus.pdf",
+   "s": 442552,
+   "h": "5472d3c0f100c7522eb7dac296b87dda263d1f7af4c197f2911ee7c80f28fa9d",
+   "t": 1797054624,
+   "meta": {
+    "credit": "AMU website (official)",
+    "note": "Downloaded from https://api.amu.ac.in/storage/file/44/post-graduate/syll/1740120285.pdf"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-and-Finance/_Curriculum/Official/MBA_Islamic-Banking-Finance_Curriculum.pdf",
+   "s": 26421,
+   "h": "ea6863a3775585fdfaeabc1c42bfb006f5e6f6e69317b159962893c76e54a957",
+   "t": 1797054624,
+   "meta": {
+    "credit": "AMU website (official)",
+    "note": "Downloaded from https://api.amu.ac.in/storage/file/44/post-graduate/currl/1616394703.pdf"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/_Curriculum/Official/MBA_Hospital-Administration_Curriculum.pdf",
+   "s": 26597,
+   "h": "c65b4c3bc2daf72d759ca60b4453478a54f8026e017f85e673ed02e8e77a6f6b",
+   "t": 1797054624,
+   "meta": {
+    "credit": "AMU website (official)",
+    "note": "Downloaded from https://api.amu.ac.in/storage/file/44/post-graduate/currl/1616394682.pdf"
+   }
+  }
+ ]
+}

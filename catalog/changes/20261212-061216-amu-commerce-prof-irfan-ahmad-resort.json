@@ -1,0 +1,70 @@
+{
+ "id": "20261212-061216-amu-commerce-prof-irfan-ahmad-resort",
+ "created": "2026-12-12T06:12:16+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Prof. Irfan Ahmad",
+  "note": "Study material that Prof. Irfan Ahmad (Department of Commerce, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/100008490.pptx, https://api.amu.ac.in/storage/file/study_material/100008504.pdf, https://api.amu.ac.in/storage/file/study_material/100001573.pptx). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Com Bachelor of Commerce (Hons.) (programme id bcom, folder Faculty-of-Commerce/BCom, 8 semesters); BBA Bachelor of Business Administration (programme id bba, folder Faculty-of-Commerce/BBA, 6 semesters); M.Com Commerce (programme id mcom, folder Faculty-of-Commerce/MCom, 1 semesters); MBA Finance (programme id mba-fin, folder Faculty-of-Commerce/MBA-Finance, 3 semesters); MBA Human Resource (programme id mba-hr, folder Faculty-of-Commerce/MBA-Human-Resource, 3 semesters); MBA Insurance & Risk (programme id mba-irm, folder Faculty-of-Commerce/MBA-Insurance-Risk, 3 semesters); MBA Tourism & Travel (programme id mba-ttm, folder Faculty-of-Commerce/MBA-Tourism-Travel, 3 semesters). Only today's schemes are on the site. The department's older master's programmes became MBAs: MFC (Master of Finance & Control) is MBA (Finance), MHRM is MBA (Human Resource), MIRM is MBA (Insurance & Risk) and MTTM is MBA (Tourism & Travel), and MTA (Master of Tourism Administration) is MBA (Tourism & Travel) too; their material goes to the matching MBA course. PGDBF (PG Diploma in Business Finance) material goes to the MBA (Finance) course that teaches the topic; BRIM (the old bachelor's in risk and insurance) material to the B.Com. course that does. Old two-year M.Com. material goes to the one-year M.Com. course that teaches the topic, else the 4th-year (Sem7 or Sem8) B.Com. (Hons.) course that does, else the B.Com. course that does. Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Com/MBA/M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./B.Com/BBA/UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/MBA-Finance/Sem2/FMMC2006_Financial-Institutions-and-Market/Complete-Notes/Lecture-Slides_Management-of-Primary-Reserves.pdf",
+   "s": 215131,
+   "h": "05bb6dfc67afb5b751af87157772e37db9b828ca0065fe99b99cc380a3a41cc6",
+   "t": 1797055936,
+   "meta": {
+    "professor": "Irfan Ahmad",
+    "credit": "Prof. Irfan Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/MBA-Finance/Sem2/FMMC2007_Investment-Management/Complete-Notes/Class-Notes_Standard-to-Measure-Capital-Adequacy.pdf",
+   "s": 4279776,
+   "h": "1056febafc2f698855756a6d109dd23fc90385ec76c0ff566cb259e4b874073c",
+   "t": 1797055936,
+   "meta": {
+    "professor": "Irfan Ahmad",
+    "credit": "Prof. Irfan Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/MBA-Finance/Sem2/FMMC2006_Financial-Institutions-and-Market/Complete-Notes/Lecture-Slides_Management-of-Capital-Funds.pdf",
+   "s": 93783,
+   "h": "06a54f5a1ce318d58f99fdb18e0e0410e58863693545705186f963a67b9e122d",
+   "t": 1797055936,
+   "meta": {
+    "professor": "Irfan Ahmad",
+    "credit": "Prof. Irfan Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/MBA-Finance/Sem2/FMMC2006_Financial-Institutions-and-Market/Complete-Notes/Lecture-Slides_Management-of-Secondary-Reserves.pdf",
+   "s": 1454202,
+   "h": "07fb738b72f7308762b2013b6e1fab9767b7f4b72654c645c3de71b838034e32",
+   "t": 1797055936,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Irfan Ahmad",
+    "credit": "Prof. Irfan Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/MBA-Insurance-Risk/Sem2/IRMC2004_Insurance-and-Regulatory-Framework/Unit-3/Class-Notes_Motor-Vehicle-Act-2019.pdf",
+   "s": 10588387,
+   "h": "ef7d10499f6905b1f17f8c7d0f3b2c9adca376f46fc782b073f36523ebf59044",
+   "t": 1797055936,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Irfan Ahmad",
+    "credit": "Prof. Irfan Ahmad"
+   }
+  }
+ ]
+}

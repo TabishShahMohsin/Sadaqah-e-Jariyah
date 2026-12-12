@@ -96,7 +96,19 @@ DEPT_PROGS = {"Physics": ["bsc-physics", "msc-physics"], "Chemistry": ["bsc-chem
               "Interdisciplinary Department of Remote Sensing and GIS Applications": ["msc-rs"],
               "Mathematics": ["bsc-maths", "msc-maths"], "Geology": ["bsc-geology", "msc-geology", "msc-hydrogeology"],
               "Geography": ["bsc-geography", "msc-geography"], "Zoology": ["bsc-zoology", "msc-zoology"],
-              "Botany": ["bsc-botany", "msc-botany"]}
+              "Botany": ["bsc-botany", "msc-botany"],
+              "Commerce": ["bcom", "bba", "mcom", "mba-fin", "mba-hr", "mba-irm", "mba-ttm"],
+              "Business Administration": ["mba", "mba-ib", "mba-ibf", "mba-ha"]}
+
+# programmes a department renamed: old material goes to the new one
+DEPT_RENAMED = {"Commerce": "The department's older master's programmes became MBAs: MFC (Master of Finance & Control) is "
+                            "MBA (Finance), MHRM is MBA (Human Resource), MIRM is MBA (Insurance & Risk) and MTTM is MBA "
+                            "(Tourism & Travel), and MTA (Master of Tourism Administration) is MBA (Tourism & Travel) too; their material "
+                            "goes to the matching MBA course. PGDBF (PG Diploma in Business Finance) material goes to the MBA "
+                            "(Finance) course that teaches the topic; BRIM (the old bachelor's in risk and insurance) material "
+                            "to the B.Com. course that does. Old two-year M.Com. "
+                            "material goes to the one-year M.Com. course that teaches the topic, else the 4th-year "
+                            "(Sem7 or Sem8) B.Com. (Hons.) course that does, else the B.Com. course that does."}
 
 
 def is_own(p, dept):
@@ -121,9 +133,11 @@ def dept_context(dept):
               "subject, as departments do when a scheme changes. For old M.A./M.Sc. material: the M.Sc. course that "
               "teaches the topic, else the 4th-year (Sem7 or Sem8) B.Sc. (Hons.) course that does, else the B.Sc. (Hons.) "
               "course that does (say in the reason that it was old M.A./M.Sc. material). ") if pgs else ""
+    if dept in DEPT_RENAMED:
+        old_pg = "Only today's schemes are on the site. " + DEPT_RENAMED[dept] + " "
     return ("THIS DEPARTMENT'S PROGRAMMES ON THE SITE: " + (lines or "none yet") + ". " + old_pg +
-            "Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate "
-            "programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a "
+            "Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Com/MBA/M.Phil goes to the postgraduate "
+            "programme above (never an undergraduate course); B.Sc./BSc/B.A./B.Com/BBA/UG goes to the undergraduate one (never a "
             "postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and "
             "old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and "
             "unit, not the old semester number) and say which old course it was in the reason. If no current course covers "
@@ -136,7 +150,27 @@ def cmd_plan(a):
     for teacher, folder in teachers(a.dept, a.teacher):
         name = f"amu-{slug(a.dept)}-{slug(teacher)}" + (f"-p{a.part.split('/')[0]}" if a.part else "")
         files, held = [], []
-        for dp, _, fns in os.walk(folder):
+        if a.resort:                                 # only what an earlier round held back for want of a programme
+            name = f"amu-{slug(a.dept)}-{slug(teacher)}-resort"
+            if os.path.exists(os.path.join(SORT, name, "plan.json")) or os.path.exists(os.path.join(SORT, name, "nothing")):
+                continue
+            for n in plans(a.dept):
+                base = f"amu-{slug(a.dept)}-{slug(teacher)}"
+                if not (n == base or re.fullmatch(re.escape(base) + r"-p\d+", n)):
+                    continue
+                for it in json.load(open(os.path.join(SORT, n, "plan.json")))["items"]:
+                    o = it.get("outcome") or {}
+                    why = o.get("reason") or ""
+                    if it.get("parent") or not it.get("orig_path"):
+                        continue
+                    if o.get("action") == "review" or (o.get("action") == "reject" and re.search(
+                            r"(?i)not (a|an|yet|in)\b.{0,30}(programme|program|archive|curricul)|no \w+ programme|"
+                            r"programme (is )?not|not on the site", why)):
+                        f = os.path.join(REPO, it["orig_path"].replace("@REPO/", ""))
+                        if os.path.exists(f):
+                            files.append(f)
+            files = sorted(set(files))
+        for dp, _, fns in ([] if a.resort else os.walk(folder)):
             for f in sorted(fns):
                 if f.startswith("."):
                     continue
@@ -186,7 +220,7 @@ def cmd_plan(a):
 PG_LABEL = re.compile(r"(?i)\b(M\.?\s?Com|MBA|MHRM|MIRM|M\.?\s?Tech|M\.?\s?Arch|M\.?\s?Sc|M\.?\s?A\b|M\.?\s?Phil|Ph\.?\s?D|"
                       r"Master\s+of|PG\s+Diploma|M\.?\s?Planning)")
 UG_PROGS = ("/BCom/", "/BBA/", "/BArch/", "/BTech-and-BE/", "/BCA/", "/BSc", "/BSc-")
-PG_PROGS = ("/MSc-", "/MTech/", "/MArch/", "/MPlan/", "/MCA/")
+PG_PROGS = ("/MSc-", "/MTech/", "/MArch/", "/MPlan/", "/MCA/", "/MCom/", "/MBA/", "/MBA-")
 UG_LABEL = re.compile(r"(?i)\b(B\.?\s?Sc|B\.?\s?A\b|B\.?\s?Tech|B\.?\s?Com|BBA|BCA|B\.?\s?Arch|under\s?graduate)")
 
 
@@ -233,6 +267,45 @@ def rehome_group(group, dept, S, pgj):
     return {}
 
 
+def pg_home(it, o, dept, S, pgj):
+    """A postgraduate-labelled file the sorter put in an undergraduate course: the model picks the department's
+    postgraduate course of today that teaches its topic (from the closest syllabi), or none. Returns (course, section)."""
+    from migrate_course import units, best_unit
+    from sorter import llm
+    own = [p["branch"] + "/" for p in pgj["programmes"] if p.get("published") and is_own(p, dept)
+           and re.search(r"/M[A-Z]", p["branch"])]
+    if not own:
+        return None
+    label = os.path.splitext(it["name"])[0]
+    pages = " ".join(it.get("page_texts") or [])[:1500]
+    q = re.sub(r"[^A-Za-z ]+", " ", label + " " + os.path.basename(o.get("path", "")) + " " + pages[:300])
+    seen, cands = set(), []
+    for h in S.find(q[:200], limit=80):
+        if h["course"].startswith(tuple(own)) and h["course"] not in seen:
+            seen.add(h["course"]); cands.append(h["course"])
+    if not cands:
+        return None
+    cands = cands[:8]
+    lst = "\n".join(f"{k + 1}. {c.split('/')[1]} / {c.split('/')[-1]}: {S.text(c)[:450]}" for k, c in enumerate(cands))
+    prompt = (f"A file from AMU's Department of {dept} is labelled for a postgraduate programme of an older scheme.\n"
+              f"FILE NAME: {it['name']}\nFIRST PAGES: {pages}\n\nCANDIDATE COURSES OF TODAY (syllabus excerpts):\n{lst}\n\n"
+              "Which one course teaches this file's topic (a sub-topic of a listed unit counts)? Prefer the programme the "
+              "label names (MBA (FM) = MBA Finance, MHRM = MBA Human Resource, MIRM = MBA Insurance & Risk, MTTM = MBA "
+              "Tourism & Travel). Answer JSON only: {\"pick\": number or 0 if none clearly teaches it, \"why\": \"short\"}")
+    try:
+        r = llm.client()({"max_tokens": 200, "messages": [{"role": "user", "content": prompt}]})
+        j = json.loads(re.search(r"\{.*\}", "".join(b.get("text", "") for b in r.get("content", [])), re.S).group(0))
+        k = int(j.get("pick") or 0)
+    except Exception:  # noqa: BLE001
+        return None
+    if not 1 <= k <= len(cands):
+        return None
+    course = cands[k - 1]
+    topic = re.sub(r"^(Class-Notes|Notes|Lecture-Slides|Lecture-\d+|Slides)_", "", os.path.splitext(os.path.basename(o["path"]))[0])
+    u = best_unit(topic, units(S.text(course)))
+    return course, (f"Unit-{u}" if u else "Complete-Notes"), (j.get("why") or "")[:150]
+
+
 def guard(name):
     """Hold back the sorter's riskier placements for this collection: a postgraduate-labelled file put in an
     undergraduate course, any new course (codes must come from an official curriculum), and low-confidence picks."""
@@ -251,12 +324,29 @@ def guard(name):
         S, pgj = _syllabi()
         for g in groups.values():
             moved.update(rehome_group(g, dept, S, pgj))
+    for it in plan["items"]:      # a hold for a postgraduate label is looked at again (a postgraduate course may exist now)
+        o = it.get("outcome") or {}
+        if o.get("action") == "review" and o.get("was") and not o.get("pg_checked") and \
+                "(a postgraduate course) but placed in an undergraduate" in (o.get("reason") or ""):
+            it["outcome"] = o["was"]
+    pgS = None
     for k, it in enumerate(plan["items"]):
         o = it.get("outcome") or {}
         if o.get("action") != "place":
             continue
         tidy(o)
         why = ""
+        if dept and PG_LABEL.search(it["name"]) and any(u in o.get("path", "") for u in UG_PROGS) \
+                and not FOURTH_YEAR.search(o.get("path", "")) and not only_one_year_pg(o.get("path", "")):
+            pgS = pgS or _syllabi()
+            home = pg_home(it, o, dept, *pgS)
+            if home:
+                was = "/".join(o["path"].split("/")[:4])
+                o["path"] = f"{home[0]}/{home[1]}/{os.path.basename(o['path'])}"
+                o["reason"] = (o.get("reason") or "") + f" [postgraduate label: moved from {was.split('/')[-1]} to the " \
+                              f"department's postgraduate course that teaches it: {home[2]}]"
+            else:
+                o["pg_checked"] = True
         if o.get("new_course") and k in moved:
             new = moved[k]
             o.pop("new_course", None)
@@ -275,7 +365,7 @@ def guard(name):
             why = f"low confidence ({o.get('confidence')})"
         if why:
             it["outcome"] = {"action": "review", "auto": True, "reason": "held by sort_amu_scrape: " + why,
-                             "suggestion": o.get("path"), "was": o}
+                             "suggestion": o.get("path"), "was": o, "pg_checked": o.pop("pg_checked", False)}
             n += 1
     if True:
         json.dump(plan, open(path, "w"), ensure_ascii=False, indent=1)
@@ -447,6 +537,8 @@ def main():
     s = sp.add_parser("plan"); s.add_argument("dept"); s.add_argument("--teacher"); s.add_argument("--note")
     s.add_argument("--budget", type=int, default=150)
     s.add_argument("--part", help="k/n: prepare only the k-th of n slices of the teacher's files")
+    s.add_argument("--resort", action="store_true", help="again, only the files an earlier round held for review or "
+                   "rejected because their programme was not on the site (run after adding programmes)")
     s = sp.add_parser("status"); s.add_argument("dept")
     s = sp.add_parser("apply"); s.add_argument("dept")
     s = sp.add_parser("guard"); s.add_argument("dept")

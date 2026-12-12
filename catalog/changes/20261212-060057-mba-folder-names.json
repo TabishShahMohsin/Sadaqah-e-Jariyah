@@ -1,0 +1,291 @@
+{
+ "id": "20261212-060057-mba-folder-names",
+ "created": "2026-12-12T06:00:58+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "note": "MBA folder names without lowercase words (archive branch-name rule)"
+ },
+ "ops": [
+  {
+   "op": "move",
+   "from": "Faculty-of-Commerce/MBA-Insurance-and-Risk/Electives/IRMC2008_International-Language-Arabic/Syllabus/IRMC2008_Syllabus.pdf",
+   "to": "Faculty-of-Commerce/MBA-Insurance-Risk/Electives/IRMC2008_International-Language-Arabic/Syllabus/IRMC2008_Syllabus.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Commerce/MBA-Insurance-and-Risk/Electives/IRMC2009_International-Language-Russian/Syllabus/IRMC2009_Syllabus.pdf",
+   "to": "Faculty-of-Commerce/MBA-Insurance-Risk/Electives/IRMC2009_International-Language-Russian/Syllabus/IRMC2009_Syllabus.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Commerce/MBA-Insurance-and-Risk/Sem1/IRMC1001_Financial-Management/Syllabus/IRMC1001_Syllabus.pdf",
+   "to": "Faculty-of-Commerce/MBA-Insurance-Risk/Sem1/IRMC1001_Financial-Management/Syllabus/IRMC1001_Syllabus.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Commerce/MBA-Insurance-and-Risk/Sem1/IRMC1002_Marketing-Management/Syllabus/IRMC1002_Syllabus.pdf",
+   "to": "Faculty-of-Commerce/MBA-Insurance-Risk/Sem1/IRMC1002_Marketing-Management/Syllabus/IRMC1002_Syllabus.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Commerce/MBA-Insurance-and-Risk/Sem1/IRMC1003_Human-Resource-Management/Syllabus/IRMC1003_Syllabus.pdf",
+   "to": "Faculty-of-Commerce/MBA-Insurance-Risk/Sem1/IRMC1003_Human-Resource-Management/Syllabus/IRMC1003_Syllabus.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Commerce/MBA-Insurance-and-Risk/Sem1/IRMC1004_Economics-for-Managers/Syllabus/IRMC1004_Syllabus.pdf",
+   "to": "Faculty-of-Commerce/MBA-Insurance-Risk/Sem1/IRMC1004_Economics-for-Managers/Syllabus/IRMC1004_Syllabus.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Commerce/MBA-Insurance-and-Risk/Sem1/IRMC1005_Mathematics-and-Statistics-for-Managers/Syllabus/IRMC1005_Syllabus.pdf",
+   "to": "Faculty-of-Commerce/MBA-Insurance-Risk/Sem1/IRMC1005_Mathematics-and-Statistics-for-Managers/Syllabus/IRMC1005_Syllabus.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Commerce/MBA-Insurance-and-Risk/Sem1/IRMC1006_Management-Concept/Syllabus/IRMC1006_Syllabus.pdf",
+   "to": "Faculty-of-Commerce/MBA-Insurance-Risk/Sem1/IRMC1006_Management-Concept/Syllabus/IRMC1006_Syllabus.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Commerce/MBA-Insurance-and-Risk/Sem1/IRMC1007_International-Business/Syllabus/IRMC1007_Syllabus.pdf",
+   "to": "Faculty-of-Commerce/MBA-Insurance-Risk/Sem1/IRMC1007_International-Business/Syllabus/IRMC1007_Syllabus.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Commerce/MBA-Insurance-and-Risk/Sem1/IRMC1008_Accounting-for-Managers/Syllabus/IRMC1008_Syllabus.pdf",
+   "to": "Faculty-of-Commerce/MBA-Insurance-Risk/Sem1/IRMC1008_Accounting-for-Managers/Syllabus/IRMC1008_Syllabus.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Commerce/MBA-Insurance-and-Risk/Sem2/IRMC2001_Management-Information-System/Syllabus/IRMC2001_Syllabus.pdf",
+   "to": "Faculty-of-Commerce/MBA-Insurance-Risk/Sem2/IRMC2001_Management-Information-System/Syllabus/IRMC2001_Syllabus.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Commerce/MBA-Insurance-and-Risk/Sem2/IRMC2002_Business-and-Company-Laws/Syllabus/IRMC2002_Syllabus.pdf",
+   "to": "Faculty-of-Commerce/MBA-Insurance-Risk/Sem2/IRMC2002_Business-and-Company-Laws/Syllabus/IRMC2002_Syllabus.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Commerce/MBA-Insurance-and-Risk/Sem2/IRMC2003_Business-Policy-and-Strategic-Management/Syllabus/IRMC2003_Syllabus.pdf",
+   "to": "Faculty-of-Commerce/MBA-Insurance-Risk/Sem2/IRMC2003_Business-Policy-and-Strategic-Management/Syllabus/IRMC2003_Syllabus.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Commerce/MBA-Insurance-and-Risk/Sem2/IRMC2004_Insurance-and-Regulatory-Framework/Syllabus/IRMC2004_Syllabus.pdf",
+   "to": "Faculty-of-Commerce/MBA-Insurance-Risk/Sem2/IRMC2004_Insurance-and-Regulatory-Framework/Syllabus/IRMC2004_Syllabus.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Commerce/MBA-Insurance-and-Risk/Sem2/IRMC2005_Organisational-Behaviour/Syllabus/IRMC2005_Syllabus.pdf",
+   "to": "Faculty-of-Commerce/MBA-Insurance-Risk/Sem2/IRMC2005_Organisational-Behaviour/Syllabus/IRMC2005_Syllabus.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Commerce/MBA-Insurance-and-Risk/Sem2/IRMC2006_Insurance-Management/Syllabus/IRMC2006_Syllabus.pdf",
+   "to": "Faculty-of-Commerce/MBA-Insurance-Risk/Sem2/IRMC2006_Insurance-Management/Syllabus/IRMC2006_Syllabus.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Commerce/MBA-Insurance-and-Risk/Sem2/IRMC2007_Risk-Management/Syllabus/IRMC2007_Syllabus.pdf",
+   "to": "Faculty-of-Commerce/MBA-Insurance-Risk/Sem2/IRMC2007_Risk-Management/Syllabus/IRMC2007_Syllabus.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Commerce/MBA-Insurance-and-Risk/Sem3/IRMC3001_Production-and-Operations-Management/Syllabus/IRMC3001_Syllabus.pdf",
+   "to": "Faculty-of-Commerce/MBA-Insurance-Risk/Sem3/IRMC3001_Production-and-Operations-Management/Syllabus/IRMC3001_Syllabus.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Commerce/MBA-Insurance-and-Risk/Sem3/IRMC3002_Export-Import-Procedures-and-Documentation/Syllabus/IRMC3002_Syllabus.pdf",
+   "to": "Faculty-of-Commerce/MBA-Insurance-Risk/Sem3/IRMC3002_Export-Import-Procedures-and-Documentation/Syllabus/IRMC3002_Syllabus.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Commerce/MBA-Insurance-and-Risk/Sem3/IRMC3003_Artificial-Intelligence-for-Business-and-Services/Syllabus/IRMC3003_Syllabus.pdf",
+   "to": "Faculty-of-Commerce/MBA-Insurance-Risk/Sem3/IRMC3003_Artificial-Intelligence-for-Business-and-Services/Syllabus/IRMC3003_Syllabus.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Commerce/MBA-Insurance-and-Risk/Sem3/IRMC3004_Principles-and-Practices-of-General-Insurance/Syllabus/IRMC3004_Syllabus.pdf",
+   "to": "Faculty-of-Commerce/MBA-Insurance-Risk/Sem3/IRMC3004_Principles-and-Practices-of-General-Insurance/Syllabus/IRMC3004_Syllabus.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Commerce/MBA-Insurance-and-Risk/Sem3/IRMC3005_Underwriting-and-Claim-Management/Syllabus/IRMC3005_Syllabus.pdf",
+   "to": "Faculty-of-Commerce/MBA-Insurance-Risk/Sem3/IRMC3005_Underwriting-and-Claim-Management/Syllabus/IRMC3005_Syllabus.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Commerce/MBA-Insurance-and-Risk/Sem3/IRMC3006_Risk-Analysis-and-Modelling/Syllabus/IRMC3006_Syllabus.pdf",
+   "to": "Faculty-of-Commerce/MBA-Insurance-Risk/Sem3/IRMC3006_Risk-Analysis-and-Modelling/Syllabus/IRMC3006_Syllabus.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Commerce/MBA-Insurance-and-Risk/Sem3/IRMC3007_Reinsurance-Management/Syllabus/IRMC3007_Syllabus.pdf",
+   "to": "Faculty-of-Commerce/MBA-Insurance-Risk/Sem3/IRMC3007_Reinsurance-Management/Syllabus/IRMC3007_Syllabus.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Commerce/MBA-Insurance-and-Risk/Sem3/IRMC3008_Life-and-Health-Insurance-Management/Syllabus/IRMC3008_Syllabus.pdf",
+   "to": "Faculty-of-Commerce/MBA-Insurance-Risk/Sem3/IRMC3008_Life-and-Health-Insurance-Management/Syllabus/IRMC3008_Syllabus.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Commerce/MBA-Insurance-and-Risk/Sem3/IRMC3009_Summer-Training/Syllabus/IRMC3009_Syllabus.pdf",
+   "to": "Faculty-of-Commerce/MBA-Insurance-Risk/Sem3/IRMC3009_Summer-Training/Syllabus/IRMC3009_Syllabus.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Commerce/MBA-Insurance-and-Risk/_Curriculum/Official/MBA_Insurance-Risk_Syllabus.pdf",
+   "to": "Faculty-of-Commerce/MBA-Insurance-Risk/_Curriculum/Official/MBA_Insurance-Risk_Syllabus.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Commerce/MBA-Tourism-and-Travel/Electives/TTMC2008_International-Language-Arabic/Syllabus/TTMC2008_Syllabus.pdf",
+   "to": "Faculty-of-Commerce/MBA-Tourism-Travel/Electives/TTMC2008_International-Language-Arabic/Syllabus/TTMC2008_Syllabus.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Commerce/MBA-Tourism-and-Travel/Electives/TTMC2009_International-Language-Russian/Syllabus/TTMC2009_Syllabus.pdf",
+   "to": "Faculty-of-Commerce/MBA-Tourism-Travel/Electives/TTMC2009_International-Language-Russian/Syllabus/TTMC2009_Syllabus.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Commerce/MBA-Tourism-and-Travel/Sem1/TTMC1001_Financial-Management/Syllabus/TTMC1001_Syllabus.pdf",
+   "to": "Faculty-of-Commerce/MBA-Tourism-Travel/Sem1/TTMC1001_Financial-Management/Syllabus/TTMC1001_Syllabus.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Commerce/MBA-Tourism-and-Travel/Sem1/TTMC1002_Marketing-Management/Syllabus/TTMC1002_Syllabus.pdf",
+   "to": "Faculty-of-Commerce/MBA-Tourism-Travel/Sem1/TTMC1002_Marketing-Management/Syllabus/TTMC1002_Syllabus.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Commerce/MBA-Tourism-and-Travel/Sem1/TTMC1003_Human-Resource-Management/Syllabus/TTMC1003_Syllabus.pdf",
+   "to": "Faculty-of-Commerce/MBA-Tourism-Travel/Sem1/TTMC1003_Human-Resource-Management/Syllabus/TTMC1003_Syllabus.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Commerce/MBA-Tourism-and-Travel/Sem1/TTMC1004_Economics-for-Managers/Syllabus/TTMC1004_Syllabus.pdf",
+   "to": "Faculty-of-Commerce/MBA-Tourism-Travel/Sem1/TTMC1004_Economics-for-Managers/Syllabus/TTMC1004_Syllabus.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Commerce/MBA-Tourism-and-Travel/Sem1/TTMC1005_Mathematics-and-Statistics-for-Managers/Syllabus/TTMC1005_Syllabus.pdf",
+   "to": "Faculty-of-Commerce/MBA-Tourism-Travel/Sem1/TTMC1005_Mathematics-and-Statistics-for-Managers/Syllabus/TTMC1005_Syllabus.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Commerce/MBA-Tourism-and-Travel/Sem1/TTMC1006_Management-Concept/Syllabus/TTMC1006_Syllabus.pdf",
+   "to": "Faculty-of-Commerce/MBA-Tourism-Travel/Sem1/TTMC1006_Management-Concept/Syllabus/TTMC1006_Syllabus.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Commerce/MBA-Tourism-and-Travel/Sem1/TTMC1007_International-Business/Syllabus/TTMC1007_Syllabus.pdf",
+   "to": "Faculty-of-Commerce/MBA-Tourism-Travel/Sem1/TTMC1007_International-Business/Syllabus/TTMC1007_Syllabus.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Commerce/MBA-Tourism-and-Travel/Sem1/TTMC1008_Accounting-for-Managers/Syllabus/TTMC1008_Syllabus.pdf",
+   "to": "Faculty-of-Commerce/MBA-Tourism-Travel/Sem1/TTMC1008_Accounting-for-Managers/Syllabus/TTMC1008_Syllabus.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Commerce/MBA-Tourism-and-Travel/Sem2/TTMC2001_Management-Information-System/Syllabus/TTMC2001_Syllabus.pdf",
+   "to": "Faculty-of-Commerce/MBA-Tourism-Travel/Sem2/TTMC2001_Management-Information-System/Syllabus/TTMC2001_Syllabus.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Commerce/MBA-Tourism-and-Travel/Sem2/TTMC2002_Business-and-Company-Laws/Syllabus/TTMC2002_Syllabus.pdf",
+   "to": "Faculty-of-Commerce/MBA-Tourism-Travel/Sem2/TTMC2002_Business-and-Company-Laws/Syllabus/TTMC2002_Syllabus.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Commerce/MBA-Tourism-and-Travel/Sem2/TTMC2003_Business-Policy-and-Strategic-Management/Syllabus/TTMC2003_Syllabus.pdf",
+   "to": "Faculty-of-Commerce/MBA-Tourism-Travel/Sem2/TTMC2003_Business-Policy-and-Strategic-Management/Syllabus/TTMC2003_Syllabus.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Commerce/MBA-Tourism-and-Travel/Sem2/TTMC2004_Tourism-Concepts-Principles-and-Practices/Syllabus/TTMC2004_Syllabus.pdf",
+   "to": "Faculty-of-Commerce/MBA-Tourism-Travel/Sem2/TTMC2004_Tourism-Concepts-Principles-and-Practices/Syllabus/TTMC2004_Syllabus.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Commerce/MBA-Tourism-and-Travel/Sem2/TTMC2005_Economics-of-Tourism/Syllabus/TTMC2005_Syllabus.pdf",
+   "to": "Faculty-of-Commerce/MBA-Tourism-Travel/Sem2/TTMC2005_Economics-of-Tourism/Syllabus/TTMC2005_Syllabus.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Commerce/MBA-Tourism-and-Travel/Sem2/TTMC2006_Hospitality-Management/Syllabus/TTMC2006_Syllabus.pdf",
+   "to": "Faculty-of-Commerce/MBA-Tourism-Travel/Sem2/TTMC2006_Hospitality-Management/Syllabus/TTMC2006_Syllabus.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Commerce/MBA-Tourism-and-Travel/Sem2/TTMC2007_Eco-Tourism-and-Sustainable-Development/Syllabus/TTMC2007_Syllabus.pdf",
+   "to": "Faculty-of-Commerce/MBA-Tourism-Travel/Sem2/TTMC2007_Eco-Tourism-and-Sustainable-Development/Syllabus/TTMC2007_Syllabus.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Commerce/MBA-Tourism-and-Travel/Sem3/TTMC3001_Production-and-Operations-Management/Syllabus/TTMC3001_Syllabus.pdf",
+   "to": "Faculty-of-Commerce/MBA-Tourism-Travel/Sem3/TTMC3001_Production-and-Operations-Management/Syllabus/TTMC3001_Syllabus.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Commerce/MBA-Tourism-and-Travel/Sem3/TTMC3002_Export-Import-Procedures-and-Documentation/Syllabus/TTMC3002_Syllabus.pdf",
+   "to": "Faculty-of-Commerce/MBA-Tourism-Travel/Sem3/TTMC3002_Export-Import-Procedures-and-Documentation/Syllabus/TTMC3002_Syllabus.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Commerce/MBA-Tourism-and-Travel/Sem3/TTMC3003_Artificial-Intelligence-for-Business-and-Services/Syllabus/TTMC3003_Syllabus.pdf",
+   "to": "Faculty-of-Commerce/MBA-Tourism-Travel/Sem3/TTMC3003_Artificial-Intelligence-for-Business-and-Services/Syllabus/TTMC3003_Syllabus.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Commerce/MBA-Tourism-and-Travel/Sem3/TTMC3004_Management-of-Special-Interest-Tourism/Syllabus/TTMC3004_Syllabus.pdf",
+   "to": "Faculty-of-Commerce/MBA-Tourism-Travel/Sem3/TTMC3004_Management-of-Special-Interest-Tourism/Syllabus/TTMC3004_Syllabus.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Commerce/MBA-Tourism-and-Travel/Sem3/TTMC3005_Travel-Agency-and-Tour-Operations-Management/Syllabus/TTMC3005_Syllabus.pdf",
+   "to": "Faculty-of-Commerce/MBA-Tourism-Travel/Sem3/TTMC3005_Travel-Agency-and-Tour-Operations-Management/Syllabus/TTMC3005_Syllabus.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Commerce/MBA-Tourism-and-Travel/Sem3/TTMC3006_Destination-Planning-and-Development/Syllabus/TTMC3006_Syllabus.pdf",
+   "to": "Faculty-of-Commerce/MBA-Tourism-Travel/Sem3/TTMC3006_Destination-Planning-and-Development/Syllabus/TTMC3006_Syllabus.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Commerce/MBA-Tourism-and-Travel/Sem3/TTMC3007_Tourism-Resources-and-Products-of-India/Syllabus/TTMC3007_Syllabus.pdf",
+   "to": "Faculty-of-Commerce/MBA-Tourism-Travel/Sem3/TTMC3007_Tourism-Resources-and-Products-of-India/Syllabus/TTMC3007_Syllabus.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Commerce/MBA-Tourism-and-Travel/Sem3/TTMC3008_Domestic-and-Global-Tourism-Geography/Syllabus/TTMC3008_Syllabus.pdf",
+   "to": "Faculty-of-Commerce/MBA-Tourism-Travel/Sem3/TTMC3008_Domestic-and-Global-Tourism-Geography/Syllabus/TTMC3008_Syllabus.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Commerce/MBA-Tourism-and-Travel/Sem3/TTMC3009_Summer-Training/Syllabus/TTMC3009_Syllabus.pdf",
+   "to": "Faculty-of-Commerce/MBA-Tourism-Travel/Sem3/TTMC3009_Summer-Training/Syllabus/TTMC3009_Syllabus.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Commerce/MBA-Tourism-and-Travel/_Curriculum/Official/MBA_Tourism-Travel_Curriculum.pdf",
+   "to": "Faculty-of-Commerce/MBA-Tourism-Travel/_Curriculum/Official/MBA_Tourism-Travel_Curriculum.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Commerce/MBA-Tourism-and-Travel/_Curriculum/Official/MBA_Tourism-Travel_Syllabus.pdf",
+   "to": "Faculty-of-Commerce/MBA-Tourism-Travel/_Curriculum/Official/MBA_Tourism-Travel_Syllabus.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-and-Finance/_Curriculum/Official/MBA_Islamic-Banking-Finance_Curriculum.pdf",
+   "to": "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/_Curriculum/Official/MBA_Islamic-Banking-Finance_Curriculum.pdf"
+  }
+ ]
+}

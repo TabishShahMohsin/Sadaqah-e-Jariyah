@@ -1,0 +1,58 @@
+{
+ "id": "20261212-061210-amu-commerce-dr-sheema-tarab-resort",
+ "created": "2026-12-12T06:12:10+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Sheema Tarab",
+  "note": "Study material that Dr. Sheema Tarab (Department of Commerce, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/1711011995_10059595.pdf, https://api.amu.ac.in/storage/file/study_material/104186849_10059595.pdf, https://api.amu.ac.in/storage/file/study_material/5264.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Com Bachelor of Commerce (Hons.) (programme id bcom, folder Faculty-of-Commerce/BCom, 8 semesters); BBA Bachelor of Business Administration (programme id bba, folder Faculty-of-Commerce/BBA, 6 semesters); M.Com Commerce (programme id mcom, folder Faculty-of-Commerce/MCom, 1 semesters); MBA Finance (programme id mba-fin, folder Faculty-of-Commerce/MBA-Finance, 3 semesters); MBA Human Resource (programme id mba-hr, folder Faculty-of-Commerce/MBA-Human-Resource, 3 semesters); MBA Insurance & Risk (programme id mba-irm, folder Faculty-of-Commerce/MBA-Insurance-Risk, 3 semesters); MBA Tourism & Travel (programme id mba-ttm, folder Faculty-of-Commerce/MBA-Tourism-Travel, 3 semesters). Only today's schemes are on the site. The department's older master's programmes became MBAs: MFC (Master of Finance & Control) is MBA (Finance), MHRM is MBA (Human Resource), MIRM is MBA (Insurance & Risk) and MTTM is MBA (Tourism & Travel), and MTA (Master of Tourism Administration) is MBA (Tourism & Travel) too; their material goes to the matching MBA course. PGDBF (PG Diploma in Business Finance) material goes to the MBA (Finance) course that teaches the topic; BRIM (the old bachelor's in risk and insurance) material to the B.Com. course that does. Old two-year M.Com. material goes to the one-year M.Com. course that teaches the topic, else the 4th-year (Sem7 or Sem8) B.Com. (Hons.) course that does, else the B.Com. course that does. Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Com/MBA/M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./B.Com/BBA/UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/MBA-Finance/Sem3/FMMC3005_Project-Planning-and-Control/Unit-1/Lecture-Slides_Demand-Forecasting.pdf",
+   "s": 613347,
+   "h": "d414fe1e043ffb4cb71e02b10c23a03c476042690b8a4d955fb3e8e1a86c08ee",
+   "t": 1797055930,
+   "meta": {
+    "professor": "Sheema Tarab",
+    "credit": "Dr. Sheema Tarab"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/MBA-Human-Resource/Sem3/HRMC3006_Human-Resource-Information-Systems/Unit-3/Notes_Major-Events-in-HR-Analytics-History.pdf",
+   "s": 33759,
+   "h": "596685af3f26c769d1560452539ec4c9f118b8d4e62a6f20c40a2106ececd748",
+   "t": 1797055930,
+   "meta": {
+    "professor": "Sheema Tarab",
+    "credit": "Dr. Sheema Tarab"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/MBA-Finance/Sem3/FMMC3001_Production-and-Operations-Management/Unit-4/Z_Handout_SCM-Application-Reducing-Cycle-Time_2017.pdf",
+   "s": 437876,
+   "h": "a9098b23b846e12cae1f319a0384fce933be8a963bee3619e7b51bc549de1da4",
+   "t": 1797055930,
+   "meta": {
+    "professor": "Sheema Tarab",
+    "year": "2017-18",
+    "credit": "Dr. Sheema Tarab"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/MBA-Human-Resource/Sem3/HRMC3006_Human-Resource-Information-Systems/Unit-3/Z_Handout_Key-Recruitment-Metrics.pdf",
+   "s": 55047,
+   "h": "bf2e6d1b5204f54cd20f751c42532a4677d0edca108742a74c97780a488a8e73",
+   "t": 1797055930,
+   "meta": {
+    "professor": "Sheema Tarab",
+    "credit": "Dr. Sheema Tarab"
+   }
+  }
+ ]
+}

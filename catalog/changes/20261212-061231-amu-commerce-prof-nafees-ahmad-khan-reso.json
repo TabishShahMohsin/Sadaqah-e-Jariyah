@@ -1,0 +1,182 @@
+{
+ "id": "20261212-061231-amu-commerce-prof-nafees-ahmad-khan-reso",
+ "created": "2026-12-12T06:12:31+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Prof. Nafees Ahmad Khan",
+  "note": "Study material that Prof. Nafees Ahmad Khan (Department of Commerce, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/100001873.pdf, https://api.amu.ac.in/storage/file/study_material/100001033.pdf, https://api.amu.ac.in/storage/file/study_material/100001027.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Com Bachelor of Commerce (Hons.) (programme id bcom, folder Faculty-of-Commerce/BCom, 8 semesters); BBA Bachelor of Business Administration (programme id bba, folder Faculty-of-Commerce/BBA, 6 semesters); M.Com Commerce (programme id mcom, folder Faculty-of-Commerce/MCom, 1 semesters); MBA Finance (programme id mba-fin, folder Faculty-of-Commerce/MBA-Finance, 3 semesters); MBA Human Resource (programme id mba-hr, folder Faculty-of-Commerce/MBA-Human-Resource, 3 semesters); MBA Insurance & Risk (programme id mba-irm, folder Faculty-of-Commerce/MBA-Insurance-Risk, 3 semesters); MBA Tourism & Travel (programme id mba-ttm, folder Faculty-of-Commerce/MBA-Tourism-Travel, 3 semesters). Only today's schemes are on the site. The department's older master's programmes became MBAs: MFC (Master of Finance & Control) is MBA (Finance), MHRM is MBA (Human Resource), MIRM is MBA (Insurance & Risk) and MTTM is MBA (Tourism & Travel), and MTA (Master of Tourism Administration) is MBA (Tourism & Travel) too; their material goes to the matching MBA course. PGDBF (PG Diploma in Business Finance) material goes to the MBA (Finance) course that teaches the topic; BRIM (the old bachelor's in risk and insurance) material to the B.Com. course that does. Old two-year M.Com. material goes to the one-year M.Com. course that teaches the topic, else the 4th-year (Sem7 or Sem8) B.Com. (Hons.) course that does, else the B.Com. course that does. Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Com/MBA/M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./B.Com/BBA/UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/MBA-Tourism-Travel/Sem1/TTMC1003_Human-Resource-Management/Complete-Notes/Notes_HRD-in-Tourism-Concepts-and-Role.pdf",
+   "s": 3828766,
+   "h": "22c2417218d72a5c4565263f08033b989133e19d58b1a904d1b23b38636b006a",
+   "t": 1797055951,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Prof. Nafees Ahmad Khan)",
+    "professor": "Nafees Ahmad Khan",
+    "credit": "Prof. Nafees Ahmad Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/MBA-Tourism-Travel/Sem1/TTMC1003_Human-Resource-Management/Unit-3/Class-Notes_HRD-Introduction.pdf",
+   "s": 921762,
+   "h": "472757ef50c31f22684f0169326c045b4e26334d33add1c99b497b17541dd7b2",
+   "t": 1797055951,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Prof. Nafees Ahmad Khan)",
+    "professor": "Nafees Ahmad Khan",
+    "credit": "Prof. Nafees Ahmad Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/MBA-Tourism-Travel/Sem1/TTMC1003_Human-Resource-Management/Complete-Notes/Notes_HRD-in-Tourism-Industry-Problems-and-Grey-Areas.pdf",
+   "s": 154095,
+   "h": "41f3708b9c7aa6ab27d62cffb7733bb7fccf42d97587397b4e5a6e710feae6e3",
+   "t": 1797055951,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Prof. Nafees Ahmad Khan)",
+    "professor": "Nafees Ahmad Khan",
+    "credit": "Prof. Nafees Ahmad Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/MBA-Finance/Sem3/FMMC3008_Portfolio-management/Unit-1/Class-Notes_Unit-1-Portfolio-Management.pdf",
+   "s": 317364,
+   "h": "340beb3075ea0a247b08858a1fecb623742f2656c7f39a832bbce8b887a45f43",
+   "t": 1797055951,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Prof. Nafees Ahmad Khan)",
+    "credit": "Prof. Nafees Ahmad Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/MBA-Finance/Sem3/FMMC3008_Portfolio-management/Unit-2/Class-Notes_Unit-2_Portfolio-Models_2021-22.pdf",
+   "s": 673922,
+   "h": "be975cde77920223f780889da1866baf3c63a78f79e64bd47e1b109b7507a26b",
+   "t": 1797055951,
+   "meta": {
+    "professor": "Nafees Ahmad Khan",
+    "year": "2021-22",
+    "credit": "Prof. Nafees Ahmad Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/MBA-Finance/Sem3/FMMC3008_Portfolio-management/Complete-Notes/Class-Notes_Security-Analysis_4-4-20.pdf",
+   "s": 2665921,
+   "h": "4a618966723972b223d7f2b2a0ef7efb657f5587a3b67970f1fca149e3cd3619",
+   "t": 1797055951,
+   "meta": {
+    "professor": "Nafees Ahmad Khan",
+    "credit": "Prof. Nafees Ahmad Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/MBA-Human-Resource/Sem1/HRMC1003_Human-Resource-Management/Unit-3/Class-Notes_Unit-3_HRD-Trends-Behavioural-Science_2020-21.pdf",
+   "s": 713383,
+   "h": "74ca3d0028f316ee73028b3ca5de156cee0d574c74515e6c70b6026053d35689",
+   "t": 1797055951,
+   "meta": {
+    "professor": "Nafees Ahmad Khan",
+    "year": "2020-21",
+    "credit": "Prof. Nafees Ahmad Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/MBA-Human-Resource/Sem1/HRMC1003_Human-Resource-Management/Unit-1/Class-Notes_Unit-4_Organisational-Development-and-Stress-Management_2020-21.pdf",
+   "s": 674882,
+   "h": "0239784701b38008795d34baff8b68783ccdecef263d04c07739fa21b21805d2",
+   "t": 1797055951,
+   "meta": {
+    "professor": "Nafees Ahmad Khan",
+    "year": "2020-21",
+    "credit": "Prof. Nafees Ahmad Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/MBA-Tourism-Travel/Sem2/TTMC2004_Tourism-Concepts-Principles-and-Practices/Unit-1/Class-Notes_Unit-1_Tourism-Definition-History_2021-22.pdf",
+   "s": 258457,
+   "h": "d9a6475e5574d58bc1481ccd968adbc26a87354d32dba0d594b04332a0a798c2",
+   "t": 1797055951,
+   "meta": {
+    "professor": "Nafees Ahmad Khan",
+    "year": "2021-22",
+    "credit": "Prof. Nafees Ahmad Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/MBA-Tourism-Travel/Sem2/TTMC2005_Economics-of-Tourism/Unit-4/Class-Notes_Unit-4_Trends-in-World-Tourism_2021-22.pdf",
+   "s": 470267,
+   "h": "c38cf7786d4d399ea6905c29395a3354b3ebecad420f40e7c1d0fe5480c86528",
+   "t": 1797055951,
+   "meta": {
+    "professor": "Nafees Ahmad Khan",
+    "year": "2021-22",
+    "credit": "Prof. Nafees Ahmad Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/MBA-Tourism-Travel/Sem1/TTMC1003_Human-Resource-Management/Unit-3/Notes_HRD-Concept-Unit-1_2019-20.pdf",
+   "s": 276875,
+   "h": "3f75e06afa21a4133eec718291902710581bc4bdfdc8fc898b0791111a2e5ba2",
+   "t": 1797055951,
+   "meta": {
+    "source": "AMU website (official) — Prof. Nafees Ahmad Khan's faculty p",
+    "professor": "Nafees Ahmad Khan",
+    "year": "2019-20",
+    "credit": "Prof. Nafees Ahmad Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/MBA-Tourism-Travel/Sem3/TTMC3006_Destination-Planning-and-Development/Unit-5/Notes_Institutional-Support-Mega-Destinations_2019-20.pdf",
+   "s": 698739,
+   "h": "747f1ac49f22f3a7e62bb999cc760d6367a1ee40a2ad9a1df20daa1de75ed7f5",
+   "t": 1797055951,
+   "meta": {
+    "source": "AMU website (official) — Prof. Nafees Ahmad Khan's faculty p",
+    "professor": "Nafees Ahmad Khan",
+    "year": "2019-20",
+    "credit": "Prof. Nafees Ahmad Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/MBA-Tourism-Travel/Sem2/TTMC2004_Tourism-Concepts-Principles-and-Practices/Unit-2/Notes_Tourism-Trends-in-India_2019-20.pdf",
+   "s": 143364,
+   "h": "73774157228daf64c49179271eb2963e78c387b1833d71cfd95b0cbca650ca7b",
+   "t": 1797055951,
+   "meta": {
+    "source": "AMU website (official) — Prof. Nafees Ahmad Khan's faculty p",
+    "professor": "Nafees Ahmad Khan",
+    "year": "2019-20",
+    "credit": "Prof. Nafees Ahmad Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/MBA-Tourism-Travel/Sem3/TTMC3007_Tourism-Resources-and-Products-of-India/Unit-4/Notes_Itineraries-and-Circuits_Unit-4.pdf",
+   "s": 581726,
+   "h": "ee8fbbc53892fc99c280b3d04f8cc28c3411cb7e5d0a7283df77f771728f9c50",
+   "t": 1797055951,
+   "meta": {
+    "professor": "Nafees Ahmad Khan",
+    "year": "2024-25",
+    "credit": "Prof. Nafees Ahmad Khan"
+   }
+  }
+ ]
+}

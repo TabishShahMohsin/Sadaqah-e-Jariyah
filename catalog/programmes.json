@@ -51,7 +51,17 @@
   "MSc-Museology": "M.Sc. · Museology",
   "MSc-Wildlife-Science": "M.Sc. · Wildlife Science",
   "MSc-Biodiversity": "M.Sc. · Biodiversity Studies and Management",
-  "MSc-Biotechnology": "M.Sc. · Biotechnology"
+  "MSc-Biotechnology": "M.Sc. · Biotechnology",
+  "MCom": "M.Com · Master of Commerce",
+  "MBA-Finance": "MBA · Finance",
+  "MBA-Human-Resource": "MBA · Human Resource",
+  "Faculty-of-Management-Studies-and-Research": "Faculty of Management Studies & Research",
+  "MBA": "MBA · Master of Business Administration",
+  "MBA-International-Business": "MBA · International Business",
+  "MBA-Hospital-Administration": "MBA · Hospital Administration",
+  "MBA-Tourism-Travel": "MBA · Tourism & Travel",
+  "MBA-Insurance-Risk": "MBA · Insurance & Risk",
+  "MBA-Islamic-Banking-Finance": "MBA · Islamic Banking & Finance"
  },
  "programmes": [
   {
@@ -12412,6 +12422,1453 @@
    ],
    "published": true,
    "note": "M.Sc. Wildlife Science. Electives are listed in the semester they are offered; each sits once in the branch's Electives folder."
+  },
+  {
+   "id": "mcom",
+   "degree": "M.Com",
+   "name": "Commerce",
+   "short": "M.Com",
+   "branch": "Faculty-of-Commerce/MCom",
+   "semesters": {
+    "1": [
+     {
+      "p": "Faculty-of-Commerce/MCom/Sem1/CMMCMJ1011_Strategic-Financial-Management",
+      "c": "CMMCMJ1011"
+     },
+     {
+      "p": "Faculty-of-Commerce/MCom/Sem1/CMMCMJ1012_Behavioural-Finance",
+      "c": "CMMCMJ1012"
+     },
+     {
+      "p": "Faculty-of-Commerce/MCom/Sem1/CMMCMJ1013_Global-Strategic-Management",
+      "c": "CMMCMJ1013"
+     },
+     {
+      "p": "Faculty-of-Commerce/MCom/Sem1/CMMCMJ1014_Foreign-Trade-Policy-and-Practices",
+      "c": "CMMCMJ1014"
+     },
+     {
+      "p": "Faculty-of-Commerce/MCom/Electives/CMMCMJ1E11_Artificial-Intelligence-in-Marketing-Analytics",
+      "c": "CMMCMJ1E11"
+     },
+     {
+      "p": "Faculty-of-Commerce/MCom/Electives/CMMCMJ1E12_Industrial-and-B2B-Marketing",
+      "c": "CMMCMJ1E12"
+     },
+     {
+      "p": "Faculty-of-Commerce/MCom/Sem1/CMMCMJ1D05_Industrial-Training-and-Dissertation-Phase-I",
+      "c": "CMMCMJ1D05"
+     }
+    ]
+   },
+   "official": [
+    "Faculty-of-Commerce/MCom/_Curriculum/Official/MCom_Commerce_Syllabus.pdf"
+   ],
+   "published": true,
+   "note": "M.Com Commerce The new one-year M.Com.: AMU has published the semester I syllabus only.. Electives are listed in the semester they are offered; each sits once in the branch's Electives folder."
+  },
+  {
+   "id": "mba-fin",
+   "degree": "MBA",
+   "name": "Finance",
+   "short": "MBA",
+   "branch": "Faculty-of-Commerce/MBA-Finance",
+   "semesters": {
+    "1": [
+     {
+      "p": "Faculty-of-Commerce/MBA-Finance/Sem1/FMMC1001_Financial-Management",
+      "c": "FMMC1001"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Finance/Sem1/FMMC1002_Marketing-Management",
+      "c": "FMMC1002"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Finance/Sem1/FMMC1003_Human-Resource-Management",
+      "c": "FMMC1003"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Finance/Sem1/FMMC1004_Economics-for-Managers",
+      "c": "FMMC1004"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Finance/Sem1/FMMC1005_Mathematics-and-Statistics-for-managers",
+      "c": "FMMC1005"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Finance/Sem1/FMMC1006_Management-Concept",
+      "c": "FMMC1006"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Finance/Sem1/FMMC1007_International-Business",
+      "c": "FMMC1007"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Finance/Sem1/FMMC1008_Accounting-for-Managers",
+      "c": "FMMC1008"
+     }
+    ],
+    "2": [
+     {
+      "p": "Faculty-of-Commerce/MBA-Finance/Sem2/FMMC2001_Management-Information-System",
+      "c": "FMMC2001"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Finance/Sem2/FMMC2002_Business-and-Company-Laws",
+      "c": "FMMC2002"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Finance/Sem2/FMMC2003_Business-Policy-and-Strategic-Management",
+      "c": "FMMC2003"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Finance/Sem2/FMMC2004_Security-Market-Operations",
+      "c": "FMMC2004"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Finance/Sem2/FMMC2005_Financial-Services-Marketing",
+      "c": "FMMC2005"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Finance/Sem2/FMMC2006_Financial-Institutions-and-Market",
+      "c": "FMMC2006"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Finance/Sem2/FMMC2007_Investment-Management",
+      "c": "FMMC2007"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Finance/Electives/FMMC2008_International-Language-Arabic",
+      "c": "FMMC2008"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Finance/Electives/FMMC2009_International-Language-Russian",
+      "c": "FMMC2009"
+     }
+    ],
+    "3": [
+     {
+      "p": "Faculty-of-Commerce/MBA-Finance/Sem3/FMMC3001_Production-and-Operations-Management",
+      "c": "FMMC3001"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Finance/Sem3/FMMC3002_Export-Import-Procedures-and-Documentation",
+      "c": "FMMC3002"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Finance/Sem3/FMMC3003_Artificial-Intelligence-for-Business-and-Services",
+      "c": "FMMC3003"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Finance/Sem3/FMMC3004_Derivatives-and-Risk-Management",
+      "c": "FMMC3004"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Finance/Sem3/FMMC3005_Project-Planning-and-Control",
+      "c": "FMMC3005"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Finance/Sem3/FMMC3006_Operations-Research",
+      "c": "FMMC3006"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Finance/Sem3/FMMC3007_International-Finance",
+      "c": "FMMC3007"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Finance/Sem3/FMMC3008_Portfolio-management",
+      "c": "FMMC3008"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Finance/Sem3/FMMC3009_Summer-Training",
+      "c": "FMMC3009"
+     }
+    ]
+   },
+   "official": [
+    "Faculty-of-Commerce/MBA-Finance/_Curriculum/Official/MBA_Finance_Syllabus.pdf"
+   ],
+   "published": true,
+   "note": "MBA Finance AMU's published syllabus covers semesters I-III only.. Electives are listed in the semester they are offered; each sits once in the branch's Electives folder."
+  },
+  {
+   "id": "mba-hr",
+   "degree": "MBA",
+   "name": "Human Resource",
+   "short": "MBA",
+   "branch": "Faculty-of-Commerce/MBA-Human-Resource",
+   "semesters": {
+    "1": [
+     {
+      "p": "Faculty-of-Commerce/MBA-Human-Resource/Sem1/HRMC1001_Financial-Management",
+      "c": "HRMC1001"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Human-Resource/Sem1/HRMC1002_Marketing-Management",
+      "c": "HRMC1002"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Human-Resource/Sem1/HRMC1003_Human-Resource-Management",
+      "c": "HRMC1003"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Human-Resource/Sem1/HRMC1004_Economics-for-Managers",
+      "c": "HRMC1004"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Human-Resource/Sem1/HRMC1005_Mathematics-and-Statistics-for-Managers",
+      "c": "HRMC1005"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Human-Resource/Sem1/HRMC1006_Management-Concept",
+      "c": "HRMC1006"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Human-Resource/Sem1/HRMC1007_International-Business",
+      "c": "HRMC1007"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Human-Resource/Sem1/HRMC1008_Accounting-for-Managers",
+      "c": "HRMC1008"
+     }
+    ],
+    "2": [
+     {
+      "p": "Faculty-of-Commerce/MBA-Human-Resource/Sem2/HRMC2001_Management-Information-System",
+      "c": "HRMC2001"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Human-Resource/Sem2/HRMC2002_Business-and-Company-Laws",
+      "c": "HRMC2002"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Human-Resource/Sem2/HRMC2003_Business-Policy-and-Strategic-Management",
+      "c": "HRMC2003"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Human-Resource/Sem2/HRMC2004_Industrial-and-Labour-Laws",
+      "c": "HRMC2004"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Human-Resource/Sem2/HRMC2005_Organisational-Behaviour",
+      "c": "HRMC2005"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Human-Resource/Sem2/HRMC2006_Industrial-Relations-Management",
+      "c": "HRMC2006"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Human-Resource/Sem2/HRMC2007_Human-Resource-Planning-and-Audit",
+      "c": "HRMC2007"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Human-Resource/Electives/HRMC2008_International-Language-Arabic",
+      "c": "HRMC2008"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Human-Resource/Electives/HRMC2009_International-Language-Russian",
+      "c": "HRMC2009"
+     }
+    ],
+    "3": [
+     {
+      "p": "Faculty-of-Commerce/MBA-Human-Resource/Sem3/HRMC3001_Production-and-Operations-Management",
+      "c": "HRMC3001"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Human-Resource/Sem3/HRMC3002_Export-Import-Procedures-and-Documentation",
+      "c": "HRMC3002"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Human-Resource/Sem3/HRMC3003_Artificial-Intelligence-for-Business-and-Services",
+      "c": "HRMC3003"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Human-Resource/Sem3/HRMC3004_Performance-Management-Systems",
+      "c": "HRMC3004"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Human-Resource/Sem3/HRMC3005_Wage-and-Salary-Administration",
+      "c": "HRMC3005"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Human-Resource/Sem3/HRMC3006_Human-Resource-Information-Systems",
+      "c": "HRMC3006"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Human-Resource/Sem3/HRMC3007_Talent-Management-and-Succession-Planning",
+      "c": "HRMC3007"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Human-Resource/Sem3/HRMC3008_Social-Security-and-Welfare-Management",
+      "c": "HRMC3008"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Human-Resource/Sem3/HRMC3009_Summer-Training",
+      "c": "HRMC3009"
+     }
+    ]
+   },
+   "official": [
+    "Faculty-of-Commerce/MBA-Human-Resource/_Curriculum/Official/MBA_Human-Resource_Syllabus.pdf"
+   ],
+   "published": true,
+   "note": "MBA Human Resource AMU's published syllabus covers semesters I-III only.. Electives are listed in the semester they are offered; each sits once in the branch's Electives folder."
+  },
+  {
+   "id": "mba-irm",
+   "degree": "MBA",
+   "name": "Insurance & Risk",
+   "short": "MBA",
+   "branch": "Faculty-of-Commerce/MBA-Insurance-Risk",
+   "semesters": {
+    "1": [
+     {
+      "p": "Faculty-of-Commerce/MBA-Insurance-Risk/Sem1/IRMC1001_Financial-Management",
+      "c": "IRMC1001"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Insurance-Risk/Sem1/IRMC1002_Marketing-Management",
+      "c": "IRMC1002"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Insurance-Risk/Sem1/IRMC1003_Human-Resource-Management",
+      "c": "IRMC1003"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Insurance-Risk/Sem1/IRMC1004_Economics-for-Managers",
+      "c": "IRMC1004"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Insurance-Risk/Sem1/IRMC1005_Mathematics-and-Statistics-for-Managers",
+      "c": "IRMC1005"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Insurance-Risk/Sem1/IRMC1006_Management-Concept",
+      "c": "IRMC1006"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Insurance-Risk/Sem1/IRMC1007_International-Business",
+      "c": "IRMC1007"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Insurance-Risk/Sem1/IRMC1008_Accounting-for-Managers",
+      "c": "IRMC1008"
+     }
+    ],
+    "2": [
+     {
+      "p": "Faculty-of-Commerce/MBA-Insurance-Risk/Sem2/IRMC2001_Management-Information-System",
+      "c": "IRMC2001"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Insurance-Risk/Sem2/IRMC2002_Business-and-Company-Laws",
+      "c": "IRMC2002"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Insurance-Risk/Sem2/IRMC2003_Business-Policy-and-Strategic-Management",
+      "c": "IRMC2003"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Insurance-Risk/Sem2/IRMC2004_Insurance-and-Regulatory-Framework",
+      "c": "IRMC2004"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Insurance-Risk/Sem2/IRMC2005_Organisational-Behaviour",
+      "c": "IRMC2005"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Insurance-Risk/Sem2/IRMC2006_Insurance-Management",
+      "c": "IRMC2006"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Insurance-Risk/Sem2/IRMC2007_Risk-Management",
+      "c": "IRMC2007"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Insurance-Risk/Electives/IRMC2008_International-Language-Arabic",
+      "c": "IRMC2008"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Insurance-Risk/Electives/IRMC2009_International-Language-Russian",
+      "c": "IRMC2009"
+     }
+    ],
+    "3": [
+     {
+      "p": "Faculty-of-Commerce/MBA-Insurance-Risk/Sem3/IRMC3001_Production-and-Operations-Management",
+      "c": "IRMC3001"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Insurance-Risk/Sem3/IRMC3002_Export-Import-Procedures-and-Documentation",
+      "c": "IRMC3002"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Insurance-Risk/Sem3/IRMC3003_Artificial-Intelligence-for-Business-and-Services",
+      "c": "IRMC3003"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Insurance-Risk/Sem3/IRMC3004_Principles-and-Practices-of-General-Insurance",
+      "c": "IRMC3004"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Insurance-Risk/Sem3/IRMC3005_Underwriting-and-Claim-Management",
+      "c": "IRMC3005"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Insurance-Risk/Sem3/IRMC3006_Risk-Analysis-and-Modelling",
+      "c": "IRMC3006"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Insurance-Risk/Sem3/IRMC3007_Reinsurance-Management",
+      "c": "IRMC3007"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Insurance-Risk/Sem3/IRMC3008_Life-and-Health-Insurance-Management",
+      "c": "IRMC3008"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Insurance-Risk/Sem3/IRMC3009_Summer-Training",
+      "c": "IRMC3009"
+     }
+    ]
+   },
+   "official": [
+    "Faculty-of-Commerce/MBA-Insurance-Risk/_Curriculum/Official/MBA_Insurance-Risk_Syllabus.pdf"
+   ],
+   "published": true,
+   "note": "MBA Insurance & Risk AMU's published syllabus covers semesters I-III only.. Electives are listed in the semester they are offered; each sits once in the branch's Electives folder."
+  },
+  {
+   "id": "mba-ttm",
+   "degree": "MBA",
+   "name": "Tourism & Travel",
+   "short": "MBA",
+   "branch": "Faculty-of-Commerce/MBA-Tourism-Travel",
+   "semesters": {
+    "1": [
+     {
+      "p": "Faculty-of-Commerce/MBA-Tourism-Travel/Sem1/TTMC1001_Financial-Management",
+      "c": "TTMC1001"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Tourism-Travel/Sem1/TTMC1002_Marketing-Management",
+      "c": "TTMC1002"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Tourism-Travel/Sem1/TTMC1003_Human-Resource-Management",
+      "c": "TTMC1003"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Tourism-Travel/Sem1/TTMC1004_Economics-for-Managers",
+      "c": "TTMC1004"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Tourism-Travel/Sem1/TTMC1005_Mathematics-and-Statistics-for-Managers",
+      "c": "TTMC1005"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Tourism-Travel/Sem1/TTMC1006_Management-Concept",
+      "c": "TTMC1006"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Tourism-Travel/Sem1/TTMC1007_International-Business",
+      "c": "TTMC1007"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Tourism-Travel/Sem1/TTMC1008_Accounting-for-Managers",
+      "c": "TTMC1008"
+     }
+    ],
+    "2": [
+     {
+      "p": "Faculty-of-Commerce/MBA-Tourism-Travel/Sem2/TTMC2001_Management-Information-System",
+      "c": "TTMC2001"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Tourism-Travel/Sem2/TTMC2002_Business-and-Company-Laws",
+      "c": "TTMC2002"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Tourism-Travel/Sem2/TTMC2003_Business-Policy-and-Strategic-Management",
+      "c": "TTMC2003"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Tourism-Travel/Sem2/TTMC2004_Tourism-Concepts-Principles-and-Practices",
+      "c": "TTMC2004"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Tourism-Travel/Sem2/TTMC2005_Economics-of-Tourism",
+      "c": "TTMC2005"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Tourism-Travel/Sem2/TTMC2006_Hospitality-Management",
+      "c": "TTMC2006"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Tourism-Travel/Sem2/TTMC2007_Eco-Tourism-and-Sustainable-Development",
+      "c": "TTMC2007"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Tourism-Travel/Electives/TTMC2008_International-Language-Arabic",
+      "c": "TTMC2008"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Tourism-Travel/Electives/TTMC2009_International-Language-Russian",
+      "c": "TTMC2009"
+     }
+    ],
+    "3": [
+     {
+      "p": "Faculty-of-Commerce/MBA-Tourism-Travel/Sem3/TTMC3001_Production-and-Operations-Management",
+      "c": "TTMC3001"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Tourism-Travel/Sem3/TTMC3002_Export-Import-Procedures-and-Documentation",
+      "c": "TTMC3002"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Tourism-Travel/Sem3/TTMC3003_Artificial-Intelligence-for-Business-and-Services",
+      "c": "TTMC3003"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Tourism-Travel/Sem3/TTMC3004_Management-of-Special-Interest-Tourism",
+      "c": "TTMC3004"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Tourism-Travel/Sem3/TTMC3005_Travel-Agency-and-Tour-Operations-Management",
+      "c": "TTMC3005"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Tourism-Travel/Sem3/TTMC3006_Destination-Planning-and-Development",
+      "c": "TTMC3006"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Tourism-Travel/Sem3/TTMC3007_Tourism-Resources-and-Products-of-India",
+      "c": "TTMC3007"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Tourism-Travel/Sem3/TTMC3008_Domestic-and-Global-Tourism-Geography",
+      "c": "TTMC3008"
+     },
+     {
+      "p": "Faculty-of-Commerce/MBA-Tourism-Travel/Sem3/TTMC3009_Summer-Training",
+      "c": "TTMC3009"
+     }
+    ]
+   },
+   "official": [
+    "Faculty-of-Commerce/MBA-Tourism-Travel/_Curriculum/Official/MBA_Tourism-Travel_Curriculum.pdf",
+    "Faculty-of-Commerce/MBA-Tourism-Travel/_Curriculum/Official/MBA_Tourism-Travel_Syllabus.pdf"
+   ],
+   "published": true,
+   "note": "MBA Tourism & Travel AMU's published syllabus covers semesters I-III only.. Electives are listed in the semester they are offered; each sits once in the branch's Electives folder."
+  },
+  {
+   "id": "mba-ib",
+   "degree": "MBA",
+   "name": "International Business",
+   "short": "MBA",
+   "branch": "Faculty-of-Management-Studies-and-Research/MBA-International-Business",
+   "semesters": {
+    "1": [
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Sem1/MIB1C01_Concepts-of-Management",
+      "c": "MIB1C01"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Sem1/MIB1C02_Economics-for-Managers",
+      "c": "MIB1C02"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Sem1/MIB1C03_Quantitative-Methods",
+      "c": "MIB1C03"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Sem1/MIB1C04_Human-Resource-Management",
+      "c": "MIB1C04"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Sem1/MIB1C05_Management-Accounting",
+      "c": "MIB1C05"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Sem1/MIB1C06_Marketing-Management",
+      "c": "MIB1C06"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Sem1/MIB1C07_International-Business-Information-System",
+      "c": "MIB1C07"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Sem1/MIB1C08_Spreadsheet-Modeling",
+      "c": "MIB1C08"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Sem1/MIB1C09_Research-Methods-in-Management",
+      "c": "MIB1C09"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Sem1/MIB1C10_Business-Communication",
+      "c": "MIB1C10"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Sem1/MIB1C11_Organizational-Behaviour",
+      "c": "MIB1C11"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Sem1/MIB1C12_Business-Law-and-Ethics",
+      "c": "MIB1C12"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Sem1/MIB1C13_Financial-Management",
+      "c": "MIB1C13"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Sem1/MIB1C14_International-Business",
+      "c": "MIB1C14"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Sem1/MIB1C15_Operations-Management",
+      "c": "MIB1C15"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Sem1/MIB1C16_Entrepreneurial-Skill-Development",
+      "c": "MIB1C16"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Sem1/MIB1C17_Critical-Thinking",
+      "c": "MIB1C17"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Sem1/MIB1C18_Professional-Skill-Assessment-I",
+      "c": "MIB1C18"
+     }
+    ],
+    "3": [
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Sem3/MIB2C01_International-Business-Enviroment",
+      "c": "MIB2C01"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Sem3/MIB2C02_Global-Strategic-Management",
+      "c": "MIB2C02"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Sem3/MIB2C03_International-Business-Law-and-Taxation",
+      "c": "MIB2C03"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Sem3/MIB2C04_Export-Import-Procedure-and-Documentation",
+      "c": "MIB2C04"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Sem3/MIB2C05_International-Economics",
+      "c": "MIB2C05"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Sem3/MIB2C06_E-Commerce",
+      "c": "MIB2C06"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Sem3/MIB2C07_International-Finance",
+      "c": "MIB2C07"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Sem3/MIB2C08_Supply-Chain-Management",
+      "c": "MIB2C08"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Sem3/MIB2C09_Sustainability-in-Business",
+      "c": "MIB2C09"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Sem3/MIB2C10_Leadership-through-Literature",
+      "c": "MIB2C10"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Sem3/MIB2C11_Foreign-language-I",
+      "c": "MIB2C11"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Sem3/MIB2C12_Foreign-language-II",
+      "c": "MIB2C12"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Sem3/MIB2C13_Industry-Internship",
+      "c": "MIB2C13"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Sem3/MIB2C14_Professional-Skill-Assessment-II",
+      "c": "MIB2C14"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Electives/MIB2E01_International-Entrepreneurship",
+      "c": "MIB2E01"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Electives/MIB2E02_Internatioanl-Human-Resource-Management",
+      "c": "MIB2E02"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Electives/MIB2E03_Cross-Cultural-Management",
+      "c": "MIB2E03"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Electives/MIB2E04_Design-Thinking-and-Problem-Solving",
+      "c": "MIB2E04"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Electives/MIB2E05_Cross-Border-Mergers-and-Acquisitions",
+      "c": "MIB2E05"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Electives/MIB2E06_Managing-Change-and-Transformation",
+      "c": "MIB2E06"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Electives/MIB2E07_International-Project-Management",
+      "c": "MIB2E07"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Electives/MIB2E08_Internatioanl-Marketing",
+      "c": "MIB2E08"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Electives/MIB2E09_Big-Data-Analytics",
+      "c": "MIB2E09"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Electives/MIB2E10_Strategic-Plan-and-Business-Models",
+      "c": "MIB2E10"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Electives/MIB2E11_Strategic-Agility-and-Resilience",
+      "c": "MIB2E11"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Electives/MIB2E12_Strategy-Execution",
+      "c": "MIB2E12"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Electives/MIB2E13_Dissertaion",
+      "c": "MIB2E13"
+     }
+    ]
+   },
+   "official": [
+    "Faculty-of-Management-Studies-and-Research/MBA-International-Business/_Curriculum/Official/MBA_International-Business_Curriculum.pdf",
+    "Faculty-of-Management-Studies-and-Research/MBA-International-Business/_Curriculum/Official/MBA_International-Business_Syllabus.pdf"
+   ],
+   "published": true,
+   "note": "MBA International Business, course structure effective 2017-18. AMU lists this programme's courses by year: first-year courses appear under semester 1 and second-year ones under semester 3.. Electives are listed in the semester they are offered; each sits once in the branch's Electives folder."
+  },
+  {
+   "id": "mba",
+   "degree": "MBA",
+   "name": "Business Administration",
+   "short": "MBA",
+   "branch": "Faculty-of-Management-Studies-and-Research/MBA",
+   "semesters": {
+    "1": [
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Sem1/MBA1C01_Concepts-of-Management",
+      "c": "MBA1C01"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Sem1/MBA1C02_Economics-for-Managers",
+      "c": "MBA1C02"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Sem1/MBA1C03_Quantitative-Methods",
+      "c": "MBA1C03"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Sem1/MBA1C04_Human-Resource-Management",
+      "c": "MBA1C04"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Sem1/MBA1C05_Management-Accounting",
+      "c": "MBA1C05"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Sem1/MBA1C06_Marketing-Management",
+      "c": "MBA1C06"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Sem1/MBA1C07_Management-Information-System",
+      "c": "MBA1C07"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Sem1/MBA1C08_Spreadsheet-Modeling",
+      "c": "MBA1C08"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Sem1/MBA1C09_Research-Methods-in-Management",
+      "c": "MBA1C09"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Sem1/MBA1C10_Business-Communication",
+      "c": "MBA1C10"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Sem1/MBA1C11_Organizational-Behaviour",
+      "c": "MBA1C11"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Sem1/MBA1C12_Business-Law-and-Ethics",
+      "c": "MBA1C12"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Sem1/MBA1C13_Financial-Management",
+      "c": "MBA1C13"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Sem1/MBA1C14_International-Business",
+      "c": "MBA1C14"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Sem1/MBA1C15_Operations-Management",
+      "c": "MBA1C15"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Sem1/MBA1C16_Entrepreneurial-Skill-Development",
+      "c": "MBA1C16"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Sem1/MBA1C17_Critical-Thinking",
+      "c": "MBA1C17"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Sem1/MBA1C18_Professional-Skill-Assessment-I",
+      "c": "MBA1C18"
+     }
+    ],
+    "3": [
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Sem3/MBA2C01_Business-Enviroment",
+      "c": "MBA2C01"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Sem3/MBA2C02_Strategic-Management",
+      "c": "MBA2C02"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Sem3/MBA2C03_Sustainability-in-Business",
+      "c": "MBA2C03"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Sem3/MBA2C04_Leadership-through-Literature",
+      "c": "MBA2C04"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Sem3/MBA2C05_Industry-Internship",
+      "c": "MBA2C05"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Sem3/MBA2C06_Professional-Skill-Assessment-II",
+      "c": "MBA2C06"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2E01_Management-in-Islamic-Perspective",
+      "c": "MBA2E01"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2E02_Foreign-Language",
+      "c": "MBA2E02"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2E03_Design-Thinking-and-Problem-Solving",
+      "c": "MBA2E03"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2E04_Big-Data-Analytics",
+      "c": "MBA2E04"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2E05_Entrepreneurship-and-Small-Business-Management",
+      "c": "MBA2E05"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2E06_Managing-Change-and-Transformation",
+      "c": "MBA2E06"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2E07_Management-of-Health-Care-System",
+      "c": "MBA2E07"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2E08_Social-Entrepreneurship",
+      "c": "MBA2E08"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2E09_Rural-Business-Management",
+      "c": "MBA2E09"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2E10_Strategic-Plan-and-Business-Models",
+      "c": "MBA2E10"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2E11_Mergers-and-Acquisitions",
+      "c": "MBA2E11"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2E12_Strategic-Agility-and-Resilience",
+      "c": "MBA2E12"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2E13_Strategy-Execution",
+      "c": "MBA2E13"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2E14_Dissertation",
+      "c": "MBA2E14"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2F01_Project-Appraisal-and-Financing",
+      "c": "MBA2F01"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2F02_Strategic-Financial-Management",
+      "c": "MBA2F02"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2F03_Financial-Derivatives",
+      "c": "MBA2F03"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2F04_Investments",
+      "c": "MBA2F04"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2F05_Corporate-Tax-Planning",
+      "c": "MBA2F05"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2F06_International-Finance",
+      "c": "MBA2F06"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2F07_Financial-Markets-and-Institutions",
+      "c": "MBA2F07"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2F08_Behavioural-Finance",
+      "c": "MBA2F08"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2F09_Islamic-Finance",
+      "c": "MBA2F09"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2F10_Real-Estate-Finance",
+      "c": "MBA2F10"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2F11_Insurance-and-Risk-Management",
+      "c": "MBA2F11"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2F12_Financial-Modeling",
+      "c": "MBA2F12"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2F13_Alternative-Investments",
+      "c": "MBA2F13"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2H01_Employee-Relations",
+      "c": "MBA2H01"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2H02_Organizational-Development-and-Change",
+      "c": "MBA2H02"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2H03_Labour-Legislation-and-Social-Security",
+      "c": "MBA2H03"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2H04_Human-Resource-Development",
+      "c": "MBA2H04"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2H05_Human-Resource-Analytics",
+      "c": "MBA2H05"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2H06_Strategic-Human-Resource-Management",
+      "c": "MBA2H06"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2H07_Interpersonal-and-Group-Processes",
+      "c": "MBA2H07"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2H08_Human-Resource-Skills",
+      "c": "MBA2H08"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2H09_Talent-Management",
+      "c": "MBA2H09"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2H10_Internatioanl-Human-Resource-Management",
+      "c": "MBA2H10"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2M01_Advertising-Management",
+      "c": "MBA2M01"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2M02_Sales-Management",
+      "c": "MBA2M02"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2M03_Consumer-Behaviour",
+      "c": "MBA2M03"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2M04_Brand-Management",
+      "c": "MBA2M04"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2M05_Rural-Marketing",
+      "c": "MBA2M05"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2M06_Business-to-Business-Marketing",
+      "c": "MBA2M06"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2M07_Retail-Marketing",
+      "c": "MBA2M07"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2M08_E-Marketing",
+      "c": "MBA2M08"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2M09_Distribution-Channel-Management",
+      "c": "MBA2M09"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2M10_Services-Marketing",
+      "c": "MBA2M10"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2M11_Customer-Relationship-Management",
+      "c": "MBA2M11"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2M12_Social-Media-Marketing",
+      "c": "MBA2M12"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2M13_Marketing-Analytics",
+      "c": "MBA2M13"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2M14_Sports-Marketing",
+      "c": "MBA2M14"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2P01_Total-Quality-Management",
+      "c": "MBA2P01"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2P02_Project-Management",
+      "c": "MBA2P02"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2P03_Supply-Chain-Management",
+      "c": "MBA2P03"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2P04_Innovation-and-Technology-Management",
+      "c": "MBA2P04"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2P05_Decision-Models-and-Optimization-Techniques",
+      "c": "MBA2P05"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2P06_E-Commerce",
+      "c": "MBA2P06"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2P07_Knowledge-Management",
+      "c": "MBA2P07"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2P08_Modeling-Techniques-for-Research-in-Management",
+      "c": "MBA2P08"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2P09_Business-Intelligence",
+      "c": "MBA2P09"
+     }
+    ]
+   },
+   "official": [
+    "Faculty-of-Management-Studies-and-Research/MBA/_Curriculum/Official/MBA_Business-Administration_Curriculum.pdf",
+    "Faculty-of-Management-Studies-and-Research/MBA/_Curriculum/Official/MBA_Business-Administration_Syllabus.pdf"
+   ],
+   "published": true,
+   "note": "MBA Business Administration, course structure effective 2017-18. AMU lists this programme's courses by year: first-year courses appear under semester 1 and second-year ones under semester 3.. Electives are listed in the semester they are offered; each sits once in the branch's Electives folder."
+  },
+  {
+   "id": "mba-ibf",
+   "degree": "MBA",
+   "name": "Islamic Banking & Finance",
+   "short": "MBA",
+   "branch": "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance",
+   "semesters": {
+    "1": [
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Sem1/MBF1C01_Concept-of-Management",
+      "c": "MBF1C01"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Sem1/MBF1C02_Economics-for-Managers",
+      "c": "MBF1C02"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Sem1/MBF1C03_Quantitative-Methods",
+      "c": "MBF1C03"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Sem1/MBF1C04_Human-Resource-Management",
+      "c": "MBF1C04"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Sem1/MBF1C05_Management-Accounting",
+      "c": "MBF1C05"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Sem1/MBF1C06_Marketing-Management",
+      "c": "MBF1C06"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Sem1/MBF1C07_Management-Information-System",
+      "c": "MBF1C07"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Sem1/MBF1C08_Spreadsheet-Modelling",
+      "c": "MBF1C08"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Sem1/MBF1C09_Research-Methods-in-Management",
+      "c": "MBF1C09"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Sem1/MBF1C10_Business-Communication",
+      "c": "MBF1C10"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Sem1/MBF1C11_Organization-Behaviour",
+      "c": "MBF1C11"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Sem1/MBF1C12_Introduction-to-Islamic-Finance",
+      "c": "MBF1C12"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Sem1/MBF1C13_Financial-Management",
+      "c": "MBF1C13"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Sem1/MBF1C14_International-Business",
+      "c": "MBF1C14"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Sem1/MBF1C15_Islamic-Economics",
+      "c": "MBF1C15"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Sem1/MBF1C16_Entrepreneurial-skill-development",
+      "c": "MBF1C16"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Sem1/MBF1C17_Critical-thinking",
+      "c": "MBF1C17"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Sem1/MBF1C18_Professional-Skill-Assessment",
+      "c": "MBF1C18"
+     }
+    ],
+    "3": [
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Sem3/MBF2C01_Islamic-Retail-Products",
+      "c": "MBF2C01"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Sem3/MBF2C02_Islamic-Financial-Markets",
+      "c": "MBF2C02"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Sem3/MBF2C03_Islamic-Insurance-Takaful",
+      "c": "MBF2C03"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Sem3/MBF2C04_Islamic-Law-and-Financial-Contracts",
+      "c": "MBF2C04"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Sem3/MBF2C05_Islamic-Bonds-Sukuk",
+      "c": "MBF2C05"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Sem3/MBF2C06_Islamic-Wealth-Management",
+      "c": "MBF2C06"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Sem3/MBF2C07_Islamic-Microfinance",
+      "c": "MBF2C07"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Sem3/MBF2C08_Accounting-for-Islamic-Transactions",
+      "c": "MBF2C08"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Sem3/MBF2C09_Islamic-Treasury-Products",
+      "c": "MBF2C09"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Sem3/MBF2C10_Investments",
+      "c": "MBF2C10"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Sem3/MBF2C11_Professional-Skill-Assessment",
+      "c": "MBF2C11"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Sem3/MBF2C12_Arabic",
+      "c": "MBF2C12"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Sem3/MBF2C13_Industry-Internship",
+      "c": "MBF2C13"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Electives/MBF2E01_Risk-Management-for-Islamic-Financial-Institutions",
+      "c": "MBF2E01"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Electives/MBF2E02_Dissertation",
+      "c": "MBF2E02"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Electives/MBF2E03_History-of-Islamic-Banking-and-Finance",
+      "c": "MBF2E03"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Electives/MBF2E04_Awqaf",
+      "c": "MBF2E04"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Electives/MBF2E05_Financial-Econometrics",
+      "c": "MBF2E05"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Electives/MBF2E06_Islamic-Corporate-Products",
+      "c": "MBF2E06"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Electives/MBF2E07_Financial-Derivatives",
+      "c": "MBF2E07"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Electives/MBF2E08_Financial-Markets-and-Institutions",
+      "c": "MBF2E08"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Electives/MBF2E09_International-Finance",
+      "c": "MBF2E09"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Electives/MBF2E10_Financial-Modelling",
+      "c": "MBF2E10"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Electives/MBF2E11_Project-Appraisal-And-Financing",
+      "c": "MBF2E11"
+     }
+    ]
+   },
+   "official": [
+    "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/_Curriculum/Official/MBA_Islamic-Banking-Finance_Curriculum.pdf"
+   ],
+   "published": true,
+   "note": "MBA Islamic Banking & Finance, course structure effective 2019-2020. AMU lists this programme's courses by year: first-year courses appear under semester 1 and second-year ones under semester 3.. Electives are listed in the semester they are offered; each sits once in the branch's Electives folder."
+  },
+  {
+   "id": "mba-ha",
+   "degree": "MBA",
+   "name": "Hospital Administration",
+   "short": "MBA",
+   "branch": "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration",
+   "semesters": {
+    "1": [
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/Sem1/MHA1C01_Concepts-of-Management",
+      "c": "MHA1C01"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/Sem1/MHA1C02_Essentials-of-Health-Economics",
+      "c": "MHA1C02"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/Sem1/MHA1C03_Quantitative-Methods",
+      "c": "MHA1C03"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/Sem1/MHA1C04_Human-Resource-Management",
+      "c": "MHA1C04"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/Sem1/MHA1C05_Management-Accounting",
+      "c": "MHA1C05"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/Sem1/MHA1C06_Marketing-Management",
+      "c": "MHA1C06"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/Sem1/MHA1C07_Management-Information-System",
+      "c": "MHA1C07"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/Sem1/MHA1C08_Spreadsheet-Modeling",
+      "c": "MHA1C08"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/Sem1/MHA1C09_Research-Methods-in-Management",
+      "c": "MHA1C09"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/Sem1/MHA1C10_Managerial-Communication",
+      "c": "MHA1C10"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/Sem1/MHA1C11_Organizational-Behaviour",
+      "c": "MHA1C11"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/Sem1/MHA1C12_Law-and-Ethics-in-Medical-Science",
+      "c": "MHA1C12"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/Sem1/MHA1C13_Financial-Management",
+      "c": "MHA1C13"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/Sem1/MHA1C14_Essential-of-Demography-and-Epidemiology-in-Public-Health",
+      "c": "MHA1C14"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/Sem1/MHA1C15_Operations-Management",
+      "c": "MHA1C15"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/Sem1/MHA1C16_Healthcare-Services",
+      "c": "MHA1C16"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/Sem1/MHA1C17_Professional-Skill-Assessment-I",
+      "c": "MHA1C17"
+     }
+    ],
+    "3": [
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/Sem3/MHA2C01_Organization-and-Management-of-Clinical-Services",
+      "c": "MHA2C01"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/Sem3/MHA2C02_Organization-and-Management-of-Support-and-Utility-Services",
+      "c": "MHA2C02"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/Sem3/MHA2C03_Strategic-Management-for-Health-Services",
+      "c": "MHA2C03"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/Sem3/MHA2C04_Health-Policy-and-Healthcare-Delivery-System",
+      "c": "MHA2C04"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/Sem3/MHA2C05_Health-Insurance-and-Managed-Care",
+      "c": "MHA2C05"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/Sem3/MHA2C06_Total-Quality-Management-and-Accreditation-for-Healthcare",
+      "c": "MHA2C06"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/Sem3/MHA2C07_Hospital-Architecture-and-Planning",
+      "c": "MHA2C07"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/Sem3/MHA2C08_Clinical-Epidemiology",
+      "c": "MHA2C08"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/Sem3/MHA2C09_Healthcare-Governance-and-Society",
+      "c": "MHA2C09"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/Sem3/MHA2C10_Disaster-Management",
+      "c": "MHA2C10"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/Sem3/MHA2C11_Professional-Skill-Assessment-II",
+      "c": "MHA2C11"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/Sem3/MHA2C12_Industry-Internship",
+      "c": "MHA2C12"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/Electives/MHA2E01_Analytics-for-Healthcare-Management",
+      "c": "MHA2E01"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/Electives/MHA2E02_Innovation-in-Healthcare",
+      "c": "MHA2E02"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/Electives/MHA2E03_Health-Communication-Skills-and-Process",
+      "c": "MHA2E03"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/Electives/MHA2E04_International-Health-Systems",
+      "c": "MHA2E04"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/Electives/MHA2E05_Supply-Chain-Management-in-Healthcare",
+      "c": "MHA2E05"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/Electives/MHA2E06_Entrepreneurship-in-Healthcare-Services",
+      "c": "MHA2E06"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/Electives/MHA2E07_Design-Thinking-and-Problem-Solving",
+      "c": "MHA2E07"
+     },
+     {
+      "p": "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/Electives/MHA2E08_Dissertation",
+      "c": "MHA2E08"
+     }
+    ]
+   },
+   "official": [
+    "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/_Curriculum/Official/MBA_Hospital-Administration_Curriculum.pdf"
+   ],
+   "published": true,
+   "note": "MBA Hospital Administration, course structure effective 2019-20. AMU lists this programme's courses by year: first-year courses appear under semester 1 and second-year ones under semester 3.. Electives are listed in the semester they are offered; each sits once in the branch's Electives folder."
   }
  ],
  "courses": {
@@ -50932,6 +52389,4480 @@
    },
    "kind": "elective",
    "pool": "Open Elective"
+  },
+  "Faculty-of-Commerce/MCom/Sem1/CMMCMJ1011_Strategic-Financial-Management": {
+   "title": "Strategic Financial Management",
+   "codes": [
+    "CMMCMJ1011"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mcom": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MCom/Sem1/CMMCMJ1012_Behavioural-Finance": {
+   "title": "Behavioural Finance",
+   "codes": [
+    "CMMCMJ1012"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mcom": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MCom/Sem1/CMMCMJ1013_Global-Strategic-Management": {
+   "title": "Global Strategic Management",
+   "codes": [
+    "CMMCMJ1013"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mcom": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MCom/Sem1/CMMCMJ1014_Foreign-Trade-Policy-and-Practices": {
+   "title": "Foreign Trade Policy & Practices",
+   "codes": [
+    "CMMCMJ1014"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mcom": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MCom/Electives/CMMCMJ1E11_Artificial-Intelligence-in-Marketing-Analytics": {
+   "title": "Artificial Intelligence in Marketing Analytics",
+   "codes": [
+    "CMMCMJ1E11"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mcom": [
+     1
+    ]
+   },
+   "kind": "elective",
+   "pool": "Elective"
+  },
+  "Faculty-of-Commerce/MCom/Electives/CMMCMJ1E12_Industrial-and-B2B-Marketing": {
+   "title": "Industrial and B2B Marketing",
+   "codes": [
+    "CMMCMJ1E12"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mcom": [
+     1
+    ]
+   },
+   "kind": "elective",
+   "pool": "Elective"
+  },
+  "Faculty-of-Commerce/MCom/Sem1/CMMCMJ1D05_Industrial-Training-and-Dissertation-Phase-I": {
+   "title": "Industrial Training & Dissertation Phase-I",
+   "codes": [
+    "CMMCMJ1D05"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mcom": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Finance/Sem1/FMMC1001_Financial-Management": {
+   "title": "Financial Management",
+   "codes": [
+    "FMMC1001"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-fin": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Finance/Sem1/FMMC1002_Marketing-Management": {
+   "title": "Marketing Management",
+   "codes": [
+    "FMMC1002"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-fin": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Finance/Sem1/FMMC1003_Human-Resource-Management": {
+   "title": "Human Resource Management",
+   "codes": [
+    "FMMC1003"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-fin": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Finance/Sem1/FMMC1004_Economics-for-Managers": {
+   "title": "Economics for Managers",
+   "codes": [
+    "FMMC1004"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-fin": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Finance/Sem1/FMMC1005_Mathematics-and-Statistics-for-managers": {
+   "title": "Mathematics & Statistics for managers",
+   "codes": [
+    "FMMC1005"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-fin": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Finance/Sem1/FMMC1006_Management-Concept": {
+   "title": "Management Concept",
+   "codes": [
+    "FMMC1006"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-fin": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Finance/Sem1/FMMC1007_International-Business": {
+   "title": "International Business",
+   "codes": [
+    "FMMC1007"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-fin": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Finance/Sem1/FMMC1008_Accounting-for-Managers": {
+   "title": "Accounting for Managers",
+   "codes": [
+    "FMMC1008"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-fin": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Finance/Sem2/FMMC2001_Management-Information-System": {
+   "title": "Management Information System",
+   "codes": [
+    "FMMC2001"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-fin": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Finance/Sem2/FMMC2002_Business-and-Company-Laws": {
+   "title": "Business & Company Laws",
+   "codes": [
+    "FMMC2002"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-fin": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Finance/Sem2/FMMC2003_Business-Policy-and-Strategic-Management": {
+   "title": "Business Policy & Strategic Management",
+   "codes": [
+    "FMMC2003"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-fin": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Finance/Sem2/FMMC2004_Security-Market-Operations": {
+   "title": "Security Market Operations",
+   "codes": [
+    "FMMC2004"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-fin": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Finance/Sem2/FMMC2005_Financial-Services-Marketing": {
+   "title": "Financial Services Marketing",
+   "codes": [
+    "FMMC2005"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-fin": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Finance/Sem2/FMMC2006_Financial-Institutions-and-Market": {
+   "title": "Financial Institutions & Market",
+   "codes": [
+    "FMMC2006"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-fin": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Finance/Sem2/FMMC2007_Investment-Management": {
+   "title": "Investment Management",
+   "codes": [
+    "FMMC2007"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-fin": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Finance/Electives/FMMC2008_International-Language-Arabic": {
+   "title": "International Language (Arabic)",
+   "codes": [
+    "FMMC2008"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-fin": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "International Language"
+  },
+  "Faculty-of-Commerce/MBA-Finance/Electives/FMMC2009_International-Language-Russian": {
+   "title": "International Language (Russian)",
+   "codes": [
+    "FMMC2009"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-fin": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "International Language"
+  },
+  "Faculty-of-Commerce/MBA-Finance/Sem3/FMMC3001_Production-and-Operations-Management": {
+   "title": "Production & Operations Management",
+   "codes": [
+    "FMMC3001"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-fin": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Finance/Sem3/FMMC3002_Export-Import-Procedures-and-Documentation": {
+   "title": "Export-Import Procedures & Documentation",
+   "codes": [
+    "FMMC3002"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-fin": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Finance/Sem3/FMMC3003_Artificial-Intelligence-for-Business-and-Services": {
+   "title": "Artificial Intelligence for Business & Services",
+   "codes": [
+    "FMMC3003"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-fin": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Finance/Sem3/FMMC3004_Derivatives-and-Risk-Management": {
+   "title": "Derivatives & Risk Management",
+   "codes": [
+    "FMMC3004"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-fin": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Finance/Sem3/FMMC3005_Project-Planning-and-Control": {
+   "title": "Project Planning & Control",
+   "codes": [
+    "FMMC3005"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-fin": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Finance/Sem3/FMMC3006_Operations-Research": {
+   "title": "Operations Research",
+   "codes": [
+    "FMMC3006"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-fin": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Finance/Sem3/FMMC3007_International-Finance": {
+   "title": "International Finance",
+   "codes": [
+    "FMMC3007"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-fin": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Finance/Sem3/FMMC3008_Portfolio-management": {
+   "title": "Portfolio management",
+   "codes": [
+    "FMMC3008"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-fin": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Finance/Sem3/FMMC3009_Summer-Training": {
+   "title": "Summer Training",
+   "codes": [
+    "FMMC3009"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-fin": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Human-Resource/Sem1/HRMC1001_Financial-Management": {
+   "title": "Financial Management",
+   "codes": [
+    "HRMC1001"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-hr": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Human-Resource/Sem1/HRMC1002_Marketing-Management": {
+   "title": "Marketing Management",
+   "codes": [
+    "HRMC1002"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-hr": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Human-Resource/Sem1/HRMC1003_Human-Resource-Management": {
+   "title": "Human Resource Management",
+   "codes": [
+    "HRMC1003"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-hr": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Human-Resource/Sem1/HRMC1004_Economics-for-Managers": {
+   "title": "Economics for Managers",
+   "codes": [
+    "HRMC1004"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-hr": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Human-Resource/Sem1/HRMC1005_Mathematics-and-Statistics-for-Managers": {
+   "title": "Mathematics & Statistics for Managers",
+   "codes": [
+    "HRMC1005"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-hr": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Human-Resource/Sem1/HRMC1006_Management-Concept": {
+   "title": "Management Concept",
+   "codes": [
+    "HRMC1006"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-hr": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Human-Resource/Sem1/HRMC1007_International-Business": {
+   "title": "International Business",
+   "codes": [
+    "HRMC1007"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-hr": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Human-Resource/Sem1/HRMC1008_Accounting-for-Managers": {
+   "title": "Accounting for Managers",
+   "codes": [
+    "HRMC1008"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-hr": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Human-Resource/Sem2/HRMC2001_Management-Information-System": {
+   "title": "Management Information System",
+   "codes": [
+    "HRMC2001"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-hr": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Human-Resource/Sem2/HRMC2002_Business-and-Company-Laws": {
+   "title": "Business & Company Laws",
+   "codes": [
+    "HRMC2002"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-hr": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Human-Resource/Sem2/HRMC2003_Business-Policy-and-Strategic-Management": {
+   "title": "Business Policy & Strategic Management",
+   "codes": [
+    "HRMC2003"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-hr": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Human-Resource/Sem2/HRMC2004_Industrial-and-Labour-Laws": {
+   "title": "Industrial and Labour Laws",
+   "codes": [
+    "HRMC2004"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-hr": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Human-Resource/Sem2/HRMC2005_Organisational-Behaviour": {
+   "title": "Organisational Behaviour",
+   "codes": [
+    "HRMC2005"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-hr": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Human-Resource/Sem2/HRMC2006_Industrial-Relations-Management": {
+   "title": "Industrial Relations Management",
+   "codes": [
+    "HRMC2006"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-hr": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Human-Resource/Sem2/HRMC2007_Human-Resource-Planning-and-Audit": {
+   "title": "Human Resource Planning & Audit",
+   "codes": [
+    "HRMC2007"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-hr": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Human-Resource/Electives/HRMC2008_International-Language-Arabic": {
+   "title": "International Language (Arabic)",
+   "codes": [
+    "HRMC2008"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-hr": [
+     2
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Commerce/MBA-Human-Resource/Electives/HRMC2009_International-Language-Russian": {
+   "title": "International Language (Russian)",
+   "codes": [
+    "HRMC2009"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-hr": [
+     2
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Commerce/MBA-Human-Resource/Sem3/HRMC3001_Production-and-Operations-Management": {
+   "title": "Production & Operations Management",
+   "codes": [
+    "HRMC3001"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-hr": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Human-Resource/Sem3/HRMC3002_Export-Import-Procedures-and-Documentation": {
+   "title": "Export-Import Procedures & Documentation",
+   "codes": [
+    "HRMC3002"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-hr": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Human-Resource/Sem3/HRMC3003_Artificial-Intelligence-for-Business-and-Services": {
+   "title": "Artificial Intelligence for Business & Services",
+   "codes": [
+    "HRMC3003"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-hr": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Human-Resource/Sem3/HRMC3004_Performance-Management-Systems": {
+   "title": "Performance Management Systems",
+   "codes": [
+    "HRMC3004"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-hr": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Human-Resource/Sem3/HRMC3005_Wage-and-Salary-Administration": {
+   "title": "Wage & Salary Administration",
+   "codes": [
+    "HRMC3005"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-hr": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Human-Resource/Sem3/HRMC3006_Human-Resource-Information-Systems": {
+   "title": "Human Resource Information Systems",
+   "codes": [
+    "HRMC3006"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-hr": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Human-Resource/Sem3/HRMC3007_Talent-Management-and-Succession-Planning": {
+   "title": "Talent Management & Succession Planning",
+   "codes": [
+    "HRMC3007"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-hr": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Human-Resource/Sem3/HRMC3008_Social-Security-and-Welfare-Management": {
+   "title": "Social Security & Welfare Management",
+   "codes": [
+    "HRMC3008"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-hr": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Human-Resource/Sem3/HRMC3009_Summer-Training": {
+   "title": "Summer Training",
+   "codes": [
+    "HRMC3009"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-hr": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Insurance-Risk/Sem1/IRMC1001_Financial-Management": {
+   "title": "Financial Management",
+   "codes": [
+    "IRMC1001"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-irm": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Insurance-Risk/Sem1/IRMC1002_Marketing-Management": {
+   "title": "Marketing Management",
+   "codes": [
+    "IRMC1002"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-irm": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Insurance-Risk/Sem1/IRMC1003_Human-Resource-Management": {
+   "title": "Human Resource Management",
+   "codes": [
+    "IRMC1003"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-irm": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Insurance-Risk/Sem1/IRMC1004_Economics-for-Managers": {
+   "title": "Economics for Managers",
+   "codes": [
+    "IRMC1004"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-irm": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Insurance-Risk/Sem1/IRMC1005_Mathematics-and-Statistics-for-Managers": {
+   "title": "Mathematics & Statistics for Managers",
+   "codes": [
+    "IRMC1005"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-irm": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Insurance-Risk/Sem1/IRMC1006_Management-Concept": {
+   "title": "Management Concept",
+   "codes": [
+    "IRMC1006"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-irm": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Insurance-Risk/Sem1/IRMC1007_International-Business": {
+   "title": "International Business",
+   "codes": [
+    "IRMC1007"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-irm": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Insurance-Risk/Sem1/IRMC1008_Accounting-for-Managers": {
+   "title": "Accounting for Managers",
+   "codes": [
+    "IRMC1008"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-irm": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Insurance-Risk/Sem2/IRMC2001_Management-Information-System": {
+   "title": "Management Information System",
+   "codes": [
+    "IRMC2001"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-irm": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Insurance-Risk/Sem2/IRMC2002_Business-and-Company-Laws": {
+   "title": "Business & Company Laws",
+   "codes": [
+    "IRMC2002"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-irm": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Insurance-Risk/Sem2/IRMC2003_Business-Policy-and-Strategic-Management": {
+   "title": "Business Policy & Strategic Management",
+   "codes": [
+    "IRMC2003"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-irm": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Insurance-Risk/Sem2/IRMC2004_Insurance-and-Regulatory-Framework": {
+   "title": "Insurance & Regulatory Framework",
+   "codes": [
+    "IRMC2004"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-irm": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Insurance-Risk/Sem2/IRMC2005_Organisational-Behaviour": {
+   "title": "Organisational Behaviour",
+   "codes": [
+    "IRMC2005"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-irm": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Insurance-Risk/Sem2/IRMC2006_Insurance-Management": {
+   "title": "Insurance Management",
+   "codes": [
+    "IRMC2006"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-irm": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Insurance-Risk/Sem2/IRMC2007_Risk-Management": {
+   "title": "Risk Management",
+   "codes": [
+    "IRMC2007"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-irm": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Insurance-Risk/Electives/IRMC2008_International-Language-Arabic": {
+   "title": "International Language (Arabic)",
+   "codes": [
+    "IRMC2008"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-irm": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "International Language"
+  },
+  "Faculty-of-Commerce/MBA-Insurance-Risk/Electives/IRMC2009_International-Language-Russian": {
+   "title": "International Language (Russian)",
+   "codes": [
+    "IRMC2009"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-irm": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "International Language"
+  },
+  "Faculty-of-Commerce/MBA-Insurance-Risk/Sem3/IRMC3001_Production-and-Operations-Management": {
+   "title": "Production & Operations Management",
+   "codes": [
+    "IRMC3001"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-irm": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Insurance-Risk/Sem3/IRMC3002_Export-Import-Procedures-and-Documentation": {
+   "title": "Export-Import Procedures & Documentation",
+   "codes": [
+    "IRMC3002"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-irm": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Insurance-Risk/Sem3/IRMC3003_Artificial-Intelligence-for-Business-and-Services": {
+   "title": "Artificial Intelligence for Business & Services",
+   "codes": [
+    "IRMC3003"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-irm": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Insurance-Risk/Sem3/IRMC3004_Principles-and-Practices-of-General-Insurance": {
+   "title": "Principles & Practices of General Insurance",
+   "codes": [
+    "IRMC3004"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-irm": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Insurance-Risk/Sem3/IRMC3005_Underwriting-and-Claim-Management": {
+   "title": "Underwriting & Claim Management",
+   "codes": [
+    "IRMC3005"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-irm": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Insurance-Risk/Sem3/IRMC3006_Risk-Analysis-and-Modelling": {
+   "title": "Risk Analysis & Modelling",
+   "codes": [
+    "IRMC3006"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-irm": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Insurance-Risk/Sem3/IRMC3007_Reinsurance-Management": {
+   "title": "Reinsurance Management",
+   "codes": [
+    "IRMC3007"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-irm": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Insurance-Risk/Sem3/IRMC3008_Life-and-Health-Insurance-Management": {
+   "title": "Life & Health Insurance Management",
+   "codes": [
+    "IRMC3008"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-irm": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Insurance-Risk/Sem3/IRMC3009_Summer-Training": {
+   "title": "Summer Training",
+   "codes": [
+    "IRMC3009"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-irm": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Tourism-Travel/Sem1/TTMC1001_Financial-Management": {
+   "title": "Financial Management",
+   "codes": [
+    "TTMC1001"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ttm": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Tourism-Travel/Sem1/TTMC1002_Marketing-Management": {
+   "title": "Marketing Management",
+   "codes": [
+    "TTMC1002"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ttm": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Tourism-Travel/Sem1/TTMC1003_Human-Resource-Management": {
+   "title": "Human Resource Management",
+   "codes": [
+    "TTMC1003"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ttm": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Tourism-Travel/Sem1/TTMC1004_Economics-for-Managers": {
+   "title": "Economics for Managers",
+   "codes": [
+    "TTMC1004"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ttm": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Tourism-Travel/Sem1/TTMC1005_Mathematics-and-Statistics-for-Managers": {
+   "title": "Mathematics & Statistics for Managers",
+   "codes": [
+    "TTMC1005"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ttm": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Tourism-Travel/Sem1/TTMC1006_Management-Concept": {
+   "title": "Management Concept",
+   "codes": [
+    "TTMC1006"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ttm": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Tourism-Travel/Sem1/TTMC1007_International-Business": {
+   "title": "International Business",
+   "codes": [
+    "TTMC1007"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ttm": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Tourism-Travel/Sem1/TTMC1008_Accounting-for-Managers": {
+   "title": "Accounting for Managers",
+   "codes": [
+    "TTMC1008"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ttm": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Tourism-Travel/Sem2/TTMC2001_Management-Information-System": {
+   "title": "Management Information System",
+   "codes": [
+    "TTMC2001"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ttm": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Tourism-Travel/Sem2/TTMC2002_Business-and-Company-Laws": {
+   "title": "Business & Company Laws",
+   "codes": [
+    "TTMC2002"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ttm": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Tourism-Travel/Sem2/TTMC2003_Business-Policy-and-Strategic-Management": {
+   "title": "Business Policy & Strategic Management",
+   "codes": [
+    "TTMC2003"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ttm": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Tourism-Travel/Sem2/TTMC2004_Tourism-Concepts-Principles-and-Practices": {
+   "title": "Tourism Concepts Principles & Practices",
+   "codes": [
+    "TTMC2004"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ttm": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Tourism-Travel/Sem2/TTMC2005_Economics-of-Tourism": {
+   "title": "Economics of Tourism",
+   "codes": [
+    "TTMC2005"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ttm": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Tourism-Travel/Sem2/TTMC2006_Hospitality-Management": {
+   "title": "Hospitality Management",
+   "codes": [
+    "TTMC2006"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ttm": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Tourism-Travel/Sem2/TTMC2007_Eco-Tourism-and-Sustainable-Development": {
+   "title": "Eco-Tourism & Sustainable Development",
+   "codes": [
+    "TTMC2007"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ttm": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Tourism-Travel/Electives/TTMC2008_International-Language-Arabic": {
+   "title": "International Language (Arabic)",
+   "codes": [
+    "TTMC2008"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ttm": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "Optional"
+  },
+  "Faculty-of-Commerce/MBA-Tourism-Travel/Electives/TTMC2009_International-Language-Russian": {
+   "title": "International Language (Russian)",
+   "codes": [
+    "TTMC2009"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ttm": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "Optional"
+  },
+  "Faculty-of-Commerce/MBA-Tourism-Travel/Sem3/TTMC3001_Production-and-Operations-Management": {
+   "title": "Production & Operations Management",
+   "codes": [
+    "TTMC3001"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ttm": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Tourism-Travel/Sem3/TTMC3002_Export-Import-Procedures-and-Documentation": {
+   "title": "Export-Import Procedures & Documentation",
+   "codes": [
+    "TTMC3002"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ttm": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Tourism-Travel/Sem3/TTMC3003_Artificial-Intelligence-for-Business-and-Services": {
+   "title": "Artificial Intelligence for Business & Services",
+   "codes": [
+    "TTMC3003"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ttm": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Tourism-Travel/Sem3/TTMC3004_Management-of-Special-Interest-Tourism": {
+   "title": "Management of Special Interest Tourism",
+   "codes": [
+    "TTMC3004"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ttm": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Tourism-Travel/Sem3/TTMC3005_Travel-Agency-and-Tour-Operations-Management": {
+   "title": "Travel Agency & Tour Operations Management",
+   "codes": [
+    "TTMC3005"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ttm": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Tourism-Travel/Sem3/TTMC3006_Destination-Planning-and-Development": {
+   "title": "Destination Planning & Development",
+   "codes": [
+    "TTMC3006"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ttm": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Tourism-Travel/Sem3/TTMC3007_Tourism-Resources-and-Products-of-India": {
+   "title": "Tourism Resources & Products of India",
+   "codes": [
+    "TTMC3007"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ttm": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Tourism-Travel/Sem3/TTMC3008_Domestic-and-Global-Tourism-Geography": {
+   "title": "Domestic & Global Tourism Geography",
+   "codes": [
+    "TTMC3008"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ttm": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Commerce/MBA-Tourism-Travel/Sem3/TTMC3009_Summer-Training": {
+   "title": "Summer Training",
+   "codes": [
+    "TTMC3009"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ttm": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Sem1/MIB1C01_Concepts-of-Management": {
+   "title": "Concepts of Management",
+   "codes": [
+    "MIB1C01"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ib": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Sem1/MIB1C02_Economics-for-Managers": {
+   "title": "Economics for Managers",
+   "codes": [
+    "MIB1C02"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ib": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Sem1/MIB1C03_Quantitative-Methods": {
+   "title": "Quantitative Methods",
+   "codes": [
+    "MIB1C03"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ib": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Sem1/MIB1C04_Human-Resource-Management": {
+   "title": "Human Resource Management",
+   "codes": [
+    "MIB1C04"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ib": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Sem1/MIB1C05_Management-Accounting": {
+   "title": "Management Accounting",
+   "codes": [
+    "MIB1C05"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ib": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Sem1/MIB1C06_Marketing-Management": {
+   "title": "Marketing Management",
+   "codes": [
+    "MIB1C06"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ib": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Sem1/MIB1C07_International-Business-Information-System": {
+   "title": "International Business Information System",
+   "codes": [
+    "MIB1C07"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ib": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Sem1/MIB1C08_Spreadsheet-Modeling": {
+   "title": "Spreadsheet Modeling",
+   "codes": [
+    "MIB1C08"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ib": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Sem1/MIB1C09_Research-Methods-in-Management": {
+   "title": "Research Methods in Management",
+   "codes": [
+    "MIB1C09"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ib": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Sem1/MIB1C10_Business-Communication": {
+   "title": "Business Communication",
+   "codes": [
+    "MIB1C10"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ib": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Sem1/MIB1C11_Organizational-Behaviour": {
+   "title": "Organizational Behaviour",
+   "codes": [
+    "MIB1C11"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ib": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Sem1/MIB1C12_Business-Law-and-Ethics": {
+   "title": "Business Law & Ethics",
+   "codes": [
+    "MIB1C12"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ib": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Sem1/MIB1C13_Financial-Management": {
+   "title": "Financial Management",
+   "codes": [
+    "MIB1C13"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ib": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Sem1/MIB1C14_International-Business": {
+   "title": "International Business",
+   "codes": [
+    "MIB1C14"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ib": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Sem1/MIB1C15_Operations-Management": {
+   "title": "Operations Management",
+   "codes": [
+    "MIB1C15"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ib": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Sem1/MIB1C16_Entrepreneurial-Skill-Development": {
+   "title": "Entrepreneurial Skill Development",
+   "codes": [
+    "MIB1C16"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ib": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Sem1/MIB1C17_Critical-Thinking": {
+   "title": "Critical Thinking",
+   "codes": [
+    "MIB1C17"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ib": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Sem1/MIB1C18_Professional-Skill-Assessment-I": {
+   "title": "Professional Skill Assessment-I",
+   "codes": [
+    "MIB1C18"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ib": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Sem3/MIB2C01_International-Business-Enviroment": {
+   "title": "International Business Enviroment",
+   "codes": [
+    "MIB2C01"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ib": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Sem3/MIB2C02_Global-Strategic-Management": {
+   "title": "Global Strategic Management",
+   "codes": [
+    "MIB2C02"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ib": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Sem3/MIB2C03_International-Business-Law-and-Taxation": {
+   "title": "International Business Law & Taxation",
+   "codes": [
+    "MIB2C03"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ib": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Sem3/MIB2C04_Export-Import-Procedure-and-Documentation": {
+   "title": "Export Import Procedure and Documentation",
+   "codes": [
+    "MIB2C04"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ib": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Sem3/MIB2C05_International-Economics": {
+   "title": "International Economics",
+   "codes": [
+    "MIB2C05"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ib": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Sem3/MIB2C06_E-Commerce": {
+   "title": "E-Commerce",
+   "codes": [
+    "MIB2C06"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ib": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Sem3/MIB2C07_International-Finance": {
+   "title": "International Finance",
+   "codes": [
+    "MIB2C07"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ib": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Sem3/MIB2C08_Supply-Chain-Management": {
+   "title": "Supply Chain Management",
+   "codes": [
+    "MIB2C08"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ib": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Sem3/MIB2C09_Sustainability-in-Business": {
+   "title": "Sustainability in Business",
+   "codes": [
+    "MIB2C09"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ib": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Sem3/MIB2C10_Leadership-through-Literature": {
+   "title": "Leadership through Literature",
+   "codes": [
+    "MIB2C10"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ib": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Sem3/MIB2C11_Foreign-language-I": {
+   "title": "Foreign language-I",
+   "codes": [
+    "MIB2C11"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ib": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Sem3/MIB2C12_Foreign-language-II": {
+   "title": "Foreign language-II",
+   "codes": [
+    "MIB2C12"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ib": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Sem3/MIB2C13_Industry-Internship": {
+   "title": "Industry Internship",
+   "codes": [
+    "MIB2C13"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ib": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Sem3/MIB2C14_Professional-Skill-Assessment-II": {
+   "title": "Professional Skill Assessment-II",
+   "codes": [
+    "MIB2C14"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ib": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Electives/MIB2E01_International-Entrepreneurship": {
+   "title": "International Entrepreneurship",
+   "codes": [
+    "MIB2E01"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ib": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Electives/MIB2E02_Internatioanl-Human-Resource-Management": {
+   "title": "Internatioanl Human Resource Management",
+   "codes": [
+    "MIB2E02"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ib": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Electives/MIB2E03_Cross-Cultural-Management": {
+   "title": "Cross Cultural Management",
+   "codes": [
+    "MIB2E03"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ib": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Electives/MIB2E04_Design-Thinking-and-Problem-Solving": {
+   "title": "Design Thinking and Problem Solving",
+   "codes": [
+    "MIB2E04"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ib": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Electives/MIB2E05_Cross-Border-Mergers-and-Acquisitions": {
+   "title": "Cross Border Mergers & Acquisitions",
+   "codes": [
+    "MIB2E05"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ib": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Electives/MIB2E06_Managing-Change-and-Transformation": {
+   "title": "Managing Change & Transformation",
+   "codes": [
+    "MIB2E06"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ib": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Electives/MIB2E07_International-Project-Management": {
+   "title": "International Project Management",
+   "codes": [
+    "MIB2E07"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ib": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Electives/MIB2E08_Internatioanl-Marketing": {
+   "title": "Internatioanl Marketing",
+   "codes": [
+    "MIB2E08"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ib": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Electives/MIB2E09_Big-Data-Analytics": {
+   "title": "Big Data Analytics",
+   "codes": [
+    "MIB2E09"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ib": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Electives/MIB2E10_Strategic-Plan-and-Business-Models": {
+   "title": "Strategic Plan and Business Models",
+   "codes": [
+    "MIB2E10"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ib": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Electives/MIB2E11_Strategic-Agility-and-Resilience": {
+   "title": "Strategic Agility and Resilience",
+   "codes": [
+    "MIB2E11"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ib": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Electives/MIB2E12_Strategy-Execution": {
+   "title": "Strategy Execution",
+   "codes": [
+    "MIB2E12"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ib": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-International-Business/Electives/MIB2E13_Dissertaion": {
+   "title": "Dissertaion",
+   "codes": [
+    "MIB2E13"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ib": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Sem1/MBA1C01_Concepts-of-Management": {
+   "title": "Concepts of Management",
+   "codes": [
+    "MBA1C01"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Sem1/MBA1C02_Economics-for-Managers": {
+   "title": "Economics for Managers",
+   "codes": [
+    "MBA1C02"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Sem1/MBA1C03_Quantitative-Methods": {
+   "title": "Quantitative Methods",
+   "codes": [
+    "MBA1C03"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Sem1/MBA1C04_Human-Resource-Management": {
+   "title": "Human Resource Management",
+   "codes": [
+    "MBA1C04"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Sem1/MBA1C05_Management-Accounting": {
+   "title": "Management Accounting",
+   "codes": [
+    "MBA1C05"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Sem1/MBA1C06_Marketing-Management": {
+   "title": "Marketing Management",
+   "codes": [
+    "MBA1C06"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Sem1/MBA1C07_Management-Information-System": {
+   "title": "Management Information System",
+   "codes": [
+    "MBA1C07"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Sem1/MBA1C08_Spreadsheet-Modeling": {
+   "title": "Spreadsheet Modeling",
+   "codes": [
+    "MBA1C08"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Sem1/MBA1C09_Research-Methods-in-Management": {
+   "title": "Research Methods in Management",
+   "codes": [
+    "MBA1C09"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Sem1/MBA1C10_Business-Communication": {
+   "title": "Business Communication",
+   "codes": [
+    "MBA1C10"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Sem1/MBA1C11_Organizational-Behaviour": {
+   "title": "Organizational Behaviour",
+   "codes": [
+    "MBA1C11"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Sem1/MBA1C12_Business-Law-and-Ethics": {
+   "title": "Business Law & Ethics",
+   "codes": [
+    "MBA1C12"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Sem1/MBA1C13_Financial-Management": {
+   "title": "Financial Management",
+   "codes": [
+    "MBA1C13"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Sem1/MBA1C14_International-Business": {
+   "title": "International Business",
+   "codes": [
+    "MBA1C14"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Sem1/MBA1C15_Operations-Management": {
+   "title": "Operations Management",
+   "codes": [
+    "MBA1C15"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Sem1/MBA1C16_Entrepreneurial-Skill-Development": {
+   "title": "Entrepreneurial Skill Development",
+   "codes": [
+    "MBA1C16"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Sem1/MBA1C17_Critical-Thinking": {
+   "title": "Critical Thinking",
+   "codes": [
+    "MBA1C17"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Sem1/MBA1C18_Professional-Skill-Assessment-I": {
+   "title": "Professional Skill Assessment-I",
+   "codes": [
+    "MBA1C18"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Sem3/MBA2C01_Business-Enviroment": {
+   "title": "Business Enviroment",
+   "codes": [
+    "MBA2C01"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Sem3/MBA2C02_Strategic-Management": {
+   "title": "Strategic Management",
+   "codes": [
+    "MBA2C02"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Sem3/MBA2C03_Sustainability-in-Business": {
+   "title": "Sustainability in Business",
+   "codes": [
+    "MBA2C03"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Sem3/MBA2C04_Leadership-through-Literature": {
+   "title": "Leadership through Literature",
+   "codes": [
+    "MBA2C04"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Sem3/MBA2C05_Industry-Internship": {
+   "title": "Industry Internship",
+   "codes": [
+    "MBA2C05"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Sem3/MBA2C06_Professional-Skill-Assessment-II": {
+   "title": "Professional Skill Assessment-II",
+   "codes": [
+    "MBA2C06"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2E01_Management-in-Islamic-Perspective": {
+   "title": "Management in Islamic Perspective",
+   "codes": [
+    "MBA2E01"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2E02_Foreign-Language": {
+   "title": "Foreign Language",
+   "codes": [
+    "MBA2E02"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2E03_Design-Thinking-and-Problem-Solving": {
+   "title": "Design Thinking & Problem Solving",
+   "codes": [
+    "MBA2E03"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2E04_Big-Data-Analytics": {
+   "title": "Big Data Analytics",
+   "codes": [
+    "MBA2E04"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2E05_Entrepreneurship-and-Small-Business-Management": {
+   "title": "Entrepreneurship & Small Business Management",
+   "codes": [
+    "MBA2E05"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2E06_Managing-Change-and-Transformation": {
+   "title": "Managing Change and Transformation",
+   "codes": [
+    "MBA2E06"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2E07_Management-of-Health-Care-System": {
+   "title": "Management of Health Care System",
+   "codes": [
+    "MBA2E07"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2E08_Social-Entrepreneurship": {
+   "title": "Social Entrepreneurship",
+   "codes": [
+    "MBA2E08"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2E09_Rural-Business-Management": {
+   "title": "Rural Business Management",
+   "codes": [
+    "MBA2E09"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2E10_Strategic-Plan-and-Business-Models": {
+   "title": "Strategic Plan and Business Models",
+   "codes": [
+    "MBA2E10"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2E11_Mergers-and-Acquisitions": {
+   "title": "Mergers and Acquisitions",
+   "codes": [
+    "MBA2E11"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2E12_Strategic-Agility-and-Resilience": {
+   "title": "Strategic Agility and Resilience",
+   "codes": [
+    "MBA2E12"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2E13_Strategy-Execution": {
+   "title": "Strategy Execution",
+   "codes": [
+    "MBA2E13"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2E14_Dissertation": {
+   "title": "Dissertation",
+   "codes": [
+    "MBA2E14"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Sem1/MBF1C01_Concept-of-Management": {
+   "title": "Concept of Management",
+   "codes": [
+    "MBF1C01"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ibf": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Sem1/MBF1C02_Economics-for-Managers": {
+   "title": "Economics for Managers",
+   "codes": [
+    "MBF1C02"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ibf": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Sem1/MBF1C03_Quantitative-Methods": {
+   "title": "Quantitative Methods",
+   "codes": [
+    "MBF1C03"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ibf": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Sem1/MBF1C04_Human-Resource-Management": {
+   "title": "Human Resource Management",
+   "codes": [
+    "MBF1C04"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ibf": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Sem1/MBF1C05_Management-Accounting": {
+   "title": "Management Accounting",
+   "codes": [
+    "MBF1C05"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ibf": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Sem1/MBF1C06_Marketing-Management": {
+   "title": "Marketing Management",
+   "codes": [
+    "MBF1C06"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ibf": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Sem1/MBF1C07_Management-Information-System": {
+   "title": "Management Information System",
+   "codes": [
+    "MBF1C07"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ibf": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Sem1/MBF1C08_Spreadsheet-Modelling": {
+   "title": "Spreadsheet Modelling",
+   "codes": [
+    "MBF1C08"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ibf": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Sem1/MBF1C09_Research-Methods-in-Management": {
+   "title": "Research Methods in Management",
+   "codes": [
+    "MBF1C09"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ibf": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Sem1/MBF1C10_Business-Communication": {
+   "title": "Business Communication",
+   "codes": [
+    "MBF1C10"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ibf": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Sem1/MBF1C11_Organization-Behaviour": {
+   "title": "Organization Behaviour",
+   "codes": [
+    "MBF1C11"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ibf": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Sem1/MBF1C12_Introduction-to-Islamic-Finance": {
+   "title": "Introduction to Islamic Finance",
+   "codes": [
+    "MBF1C12"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ibf": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Sem1/MBF1C13_Financial-Management": {
+   "title": "Financial Management",
+   "codes": [
+    "MBF1C13"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ibf": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Sem1/MBF1C14_International-Business": {
+   "title": "International Business",
+   "codes": [
+    "MBF1C14"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ibf": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Sem1/MBF1C15_Islamic-Economics": {
+   "title": "Islamic Economics",
+   "codes": [
+    "MBF1C15"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ibf": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Sem1/MBF1C16_Entrepreneurial-skill-development": {
+   "title": "Entrepreneurial skill development",
+   "codes": [
+    "MBF1C16"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ibf": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Sem1/MBF1C17_Critical-thinking": {
+   "title": "Critical thinking",
+   "codes": [
+    "MBF1C17"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ibf": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Sem1/MBF1C18_Professional-Skill-Assessment": {
+   "title": "Professional Skill Assessment",
+   "codes": [
+    "MBF1C18"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ibf": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Sem3/MBF2C01_Islamic-Retail-Products": {
+   "title": "Islamic Retail Products",
+   "codes": [
+    "MBF2C01"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ibf": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Sem3/MBF2C02_Islamic-Financial-Markets": {
+   "title": "Islamic Financial Markets",
+   "codes": [
+    "MBF2C02"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ibf": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Sem3/MBF2C03_Islamic-Insurance-Takaful": {
+   "title": "Islamic Insurance (Takaful)",
+   "codes": [
+    "MBF2C03"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ibf": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Sem3/MBF2C04_Islamic-Law-and-Financial-Contracts": {
+   "title": "Islamic Law and Financial Contracts",
+   "codes": [
+    "MBF2C04"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ibf": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Sem3/MBF2C05_Islamic-Bonds-Sukuk": {
+   "title": "Islamic Bonds (Sukuk)",
+   "codes": [
+    "MBF2C05"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ibf": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Sem3/MBF2C06_Islamic-Wealth-Management": {
+   "title": "Islamic Wealth Management",
+   "codes": [
+    "MBF2C06"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ibf": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Sem3/MBF2C07_Islamic-Microfinance": {
+   "title": "Islamic Microfinance",
+   "codes": [
+    "MBF2C07"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ibf": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Sem3/MBF2C08_Accounting-for-Islamic-Transactions": {
+   "title": "Accounting for Islamic Transactions",
+   "codes": [
+    "MBF2C08"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ibf": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Sem3/MBF2C09_Islamic-Treasury-Products": {
+   "title": "Islamic Treasury Products",
+   "codes": [
+    "MBF2C09"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ibf": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Sem3/MBF2C10_Investments": {
+   "title": "Investments",
+   "codes": [
+    "MBF2C10"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ibf": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Sem3/MBF2C11_Professional-Skill-Assessment": {
+   "title": "Professional Skill Assessment",
+   "codes": [
+    "MBF2C11"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ibf": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Sem3/MBF2C12_Arabic": {
+   "title": "Arabic",
+   "codes": [
+    "MBF2C12"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ibf": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Sem3/MBF2C13_Industry-Internship": {
+   "title": "Industry Internship",
+   "codes": [
+    "MBF2C13"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ibf": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Electives/MBF2E01_Risk-Management-for-Islamic-Financial-Institutions": {
+   "title": "Risk Management for Islamic Financial Institutions",
+   "codes": [
+    "MBF2E01"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ibf": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Electives/MBF2E02_Dissertation": {
+   "title": "Dissertation",
+   "codes": [
+    "MBF2E02"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ibf": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Electives/MBF2E03_History-of-Islamic-Banking-and-Finance": {
+   "title": "History of Islamic Banking and Finance",
+   "codes": [
+    "MBF2E03"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ibf": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Electives/MBF2E04_Awqaf": {
+   "title": "Awqaf",
+   "codes": [
+    "MBF2E04"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ibf": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Electives/MBF2E05_Financial-Econometrics": {
+   "title": "Financial Econometrics",
+   "codes": [
+    "MBF2E05"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ibf": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Electives/MBF2E06_Islamic-Corporate-Products": {
+   "title": "Islamic Corporate Products",
+   "codes": [
+    "MBF2E06"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ibf": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Electives/MBF2E07_Financial-Derivatives": {
+   "title": "Financial Derivatives",
+   "codes": [
+    "MBF2E07"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ibf": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Electives/MBF2E08_Financial-Markets-and-Institutions": {
+   "title": "Financial Markets & Institutions",
+   "codes": [
+    "MBF2E08"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ibf": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Electives/MBF2E09_International-Finance": {
+   "title": "International Finance",
+   "codes": [
+    "MBF2E09"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ibf": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Electives/MBF2E10_Financial-Modelling": {
+   "title": "Financial Modelling",
+   "codes": [
+    "MBF2E10"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ibf": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Islamic-Banking-Finance/Electives/MBF2E11_Project-Appraisal-And-Financing": {
+   "title": "Project Appraisal And Financing",
+   "codes": [
+    "MBF2E11"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ibf": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/Sem1/MHA1C01_Concepts-of-Management": {
+   "title": "Concepts of Management",
+   "codes": [
+    "MHA1C01"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ha": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/Sem1/MHA1C02_Essentials-of-Health-Economics": {
+   "title": "Essentials of Health Economics",
+   "codes": [
+    "MHA1C02"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ha": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/Sem1/MHA1C03_Quantitative-Methods": {
+   "title": "Quantitative Methods",
+   "codes": [
+    "MHA1C03"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ha": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/Sem1/MHA1C04_Human-Resource-Management": {
+   "title": "Human Resource Management",
+   "codes": [
+    "MHA1C04"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ha": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/Sem1/MHA1C05_Management-Accounting": {
+   "title": "Management Accounting",
+   "codes": [
+    "MHA1C05"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ha": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/Sem1/MHA1C06_Marketing-Management": {
+   "title": "Marketing Management",
+   "codes": [
+    "MHA1C06"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ha": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/Sem1/MHA1C07_Management-Information-System": {
+   "title": "Management Information System",
+   "codes": [
+    "MHA1C07"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ha": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/Sem1/MHA1C08_Spreadsheet-Modeling": {
+   "title": "Spreadsheet Modeling",
+   "codes": [
+    "MHA1C08"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ha": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/Sem1/MHA1C09_Research-Methods-in-Management": {
+   "title": "Research Methods in Management",
+   "codes": [
+    "MHA1C09"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ha": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/Sem1/MHA1C10_Managerial-Communication": {
+   "title": "Managerial Communication",
+   "codes": [
+    "MHA1C10"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ha": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/Sem1/MHA1C11_Organizational-Behaviour": {
+   "title": "Organizational Behaviour",
+   "codes": [
+    "MHA1C11"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ha": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/Sem1/MHA1C12_Law-and-Ethics-in-Medical-Science": {
+   "title": "Law & Ethics in Medical Science",
+   "codes": [
+    "MHA1C12"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ha": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/Sem1/MHA1C13_Financial-Management": {
+   "title": "Financial Management",
+   "codes": [
+    "MHA1C13"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ha": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/Sem1/MHA1C14_Essential-of-Demography-and-Epidemiology-in-Public-Health": {
+   "title": "Essential of Demography & Epidemiology in Public Health",
+   "codes": [
+    "MHA1C14"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ha": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/Sem1/MHA1C15_Operations-Management": {
+   "title": "Operations Management",
+   "codes": [
+    "MHA1C15"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ha": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/Sem1/MHA1C16_Healthcare-Services": {
+   "title": "Healthcare Services",
+   "codes": [
+    "MHA1C16"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ha": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/Sem1/MHA1C17_Professional-Skill-Assessment-I": {
+   "title": "Professional Skill Assessment-I",
+   "codes": [
+    "MHA1C17"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ha": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/Sem3/MHA2C01_Organization-and-Management-of-Clinical-Services": {
+   "title": "Organization and Management of Clinical Services",
+   "codes": [
+    "MHA2C01"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ha": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/Sem3/MHA2C02_Organization-and-Management-of-Support-and-Utility-Services": {
+   "title": "Organization and Management of Support & Utility Services",
+   "codes": [
+    "MHA2C02"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ha": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/Sem3/MHA2C03_Strategic-Management-for-Health-Services": {
+   "title": "Strategic Management for Health Services",
+   "codes": [
+    "MHA2C03"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ha": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/Sem3/MHA2C04_Health-Policy-and-Healthcare-Delivery-System": {
+   "title": "Health Policy & Healthcare Delivery System",
+   "codes": [
+    "MHA2C04"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ha": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/Sem3/MHA2C05_Health-Insurance-and-Managed-Care": {
+   "title": "Health Insurance and Managed Care",
+   "codes": [
+    "MHA2C05"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ha": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/Sem3/MHA2C06_Total-Quality-Management-and-Accreditation-for-Healthcare": {
+   "title": "Total Quality Management and Accreditation for Healthcare",
+   "codes": [
+    "MHA2C06"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ha": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/Sem3/MHA2C07_Hospital-Architecture-and-Planning": {
+   "title": "Hospital Architecture and Planning",
+   "codes": [
+    "MHA2C07"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ha": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/Sem3/MHA2C08_Clinical-Epidemiology": {
+   "title": "Clinical Epidemiology",
+   "codes": [
+    "MHA2C08"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ha": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/Sem3/MHA2C09_Healthcare-Governance-and-Society": {
+   "title": "Healthcare Governance & Society",
+   "codes": [
+    "MHA2C09"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ha": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/Sem3/MHA2C10_Disaster-Management": {
+   "title": "Disaster Management",
+   "codes": [
+    "MHA2C10"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ha": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/Sem3/MHA2C11_Professional-Skill-Assessment-II": {
+   "title": "Professional Skill Assessment-II",
+   "codes": [
+    "MHA2C11"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ha": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/Sem3/MHA2C12_Industry-Internship": {
+   "title": "Industry Internship",
+   "codes": [
+    "MHA2C12"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ha": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/Electives/MHA2E01_Analytics-for-Healthcare-Management": {
+   "title": "Analytics for Healthcare Management",
+   "codes": [
+    "MHA2E01"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ha": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/Electives/MHA2E02_Innovation-in-Healthcare": {
+   "title": "Innovation in Healthcare",
+   "codes": [
+    "MHA2E02"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ha": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/Electives/MHA2E03_Health-Communication-Skills-and-Process": {
+   "title": "Health Communication Skills and Process",
+   "codes": [
+    "MHA2E03"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ha": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/Electives/MHA2E04_International-Health-Systems": {
+   "title": "International Health Systems",
+   "codes": [
+    "MHA2E04"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ha": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/Electives/MHA2E05_Supply-Chain-Management-in-Healthcare": {
+   "title": "Supply Chain Management in Healthcare",
+   "codes": [
+    "MHA2E05"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ha": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/Electives/MHA2E06_Entrepreneurship-in-Healthcare-Services": {
+   "title": "Entrepreneurship in Healthcare Services",
+   "codes": [
+    "MHA2E06"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ha": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/Electives/MHA2E07_Design-Thinking-and-Problem-Solving": {
+   "title": "Design Thinking and Problem Solving",
+   "codes": [
+    "MHA2E07"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ha": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA-Hospital-Administration/Electives/MHA2E08_Dissertation": {
+   "title": "Dissertation",
+   "codes": [
+    "MHA2E08"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba-ha": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2F01_Project-Appraisal-and-Financing": {
+   "title": "Project Appraisal and Financing",
+   "codes": [
+    "MBA2F01"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2F02_Strategic-Financial-Management": {
+   "title": "Strategic Financial Management",
+   "codes": [
+    "MBA2F02"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2F03_Financial-Derivatives": {
+   "title": "Financial Derivatives",
+   "codes": [
+    "MBA2F03"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2F04_Investments": {
+   "title": "Investments",
+   "codes": [
+    "MBA2F04"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2F05_Corporate-Tax-Planning": {
+   "title": "Corporate Tax Planning",
+   "codes": [
+    "MBA2F05"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2F06_International-Finance": {
+   "title": "International Finance",
+   "codes": [
+    "MBA2F06"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2F07_Financial-Markets-and-Institutions": {
+   "title": "Financial Markets and Institutions",
+   "codes": [
+    "MBA2F07"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2F08_Behavioural-Finance": {
+   "title": "Behavioural Finance",
+   "codes": [
+    "MBA2F08"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2F09_Islamic-Finance": {
+   "title": "Islamic Finance",
+   "codes": [
+    "MBA2F09"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2F10_Real-Estate-Finance": {
+   "title": "Real Estate Finance",
+   "codes": [
+    "MBA2F10"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2F11_Insurance-and-Risk-Management": {
+   "title": "Insurance and Risk Management",
+   "codes": [
+    "MBA2F11"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2F12_Financial-Modeling": {
+   "title": "Financial Modeling",
+   "codes": [
+    "MBA2F12"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2F13_Alternative-Investments": {
+   "title": "Alternative Investments",
+   "codes": [
+    "MBA2F13"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2H01_Employee-Relations": {
+   "title": "Employee Relations",
+   "codes": [
+    "MBA2H01"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2H02_Organizational-Development-and-Change": {
+   "title": "Organizational Development & Change",
+   "codes": [
+    "MBA2H02"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2H03_Labour-Legislation-and-Social-Security": {
+   "title": "Labour Legislation & Social Security",
+   "codes": [
+    "MBA2H03"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2H04_Human-Resource-Development": {
+   "title": "Human Resource Development",
+   "codes": [
+    "MBA2H04"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2H05_Human-Resource-Analytics": {
+   "title": "Human Resource Analytics",
+   "codes": [
+    "MBA2H05"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2H06_Strategic-Human-Resource-Management": {
+   "title": "Strategic Human Resource Management",
+   "codes": [
+    "MBA2H06"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2H07_Interpersonal-and-Group-Processes": {
+   "title": "Interpersonal and Group Processes",
+   "codes": [
+    "MBA2H07"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2H08_Human-Resource-Skills": {
+   "title": "Human Resource Skills",
+   "codes": [
+    "MBA2H08"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2H09_Talent-Management": {
+   "title": "Talent Management",
+   "codes": [
+    "MBA2H09"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2H10_Internatioanl-Human-Resource-Management": {
+   "title": "Internatioanl Human Resource Management",
+   "codes": [
+    "MBA2H10"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2M01_Advertising-Management": {
+   "title": "Advertising Management",
+   "codes": [
+    "MBA2M01"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2M02_Sales-Management": {
+   "title": "Sales Management",
+   "codes": [
+    "MBA2M02"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2M03_Consumer-Behaviour": {
+   "title": "Consumer Behaviour",
+   "codes": [
+    "MBA2M03"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2M04_Brand-Management": {
+   "title": "Brand Management",
+   "codes": [
+    "MBA2M04"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2M05_Rural-Marketing": {
+   "title": "Rural Marketing",
+   "codes": [
+    "MBA2M05"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2M06_Business-to-Business-Marketing": {
+   "title": "Business to Business Marketing",
+   "codes": [
+    "MBA2M06"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2M07_Retail-Marketing": {
+   "title": "Retail Marketing",
+   "codes": [
+    "MBA2M07"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2M08_E-Marketing": {
+   "title": "E-Marketing",
+   "codes": [
+    "MBA2M08"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2M09_Distribution-Channel-Management": {
+   "title": "Distribution Channel Management",
+   "codes": [
+    "MBA2M09"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2M10_Services-Marketing": {
+   "title": "Services Marketing",
+   "codes": [
+    "MBA2M10"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2M11_Customer-Relationship-Management": {
+   "title": "Customer Relationship Management",
+   "codes": [
+    "MBA2M11"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2M12_Social-Media-Marketing": {
+   "title": "Social Media Marketing",
+   "codes": [
+    "MBA2M12"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2M13_Marketing-Analytics": {
+   "title": "Marketing Analytics",
+   "codes": [
+    "MBA2M13"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2M14_Sports-Marketing": {
+   "title": "Sports Marketing",
+   "codes": [
+    "MBA2M14"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2P01_Total-Quality-Management": {
+   "title": "Total Quality Management",
+   "codes": [
+    "MBA2P01"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2P02_Project-Management": {
+   "title": "Project Management",
+   "codes": [
+    "MBA2P02"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2P03_Supply-Chain-Management": {
+   "title": "Supply Chain Management",
+   "codes": [
+    "MBA2P03"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2P04_Innovation-and-Technology-Management": {
+   "title": "Innovation and Technology Management",
+   "codes": [
+    "MBA2P04"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2P05_Decision-Models-and-Optimization-Techniques": {
+   "title": "Decision Models and Optimization Techniques",
+   "codes": [
+    "MBA2P05"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2P06_E-Commerce": {
+   "title": "E-Commerce",
+   "codes": [
+    "MBA2P06"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2P07_Knowledge-Management": {
+   "title": "Knowledge Management",
+   "codes": [
+    "MBA2P07"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2P08_Modeling-Techniques-for-Research-in-Management": {
+   "title": "Modeling Techniques for Research in Management",
+   "codes": [
+    "MBA2P08"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Management-Studies-and-Research/MBA/Electives/MBA2P09_Business-Intelligence": {
+   "title": "Business Intelligence",
+   "codes": [
+    "MBA2P09"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mba": [
+     3
+    ]
+   },
+   "kind": "elective"
   }
  },
  "umbrellas": {

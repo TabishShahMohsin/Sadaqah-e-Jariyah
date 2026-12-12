@@ -1,0 +1,106 @@
+{
+ "id": "20261212-061150-amu-commerce-dr-almas-sultana-resort",
+ "created": "2026-12-12T06:11:50+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Almas Sultana",
+  "note": "Study material that Dr. Almas Sultana (Department of Commerce, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/99994016.pdf, https://api.amu.ac.in/storage/file/study_material/99994039.pdf, https://api.amu.ac.in/storage/file/study_material/99994011.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Com Bachelor of Commerce (Hons.) (programme id bcom, folder Faculty-of-Commerce/BCom, 8 semesters); BBA Bachelor of Business Administration (programme id bba, folder Faculty-of-Commerce/BBA, 6 semesters); M.Com Commerce (programme id mcom, folder Faculty-of-Commerce/MCom, 1 semesters); MBA Finance (programme id mba-fin, folder Faculty-of-Commerce/MBA-Finance, 3 semesters); MBA Human Resource (programme id mba-hr, folder Faculty-of-Commerce/MBA-Human-Resource, 3 semesters); MBA Insurance & Risk (programme id mba-irm, folder Faculty-of-Commerce/MBA-Insurance-Risk, 3 semesters); MBA Tourism & Travel (programme id mba-ttm, folder Faculty-of-Commerce/MBA-Tourism-Travel, 3 semesters). Only today's schemes are on the site. The department's older master's programmes became MBAs: MFC (Master of Finance & Control) is MBA (Finance), MHRM is MBA (Human Resource), MIRM is MBA (Insurance & Risk) and MTTM is MBA (Tourism & Travel), and MTA (Master of Tourism Administration) is MBA (Tourism & Travel) too; their material goes to the matching MBA course. PGDBF (PG Diploma in Business Finance) material goes to the MBA (Finance) course that teaches the topic; BRIM (the old bachelor's in risk and insurance) material to the B.Com. course that does. Old two-year M.Com. material goes to the one-year M.Com. course that teaches the topic, else the 4th-year (Sem7 or Sem8) B.Com. (Hons.) course that does, else the B.Com. course that does. Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Com/MBA/M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./B.Com/BBA/UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/MBA-Finance/Sem3/FMMC3007_International-Finance/Unit-2/Class-Notes_Foreign-Currency-Translation.pdf",
+   "s": 16357719,
+   "h": "0c9a192b766d4c3de2f5ea3c87656b8e8ace7bba8b6802908ba7e57cafca75d1",
+   "t": 1797055910,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Almas Sultana",
+    "credit": "Dr. Almas Sultana"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/MBA-Tourism-Travel/Sem2/TTMC2006_Hospitality-Management/Unit-2/Class-Notes_Front-Office-Cashier.pdf",
+   "s": 15270883,
+   "h": "fa4f8b1b772e10f8fc23e7cc51430979589fa5633824920d33aa25a42be9c3f4",
+   "t": 1797055910,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Almas Sultana",
+    "credit": "Dr. Almas Sultana"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/MBA-Finance/Sem2/FMMC2007_Investment-Management/Unit-3/Class-Notes_Fundamental-Analysis-Company-Analysis.pdf",
+   "s": 1084498,
+   "h": "0bfcfdc0579f6ecc7aa82dc6e7d03891c1287ad4dd34da1c16469f13ca610143",
+   "t": 1797055910,
+   "meta": {
+    "professor": "Almas Sultana",
+    "credit": "Dr. Almas Sultana"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/MBA-Finance/Sem2/FMMC2007_Investment-Management/Unit-3/Class-Notes_Fundamental-Analysis-Economic-Analysis.pdf",
+   "s": 19939107,
+   "h": "6b8e3e797a552897e56d7f4e162ab081849ab75c140321c758e727b7e0a4cef1",
+   "t": 1797055910,
+   "meta": {
+    "professor": "Almas Sultana",
+    "credit": "Dr. Almas Sultana"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/MBA-Finance/Sem2/FMMC2007_Investment-Management/Unit-3/Class-Notes_Fundamental-Analysis-Industry-Analysis.pdf",
+   "s": 21428810,
+   "h": "e1212e6f8539e63f4a1b2339dc73612de709cbcc15a97fee3a574b74dcab3465",
+   "t": 1797055910,
+   "meta": {
+    "professor": "Almas Sultana",
+    "credit": "Dr. Almas Sultana"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/MBA-Finance/Sem3/FMMC3007_International-Finance/Complete-Notes/Notes_International-Accounting.pdf",
+   "s": 17848125,
+   "h": "1357e55b4bd47a7d58da33d60f7aaa1605ccbd32dce75ebe3ed7b12be8686a46",
+   "t": 1797055910,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Almas Sultana",
+    "credit": "Dr. Almas Sultana"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/MBA-Finance/Sem3/FMMC3007_International-Finance/Complete-Notes/Notes_International-Cash-Management.pdf",
+   "s": 40926502,
+   "h": "33e9846090c2090576a0e90dc9b0b299c450483d12f5b13534556bcacb435f96",
+   "t": 1797055910,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Almas Sultana",
+    "credit": "Dr. Almas Sultana"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/BBA/Sem6/BABCDS6014_Industrial-Relations-Management-and-Labour-Laws/Unit-3/Class-Notes_Labour-Law-Reforms.pdf",
+   "s": 88981,
+   "h": "22a42c59b66af4a578a63ec2f55eff76f2d4131c2f4906944dc2ab0f8e4938cd",
+   "t": 1797055910,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Almas Sultana",
+    "credit": "Dr. Almas Sultana"
+   }
+  }
+ ]
+}

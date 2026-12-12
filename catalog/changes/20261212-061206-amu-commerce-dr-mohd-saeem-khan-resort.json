@@ -1,0 +1,93 @@
+{
+ "id": "20261212-061206-amu-commerce-dr-mohd-saeem-khan-resort",
+ "created": "2026-12-12T06:12:06+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Mohd. Saeem Khan",
+  "note": "Study material that Dr. Mohd. Saeem Khan (Department of Commerce, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/99999969.pdf, https://api.amu.ac.in/storage/file/study_material/99994024.pdf, https://api.amu.ac.in/storage/file/study_material/99994022.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Com Bachelor of Commerce (Hons.) (programme id bcom, folder Faculty-of-Commerce/BCom, 8 semesters); BBA Bachelor of Business Administration (programme id bba, folder Faculty-of-Commerce/BBA, 6 semesters); M.Com Commerce (programme id mcom, folder Faculty-of-Commerce/MCom, 1 semesters); MBA Finance (programme id mba-fin, folder Faculty-of-Commerce/MBA-Finance, 3 semesters); MBA Human Resource (programme id mba-hr, folder Faculty-of-Commerce/MBA-Human-Resource, 3 semesters); MBA Insurance & Risk (programme id mba-irm, folder Faculty-of-Commerce/MBA-Insurance-Risk, 3 semesters); MBA Tourism & Travel (programme id mba-ttm, folder Faculty-of-Commerce/MBA-Tourism-Travel, 3 semesters). Only today's schemes are on the site. The department's older master's programmes became MBAs: MFC (Master of Finance & Control) is MBA (Finance), MHRM is MBA (Human Resource), MIRM is MBA (Insurance & Risk) and MTTM is MBA (Tourism & Travel), and MTA (Master of Tourism Administration) is MBA (Tourism & Travel) too; their material goes to the matching MBA course. PGDBF (PG Diploma in Business Finance) material goes to the MBA (Finance) course that teaches the topic; BRIM (the old bachelor's in risk and insurance) material to the B.Com. course that does. Old two-year M.Com. material goes to the one-year M.Com. course that teaches the topic, else the 4th-year (Sem7 or Sem8) B.Com. (Hons.) course that does, else the B.Com. course that does. Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Com/MBA/M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./B.Com/BBA/UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/BCom/Sem5/CMBCXO5006_Industrial-Relations-Management/Unit-2/Unit-2_Labour-Turnover.pdf",
+   "s": 204489,
+   "h": "ee05b7e9f3b46b01bc81e63e1e6b212abd465be53f49ba77fa6bf3d1c78046d0",
+   "t": 1797055926,
+   "meta": {
+    "professor": "M. S. Khan",
+    "year": "2024-25",
+    "credit": "Dr. Mohd. Saeem Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/BCom/Sem6/CMBCXO6005_Marketing-of-Services/Unit-2/Notes_Unit-2_Consumer-Psychology.pdf",
+   "s": 1876935,
+   "h": "571ea275b1837753b736fe94b31ca554f1235879e0af7ba84082994cf54c7de0",
+   "t": 1797055926,
+   "meta": {
+    "professor": "Mohd. Saeem Khan",
+    "credit": "Dr. Mohd. Saeem Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/MBA-Human-Resource/Sem2/HRMC2001_Management-Information-System/Unit-3/Notes_Unit-3_Information-System-Functionality.pdf",
+   "s": 752046,
+   "h": "32075f503b905177b6ee1cddfc8b09470013ed300577fff1629ffd0f5f2583a7",
+   "t": 1797055926,
+   "meta": {
+    "professor": "Mohd. Saeem Khan",
+    "credit": "Dr. Mohd. Saeem Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/MBA-Tourism-Travel/Sem3/TTMC3007_Tourism-Resources-and-Products-of-India/Unit-3/Lecture-Slides_Desert-Festival-Jaisalmer.pdf",
+   "s": 495758,
+   "h": "531f5857b1076f1d13c282ac430d4557c1275ab89f9f69beb68969aac8087af5",
+   "t": 1797055926,
+   "meta": {
+    "professor": "Mohd. Saeem Khan",
+    "credit": "Dr. Mohd. Saeem Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/MBA-Tourism-Travel/Sem3/TTMC3007_Tourism-Resources-and-Products-of-India/Unit-3/Lecture-Slides_Kullu-Dussehra.pdf",
+   "s": 1888944,
+   "h": "6932db2a30352b01018efdb1cd8715f63f09d347914b1b7f8a55bc80c3113a10",
+   "t": 1797055926,
+   "meta": {
+    "source": "AMU faculty profile (amu.ac.in)",
+    "professor": "Dr. M.S. Khan",
+    "credit": "Dr. Mohd. Saeem Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/MBA-Tourism-Travel/Sem3/TTMC3007_Tourism-Resources-and-Products-of-India/Unit-3/Lecture-Slides_Nehru-Trophy-Boat-Race.pdf",
+   "s": 615975,
+   "h": "9964d2420c659245798d74db8c3d619cd6d96ca537188b2ec489ae2d12ec0568",
+   "t": 1797055926,
+   "meta": {
+    "source": "AMU faculty profile (amu.ac.in)",
+    "professor": "Dr. M.S. Khan",
+    "credit": "Dr. Mohd. Saeem Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/MBA-Tourism-Travel/Sem2/TTMC2007_Eco-Tourism-and-Sustainable-Development/Unit-5/Complete-Notes_Unit-3_Agenda-21-and-Sustainable-Tourism.pdf",
+   "s": 849454,
+   "h": "714af59e674a1d2bfa722f67d12a1f7f9074a5b3bd4def4d0d8a0fd94945060a",
+   "t": 1797055926,
+   "meta": {
+    "source": "AMU faculty profile (amu.ac.in)",
+    "credit": "Dr. Mohd. Saeem Khan"
+   }
+  }
+ ]
+}

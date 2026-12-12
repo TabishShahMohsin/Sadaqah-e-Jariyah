@@ -1,0 +1,161 @@
+{
+ "id": "20261212-061212-amu-commerce-dr-suhalia-parveen-resort",
+ "created": "2026-12-12T06:12:12+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Suhalia Parveen",
+  "note": "Study material that Dr. Suhalia Parveen (Department of Commerce, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/99994123.pdf, https://api.amu.ac.in/storage/file/study_material/99994124.pdf, https://api.amu.ac.in/storage/file/study_material/99993992.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Com Bachelor of Commerce (Hons.) (programme id bcom, folder Faculty-of-Commerce/BCom, 8 semesters); BBA Bachelor of Business Administration (programme id bba, folder Faculty-of-Commerce/BBA, 6 semesters); M.Com Commerce (programme id mcom, folder Faculty-of-Commerce/MCom, 1 semesters); MBA Finance (programme id mba-fin, folder Faculty-of-Commerce/MBA-Finance, 3 semesters); MBA Human Resource (programme id mba-hr, folder Faculty-of-Commerce/MBA-Human-Resource, 3 semesters); MBA Insurance & Risk (programme id mba-irm, folder Faculty-of-Commerce/MBA-Insurance-Risk, 3 semesters); MBA Tourism & Travel (programme id mba-ttm, folder Faculty-of-Commerce/MBA-Tourism-Travel, 3 semesters). Only today's schemes are on the site. The department's older master's programmes became MBAs: MFC (Master of Finance & Control) is MBA (Finance), MHRM is MBA (Human Resource), MIRM is MBA (Insurance & Risk) and MTTM is MBA (Tourism & Travel), and MTA (Master of Tourism Administration) is MBA (Tourism & Travel) too; their material goes to the matching MBA course. PGDBF (PG Diploma in Business Finance) material goes to the MBA (Finance) course that teaches the topic; BRIM (the old bachelor's in risk and insurance) material to the B.Com. course that does. Old two-year M.Com. material goes to the one-year M.Com. course that teaches the topic, else the 4th-year (Sem7 or Sem8) B.Com. (Hons.) course that does, else the B.Com. course that does. Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Com/MBA/M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./B.Com/BBA/UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/BCom/Sem2/CMBCVO2006_ICT-in-Business/Unit-2/Class-Notes_E-Commerce.pdf",
+   "s": 393230,
+   "h": "c43bf7a2141fc9e96c53996fcd2aeb6c7365b2a7cee1a8e6686a86cf55962c2e",
+   "t": 1797055932,
+   "meta": {
+    "professor": "Suhalia Parveen",
+    "credit": "Dr. Suhalia Parveen"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/BCom/Sem2/CMBCVO2006_ICT-in-Business/Unit-2/Lecture-Slides_Electronic-Data-Interchange.pdf",
+   "s": 1416166,
+   "h": "374e870820461a0efb527bfeae1c1bd14abf37f2aff36a97f14a0027cdfcf7e4",
+   "t": 1797055932,
+   "meta": {
+    "professor": "Suhalia Parveen",
+    "credit": "Dr. Suhalia Parveen"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/BCom/Sem7/CMBCMJ7V01_Advanced-Statistics-and-Research-Methods/Unit-4/Lecture-Slides_Report-Writing.pdf",
+   "s": 694787,
+   "h": "1bbf1aa6aebe63cc89724d33106e19957826f77deeb7732c1068f58fc2673ece",
+   "t": 1797055932,
+   "meta": {
+    "professor": "Suhalia Parveen",
+    "credit": "Dr. Suhalia Parveen"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/MBA-Finance/Sem2/FMMC2003_Business-Policy-and-Strategic-Management/Complete-Notes/Unit-2_Notes_Agency-Theory.pdf",
+   "s": 392409,
+   "h": "033594f77b83f49d122d73c07f4e4b45bfa962e35d67c05dfcccc0891843ec52",
+   "t": 1797055932,
+   "meta": {
+    "professor": "Suhalia Parveen",
+    "credit": "Dr. Suhalia Parveen"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/BCom/Sem3/CMBCMJ3003_Insurance-Management/Books-and-Resources/Crop-Insurance-PMFBY-Achievements-and-Way-Forward.pdf",
+   "s": 1695663,
+   "h": "7d85301553b81c9815f763a27086fa4a92f497132b1e89c252972a3f0affb793",
+   "t": 1797055932,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Suhalia Parveen",
+    "credit": "Dr. Suhalia Parveen"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/MBA-Human-Resource/Sem3/HRMC3007_Talent-Management-and-Succession-Planning/Unit-1/Notes_Talent-Management-Introduction.pdf",
+   "s": 253691,
+   "h": "3c6d5c8005ff20f7d34d024b2b1aef66a08a42a77b81ba8074038dca17531898",
+   "t": 1797055932,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Suhalia Parveen",
+    "credit": "Dr. Suhalia Parveen"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/MBA-Insurance-Risk/Sem3/IRMC3008_Life-and-Health-Insurance-Management/Unit-3/Lecture-Slides_Premium-and-Bonus.pdf",
+   "s": 765218,
+   "h": "b020cdcad83838139172dc5e26326404139c7533218440f669caa3feb1b54181",
+   "t": 1797055932,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Suhalia Parveen",
+    "credit": "Dr. Suhalia Parveen"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/MBA-Human-Resource/Sem2/HRMC2005_Organisational-Behaviour/Unit-4/Notes_Barriers-and-Gateways-to-Communication.pdf",
+   "s": 251285,
+   "h": "99186bd96701ceeb2eb02754d097e8ed0b075d0f6fb8029577caf831d2129dfb",
+   "t": 1797055932,
+   "meta": {
+    "professor": "Suhalia Parveen",
+    "credit": "Dr. Suhalia Parveen"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/MBA-Human-Resource/Sem2/HRMC2005_Organisational-Behaviour/Unit-4/Notes_Listening-to-People.pdf",
+   "s": 216484,
+   "h": "bd5c506500a5d81a743d0b5edb5eae7aae0453c6c5f200221841294ec0015f4b",
+   "t": 1797055932,
+   "meta": {
+    "professor": "Suhalia Parveen",
+    "credit": "Dr. Suhalia Parveen"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/MCom/Sem1/CMMCMJ1013_Global-Strategic-Management/Unit-2/Lecture-Slides_Business-Environment-Overview.pdf",
+   "s": 1311090,
+   "h": "bfe30f3b70a591e68543767c11492cd0b173f85b1cc4481690319948bdc33fa9",
+   "t": 1797055932,
+   "meta": {
+    "professor": "Suhalia Parveen",
+    "credit": "Dr. Suhalia Parveen"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/MCom/Sem1/CMMCMJ1013_Global-Strategic-Management/Unit-5/Lecture-Slides_Organizational-Culture-and-Environment.pdf",
+   "s": 1916889,
+   "h": "25018c86458a9aac87ee1055bc61a429f01d0bbe5cf2f96065132a44b26e0dfd",
+   "t": 1797055932,
+   "meta": {
+    "professor": "Suhalia Parveen",
+    "credit": "Dr. Suhalia Parveen"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/MBA-Insurance-Risk/Sem3/IRMC3005_Underwriting-and-Claim-Management/Unit-1/Lecture-Slides_Underwriting.pdf",
+   "s": 2926653,
+   "h": "a992355acbda094659655efc49e2c57dfe24990438d2b41826f4d31d94cbf2f9",
+   "t": 1797055932,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Suhalia Parveen",
+    "credit": "Dr. Suhalia Parveen"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/MBA-Insurance-Risk/Sem3/IRMC3005_Underwriting-and-Claim-Management/Unit-1/Notes_Underwriting-of-Risk-and-Settlement-of-Claims_Unit-1.pdf",
+   "s": 747292,
+   "h": "041b5462313c6c60a640b0eac6771cc2ad705868f13a0850298f089e0f8b6df5",
+   "t": 1797055932,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Suhalia Parveen",
+    "credit": "Dr. Suhalia Parveen"
+   }
+  }
+ ]
+}
