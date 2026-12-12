@@ -1,0 +1,49 @@
+{
+ "id": "20261212-095425-amu-social-work-dr-mohd-arif-khan",
+ "created": "2026-12-12T09:54:25+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Mohd Arif Khan",
+  "note": "Study material that Dr. Mohd Arif Khan (Department of Social Work, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/1373326033_10056470.pdf, https://api.amu.ac.in/storage/file/study_material/559949740_10056470.pdf, https://api.amu.ac.in/storage/file/study_material/2066124698_10056470.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.A. (Hons.) Social Work (programme id ba-socialwork, folder Faculty-of-Social-Sciences/BA-Social-Work, 6 semesters); MSW Master of Social Work (programme id msw, folder Faculty-of-Social-Sciences/MSW, 4 semesters). Only today's schemes are on the site. Most files predate today's schemes. Old three-year B.A. (CBCS, semesters I-VI, codes like ECB-101 or SWB-151) material goes to today's four-year B.A. (Hons.) course that teaches the same topic. Old two-year M.A. material goes to today's M.A. course that teaches the topic, else the 4th-year (Sem7 or Sem8) B.A. (Hons.) course that does, else the B.A. course that does (say in the reason which old course it was). B.Ed., M.Ed., B.P.Ed., M.P.Ed., B.Lib.I.Sc., M.Lib.I.Sc. and MSW material goes to that programme's course. Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Com/MBA/M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./B.Com/BBA/UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MSW/Sem3/SWM3001_Social-Policy-And-Planning/Unit-2/Notes_Health-Policies-in-India_2024-25.pdf",
+   "s": 194003,
+   "h": "1cf68d0314fbd457f449396b9b29b2624b42a6f11e3b456c2774aa115705f933",
+   "t": 1797069265,
+   "meta": {
+    "source": "amu.ac.in (faculty profile, Dr. Mohd Arif Khan)",
+    "professor": "Mohd Arif Khan",
+    "credit": "Dr. Mohd Arif Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MSW/Sem4/SWM4004_Rural-Urban-Community-Development/Unit-2/Notes_Rural-Development-Schemes_2024-25.pdf",
+   "s": 55644,
+   "h": "fb8cd7ab451f6ebf18a30000d7939eda58c56398d42b03d6eaa880df258b14c9",
+   "t": 1797069265,
+   "meta": {
+    "source": "amu.ac.in (faculty profile, Dr. Mohd Arif Khan)",
+    "professor": "Mohd Arif Khan",
+    "credit": "Dr. Mohd Arif Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MSW/Sem4/SWM4004_Rural-Urban-Community-Development/Unit-3/Z_Assignment_Schemes-Programmes-for-Urban-Development.pdf",
+   "s": 26111,
+   "h": "da4ff6f7b7754d67136335067d31b2f6a0a841736535620ea1b2ec122787c954",
+   "t": 1797069265,
+   "meta": {
+    "source": "AMU website (official) — faculty profile of Dr. Mohd Arif Kh",
+    "professor": "Mohd Arif Khan",
+    "credit": "Dr. Mohd Arif Khan"
+   }
+  }
+ ]
+}

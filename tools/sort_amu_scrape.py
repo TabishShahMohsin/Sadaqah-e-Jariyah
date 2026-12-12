@@ -26,6 +26,13 @@ PERSONAL_NAME = re.compile(r"(?i)sessional[\s_-]*marks|marks.{0,20}sessional|att
 ID_RE = re.compile(r"\b\d{2}[A-Z]{3,6}\d{3}\b|\b[A-Z]{2}\d{4}\b|\bG[A-Z]\d{4}\b")
 
 
+def save_plan(plan, path):
+    """write plan.json whole or not at all (a run cut short must not leave half a file)"""
+    with open(path + ".tmp", "w") as fh:
+        json.dump(plan, fh, ensure_ascii=False, indent=1)
+    os.replace(path + ".tmp", path)
+
+
 def slug(s):
     return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
 
@@ -98,7 +105,24 @@ DEPT_PROGS = {"Physics": ["bsc-physics", "msc-physics"], "Chemistry": ["bsc-chem
               "Geography": ["bsc-geography", "msc-geography"], "Zoology": ["bsc-zoology", "msc-zoology"],
               "Botany": ["bsc-botany", "msc-botany"],
               "Commerce": ["bcom", "bba", "mcom", "mba-fin", "mba-hr", "mba-irm", "mba-ttm"],
-              "Business Administration": ["mba", "mba-ib", "mba-ibf", "mba-ha"]}
+              "Business Administration": ["mba", "mba-ib", "mba-ibf", "mba-ha"],
+              # Faculty of Social Sciences
+              "Economics": ["ba-economics", "ma-economics"], "History": ["ba-history", "ma-history"],
+              "Education": ["ba-education", "bed", "itep", "ma-education", "med"],
+              "Islamic Studies": ["ba-islamic", "ma-islamic"], "Library and Information Science": ["blisc", "mlisc"],
+              "Mass Communication": ["ma-masscomm"], "Physical Education": ["bped", "mped"],
+              "Political Science": ["ba-polsci", "ma-polsci", "ma-pubadmin", "ma-humanrights"],
+              "Psychology": ["ba-psychology", "ma-psychology"], "Social Work": ["ba-socialwork", "msw"],
+              "Sociology": ["ba-sociology", "ma-sociology"], "Advanced Centre for Women's Studies": ["ba-womens", "ma-womens"]}
+
+SOCIAL_SCIENCES = {"Economics", "History", "Education", "Islamic Studies", "Library and Information Science",
+                   "Mass Communication", "Physical Education", "Political Science", "Psychology", "Social Work",
+                   "Sociology", "Advanced Centre for Women's Studies"}
+SS_OLD = ("Most files predate today's schemes. Old three-year B.A. (CBCS, semesters I-VI, codes like ECB-101 or SWB-151) "
+          "material goes to today's four-year B.A. (Hons.) course that teaches the same topic. Old two-year M.A. material "
+          "goes to today's M.A. course that teaches the topic, else the 4th-year (Sem7 or Sem8) B.A. (Hons.) course that "
+          "does, else the B.A. course that does (say in the reason which old course it was). B.Ed., M.Ed., B.P.Ed., "
+          "M.P.Ed., B.Lib.I.Sc., M.Lib.I.Sc. and MSW material goes to that programme's course.")
 
 # programmes a department renamed: old material goes to the new one
 DEPT_RENAMED = {"Commerce": "The department's older master's programmes became MBAs: MFC (Master of Finance & Control) is "
@@ -135,6 +159,8 @@ def dept_context(dept):
               "course that does (say in the reason that it was old M.A./M.Sc. material). ") if pgs else ""
     if dept in DEPT_RENAMED:
         old_pg = "Only today's schemes are on the site. " + DEPT_RENAMED[dept] + " "
+    if dept in SOCIAL_SCIENCES:
+        old_pg = "Only today's schemes are on the site. " + SS_OLD + " "
     return ("THIS DEPARTMENT'S PROGRAMMES ON THE SITE: " + (lines or "none yet") + ". " + old_pg +
             "Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Com/MBA/M.Phil goes to the postgraduate "
             "programme above (never an undergraduate course); B.Sc./BSc/B.A./B.Com/BBA/UG goes to the undergraduate one (never a "
@@ -217,11 +243,11 @@ def cmd_plan(a):
 
 
 # a postgraduate label on a file (the site's own title) means a postgraduate course, never an undergraduate one
-PG_LABEL = re.compile(r"(?i)\b(M\.?\s?Com|MBA|MHRM|MIRM|M\.?\s?Tech|M\.?\s?Arch|M\.?\s?Sc|M\.?\s?A\b|M\.?\s?Phil|Ph\.?\s?D|"
+PG_LABEL = re.compile(r"(?i)\b(M\.?\s?Com|MBA|MHRM|MIRM|M\.?\s?Ed\b|M\.?\s?P\.?\s?Ed|MSW|M\.?\s?Lib|M\.?\s?Tech|M\.?\s?Arch|M\.?\s?Sc|M\.?\s?A\b|M\.?\s?Phil|Ph\.?\s?D|"
                       r"Master\s+of|PG\s+Diploma|M\.?\s?Planning)")
-UG_PROGS = ("/BCom/", "/BBA/", "/BArch/", "/BTech-and-BE/", "/BCA/", "/BSc", "/BSc-")
-PG_PROGS = ("/MSc-", "/MTech/", "/MArch/", "/MPlan/", "/MCA/", "/MCom/", "/MBA/", "/MBA-")
-UG_LABEL = re.compile(r"(?i)\b(B\.?\s?Sc|B\.?\s?A\b|B\.?\s?Tech|B\.?\s?Com|BBA|BCA|B\.?\s?Arch|under\s?graduate)")
+UG_PROGS = ("/BCom/", "/BBA/", "/BArch/", "/BTech-and-BE/", "/BCA/", "/BSc", "/BSc-", "/BA-", "/BEd/", "/BPEd/", "/ITEP/", "/BLibISc/")
+PG_PROGS = ("/MSc-", "/MTech/", "/MArch/", "/MPlan/", "/MCA/", "/MCom/", "/MBA/", "/MBA-", "/MA-", "/MEd/", "/MPEd/", "/MSW/", "/MLibISc/")
+UG_LABEL = re.compile(r"(?i)\b(B\.?\s?Sc|B\.?\s?A\b|B\.?\s?Ed\b|B\.?\s?P\.?\s?Ed|B\.?\s?Lib|B\.?\s?Tech|B\.?\s?Com|BBA|BCA|B\.?\s?Arch|under\s?graduate)")
 
 
 def own_folder(path, dept):
@@ -368,7 +394,7 @@ def guard(name):
                              "suggestion": o.get("path"), "was": o, "pg_checked": o.pop("pg_checked", False)}
             n += 1
     if True:
-        json.dump(plan, open(path, "w"), ensure_ascii=False, indent=1)
+        save_plan(plan, path)
     return n
 
 
@@ -516,7 +542,7 @@ def cmd_check(a):
                 print(f"  ? {n[len('amu-'):][:28]:28} {it['name'][:42]:42} -> {course.split('/')[-1][:40]} ({share:.0%})"
                       + (f"  => {verdict}" if verdict else ""))
         if n in changed:
-            json.dump(changed[n], open(os.path.join(SORT, n, "plan.json"), "w"), ensure_ascii=False, indent=1)
+            save_plan(changed[n], os.path.join(SORT, n, "plan.json"))
     S.save()
     print(f"{total} placements checked against their course syllabus; {weak} with little topic overlap (listed above)")
 

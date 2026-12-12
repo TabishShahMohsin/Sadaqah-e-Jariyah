@@ -1,0 +1,72 @@
+{
+ "id": "20261212-095450-amu-sociology-prof-shereen-sadiq",
+ "created": "2026-12-12T09:54:50+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Prof. Shereen Sadiq",
+  "note": "Study material that Prof. Shereen Sadiq (Department of Sociology, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/100005751.pdf, https://api.amu.ac.in/storage/file/study_material/100004898.pdf, https://api.amu.ac.in/storage/file/study_material/1168371318_10056602.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: M.A. Sociology (programme id ma-sociology, folder Faculty-of-Social-Sciences/MA-Sociology, 1 semesters); B.A. (Hons.) Sociology (programme id ba-sociology, folder Faculty-of-Social-Sciences/BA-Sociology, 4 semesters). Only today's schemes are on the site. Most files predate today's schemes. Old three-year B.A. (CBCS, semesters I-VI, codes like ECB-101 or SWB-151) material goes to today's four-year B.A. (Hons.) course that teaches the same topic. Old two-year M.A. material goes to today's M.A. course that teaches the topic, else the 4th-year (Sem7 or Sem8) B.A. (Hons.) course that does, else the B.A. course that does (say in the reason which old course it was). B.Ed., M.Ed., B.P.Ed., M.P.Ed., B.Lib.I.Sc., M.Lib.I.Sc. and MSW material goes to that programme's course. Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Com/MBA/M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./B.Com/BBA/UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Sociology/Sem1/SOMOMJ1007_Sociology-Of-Health-And-Indian-Systems-Of-Medicine/Complete-Notes/Notes_Capital-Punishment.pdf",
+   "s": 3173035,
+   "h": "de3126931b86563f53f767e13e53221aaa2ff2be6c13207de4ae5bf9effb5719",
+   "t": 1797069290,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Shereen Sadiq",
+    "credit": "Prof. Shereen Sadiq"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Sociology/Sem1/SOMOMJ1007_Sociology-Of-Health-And-Indian-Systems-Of-Medicine/Complete-Notes/Notes_Criminal-and-Justice-Administration_2.pdf",
+   "s": 6218269,
+   "h": "e399cf27dd0a5afb6c3c860afef2d3468d03440ba9954dabeab1b9ff36eb193e",
+   "t": 1797069290,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Shereen Sadiq",
+    "credit": "Prof. Shereen Sadiq"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Sociology/Sem1/SOMOMJ1007_Sociology-Of-Health-And-Indian-Systems-Of-Medicine/Complete-Notes/Notes_Criminal-And-Justice-Administration.pdf",
+   "s": 3571912,
+   "h": "3e8b2bd3bed6889c1179e800c370c77a383fbea265f47a1e8251a6411ec8bc91",
+   "t": 1797069290,
+   "meta": {
+    "source": "amu.ac.in (Prof. Shereen Sadiq's study material)",
+    "professor": "Shereen Sadiq",
+    "credit": "Prof. Shereen Sadiq"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Sociology/Sem5/SOBOMJ5003_Social-Movements-In-India/Complete-Notes/Class-Notes_Women-In-Modern-India.pdf",
+   "s": 12294723,
+   "h": "2a09daf4c4119f32115a49ef0d4bc00280e9a7032977d66eea8f043e77bf16e4",
+   "t": 1797069290,
+   "meta": {
+    "professor": "Shereen Sadiq",
+    "credit": "Prof. Shereen Sadiq"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Sociology/Sem5/SOBOMJ5003_Social-Movements-In-India/Complete-Notes/Class-Notes_Women-Movement.pdf",
+   "s": 189848,
+   "h": "4a749a3739f121be1b0b4c3673c19bc74fb9ce9c0b6b7bb6fc76101d033ef727",
+   "t": 1797069290,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Shereen Sadiq)",
+    "professor": "Shereen Sadiq",
+    "credit": "Prof. Shereen Sadiq"
+   }
+  }
+ ]
+}

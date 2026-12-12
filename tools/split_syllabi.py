@@ -33,7 +33,8 @@ def main():
             for it in items:
                 own.setdefault(it["c"], it["p"])
         need = {c: p for c, p in own.items() if p not in has}
-        syl = [o for o in prog.get("official", []) if re.search(r"(?i)syllab", o)] or prog.get("official", [])
+        syl = prog.get("official", []) if "--all-docs" in sys.argv else \
+            ([o for o in prog.get("official", []) if re.search(r"(?i)syllab", o)] or prog.get("official", []))
         syl = [s for s in syl if s.lower().endswith(".pdf") and os.path.exists(os.path.join(sej.REPO, s))]
         if not need or not syl:
             continue

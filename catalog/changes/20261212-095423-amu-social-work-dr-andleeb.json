@@ -1,0 +1,61 @@
+{
+ "id": "20261212-095423-amu-social-work-dr-andleeb",
+ "created": "2026-12-12T09:54:23+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Andleeb",
+  "note": "Study material that Dr. Andleeb (Department of Social Work, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/9069.pdf, https://api.amu.ac.in/storage/file/study_material/9073.pdf, https://api.amu.ac.in/storage/file/study_material/9070.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.A. (Hons.) Social Work (programme id ba-socialwork, folder Faculty-of-Social-Sciences/BA-Social-Work, 6 semesters); MSW Master of Social Work (programme id msw, folder Faculty-of-Social-Sciences/MSW, 4 semesters). Only today's schemes are on the site. Most files predate today's schemes. Old three-year B.A. (CBCS, semesters I-VI, codes like ECB-101 or SWB-151) material goes to today's four-year B.A. (Hons.) course that teaches the same topic. Old two-year M.A. material goes to today's M.A. course that teaches the topic, else the 4th-year (Sem7 or Sem8) B.A. (Hons.) course that does, else the B.A. course that does (say in the reason which old course it was). B.Ed., M.Ed., B.P.Ed., M.P.Ed., B.Lib.I.Sc., M.Lib.I.Sc. and MSW material goes to that programme's course. Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Com/MBA/M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./B.Com/BBA/UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Social-Work/Sem6/SWB6S1_Concurrent-Field-Work-And-Seminar-Presentation/Manuals/Field-Work_Evaluation-Criteria_BSW.pdf",
+   "s": 72074,
+   "h": "696d59719ee5090c1ef853601df5e26a2c713379b7e8cec90d1d45c4f3cb497c",
+   "t": 1797069263,
+   "meta": {
+    "professor": "Andleeb",
+    "year": "2025-26",
+    "credit": "Dr. Andleeb"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MSW/Sem1/SWM1071_Concurrent-Field-Work-And-Seminar-Presentation/Manuals/Field-Work_Time-Sheet-Format.jpg",
+   "s": 2100898,
+   "h": "ca12979250260b051b7f905c5044900159665babbbf5d7f8d445e9d5ebb8b2a4",
+   "t": 1797069263,
+   "meta": {
+    "professor": "Andleeb",
+    "year": "2025-26",
+    "credit": "Dr. Andleeb"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MSW/Sem1/SWM1002_Sociology-For-Social-Work-In-India/Syllabus/SWM-7002_Old-Syllabus_Teaching-Plan.pdf",
+   "s": 69344,
+   "h": "4d7b6203ff3267030bf802f9f1eb333092280c4672c8d8345d9bf4f250ac54d6",
+   "t": 1797069263,
+   "meta": {
+    "professor": "Mohammad Tahir, Andleeb",
+    "year": "2025-26",
+    "credit": "Dr. Andleeb"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MSW/Sem1/SWM1071_Concurrent-Field-Work-And-Seminar-Presentation/Manuals/Supervisory-Conference-Record-Format.jpg",
+   "s": 2042370,
+   "h": "8c0e81e9e350f630d9fba2c2ea6f268cb5926958b03e0d78ce75df349d85d8ac",
+   "t": 1797069263,
+   "meta": {
+    "professor": "Andleeb",
+    "year": "2025-26",
+    "credit": "Dr. Andleeb"
+   }
+  }
+ ]
+}

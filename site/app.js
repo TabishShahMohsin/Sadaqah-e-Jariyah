@@ -1275,12 +1275,15 @@ function step(delta) {
 
 /* ── search ─────────────────────────────────────────── */
 // degrees are written many ways (B.Sc., B Sc, BSc, B.Sc.(Hons.)): all become one word, "bsc"
-const DEG = /\b([bm])\s*\.?\s*(sc|tech|com|arch|ca|plan|phil|ba|a|e)\b\.?/g;
-const norm = s => s.toLowerCase().replace(DEG, '$1$2').replace(/[_\-/.·()]+/g, ' ').replace(/\s+/g, ' ');
+const DEG = /\b([bm])\s*\.?\s*(p\s*\.?\s*ed|lib\s*\.?\s*i\s*\.?\s*sc|sc|tech|com|arch|ca|plan|phil|ba|ed|a|e)\b\.?/g;
+const norm = s => s.toLowerCase().replace(DEG, (_, a, b) => a + b.replace(/[^a-z]/g, '')).replace(/[_\-/.·()]+/g, ' ').replace(/\s+/g, ' ');
 const DEG_WORDS = { bsc: 'bachelor of science', msc: 'master of science', btech: 'bachelor of technology', mtech: 'master of technology',
   be: 'bachelor of engineering', bcom: 'bachelor of commerce', bba: 'bachelor of business administration', barch: 'bachelor of architecture',
   march: 'master of architecture', mplan: 'master of planning', mca: 'master of computer applications', bca: 'bachelor of computer applications',
-  mbbs: 'bachelor of medicine', ma: 'master of arts' };
+  mbbs: 'bachelor of medicine', ma: 'master of arts', ba: 'bachelor of arts', bed: 'bachelor of education',
+  med: 'master of education', bped: 'bachelor of physical education', mped: 'master of physical education',
+  msw: 'master of social work', blibisc: 'bachelor of library science', mlibisc: 'master of library science',
+  itep: 'integrated teacher education', mba: 'master of business administration', mcom: 'master of commerce' };
 let searchItems = null, results = [], active = 0;
 function buildSearch() {
   // programmes first-class: "bsc geo", "mtech vlsi", "mca", "bachelor of commerce" find the degree's page

@@ -1,0 +1,85 @@
+{
+ "id": "20261212-095541-amu-economics-department-useful-download",
+ "created": "2026-12-12T09:55:41+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Department of Economics, AMU",
+  "note": "Files the Department of Economics posts under 'Useful Downloads' on amu.ac.in (lab manuals, syllabi, notices and forms mixed together; only study material is kept). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: M.A. Economics (programme id ma-economics, folder Faculty-of-Social-Sciences/MA-Economics, 2 semesters); B.A. (Hons.) Economics (programme id ba-economics, folder Faculty-of-Social-Sciences/BA-Economics, 8 semesters). Only today's schemes are on the site. Most files predate today's schemes. Old three-year B.A. (CBCS, semesters I-VI, codes like ECB-101 or SWB-151) material goes to today's four-year B.A. (Hons.) course that teaches the same topic. Old two-year M.A. material goes to today's M.A. course that teaches the topic, else the 4th-year (Sem7 or Sem8) B.A. (Hons.) course that does, else the B.A. course that does (say in the reason which old course it was). B.Ed., M.Ed., B.P.Ed., M.P.Ed., B.Lib.I.Sc., M.Lib.I.Sc. and MSW material goes to that programme's course. Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Com/MBA/M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./B.Com/BBA/UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Economics/_Curriculum/BA-Economics_FYUP_Syllabus_2022-23.pdf",
+   "s": 1590148,
+   "h": "587ebd35841dcc9250c4d26f8b700f194f14361a08648b3f413f64e8412f1317",
+   "t": 1797069341,
+   "meta": {
+    "source": "Department of Economics, AMU",
+    "year": "2022-23",
+    "credit": "Department of Economics, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Economics/Electives/ECMOMJ2E01_International-Trade/Unit-4/Lecture-Slides_Agricultural-Trade-and-COVID-19-Impacts.pdf",
+   "s": 1743138,
+   "h": "d19e14fa52cf086f84a37e1d0b9b304cf7e8829a7012f8404c0868b3295b9529",
+   "t": 1797069341,
+   "meta": {
+    "author": "Raka Saxena",
+    "professor": "Raka Saxena",
+    "year": "2021-22",
+    "credit": "Department of Economics, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Economics/_Curriculum/BA-Economics_Four-Year-FYUP-Course-Structure-and-Syllabus_2022-23.pdf",
+   "s": 42658685,
+   "h": "dfb9ff98548aec8140ff7b9a9e21d56d6f66053d4b7fb93af4b902090b02eee9",
+   "t": 1797069341,
+   "meta": {
+    "source": "amu.ac.in — Department of Economics, AMU (Useful Downloads)",
+    "year": "2022-23",
+    "credit": "Department of Economics, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Economics/_Curriculum/BA-Economics_Four-Year-Course-Structure-and-Syllabus_2022-23.pdf",
+   "s": 37311568,
+   "h": "5e7d3ec6fa4b2acd92cf3c1efcc9a23222828c70115e299da801023a64c7c621",
+   "t": 1797069341,
+   "meta": {
+    "source": "Department of Economics, AMU",
+    "year": "2022-23",
+    "credit": "Department of Economics, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Economics/_Curriculum/ECB_Syllabus_2019-20.pdf",
+   "s": 1152168,
+   "h": "57b019c2c704cc9bd47979862e96f8f04c3e5da3f987fee7152c94bd0b654714",
+   "t": 1797069341,
+   "meta": {
+    "source": "Department of Economics, AMU",
+    "year": "2019-20",
+    "credit": "Department of Economics, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Economics/_Curriculum/MA-Economics_Syllabus.pdf",
+   "s": 2570841,
+   "h": "1feee5d696a78920332457578f985662b6ed46108f9084de9d919d51399d0e13",
+   "t": 1797069341,
+   "meta": {
+    "source": "Department of Economics, AMU",
+    "credit": "Department of Economics, AMU"
+   }
+  }
+ ]
+}

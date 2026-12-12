@@ -1,0 +1,61 @@
+{
+ "id": "20261212-095415-amu-physical-education-department-useful",
+ "created": "2026-12-12T09:54:15+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Department of Physical Education, AMU",
+  "note": "Files the Department of Physical Education posts under 'Useful Downloads' on amu.ac.in (lab manuals, syllabi, notices and forms mixed together; only study material is kept). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: M.P.Ed. Master of Physical Education (programme id mped, folder Faculty-of-Social-Sciences/MPEd, 4 semesters); B.P.Ed. Bachelor of Physical Education (programme id bped, folder Faculty-of-Social-Sciences/BPEd, 4 semesters). Only today's schemes are on the site. Most files predate today's schemes. Old three-year B.A. (CBCS, semesters I-VI, codes like ECB-101 or SWB-151) material goes to today's four-year B.A. (Hons.) course that teaches the same topic. Old two-year M.A. material goes to today's M.A. course that teaches the topic, else the 4th-year (Sem7 or Sem8) B.A. (Hons.) course that does, else the B.A. course that does (say in the reason which old course it was). B.Ed., M.Ed., B.P.Ed., M.P.Ed., B.Lib.I.Sc., M.Lib.I.Sc. and MSW material goes to that programme's course. Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Com/MBA/M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./B.Com/BBA/UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BPEd/_Curriculum/BPEd_Syllabus_Sem1_2026-27.pdf",
+   "s": 1530694,
+   "h": "be4dc9f820d1d2eaa3932db2f79724b8dd2bcb8ce93f5214403389fdebce4c97",
+   "t": 1797069255,
+   "meta": {
+    "source": "Department of Physical Education, AMU",
+    "year": "2026-27",
+    "credit": "Department of Physical Education, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BPEd/_Curriculum/BPEd_Syllabus_Sem3_2026-27.pdf",
+   "s": 1704208,
+   "h": "dbfb52931b628c6e238a0ada4623b0333287792d7a5b8c86313efeacb329fb7f",
+   "t": 1797069255,
+   "meta": {
+    "source": "Department of Physical Education, AMU",
+    "year": "2026-27",
+    "credit": "Department of Physical Education, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MPEd/_Curriculum/MPEd_Syllabus_Sem1_2026-27.pdf",
+   "s": 2059168,
+   "h": "a13733098fb085bf7bcb20eae8019e1ba5b10bdc916adf7744a9f394d1ad733f",
+   "t": 1797069255,
+   "meta": {
+    "source": "Department of Physical Education, AMU",
+    "year": "2026-27",
+    "credit": "Department of Physical Education, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MPEd/_Curriculum/MPEd_Syllabus_Sem3_2026-27.pdf",
+   "s": 2856376,
+   "h": "e90bc3cb36d5ed0e30e83851004fc58dcacd4ce659ccd56df3efb99472d24ee8",
+   "t": 1797069255,
+   "meta": {
+    "source": "Department of Physical Education, AMU",
+    "year": "2026-27",
+    "credit": "Department of Physical Education, AMU"
+   }
+  }
+ ]
+}
