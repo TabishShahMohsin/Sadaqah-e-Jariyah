@@ -1662,21 +1662,9 @@ async function droppedFiles(dt) {
   for (const e of items) await walk(e, '');
   return out;
 }
-// Visit count from the Pages Function (functions/api/visitors.js). It counts visits, not page loads: a browser
-// counts at most once a day (?new=1, the time remembered in localStorage); every other load only reads the count,
-// which the server and browser cache for a minute. Asked for once the page is idle, so it never competes with the
-// index or the code. The last known count shows at once meanwhile. Not there on the local server: nothing shown.
-const VISITS = STAGING ? Promise.resolve(null) : new Promise(res => {
-  let fresh = false;
-  try { fresh = !(Date.now() - (+localStorage.getItem('sej.counted') || 0) < 864e5); } catch { /* storage blocked: read only */ }
-  const ask = () => fetch((FAST || '/') + 'api/visitors' + (fresh ? '?new=1' : ''), fresh ? { cache: 'no-store' } : {})
-    .then(r => r.ok ? r.json() : {}).then(j => {
-      if (fresh && Number.isFinite(j.count)) { try { localStorage.setItem('sej.counted', String(Date.now())); } catch { /* storage blocked */ } }
-      res(j.count);
-    }).catch(() => res(null));
-  const idle = () => (window.requestIdleCallback ? requestIdleCallback(ask, { timeout: 4000 }) : setTimeout(ask, 1500));
-  document.readyState === 'complete' ? idle() : addEventListener('load', idle, { once: true });
-});
+// Visit count from the Pages Function (functions/api/visitors.js). Asked for as soon as the script runs, so it
+// arrives with the index; the last known count shows at once meanwhile. Not there on the local server: nothing shown.
+const VISITS = STAGING ? Promise.resolve(null) : fetch((FAST || '/') + 'api/visitors', { cache: 'no-store' }).then(r => r.ok ? r.json() : {}).then(j => j.count).catch(() => null);
 function showVisitors() {
   const el = $('#footVisits');
   const put = n => { if (Number.isFinite(n) && n > 0) { el.textContent = plural(n, 'visit'); el.hidden = false; } };

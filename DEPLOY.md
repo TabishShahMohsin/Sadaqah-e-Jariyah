@@ -209,12 +209,8 @@ git add catalog && git commit -m "Add files" && git push
 
 ## Visit counter
 
-`functions/api/visitors.js` counts **visits, not page loads**: the site asks `?new=1` at most once a day per browser
-(remembered in localStorage); every other load just reads the count (cached for a minute), and bots and crawlers
-never count. In December 2026 the count was corrected once (see `CORRECTION` in the file) from page loads to visits.
-The count is kept in a Cloudflare **D1** database bound to the Pages project as `DB`. To correct it, open the
-database's console (Storage & Databases → D1 → sej-visitors → Console) and run
-`UPDATE counter SET n = <count> WHERE id = 1;`. It falls back to the older KV namespace `VISITORS`
+`functions/api/visitors.js` keeps the count in a Cloudflare **D1** database bound to the Pages project as `DB`
+(free plan: 100,000 row writes a day; one visit = one write). It falls back to the older KV namespace `VISITORS`
 (only 1,000 writes a day, which the site outgrew) and then to hits.sh. One-time setup:
 
 1. `npx wrangler d1 create sej-visitors` (or dashboard → Storage & Databases → D1 → Create).
