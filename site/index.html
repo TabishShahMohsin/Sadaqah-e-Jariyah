@@ -90,5 +90,8 @@ try { var t = localStorage.getItem('sej-theme'); if (t === 'light' || t === 'dar
 </div>
 
 <script src="/app.js"></script>
+<!-- Cloudflare Web Analytics (site sej.org.in, manual snippet: Pages custom domains don't get the automatic one).
+     A module script loads in parallel and runs after the page is parsed, so it never holds up the page. -->
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "8fc224eb31e04241b8cf2b336e818381"}'></script>
 </body>
 </html>
