@@ -78,7 +78,7 @@ function sectionRank(n) {
 const ENV = document.querySelector('meta[name="sej-env"]')?.content || 'production';
 const STAGING = ENV === 'staging';
 const FAST = !STAGING && /^(www\.)?sej\.org\.in$/.test(location.hostname) ? 'https://sadaqah-e-jariyah.pages.dev/' : '';
-const COURSE_RE = /^((?:[A-Z]{2,6}\d[0-9A-Z]\d{1,2}[A-Z]?|(?:DE|OE)-\d+)(?:-[A-Z]{2,6}\d[0-9A-Z]\d{1,2}[A-Z]?)*)_(.+)$/;
+const COURSE_RE = /^((?:[A-Z]{2,6}[\dX][0-9A-Z]\d{1,2}[A-Z]?|(?:DE|OE)-\d+)(?:-[A-Z]{2,6}[\dX][0-9A-Z]\d{1,2}[A-Z]?)*)_(.+)$/;
 function parseCourse(n) {
   const m = n.match(COURSE_RE);
   if (!m) return null;
@@ -593,7 +593,7 @@ function courseView(node) {
 function syllabusFallback(node) {
   const meta = S.pg?.courses?.[node.p] || {};
   const own = new Set([...(parseCourse(node.n)?.codes || []), ...(meta.codes || [])]);
-  const named = [...new Set(((meta.title || '') + ' ' + node.n).match(/[A-Z]{2,6}\d[0-9A-Z]\d{1,3}[A-Z]?/g) || [])].filter(c => !own.has(c));
+  const named = [...new Set(((meta.title || '') + ' ' + node.n).match(/[A-Z]{2,6}[\dX][0-9A-Z]\d{1,3}[A-Z]?/g) || [])].filter(c => !own.has(c));
   const byCode = c => S.courses.find(x => (parseCourse(x.n)?.codes || []).includes(c) || (S.pg?.courses?.[x.p]?.codes || []).includes(c));
   const theory = named.map(byCode).filter(Boolean)
     .map(c => ({ c, f: (c.d.find(d => d.n === 'Syllabus')?.f || []).filter(f => !/Old-Syllabus/.test(f.n)) })).filter(x => x.f.length);
@@ -1276,14 +1276,14 @@ function step(delta) {
 /* ── search ─────────────────────────────────────────── */
 // degrees are written many ways (B.Sc., B Sc, BSc, B.Sc.(Hons.)): all become one word, "bsc"
 const DEG = /\b([bm])\s*\.?\s*(p\s*\.?\s*ed|lib\s*\.?\s*i\s*\.?\s*sc|sc|tech|com|arch|ca|plan|phil|ba|ed|a|e)\b\.?/g;
-const norm = s => s.toLowerCase().replace(DEG, (_, a, b) => a + b.replace(/[^a-z]/g, '')).replace(/[_\-/.·()]+/g, ' ').replace(/\s+/g, ' ');
+const norm = s => s.toLowerCase().replace(/\bll\s*\.?\s*([bm])\b\.?/g, 'll$1').replace(DEG, (_, a, b) => a + b.replace(/[^a-z]/g, '')).replace(/\bba\s+llb\b/g, 'ballb ba llb').replace(/[_\-/.·()]+/g, ' ').replace(/\s+/g, ' ');
 const DEG_WORDS = { bsc: 'bachelor of science', msc: 'master of science', btech: 'bachelor of technology', mtech: 'master of technology',
   be: 'bachelor of engineering', bcom: 'bachelor of commerce', bba: 'bachelor of business administration', barch: 'bachelor of architecture',
   march: 'master of architecture', mplan: 'master of planning', mca: 'master of computer applications', bca: 'bachelor of computer applications',
   mbbs: 'bachelor of medicine', ma: 'master of arts', ba: 'bachelor of arts', bed: 'bachelor of education',
   med: 'master of education', bped: 'bachelor of physical education', mped: 'master of physical education',
   msw: 'master of social work', blibisc: 'bachelor of library science', mlibisc: 'master of library science',
-  itep: 'integrated teacher education', mba: 'master of business administration', mcom: 'master of commerce' };
+  itep: 'integrated teacher education', llb: 'bachelor of laws', llm: 'master of laws', mba: 'master of business administration', mcom: 'master of commerce' };
 let searchItems = null, results = [], active = 0;
 function buildSearch() {
   // programmes first-class: "bsc geo", "mtech vlsi", "mca", "bachelor of commerce" find the degree's page

@@ -20,7 +20,7 @@ SITE_URL = "https://sej.org.in"
 MANIFEST = ".seo-pages.json"  # the page folders written last time, so pages of moved folders don't linger
 SECTIONS = ["Syllabus", "Complete-Notes", "Unit-1", "Unit-2", "Unit-3", "Unit-4", "Unit-5", "PYQs-and-Assignments",
             "Manuals", "Records", "Books-and-Resources"]
-COURSE_RE = re.compile(r"^((?:[A-Z]{2,6}\d[0-9A-Z]\d{1,2}[A-Z]?|(?:DE|OE)-\d+)(?:-[A-Z]{2,6}\d[0-9A-Z]\d{1,2}[A-Z]?)*)_(.+)$")
+COURSE_RE = re.compile(r"^((?:[A-Z]{2,6}[\dX][0-9A-Z]\d{1,2}[A-Z]?|(?:DE|OE)-\d+)(?:-[A-Z]{2,6}[\dX][0-9A-Z]\d{1,2}[A-Z]?)*)_(.+)$")
 PROF = {"1": "1st", "2": "2nd", "3": "3rd", "4": "4th"}
 SPECIAL = {"contribute": ("Contribute notes and papers", "Share your notes, previous year papers or lab work with AMU students: drop the files and they are sorted into the right course."),
            "credits": ("Sources & credits", "Where every file in the archive came from, and the students and teachers who shared them."),

@@ -90,7 +90,10 @@
   "BA-Sociology": "B.A. (Hons.) · Sociology",
   "MA-Womens-Studies": "M.A. · Women's Studies",
   "MSW": "MSW · Master of Social Work",
-  "BA-Womens-Studies": "B.A. (Hons.) · Women's Studies"
+  "BA-Womens-Studies": "B.A. (Hons.) · Women's Studies",
+  "Faculty-of-Law": "Faculty of Law",
+  "BA-LLB": "B.A. LL.B. (Hons.) · Law",
+  "LLM": "LL.M. · Master of Laws"
  },
  "programmes": [
   {
@@ -18958,6 +18961,688 @@
    ],
    "published": true,
    "note": "Department of Advanced Centre for Women's Studies, B.A. (Hons.) Women's Studies, course structure effective 2023-24. Only this department's own courses are listed (major, minor, electives, generic and skill courses it teaches)."
+  },
+  {
+   "id": "ballb",
+   "degree": "B.A. LL.B. (Hons.)",
+   "name": "Law",
+   "short": "B.A. LL.B. (Hons.)",
+   "branch": "Faculty-of-Law/BA-LLB",
+   "semesters": {
+    "1": [
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem1/BLB101_History-I",
+      "c": "BLB101"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem1/BLB102_Political-Science-I",
+      "c": "BLB102"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem1/BLB103_Law-of-Torts-I",
+      "c": "BLB103"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem1/BLB104_Sociology-I",
+      "c": "BLB104"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem1/BLB105_Legal-Methods",
+      "c": "BLB105"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem1/BLB106_Legal-Language-I",
+      "c": "BLB106"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem1/BLB1V1_Viva-Voce",
+      "c": "BLB1V1"
+     }
+    ],
+    "2": [
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem2/BLB201_History-II",
+      "c": "BLB201"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem2/BLB202_Political-Science-II",
+      "c": "BLB202"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem2/BLB203_Law-of-Torts-of-Consumer-Protection-Act",
+      "c": "BLB203"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem2/BLB204_Sociology-II",
+      "c": "BLB204"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem2/BLB205_Law-of-Contract-I",
+      "c": "BLB205"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem2/BLB206_Legal-Language-II",
+      "c": "BLB206"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem2/BLB2V1_Viva-Voce",
+      "c": "BLB2V1"
+     }
+    ],
+    "3": [
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem3/BLB301_History-III-Legal-and-Constitutional-History-of-India",
+      "c": "BLB301"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem3/BLB302_Criminal-Law-I",
+      "c": "BLB302"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem3/BLB303_Economics-I",
+      "c": "BLB303"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem3/BLB304_Law-of-Contract-II",
+      "c": "BLB304"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem3/BLB305_Constitutional-Law-I",
+      "c": "BLB305"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem3/BLB306_Legal-Language-III",
+      "c": "BLB306"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem3/BLB3V1_Viva-Voce",
+      "c": "BLB3V1"
+     }
+    ],
+    "4": [
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem4/BLB401_Muslim-Law-I-Muslim-Law-Relating-to-Status",
+      "c": "BLB401"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem4/BLB402_Economics-II",
+      "c": "BLB402"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem4/BLB403_Constitutional-Law-II",
+      "c": "BLB403"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem4/BLB404_Business-Law-Sale-of-Goods-and-Partnership-Acts",
+      "c": "BLB404"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem4/BLB405_Criminal-Law-II",
+      "c": "BLB405"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem4/BLB406_Political-Science-III-International-Relations",
+      "c": "BLB406"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem4/BLB4V1_Viva-Voce",
+      "c": "BLB4V1"
+     }
+    ],
+    "5": [
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem5/BLB501_Muslim-Law-II-Muslim-Law-Relating-to-Property",
+      "c": "BLB501"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem5/BLB502_Hindu-Law-I",
+      "c": "BLB502"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem5/BLB503_Law-of-Evidence-I",
+      "c": "BLB503"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem5/BLB504_Legal-Theory-I",
+      "c": "BLB504"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem5/BLB505_Company-Law",
+      "c": "BLB505"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem5/LLB501_Public-International-Law",
+      "c": "LLB501"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem5/LLB502_Viva-Voce",
+      "c": "LLB502"
+     }
+    ],
+    "6": [
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem6/LLB601_Civil-Procedure-Code-and-Limitation-Law-I",
+      "c": "LLB601"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem6/LLB602_Hindu-Law-II",
+      "c": "LLB602"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem6/LLB603_Law-of-Evidence-II",
+      "c": "LLB603"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem6/LLB604_Legal-Theory-II",
+      "c": "LLB604"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem6/LLB605_Administrative-Law",
+      "c": "LLB605"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem6/LLB607_Sociology-III",
+      "c": "LLB607"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem6/LLB6V1_Viva-Voce",
+      "c": "LLB6V1"
+     }
+    ],
+    "7": [
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem7/LLB701_Civil-Procedure-Code-and-Limitation-Law-II",
+      "c": "LLB701"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem7/LLB702_Labour-Law-I",
+      "c": "LLB702"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem7/LLB703_Transfer-of-Property-Act-I",
+      "c": "LLB703"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem7/LLB704_Intellectual-Property-Rights",
+      "c": "LLB704"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem7/LLB705_Land-Laws-and-Rent-Control-Act-UP",
+      "c": "LLB705"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem7/LLB706_Land-Laws-and-Rent-Control-Act-JandK",
+      "c": "LLB706"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem7/LLB707_Land-Laws-and-Rent-Control-Act-Bihar",
+      "c": "LLB707"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem7/LLB708_Law-of-Insurance",
+      "c": "LLB708"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem7/LLB709_Criminology-and-Penology",
+      "c": "LLB709"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem7/LLB710_Competition-law",
+      "c": "LLB710"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem7/LLB711_Land-Laws-and-Rent-Control-Act-Delhi",
+      "c": "LLB711"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem7/LLB712_Land-Laws-and-Rent-Control-Act-Assam",
+      "c": "LLB712"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem7/LLB713_Land-Laws-and-Rent-Control-Act-West-Bengal",
+      "c": "LLB713"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem7/LLB714_Land-Laws-and-Rent-Control-Act-Orissa",
+      "c": "LLB714"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem7/LLB715_Land-Law-Haryana",
+      "c": "LLB715"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem7/LLB716_Land-Law-and-Rent-Control-Act-Kerala",
+      "c": "LLB716"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem7/LLB7V1_Viva-Voce",
+      "c": "LLB7V1"
+     }
+    ],
+    "8": [
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem8/LLB801_Criminal-Procedure-Code-I",
+      "c": "LLB801"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem8/LLB802_Labour-Law-II",
+      "c": "LLB802"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem8/LLB803_Transfer-of-Property-Act-II-and-Indian-Easement-Act",
+      "c": "LLB803"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem8/LLB804_Environmental-law",
+      "c": "LLB804"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem8/LLB805_International-Trade-Law",
+      "c": "LLB805"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem8/LLB806_Women-and-Law",
+      "c": "LLB806"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem8/LLB807_Consumer-Protection-law",
+      "c": "LLB807"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem8/LLB808_Animal-Protection-Laws",
+      "c": "LLB808"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem8/BLB809_Equity-and-Specific-Relief-Act",
+      "c": "BLB809"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem8/BLB810_Law-and-Development",
+      "c": "BLB810"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem8/BLB8V1_Viva-Voce",
+      "c": "BLB8V1"
+     }
+    ],
+    "9": [
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem9/BLB901_Criminal-Procedure-Code-II",
+      "c": "BLB901"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem9/BLB902_Human-Rights",
+      "c": "BLB902"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem9/BLB904_Alternate-Disputes-Redressal",
+      "c": "BLB904"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem9/BLB905_Health-Care-Law",
+      "c": "BLB905"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem9/BLB906_Media-and-Law",
+      "c": "BLB906"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem9/BLB908_Law-and-Poverty",
+      "c": "BLB908"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem9/BLB909_Legal-Remedies",
+      "c": "BLB909"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem9/BLB910_Pleading-Drafting-and-Conveyancing",
+      "c": "BLB910"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem9/BLB911_Cyber-Law",
+      "c": "BLB911"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem9/BLB912_Law-of-Taxation",
+      "c": "BLB912"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem9/BLB9V1_Viva-Voce",
+      "c": "BLB9V1"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem9/BLB9P1_Sessional-and-Project-Work",
+      "c": "BLB9P1"
+     }
+    ],
+    "10": [
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem10/BLBX01_Interpretation-of-Statutes",
+      "c": "BLBX01"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem10/BLBX02_Professional-Ethics",
+      "c": "BLBX02"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem10/BLBX03_Pleading-Drafting-and-Conveyancing",
+      "c": "BLBX03"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem10/BLBX04_Public-Interest-Lawyering-etc",
+      "c": "BLBX04"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem10/BLBX05_Insurance-Law",
+      "c": "BLBX05"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem10/BLBX06_Service-Law",
+      "c": "BLBX06"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem10/BLBX07_Conflict-of-Laws",
+      "c": "BLBX07"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem10/BLBX08_Economic-Laws",
+      "c": "BLBX08"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem10/BLBX09_Local-Laws",
+      "c": "BLBX09"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem10/BLBX10_Moot-Court-and-Practical-Training",
+      "c": "BLBX10"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem10/BLBX11_Legal-Training-Internship",
+      "c": "BLBX11"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem10/BLBX12_Local-Laws-Kerala",
+      "c": "BLBX12"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem10/BLBX13_Local-Laws-WB",
+      "c": "BLBX13"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem10/BLBXV1_Viva-Voce",
+      "c": "BLBXV1"
+     },
+     {
+      "p": "Faculty-of-Law/BA-LLB/Sem10/BLBXP1_Sessional-and-Project-Work",
+      "c": "BLBXP1"
+     }
+    ]
+   },
+   "official": [
+    "Faculty-of-Law/BA-LLB/_Curriculum/Official/BALLB_Law-five-year-integrated_Curriculum.pdf",
+    "Faculty-of-Law/BA-LLB/_Curriculum/Official/BALLB_Law-five-year-integrated_Syllabus.pdf",
+    "Faculty-of-Law/BA-LLB/_Curriculum/Official/BALLB_Law-five-year-integrated_Curriculum-2.pdf"
+   ],
+   "published": true,
+   "note": "Department of Law, five-year B.A. LL.B. (Hons.), ten semesters; also taught at the AMU Centres at Murshidabad and Malappuram. Course codes from the Controller of Examinations' CBCS list (2019-20), kept where the course is in today's syllabus (revised 2021). Semester VII-X electives include the state land laws."
+  },
+  {
+   "id": "llm",
+   "degree": "LL.M.",
+   "name": "Master of Laws",
+   "short": "LL.M.",
+   "branch": "Faculty-of-Law/LLM",
+   "semesters": {
+    "1": [
+     {
+      "p": "Faculty-of-Law/LLM/Sem1/LLM1005_Legal-Theory-and-Jurisprudence",
+      "c": "LLM1005"
+     },
+     {
+      "p": "Faculty-of-Law/LLM/Sem1/LLM1006_Indian-Constitutional-Law-and-Contemporary-Challenges",
+      "c": "LLM1006"
+     },
+     {
+      "p": "Faculty-of-Law/LLM/Sem1/LLM1007_Law-and-Social-Transformation",
+      "c": "LLM1007"
+     },
+     {
+      "p": "Faculty-of-Law/LLM/Sem1/LLM1008_Research-Methodology-and-Legal-Writing",
+      "c": "LLM1008"
+     }
+    ],
+    "2": [
+     {
+      "p": "Faculty-of-Law/LLM/Sem2/LLM2005_Research-Methodology-and-Quantitative-Research-Aptitude-Analysis-of-Statistical-Data-SPSS-and",
+      "c": "LLM2005"
+     },
+     {
+      "p": "Faculty-of-Law/LLM/Sem2/LLM2006_Comparative-Public-Law-and-Governance",
+      "c": "LLM2006"
+     },
+     {
+      "p": "Faculty-of-Law/LLM/Electives/LLM2007_International-Law-International-Organisations-and-Contemporary-Development",
+      "c": "LLM2007"
+     },
+     {
+      "p": "Faculty-of-Law/LLM/Electives/LLM2008_International-and-Comparative-Family-Law",
+      "c": "LLM2008"
+     },
+     {
+      "p": "Faculty-of-Law/LLM/Electives/LLM2009_International-Labour-Law",
+      "c": "LLM2009"
+     },
+     {
+      "p": "Faculty-of-Law/LLM/Electives/LLM2010_International-Criminal-Law",
+      "c": "LLM2010"
+     },
+     {
+      "p": "Faculty-of-Law/LLM/Electives/LLM2011_International-Corporate-Law-and-International-Organisations",
+      "c": "LLM2011"
+     },
+     {
+      "p": "Faculty-of-Law/LLM/Electives/LLM2012_International-IPRs-and-Governance",
+      "c": "LLM2012"
+     },
+     {
+      "p": "Faculty-of-Law/LLM/Electives/LLM2013_International-Environmental-Law-or-International-Climate-Change-Laws",
+      "c": "LLM2013"
+     },
+     {
+      "p": "Faculty-of-Law/LLM/Sem2/LLM2014_Judicial-Process-and-Justice-in-Globalising-World",
+      "c": "LLM2014"
+     }
+    ],
+    "3": [
+     {
+      "p": "Faculty-of-Law/LLM/Sem3/LLM3012_Muslim-Law-Relating-to-Status",
+      "c": "LLM3012"
+     },
+     {
+      "p": "Faculty-of-Law/LLM/Sem3/LLM3014_General-Principles-of-Hindu-Law-I",
+      "c": "LLM3014"
+     },
+     {
+      "p": "Faculty-of-Law/LLM/Sem3/LLM3025_Intellectual-Property-Rights",
+      "c": "LLM3025"
+     },
+     {
+      "p": "Faculty-of-Law/LLM/Sem3/LLM3051_Civil-Libertise",
+      "c": "LLM3051"
+     },
+     {
+      "p": "Faculty-of-Law/LLM/Sem3/LLM3054_American-Constitutional-Law-I",
+      "c": "LLM3054"
+     },
+     {
+      "p": "Faculty-of-Law/LLM/Sem3/LLM3056_Criminal-Justice-System-in-India",
+      "c": "LLM3056"
+     },
+     {
+      "p": "Faculty-of-Law/LLM/Sem3/LLM3057_Corporate-Frauds-and-Enforcement",
+      "c": "LLM3057"
+     },
+     {
+      "p": "Faculty-of-Law/LLM/Sem3/LLM3058_Penology-and-Victimology",
+      "c": "LLM3058"
+     },
+     {
+      "p": "Faculty-of-Law/LLM/Sem3/LLM3059_Criminal-Law-in-India",
+      "c": "LLM3059"
+     },
+     {
+      "p": "Faculty-of-Law/LLM/Sem3/LLM3060_International-Trade-Law",
+      "c": "LLM3060"
+     },
+     {
+      "p": "Faculty-of-Law/LLM/Sem3/LLM3061_Company-Law",
+      "c": "LLM3061"
+     },
+     {
+      "p": "Faculty-of-Law/LLM/Sem3/LLM3062_Law-of-Contract",
+      "c": "LLM3062"
+     },
+     {
+      "p": "Faculty-of-Law/LLM/Sem3/LLM3063_Islamic-Jurisprudence-and-Legal-System",
+      "c": "LLM3063"
+     },
+     {
+      "p": "Faculty-of-Law/LLM/Sem3/LLM3064_Muslim-Law-Relating-to-Property-I",
+      "c": "LLM3064"
+     },
+     {
+      "p": "Faculty-of-Law/LLM/Sem3/LLM3066_Indian-Administrative-Law-I",
+      "c": "LLM3066"
+     },
+     {
+      "p": "Faculty-of-Law/LLM/Sem3/LLM3067_English-Constitutional-Law-I",
+      "c": "LLM3067"
+     },
+     {
+      "p": "Faculty-of-Law/LLM/Sem3/LLM3068_Industrial-Relations-Law",
+      "c": "LLM3068"
+     },
+     {
+      "p": "Faculty-of-Law/LLM/Sem3/LLM3069_Social-Security-Laws",
+      "c": "LLM3069"
+     },
+     {
+      "p": "Faculty-of-Law/LLM/Sem3/LLM3070_Wages-Bonus-and-Remuneration-Law",
+      "c": "LLM3070"
+     },
+     {
+      "p": "Faculty-of-Law/LLM/Sem3/LLM3071_International-Environmental-Law",
+      "c": "LLM3071"
+     }
+    ],
+    "4": [
+     {
+      "p": "Faculty-of-Law/LLM/Sem4/LLM4012_Islamic-Criminal-Law",
+      "c": "LLM4012"
+     },
+     {
+      "p": "Faculty-of-Law/LLM/Sem4/LLM4013_Muslim-Law-Relating-to-Property-II",
+      "c": "LLM4013"
+     },
+     {
+      "p": "Faculty-of-Law/LLM/Sem4/LLM4014_General-Principal-of-Hindu-Law-II",
+      "c": "LLM4014"
+     },
+     {
+      "p": "Faculty-of-Law/LLM/Sem4/LLM4054_American-Constitutional-Law-II",
+      "c": "LLM4054"
+     },
+     {
+      "p": "Faculty-of-Law/LLM/Sem4/LLM4055_Comparative-Criminal-Law",
+      "c": "LLM4055"
+     },
+     {
+      "p": "Faculty-of-Law/LLM/Sem4/LLM4056_Forensic-Crimes-and-Criminology",
+      "c": "LLM4056"
+     },
+     {
+      "p": "Faculty-of-Law/LLM/Sem4/LLM4057_Cyber-Crimes-and-Cyber-Forensics",
+      "c": "LLM4057"
+     },
+     {
+      "p": "Faculty-of-Law/LLM/Sem4/LLM4058_Competiton-Law",
+      "c": "LLM4058"
+     },
+     {
+      "p": "Faculty-of-Law/LLM/Sem4/LLM4059_Security-and-Insolvency-Laws-in-India",
+      "c": "LLM4059"
+     },
+     {
+      "p": "Faculty-of-Law/LLM/Sem4/LLM4060_Energy-Law",
+      "c": "LLM4060"
+     },
+     {
+      "p": "Faculty-of-Law/LLM/Sem4/LLM4061_Law-of-Electronic-Contracts-and-E-Commerce",
+      "c": "LLM4061"
+     },
+     {
+      "p": "Faculty-of-Law/LLM/Sem4/LLM4062_Comparative-Family-Law",
+      "c": "LLM4062"
+     },
+     {
+      "p": "Faculty-of-Law/LLM/Sem4/LLM4063_Dispute-Resolution-in-Family-Law",
+      "c": "LLM4063"
+     },
+     {
+      "p": "Faculty-of-Law/LLM/Sem4/LLM4064_Civil-Liberties-II",
+      "c": "LLM4064"
+     },
+     {
+      "p": "Faculty-of-Law/LLM/Sem4/LLM4065_Indian-Administrative-Law-II",
+      "c": "LLM4065"
+     },
+     {
+      "p": "Faculty-of-Law/LLM/Sem4/LLM4066_English-Constitutional-Law-II",
+      "c": "LLM4066"
+     },
+     {
+      "p": "Faculty-of-Law/LLM/Sem4/LLM4067_Employment-and-Compensation-Law",
+      "c": "LLM4067"
+     },
+     {
+      "p": "Faculty-of-Law/LLM/Sem4/LLM4068_Social-Security-for-Contract-Unorganised-and-Migrant-Labours",
+      "c": "LLM4068"
+     },
+     {
+      "p": "Faculty-of-Law/LLM/Sem4/LLM4069_Industrial-and-Pollution-Law",
+      "c": "LLM4069"
+     },
+     {
+      "p": "Faculty-of-Law/LLM/Sem4/LLM4070_Industrial-Safety-and-Disaster-Law",
+      "c": "LLM4070"
+     },
+     {
+      "p": "Faculty-of-Law/LLM/Sem4/LLM4079_Environment-and-Pollution-Control-Laws",
+      "c": "LLM4079"
+     },
+     {
+      "p": "Faculty-of-Law/LLM/Sem4/LLM4080_Environment-and-Business",
+      "c": "LLM4080"
+     },
+     {
+      "p": "Faculty-of-Law/LLM/Sem4/LLM4081_Law-Relating-to-International-Commercial-Arbitration",
+      "c": "LLM4081"
+     }
+    ]
+   },
+   "official": [
+    "Faculty-of-Law/LLM/_Curriculum/Official/LLM_Master-of-Laws_Curriculum.pdf",
+    "Faculty-of-Law/LLM/_Curriculum/Official/LLM_Master-of-Laws_Syllabus.pdf",
+    "Faculty-of-Law/LLM/_Curriculum/Official/LLM_Master-of-Laws_Syllabus-2.pdf",
+    "Faculty-of-Law/LLM/_Curriculum/Official/LLM_Master-of-Laws_Syllabus-3.pdf",
+    "Faculty-of-Law/LLM/_Curriculum/Official/LLM_Master-of-Laws_Syllabus-4.pdf",
+    "Faculty-of-Law/LLM/_Curriculum/Official/LLM_Master-of-Laws_Syllabus-5.pdf",
+    "Faculty-of-Law/LLM/_Curriculum/Official/LLM_Master-of-Laws_Syllabus-6.pdf",
+    "Faculty-of-Law/LLM/_Curriculum/Official/LLM_Master-of-Laws_Syllabus-7.pdf",
+    "Faculty-of-Law/LLM/_Curriculum/Official/LLM_Master-of-Laws_Syllabus-8.pdf"
+   ],
+   "published": true,
+   "note": "Department of Law, two-year LL.M., four semesters, from the Controller of Examinations' paper list. Semester III-IV papers are the specialisation groups (Constitutional, Criminal, Family, Labour, Commercial Law); sessional work and viva papers are not listed."
   }
  ],
  "courses": {
@@ -77294,6 +77979,2162 @@
    "progs": {
     "ba-womens": [
      8
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem1/BLB101_History-I": {
+   "title": "History - I",
+   "codes": [
+    "BLB101"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem1/BLB102_Political-Science-I": {
+   "title": "Political Science - I",
+   "codes": [
+    "BLB102"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem1/BLB103_Law-of-Torts-I": {
+   "title": "Law of Torts - I",
+   "codes": [
+    "BLB103"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem1/BLB104_Sociology-I": {
+   "title": "Sociology - I",
+   "codes": [
+    "BLB104"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem1/BLB105_Legal-Methods": {
+   "title": "Legal Methods",
+   "codes": [
+    "BLB105"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem1/BLB106_Legal-Language-I": {
+   "title": "Legal Language-I",
+   "codes": [
+    "BLB106"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem1/BLB1V1_Viva-Voce": {
+   "title": "Viva-Voce",
+   "codes": [
+    "BLB1V1"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem2/BLB201_History-II": {
+   "title": "History - II",
+   "codes": [
+    "BLB201"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem2/BLB202_Political-Science-II": {
+   "title": "Political Science- II",
+   "codes": [
+    "BLB202"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem2/BLB203_Law-of-Torts-of-Consumer-Protection-Act": {
+   "title": "Law of Torts of Consumer Protection Act",
+   "codes": [
+    "BLB203"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem2/BLB204_Sociology-II": {
+   "title": "Sociology- II",
+   "codes": [
+    "BLB204"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem2/BLB205_Law-of-Contract-I": {
+   "title": "Law of Contract-I",
+   "codes": [
+    "BLB205"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem2/BLB206_Legal-Language-II": {
+   "title": "Legal Language-II",
+   "codes": [
+    "BLB206"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem2/BLB2V1_Viva-Voce": {
+   "title": "Viva-Voce",
+   "codes": [
+    "BLB2V1"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem3/BLB301_History-III-Legal-and-Constitutional-History-of-India": {
+   "title": "History - III (Legal & Constitutional History of India)",
+   "codes": [
+    "BLB301"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem3/BLB302_Criminal-Law-I": {
+   "title": "Criminal Law - I",
+   "codes": [
+    "BLB302"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem3/BLB303_Economics-I": {
+   "title": "Economics - I",
+   "codes": [
+    "BLB303"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem3/BLB304_Law-of-Contract-II": {
+   "title": "Law of Contract - II",
+   "codes": [
+    "BLB304"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem3/BLB305_Constitutional-Law-I": {
+   "title": "Constitutional Law - I",
+   "codes": [
+    "BLB305"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem3/BLB306_Legal-Language-III": {
+   "title": "Legal Language - III",
+   "codes": [
+    "BLB306"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem3/BLB3V1_Viva-Voce": {
+   "title": "Viva-Voce",
+   "codes": [
+    "BLB3V1"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem4/BLB401_Muslim-Law-I-Muslim-Law-Relating-to-Status": {
+   "title": "Muslim Law - I (Muslim Law Relating to Status)",
+   "codes": [
+    "BLB401"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     4
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem4/BLB402_Economics-II": {
+   "title": "Economics - II",
+   "codes": [
+    "BLB402"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     4
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem4/BLB403_Constitutional-Law-II": {
+   "title": "Constitutional Law - II",
+   "codes": [
+    "BLB403"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     4
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem4/BLB404_Business-Law-Sale-of-Goods-and-Partnership-Acts": {
+   "title": "Business Law (Sale of Goods & Partnership Acts)",
+   "codes": [
+    "BLB404"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     4
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem4/BLB405_Criminal-Law-II": {
+   "title": "Criminal Law - II",
+   "codes": [
+    "BLB405"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     4
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem4/BLB406_Political-Science-III-International-Relations": {
+   "title": "Political Science - III (International Relations)",
+   "codes": [
+    "BLB406"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     4
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem4/BLB4V1_Viva-Voce": {
+   "title": "Viva-Voce",
+   "codes": [
+    "BLB4V1"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     4
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem5/BLB501_Muslim-Law-II-Muslim-Law-Relating-to-Property": {
+   "title": "Muslim Law - II (Muslim Law Relating to Property)",
+   "codes": [
+    "BLB501"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     5
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem5/BLB503_Law-of-Evidence-I": {
+   "title": "Law of Evidence - I",
+   "codes": [
+    "BLB503"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     5
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem5/BLB504_Legal-Theory-I": {
+   "title": "Legal Theory - I",
+   "codes": [
+    "BLB504"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     5
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem5/BLB505_Company-Law": {
+   "title": "Company Law",
+   "codes": [
+    "BLB505"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     5
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem5/LLB501_Public-International-Law": {
+   "title": "Public International Law",
+   "codes": [
+    "LLB501"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     5
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem5/LLB502_Viva-Voce": {
+   "title": "Viva-Voce",
+   "codes": [
+    "LLB502"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     5
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem6/LLB601_Civil-Procedure-Code-and-Limitation-Law-I": {
+   "title": "Civil Procedure Code & Limitation Law-I",
+   "codes": [
+    "LLB601"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     6
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem6/LLB602_Hindu-Law-II": {
+   "title": "Hindu Law - II",
+   "codes": [
+    "LLB602"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     6
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem6/LLB603_Law-of-Evidence-II": {
+   "title": "Law of Evidence - II",
+   "codes": [
+    "LLB603"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     6
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem6/LLB604_Legal-Theory-II": {
+   "title": "Legal Theory - II",
+   "codes": [
+    "LLB604"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     6
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem6/LLB605_Administrative-Law": {
+   "title": "Administrative Law",
+   "codes": [
+    "LLB605"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     6
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem6/LLB607_Sociology-III": {
+   "title": "Sociology - III",
+   "codes": [
+    "LLB607"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     6
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem6/LLB6V1_Viva-Voce": {
+   "title": "Viva-Voce",
+   "codes": [
+    "LLB6V1"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     6
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem7/LLB701_Civil-Procedure-Code-and-Limitation-Law-II": {
+   "title": "Civil Procedure Code & Limitation Law-II",
+   "codes": [
+    "LLB701"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     7
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem7/LLB702_Labour-Law-I": {
+   "title": "Labour Law - I",
+   "codes": [
+    "LLB702"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     7
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem7/LLB703_Transfer-of-Property-Act-I": {
+   "title": "Transfer of Property Act - I",
+   "codes": [
+    "LLB703"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     7
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem7/LLB704_Intellectual-Property-Rights": {
+   "title": "Intellectual Property Rights",
+   "codes": [
+    "LLB704"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     7
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem7/LLB705_Land-Laws-and-Rent-Control-Act-UP": {
+   "title": "Land Laws & Rent Control Act UP",
+   "codes": [
+    "LLB705"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     7
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem7/LLB706_Land-Laws-and-Rent-Control-Act-JandK": {
+   "title": "Land Laws & Rent Control Act J&K",
+   "codes": [
+    "LLB706"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     7
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem7/LLB707_Land-Laws-and-Rent-Control-Act-Bihar": {
+   "title": "Land Laws & Rent Control Act Bihar",
+   "codes": [
+    "LLB707"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     7
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem7/LLB708_Law-of-Insurance": {
+   "title": "Law of Insurance",
+   "codes": [
+    "LLB708"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     7
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem7/LLB709_Criminology-and-Penology": {
+   "title": "Criminology and Penology",
+   "codes": [
+    "LLB709"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     7
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem7/LLB710_Competition-law": {
+   "title": "Competition law",
+   "codes": [
+    "LLB710"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     7
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem7/LLB711_Land-Laws-and-Rent-Control-Act-Delhi": {
+   "title": "Land Laws & Rent Control Act, Delhi",
+   "codes": [
+    "LLB711"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     7
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem7/LLB712_Land-Laws-and-Rent-Control-Act-Assam": {
+   "title": "Land Laws & Rent Control Act, Assam",
+   "codes": [
+    "LLB712"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     7
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem7/LLB713_Land-Laws-and-Rent-Control-Act-West-Bengal": {
+   "title": "Land Laws & Rent Control Act, West Bengal",
+   "codes": [
+    "LLB713"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     7
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem7/LLB714_Land-Laws-and-Rent-Control-Act-Orissa": {
+   "title": "Land Laws & Rent Control Act, Orissa",
+   "codes": [
+    "LLB714"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     7
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem7/LLB715_Land-Law-Haryana": {
+   "title": "Land Law Haryana",
+   "codes": [
+    "LLB715"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     7
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem7/LLB716_Land-Law-and-Rent-Control-Act-Kerala": {
+   "title": "Land Law & Rent Control Act, Kerala",
+   "codes": [
+    "LLB716"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     7
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem7/LLB7V1_Viva-Voce": {
+   "title": "Viva-Voce",
+   "codes": [
+    "LLB7V1"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     7
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem8/LLB801_Criminal-Procedure-Code-I": {
+   "title": "Criminal Procedure Code-I",
+   "codes": [
+    "LLB801"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     8
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem8/LLB802_Labour-Law-II": {
+   "title": "Labour Law - II",
+   "codes": [
+    "LLB802"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     8
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem8/LLB803_Transfer-of-Property-Act-II-and-Indian-Easement-Act": {
+   "title": "Transfer of Property Act - II & Indian Easement Act",
+   "codes": [
+    "LLB803"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     8
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem8/LLB804_Environmental-law": {
+   "title": "Environmental law",
+   "codes": [
+    "LLB804"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     8
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem8/LLB805_International-Trade-Law": {
+   "title": "International Trade Law",
+   "codes": [
+    "LLB805"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     8
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem8/LLB806_Women-and-Law": {
+   "title": "Women & Law",
+   "codes": [
+    "LLB806"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     8
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem8/LLB807_Consumer-Protection-law": {
+   "title": "Consumer Protection law",
+   "codes": [
+    "LLB807"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     8
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem8/LLB808_Animal-Protection-Laws": {
+   "title": "Animal Protection Laws",
+   "codes": [
+    "LLB808"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     8
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem8/BLB809_Equity-and-Specific-Relief-Act": {
+   "title": "Equity & Specific Relief Act",
+   "codes": [
+    "BLB809"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     8
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem8/BLB810_Law-and-Development": {
+   "title": "Law and Development",
+   "codes": [
+    "BLB810"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     8
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem8/BLB8V1_Viva-Voce": {
+   "title": "Viva-Voce",
+   "codes": [
+    "BLB8V1"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     8
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem9/BLB901_Criminal-Procedure-Code-II": {
+   "title": "Criminal Procedure Code II",
+   "codes": [
+    "BLB901"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     9
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem9/BLB902_Human-Rights": {
+   "title": "Human Rights",
+   "codes": [
+    "BLB902"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     9
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem9/BLB904_Alternate-Disputes-Redressal": {
+   "title": "Alternate Disputes Redressal",
+   "codes": [
+    "BLB904"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     9
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem9/BLB905_Health-Care-Law": {
+   "title": "Health Care Law",
+   "codes": [
+    "BLB905"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     9
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem9/BLB906_Media-and-Law": {
+   "title": "Media & Law",
+   "codes": [
+    "BLB906"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     9
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem9/BLB908_Law-and-Poverty": {
+   "title": "Law & Poverty",
+   "codes": [
+    "BLB908"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     9
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem9/BLB909_Legal-Remedies": {
+   "title": "Legal Remedies",
+   "codes": [
+    "BLB909"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     9
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem9/BLB910_Pleading-Drafting-and-Conveyancing": {
+   "title": "Pleading, Drafting & Conveyancing",
+   "codes": [
+    "BLB910"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     9
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem9/BLB911_Cyber-Law": {
+   "title": "Cyber Law",
+   "codes": [
+    "BLB911"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     9
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem9/BLB912_Law-of-Taxation": {
+   "title": "Law of Taxation",
+   "codes": [
+    "BLB912"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     9
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem9/BLB9V1_Viva-Voce": {
+   "title": "Viva-Voce",
+   "codes": [
+    "BLB9V1"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     9
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem9/BLB9P1_Sessional-and-Project-Work": {
+   "title": "Sessional & Project Work",
+   "codes": [
+    "BLB9P1"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     9
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem10/BLBX01_Interpretation-of-Statutes": {
+   "title": "Interpretation of Statutes",
+   "codes": [
+    "BLBX01"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     10
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem10/BLBX02_Professional-Ethics": {
+   "title": "Professional Ethics",
+   "codes": [
+    "BLBX02"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     10
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem10/BLBX03_Pleading-Drafting-and-Conveyancing": {
+   "title": "Pleading, Drafting & Conveyancing",
+   "codes": [
+    "BLBX03"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     10
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem10/BLBX04_Public-Interest-Lawyering-etc": {
+   "title": "Public Interest Lawyering etc",
+   "codes": [
+    "BLBX04"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     10
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem10/BLBX05_Insurance-Law": {
+   "title": "Insurance Law",
+   "codes": [
+    "BLBX05"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     10
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem10/BLBX06_Service-Law": {
+   "title": "Service Law",
+   "codes": [
+    "BLBX06"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     10
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem10/BLBX07_Conflict-of-Laws": {
+   "title": "Conflict of Laws",
+   "codes": [
+    "BLBX07"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     10
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem10/BLBX08_Economic-Laws": {
+   "title": "Economic Laws",
+   "codes": [
+    "BLBX08"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     10
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem10/BLBX09_Local-Laws": {
+   "title": "Local Laws",
+   "codes": [
+    "BLBX09"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     10
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem10/BLBX10_Moot-Court-and-Practical-Training": {
+   "title": "Moot Court & Practical Training",
+   "codes": [
+    "BLBX10"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     10
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem10/BLBX11_Legal-Training-Internship": {
+   "title": "Legal Training (Internship)",
+   "codes": [
+    "BLBX11"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     10
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem10/BLBX12_Local-Laws-Kerala": {
+   "title": "Local Laws (Kerala)",
+   "codes": [
+    "BLBX12"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     10
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem10/BLBX13_Local-Laws-WB": {
+   "title": "Local Laws (WB)",
+   "codes": [
+    "BLBX13"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     10
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem10/BLBXV1_Viva-Voce": {
+   "title": "Viva Voce",
+   "codes": [
+    "BLBXV1"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     10
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem10/BLBXP1_Sessional-and-Project-Work": {
+   "title": "Sessional & Project Work",
+   "codes": [
+    "BLBXP1"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     10
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/LLM/Sem1/LLM1005_Legal-Theory-and-Jurisprudence": {
+   "title": "Legal Theory and Jurisprudence",
+   "codes": [
+    "LLM1005"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "llm": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/LLM/Sem1/LLM1006_Indian-Constitutional-Law-and-Contemporary-Challenges": {
+   "title": "Indian Constitutional Law & Contemporary Challenges",
+   "codes": [
+    "LLM1006"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "llm": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/LLM/Sem1/LLM1007_Law-and-Social-Transformation": {
+   "title": "Law and Social Transformation",
+   "codes": [
+    "LLM1007"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "llm": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/LLM/Sem1/LLM1008_Research-Methodology-and-Legal-Writing": {
+   "title": "Research Methodology and Legal Writing",
+   "codes": [
+    "LLM1008"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "llm": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/LLM/Sem2/LLM2005_Research-Methodology-and-Quantitative-Research-Aptitude-Analysis-of-Statistical-Data-SPSS-and": {
+   "title": "Research Methodology & Quantitative Research Aptitude (Analysis of Statistical Data, SPSS & Statistical Package for Social Sciences)",
+   "codes": [
+    "LLM2005"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "llm": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/LLM/Sem2/LLM2006_Comparative-Public-Law-and-Governance": {
+   "title": "Comparative Public Law & Governance",
+   "codes": [
+    "LLM2006"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "llm": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/LLM/Electives/LLM2007_International-Law-International-Organisations-and-Contemporary-Development": {
+   "title": "International Law, International Organisations & Contemporary Development",
+   "codes": [
+    "LLM2007"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "llm": [
+     2
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Law/LLM/Electives/LLM2008_International-and-Comparative-Family-Law": {
+   "title": "International & Comparative Family Law",
+   "codes": [
+    "LLM2008"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "llm": [
+     2
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Law/LLM/Electives/LLM2009_International-Labour-Law": {
+   "title": "International Labour Law",
+   "codes": [
+    "LLM2009"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "llm": [
+     2
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Law/LLM/Electives/LLM2010_International-Criminal-Law": {
+   "title": "International Criminal Law",
+   "codes": [
+    "LLM2010"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "llm": [
+     2
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Law/LLM/Electives/LLM2011_International-Corporate-Law-and-International-Organisations": {
+   "title": "International Corporate Law & International Organisations",
+   "codes": [
+    "LLM2011"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "llm": [
+     2
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Law/LLM/Electives/LLM2012_International-IPRs-and-Governance": {
+   "title": "International IPRs & Governance",
+   "codes": [
+    "LLM2012"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "llm": [
+     2
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Law/LLM/Electives/LLM2013_International-Environmental-Law-or-International-Climate-Change-Laws": {
+   "title": "International Environmental Law or International Climate Change Laws",
+   "codes": [
+    "LLM2013"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "llm": [
+     2
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Law/LLM/Sem2/LLM2014_Judicial-Process-and-Justice-in-Globalising-World": {
+   "title": "Judicial Process & Justice in Globalising World",
+   "codes": [
+    "LLM2014"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "llm": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/LLM/Sem3/LLM3012_Muslim-Law-Relating-to-Status": {
+   "title": "Muslim Law Relating to Status",
+   "codes": [
+    "LLM3012"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "llm": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/LLM/Sem3/LLM3014_General-Principles-of-Hindu-Law-I": {
+   "title": "General Principles of Hindu Law-I",
+   "codes": [
+    "LLM3014"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "llm": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/LLM/Sem3/LLM3025_Intellectual-Property-Rights": {
+   "title": "Intellectual Property Rights",
+   "codes": [
+    "LLM3025"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "llm": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/LLM/Sem3/LLM3051_Civil-Libertise": {
+   "title": "Civil Libertise",
+   "codes": [
+    "LLM3051"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "llm": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/LLM/Sem3/LLM3054_American-Constitutional-Law-I": {
+   "title": "American Constitutional Law-I",
+   "codes": [
+    "LLM3054"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "llm": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/LLM/Sem3/LLM3056_Criminal-Justice-System-in-India": {
+   "title": "Criminal Justice System in India",
+   "codes": [
+    "LLM3056"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "llm": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/LLM/Sem3/LLM3057_Corporate-Frauds-and-Enforcement": {
+   "title": "Corporate Frauds & Enforcement",
+   "codes": [
+    "LLM3057"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "llm": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/LLM/Sem3/LLM3058_Penology-and-Victimology": {
+   "title": "Penology & Victimology",
+   "codes": [
+    "LLM3058"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "llm": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/LLM/Sem3/LLM3059_Criminal-Law-in-India": {
+   "title": "Criminal Law in India",
+   "codes": [
+    "LLM3059"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "llm": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/LLM/Sem3/LLM3060_International-Trade-Law": {
+   "title": "International Trade Law",
+   "codes": [
+    "LLM3060"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "llm": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/LLM/Sem3/LLM3061_Company-Law": {
+   "title": "Company Law",
+   "codes": [
+    "LLM3061"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "llm": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/LLM/Sem3/LLM3062_Law-of-Contract": {
+   "title": "Law of Contract",
+   "codes": [
+    "LLM3062"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "llm": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/LLM/Sem3/LLM3063_Islamic-Jurisprudence-and-Legal-System": {
+   "title": "Islamic Jurisprudence and Legal System",
+   "codes": [
+    "LLM3063"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "llm": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/LLM/Sem3/LLM3064_Muslim-Law-Relating-to-Property-I": {
+   "title": "Muslim Law Relating to Property-I",
+   "codes": [
+    "LLM3064"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "llm": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/LLM/Sem3/LLM3066_Indian-Administrative-Law-I": {
+   "title": "Indian Administrative Law-I",
+   "codes": [
+    "LLM3066"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "llm": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/LLM/Sem3/LLM3067_English-Constitutional-Law-I": {
+   "title": "English Constitutional Law-I",
+   "codes": [
+    "LLM3067"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "llm": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/LLM/Sem3/LLM3068_Industrial-Relations-Law": {
+   "title": "Industrial Relations Law",
+   "codes": [
+    "LLM3068"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "llm": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/LLM/Sem3/LLM3069_Social-Security-Laws": {
+   "title": "Social Security Laws",
+   "codes": [
+    "LLM3069"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "llm": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/LLM/Sem3/LLM3070_Wages-Bonus-and-Remuneration-Law": {
+   "title": "Wages, Bonus & Remuneration Law",
+   "codes": [
+    "LLM3070"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "llm": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/LLM/Sem3/LLM3071_International-Environmental-Law": {
+   "title": "International Environmental Law",
+   "codes": [
+    "LLM3071"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "llm": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/LLM/Sem4/LLM4012_Islamic-Criminal-Law": {
+   "title": "Islamic Criminal Law",
+   "codes": [
+    "LLM4012"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "llm": [
+     4
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/LLM/Sem4/LLM4013_Muslim-Law-Relating-to-Property-II": {
+   "title": "Muslim Law Relating to Property-II",
+   "codes": [
+    "LLM4013"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "llm": [
+     4
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/LLM/Sem4/LLM4014_General-Principal-of-Hindu-Law-II": {
+   "title": "General Principal of Hindu Law-II",
+   "codes": [
+    "LLM4014"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "llm": [
+     4
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/LLM/Sem4/LLM4054_American-Constitutional-Law-II": {
+   "title": "American Constitutional Law-II",
+   "codes": [
+    "LLM4054"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "llm": [
+     4
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/LLM/Sem4/LLM4055_Comparative-Criminal-Law": {
+   "title": "Comparative Criminal Law",
+   "codes": [
+    "LLM4055"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "llm": [
+     4
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/LLM/Sem4/LLM4056_Forensic-Crimes-and-Criminology": {
+   "title": "Forensic Crimes & Criminology",
+   "codes": [
+    "LLM4056"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "llm": [
+     4
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/LLM/Sem4/LLM4057_Cyber-Crimes-and-Cyber-Forensics": {
+   "title": "Cyber Crimes & Cyber Forensics",
+   "codes": [
+    "LLM4057"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "llm": [
+     4
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/LLM/Sem4/LLM4058_Competiton-Law": {
+   "title": "Competiton Law",
+   "codes": [
+    "LLM4058"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "llm": [
+     4
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/LLM/Sem4/LLM4059_Security-and-Insolvency-Laws-in-India": {
+   "title": "Security & Insolvency Laws in India",
+   "codes": [
+    "LLM4059"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "llm": [
+     4
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/LLM/Sem4/LLM4060_Energy-Law": {
+   "title": "Energy Law",
+   "codes": [
+    "LLM4060"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "llm": [
+     4
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/LLM/Sem4/LLM4061_Law-of-Electronic-Contracts-and-E-Commerce": {
+   "title": "Law of Electronic Contracts & E-Commerce",
+   "codes": [
+    "LLM4061"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "llm": [
+     4
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/LLM/Sem4/LLM4062_Comparative-Family-Law": {
+   "title": "Comparative Family Law",
+   "codes": [
+    "LLM4062"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "llm": [
+     4
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/LLM/Sem4/LLM4063_Dispute-Resolution-in-Family-Law": {
+   "title": "Dispute Resolution in Family Law",
+   "codes": [
+    "LLM4063"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "llm": [
+     4
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/LLM/Sem4/LLM4064_Civil-Liberties-II": {
+   "title": "Civil Liberties-II",
+   "codes": [
+    "LLM4064"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "llm": [
+     4
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/LLM/Sem4/LLM4065_Indian-Administrative-Law-II": {
+   "title": "Indian Administrative Law-II",
+   "codes": [
+    "LLM4065"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "llm": [
+     4
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/LLM/Sem4/LLM4066_English-Constitutional-Law-II": {
+   "title": "English Constitutional Law-II",
+   "codes": [
+    "LLM4066"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "llm": [
+     4
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/LLM/Sem4/LLM4067_Employment-and-Compensation-Law": {
+   "title": "Employment & Compensation Law",
+   "codes": [
+    "LLM4067"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "llm": [
+     4
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/LLM/Sem4/LLM4068_Social-Security-for-Contract-Unorganised-and-Migrant-Labours": {
+   "title": "Social Security for Contract, Unorganised & Migrant Labours",
+   "codes": [
+    "LLM4068"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "llm": [
+     4
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/LLM/Sem4/LLM4069_Industrial-and-Pollution-Law": {
+   "title": "Industrial & Pollution Law",
+   "codes": [
+    "LLM4069"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "llm": [
+     4
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/LLM/Sem4/LLM4070_Industrial-Safety-and-Disaster-Law": {
+   "title": "Industrial Safety & Disaster Law",
+   "codes": [
+    "LLM4070"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "llm": [
+     4
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/LLM/Sem4/LLM4079_Environment-and-Pollution-Control-Laws": {
+   "title": "Environment & Pollution Control Laws",
+   "codes": [
+    "LLM4079"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "llm": [
+     4
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/LLM/Sem4/LLM4080_Environment-and-Business": {
+   "title": "Environment & Business",
+   "codes": [
+    "LLM4080"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "llm": [
+     4
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/LLM/Sem4/LLM4081_Law-Relating-to-International-Commercial-Arbitration": {
+   "title": "Law Relating to International Commercial Arbitration",
+   "codes": [
+    "LLM4081"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "llm": [
+     4
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Law/BA-LLB/Sem5/BLB502_Hindu-Law-I": {
+   "title": "Hindu Law-I",
+   "codes": [
+    "BLB502"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ballb": [
+     5
     ]
    },
    "kind": "core"

@@ -128,7 +128,7 @@ def credit_contributor(sid, paths, who=None):
         return
     courses = []
     for p in paths:
-        m = re.search(r"/([A-Z]{2,6}\d[0-9A-Z]\d{1,2}[A-Z]?(?:-[A-Z]{2,6}\d[0-9A-Z]\d{1,2}[A-Z]?)*)_([^/]+)/", p)
+        m = re.search(r"/([A-Z]{2,6}[\dX][0-9A-Z]\d{1,2}[A-Z]?(?:-[A-Z]{2,6}[\dX][0-9A-Z]\d{1,2}[A-Z]?)*)_([^/]+)/", p)
         if m:
             c = f"{m.group(2).replace('-', ' ')} ({m.group(1).split('-')[0]})"
             if c not in courses:

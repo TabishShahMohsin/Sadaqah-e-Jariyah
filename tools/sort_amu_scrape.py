@@ -113,11 +113,17 @@ DEPT_PROGS = {"Physics": ["bsc-physics", "msc-physics"], "Chemistry": ["bsc-chem
               "Mass Communication": ["ma-masscomm"], "Physical Education": ["bped", "mped"],
               "Political Science": ["ba-polsci", "ma-polsci", "ma-pubadmin", "ma-humanrights"],
               "Psychology": ["ba-psychology", "ma-psychology"], "Social Work": ["ba-socialwork", "msw"],
-              "Sociology": ["ba-sociology", "ma-sociology"], "Advanced Centre for Women's Studies": ["ba-womens", "ma-womens"]}
+              "Sociology": ["ba-sociology", "ma-sociology"], "Advanced Centre for Women's Studies": ["ba-womens", "ma-womens"],
+              "Law": ["ballb", "llm"], "Law - Murshidabad": ["ballb"], "Law - Malappuram": ["ballb"]}
 
 SOCIAL_SCIENCES = {"Economics", "History", "Education", "Islamic Studies", "Library and Information Science",
                    "Mass Communication", "Physical Education", "Political Science", "Psychology", "Social Work",
                    "Sociology", "Advanced Centre for Women's Studies"}
+LAW_OLD = ("The B.A. LL.B. (Hons.) course codes (BLB101 ... BLBX13, with LLB501 ... LLB808 for semesters V-VIII) are those of "
+           "the Controller's CBCS list; a file labelled with such a code (BLB-101, LLB 601) goes to that course. Older B.A. LL.B. "
+           "material goes to today's course that teaches the topic. LL.M. material (I-IV semester, or a specialisation group: "
+           "Constitutional, Criminal, Family, Labour, Commercial Law) goes to the LL.M. course. The Centres at Murshidabad and "
+           "Malappuram teach the same B.A. LL.B.: their material goes to the same courses.")
 SS_OLD = ("Most files predate today's schemes. Old three-year B.A. (CBCS, semesters I-VI, codes like ECB-101 or SWB-151) "
           "material goes to today's four-year B.A. (Hons.) course that teaches the same topic. Old two-year M.A. material "
           "goes to today's M.A. course that teaches the topic, else the 4th-year (Sem7 or Sem8) B.A. (Hons.) course that "
@@ -161,6 +167,8 @@ def dept_context(dept):
         old_pg = "Only today's schemes are on the site. " + DEPT_RENAMED[dept] + " "
     if dept in SOCIAL_SCIENCES:
         old_pg = "Only today's schemes are on the site. " + SS_OLD + " "
+    if dept.startswith("Law"):
+        old_pg = "Only today's schemes are on the site. " + LAW_OLD + " "
     return ("THIS DEPARTMENT'S PROGRAMMES ON THE SITE: " + (lines or "none yet") + ". " + old_pg +
             "Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Com/MBA/M.Phil goes to the postgraduate "
             "programme above (never an undergraduate course); B.Sc./BSc/B.A./B.Com/BBA/UG goes to the undergraduate one (never a "
@@ -243,11 +251,11 @@ def cmd_plan(a):
 
 
 # a postgraduate label on a file (the site's own title) means a postgraduate course, never an undergraduate one
-PG_LABEL = re.compile(r"(?i)\b(M\.?\s?Com|MBA|MHRM|MIRM|M\.?\s?Ed\b|M\.?\s?P\.?\s?Ed|MSW|M\.?\s?Lib|M\.?\s?Tech|M\.?\s?Arch|M\.?\s?Sc|M\.?\s?A\b|M\.?\s?Phil|Ph\.?\s?D|"
+PG_LABEL = re.compile(r"(?i)\b(LL\.?\s?M|M\.?\s?Com|MBA|MHRM|MIRM|M\.?\s?Ed\b|M\.?\s?P\.?\s?Ed|MSW|M\.?\s?Lib|M\.?\s?Tech|M\.?\s?Arch|M\.?\s?Sc|M\.?\s?A\b|M\.?\s?Phil|Ph\.?\s?D|"
                       r"Master\s+of|PG\s+Diploma|M\.?\s?Planning)")
-UG_PROGS = ("/BCom/", "/BBA/", "/BArch/", "/BTech-and-BE/", "/BCA/", "/BSc", "/BSc-", "/BA-", "/BEd/", "/BPEd/", "/ITEP/", "/BLibISc/")
-PG_PROGS = ("/MSc-", "/MTech/", "/MArch/", "/MPlan/", "/MCA/", "/MCom/", "/MBA/", "/MBA-", "/MA-", "/MEd/", "/MPEd/", "/MSW/", "/MLibISc/")
-UG_LABEL = re.compile(r"(?i)\b(B\.?\s?Sc|B\.?\s?A\b|B\.?\s?Ed\b|B\.?\s?P\.?\s?Ed|B\.?\s?Lib|B\.?\s?Tech|B\.?\s?Com|BBA|BCA|B\.?\s?Arch|under\s?graduate)")
+UG_PROGS = ("/BCom/", "/BBA/", "/BArch/", "/BTech-and-BE/", "/BCA/", "/BSc", "/BSc-", "/BA-", "/BEd/", "/BPEd/", "/ITEP/", "/BLibISc/", "/BA-LLB/")
+PG_PROGS = ("/MSc-", "/MTech/", "/MArch/", "/MPlan/", "/MCA/", "/MCom/", "/MBA/", "/MBA-", "/MA-", "/MEd/", "/MPEd/", "/MSW/", "/MLibISc/", "/LLM/")
+UG_LABEL = re.compile(r"(?i)\b(LL\.?\s?B|B\.?\s?Sc|B\.?\s?A\b|B\.?\s?Ed\b|B\.?\s?P\.?\s?Ed|B\.?\s?Lib|B\.?\s?Tech|B\.?\s?Com|BBA|BCA|B\.?\s?Arch|under\s?graduate)")
 
 
 def own_folder(path, dept):

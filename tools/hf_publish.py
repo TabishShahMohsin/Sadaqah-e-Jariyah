@@ -543,7 +543,7 @@ def build_index(state, scan, repo_id, root=REPO, ref=None):
     return idx, pub, left, unscanned
 
 
-COURSE_RE = re.compile(r"^((?:[A-Z]{2,6}\d[0-9A-Z]\d{1,2}[A-Z]?|(?:DE|OE)-\d+)(?:-[A-Z]{2,6}\d[0-9A-Z]\d{1,2}[A-Z]?)*)_(.+)$")  # as in site/app.js
+COURSE_RE = re.compile(r"^((?:[A-Z]{2,6}[\dX][0-9A-Z]\d{1,2}[A-Z]?|(?:DE|OE)-\d+)(?:-[A-Z]{2,6}[\dX][0-9A-Z]\d{1,2}[A-Z]?)*)_(.+)$")  # as in site/app.js
 
 
 def pinned_ref(repo_id):

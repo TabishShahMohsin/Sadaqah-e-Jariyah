@@ -1,0 +1,46 @@
+{
+ "id": "20261212-131035-amu-law-dr-gaurav",
+ "created": "2026-12-12T13:10:35+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Gaurav",
+  "note": "Study material that Dr. Gaurav (Department of Law, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/99997677.pdf, https://api.amu.ac.in/storage/file/study_material/99997676.pdf, https://api.amu.ac.in/storage/file/study_material/99997704.pptx). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.A. LL.B. (Hons.) Law (five-year integrated) (programme id ballb, folder Faculty-of-Law/BA-LLB, 10 semesters); LL.M. Master of Laws (programme id llm, folder Faculty-of-Law/LLM, 4 semesters). Only today's schemes are on the site. The B.A. LL.B. (Hons.) course codes (BLB101 ... BLBX13, with LLB501 ... LLB808 for semesters V-VIII) are those of the Controller's CBCS list; a file labelled with such a code (BLB-101, LLB 601) goes to that course. Older B.A. LL.B. material goes to today's course that teaches the topic. LL.M. material (I-IV semester, or a specialisation group: Constitutional, Criminal, Family, Labour, Commercial Law) goes to the LL.M. course. The Centres at Murshidabad and Malappuram teach the same B.A. LL.B.: their material goes to the same courses. Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Com/MBA/M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./B.Com/BBA/UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Law/BA-LLB/Sem8/LLB805_International-Trade-Law/Unit-4/Lecture-Slides_Export-Procedure.pdf",
+   "s": 66381,
+   "h": "d8ed3d10fc12fade7a47a09fe6d60913599bf279abfbc1e8e9ae0cccb7ebddef",
+   "t": 1797081035,
+   "meta": {
+    "professor": "Dr. Gaurav Varshney",
+    "credit": "Dr. Gaurav"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Law/BA-LLB/Sem8/LLB805_International-Trade-Law/Unit-3/Lecture-Slides_Carriers-Liability-under-Bill-of-Lading.pdf",
+   "s": 100848,
+   "h": "1f62e56627655b16c1593371f551eb0f94452c33c3e0521d6ea522942e5eb13f",
+   "t": 1797081035,
+   "meta": {
+    "professor": "Dr. Gaurav Varshney",
+    "credit": "Dr. Gaurav"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Law/BA-LLB/Sem2/BLB205_Law-of-Contract-I/Unit-4/Lecture-Slides_Restraint-of-Trade.pdf",
+   "s": 88237,
+   "h": "b72e47f46c411e85e4245c0394b6d1cecbb359afb0688157bd4761a01fd04902",
+   "t": 1797081035,
+   "meta": {
+    "professor": "Dr. Gaurav Varshney",
+    "credit": "Dr. Gaurav"
+   }
+  }
+ ]
+}
