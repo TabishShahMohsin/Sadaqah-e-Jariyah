@@ -1,0 +1,133 @@
+{
+ "id": "20261212-035349-amu-chemistry-prof-riyazuddeen",
+ "created": "2026-12-12T03:53:49+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Prof. Riyazuddeen",
+  "note": "Study material that Prof. Riyazuddeen (Department of Chemistry, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/100005056.pdf, https://api.amu.ac.in/storage/file/study_material/100005057.pdf, https://api.amu.ac.in/storage/file/study_material/100005058.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Sc. (Hons.) Chemistry (programme id bsc-chem, folder Faculty-of-Science/BSc-Chemistry, 8 semesters); M.Sc. Chemistry (one year) (programme id msc-chem, folder Faculty-of-Science/MSc-Chemistry, 2 semesters). Only today's schemes are on the site; old-scheme material passes to today's course that teaches the same subject, as departments do when a scheme changes. For old M.A./M.Sc. material: the M.Sc. course that teaches the topic, else the 4th-year (Sem7 or Sem8) B.Sc. (Hons.) course that does, else the B.Sc. (Hons.) course that does (say in the reason that it was old M.A./M.Sc. material). Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Chemistry/Electives/CHMSMJ2E42_Statistical-Thermodynamics/Unit-3/Scan_Partition-Functions-1.pdf",
+   "s": 6422593,
+   "h": "2a1467c66e800d428e071729b89468c85662f2f3fcc0d6715b7cd834359be3f4",
+   "t": 1797047629,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Riyazuddeen",
+    "title": "Partition functions 1 · Molecular partition function for an ideal gas",
+    "summary": "Scanned page on the molecular partition function of an ideal gas and its factorisation into translational, rotational and vibrational parts.",
+    "kind": "scan",
+    "credit": "Prof. Riyazuddeen"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Chemistry/Electives/CHMSMJ2E42_Statistical-Thermodynamics/Unit-3/Scan_Partition-Functions-2.pdf",
+   "s": 5813404,
+   "h": "b43a341373c600069100c9b75948f33209341b915bd981db9d25d8b1da9966eb",
+   "t": 1797047629,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Riyazuddeen",
+    "title": "Partition functions 2 · Translation partition function",
+    "summary": "Scanned page deriving the translational partition function in a three-dimensional box.",
+    "kind": "scan",
+    "credit": "Prof. Riyazuddeen"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Chemistry/Electives/CHMSMJ2E42_Statistical-Thermodynamics/Unit-3/Scan_Partition-Functions-3.pdf",
+   "s": 6406174,
+   "h": "ce7c7d1642daa9c0bce73e3ee29647ff51487e31479457e73ab40ef4c7965dbc",
+   "t": 1797047629,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Riyazuddeen",
+    "title": "Partition functions 3 · Partition function per unit volume",
+    "summary": "Scanned page on partition function per unit volume, number of molecules in a state and thermal de Broglie wavelength.",
+    "kind": "scan",
+    "credit": "Prof. Riyazuddeen"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Chemistry/Electives/CHMSMJ2E42_Statistical-Thermodynamics/Unit-3/Scan_Partition-Functions-4.pdf",
+   "s": 5936494,
+   "h": "9a7b8dbce348ddb113a53dd989f3bc614cb9a65a95ec8ae2146eee3d6121235a",
+   "t": 1797047629,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Riyazuddeen",
+    "title": "Partition functions 4 · Rotational partition function",
+    "summary": "Scanned page deriving the rotational partition function of a rigid diatomic rotor.",
+    "kind": "scan",
+    "credit": "Prof. Riyazuddeen"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Chemistry/Electives/CHMSMJ2E42_Statistical-Thermodynamics/Unit-3/Scan_Partition-Functions-5.pdf",
+   "s": 7465280,
+   "h": "efb77e8b313e47c22e67faac660e7609c8a892df81270581cb91e09a43e0c55d",
+   "t": 1797047629,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Riyazuddeen",
+    "title": "Partition functions 5 · Vibrational partition function",
+    "summary": "Scanned page deriving the vibrational partition function of a harmonic oscillator and its characteristic temperature.",
+    "kind": "scan",
+    "credit": "Prof. Riyazuddeen"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Chemistry/Electives/CHMSMJ2E42_Statistical-Thermodynamics/Unit-3/Scan_Partition-Functions-6.pdf",
+   "s": 7206469,
+   "h": "6af0aa40e950cec38e068fe6164d1f26b410bf00d17a24878bbe828874b38e8a",
+   "t": 1797047629,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Riyazuddeen",
+    "title": "Partition functions 6 · Vibrational and rotational partition functions",
+    "summary": "Scanned page on vibrational partition functions at low and high temperatures with characteristic vibrational temperatures of molecules.",
+    "kind": "scan",
+    "credit": "Prof. Riyazuddeen"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Chemistry/Electives/CHMSMJ2E42_Statistical-Thermodynamics/Unit-3/Scan_Partition-Functions-7.pdf",
+   "s": 5900979,
+   "h": "b3891e7818b1b0b4679ea3f019051657654c1e6238dad30456ce0b122d9a5d7f",
+   "t": 1797047629,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Riyazuddeen",
+    "title": "Partition functions 7 · Electronic partition function",
+    "summary": "Scanned page on the electronic partition function of atoms and ground-state degeneracies from Russell-Saunders terms.",
+    "kind": "scan",
+    "credit": "Prof. Riyazuddeen"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Chemistry/Electives/CHMSMJ2E42_Statistical-Thermodynamics/Unit-3/Scan_Partition-Functions-8.pdf",
+   "s": 5697842,
+   "h": "a15a4441ea0a4d000e072433db700b997dcbd834c6e343c7f154b664e026e92e",
+   "t": 1797047629,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Riyazuddeen",
+    "title": "Partition functions 8 · Electronic partition function",
+    "summary": "Scanned page on degenerate free-ion states and the electronic partition function of chlorine and oxygen atoms.",
+    "kind": "scan",
+    "credit": "Prof. Riyazuddeen"
+   }
+  }
+ ]
+}

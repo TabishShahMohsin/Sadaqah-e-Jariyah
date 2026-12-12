@@ -6,6 +6,8 @@ import time
 
 from . import agent, decide, dedup, evidence, ingest, report, util
 
+META_KEYS = ("author", "professor", "year", "credit", "source", "note", "url", "orig", "aka")   # = sej.META_KEYS
+
 
 def sort(items, *, archive, rules, workdir, upload_text, call, conventions, permission=None, log=print):
     """Give every item exactly one outcome. Returns the agent's notes."""
@@ -91,7 +93,7 @@ def ops_for(items, state, finals, credit, permission=None, staged=None):
         a = o.get("action")
         if a == "place" and it["id"] in finals:
             f = finals[it["id"]]
-            meta = {k: v for k, v in (o.get("meta") or {}).items() if v}
+            meta = {k: v for k, v in (o.get("meta") or {}).items() if v and k in META_KEYS}   # not the model's own labels (kind)
             if credit:
                 meta["credit"] = credit
             if permission:

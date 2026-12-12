@@ -1,0 +1,83 @@
+{
+ "id": "20261212-035108-amu-bio-chemistry-life-sciences-prof-aab",
+ "created": "2026-12-12T03:51:08+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Prof. Aabgeena Naeem",
+  "note": "Study material that Prof. Aabgeena Naeem (Department of Bio-chemistry (Life Sciences), AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/340355421_9670.pdf, https://api.amu.ac.in/storage/file/study_material/1011504053_9670.pdf, https://api.amu.ac.in/storage/file/study_material/1265588926_9670.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Sc. (Hons.) Biochemistry (programme id bsc-biochem, folder Faculty-of-Life-Sciences/BSc-Biochemistry, 8 semesters); M.Sc. Biochemistry (programme id msc-biochem, folder Faculty-of-Life-Sciences/MSc-Biochemistry, 4 semesters). Only today's schemes are on the site; old-scheme material passes to today's course that teaches the same subject, as departments do when a scheme changes. For old M.A./M.Sc. material: the M.Sc. course that teaches the topic, else the 4th-year (Sem7 or Sem8) B.Sc. (Hons.) course that does, else the B.Sc. (Hons.) course that does (say in the reason that it was old M.A./M.Sc. material). Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Biochemistry/Sem5/BCBLVO5007_Biochemistry-of-Food/Unit-2/Class-Notes_Unit-2_Balanced-Diet-Nutrients-and-Deficiency-Diseases.pdf",
+   "s": 1716017,
+   "h": "794cada077b1bbdbb86021bec161eb9cf4fd765f3571f73d499873a320f5cf04",
+   "t": 1797047468,
+   "meta": {
+    "professor": "Aabgeena Naeem",
+    "title": "Unit 2 notes · Balanced diet, nutrients and deficiency diseases",
+    "summary": "Balanced diet, macronutrients and micronutrients, deficiency diseases and protein-energy malnutrition (kwashiorkor, marasmus).",
+    "kind": "typed",
+    "credit": "Prof. Aabgeena Naeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Biochemistry/Sem4/BCBLMJ4002_Clinical-Biochemistry/Unit-4/Class-Notes_Unit-4_Diabetes-Mellitus.pdf",
+   "s": 434645,
+   "h": "68af6a3a71903f8d387186550053e8a4884f8be7fd1f02e089ca64f08956983a",
+   "t": 1797047468,
+   "meta": {
+    "professor": "Aabgeena Naeem",
+    "title": "Unit 4 notes · Diabetes mellitus",
+    "summary": "Diabetes mellitus: insulin and glucagon from pancreatic islet cells, basal and prandial insulin secretion and blood sugar regulation.",
+    "kind": "typed",
+    "credit": "Prof. Aabgeena Naeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Biochemistry/Sem8/BCBLMJ8003_Plant-Biochemistry/Unit-1/Class-Notes_Unit-1_Plant-Cell-Wall.pdf",
+   "s": 855488,
+   "h": "d23a53cedb83247cb58f9c1cd7bf5193b002ce704b28cd0e5dadad61ddf3ee3b",
+   "t": 1797047468,
+   "meta": {
+    "professor": "Aabgeena Naeem",
+    "title": "Unit 1 notes · Plant cell wall",
+    "summary": "Plant cell wall: composition, structure and function of the extracellular matrix of plant cells.",
+    "kind": "typed",
+    "credit": "Prof. Aabgeena Naeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Biochemistry/Sem8/BCBLMJ8003_Plant-Biochemistry/Unit-2/Class-Notes_Unit-2_CO2-Assimilation.pdf",
+   "s": 1564702,
+   "h": "b39dc672742215dd319e60c8e23e6d1314123845813b5c8b7606fe7cf4e2af99",
+   "t": 1797047468,
+   "meta": {
+    "professor": "Aabgeena Naeem",
+    "title": "Unit 2 notes · CO2 assimilation (dark reactions)",
+    "summary": "CO2 assimilation in the dark reactions of photosynthesis, studied with intact chloroplasts.",
+    "kind": "typed",
+    "credit": "Prof. Aabgeena Naeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Biochemistry/Sem8/BCBLMJ8003_Plant-Biochemistry/Unit-4/Class-Notes_Unit-4_Phytohormones.pdf",
+   "s": 108325,
+   "h": "b3d04bfcd229721bbbeea1649e4ce08a0925e50551c204b9472fe46eeac50374",
+   "t": 1797047468,
+   "meta": {
+    "professor": "Aabgeena Naeem",
+    "title": "Unit 4 notes · Phytohormones",
+    "summary": "Plant signal compounds and phytohormones: hormones as long- and short-distance signals in plants.",
+    "kind": "typed",
+    "credit": "Prof. Aabgeena Naeem"
+   }
+  }
+ ]
+}

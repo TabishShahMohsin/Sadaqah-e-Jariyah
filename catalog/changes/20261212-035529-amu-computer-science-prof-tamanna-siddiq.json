@@ -1,0 +1,346 @@
+{
+ "id": "20261212-035529-amu-computer-science-prof-tamanna-siddiq",
+ "created": "2026-12-12T03:55:29+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Prof. Tamanna Siddiqui",
+  "note": "Study material that Prof. Tamanna Siddiqui (Department of Computer Science, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/100005118.pdf, https://api.amu.ac.in/storage/file/study_material/8013.pdf, https://api.amu.ac.in/storage/file/study_material/8014.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: MCA Master of Computer Applications (programme id mca, folder Faculty-of-Science/MCA, 4 semesters); B.Sc. (Hons.) Computer Science and Applications (programme id bsc-csa, folder Faculty-of-Science/BCA, 8 semesters). Only today's schemes are on the site; old-scheme material passes to today's course that teaches the same subject, as departments do when a scheme changes. For old M.A./M.Sc. material: the M.Sc. course that teaches the topic, else the 4th-year (Sem7 or Sem8) B.Sc. (Hons.) course that does, else the B.Sc. (Hons.) course that does (say in the reason that it was old M.A./M.Sc. material). Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS2E01_Data-Mining-Techniques-and-Applications/PYQs-and-Assignments/Z_Assignment-2_2019-20_CCB-681.pdf",
+   "s": 77787,
+   "h": "7e68c8b4036920178477a18a93765ec1e0440304fd0624fda8d0ccf244a8ba4f",
+   "t": 1797047729,
+   "meta": {
+    "professor": "Tamanna Siddiqui",
+    "title": "Assignment 2 · Data Mining (CCB-681)",
+    "summary": "Second assignment sheet for the old B.Sc. (CA) VI-semester paper CCB-681 Data Mining, session 2019-20, with submission instructions.",
+    "kind": "typed",
+    "year": "2019-20",
+    "credit": "Prof. Tamanna Siddiqui"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem1/CABSMJ1002_Introduction-to-CS-and-IT/Syllabus/CS-111_Old-Syllabus_2014-15.pdf",
+   "s": 186215,
+   "h": "e8bcc22b1ffbaa89d9168ba453aebaf45cfa334d62684fca896251fefaf57ee3",
+   "t": 1797047729,
+   "meta": {
+    "professor": "Tamanna Siddiqui",
+    "title": "CS-111 Fundamentals of Information Technology — course plan 2014-15",
+    "summary": "Old B.Sc. first-semester course plan (syllabus, timetable, textbooks) for CS-111 Fundamentals of Information Technology, the predecessor of today's Introduction to CS & IT.",
+    "kind": "typed",
+    "year": "2014-15",
+    "credit": "Prof. Tamanna Siddiqui"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem8/CABSMJ8002_Data-Science-and-Applications/PYQs-and-Assignments/Z_Assignment-4_2019-20_CCB-663_Data-Mining.pdf",
+   "s": 155525,
+   "h": "4920e96a2d8581205faa8c32f828e3ff53153f8e026719285c0ced0c22e0d8eb",
+   "t": 1797047729,
+   "meta": {
+    "professor": "Tamanna Siddiqui",
+    "title": "Assignment 4 · Data Mining (CCB-663, 2019-20)",
+    "summary": "Assignment sheet 4 for the old B.Sc. (CA) VI-semester Data Mining paper CCB-663, issued in May 2020.",
+    "kind": "typed",
+    "year": "2019-20",
+    "credit": "Prof. Tamanna Siddiqui"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem8/CABSMJ8002_Data-Science-and-Applications/Unit-1/Lecture-Slides_Data-Mining-Unit-1-Part-1_2019-20_CCB-663.pdf",
+   "s": 1219182,
+   "h": "aed3eda5cd940b376408075280d5a12dcea055d15e7995b971a0b4c5f3f5889e",
+   "t": 1797047729,
+   "meta": {
+    "professor": "Tamanna Siddiqui",
+    "title": "Unit 1 slides · Basics of Data Mining and Data Preprocessing (Part 1)",
+    "summary": "Introductory slides on data mining and the KDD process, data mining tasks and issues, and data preprocessing (cleaning, integration, transformation, reduction).",
+    "kind": "slides",
+    "year": "2019-20",
+    "credit": "Prof. Tamanna Siddiqui"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem8/CABSMJ8002_Data-Science-and-Applications/PYQs-and-Assignments/Z_Assignment-1_2019-20_CCB-681_Data-Mining.pdf",
+   "s": 82967,
+   "h": "4593b5c6715c96f7551afca24903eb808e64cd017f6deda58cb8b12943cffef7",
+   "t": 1797047729,
+   "meta": {
+    "professor": "Tamanna Siddiqui",
+    "title": "Assignment 1 · Data Mining (CCB-681, 2019-20)",
+    "summary": "Assignment sheet 1 for the old B.Sc. (CA) VI-semester Data Mining paper CCB-681, issued in April 2020.",
+    "kind": "typed",
+    "year": "2019-20",
+    "credit": "Prof. Tamanna Siddiqui"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem8/CABSMJ8002_Data-Science-and-Applications/PYQs-and-Assignments/Z_Assignment-3_2019-20_Data-Mining_CCB-681.pdf",
+   "s": 180666,
+   "h": "cf6e5cebda70fcb803254c7efeb654f8e8f7c90a1907fbeea50bfd30f47a5293",
+   "t": 1797047729,
+   "meta": {
+    "professor": "Tamanna Siddiqui",
+    "title": "Assignment 3 · Data Mining (old B.Sc. (CA) VI semester, CCB 681)",
+    "summary": "MCQ assignment sheet on data mining issues 28 April 2020 for the old B.Sc. (CA) CCB 681 Data Mining paper (now CABSMJ8002).",
+    "kind": "typed",
+    "year": "2019-20",
+    "credit": "Prof. Tamanna Siddiqui"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1N01_Fundamentals-of-IS-and-IT/Unit-3/Lecture-Slides_e-Business-Systems-Part-1.pdf",
+   "s": 2520337,
+   "h": "a5b9ed0f530cbe937ef7b44bc6e060eae6859749eb71a2709448fdbad06fc2e4",
+   "t": 1797047729,
+   "meta": {
+    "professor": "Tamanna Siddiqui",
+    "title": "Unit 3 slides · e-Business Systems and Business Information Systems (Part 1)",
+    "summary": "Slides on functional and cross-functional enterprise e-business systems (CRM, ERP, SCM), e-commerce and decision support with AI in business.",
+    "kind": "slides",
+    "credit": "Prof. Tamanna Siddiqui"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1N01_Fundamentals-of-IS-and-IT/Unit-3/Lecture-Slides_e-Business-Systems-Part-2.pdf",
+   "s": 3969947,
+   "h": "984814b334cdea4f5aaa842cdefd50d98eedce05b6b9ec61e816cd2f7679f6f3",
+   "t": 1797047729,
+   "meta": {
+    "professor": "Tamanna Siddiqui",
+    "title": "Unit 3 slides · e-Business Systems and Information and Decision Support Systems (Part 2)",
+    "summary": "Continuation slides on unit 3: information and decision support systems, decision making and problem solving in business.",
+    "kind": "slides",
+    "credit": "Prof. Tamanna Siddiqui"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1N01_Fundamentals-of-IS-and-IT/Unit-4/Lecture-Slides_Developing-Business-IT-Strategies-and-Management-Challenges.pdf",
+   "s": 2132824,
+   "h": "5fa1b1406d6c4c5bf9892b10af8ba6b478f03d8049d16bfd58068f58b1dff675",
+   "t": 1797047729,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Tamanna Siddiqui",
+    "title": "Unit 4 slides · Developing business IT strategies and management challenges",
+    "summary": "Unit 4 slides on IT planning and e-business systems development, security and ethical challenges, and managing IT including global IT.",
+    "kind": "slides",
+    "credit": "Prof. Tamanna Siddiqui"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1N01_Fundamentals-of-IS-and-IT/Unit-1/Lecture-Slides_Foundations-of-Information-Systems-in-Business.pdf",
+   "s": 1884456,
+   "h": "c5fb1bc545034935ed048ac29b4b7031c73c498ba594909ebc12feabcad90140",
+   "t": 1797047729,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Tamanna Siddiqui",
+    "title": "Unit 1 slides · Foundations of information systems in business",
+    "summary": "Unit 1 slides on foundation concepts of information systems and technologies and competing with IT for strategic advantage.",
+    "kind": "slides",
+    "credit": "Prof. Tamanna Siddiqui"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1N01_Fundamentals-of-IS-and-IT/Unit-2/Lecture-Slides_Data-Resources-Networks-Hardware-and-Software.pdf",
+   "s": 1637041,
+   "h": "84689125f9b2e978e04aa186ee215e8bd5747868d60e716389fed08031da3a5c",
+   "t": 1797047729,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Tamanna Siddiqui",
+    "title": "Unit 2 slides (part 1) · Data resources, networks, hardware and software",
+    "summary": "Unit 2 slides on data resource and database management, telecommunications and networks, and computer hardware, peripherals and software.",
+    "kind": "slides",
+    "credit": "Prof. Tamanna Siddiqui"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem3/CAMS3002_Software-Engineering/PYQs-and-Assignments/Z_Assignment-1_2020-21_CSM-3303.pdf",
+   "s": 82585,
+   "h": "e8ec7c6bb04833fcf6a9e80ce272d791dc1c79764c69698678fdff217c5190c2",
+   "t": 1797047729,
+   "meta": {
+    "source": "AMU website (official) — faculty profile of Prof. Tamanna Si",
+    "professor": "Tamanna Siddiqui",
+    "title": "Assignment 1 · Software Engineering and Quality Assurance (2020-21)",
+    "summary": "First assignment sheet of the old MCA course CSM 3303, with issue and submission dates and instructions for hand-written submission.",
+    "kind": "typed",
+    "year": "2020-21",
+    "credit": "Prof. Tamanna Siddiqui"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem3/CAMS3002_Software-Engineering/PYQs-and-Assignments/Z_Assignment-2_2020-21_CSM-3303.pdf",
+   "s": 104164,
+   "h": "2596f09623afb148b994a4a81961e7b97c3967fb13aba1ea410c702aa34d3a86",
+   "t": 1797047729,
+   "meta": {
+    "source": "AMU website (official) — faculty profile of Prof. Tamanna Si",
+    "professor": "Tamanna Siddiqui",
+    "title": "Assignment 2 · Software Engineering and Quality Assurance (2020-21)",
+    "summary": "Second assignment sheet of the old MCA course CSM 3303, with issue and submission dates and submission instructions.",
+    "kind": "typed",
+    "year": "2020-21",
+    "credit": "Prof. Tamanna Siddiqui"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem3/CAMS3002_Software-Engineering/Unit-2/Lecture-Slides_Software-Project-Management_2.pdf",
+   "s": 693728,
+   "h": "41237f9f6db978dc23ac15cb405ef6b44423db9ecbd704ec83703ed308e18f6e",
+   "t": 1797047729,
+   "meta": {
+    "professor": "Tamanna Siddiqui",
+    "title": "Lecture Slides · Software Project Management",
+    "summary": "Slides on project management: people, product, process and project, the project manager's role in initiation, planning, execution and closing.",
+    "kind": "slides",
+    "credit": "Prof. Tamanna Siddiqui"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem3/CAMS3002_Software-Engineering/Unit-1/Lecture-Slides_Software-Project-Planning-and-Cost-Estimation.pdf",
+   "s": 1449271,
+   "h": "3846692833b9fc2c1ebb99917198e93ab7efc2fa98a63d3163ccc91db9b66292",
+   "t": 1797047729,
+   "meta": {
+    "professor": "Tamanna Siddiqui",
+    "title": "Lecture slides · Software Project Planning: Cost Estimation",
+    "summary": "Slides on software project planning and cost estimation techniques, ending with COCOMO effort/effort-adjustment-factor worked examples.",
+    "kind": "slides",
+    "credit": "Prof. Tamanna Siddiqui"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem3/CAMS3002_Software-Engineering/Unit-1/Lecture-Slides_Risk-Management.pdf",
+   "s": 1648734,
+   "h": "25d9cb55ed2bf49d9fdcc8663b8d1ccd770345c982d32732152c908a89f22245",
+   "t": 1797047729,
+   "meta": {
+    "professor": "Tamanna Siddiqui",
+    "title": "Lecture slides · Risk Management",
+    "summary": "Slides on software risk management: what risk is, identifying and addressing risks, risk quantification and mitigation planning.",
+    "kind": "slides",
+    "credit": "Prof. Tamanna Siddiqui"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem3/CAMS3002_Software-Engineering/Unit-1/Lecture-Slides_Software-Quality-Assurance.pdf",
+   "s": 2097547,
+   "h": "1082bf899f71f2b02d117f8780193c1e097449a4c6031bc2dc6efc4a81f01245",
+   "t": 1797047729,
+   "meta": {
+    "professor": "Tamanna Siddiqui",
+    "title": "Lecture slides · Software Quality Assurance",
+    "summary": "Slides on software quality assurance: ISO 9000-3 components, error, fault and failure definitions, and quality assurance in the development process.",
+    "kind": "slides",
+    "credit": "Prof. Tamanna Siddiqui"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem3/CAMS3002_Software-Engineering/Unit-3/Lecture-Slides_Information-Flow-Metrics.pdf",
+   "s": 1239898,
+   "h": "aad48f01cbbed200981e8397de69b41e498c8648489a6257c93cf1ebbbfa5309",
+   "t": 1797047729,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Tamanna Siddiqui",
+    "title": "Unit 3 slides · Software implementation and information flow metrics",
+    "summary": "Unit-III deck on software implementation, coding practices, verification and validation, and Henry–Kafura information flow metrics.",
+    "kind": "slides",
+    "credit": "Prof. Tamanna Siddiqui"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem3/CAMS3002_Software-Engineering/Unit-3/Lecture-Slides_Implementation-and-Documentation.pdf",
+   "s": 3910941,
+   "h": "996e2d91a5d0eaf2c1dc802862b1def06a655bdae66ef00b282f71eb9b08801c",
+   "t": 1797047729,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Tamanna Siddiqui",
+    "title": "Unit 3 slides · Implementation issues and documentation",
+    "summary": "Unit-III deck on software implementation issues, coding practices, verification and validation, and internal/external documentation.",
+    "kind": "slides",
+    "credit": "Prof. Tamanna Siddiqui"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/MCA/Sem3/CAMS3002_Software-Engineering/Unit-1/Lecture-Slides_Unit-1_Introduction-and-Process-Models.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Prof. Tamanna Siddiqui",
+    "aka": [
+     "Software Engineering Unit 1 Lect 1.pdf",
+     "Software Engineering Unit 1 Lect 2.pdf",
+     "Software Engineering Unit 1 Lect 3.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/MCA/Sem3/CAMS3002_Software-Engineering/Unit-2/Lecture-Slides_Unit-2_Requirements-and-Design.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Prof. Tamanna Siddiqui",
+    "aka": [
+     "Software Engineering Unit 2 Lect 1.pdf",
+     "Software Engineering Unit 2 Lect 2.pdf",
+     "Software Engineering Unit 2 Lect 3.pdf",
+     "Software Engineering Unit 2 Lect 4.pdf",
+     "Software Engineering Unit 2 Lect 5.pdf",
+     "Software Engineering Unit 2 Lect 6.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/MCA/Sem3/CAMS3002_Software-Engineering/Unit-3/Lecture-Slides_Unit-3_Implementation-and-Verification.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Prof. Tamanna Siddiqui",
+    "aka": [
+     "Software Engineering Unit 3 Lect 1.pdf",
+     "Software Engineering Unit 3 Lect 2.pdf",
+     "Software Engineering Unit 3 Lect 3.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/MCA/Sem3/CAMS3002_Software-Engineering/Unit-4/Lecture-Slides_Unit-4_Testing-and-Maintenance.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Prof. Tamanna Siddiqui",
+    "aka": [
+     "Software Engineering Unit 4 Lect 1.pdf",
+     "Software Engineering Unit 4 Lect 2.pdf",
+     "Software Engineering Unit 4 Lect 3.pdf",
+     "Software Engineering Unit 4 Lect 4.pdf"
+    ]
+   }
+  }
+ ]
+}

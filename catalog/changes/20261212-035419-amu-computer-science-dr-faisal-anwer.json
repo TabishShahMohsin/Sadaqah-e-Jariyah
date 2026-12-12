@@ -1,0 +1,591 @@
+{
+ "id": "20261212-035419-amu-computer-science-dr-faisal-anwer",
+ "created": "2026-12-12T03:54:19+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Faisal Anwer",
+  "note": "Study material that Dr. Faisal Anwer (Department of Computer Science, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/99999847.pdf, https://api.amu.ac.in/storage/file/study_material/100004164.pdf, https://api.amu.ac.in/storage/file/study_material/100007011.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: MCA Master of Computer Applications (programme id mca, folder Faculty-of-Science/MCA, 4 semesters); B.Sc. (Hons.) Computer Science and Applications (programme id bsc-csa, folder Faculty-of-Science/BCA, 8 semesters). Only today's schemes are on the site; old-scheme material passes to today's course that teaches the same subject, as departments do when a scheme changes. For old M.A./M.Sc. material: the M.Sc. course that teaches the topic, else the 4th-year (Sem7 or Sem8) B.Sc. (Hons.) course that does, else the B.Sc. (Hons.) course that does (say in the reason that it was old M.A./M.Sc. material). Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem6/CABSMJ6002_Algorithms-using-Python/PYQs-and-Assignments/Z_Assignment-1_2019-20.pdf",
+   "s": 55310,
+   "h": "611ee83d68e028425fe35923a578132e0041bcb6cd767f85a7abbd68aac0a46f",
+   "t": 1797047659,
+   "meta": {
+    "professor": "Faisal Anwer",
+    "title": "Assignment 1 · Algorithm basics (MCA II Sem, 2019-20)",
+    "summary": "Five questions on Unit 1 of Design and Analysis of Algorithm: induction proofs, ways of expressing algorithms, and running-time/analysis basics.",
+    "kind": "typed",
+    "year": "2019-20",
+    "credit": "Dr. Faisal Anwer"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem6/CABSMJ6002_Algorithms-using-Python/Unit-4/Lecture-Slides_Approximation-Algorithm.pdf",
+   "s": 281249,
+   "h": "3b041d9f6239f1e35e168972719215231983e92679c36c69feafb27bcde22938",
+   "t": 1797047659,
+   "meta": {
+    "professor": "Faisal Anwer",
+    "title": "Lecture slides · Approximation algorithm",
+    "summary": "Approximation algorithms for NP-complete problems: why approximations are needed and how they are constructed and evaluated.",
+    "kind": "slides",
+    "credit": "Dr. Faisal Anwer"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem6/CABSMJ6002_Algorithms-using-Python/Unit-4/Lecture-Slides_Complexity-Theory-P-NP.pdf",
+   "s": 355376,
+   "h": "2b52044edb0ffc3892e59a40c8c605564b699d07fb395cef53d8a33339b452f2",
+   "t": 1797047659,
+   "meta": {
+    "professor": "Faisal Anwer",
+    "title": "Lecture slides · P, NP and NP-complete problems",
+    "summary": "Decision and optimisation problems, computational complexity theory and the classes P, NP, NP-hard and NP-complete.",
+    "kind": "slides",
+    "credit": "Dr. Faisal Anwer"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem6/CABSMJ6002_Algorithms-using-Python/Unit-3/Lecture-Slides_Introduction-to-Algorithm.pdf",
+   "s": 555108,
+   "h": "9d0118148a9c5fdd6ed3ff0c84f118b11cc9b491bed298931e1eec90c0ac85d9",
+   "t": 1797047659,
+   "meta": {
+    "professor": "Faisal Anwer",
+    "title": "Lecture slides · The role of algorithms in computing",
+    "summary": "Definition of algorithms, the role of algorithms in computing, history and problem-solving steps, with sources from Cormen et al.",
+    "kind": "slides",
+    "credit": "Dr. Faisal Anwer"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem6/CABSMJ6002_Algorithms-using-Python/Unit-3/Lecture-Slides_Analysis-of-Algorithm.pdf",
+   "s": 845905,
+   "h": "2d720bd08b2dd1490f2df2332bc683c4ab31c20e59977151c3000a2de5e3895b",
+   "t": 1797047659,
+   "meta": {
+    "professor": "Faisal Anwer",
+    "title": "Lecture slides · Analysis of algorithm",
+    "summary": "Math review, problem-solving steps, analysis of algorithms and asymptotic growth of running times.",
+    "kind": "slides",
+    "credit": "Dr. Faisal Anwer"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem6/CABSMJ6002_Algorithms-using-Python/Unit-3/Lecture-Slides_Proof-of-Methods.pdf",
+   "s": 674648,
+   "h": "0d11472114262824d00ee12afc2f4bfc07e23f946319bd56dfe249a4fe974e15",
+   "t": 1797047659,
+   "meta": {
+    "professor": "Faisal Anwer",
+    "title": "Lecture slides · Proof of methods",
+    "summary": "Mathematical tools for algorithm analysis: functions, relations and methods of proof such as induction.",
+    "kind": "slides",
+    "credit": "Dr. Faisal Anwer"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem6/CABSMJ6002_Algorithms-using-Python/Unit-3/Lecture-Slides_Algorithm-Design-Techniques.pdf",
+   "s": 485929,
+   "h": "f615c8338f50d16b4361622b14f87489e2ea9a19dd30010a80c13b0a0185ba18",
+   "t": 1797047659,
+   "meta": {
+    "professor": "Faisal Anwer",
+    "title": "Lecture slides · Algorithm design techniques",
+    "summary": "Overview of design strategies: brute force, divide and conquer, dynamic programming and greedy techniques.",
+    "kind": "slides",
+    "credit": "Dr. Faisal Anwer"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem6/CABSMJ6002_Algorithms-using-Python/Unit-4/Lecture-Slides_Recurrences.pdf",
+   "s": 349127,
+   "h": "2ec331704dc9d00b113251cad3283f010d7f27649c92e04d972af70c862d016c",
+   "t": 1797047659,
+   "meta": {
+    "professor": "Faisal Anwer",
+    "title": "Lecture slides · Recurrences",
+    "summary": "Recurrence relations for divide-and-conquer running times and their solution by substitution, recursion tree and master methods.",
+    "kind": "slides",
+    "credit": "Dr. Faisal Anwer"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem6/CABSMJ6002_Algorithms-using-Python/Unit-3/Lecture-Slides_Brute-Force-Technique.pdf",
+   "s": 588292,
+   "h": "85bddfade48c71057c72effb8a1b241a6aeffc884e1270b67c61faedae3e5568",
+   "t": 1797047659,
+   "meta": {
+    "professor": "Faisal Anwer",
+    "title": "Lecture slides · Brute force technique",
+    "summary": "Brute-force design strategy with examples: selection sort, string matching, exhaustive search for TSP, knapsack and assignment problems.",
+    "kind": "slides",
+    "credit": "Dr. Faisal Anwer"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem6/CABSMJ6002_Algorithms-using-Python/Unit-3/Lecture-Slides_Divide-and-Conquer.pdf",
+   "s": 465789,
+   "h": "a45acb2a9172c7b8c3f188365f993c6597bbf4fc1c8cd20f390e75c34a99d2b7",
+   "t": 1797047659,
+   "meta": {
+    "professor": "Faisal Anwer",
+    "title": "Lecture slides · Divide-and-conquer method",
+    "summary": "The divide-and-conquer paradigm, its analysis, and examples such as merge sort and quick sort.",
+    "kind": "slides",
+    "credit": "Dr. Faisal Anwer"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem6/CABSMJ6002_Algorithms-using-Python/Unit-4/Lecture-Slides_Matrix-Multiplication-Strassens-Method.pdf",
+   "s": 384278,
+   "h": "ae807ee5ddcf4eabaa6d26952c384055eefcf2c63cfad1427aa4274b60db85d2",
+   "t": 1797047659,
+   "meta": {
+    "professor": "Faisal Anwer",
+    "title": "Lecture slides · Matrix multiplication (Strassen's method)",
+    "summary": "Square matrix multiplication, the naive O(n^3) algorithm and Strassen's recursive divide-and-conquer improvement.",
+    "kind": "slides",
+    "credit": "Dr. Faisal Anwer"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem6/CABSMJ6002_Algorithms-using-Python/Unit-4/Lecture-Slides_Dynamic-Programming.pdf",
+   "s": 380749,
+   "h": "0da4689e0f349cd63786c63f49bcaf32a44df95d89104d21b92162675c5466b1",
+   "t": 1797047659,
+   "meta": {
+    "professor": "Faisal Anwer",
+    "title": "Lecture slides · Dynamic programming",
+    "summary": "Dynamic programming principles: optimal substructure, overlapping subproblems and memoised tabulation with examples.",
+    "kind": "slides",
+    "credit": "Dr. Faisal Anwer"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem6/CABSMJ6002_Algorithms-using-Python/Unit-4/Lecture-Slides_Dynamic-Programming-Part-2.pdf",
+   "s": 405107,
+   "h": "66ed4dd9e79bdebeafc3ba38670ad32913d33563e732ecb0d93eb51ad905ea20",
+   "t": 1797047659,
+   "meta": {
+    "professor": "Faisal Anwer",
+    "title": "Lecture slides · Dynamic programming, part 2",
+    "summary": "The four DP steps applied to assembly-line scheduling and further dynamic programming examples.",
+    "kind": "slides",
+    "credit": "Dr. Faisal Anwer"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem6/CABSMJ6002_Algorithms-using-Python/Unit-4/Lecture-Slides_Greedy-Algorithm.pdf",
+   "s": 1192298,
+   "h": "f4e09b628b8ca2f33f264a1bc04a5e016620de2ce40b0992a259e56ae8d9cd4f",
+   "t": 1797047659,
+   "meta": {
+    "professor": "Faisal Anwer",
+    "title": "Lecture slides · Greedy algorithms",
+    "summary": "Greedy strategy: locally optimal choice, greedy-choice property and examples such as Kruskal's and Dijkstra's algorithms.",
+    "kind": "slides",
+    "credit": "Dr. Faisal Anwer"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem6/CABSMJ6002_Algorithms-using-Python/PYQs-and-Assignments/Z_Assignment-3_2019-20.pdf",
+   "s": 25676,
+   "h": "e43cc99deca51c9be418bff388253616086cb1250f67c133d806da2f1878bc9f",
+   "t": 1797047659,
+   "meta": {
+    "professor": "Faisal Anwer",
+    "title": "Assignment 3 · Dynamic programming and greedy techniques (MCA II Sem, 2019-20)",
+    "summary": "Assignment on Units III-IV: dynamic programming vs divide-and-conquer, matrix chain multiplication, assembly-line scheduling.",
+    "kind": "typed",
+    "year": "2019-20",
+    "credit": "Dr. Faisal Anwer"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem6/CABSMJ6002_Algorithms-using-Python/PYQs-and-Assignments/Z_Assignment-2_2019-20.pdf",
+   "s": 62960,
+   "h": "22c90bee04fc05bd874c065a0515ee4361716210556a6019907d936fc4d49f93",
+   "t": 1797047659,
+   "meta": {
+    "professor": "Faisal Anwer",
+    "title": "Assignment 2 · Brute force, divide and conquer (MCA II Sem, 2019-20)",
+    "summary": "Assignment on Unit II: knapsack by brute force, divide-and-conquer paradigm, complexity of binary search and sorting, Strassen's algorithm.",
+    "kind": "typed",
+    "year": "2019-20",
+    "credit": "Dr. Faisal Anwer"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS3E05_Cyber-Security/Unit-2/Lecture-Slides_Classical-Encryption-Techniques.pdf",
+   "s": 648985,
+   "h": "5c7a2105aeede2e2954c54a51723624efba6424e5434176bc431790f1e9d7d95",
+   "t": 1797047659,
+   "meta": {
+    "professor": "Faisal Anwer",
+    "title": "Lecture slides · Classical encryption techniques",
+    "summary": "Symmetric encryption fundamentals: terminology, substitution, transposition and other classical ciphers, based on Stallings.",
+    "kind": "slides",
+    "credit": "Dr. Faisal Anwer"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS3E05_Cyber-Security/Unit-1/Lecture-Slides_Introduction-to-Cyber-Security.pdf",
+   "s": 451410,
+   "h": "85a1f492bb15ad2676fd30f5488c1d8b2186f64d2da38399738ac0c0a479697f",
+   "t": 1797047659,
+   "meta": {
+    "professor": "Faisal Anwer",
+    "title": "Lecture slides · Introduction to cyber security",
+    "summary": "Background of information security, security requirements (CIA) and basic computer security terminology.",
+    "kind": "slides",
+    "credit": "Dr. Faisal Anwer"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS3E05_Cyber-Security/Unit-3/Lecture-Slides_Network-Access-Control-and-Cloud-Security.pdf",
+   "s": 1767963,
+   "h": "e2cb9e3c34391042c6c4b122589c893fa57d4e131270f6a68cb06525554cc440",
+   "t": 1797047659,
+   "meta": {
+    "professor": "Faisal Anwer",
+    "title": "Lecture slides · Network access control and cloud security",
+    "summary": "Network access control concepts, its elements, and cloud security risks and countermeasures, after Stallings 7/e.",
+    "kind": "slides",
+    "credit": "Dr. Faisal Anwer"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS3E05_Cyber-Security/Unit-3/Lecture-Slides_Transport-Layer-Security.pdf",
+   "s": 378895,
+   "h": "2940837092e0e1cc76188a77ed5197d2fd6be9531382206d6e13344ce6442519",
+   "t": 1797047659,
+   "meta": {
+    "professor": "Faisal Anwer",
+    "title": "Lecture slides · Transport layer security and MAC",
+    "summary": "Web security approaches, SSL/TLS protocol layers and message authentication codes for transport-level security.",
+    "kind": "slides",
+    "credit": "Dr. Faisal Anwer"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS3E05_Cyber-Security/Unit-3/Lecture-Slides_IP-Security.pdf",
+   "s": 448680,
+   "h": "4adeea86ba2a26d85310e48c4c309916bd4609e7bac3164e297af9c0fb58f659",
+   "t": 1797047659,
+   "meta": {
+    "professor": "Faisal Anwer",
+    "title": "Lecture slides · IP security (IPsec)",
+    "summary": "IP-level security: IPSec services, architecture, authentication header and encapsulating security payload.",
+    "kind": "slides",
+    "credit": "Dr. Faisal Anwer"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS3E05_Cyber-Security/Unit-3/Lecture-Slides_Electronic-Mail-Security.pdf",
+   "s": 211748,
+   "h": "f253d9f14fb26770df096bb7242aa48dde16b70d77fca5070c32b873191c402f",
+   "t": 1797047659,
+   "meta": {
+    "professor": "Faisal Anwer",
+    "title": "Lecture slides · Electronic mail security",
+    "summary": "Email security threats, internet mail architecture and email security mechanisms such as PGP and S/MIME.",
+    "kind": "slides",
+    "credit": "Dr. Faisal Anwer"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS3E05_Cyber-Security/Unit-3/Lecture-Slides_DoS-and-DDoS-Attacks.pdf",
+   "s": 1424916,
+   "h": "d069d2c3857f6c705290e29544bf460943d9757eae3718233825edd3860f1ae5",
+   "t": 1797047659,
+   "meta": {
+    "professor": "Faisal Anwer",
+    "title": "Lecture slides · DoS and DDoS attacks",
+    "summary": "Bots and botnets, denial-of-service and distributed denial-of-service attacks and their countermeasures.",
+    "kind": "slides",
+    "credit": "Dr. Faisal Anwer"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS3E05_Cyber-Security/Unit-4/Lecture-Slides_Password-Authentication-and-Protection.pdf",
+   "s": 444308,
+   "h": "a7c4b6c8682dc6d9f319eb8e488ae562c97c86e210a73da656e12aa059c186ab",
+   "t": 1797047659,
+   "meta": {
+    "professor": "Faisal Anwer",
+    "title": "Lecture slides · Password authentication and protection",
+    "summary": "Password-based authentication: AAA of password security, password cracking and protection, and attacking authentication.",
+    "kind": "slides",
+    "credit": "Dr. Faisal Anwer"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS3E05_Cyber-Security/Unit-4/Lecture-Slides_Bypassing-Client-Side-Controls.pdf",
+   "s": 368123,
+   "h": "ef8a26a5037b77ed5fefaf62b546ee9ccc61830ba971042c1cf01da0b0d2ee31",
+   "t": 1797047659,
+   "meta": {
+    "professor": "Faisal Anwer",
+    "title": "Lecture Slides · Bypassing Client-Side Controls",
+    "summary": "Slides on client-side controls and how they are bypassed: transmitting data via the client and tampering with hidden or unvalidated client data.",
+    "kind": "slides",
+    "credit": "Dr. Faisal Anwer"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS3E05_Cyber-Security/Unit-4/Lecture-Slides_Exploiting-Information-Disclosure.pdf",
+   "s": 496891,
+   "h": "a05fb8dfd4fe1a255192a5d953203f8d95b55be84ef46d520be719eab8822e85",
+   "t": 1797047659,
+   "meta": {
+    "professor": "Faisal Anwer",
+    "title": "Lecture Slides · Exploiting Information Disclosure",
+    "summary": "Slides on using script error messages, stack traces and server/database messages to gain information, and how to prevent information leakage.",
+    "kind": "slides",
+    "credit": "Dr. Faisal Anwer"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS3E05_Cyber-Security/Unit-2/Lecture-Slides_Introduction-to-Cryptography-and-Network-Security.pdf",
+   "s": 831893,
+   "h": "931ea3cae1a3d6051bce4610a80e309c72833b039a2acf4250592da22ef1b3ba",
+   "t": 1797047659,
+   "meta": {
+    "professor": "Faisal Anwer",
+    "title": "Lecture Slides · Introduction to Cryptography and Network Security",
+    "summary": "Introductory slides on the CIA triad and key security concepts, and a roadmap of cryptographic algorithms and network/Internet security.",
+    "kind": "slides",
+    "credit": "Dr. Faisal Anwer"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS3E05_Cyber-Security/Unit-2/Lecture-Slides_Number-Theory-Part-1.pdf",
+   "s": 1762979,
+   "h": "2fd56785a01e9828510dddaab82bfb63e96b33ec3cf3d561592919c7115988f6",
+   "t": 1797047659,
+   "meta": {
+    "professor": "Faisal Anwer",
+    "title": "Lecture Slides · Number Theory, Part 1",
+    "summary": "Slides on divisibility, Euclid's algorithm and finite fields, the number theory needed for AES and public-key cryptography.",
+    "kind": "slides",
+    "credit": "Dr. Faisal Anwer"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS3E05_Cyber-Security/Unit-2/Lecture-Slides_Number-Theory-Part-2.pdf",
+   "s": 2279032,
+   "h": "8f5f532b3c4e73aa7c9aa227256ba23733ed4167aa6355c4b54a948a1481880c",
+   "t": 1797047659,
+   "meta": {
+    "professor": "Faisal Anwer",
+    "title": "Lecture Slides · Number Theory, Part 2",
+    "summary": "Slides on Euler's totient function, Fermat's and Euler's theorems, primality testing and related number theory for cryptography.",
+    "kind": "slides",
+    "credit": "Dr. Faisal Anwer"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS3E05_Cyber-Security/Unit-2/Lecture-Slides_Data-Encryption-Standard.pdf",
+   "s": 1226175,
+   "h": "6299fe6fb4ec09d9b2f73829e1265d6497812fa45391ca21dd4a469fbddfbd90",
+   "t": 1797047659,
+   "meta": {
+    "professor": "Faisal Anwer",
+    "title": "Lecture Slides · Data Encryption Standard",
+    "summary": "Slides on modern block ciphers: block vs stream ciphers, DES design, its rounds and key schedule, and DES strength.",
+    "kind": "slides",
+    "credit": "Dr. Faisal Anwer"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS3E05_Cyber-Security/Unit-2/Lecture-Slides_Advanced-Encryption-Standard.pdf",
+   "s": 1314263,
+   "h": "ed2787fbc0a74af806a8c7421118970995e483fc001cc2b52ce191ef7f7aa5be",
+   "t": 1797047659,
+   "meta": {
+    "professor": "Faisal Anwer",
+    "title": "Lecture Slides · Advanced Encryption Standard",
+    "summary": "Slides on AES: finite field GF(2^8) arithmetic, Rijndael structure, encryption/decryption rounds and key expansion.",
+    "kind": "slides",
+    "credit": "Dr. Faisal Anwer"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS3E05_Cyber-Security/Unit-2/Lecture-Slides_Public-Key-Cryptography.pdf",
+   "s": 610714,
+   "h": "f4a47cf4f98a3144e18dcc69712b3a180ee43ef8f77c66ec2de17cdefd30534b",
+   "t": 1797047659,
+   "meta": {
+    "professor": "Faisal Anwer",
+    "title": "Lecture Slides · Public Key Cryptography",
+    "summary": "Slides on public-key cryptography: key distribution and digital signatures, RSA and other public-key cryptosystems.",
+    "kind": "slides",
+    "credit": "Dr. Faisal Anwer"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS3E05_Cyber-Security/Unit-2/Lecture-Slides_Quantum-Cryptography.pdf",
+   "s": 420114,
+   "h": "f68bf768c08676c4c50085801252b59e24f5df98fe1da000fb7b811cec8929d9",
+   "t": 1797047659,
+   "meta": {
+    "professor": "Faisal Anwer",
+    "title": "Lecture Slides · Quantum Cryptography",
+    "summary": "Slides on quantum key distribution: photon-based key exchange, its security basis in physics and implementation issues.",
+    "kind": "slides",
+    "credit": "Dr. Faisal Anwer"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS3E05_Cyber-Security/Unit-2/Lecture-Slides_Hash-Functions.pdf",
+   "s": 851177,
+   "h": "2407ef9448624c275252ca01f6880a67d5d7a22f9109fce42e0a5583c557a45e",
+   "t": 1797047659,
+   "meta": {
+    "professor": "Faisal Anwer",
+    "title": "Lecture Slides · Hash Functions",
+    "summary": "Slides on cryptographic hash functions, one-way and collision-free properties, and hash-based message authentication.",
+    "kind": "slides",
+    "credit": "Dr. Faisal Anwer"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS3E05_Cyber-Security/Unit-4/Lecture-Slides_Programming-Flaws.pdf",
+   "s": 603456,
+   "h": "baa365001ad5022ae6c65fdfa21336ae3c8946e77ab9af3de8fcabbb111055ad",
+   "t": 1797047659,
+   "meta": {
+    "professor": "Faisal Anwer",
+    "title": "Lecture Slides · Programming Flaws",
+    "summary": "Slides on program security flaws: genesis of flaws, buffer overflows, incomplete mediation, time-of-check-to-time-of-use and race conditions.",
+    "kind": "slides",
+    "credit": "Dr. Faisal Anwer"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS3E05_Cyber-Security/PYQs-and-Assignments/Z_Assignment-3_2019-20.pdf",
+   "s": 27321,
+   "h": "a011b79096186cc80e5603eda53039c81325e32e77986f28e7cf16b82478026f",
+   "t": 1797047659,
+   "meta": {
+    "professor": "Faisal Anwer",
+    "title": "Assignment 3 · Cyber Security (MCA IV Sem, 2019-20)",
+    "summary": "Third assignment of the old MCA IV-semester Cyber Security course on network access control, cloud data protection, TLS and related Unit III/IV topics.",
+    "kind": "typed",
+    "year": "2019-20",
+    "credit": "Dr. Faisal Anwer"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem4/CABSMJ4001_Database-Management-System/Complete-Notes/Lecture-Slides_Course-Overview.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Faisal Anwer",
+    "aka": [
+     "DBMS Course Overview.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem4/CABSMJ4001_Database-Management-System/Unit-1/Lecture-03_Data-Models-1.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Faisal Anwer",
+    "aka": [
+     "Data Models - Part 1.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem4/CABSMJ4001_Database-Management-System/Unit-1/Lecture-04_Data-Models-2.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Faisal Anwer",
+    "aka": [
+     "Data Models - Part 2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem4/CABSMJ4001_Database-Management-System/Unit-2/Lecture-05_Database-System-Concepts-1.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Faisal Anwer",
+    "aka": [
+     "Database System Concepts - Part 1.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem4/CABSMJ4001_Database-Management-System/Unit-2/Lecture-06_Database-System-Concepts-2.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Faisal Anwer",
+    "aka": [
+     "Database System Concepts - Part 2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem4/CABSMJ4001_Database-Management-System/Unit-1/Lecture-1_DBMS.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Faisal Anwer",
+    "aka": [
+     "Introduction to Database Management System - Part 1.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem4/CABSMJ4001_Database-Management-System/Unit-1/Lecture-02_DBMS-Introduction.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Faisal Anwer",
+    "aka": [
+     "Introduction to Database Management System - Part 2.pdf"
+    ]
+   }
+  }
+ ]
+}

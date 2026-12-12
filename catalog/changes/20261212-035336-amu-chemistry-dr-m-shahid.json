@@ -1,0 +1,73 @@
+{
+ "id": "20261212-035336-amu-chemistry-dr-m-shahid",
+ "created": "2026-12-12T03:53:36+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. M. Shahid",
+  "note": "Study material that Dr. M. Shahid (Department of Chemistry, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/100000506.pdf, https://api.amu.ac.in/storage/file/study_material/100000508.pdf, https://api.amu.ac.in/storage/file/study_material/100000507.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Sc. (Hons.) Chemistry (programme id bsc-chem, folder Faculty-of-Science/BSc-Chemistry, 8 semesters); M.Sc. Chemistry (one year) (programme id msc-chem, folder Faculty-of-Science/MSc-Chemistry, 2 semesters). Only today's schemes are on the site; old-scheme material passes to today's course that teaches the same subject, as departments do when a scheme changes. For old M.A./M.Sc. material: the M.Sc. course that teaches the topic, else the 4th-year (Sem7 or Sem8) B.Sc. (Hons.) course that does, else the B.Sc. (Hons.) course that does (say in the reason that it was old M.A./M.Sc. material). Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Chemistry/Sem2/CHBSMJ2002_Chemistry-of-Noble-gases-d-block-elements-and-Coordination-chemistry/Unit-4/Lecture-Slides_Coordination-Chemistry.pdf",
+   "s": 536155,
+   "h": "b36aec4ea575bc0aa3ba86b09fa2e9926fff59e9cf24cc223f06ecd90a051efe",
+   "t": 1797047616,
+   "meta": {
+    "source": "AMU website (official) — Dr. M. Shahid's faculty profile",
+    "professor": "Dr. M. Shahid",
+    "title": "Coordination Chemistry · lecture slides",
+    "summary": "Slides on addition compounds, coordination terminology, ligand types, Werner's theory, bonding (VBT) and isomerism in coordination compounds.",
+    "kind": "slides",
+    "credit": "Dr. M. Shahid"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Chemistry/Sem4/CHBSMJ4002_Chemistry-of-f-block-elements-and-Concept-of-acids-and-bases/Unit-4/Notes_Hard-and-Soft-Acids-and-Bases.pdf",
+   "s": 416150,
+   "h": "a0abec36b14c13b72a51e6b1a28f5862d472cdc79edcd695fc25c88e7047d6c0",
+   "t": 1797047616,
+   "meta": {
+    "source": "AMU website (official) — Dr. M. Shahid's faculty profile",
+    "professor": "Dr. M. Shahid",
+    "title": "Unit 4 notes · Hard and Soft Acids and Bases",
+    "summary": "Typed notes on classification of metals as Class A/B, Pearson's HSAB classification, donor strength and symbiosis.",
+    "kind": "typed",
+    "credit": "Dr. M. Shahid"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Chemistry/Electives/CHMSMJ2E22_Ligand-Field-and-Molecular-Orbital-Theory/Unit-3/Notes_Electronic-Spectra-of-Complex-Ions.pdf",
+   "s": 2332056,
+   "h": "0e0470207577e370495012af4459755cf0eeb5d79f63c8490bb96698ffaa269c",
+   "t": 1797047616,
+   "meta": {
+    "source": "AMU website (official) — Dr. M. Shahid's faculty profile",
+    "professor": "Dr. M. Shahid",
+    "title": "Unit III notes · Electronic spectra of complex ions",
+    "summary": "Handwritten notes on selection rules, mechanism of absorption, and electronic spectra of octahedral/tetrahedral complex ions.",
+    "kind": "scan-handwritten",
+    "credit": "Dr. M. Shahid"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Chemistry/Electives/CHMSMJ2E22_Ligand-Field-and-Molecular-Orbital-Theory/Unit-4/Notes_Molecular-Orbital-Theory-Bonding-in-Complexes.pdf",
+   "s": 1203284,
+   "h": "a40c0a20e332e224ba4e329525c99bdf69b087c9907665f226879d6904158e93",
+   "t": 1797047616,
+   "meta": {
+    "source": "AMU website (official) — Dr. M. Shahid's faculty profile",
+    "professor": "Dr. M. Shahid",
+    "title": "Unit IV notes · Molecular orbital theory: bonding in tetrahedral complexes",
+    "summary": "Handwritten notes on MO theory applied to complexes: sigma bonding, metal orbitals and symmetry-adapted ligand group orbitals in tetrahedral complexes.",
+    "kind": "scan-handwritten",
+    "credit": "Dr. M. Shahid"
+   }
+  }
+ ]
+}

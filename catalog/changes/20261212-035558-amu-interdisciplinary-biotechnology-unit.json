@@ -1,0 +1,220 @@
+{
+ "id": "20261212-035558-amu-interdisciplinary-biotechnology-unit",
+ "created": "2026-12-12T03:55:58+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Prof. Rizwan Hasan Khan",
+  "note": "Study material that Prof. Rizwan Hasan Khan (Department of Interdisciplinary Biotechnology Unit, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/1148167543_10058142.ppt, https://api.amu.ac.in/storage/file/study_material/459759701_10058142.pdf, https://api.amu.ac.in/storage/file/study_material/629538802_10058142.pptx). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: M.Sc. Biotechnology (programme id msc-biotech, folder Faculty-of-Life-Sciences/MSc-Biotechnology, 2 semesters). Only today's schemes are on the site; old-scheme material passes to today's course that teaches the same subject, as departments do when a scheme changes. For old M.A./M.Sc. material: the M.Sc. course that teaches the topic, else the 4th-year (Sem7 or Sem8) B.Sc. (Hons.) course that does, else the B.Sc. (Hons.) course that does (say in the reason that it was old M.A./M.Sc. material). Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem1/BYMLMJ1005_Analytical-Techniques-I/Unit-1/Lecture-Slides_Buffers-Cell-Disintegration-and-Enzyme-Assays.pdf",
+   "s": 4707228,
+   "h": "76c515560671aa0cef77e2d8c98bf782195fd03e98f2d5ea28db21bd3af28fcd",
+   "t": 1797047758,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Dr. Rizwan A. Khan",
+    "title": "Lecture slides · Buffers, cell disintegration methods and enzyme assays",
+    "summary": "Slides on buffers and the Henderson-Hasselbalch equation, methods of cell disintegration and enzyme assays, following Unit I of Analytical Techniques I.",
+    "kind": "slides",
+    "year": "2025-26",
+    "credit": "Prof. Rizwan Hasan Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem1/BYMLMJ1005_Analytical-Techniques-I/Unit-1/Lecture-Slides_Buffers-Cell-Disintegration-and-Enzyme-Assays_2.pdf",
+   "s": 760665,
+   "h": "4a0173cc46453998c77d9efb2df3a02f2389ef8d1fae4e6642250eddaa94aaaf",
+   "t": 1797047758,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Dr. Rizwan A. Khan",
+    "title": "Lecture slides · Buffers, cell disintegration methods and enzyme assays",
+    "summary": "Slides on buffer theory and preparation (Henderson-Hasselbalch), methods of cell disintegration, enzyme assays and detergents, as in Unit I of Analytical Techniques I.",
+    "kind": "slides",
+    "credit": "Prof. Rizwan Hasan Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem1/BYMLMJ1005_Analytical-Techniques-I/Unit-1/Class-Notes_Buffers-and-Detergents.pdf",
+   "s": 3996995,
+   "h": "4cf79c06dacd34ea3b509ad9a67b2a7322bd7486195f6dc3f125eadd508852c1",
+   "t": 1797047758,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Dr. Rizwan A. Khan",
+    "title": "Handwritten notes · Buffer preparation (titration method) and detergents",
+    "summary": "Handwritten slides walking through preparing a 20 mM sodium phosphate buffer at pH 7.4 by the titration method, plus notes on buffers and detergents/membrane proteins.",
+    "kind": "slides",
+    "credit": "Prof. Rizwan Hasan Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem1/BYMLMJ1005_Analytical-Techniques-I/Unit-2/Lecture-Slides_Chromatography-UV-Fluorescence.pdf",
+   "s": 1402760,
+   "h": "c6f9d71251356251b7664e317c606028071a3e46ecb0d0dc7e684b9287cf5514",
+   "t": 1797047758,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Dr. Rizwan A. Khan",
+    "title": "Slides · Chromatography, UV and fluorescence",
+    "summary": "Slides on chromatographic separation (paper chromatography, distribution between mobile and stationary phases) plus UV and fluorescence spectroscopy principles.",
+    "kind": "slides",
+    "credit": "Prof. Rizwan Hasan Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem1/BYMLMJ1005_Analytical-Techniques-I/Unit-1/Lecture-Slides_Circular-Dichroism.pdf",
+   "s": 1435866,
+   "h": "bf8a9f61fd1984f60d9975b352849d2b6864c9cab84f15636dcd663882793e94",
+   "t": 1797047758,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Dr. Rizwan A. Khan",
+    "title": "Slides · Circular dichroism",
+    "summary": "Slides on protein structure levels and circular dichroism spectroscopy: advantages and limits of CD for determining protein secondary structure.",
+    "kind": "slides",
+    "credit": "Prof. Rizwan Hasan Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem1/BYMLMJ1007_Genetics-and-Genetic-Engineering-I/Unit-2/Lecture-Slides_Cloning-Vectors-for-Eukaryotes_2019-20.pdf",
+   "s": 3572607,
+   "h": "7e78ff4f730109d0cc8a28e9966a4369bd6635d341d5d69d2d870975fdce261e",
+   "t": 1797047758,
+   "meta": {
+    "professor": "Dr. Diptendu Sarkar",
+    "title": "Cloning vectors for eukaryotes (slides)",
+    "summary": "Slides on yeast (2 μm plasmid, YEp/YIp/YAC) and animal virus (SV40) cloning vectors for eukaryotic hosts, with sources listed.",
+    "kind": "slides",
+    "year": "2019-20",
+    "credit": "Prof. Rizwan Hasan Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem1/BYMLMJ1007_Genetics-and-Genetic-Engineering-I/Unit-2/Lecture-Slides_Cloning-Vectors_2.pdf",
+   "s": 4525790,
+   "h": "d7061749fe64d26b14b032db9ebf3df0e943eb6c327aa79c1d090d76dfa348a4",
+   "t": 1797047758,
+   "meta": {
+    "title": "Cloning vectors: methods, validation and applications (slides)",
+    "summary": "82-slide deck on what cloning is, how to clone genes, validating clones and applications, including plasmid, phage, cosmid, BAC and YAC vectors.",
+    "kind": "slides",
+    "credit": "Prof. Rizwan Hasan Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem1/BYMLMJ1007_Genetics-and-Genetic-Engineering-I/Unit-2/Lecture-Slides_Cloning-Procedure-and-Plasmid-Vectors.pdf",
+   "s": 5061637,
+   "h": "b3b52336bb12cba4cce8cc9488a54b495c0ad7e3d5c5d949c15f688cb154c05e",
+   "t": 1797047758,
+   "meta": {
+    "professor": "LIN, Lifeng",
+    "title": "Cloning procedure and types of plasmid vectors (slides)",
+    "summary": "Slides on plasmid-based gene cloning (pBR322, pUC, phage, cosmid, BAC, YAC), transformation with CaCl2 and selection on ampicillin.",
+    "kind": "slides",
+    "credit": "Prof. Rizwan Hasan Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem1/BYMLMJ1005_Analytical-Techniques-I/Unit-2/Lecture-Slides_Gel-Filtration-Chromatography.pdf",
+   "s": 2841664,
+   "h": "87c95d3850e461bf60b389e51d230307754da37cde0728d8e2dc00b32bc0dda5",
+   "t": 1797047758,
+   "meta": {
+    "author": "Abdul Basit Khan",
+    "professor": "Dr. Rizwan A. Khan",
+    "title": "Gel filtration chromatography: principle, method and applications",
+    "summary": "Student seminar slides on gel filtration (size exclusion) chromatography: principle, materials, method, applications, advantages and disadvantages.",
+    "kind": "slides",
+    "year": "2019-20",
+    "credit": "Prof. Rizwan Hasan Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem1/BYMLMJ1007_Genetics-and-Genetic-Engineering-I/Unit-1/Lecture-Slides_DNA-Sequencing_2.pdf",
+   "s": 2902778,
+   "h": "877757beb75774d87f3d2aa8cb53afd7a706a4ea200e00458b88dca4a36589cf",
+   "t": 1797047758,
+   "meta": {
+    "professor": "Dr. Rizwan A. Khan",
+    "title": "DNA sequencing: history, methods and applications",
+    "summary": "Slides covering the order of bases in DNA, Sanger and Maxam-Gilbert methods, modern sequencing and its applications.",
+    "kind": "slides",
+    "credit": "Prof. Rizwan Hasan Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem1/BYMLMJ1007_Genetics-and-Genetic-Engineering-I/Unit-2/Lecture-Slides_Cloning-Vectors.pdf",
+   "s": 6111218,
+   "h": "ff0f46472bf95a3c51992d9ef8795cbb73ac81a8c34857edb8ec30ba40a33ea6",
+   "t": 1797047758,
+   "meta": {
+    "professor": "Dr. Rizwan A. Khan",
+    "title": "Cloning vectors: plasmids, selection and cloning methodology",
+    "summary": "Slides on cloning (plasmids, ORI/ampicillin selection, transformation of E. coli) and the use of cloning vector systems.",
+    "kind": "slides",
+    "credit": "Prof. Rizwan Hasan Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem1/BYMLMJ1007_Genetics-and-Genetic-Engineering-I/Unit-1/Lecture-Slides_DNA-Sequencing_3.pdf",
+   "s": 2162343,
+   "h": "9ab6031286fcc7cfba034534f0c32e9f90333541111bcd1f4cd50adef5da7b16",
+   "t": 1797047758,
+   "meta": {
+    "source": "AMU website (official) — Prof. Rizwan Hasan Khan faculty pro",
+    "professor": "Dr. Rizwan A. Khan",
+    "title": "Lecture slides · DNA Sequencing",
+    "summary": "Introduction, history (Sanger, Maxam–Gilbert), sequencing methods, future and applications of DNA sequencing.",
+    "kind": "slides",
+    "credit": "Prof. Rizwan Hasan Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem1/BYMLMJ1005_Analytical-Techniques-I/Unit-2/Lecture-Slides_Electrophoresis_3.pdf",
+   "s": 2317770,
+   "h": "7a192eb686112f1bb849e879e7f3e6678b98771e1dfd7cd1e580203f73242ee3",
+   "t": 1797047758,
+   "meta": {
+    "source": "AMU website (official) — Prof. Rizwan Hasan Khan faculty pro",
+    "professor": "Dr. Rizwan A. Khan",
+    "title": "Lecture slides · Electrophoresis",
+    "summary": "Principle of electrophoresis, factors affecting migration, and gel electrophoretic techniques.",
+    "kind": "slides",
+    "credit": "Prof. Rizwan Hasan Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem1/BYMLMJ1005_Analytical-Techniques-I/Unit-1/Lecture-Slides_ESR-Spectroscopy.pdf",
+   "s": 436460,
+   "h": "864ab9678f07cf6634a44fdd93db683c25e36ecf9733d668bfe0470be30ebd48",
+   "t": 1797047758,
+   "meta": {
+    "source": "AMU website (official) — Prof. Rizwan Hasan Khan faculty pro",
+    "professor": "Dr. Rizwan A. Khan",
+    "title": "Lecture slides · Electron Spin Resonance Spectroscopy",
+    "summary": "Introduction, theory, instrumentation, spectra, hyperfine splitting, g-value determination and applications of ESR.",
+    "kind": "slides",
+    "credit": "Prof. Rizwan Hasan Khan"
+   }
+  }
+ ]
+}

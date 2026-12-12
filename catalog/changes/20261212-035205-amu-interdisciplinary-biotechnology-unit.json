@@ -1,0 +1,28 @@
+{
+ "id": "20261212-035205-amu-interdisciplinary-biotechnology-unit",
+ "created": "2026-12-12T03:52:05+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Prof. Hina Younus",
+  "note": "Study material that Prof. Hina Younus (Department of Interdisciplinary Biotechnology Unit, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/442308935_4702.pdf, https://api.amu.ac.in/storage/file/study_material/1144207736_4702.pdf, https://api.amu.ac.in/storage/file/study_material/1222443836_4702.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: M.Sc. Biotechnology (programme id msc-biotech, folder Faculty-of-Life-Sciences/MSc-Biotechnology, 2 semesters). Only today's schemes are on the site; old-scheme material passes to today's course that teaches the same subject, as departments do when a scheme changes. For old M.A./M.Sc. material: the M.Sc. course that teaches the topic, else the 4th-year (Sem7 or Sem8) B.Sc. (Hons.) course that does, else the B.Sc. (Hons.) course that does (say in the reason that it was old M.A./M.Sc. material). Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem1/BYMLMJ1005_Analytical-Techniques-I/Unit-1/Lecture-Slides_Buffer-Preparation.pdf",
+   "s": 486213,
+   "h": "019fc92542c751e17cabb171e38aa0862dd1d38d1c35ef4c601a5292a6a75bc4",
+   "t": 1797047525,
+   "meta": {
+    "professor": "Hina Younus",
+    "title": "Lecture slides · Preparation of buffers",
+    "summary": "Slides on buffers: definition, biological importance, Henderson-Hasselbalch equation, pKa and buffer preparation.",
+    "kind": "slides",
+    "year": "2025-26",
+    "credit": "Prof. Hina Younus"
+   }
+  }
+ ]
+}

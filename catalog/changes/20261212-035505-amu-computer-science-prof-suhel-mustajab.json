@@ -1,0 +1,83 @@
+{
+ "id": "20261212-035505-amu-computer-science-prof-suhel-mustajab",
+ "created": "2026-12-12T03:55:05+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Prof. Suhel Mustajab",
+  "note": "Study material that Prof. Suhel Mustajab (Department of Computer Science, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/9564.zip, https://api.amu.ac.in/storage/file/study_material/1358.pdf, https://api.amu.ac.in/storage/file/study_material/1523.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: MCA Master of Computer Applications (programme id mca, folder Faculty-of-Science/MCA, 4 semesters); B.Sc. (Hons.) Computer Science and Applications (programme id bsc-csa, folder Faculty-of-Science/BCA, 8 semesters). Only today's schemes are on the site; old-scheme material passes to today's course that teaches the same subject, as departments do when a scheme changes. For old M.A./M.Sc. material: the M.Sc. course that teaches the topic, else the 4th-year (Sem7 or Sem8) B.Sc. (Hons.) course that does, else the B.Sc. (Hons.) course that does (say in the reason that it was old M.A./M.Sc. material). Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS2E02_Microprocessor-Architecture-and-Applications/Complete-Notes/Class-Notes_Microprocessors-and-its-Applications.pdf",
+   "s": 5851132,
+   "h": "ab9b95d1f39dd27f109ecd68f0179c265847b3aeaee5aa791fd6bf4526f64c80",
+   "t": 1797047705,
+   "meta": {
+    "source": "AMU website (official), Prof. Suhel Mustajab study material",
+    "professor": "Suhel Mustajab",
+    "title": "Lecture slides · Microprocessors and its Applications (CS-3305)",
+    "summary": "Full PowerPoint course slides on microprocessor basics, 8085 architecture, instruction set, interrupts and support chips, with books and references.",
+    "kind": "slides",
+    "credit": "Prof. Suhel Mustajab"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem5/CABSMJ5001_Operating-System-and-Shell-Programming/Unit-4/Lecture-Slides_System-Administration.pdf",
+   "s": 645647,
+   "h": "3f4cbb62108f737088df96b706ed24eb1fa2697e5278ce909c77b2373f0570f3",
+   "t": 1797047705,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Suhel Mustajab",
+    "title": "Unit IV · System Administration",
+    "summary": "Slides on the role of the system administrator: user accounts, permissions and ownerships, groups, log files, backups and system monitoring.",
+    "kind": "slides",
+    "credit": "Prof. Suhel Mustajab"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem5/CABSMJ5001_Operating-System-and-Shell-Programming/Unit-4/Lecture-Slides_Unit-2_Shell-Programming.pdf",
+   "s": 543332,
+   "h": "083e6f22a60f809d43fcae21e712a0f409014212629f76150a290fc83abc0b04",
+   "t": 1797047705,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Suhel Mustajab",
+    "title": "Unit II · Shell Programming",
+    "summary": "Slides on the Linux shell, its types (BASH, CSH), how it passes commands to the kernel, shell variables and shell scripts.",
+    "kind": "slides",
+    "credit": "Prof. Suhel Mustajab"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem5/CABSMJ5001_Operating-System-and-Shell-Programming/Unit-1/Lecture-Slides_Unit-1.pdf",
+   "s": 2982705,
+   "h": "2a120c7e6162ce565260bce6a15c757ce6e0379d5cb436f1f604d61787a0a2b1",
+   "t": 1797047705,
+   "meta": {
+    "source": "AMU website (official) - faculty profile of Prof. Suhel Must",
+    "professor": "Suhel Mustajab",
+    "title": "Unit 1 slides · Introduction to Linux and the shell",
+    "summary": "Slides covering UNIX/Linux history and the shell: manual pages, listing shells, whereis, passwd and date commands. Was 'Unit-I' of the old B.Sc. Linux and Shell Programming course (cs-414, 2015-16); today it matches Unit",
+    "kind": "slides",
+    "credit": "Prof. Suhel Mustajab"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem1/CABSMJ1001_Problem-Solving-using-C/Unit-4/Lecture-Slides_Programming-Using-C.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Prof. Suhel Mustajab",
+    "aka": [
+     "B.Sc Ist Sem Lecture Notes.pdf"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "id": "20261212-035043-amu-statistics-and-operations-research-p",
+ "created": "2026-12-12T03:50:42+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Prof. Bushra Husain",
+  "note": "Study material that Prof. Bushra Husain (Department of Statistics and Operations Research, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/99999968.pdf, https://api.amu.ac.in/storage/file/study_material/99998680.pdf, https://api.amu.ac.in/storage/file/study_material/99996169.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Sc. (Hons.) Statistics (programme id bsc-stats, folder Faculty-of-Science/BSc-Statistics, 8 semesters); M.Sc. Operations Research (programme id msc-or, folder Faculty-of-Science/MSc-Operations-Research, 2 semesters); M.Sc. Statistics (programme id msc-stats, folder Faculty-of-Science/MSc-Statistics, 2 semesters); M.Sc. Data Science (programme id msc-ds, folder Faculty-of-Science/MSc-Data-Science, 2 semesters). Only today's schemes are on the site; old-scheme material passes to today's course that teaches the same subject, as departments do when a scheme changes. For old M.A./M.Sc. material: the M.Sc. course that teaches the topic, else the 4th-year (Sem7 or Sem8) B.Sc. (Hons.) course that does, else the B.Sc. (Hons.) course that does (say in the reason that it was old M.A./M.Sc. material). Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Statistics/Electives/STMSMJ2E07_Linear-Models-and-Econometric-Methods/Unit-2/Class-Notes_Unit-III-Autocorrelation.pdf",
+   "s": 640162,
+   "h": "74b71dbc1d944f8d0adf439cf6027a06e1f589cfd35f4dfdc1e9749dafee98bf",
+   "t": 1797047442,
+   "meta": {
+    "author": "Syed Faisal Hasan",
+    "source": "amu.ac.in faculty profile (study material)",
+    "professor": "Bushra Husain",
+    "title": "Unit III notes · Autocorrelation",
+    "summary": "Notes on violation of the independence assumption in the linear regression model: serial/autocorrelation in the disturbances.",
+    "kind": "typed",
+    "credit": "Prof. Bushra Husain"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Statistics/Electives/STMSMJ2E07_Linear-Models-and-Econometric-Methods/Unit-2/Class-Notes_Unit-III-GLS-Estimation-Aitken-Estimator.pdf",
+   "s": 319058,
+   "h": "5c1137d0ee3e258e5cc4cb8cd01bbde283c61aca493a237c2ed92ab6dd0cc8ec",
+   "t": 1797047442,
+   "meta": {
+    "author": "Syed Faisal Hasan",
+    "source": "amu.ac.in faculty profile (study material)",
+    "professor": "Bushra Husain",
+    "title": "Unit III notes · Generalized least squares (Aitken) estimator",
+    "summary": "Derivation of the generalized least squares (Aitken) estimator when the disturbance covariance matrix is σ²Ω.",
+    "kind": "typed",
+    "credit": "Prof. Bushra Husain"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Statistics/Sem6/STBSMJ6002_Design-of-Experiments/Unit-2/Lecture-Slides_Confounding-2n-Factorial-Experiments.pdf",
+   "s": 959247,
+   "h": "3da544f922dca22dee04600318203243881480682b734c4b18b42139320d5f02",
+   "t": 1797047442,
+   "meta": {
+    "source": "amu.ac.in faculty profile (study material)",
+    "professor": "Bushra Husain",
+    "title": "Unit II slides · Total confounding for 2ⁿ factorial experiments",
+    "summary": "Slides on complete and partial confounding in 2ⁿ (n ≤ 5) factorial experiments run in blocks.",
+    "kind": "slides",
+    "credit": "Prof. Bushra Husain"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Statistics/Sem6/STBSMJ6002_Design-of-Experiments/Unit-2/Lecture-Slides_2-2-Factorial-Experiment.pdf",
+   "s": 629284,
+   "h": "e664abb7b2e15ab16b65bfdbd63a82fe1f5ad7b3563893589029a6e3ddc403a0",
+   "t": 1797047442,
+   "meta": {
+    "source": "amu.ac.in faculty profile (study material)",
+    "professor": "Bushra Husain",
+    "title": "Unit II slides · 2² factorial experiment",
+    "summary": "Slides on definitions and principles of factorial designs, main effects and interaction effects for the 2² factorial experiment.",
+    "kind": "slides",
+    "credit": "Prof. Bushra Husain"
+   }
+  }
+ ]
+}

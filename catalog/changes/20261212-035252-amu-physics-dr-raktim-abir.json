@@ -1,0 +1,146 @@
+{
+ "id": "20261212-035252-amu-physics-dr-raktim-abir",
+ "created": "2026-12-12T03:52:52+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Raktim Abir",
+  "note": "Study material that Dr. Raktim Abir (Department of Physics, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/1103525341_10060440.pdf, https://api.amu.ac.in/storage/file/study_material/391433997_10060440.pdf, https://api.amu.ac.in/storage/file/study_material/99997902.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Sc. (Hons.) Physics (programme id bsc-physics, folder Faculty-of-Science/BSc-Physics, 8 semesters); M.Sc. Physics (one year) (programme id msc-physics, folder Faculty-of-Science/MSc-Physics, 2 semesters). Only today's schemes are on the site; old-scheme material passes to today's course that teaches the same subject, as departments do when a scheme changes. For old M.A./M.Sc. material: the M.Sc. course that teaches the topic, else the 4th-year (Sem7 or Sem8) B.Sc. (Hons.) course that does, else the B.Sc. (Hons.) course that does (say in the reason that it was old M.A./M.Sc. material). Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem5/PHBSVO5007_Programming-and-Computational-Skills/Complete-Notes/Complete-Notes_Cpp-Example-Codes.pdf",
+   "s": 173384,
+   "h": "321a498c76484e8c20af547981fcf60dd6f049a8952b5ed0bfb3a88355cdbf0a",
+   "t": 1797047572,
+   "meta": {
+    "professor": "Raktim Abir",
+    "title": "C++ example codes and problems",
+    "summary": "A commented collection of C++ programs, from 'Hello World' and header files to input/output and problem sets, used for the programming component of the physics course.",
+    "kind": "typed",
+    "year": "2023-24",
+    "credit": "Dr. Raktim Abir"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Physics/Sem1/PHMSMJ1005_Quantum-Mechanics/Complete-Notes/Complete-Notes_Quantum-Mechanics-Path-Integral_2023-24.pdf",
+   "s": 106377,
+   "h": "2971eb6863aa43ef4344889ddceef9d86a7e439e1200a33515079d95c028c578",
+   "t": 1797047572,
+   "meta": {
+    "professor": "Raktim Abir",
+    "title": "Path integral formulation of quantum mechanics · questions and problems (electromagnetic f",
+    "summary": "Problem set on the QED Lagrangian, gauge fixing, free photon propagator and Proca Lagrangian for a massive vector field.",
+    "kind": "typed",
+    "year": "2023-24",
+    "credit": "Dr. Raktim Abir"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Physics/Sem1/PHMSMJ1006_Statistical-Mechanics/Complete-Notes/Lecture-Notes_Statistical-Mechanics_2019-20.pdf",
+   "s": 702968,
+   "h": "d98b21991c2b81e5c7dc133ca837ed79c2247de012d03b0a2a187549cdcecdbc",
+   "t": 1797047572,
+   "meta": {
+    "professor": "Raktim Abir",
+    "title": "Lecture notes on statistical mechanics",
+    "summary": "Introductory statistical mechanics notes covering Maxwell-Boltzmann statistics, statistical weight and thermodynamic probability.",
+    "kind": "typed",
+    "year": "2019-20",
+    "credit": "Dr. Raktim Abir"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem1/PHBSMJ1002_Mathematical-Methods/PYQs-and-Assignments/Z_Assignment_2023-24_Mathematical-Methods-Vector-Analysis.pdf",
+   "s": 330966,
+   "h": "1e4a1ba25dfdd94898678e3dba92274641c685f14f9e078aae6e5171f6567ebc",
+   "t": 1797047572,
+   "meta": {
+    "professor": "Raktim Abir",
+    "title": "Mathematical methods · vector analysis problem set",
+    "summary": "Problem set on vector fields: curl and divergence, directional derivatives and projections of the curl.",
+    "kind": "typed",
+    "year": "2023-24",
+    "credit": "Dr. Raktim Abir"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem8/PHBSMJ8003_Nuclear-and-Particle-Physics/Complete-Notes/Complete-Notes_Particle-Physics_2023-24.pdf",
+   "s": 569386,
+   "h": "9150587aeb7723eef43a98072e2f31264170dbf5c0bc7b3b8a1087cc893cf1f2",
+   "t": 1797047572,
+   "meta": {
+    "professor": "Raktim Abir",
+    "title": "Particle physics notes (Unit III–IV) with lecture topics and readings",
+    "summary": "Notes prepared for B.Sc. particle physics: review of the particle zoo, Dirac theory, beta decay and parity violation, neutrino oscillation, CP violation and the quark model, with chapter references.",
+    "kind": "typed",
+    "year": "2023-24",
+    "credit": "Dr. Raktim Abir"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Physics/Sem1/PHMSMJ1005_Quantum-Mechanics/Complete-Notes/Complete-Notes_Quantum-Mechanics-Path-Integral_2023-24_Questions-and-Problems.pdf",
+   "s": 127462,
+   "h": "40221dbd3a52800e936931dce0092a44cd1c3af300d797c1b72534b807cdd096",
+   "t": 1797047572,
+   "meta": {
+    "professor": "Raktim Abir",
+    "title": "Path integral formulation of quantum mechanics · questions and problems",
+    "summary": "Problem set on the path-integral propagator, derivation of the Schrödinger equation and the free-particle propagator.",
+    "kind": "typed",
+    "year": "2023-24",
+    "credit": "Dr. Raktim Abir"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Physics/Sem1/PHMSMJ1005_Quantum-Mechanics/Complete-Notes/Class-Notes_Harmonic-Oscillator-Path-Integral.pdf",
+   "s": 3967950,
+   "h": "96150b348884ccf44a13cdc515457465607126d442910fb9aa9f05bcdc4eece5",
+   "t": 1797047572,
+   "meta": {
+    "professor": "Raktim Abir",
+    "title": "Handwritten notes · harmonic oscillator problem in the path-integral formalism",
+    "summary": "Handwritten derivation of the path integral for the quantum harmonic oscillator: discretisation, change of variables, matrix diagonalisation and the recursion relation.",
+    "kind": "scan-handwritten",
+    "credit": "Dr. Raktim Abir"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Physics/Sem1/PHMSMJ1005_Quantum-Mechanics/Complete-Notes/Complete-Notes_Quantum-Field-Theory-II.pdf",
+   "s": 224688,
+   "h": "225a693bc971f4e8cfd457a2dc553edef2ed353a9d832b8ae9790dbf49b86610",
+   "t": 1797047572,
+   "meta": {
+    "professor": "Raktim Abir",
+    "title": "Quantum Field Theory II · notes",
+    "summary": "Postgraduate field theory notes: QED Lagrangian, gauge transformations of fermion and gauge fields, with a reference list.",
+    "kind": "typed",
+    "credit": "Dr. Raktim Abir"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Physics/Sem1/PHMSMJ1005_Quantum-Mechanics/Complete-Notes/Complete-Notes_Relativistic-Quantum-Mechanics_2024-25.pdf",
+   "s": 242855,
+   "h": "b30736426164137b3135c8768b0be298019904905a3ca56d24fcfb454fbf3bfb",
+   "t": 1797047572,
+   "meta": {
+    "professor": "Raktim Abir",
+    "title": "Relativistic quantum mechanics: the Dirac equation",
+    "summary": "Notes on the Dirac Hamiltonian, angular momentum and spin, commutators and the relativistic treatment of the Dirac particle.",
+    "kind": "typed",
+    "year": "2024-25",
+    "credit": "Dr. Raktim Abir"
+   }
+  }
+ ]
+}

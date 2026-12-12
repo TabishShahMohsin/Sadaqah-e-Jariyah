@@ -1,0 +1,55 @@
+{
+ "id": "20261212-035023-amu-industrial-chemistry-dr-rizwan-hussa",
+ "created": "2026-12-12T03:50:23+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Rizwan Hussain",
+  "note": "Study material that Dr. Rizwan Hussain (Department of Industrial Chemistry, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/1041730034_10078254.pdf, https://api.amu.ac.in/storage/file/study_material/1677916197_10078254.pdf, https://api.amu.ac.in/storage/file/study_material/2016092037_10078254.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Sc. (Hons.) Industrial Chemistry (programme id bsc-indchem, folder Faculty-of-Science/BSc-Industrial-Chemistry, 8 semesters); M.Sc. Industrial Chemistry (programme id msc-indchem, folder Faculty-of-Science/MSc-Industrial-Chemistry, 4 semesters). Only today's schemes are on the site; old-scheme material passes to today's course that teaches the same subject, as departments do when a scheme changes. For old M.A./M.Sc. material: the M.Sc. course that teaches the topic, else the 4th-year (Sem7 or Sem8) B.Sc. (Hons.) course that does, else the B.Sc. (Hons.) course that does (say in the reason that it was old M.A./M.Sc. material). Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Industrial-Chemistry/Sem2/ICBSGE2004_Environmental-Impact-and-Assessment/Unit-2/Lecture-Slides_EIA-Methodologies.pdf",
+   "s": 9721915,
+   "h": "e4c419274959feb91a5b8751b7eb4c2d90336dc3a6aaf72ec572899ef605f731",
+   "t": 1797047423,
+   "meta": {
+    "professor": "Rizwan Hussain",
+    "title": "Lecture slides · Environmental Impact Assessment — EIA methodologies",
+    "summary": "Slides on EIA elements and methodologies: screening, scoping, impact identification, prediction and evaluation, with a generalized EIA process flowchart.",
+    "kind": "slides",
+    "credit": "Dr. Rizwan Hussain"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Industrial-Chemistry/Sem2/ICM2004_Instrumental-Method-of-Analysis-II/Unit-1/Lecture-Slides_Thermal-Analysis.pdf",
+   "s": 2903355,
+   "h": "924192e4921cb854662abdff9082be1efc710fc5601d560b1ac62b435dc83941",
+   "t": 1797047423,
+   "meta": {
+    "professor": "Rizwan Hussain",
+    "title": "Lecture slides · Thermal analysis (TGA, DTA, DSC)",
+    "summary": "Thermal and calorimetric methods of analysis: TGA, DTA, DSC and other thermoanalytical techniques, instrument facilities and example curves.",
+    "kind": "slides",
+    "credit": "Dr. Rizwan Hussain"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Industrial-Chemistry/Sem5/ICBSXO5003_Green-and-Sustainable-Chemistry/Unit-3/Class-Notes_Microwave-Assisted-Green-Synthesis.pdf",
+   "s": 1188810,
+   "h": "8ba386d04c3a786db97e8d440e8e7317bb5aabf3f54ec34707a3d409cb1c2325",
+   "t": 1797047423,
+   "meta": {
+    "professor": "Rizwan Hussain",
+    "title": "Unit 3 notes · Microwave induced green synthesis",
+    "summary": "Typed notes on microwave-induced green synthesis: microwave heating mechanism, solvents and reaction vessels, and microwave-assisted reactions.",
+    "kind": "typed",
+    "credit": "Dr. Rizwan Hussain"
+   }
+  }
+ ]
+}

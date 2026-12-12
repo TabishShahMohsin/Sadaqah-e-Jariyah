@@ -1,0 +1,380 @@
+{
+ "id": "20261212-035434-amu-computer-science-dr-mohammad-sajid",
+ "created": "2026-12-12T03:54:34+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Mohammad Sajid",
+  "note": "Study material that Dr. Mohammad Sajid (Department of Computer Science, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/100015197.pdf, https://api.amu.ac.in/storage/file/study_material/100017908.pdf, https://api.amu.ac.in/storage/file/study_material/100015521.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: MCA Master of Computer Applications (programme id mca, folder Faculty-of-Science/MCA, 4 semesters); B.Sc. (Hons.) Computer Science and Applications (programme id bsc-csa, folder Faculty-of-Science/BCA, 8 semesters). Only today's schemes are on the site; old-scheme material passes to today's course that teaches the same subject, as departments do when a scheme changes. For old M.A./M.Sc. material: the M.Sc. course that teaches the topic, else the 4th-year (Sem7 or Sem8) B.Sc. (Hons.) course that does, else the B.Sc. (Hons.) course that does (say in the reason that it was old M.A./M.Sc. material). Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem7/CABSXO7003_Advanced-Python-Programming/PYQs-and-Assignments/Z_Assignment-3_2019-20_CCB-253.pdf",
+   "s": 120055,
+   "h": "3c7fa1e75004c93233bb7405eaa3ddd3c467aaa5387bed3c17acec7df5b8a3d5",
+   "t": 1797047674,
+   "meta": {
+    "professor": "Mohammad Sajid",
+    "title": "Assignment III · CCB-253 Programming with Python (2019-20)",
+    "summary": "Assignment III based on Units III and IV (functions, sequences) for B.Sc. (Hons.) CA-II 2019-20, with issue and submission dates.",
+    "kind": "typed",
+    "year": "2019-20",
+    "credit": "Dr. Mohammad Sajid"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem7/CABSXO7003_Advanced-Python-Programming/Complete-Notes/Lecture-Slides_Functions-and-Modules.pdf",
+   "s": 2923095,
+   "h": "2d5a3cb22f624cd918579eda89994919131cb1f8965e5be592bc617b5fba73ae",
+   "t": 1797047674,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Mohammad Sajid",
+    "title": "Lecture slides · Functions and Modules",
+    "summary": "Lecture deck for CCB-262 (old B.Sc.(Hons.) CA Python course, CCB-253 today): defining functions, arguments, scope of variables, user-defined modules and mutable objects; spans several units, so kept as whole-course slide",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Sajid"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem7/CABSXO7003_Advanced-Python-Programming/Complete-Notes/Lecture-Slides_Strings.pdf",
+   "s": 1064631,
+   "h": "c7ea5d82cdde88f5e1c81a6ab1380dc387e0267ba0cecd108be911d33229701d",
+   "t": 1797047674,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Mohammad Sajid",
+    "title": "Lecture slides · Strings",
+    "summary": "Lecture deck for CCB-262: creating string variables, quoting, characters as length-one strings and basic string operations.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Sajid"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem7/CABSXO7003_Advanced-Python-Programming/Unit-4/Lecture-Slides_Lists.pdf",
+   "s": 1576055,
+   "h": "6063ed7631032b3c88ec637d1f28306575fbfff9940776786a3393134bd8c0d5",
+   "t": 1797047674,
+   "meta": {
+    "professor": "Mohammad Sajid",
+    "title": "Lecture slides · Python lists",
+    "summary": "Creating, indexing, mutating, slicing and nesting Python lists with worked examples.",
+    "kind": "slides",
+    "year": "2021-22",
+    "credit": "Dr. Mohammad Sajid"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem7/CABSXO7003_Advanced-Python-Programming/Unit-4/Lecture-Slides_Tuples-and-Sets.pdf",
+   "s": 1782085,
+   "h": "418ff8f01a3b23c2288aaee0e15b811bdbd2b8b1fb5dc20087a9ab4b80cedefa",
+   "t": 1797047674,
+   "meta": {
+    "professor": "Mohammad Sajid",
+    "title": "Lecture slides · Tuples and sets",
+    "summary": "Creating and operating on immutable tuples and unordered sets, with comparisons to lists.",
+    "kind": "slides",
+    "year": "2021-22",
+    "credit": "Dr. Mohammad Sajid"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem7/CABSXO7003_Advanced-Python-Programming/PYQs-and-Assignments/Z_Assignment-2_2019-20_CCB-253.pdf",
+   "s": 122580,
+   "h": "13aeade2dad98d3dc9db64d07150a858ca3b8a0af5fff934b63e8c4be59a9cba",
+   "t": 1797047674,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Dr. Mohammad Sajid)",
+    "professor": "Mohammad Sajid",
+    "title": "Assignment 2 · CCB-253 (Unit 2)",
+    "summary": "Unit-II assignment sheet on functions and related Python topics dated April 2020, with submission instructions.",
+    "kind": "typed",
+    "year": "2019-20",
+    "credit": "Dr. Mohammad Sajid"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem7/CABSXO7003_Advanced-Python-Programming/PYQs-and-Assignments/Z_Assignment-1_2019-20_CCB-253.pdf",
+   "s": 65582,
+   "h": "3239474b9e00b7e0e207c7f7fda48f1150a3a54306eb643f1ce7c25d99737bbd",
+   "t": 1797047674,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Dr. Mohammad Sajid)",
+    "professor": "Mohammad Sajid",
+    "title": "Assignment 1 · CCB-253 (Unit 1)",
+    "summary": "Unit-I assignment sheet on features of Python and basic programming questions dated April 2020, with submission instructions.",
+    "kind": "typed",
+    "year": "2019-20",
+    "credit": "Dr. Mohammad Sajid"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem3/CAMS3003_Theory-of-Computation/Unit-4/Lecture-Slides_Unit-4_Turing-Thesis-and-Algorithms.pdf",
+   "s": 5924791,
+   "h": "91d25dffd3b4ed8e00bde951daf0f11844ef59285d3abedb2f5507bd6b9890e1",
+   "t": 1797047674,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Mohammad Sajid",
+    "title": "Unit 4 slides · Turing's Thesis and Algorithms",
+    "summary": "Turing's thesis, arguments for it, definition of an algorithm and Church-Turing related material for MCA CAMS-3003.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Sajid"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem3/CABSMJ3002_Computer-Architecture/Unit-2/Lecture-01_Number-Systems.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Mohammad Sajid",
+    "aka": [
+     "Computer Architecture Lecture 1.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem3/CABSMJ3002_Computer-Architecture/Unit-2/Lecture-10_Real-Numbers.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Mohammad Sajid",
+    "aka": [
+     "Computer Architecture Lecture 10.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem3/CABSMJ3002_Computer-Architecture/Unit-2/Lecture-02_Number-Systems-Base-Conversions.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Mohammad Sajid",
+    "aka": [
+     "Computer Architecture Lecture 2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem3/CABSMJ3002_Computer-Architecture/Unit-2/Lecture-03_Fractional-Base-Conversions.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Mohammad Sajid",
+    "aka": [
+     "Computer Architecture Lecture 3.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem3/CABSMJ3002_Computer-Architecture/Unit-2/Lecture-04_Data-Representation.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Mohammad Sajid",
+    "aka": [
+     "Computer Architecture Lecture 4.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem3/CABSMJ3002_Computer-Architecture/Unit-2/Lecture-05_Signed-Integer-Ones-Complement.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Mohammad Sajid",
+    "aka": [
+     "Computer Architecture Lecture 5.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem3/CABSMJ3002_Computer-Architecture/Unit-2/Lecture-06_Signed-Integer-Twos-Complement.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Mohammad Sajid",
+    "aka": [
+     "Computer Architecture Lecture 6.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem3/CABSMJ3002_Computer-Architecture/Unit-2/Lecture-07_Shift-Operations.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Mohammad Sajid",
+    "aka": [
+     "Computer Architecture Lecture 7.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem3/CABSMJ3002_Computer-Architecture/Unit-2/Lecture-08_Multiplication-and-Division.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Mohammad Sajid",
+    "aka": [
+     "Computer Architecture Lecture 8.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem3/CABSMJ3002_Computer-Architecture/Unit-2/Lecture-09_Integer-Division.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Mohammad Sajid",
+    "aka": [
+     "Computer Architecture Lecture 9.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem7/CABSXO7003_Advanced-Python-Programming/Unit-1/Lecture-Slides_Introduction-to-Python.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Mohammad Sajid",
+    "aka": [
+     "Python_Lec_1.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem7/CABSXO7003_Advanced-Python-Programming/Unit-1/Lecture-Slides_Data-Types-and-Variables.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Mohammad Sajid",
+    "aka": [
+     "Python_Lec_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem7/CABSXO7003_Advanced-Python-Programming/Unit-2/Lecture-Slides_Operators-and-Control-Flow.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Mohammad Sajid",
+    "aka": [
+     "Python_Lec_3.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem7/CABSXO7003_Advanced-Python-Programming/Unit-4/Lecture-07_Dictionaries.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Mohammad Sajid",
+    "aka": [
+     "Python_UNIT_3_Lec_3.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem7/CABSXO7003_Advanced-Python-Programming/Unit-5/Lecture-09_File-Handling-and-Exceptions.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Mohammad Sajid",
+    "aka": [
+     "Python_UNIT_4_Lec_1.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem7/CABSXO7003_Advanced-Python-Programming/Unit-4/Lecture-Slides_Modules-and-Packages.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Mohammad Sajid",
+    "aka": [
+     "Python_UNIT_4_Lec_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem7/CABSXO7003_Advanced-Python-Programming/Complete-Notes/Lecture-08_Important-Programs.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Mohammad Sajid",
+    "aka": [
+     "Python_UNIT_4_Lec_3.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/MCA/Sem3/CAMS3003_Theory-of-Computation/PYQs-and-Assignments/Z_Assignment-3_2019-20_Unit-3-4.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Mohammad Sajid",
+    "aka": [
+     "TOC_Assignment_III.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/MCA/Sem3/CAMS3003_Theory-of-Computation/Unit-1/Lecture-Slides_Unit-1_Set-B.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Mohammad Sajid",
+    "aka": [
+     "TOC_Lecture_1.pdf",
+     "TOC_Lecture_2.pdf",
+     "TOC_Lecture_3.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/MCA/Sem3/CAMS3003_Theory-of-Computation/Unit-3/Lecture-Slides_Unit-3_Set-B.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Mohammad Sajid",
+    "aka": [
+     "TOC_Unit_III_Lecture_1.pdf",
+     "TOC_Unit_III_Lecture_2.pdf",
+     "TOC_Unit_III_Lecture_3.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/MCA/Sem3/CAMS3003_Theory-of-Computation/PYQs-and-Assignments/Z_Assignment-2_2019-20_Unit-2.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Mohammad Sajid",
+    "aka": [
+     "TOC_Unit_II_Assignment.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/MCA/Sem3/CAMS3003_Theory-of-Computation/Unit-2/Lecture-Slides_Unit-2_Set-B.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Mohammad Sajid",
+    "aka": [
+     "TOC_Unit_II_Lecture_1.pdf",
+     "TOC_Unit_II_Lecture_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/MCA/Sem3/CAMS3003_Theory-of-Computation/Unit-4/Lecture-Slides_Unit-4_Set-B.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Mohammad Sajid",
+    "aka": [
+     "TOC_Unit_IV_Lecture_1.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/MCA/Sem3/CAMS3003_Theory-of-Computation/PYQs-and-Assignments/Z_Assignment-1_2019-20_Unit-1.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Mohammad Sajid",
+    "aka": [
+     "TOC_Unit_I_Assignment.pdf"
+    ]
+   }
+  }
+ ]
+}

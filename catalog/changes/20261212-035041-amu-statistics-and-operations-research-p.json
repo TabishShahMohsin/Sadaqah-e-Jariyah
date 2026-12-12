@@ -1,0 +1,415 @@
+{
+ "id": "20261212-035041-amu-statistics-and-operations-research-p",
+ "created": "2026-12-12T03:50:41+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Prof. Aquil Ahmed",
+  "note": "Study material that Prof. Aquil Ahmed (Department of Statistics and Operations Research, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/99996896.pdf, https://api.amu.ac.in/storage/file/study_material/1453091332_10056750.pdf, https://api.amu.ac.in/storage/file/study_material/1411249578_10056750.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Sc. (Hons.) Statistics (programme id bsc-stats, folder Faculty-of-Science/BSc-Statistics, 8 semesters); M.Sc. Operations Research (programme id msc-or, folder Faculty-of-Science/MSc-Operations-Research, 2 semesters); M.Sc. Statistics (programme id msc-stats, folder Faculty-of-Science/MSc-Statistics, 2 semesters); M.Sc. Data Science (programme id msc-ds, folder Faculty-of-Science/MSc-Data-Science, 2 semesters). Only today's schemes are on the site; old-scheme material passes to today's course that teaches the same subject, as departments do when a scheme changes. For old M.A./M.Sc. material: the M.Sc. course that teaches the topic, else the 4th-year (Sem7 or Sem8) B.Sc. (Hons.) course that does, else the B.Sc. (Hons.) course that does (say in the reason that it was old M.A./M.Sc. material). Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Statistics/Sem3/STBSGE3004_Basics-of-Statistical-Inference/Unit-4/Notes_Analysis-of-Variance.pdf",
+   "s": 95219,
+   "h": "75e47d76fec41e51f7431b7f2cd3c129a913f990bcc2f14a987e9b03e5e26b9a",
+   "t": 1797047441,
+   "meta": {
+    "professor": "Aquil Ahmed",
+    "title": "Analysis of Variance · one-way ANOVA notes",
+    "summary": "Typed notes on Analysis of Variance: one-way (and onward) classification of means, why an F-test replaces the two-sample t-test for three or more samples, with a worked example.",
+    "kind": "typed",
+    "credit": "Prof. Aquil Ahmed"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Statistics/Sem8/STBSMJ8002_Advanced-Operations-Research/Unit-4/Notes_CPM.pdf",
+   "s": 198898,
+   "h": "4596b52e2de4a8000c4699f10e3655200734e8306f6e1ec0dd469d554b984b22",
+   "t": 1797047441,
+   "meta": {
+    "professor": "Aquil Ahmed",
+    "title": "Project networks · Critical Path Method (CPM)",
+    "summary": "Typed notes on project network models: CPM for activities of known duration, finding project length and activity floats, and an introduction to PERT.",
+    "kind": "typed",
+    "credit": "Prof. Aquil Ahmed"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Statistics/Electives/STMSMJ2E04_Statistical-Computing-with-MINITAB/Unit-3/Notes_Chi-Square-Test-using-MINITAB.pdf",
+   "s": 95139,
+   "h": "4259654ca72ae4789e595bc16f511dc7adab6f52865328d88de53ef69bd3ce98",
+   "t": 1797047441,
+   "meta": {
+    "professor": "Aquil Ahmed",
+    "title": "Chi-square test in MINITAB",
+    "summary": "Step-by-step MINITAB procedure for the chi-square test of association from raw or frequency data, using gender vs political affiliation cross-tabulation.",
+    "kind": "typed",
+    "credit": "Prof. Aquil Ahmed"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Statistics/Sem7/STBSMJ7E02_Linear-Programming-and-Simulation-Techniques/Unit-2/Notes_Column-Dual-Simplex-Method.pdf",
+   "s": 142179,
+   "h": "ec071567e9b748e0174b4f15593cd0d071f76161a6558f0896a08ae31a990738",
+   "t": 1797047441,
+   "meta": {
+    "professor": "Aquil Ahmed",
+    "title": "Column Dual Simplex Method",
+    "summary": "Steps of the column dual simplex method with its table format, for an LPP that is dual feasible but whose initial solution is infeasible.",
+    "kind": "typed",
+    "credit": "Prof. Aquil Ahmed"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Statistics/Sem7/STBSMJ7E02_Linear-Programming-and-Simulation-Techniques/Unit-2/Notes_Complementary-Slackness-Conditions.pdf",
+   "s": 253910,
+   "h": "1fe6a22bfa69a59eae7a78f5af25e74cee078ab8e140d648df9f1e8391053653",
+   "t": 1797047441,
+   "meta": {
+    "professor": "Aquil Ahmed",
+    "title": "Complementary slackness conditions",
+    "summary": "Statement and proof of the complementary slackness theorem and how the conditions give the solution of one linear program from the solution of its dual.",
+    "kind": "typed",
+    "credit": "Prof. Aquil Ahmed"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Statistics/Sem3/STBSVA3005_Basic-Statistical-Techniques/Unit-3/Notes_Correlation-Analysis.pdf",
+   "s": 147988,
+   "h": "7cf7d7588990c7d9142eab008e3ad4b862444f5720b678844af9c02a1f1b241f",
+   "t": 1797047441,
+   "meta": {
+    "professor": "Aquil Ahmed",
+    "title": "Correlation analysis",
+    "summary": "Notes on correlation between two variables: scatter diagrams, Karl Pearson and rank correlation, partial and multiple correlation, with examples.",
+    "kind": "typed",
+    "credit": "Prof. Aquil Ahmed"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Statistics/Sem7/STBSMJ7E02_Linear-Programming-and-Simulation-Techniques/Unit-2/Lecture-Slides_Dual-Simplex-Method.pdf",
+   "s": 227703,
+   "h": "27b4be22ee000d459811b51b1c37bd2a25f36abf3ca47e6d96fa61233df1739a",
+   "t": 1797047441,
+   "meta": {
+    "professor": "Aquil Ahmed",
+    "title": "Dual simplex method · slides",
+    "summary": "Slides on the dual simplex method: starting from an optimal but infeasible solution and the iterative steps that restore feasibility.",
+    "kind": "slides",
+    "credit": "Prof. Aquil Ahmed"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Statistics/Sem7/STBSMJ7E02_Linear-Programming-and-Simulation-Techniques/Unit-2/Notes_Duality-Theorems.pdf",
+   "s": 1086717,
+   "h": "1db297451aa969953fe373eebccd056f55378793943517fa0ba44ec39afc33e3",
+   "t": 1797047441,
+   "meta": {
+    "professor": "Aquil Ahmed",
+    "title": "Duality theorems",
+    "summary": "Proofs of the main duality theorems of linear programming, beginning with dual of the dual is the primal, for standard primal-dual pairs.",
+    "kind": "typed",
+    "credit": "Prof. Aquil Ahmed"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Statistics/Sem5/STBSMJ5002_Operations-Research/Unit-2/Lecture-Slides_Gomory-Cutting-Plane-Method.pdf",
+   "s": 1002574,
+   "h": "9c6236420dbfab3013805baa8ce0a9289570d01bef80678e29e9d7f00309ce58",
+   "t": 1797047441,
+   "meta": {
+    "professor": "Aquil Ahmed",
+    "title": "Gomory's cutting plane method · slides",
+    "summary": "Slides on solving integer linear programs by Gomory's cutting plane method, with the algorithm steps and a readymade-garment store example.",
+    "kind": "slides",
+    "credit": "Prof. Aquil Ahmed"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Operations-Research/Sem1/ORMSMJ1006_Inventory-and-Warehouse-Management/Unit-2/Notes_Inventory-Models-II-and-III.pdf",
+   "s": 158772,
+   "h": "37ed51cbbef6ca58441fb694399cf55d30a8d746c4b5c89cda5bb23c43b6ac93",
+   "t": 1797047441,
+   "meta": {
+    "professor": "Aquil Ahmed",
+    "title": "Inventory models II and III",
+    "summary": "Manufacturing inventory models without shortages (EPQ) and the related model with instantaneous replenishment, with cost derivations.",
+    "kind": "typed",
+    "credit": "Prof. Aquil Ahmed"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Operations-Research/Sem1/ORMSMJ1006_Inventory-and-Warehouse-Management/Unit-1/Notes_Inventory-Model-I.pdf",
+   "s": 180733,
+   "h": "8b7c8fe62a079a9a4accad4eb5223888961989aab17a9c55953f80bd2407a718",
+   "t": 1797047441,
+   "meta": {
+    "professor": "Aquil Ahmed",
+    "title": "Inventory model I · EOQ",
+    "summary": "Introduction to inventory concepts and costs and the basic deterministic Economic Order Quantity model with derivations.",
+    "kind": "typed",
+    "credit": "Prof. Aquil Ahmed"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Operations-Research/Sem1/ORMSMJ1006_Inventory-and-Warehouse-Management/Unit-2/Notes_Inventory-Manufacturing-Model-with-Shortages.pdf",
+   "s": 77833,
+   "h": "069008a85208e821c9b576088616bd6ea12e0a26f5edc928c24a7db56ec20a0d",
+   "t": 1797047441,
+   "meta": {
+    "professor": "Aquil Ahmed",
+    "title": "Inventory model IV · manufacturing model with shortages",
+    "summary": "Manufacturing inventory model with shortages: production and consumption phases, shortage build-up and back-log costs under the model.",
+    "kind": "typed",
+    "credit": "Prof. Aquil Ahmed"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Statistics/Sem5/STBSMJ5002_Operations-Research/Unit-1/Lecture-Slides_LPP-Model-Building.pdf",
+   "s": 492311,
+   "h": "049b6c37555f029b5a03b90e22720509782dcb01f8feb67093440cd6bb5dee55",
+   "t": 1797047441,
+   "meta": {
+    "professor": "Aquil Ahmed",
+    "title": "An introduction to model building · LPP slides",
+    "summary": "Introductory slides on operations research and model building: why optimization, Dantzig and the origin of LPP, and formulating linear programming models.",
+    "kind": "slides",
+    "credit": "Prof. Aquil Ahmed"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Statistics/Sem5/STBSMJ5002_Operations-Research/Unit-1/Notes_LPP-Preliminaries.pdf",
+   "s": 326184,
+   "h": "39ab2d4d5c8d11576b2983ed932599ba014ebb173778384fa0f200fc524a4e3f",
+   "t": 1797047441,
+   "meta": {
+    "professor": "Aquil Ahmed",
+    "title": "LPP preliminaries · convex sets and functions",
+    "summary": "Preliminary notions for linear programming: convex sets and convex functions, linear functionals and worked examples.",
+    "kind": "typed",
+    "credit": "Prof. Aquil Ahmed"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Statistics/Sem1/STBSMJ1001_Descriptive-Statistics/Unit-4/Notes_Least-Square-Method-for-Multiple-Regression.pdf",
+   "s": 124909,
+   "h": "bce0a3c620d08202b89ac9da5be6e67b96b01ad671784f046a5001b270df7674",
+   "t": 1797047441,
+   "meta": {
+    "professor": "Aquil Ahmed",
+    "title": "Least squares method for multiple regression",
+    "summary": "Fitting a regression equation with two independent variables by least squares: the three normal equations and a worked apartment-rent example.",
+    "kind": "typed",
+    "credit": "Prof. Aquil Ahmed"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Statistics/Sem8/STBSMJ8002_Advanced-Operations-Research/Unit-4/Notes_PERT.pdf",
+   "s": 377612,
+   "h": "fac299ec213edebd9d20a38e45ab75a07c34527b308b12c0f1211871e6a13eec",
+   "t": 1797047441,
+   "meta": {
+    "professor": "Aquil Ahmed",
+    "title": "PERT · probabilistic project scheduling",
+    "summary": "PERT for activities of uncertain duration: three time estimates, expected completion time and its standard deviation, and probability of finishing on schedule.",
+    "kind": "typed",
+    "credit": "Prof. Aquil Ahmed"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Statistics/Sem7/STBSMJ7E02_Linear-Programming-and-Simulation-Techniques/Unit-2/Lecture-Slides_Parametric-Linear-Programming.pdf",
+   "s": 383541,
+   "h": "1d23aab9e0d8633b13b2b170af7aa53ca60b0c9fabb9482ceb4c7d5b14481e4d",
+   "t": 1797047441,
+   "meta": {
+    "professor": "Aquil Ahmed",
+    "title": "Parametric linear programming · slides",
+    "summary": "Slides on parametric linear programming: coefficients varying continuously with a parameter lambda and its relation to sensitivity analysis, with an example.",
+    "kind": "slides",
+    "credit": "Prof. Aquil Ahmed"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Statistics/Sem7/STBSMJ7E02_Linear-Programming-and-Simulation-Techniques/Unit-2/Lecture-Slides_Primal-Dual-Relations.pdf",
+   "s": 263479,
+   "h": "6d28ce47fc58a8e6fca54b0863c0146c735885278a2ad989fcb942a9ba3d3dd7",
+   "t": 1797047441,
+   "meta": {
+    "professor": "Aquil Ahmed",
+    "title": "Primal-dual relations · slides",
+    "summary": "Slides on duality theory: writing the dual of an LPP and the relationships between primal and dual solutions, illustrated on an example problem.",
+    "kind": "slides",
+    "credit": "Prof. Aquil Ahmed"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Statistics/Sem5/STBSMJ5002_Operations-Research/Unit-1/Lecture-Slides_Revised-Simplex-Method.pdf",
+   "s": 762163,
+   "h": "09018a99d45142c40c5c18fe7e48d81e6967069a827645212c12eda4bffe4e1b",
+   "t": 1797047441,
+   "meta": {
+    "professor": "Aquil Ahmed",
+    "title": "Revised simplex method · slides",
+    "summary": "Slides working the revised simplex method (matrix form) on a two-variable maximisation LPP, showing the P-matrix and basis updates.",
+    "kind": "slides",
+    "credit": "Prof. Aquil Ahmed"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Statistics/Sem5/STBSMJ5001_Linear-Models/Unit-1/Lecture-Slides_Linear-and-Multiple-Regression.pdf",
+   "s": 217259,
+   "h": "7ebbb7abc92f9851d5d39acbfadab50d404f3779352032bb3285a7a02b7f031c",
+   "t": 1797047441,
+   "meta": {
+    "professor": "Aquil Ahmed",
+    "title": "Linear and multiple regression · slides",
+    "summary": "Slides on simple and multiple linear regression: scatter plots, fitting the regression line, coefficient of determination and the multiple-regression model.",
+    "kind": "slides",
+    "credit": "Prof. Aquil Ahmed"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Statistics/Sem5/STBSMJ5001_Linear-Models/Unit-2/Notes_Regression-in-Matrix-Form.pdf",
+   "s": 126726,
+   "h": "86345829d339b69b3b1073e4f51cccac506b3be827dfb933fbef82b1718f283b",
+   "t": 1797047441,
+   "meta": {
+    "professor": "Aquil Ahmed",
+    "title": "Linear regression in matrix form",
+    "summary": "Writing the multiple regression model as Y = Xβ + e, the design matrix with its column of ones, and least-squares estimation in matrix form.",
+    "kind": "typed",
+    "credit": "Prof. Aquil Ahmed"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Statistics/Sem4/STBSMJ4001_Survey-Sampling/Unit-2/Lecture-Slides_Sample-Size-Determination.pdf",
+   "s": 340163,
+   "h": "742d761773deb566df12e8eeb8d9769117e903e9c9d7b98471da8a626e90f130",
+   "t": 1797047441,
+   "meta": {
+    "professor": "Aquil Ahmed",
+    "title": "Sample size determination · slides",
+    "summary": "Slides on determining the sample size for estimating a population mean: formula from confidence level, permissible error and population standard deviation, with a data example.",
+    "kind": "slides",
+    "credit": "Prof. Aquil Ahmed"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Statistics/Sem7/STBSMJ7E02_Linear-Programming-and-Simulation-Techniques/Unit-2/Lecture-Slides_Sensitivity-Analysis.pdf",
+   "s": 325680,
+   "h": "240721e6169e37dcd49537ef5fd4afcf99685a474a5676c52e894e5e9d08bb85",
+   "t": 1797047441,
+   "meta": {
+    "professor": "Aquil Ahmed",
+    "title": "Lecture slides · Sensitivity Analysis",
+    "summary": "Sensitivity analysis of LPP optimal solutions and objective values: changes in cost coefficients, RHS constants and constraint coefficients, with worked examples.",
+    "kind": "slides",
+    "credit": "Prof. Aquil Ahmed"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Statistics/Sem5/STBSMJ5002_Operations-Research/Unit-1/Lecture-Slides_Simplex-Method-1.pdf",
+   "s": 836053,
+   "h": "076a28fa625aee550182e7e2634e6e9b24dfa07f963b22781ddf7873e6a41b12",
+   "t": 1797047441,
+   "meta": {
+    "professor": "Aquil Ahmed",
+    "title": "Lecture slides · Simplex Method (part 1)",
+    "summary": "Simplex method worked iterations for LPPs, including solving a dual (min-type) formulation by simplex tableau, with ratio tests and Zj-Cj rows.",
+    "kind": "slides",
+    "credit": "Prof. Aquil Ahmed"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Statistics/Sem5/STBSMJ5002_Operations-Research/Unit-1/Lecture-Slides_Simplex-Method-2.pdf",
+   "s": 561944,
+   "h": "0ddeb75cbee7da3c9f0e0733a65ab42d36852934afb5182fec3ce0e6d193feab",
+   "t": 1797047441,
+   "meta": {
+    "professor": "Aquil Ahmed",
+    "title": "Lecture slides · Simplex Method (part 2)",
+    "summary": "Second set of simplex slides: standardising an LPP with slack variables, building the initial tableau and iterating to the optimum.",
+    "kind": "slides",
+    "credit": "Prof. Aquil Ahmed"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Statistics/Sem7/STBSMJ7E02_Linear-Programming-and-Simulation-Techniques/Unit-1/Notes_Simplex-Foundations.pdf",
+   "s": 614058,
+   "h": "0efd64983ee1c5f337214a471f76e76017c92f81d1d4ffb7f8631993302aed11",
+   "t": 1797047441,
+   "meta": {
+    "author": "Suresh Kumar",
+    "title": "Notes · Simplex foundations (theorems)",
+    "summary": "Typed proofs of LPP fundamentals: the feasible set is convex, note on infinite feasible solutions, and further theorems on basic feasible solutions and optimality.",
+    "kind": "typed",
+    "credit": "Prof. Aquil Ahmed"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Statistics/Sem5/STBSMJ5002_Operations-Research/Unit-1/Lecture-Slides_Simplex-Method-and-Artificial-Variable-Techniques.pdf",
+   "s": 737480,
+   "h": "6bdba9d0e7c3bc4f35dacb80789cd498fcf346f19154e3a3354c77585751595a",
+   "t": 1797047441,
+   "meta": {
+    "professor": "Aquil Ahmed",
+    "title": "Lecture slides · Simplex Method and Artificial Variable Techniques",
+    "summary": "Step-by-step simplex method with a worked example, plus artificial variable techniques (Big-M and two-phase methods) for LPPs.",
+    "kind": "slides",
+    "credit": "Prof. Aquil Ahmed"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Statistics/Sem3/STBSMJ3001_Statistical-Inference/Unit-3/Notes_Testing-of-Hypothesis-and-Tests-of-Significance.pdf",
+   "s": 203612,
+   "h": "dadfbe36ce253f58799e293fd97ad85ea1ab1533ffc69bf282c03dbff9cabe92",
+   "t": 1797047441,
+   "meta": {
+    "professor": "Aquil Ahmed",
+    "title": "Notes · Testing of Hypothesis and Tests of Significance",
+    "summary": "Meaning of hypothesis testing, null/alternative hypotheses, critical region, Type I/II errors, then large-sample tests for proportions and means with confidence intervals; later units cover t, chi-square and F tests.",
+    "kind": "typed",
+    "credit": "Prof. Aquil Ahmed"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/MCA/Electives/STM4091_Applied-Statistics/Unit-3/Notes_Analysis-of-Variance_2024-25.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Prof. Aquil Ahmed",
+    "aka": [
+     "ANOVA.pdf"
+    ]
+   }
+  }
+ ]
+}

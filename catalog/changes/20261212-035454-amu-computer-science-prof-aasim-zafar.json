@@ -1,0 +1,581 @@
+{
+ "id": "20261212-035454-amu-computer-science-prof-aasim-zafar",
+ "created": "2026-12-12T03:54:54+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Prof. Aasim Zafar",
+  "note": "Study material that Prof. Aasim Zafar (Department of Computer Science, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/2177.pdf, https://api.amu.ac.in/storage/file/study_material/100005889.pdf, https://api.amu.ac.in/storage/file/study_material/4382.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: MCA Master of Computer Applications (programme id mca, folder Faculty-of-Science/MCA, 4 semesters); B.Sc. (Hons.) Computer Science and Applications (programme id bsc-csa, folder Faculty-of-Science/BCA, 8 semesters). Only today's schemes are on the site; old-scheme material passes to today's course that teaches the same subject, as departments do when a scheme changes. For old M.A./M.Sc. material: the M.Sc. course that teaches the topic, else the 4th-year (Sem7 or Sem8) B.Sc. (Hons.) course that does, else the B.Sc. (Hons.) course that does (say in the reason that it was old M.A./M.Sc. material). Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem2/CAMS2002_Data-Communication-and-Computer-Networks/PYQs-and-Assignments/Z_Assignment_2017-18_CSM-4001.pdf",
+   "s": 23165,
+   "h": "78d28d6ae0c9192ce2d43526a0df992b13ede832a8c5431b50d8beafe1a7ba72",
+   "t": 1797047694,
+   "meta": {
+    "professor": "Aasim Zafar",
+    "title": "Assignment sheet · Data Communications & Computer Networks (2017-18)",
+    "summary": "Old MCA-IV assignment sheet (CSM-4001) on societal impacts of ICT, 1G-5G radio cellular networks and AODV routing in MANETs.",
+    "kind": "typed",
+    "year": "2017-18",
+    "credit": "Prof. Aasim Zafar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS3E02_Network-Programming/PYQs-and-Assignments/Z_Assignment-2_2019-20_CSM-4401.pdf",
+   "s": 24697,
+   "h": "ad418aa8d9122b24454cfd39610486787239bb89a88efbeef22152d0e492b963",
+   "t": 1797047694,
+   "meta": {
+    "professor": "Aasim Zafar",
+    "title": "Assignment sheet 2 · Network Programming (2019-20)",
+    "summary": "Old MCA-IV (CSM-4401) second assignment sheet on Network Programming, submission due 26 April 2020.",
+    "kind": "typed",
+    "year": "2019-20",
+    "credit": "Prof. Aasim Zafar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem2/CAMS2002_Data-Communication-and-Computer-Networks/PYQs-and-Assignments/Z_Assignment_2016-17_CSM-4001.pdf",
+   "s": 20995,
+   "h": "1591032343bf46f6e25e764a7be48246989cd8173e725a2c1a562099483efa34",
+   "t": 1797047694,
+   "meta": {
+    "professor": "Aasim Zafar",
+    "title": "Assignment sheet · Data Communications & Computer Networks (2016-17)",
+    "summary": "Old MCA-IV assignment sheet (CSM-4001) on the ATM reference model, CDMA, MANET routing and network performance issues.",
+    "kind": "typed",
+    "year": "2016-17",
+    "credit": "Prof. Aasim Zafar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem2/CAMS2002_Data-Communication-and-Computer-Networks/PYQs-and-Assignments/Z_Assignment_2019-20_CSM-3304.pdf",
+   "s": 24192,
+   "h": "70c247ac40e72545d7f5566f5c41311e86d3d04b3db4689a769254a7afafb61f",
+   "t": 1797047694,
+   "meta": {
+    "professor": "Aasim Zafar",
+    "title": "Assignment sheet 2019-20 · CSM-3304 Data Communications & Computer Networks",
+    "summary": "Assignment sheet (MCA-III, Oct 2019) on societal impacts of ICT, the ATM reference model, multiple-access protocols, DAM and related networking questions.",
+    "kind": "typed",
+    "year": "2019-20",
+    "credit": "Prof. Aasim Zafar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS3E02_Network-Programming/PYQs-and-Assignments/Z_Assignment_2018-19_CSM-4401.pdf",
+   "s": 26367,
+   "h": "3498f3fc54e311a3be4271966b2054bb4d349217bec14fd6450a01fce983457b",
+   "t": 1797047694,
+   "meta": {
+    "professor": "Aasim Zafar",
+    "title": "Assignment sheet 2018-19 · CSM-4401 Network Programming",
+    "summary": "Assignment sheet (MCA-IV, Apr 2019) on IEEE 802.3 LAN, Ethernet, media contention protocols and the sliding window protocol.",
+    "kind": "typed",
+    "year": "2018-19",
+    "credit": "Prof. Aasim Zafar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem2/CAMS2002_Data-Communication-and-Computer-Networks/PYQs-and-Assignments/Z_Assignment-1_2020-21_CSM-3304.pdf",
+   "s": 28796,
+   "h": "2f14876cea9d5e8cefd2e9726ef5deb2e5b8230319ff6c656d8cb43b7028f63c",
+   "t": 1797047694,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Aasim Zafar",
+    "title": "Assignment 1 · CSM-3304 Data Communications & Computer Networks (MCA-III, 2020-21)",
+    "summary": "First assignment sheet of the old MCA-III course CSM-3304 (Data Communications & Computer Networks), dated October 2020, with submission instructions.",
+    "kind": "typed",
+    "year": "2020-21",
+    "credit": "Prof. Aasim Zafar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS3E02_Network-Programming/PYQs-and-Assignments/Z_Assignment-3_2019-20_CSM-4401.pdf",
+   "s": 52590,
+   "h": "0a7e469c0b27d85af37cd6b26bf6284781569e33e5fcb62423c71f4036046196",
+   "t": 1797047694,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Aasim Zafar",
+    "title": "Assignment 3 · CSM-4401 Network Programming (MCA-IV, 2019-20)",
+    "summary": "Third assignment sheet of CSM-4401 Network Programming (MCA-IV, April 2020) with questions and submission instructions.",
+    "kind": "typed",
+    "year": "2019-20",
+    "credit": "Prof. Aasim Zafar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS3E02_Network-Programming/PYQs-and-Assignments/Z_Assignment-4_2020-21_CSM-4401.pdf",
+   "s": 24889,
+   "h": "20b311e4789822dbd313b7bb36935cc6866581ccb02d0a3ea522a73618a6e2e1",
+   "t": 1797047694,
+   "meta": {
+    "professor": "Aasim Zafar",
+    "title": "Assignment 4 · Network Programming (security protocols: IPSec, WEP)",
+    "summary": "Old MCA-IV CSM-4401 Assignment Sheet 4 (dated May 2020) asking students to discuss IPSec and wireless security protocols.",
+    "kind": "typed",
+    "year": "2020-21",
+    "credit": "Prof. Aasim Zafar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS3E02_Network-Programming/PYQs-and-Assignments/Z_Assignment-1_2021-22_CSM-4401.pdf",
+   "s": 115393,
+   "h": "98c14b618aea16898dbee75053a7247ef23e1b1d1c5ed22f643f97667947c5cd",
+   "t": 1797047694,
+   "meta": {
+    "professor": "Aasim Zafar",
+    "title": "Assignment 1 · Network Programming (2020-21 session, May 2021)",
+    "summary": "Old MCA-IV CSM-4401 Assignment Sheet 1 covering silly window syndrome, RIP, client-server socket programs and security protocols.",
+    "kind": "typed",
+    "year": "2021-22",
+    "credit": "Prof. Aasim Zafar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS3E02_Network-Programming/Unit-4/Lecture-Notes_Firewalls-and-VPN.pdf",
+   "s": 259383,
+   "h": "af9d6d0f98be3aea31475ec848ed1215d106719a1254a96220ab88b62de95d09",
+   "t": 1797047694,
+   "meta": {
+    "professor": "Aasim Zafar",
+    "title": "Unit 4 notes · Firewalls and Virtual Private Networks",
+    "summary": "Reproduced chapter text on firewalls (packet filters, proxy servers, stateful filters) and VPNs used for the network-security unit of the old MCA-IV Network Programming course.",
+    "kind": "typed",
+    "credit": "Prof. Aasim Zafar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS3E02_Network-Programming/Unit-1/Notes_Unit-1_TCP-IP-Overview_CSM-4401.pdf",
+   "s": 10151336,
+   "h": "67542ff49c2c9bf2ba0c218b21d1915cb4345850c8cb61b44f782240ad27bbad",
+   "t": 1797047694,
+   "meta": {
+    "source": "AMU website (official) — Prof. Aasim Zafar's study material ",
+    "professor": "Aasim Zafar",
+    "title": "Unit 1 notes · Overview of TCP/IP (CSM-4401)",
+    "summary": "Handwritten notes on protocols and the TCP/IP protocol suite, client/server model, and IP as a connectionless datagram protocol.",
+    "kind": "scan-handwritten",
+    "credit": "Prof. Aasim Zafar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS3E02_Network-Programming/Unit-2/Notes_Unit-2_Routing-Algorithms_CSM-4401.pdf",
+   "s": 7477484,
+   "h": "ccbc6175ba43058fb3a6a99edd7bd7d5e02d2c8d83237a1f62d15cf2f1d2be78",
+   "t": 1797047694,
+   "meta": {
+    "source": "AMU website (official) — Prof. Aasim Zafar's study material ",
+    "professor": "Aasim Zafar",
+    "title": "Unit 2 notes · Routing Algorithms (CSM-4401)",
+    "summary": "Handwritten notes on routing: forwarding through routers, static and dynamic routing tables, and routing protocols.",
+    "kind": "scan-handwritten",
+    "credit": "Prof. Aasim Zafar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS3E02_Network-Programming/Unit-4/Notes_Unit-4_Communication-Security_CSM-4401.pdf",
+   "s": 7567566,
+   "h": "61aecd4e0fc82d9be96ba2b2627d0ca3647a7ea23c8c78e3944c8ea2f9ec9d6e",
+   "t": 1797047694,
+   "meta": {
+    "source": "AMU website (official) — Prof. Aasim Zafar's study material ",
+    "professor": "Aasim Zafar",
+    "title": "Unit 4 notes · Communication Security (CSM-4401)",
+    "summary": "Scanned textbook unit 'Communication Security': Kerberos (KDC, TGS, tickets) and certificate/CRL-based authentication, with review questions.",
+    "kind": "scan-handwritten",
+    "credit": "Prof. Aasim Zafar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS3E02_Network-Programming/Unit-1/Lecture-Slides_TCP-IP-Model-Overview.pdf",
+   "s": 653248,
+   "h": "28c31a7fa21611c113642afeb8245b5ea30a152f5a92801511f8dfc8dfdcce24",
+   "t": 1797047694,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Prof. Aasim Zafar)",
+    "professor": "Aasim Zafar",
+    "title": "TCP/IP model overview",
+    "summary": "Slides on Ethernet, CSMA/CD and framing leading into the TCP/IP model, part of the TCP/IP overview unit of old CSM-4401 Network Programming.",
+    "kind": "slides",
+    "credit": "Prof. Aasim Zafar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS3E02_Network-Programming/Unit-3/Class-Notes_CSM-5021_Socket-Programming_Unit-3.pdf",
+   "s": 9898684,
+   "h": "0bfe3e21048b19df7dcbaf4b900cd77c5b48a9675f719b03734abee9e74bf94c",
+   "t": 1797047694,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Prof. Aasim Zafar)",
+    "professor": "Aasim Zafar",
+    "title": "CSM-5021 TCP/IP Programming · Unit III handwritten notes (socket programming)",
+    "summary": "Handwritten notes on iterative vs concurrent clients and servers, passive open and transport/service-method server types in socket programming.",
+    "kind": "scan-handwritten",
+    "credit": "Prof. Aasim Zafar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem7/CABSMJ7002_Computer-Networks/Unit-1/Lecture-Slides_Network-Software-and-Design-Issues_2023-24.pdf",
+   "s": 647800,
+   "h": "5d98bb6cde92f97b635ed246e77d364265a35cf81e407ee88b7fd1a9c5ce44aa",
+   "t": 1797047694,
+   "meta": {
+    "professor": "Aasim Zafar",
+    "title": "Network software: protocol hierarchies, design issues for the layers and connection servic",
+    "summary": "Slides on network software structuring: protocol hierarchies, interfaces, connection-oriented vs connectionless services, service primitives and the ISO-OSI reference model.",
+    "kind": "typed",
+    "year": "2023-24",
+    "credit": "Prof. Aasim Zafar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem2/CAMS2002_Data-Communication-and-Computer-Networks/Complete-Notes/Notes_Data-Communication-Essentials_2024-25.pdf",
+   "s": 367640,
+   "h": "c3d84b0a18874ba1d200e7022e543c0617b5cff6a325055202ae474ab9b252de",
+   "t": 1797047694,
+   "meta": {
+    "professor": "Aasim Zafar",
+    "title": "Data communication essentials: introduction, signal encoding and the ISO-OSI reference mod",
+    "summary": "Whole-course handout by Aasim Zafar: data communication basics, character codes, analog/digital signals and encoding, connection-oriented/connectionless services, primitives and the seven OSI layers.",
+    "kind": "typed",
+    "year": "2024-25",
+    "credit": "Prof. Aasim Zafar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem2/CAMS2002_Data-Communication-and-Computer-Networks/Unit-3/Notes_Hierarchical-Routing.pdf",
+   "s": 1906410,
+   "h": "10b095b0382b31307ee7bf6a28a2c21b7919669de39ee619b0e515d01a52fc89",
+   "t": 1797047694,
+   "meta": {
+    "professor": "Aasim Zafar",
+    "title": "Unit 3 notes · Hierarchical Routing",
+    "summary": "Handwritten notes on hierarchical routing: why flat routing tables do not scale, division into regions, clusters, zones and groups, and the optimal number of hierarchy levels.",
+    "kind": "scan-handwritten",
+    "credit": "Prof. Aasim Zafar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem2/CAMS2002_Data-Communication-and-Computer-Networks/Unit-1/Lecture-Slides_Introduction-to-Computer-Networks.pdf",
+   "s": 651090,
+   "h": "d54926b01500d5123a70fb7910970d2602475d557fe1fefe3c4e5851233d5e5a",
+   "t": 1797047694,
+   "meta": {
+    "professor": "Aasim Zafar",
+    "title": "Lecture slides · Introduction to Computer Networks (Chapter 1)",
+    "summary": "Course syllabus and Part I introduction to computer networks: what a network is, uses, network hardware and software (Tanenbaum-based).",
+    "kind": "slides",
+    "credit": "Prof. Aasim Zafar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem2/CAMS2002_Data-Communication-and-Computer-Networks/Unit-1/Notes_Introduction-to-Computer-Networks.pdf",
+   "s": 340171,
+   "h": "d335a8160c2d075a2b22b503cc5566c04bf2a5a1079b88d4034edba0e8fec876",
+   "t": 1797047694,
+   "meta": {
+    "professor": "Aasim Zafar",
+    "title": "Notes · Introduction to Computer Networks",
+    "summary": "Handout defining computer networks, their evolution, goals, applications and classification.",
+    "kind": "typed",
+    "credit": "Prof. Aasim Zafar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem2/CABSMJ2P02_Lab-II/Manuals/CCB-2P1_Lab-Manual_2019-20.pdf",
+   "s": 251920,
+   "h": "a205739677ece819babc76abb2a135d3417b27ab2044456a20e54a2458bdd152",
+   "t": 1797047694,
+   "meta": {
+    "author": "Sunil Kumar Sharma",
+    "professor": "Aasim Zafar",
+    "title": "Lab manual · B.Sc. (C.A.) Semester-II Practical Lab-II (CCB-2P1), session 2019-20",
+    "summary": "Departmental lab manual for Practical Lab-II: 2019-20 session list of programs and exercises.",
+    "kind": "typed",
+    "year": "2019-20",
+    "credit": "Prof. Aasim Zafar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem4/CABSMJ4P04_Lab-IV/Manuals/CCB-4P1_Lab-Manual_2019-20.pdf",
+   "s": 188468,
+   "h": "9f9e63ec320260b462a5f1a96b4f330f969b6b4d0ca3c3d893b925b6f9482406",
+   "t": 1797047694,
+   "meta": {
+    "professor": "Aasim Zafar",
+    "title": "Lab Manual · Practical Lab-IV (CCB-4P1), B.Sc. (C.A.) Semester IV",
+    "summary": "Departmental lab manual (Jan-2020 printing, 2019-20 session) for B.Sc.(CA) Semester-IV Practical Lab-IV, with credits to the CSD lab-manual committee.",
+    "kind": "typed",
+    "year": "2019-20",
+    "credit": "Prof. Aasim Zafar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem6/CABSMJ6P06_Lab-VI/Manuals/CCB-6P1_Lab-Manual_2019-20.pdf",
+   "s": 185469,
+   "h": "75c26a2013910c6579b39930ad50e6feb6842b695b641b87fc5a1e0c962e2f3e",
+   "t": 1797047694,
+   "meta": {
+    "professor": "Aasim Zafar",
+    "title": "Lab Manual · Practical Lab-VI (CCB-6P1), B.Sc. (C.A.) Semester VI",
+    "summary": "Departmental lab manual (2019-20) for B.Sc.(CA) Semester-VI Practical Lab-VI, covering the experiments and course description.",
+    "kind": "typed",
+    "year": "2019-20",
+    "credit": "Prof. Aasim Zafar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem7/CABSMJ7S01_Seminar/Manuals/CCB-6S3_Seminar-Presentation-Manual_2019-20.pdf",
+   "s": 210439,
+   "h": "1081c6ce38e181d8583d1725b80c45bce727d49e7a990203d3424b31db6e179f",
+   "t": 1797047694,
+   "meta": {
+    "professor": "Aasim Zafar",
+    "title": "Seminar Presentation manual (CCB-6S3), B.Sc. (C.A.) Semester VI",
+    "summary": "Manual for the B.Sc.(CA) Seminar Presentation course: description, content, objectives and presentation guidelines.",
+    "kind": "typed",
+    "year": "2019-20",
+    "credit": "Prof. Aasim Zafar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem7/CABSMJ7002_Computer-Networks/Unit-4/Class-Notes_LAN-Introduction.pdf",
+   "s": 334785,
+   "h": "d9975c141883043daf2e393221f5e4bd98d9c535e3f5324b815b28b5e6f9a892",
+   "t": 1797047694,
+   "meta": {
+    "professor": "Aasim Zafar",
+    "title": "Notes · An Introduction to LAN Technologies",
+    "summary": "Teacher's typed notes on LANs: benefits and design goals, LAN elements (servers, NIC, NOS), peer-to-peer vs client-server models, cabling (UTP/STP, coaxial) and LAN establishment.",
+    "kind": "typed",
+    "credit": "Prof. Aasim Zafar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem1/CABSMJ1P01_Lab-I/Manuals/CCB-1P1_Lab-Manual_2017-18.pdf",
+   "s": 1686638,
+   "h": "b9332529f89e2749b0a18a21acaa7bfd1ffe89dc6a5b9c5e2194d180494a5ec2",
+   "t": 1797047694,
+   "meta": {
+    "professor": "Aasim Zafar",
+    "title": "Laboratory Manual · CCB-1P1 (B.Sc. (Hons.) CA, I Semester)",
+    "summary": "Departmental laboratory manual for Laboratory Course-I (CCB-1P1), first edition July 2017, listing the prescribed lab exercises.",
+    "kind": "typed",
+    "year": "2017-18",
+    "credit": "Prof. Aasim Zafar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem3/CABSMJ3P03_Lab-III/Manuals/CCB-3P1_Lab-Manual_2017-18.pdf",
+   "s": 1015991,
+   "h": "2e918ef3d2bd4eb502898add942e11681e1986b85102e9a1d6ea7e9d8abd05a6",
+   "t": 1797047694,
+   "meta": {
+    "professor": "Aasim Zafar",
+    "title": "Laboratory Manual · CCB-3P1 (B.Sc. (Hons.) CA, III Semester)",
+    "summary": "Departmental laboratory manual for Laboratory Course–III (CCB-3P1), first edition July 2017, listing the prescribed lab exercises.",
+    "kind": "typed",
+    "year": "2017-18",
+    "credit": "Prof. Aasim Zafar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Manuals/CCB-5P1_Lab-Manual_2017-18.pdf",
+   "s": 868678,
+   "h": "6f39a4f8f9ede112ea3ccbef1bb3d6b900e336bf5661f7d85f183b54c81f9b1d",
+   "t": 1797047694,
+   "meta": {
+    "author": "Sunil Kumar Sharma",
+    "professor": "Aasim Zafar",
+    "title": "Lab manual · Mini Project / Computer Lab-V (CCB-5P1), V Semester",
+    "summary": "Departmental B.Sc. (Hons.) Computer Application laboratory manual for the V-semester Mini Project / Computer Lab-V (CCB-5P1): course description, objectives, deliverables, grading, milestones and topical calendar.",
+    "kind": "typed",
+    "year": "2017-18",
+    "credit": "Prof. Aasim Zafar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Manuals/CCB-5P2_Lab-Manual_2017-18.pdf",
+   "s": 1244740,
+   "h": "935213863e75ccff31033a6cdf0a9f2824573469b0618dc0691adcf5a06f442e",
+   "t": 1797047694,
+   "meta": {
+    "author": "Sunil Kumar Sharma",
+    "professor": "Aasim Zafar",
+    "title": "Lab manual · Seminar Presentation (CCB-5P2), V Semester",
+    "summary": "Departmental B.Sc. (Hons.) Computer Application laboratory manual for the V-semester Seminar Presentation (CCB-5P2): paper writing, presentation rules, topics for the three presentations, IEEE-format template and lab-fil",
+    "kind": "typed",
+    "year": "2017-18",
+    "credit": "Prof. Aasim Zafar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem3/CABSMJ3P03_Lab-III/Manuals/CSM-22P1_Lab-Manual_2019-20.pdf",
+   "s": 451806,
+   "h": "16d0df88c10256191147008e09ff3da1ebf181ac55044dd1305aae6d267d509f",
+   "t": 1797047694,
+   "meta": {
+    "author": "Sunil Kumar Sharma",
+    "professor": "Aasim Zafar",
+    "title": "Computer Lab Manual 2019-20 · MCA Semester II, Laboratory Course-II (CSM-22P1)",
+    "summary": "Departmental MCA Semester-II computer laboratory manual (CSM-22P1, Laboratory Course-II) with the course title and credits, lab-exercise list and format for writing practicals.",
+    "kind": "typed",
+    "year": "2019-20",
+    "credit": "Prof. Aasim Zafar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1P01_Laboratory-Course-I/Manuals/CSM-11P1_Lab-Manual_2017-18.pdf",
+   "s": 743906,
+   "h": "6611183adc95c8b3761a0c0db0d414125335e165e1b339cee83cdf6fa1df10a6",
+   "t": 1797047694,
+   "meta": {
+    "author": "Sunil Kumar Sharma",
+    "professor": "Aasim Zafar",
+    "title": "Laboratory Manual · MCA I Semester, Laboratory Course I (CSM-11P1), 2017-18",
+    "summary": "Departmental lab manual (first edition July 2017) for the old MCA first-semester Laboratory Course I, with lab rules, exercises and programs.",
+    "kind": "typed",
+    "year": "2017-18",
+    "credit": "Prof. Aasim Zafar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem5/CABSMJ5002_Object-Oriented-Analysis-and-Design/Manuals/CSM-3071_Lab-Manual_2017-18.pdf",
+   "s": 867823,
+   "h": "497047ed9f2d7ac843772d2a2af5d7bbb459880c15f974c9f3177c95e4047a5e",
+   "t": 1797047694,
+   "meta": {
+    "author": "Sunil Kumar Sharma",
+    "professor": "Aasim Zafar",
+    "title": "Laboratory Manual · MCA III Semester, Mini Project / Laboratory Course III (CSM-3071), 201",
+    "summary": "Departmental lab manual (first edition July 2017) for the old MCA third-semester Mini Project / Laboratory Course III.",
+    "kind": "typed",
+    "year": "2017-18",
+    "credit": "Prof. Aasim Zafar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS3E02_Network-Programming/PYQs-and-Assignments/Z_Assignment_2017-18_CSM-5021.pdf",
+   "s": 45927,
+   "h": "37b3797f4e93205cdd719742f4e6069f503c316930150572e9e46746729ec562",
+   "t": 1797047694,
+   "meta": {
+    "professor": "Aasim Zafar",
+    "title": "Assignment sheet 2017-18 · CSM-5021 TCP/IP Programming",
+    "summary": "MCA-V assignment sheet on IPv4 to IPv6 transition strategies and security protocols (IPSec, SSL/TLS, WEP/WAP).",
+    "kind": "typed",
+    "year": "2017-18",
+    "credit": "Prof. Aasim Zafar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem2/CAMS2002_Data-Communication-and-Computer-Networks/Unit-1/Lecture-Slides_Network-Classification.pdf",
+   "s": 509019,
+   "h": "39f837e10d1483e4ead0143e6d202110a2c2c6fde5b992c0d3dcd8e21cbbb7bd",
+   "t": 1797047694,
+   "meta": {
+    "professor": "Aasim Zafar",
+    "title": "Network classification (broadcast vs point-to-point, PAN/LAN/MAN)",
+    "summary": "Notes on classifying computer networks by transmission technology and by scale, from PAN to WAN.",
+    "kind": "typed",
+    "credit": "Prof. Aasim Zafar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem2/CAMS2002_Data-Communication-and-Computer-Networks/Unit-4/Notes_Reliable-Data-Transmission.pdf",
+   "s": 162550,
+   "h": "3a7855f5aaeccc65f2fd5a13db225159bc8c40ccd4c56ae2d55d314e3dabf7fc",
+   "t": 1797047694,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Aasim Zafar",
+    "title": "Notes · Reliable data transmission and error control",
+    "summary": "Typed notes on reliable data transfer: error probability, block size, packet numbering, noise sources, error detection and correction.",
+    "kind": "typed",
+    "credit": "Prof. Aasim Zafar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem2/CAMS2002_Data-Communication-and-Computer-Networks/Unit-3/Lecture-Slides_Unit-3_Routing-Congestion-Control-and-QoS.pdf",
+   "s": 2028958,
+   "h": "818b38278f70ee593e97abd331db66537099706280bdb3b216924dd01e3620b6",
+   "t": 1797047694,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Aasim Zafar",
+    "title": "Unit 3 slides · Network layer: routing, congestion control and QoS",
+    "summary": "108 slides on the network layer: store-and-forward switching, routing algorithms, OSPF and BGP, congestion control and QoS.",
+    "kind": "slides",
+    "credit": "Prof. Aasim Zafar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem2/CAMS2002_Data-Communication-and-Computer-Networks/Unit-3/Class-Notes_Routing-for-Mobile-Hosts.pdf",
+   "s": 838781,
+   "h": "2ab5396e27105b3c02b93141d6e7c379ff64178857595e160c803213c1bbf9ce",
+   "t": 1797047694,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Aasim Zafar",
+    "title": "Routing for mobile hosts",
+    "summary": "Handwritten notes with a diagram of mobile host, home and foreign agents, and the registration of a host that enters a foreign area.",
+    "kind": "scan-handwritten",
+    "credit": "Prof. Aasim Zafar"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS3E02_Network-Programming/Unit-4/Lecture-Slides_Secure-Communications-Protocols.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Prof. Aasim Zafar",
+    "aka": [
+     "CSM-4401 Secure Communications Protocols-IPSec-VPN-WEP - Unit IV.ppt",
+     "Secure Communications Protocols-IPSec-VPN-WEP.ppt"
+    ]
+   }
+  }
+ ]
+}

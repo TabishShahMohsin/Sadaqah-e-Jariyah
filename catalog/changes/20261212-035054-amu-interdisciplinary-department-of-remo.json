@@ -1,0 +1,641 @@
+{
+ "id": "20261212-035054-amu-interdisciplinary-department-of-remo",
+ "created": "2026-12-12T03:50:54+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Rizwan Ahmad",
+  "note": "Study material that Dr. Rizwan Ahmad (Department of Interdisciplinary Department of Remote Sensing and GIS Applications, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/602711958_10076796.pdf, https://api.amu.ac.in/storage/file/study_material/1305948176_10076796.pptx, https://api.amu.ac.in/storage/file/study_material/1114716803_10076796.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: M.Sc. Remote Sensing & GIS Applications (programme id msc-rs, folder Faculty-of-Science/MSc-Remote-Sensing, 2 semesters). Only today's schemes are on the site; old-scheme material passes to today's course that teaches the same subject, as departments do when a scheme changes. For old M.A./M.Sc. material: the M.Sc. course that teaches the topic, else the 4th-year (Sem7 or Sem8) B.Sc. (Hons.) course that does, else the B.Sc. (Hons.) course that does (say in the reason that it was old M.A./M.Sc. material). Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Remote-Sensing/Sem1/RSMSMJ1005_Principles-of-Remote-Sensing/Unit-3/Class-Notes_Band-Combinations_2020-21.pdf",
+   "s": 196239,
+   "h": "26b4f0aef6be14bd94c50a981947eaaced47cd13d9461036f8d9459f5baca259",
+   "t": 1797047454,
+   "meta": {
+    "professor": "Dr. Rizwan Ahmad",
+    "title": "Band combinations · Landsat TM/ETM+ feature-wise bands",
+    "summary": "Landsat 5/7 band wavelengths and the band combinations and contrast manipulation recommended for water, urban, farmland, forest and salt-scald features.",
+    "kind": "typed",
+    "year": "2020-21",
+    "credit": "Dr. Rizwan Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Remote-Sensing/Sem1/RSMSMJ1005_Principles-of-Remote-Sensing/Unit-4/Lecture-Slides_Cartosat-Series.pdf",
+   "s": 2906285,
+   "h": "c4c85beb83524640acb9ec3e6551fb9b7b1632c2d3dbe92e21822f36ebe6fe1b",
+   "t": 1797047454,
+   "meta": {
+    "professor": "Dr. Rizwan Ahmad",
+    "title": "Lecture slides · Cartosat 1 and 2 series",
+    "summary": "Cartosat-1 and Cartosat-2 missions: stereo imaging, cameras, orbits, launch details and cartographic/DEM applications of the data products.",
+    "kind": "slides",
+    "credit": "Dr. Rizwan Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Remote-Sensing/Sem1/RSMSMJ1007_Digital-Image-Processing/Unit-1/Lecture-Slides_Unit-1_Digital-Image-Fundamentals.pdf",
+   "s": 3607415,
+   "h": "45435080e319c18428b8dc1518a553e0b2e46344a60149c6469b0fd52a1f6ab6",
+   "t": 1797047454,
+   "meta": {
+    "title": "Unit 1 slides · Digital image fundamentals",
+    "summary": "Elements of a digital image processing system, visual perception, image sampling and quantization, matrix and singular-value representations of discrete images.",
+    "kind": "slides",
+    "credit": "Dr. Rizwan Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Remote-Sensing/Electives/RSMSMJ1E15_Oceanographic-Processes-and-Earth-Observation/Unit-3/Lecture-Slides_Remote-Sensing-of-Ocean.pdf",
+   "s": 3227298,
+   "h": "32c70a26f973f4c97945ac13117f1c81cd349e6836af95249a08f8d4565b9a16",
+   "t": 1797047454,
+   "meta": {
+    "professor": "Dr. Rizwan Ahmad",
+    "title": "Lecture slides · Remote sensing studies of the ocean",
+    "summary": "Remote sensing of water-quality in estuaries, SeaDAS image processing and MODIS/VIIRS-based water quality monitoring over the ocean.",
+    "kind": "typed",
+    "credit": "Dr. Rizwan Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Remote-Sensing/Sem1/RSMSMJ1005_Principles-of-Remote-Sensing/Unit-1/Lecture-Slides_Energy-Sources-and-Radiation-Principles.pdf",
+   "s": 4339614,
+   "h": "112b006de08c98418b448994c724bbbf808202a4ffee453fa0dbd3a5998a77a3",
+   "t": 1797047454,
+   "meta": {
+    "professor": "Dr. Rizwan Ahmad",
+    "title": "Lecture slides · Energy sources and radiation principles",
+    "summary": "Electromagnetic spectrum divisions, radiation laws, energy sources and EMR interaction principles underlying remote sensing sensors.",
+    "kind": "typed",
+    "year": "2020-21",
+    "credit": "Dr. Rizwan Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Remote-Sensing/Electives/RSMSMJ1E11_Hydrology-and-Geospatial-Applications/PYQs-and-Assignments/Z_Quiz_Groundwater-Practice.pdf",
+   "s": 444123,
+   "h": "d8eb5b348c5a6f3210f8061a39fe02628926c794fcbc25fac8525fa70dd7269f",
+   "t": 1797047454,
+   "meta": {
+    "author": "Dr Darakhshan",
+    "professor": "Dr. Rizwan Ahmad",
+    "title": "Groundwater practice quiz",
+    "summary": "Thirty-minute multiple-choice practice quiz on aquifers, subsidence, pH, the hydrological cycle and groundwater flow concepts for the groundwater hydrology elective.",
+    "kind": "typed",
+    "credit": "Dr. Rizwan Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Remote-Sensing/Electives/RSMSMJ1E11_Hydrology-and-Geospatial-Applications/Unit-4/Z_Tutorial_Three-Point-Problem-Flow-Direction.pdf",
+   "s": 13736,
+   "h": "e5e54e033c576ae800143f6e3c46fe84a8b9af2bcb6bbb9a11fa42be75438b99",
+   "t": 1797047454,
+   "meta": {
+    "author": "Dr Darakhshan",
+    "professor": "Dr. Rizwan Ahmad",
+    "title": "Lab class sheet · groundwater flow direction and hydraulic gradient",
+    "summary": "Worksheet deriving groundwater flow direction and hydraulic gradient from three wells' positions and heads (three-point problem).",
+    "kind": "typed",
+    "credit": "Dr. Rizwan Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Remote-Sensing/Sem1/RSMSMJ1P01_Integrated-Geospatial-Laboratory-I/Manuals/Experiment-Groundwater-Land-Subsidence.pdf",
+   "s": 1661478,
+   "h": "6f3c11b21deb32367c8e491a0fefe388f01a402384c32019ba1257d5eda206b0",
+   "t": 1797047454,
+   "meta": {
+    "professor": "Dr. Rizwan Ahmad",
+    "title": "Groundwater hydrology lab 1 · water beneath the surface and land subsidence",
+    "summary": "Laboratory exercise sheet on the zone of saturation, groundwater as resource and hazard, and land subsidence from groundwater withdrawal.",
+    "kind": "typed",
+    "credit": "Dr. Rizwan Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Remote-Sensing/Electives/RSMSMJ1E11_Hydrology-and-Geospatial-Applications/Unit-1/Class-Notes_Groundwater-and-the-Hydrologic-Cycle.pdf",
+   "s": 757294,
+   "h": "d1ebc38d36a4dd0812b168de375525ee1a64d8bae154dcb10a27706c4f572083",
+   "t": 1797047454,
+   "meta": {
+    "author": "Dr Darakhshan",
+    "professor": "Dr. Rizwan Ahmad",
+    "title": "Notes · groundwater and the hydrologic cycle",
+    "summary": "The hydrological cycle as the basis of groundwater hydrology: evaporation, precipitation, runoff, percolation and the never-ending circulation of water.",
+    "kind": "typed",
+    "credit": "Dr. Rizwan Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Remote-Sensing/Electives/RSMSMJ1E11_Hydrology-and-Geospatial-Applications/Unit-1/Lecture-02_Groundwater-Hydrology.pdf",
+   "s": 4281992,
+   "h": "1e80fdcd7fa8a1c1506e745401d71f5b3e9dcedaa38df4d6e1d11358dc9f4b20",
+   "t": 1797047454,
+   "meta": {
+    "professor": "Dr. Rizwan Ahmad",
+    "title": "Lecture 2 · groundwater hydrology",
+    "summary": "Rainfall partitioning into runoff, interflow and percolation, water-table response to storms and base flow in streams.",
+    "kind": "slides",
+    "credit": "Dr. Rizwan Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Remote-Sensing/Sem1/RSMSMJ1005_Principles-of-Remote-Sensing/Unit-1/Lecture-Slides_History-of-Remote-Sensing.pdf",
+   "s": 5119808,
+   "h": "5abcbfd9dabba1541d75a3e757651be5a33cde4a99551a6fda8544c7983d3bf9",
+   "t": 1797047454,
+   "meta": {
+    "title": "Lecture slides · history of remote sensing",
+    "summary": "Milestones in remote sensing from early photography and photogrammetry through military and cold-war developments to modern commercial high-resolution systems.",
+    "kind": "slides",
+    "credit": "Dr. Rizwan Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Remote-Sensing/Electives/RSMSMJ1E11_Hydrology-and-Geospatial-Applications/Unit-4/Class-Notes_Hydraulic-Head-and-Gradients.pdf",
+   "s": 538903,
+   "h": "b3281d0f6b45b74bab9c6abd8a67ead71068d865264710877514e9ba687d8fbd",
+   "t": 1797047454,
+   "meta": {
+    "author": "Dr Darakhshan",
+    "professor": "Dr. Rizwan Ahmad",
+    "title": "Notes · hydraulic head and gradients",
+    "summary": "Components of hydraulic head (pressure, elevation, velocity), measuring total head from well data and computing groundwater gradients.",
+    "kind": "typed",
+    "credit": "Dr. Rizwan Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Remote-Sensing/Sem1/RSMSMJ1005_Principles-of-Remote-Sensing/Unit-4/Lecture-Slides_IRS-Missions.pdf",
+   "s": 2239058,
+   "h": "d846558de867353aeae6658db567f12ea2fb665c75745325414246646c878126",
+   "t": 1797047454,
+   "meta": {
+    "professor": "Dr. Rizwan Ahmad",
+    "title": "Lecture slides · IRS missions",
+    "summary": "Indian Remote Sensing satellite series from IRS-1A onward: launch details, LISS payloads, resolutions and mission applications.",
+    "kind": "slides",
+    "credit": "Dr. Rizwan Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Remote-Sensing/Sem1/RSMSMJ1007_Digital-Image-Processing/Unit-4/Class-Notes_Spectral-Indices_Miscellaneous-Features.pdf",
+   "s": 607832,
+   "h": "9f212c5eca64157ce215ff4f4cb8753bc79e871a8020b818ce9f0ecb775fd782",
+   "t": 1797047454,
+   "meta": {
+    "professor": "Dr. Rizwan Ahmad",
+    "title": "Notes · spectral indices for miscellaneous features",
+    "summary": "Water, built-up, mud and snow indices computed in ENVI (MNDWI, NDBI, NDMI, NDSI and WorldView indices) with their formulas and uses.",
+    "kind": "typed",
+    "credit": "Dr. Rizwan Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Remote-Sensing/Sem1/RSMSMJ1005_Principles-of-Remote-Sensing/Unit-1/Lecture-Slides_Introduction-to-Remote-Sensing-and-Optical-Data.pdf",
+   "s": 3639780,
+   "h": "55342d155bca367a8671df742a374a45c107c65b211652818ebfcd2b52f445e4",
+   "t": 1797047454,
+   "meta": {
+    "professor": "Dr. Rizwan Ahmad",
+    "title": "Lecture slides · introduction to remote sensing and optical data",
+    "summary": "Definition and process of remote sensing, energy conservation, electromagnetic radiation and spectrum, spectral reflectance, colour composites and the four sensor resolutions.",
+    "kind": "typed",
+    "year": "2020-21",
+    "credit": "Dr. Rizwan Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Remote-Sensing/Sem1/RSMSMJ1006_Geographical-Information-Systems/Unit-1/Lecture-Slides_Introduction-to-Spatial-Data.pdf",
+   "s": 5480807,
+   "h": "57e5691a151e6eb272dd2fa8796bcf99b801f087a7604616e4c0ef32924275b8",
+   "t": 1797047454,
+   "meta": {
+    "title": "Lecture slides · introduction to spatial data",
+    "summary": "How real-world phenomena are abstracted into GIS data models, with raster and vector computer representation and attribute structures.",
+    "kind": "scan-handwritten",
+    "credit": "Dr. Rizwan Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Remote-Sensing/Sem1/RSMSMJ1007_Digital-Image-Processing/Unit-1/Class-Notes_Introduction-to-Digital-Image-Processing.pdf",
+   "s": 5310946,
+   "h": "dcc8c6ba805f933b9565a53ac4cc7d40137ebc3b667ce8ec92a11a52b235443b",
+   "t": 1797047454,
+   "meta": {
+    "professor": "Dr. Rizwan Ahmad",
+    "title": "Notes · introduction to digital image processing",
+    "summary": "Flow of digital image processing in GIS: image input, preprocessing, enhancement, transformation, classification and output with satellite data examples.",
+    "kind": "typed",
+    "credit": "Dr. Rizwan Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Remote-Sensing/Electives/RSMSMJ1E12_Earth-s-Surface-Processes-and-Geospatial-Analysis/Unit-1/Lecture-Slides_Introduction-to-DEM.pdf",
+   "s": 1425799,
+   "h": "44376fbbcdb952261da1861bf8fab7abfbe592dbb8ef55a8bbb92d12f4239c85",
+   "t": 1797047454,
+   "meta": {
+    "professor": "Dr. Rizwan Ahmad",
+    "title": "Lecture slides · introduction to DEM",
+    "summary": "DEM, DTM and DSM definitions, raster representation of elevation and sources of global DEM data such as ASTER GDEM.",
+    "kind": "typed",
+    "credit": "Dr. Rizwan Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Remote-Sensing/Electives/RSMSMJ1E11_Hydrology-and-Geospatial-Applications/Unit-1/Notes_Introduction-to-Groundwater-Hydrology.pdf",
+   "s": 12001,
+   "h": "51a7e334d065d7da87618decd67b4b485e1b854f1ec75c313407f219a2bdda12",
+   "t": 1797047454,
+   "meta": {
+    "professor": "Dr. Rizwan Ahmad",
+    "title": "Notes · introduction to hydrology",
+    "summary": "Scope of hydrology, spatial and temporal variation of water mass, mass and energy fluxes, and the storage compartments of the hydrologic system.",
+    "kind": "typed",
+    "credit": "Dr. Rizwan Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Remote-Sensing/Sem1/RSMSMJ1P01_Integrated-Geospatial-Laboratory-I/Manuals/Experiment-Ocean-Color-Data-LAB-1.pdf",
+   "s": 933606,
+   "h": "4fe537cc880832d910e53fc97e51f032892e2cf44cd6e8b71e130abeb8db0a7a",
+   "t": 1797047454,
+   "meta": {
+    "professor": "Dr. Rizwan Ahmad",
+    "title": "Lab 1 · exploring ocean colour data in the classroom",
+    "summary": "Laboratory exercise using NASA's Laboratory for Ocean Color Users and the Giovanni system to access and analyse ocean colour data.",
+    "kind": "typed",
+    "credit": "Dr. Rizwan Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Remote-Sensing/Sem1/RSMSMJ1005_Principles-of-Remote-Sensing/PYQs-and-Assignments/Z_Tutorial-1_2021-22_Bhuvan-Ocean-Services.pdf",
+   "s": 664486,
+   "h": "173e3be6b6433e82b0182fb6b498a2482a5653670212e209e0358e9b451c4c9d",
+   "t": 1797047454,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Dr. Rizwan Ahmad",
+    "title": "Lab 1 · Earth System Sciences: Bhuvan (ISRO) ocean services",
+    "summary": "Lab sheet giving step-by-step use of ISRO Bhuvan Open Ocean Services (SST, chlorophyll, potential fishing zone) for Kerala and Gujarat.",
+    "kind": "typed",
+    "year": "2021-22",
+    "credit": "Dr. Rizwan Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Remote-Sensing/Sem1/RSMSMJ1005_Principles-of-Remote-Sensing/PYQs-and-Assignments/Z_Tutorial-1_2021-22_USGS-EarthExplorer-Tutorials.pdf",
+   "s": 677485,
+   "h": "e18b9c459d85df420002260a20d89d8f821cf52c66c68d9748fe42f16f3bcf58",
+   "t": 1797047454,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Dr. Rizwan Ahmad",
+    "title": "Lab 1 · Principles of Remote Sensing: lab expectations and web resources",
+    "summary": "Opening lab sheet with course lab expectations, USGS EarthExplorer registration and a list of remote sensing web tutorials and data portals.",
+    "kind": "typed",
+    "year": "2021-22",
+    "credit": "Dr. Rizwan Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Remote-Sensing/Sem1/RSMSMJ1005_Principles-of-Remote-Sensing/PYQs-and-Assignments/Z_Tutorial-2_2021-22_Google-Earth-Regional-Study.pdf",
+   "s": 902214,
+   "h": "fb4a4d4024be7fba625d17caa0834c90e5cd339d24aeb9d1aacf8c8aa451290a",
+   "t": 1797047454,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Dr. Rizwan Ahmad",
+    "title": "Lab 2 · Earth System Sciences: Google Earth regional activity",
+    "summary": "Lab activity using Google Earth to define a regional study area and analyse inputs, outputs and interactions of Earth-system components.",
+    "kind": "typed",
+    "year": "2021-22",
+    "credit": "Dr. Rizwan Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Remote-Sensing/Sem1/RSMSMJ1005_Principles-of-Remote-Sensing/PYQs-and-Assignments/Z_Tutorial-2_2021-22_Visual-Image-Interpretation.pdf",
+   "s": 1001487,
+   "h": "89939d2d0835dfb5f099fd56f5096f315b43473bdf22301d9e77b1dec3ce9669",
+   "t": 1797047454,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Dr. Rizwan Ahmad",
+    "title": "Lab 2 · Principles of Remote Sensing: data download and visual interpretation",
+    "summary": "Lab sheet on downloading Landsat data from EarthExplorer and interpreting features from image elements of interpretation.",
+    "kind": "typed",
+    "year": "2021-22",
+    "credit": "Dr. Rizwan Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Remote-Sensing/Sem1/RSMSMJ1005_Principles-of-Remote-Sensing/PYQs-and-Assignments/Z_Tutorial-3_2021-22_NASA-Virtual-Earth-System-Laboratory.pdf",
+   "s": 564708,
+   "h": "d043b34a954ef3a758a3d1400791301e70df4dc841f93c68fd17b202979c56ec",
+   "t": 1797047454,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Dr. Rizwan Ahmad",
+    "title": "Lab 3 · Earth System Sciences: NASA Virtual Earth System Laboratory",
+    "summary": "Lab sheet exploring NASA sea-level data tools and the Virtual Earth System Laboratory (glaciers, ice sheets, salinity, sea surface topography).",
+    "kind": "typed",
+    "year": "2021-22",
+    "credit": "Dr. Rizwan Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Remote-Sensing/Sem1/RSMSMJ1P01_Integrated-Geospatial-Laboratory-I/PYQs-and-Assignments/Z_Tutorial-3_2021-22_LandViewer-Change-Detection.pdf",
+   "s": 868268,
+   "h": "41c94a3f7a4b08d51a1383769655b878f2ffa5b8ac2cfb5d5960e9854bb8871a",
+   "t": 1797047454,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Dr. Rizwan Ahmad",
+    "title": "Lab 3 assignment · Natural resources: change detection with EOS LandViewer",
+    "summary": "Assignment on using EOS LandViewer to compare two Sentinel-2 scenes, run change detection and band combinations for natural-resource mapping.",
+    "kind": "typed",
+    "year": "2021-22",
+    "credit": "Dr. Rizwan Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Remote-Sensing/Sem1/RSMSMJ1005_Principles-of-Remote-Sensing/PYQs-and-Assignments/Z_Tutorial-4_2021-22_Ocean-Virtual-Laboratory.pdf",
+   "s": 755090,
+   "h": "c184ecf9af2f8698e0456bcf1abb0a904046be3278ea6fffd9160775be443cd1",
+   "t": 1797047454,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Dr. Rizwan Ahmad",
+    "title": "Lab 4 · Earth System Sciences: Ocean Virtual Laboratory",
+    "summary": "Lab sheet exploring ESA's Ocean Virtual Laboratory and Syntool portals for ocean remote sensing datasets.",
+    "kind": "typed",
+    "year": "2021-22",
+    "credit": "Dr. Rizwan Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Remote-Sensing/Sem1/RSMSMJ1005_Principles-of-Remote-Sensing/PYQs-and-Assignments/Z_Tutorial-4_2021-22_Landsat-Band-Combinations.pdf",
+   "s": 693776,
+   "h": "eeebe52463dde3fb3eea4ce95b233685c818921da745cb4f164a6bffa0a25567",
+   "t": 1797047454,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Dr. Rizwan Ahmad",
+    "title": "Lab 4 · Principles of Remote Sensing: Landsat band combinations and indices",
+    "summary": "Lab sheet on exploring Landsat band combinations and spectral indices (NDVI, NDMI) with an online Landsat viewer.",
+    "kind": "typed",
+    "year": "2021-22",
+    "credit": "Dr. Rizwan Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Remote-Sensing/Sem1/RSMSMJ1005_Principles-of-Remote-Sensing/PYQs-and-Assignments/Z_Tutorial-6_2021-22_VEDAS-ISRO-Earth-Observation.pdf",
+   "s": 682934,
+   "h": "73f7b2eaee6ff36e9ecffa91f50b063d185fbc28711b914e4b78519c8359a7f1",
+   "t": 1797047454,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Dr. Rizwan Ahmad",
+    "title": "Lab 6 · Earth observation with VEDAS (ISRO)",
+    "summary": "Lab sheet exploring ISRO's VEDAS geoprocessing platform — reference layers, optical and microwave data visualisation.",
+    "kind": "typed",
+    "year": "2021-22",
+    "credit": "Dr. Rizwan Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Remote-Sensing/Sem1/RSMSMJ1005_Principles-of-Remote-Sensing/PYQs-and-Assignments/Z_Tutorial-3_2021-22_USGS-Spectral-Library.pdf",
+   "s": 675052,
+   "h": "e4339011d9508dc62b8bf61aadd1e3eca0619a2dfd2fc360ce8fba51651ce621",
+   "t": 1797047454,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Dr. Rizwan Ahmad",
+    "title": "Lab 3 · Principles of Remote Sensing: spectra exercise with the USGS Spectral Library",
+    "summary": "Lab exercise asking students to plot and screenshot spectral curves from the USGS Spectral Library to study energy interactions with different materials.",
+    "kind": "typed",
+    "year": "2021-22",
+    "credit": "Dr. Rizwan Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Remote-Sensing/Sem1/RSMSMJ1005_Principles-of-Remote-Sensing/Unit-1/Lecture_Physical-Basics-EMR.pdf",
+   "s": 1970498,
+   "h": "22083cdab273f2b49ff289314ba8faa183a8090c45adac7365bd9f85380ff42b",
+   "t": 1797047454,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Dr. Rizwan Ahmad",
+    "title": "Unit 1 notes · Physical basics of electromagnetic radiation",
+    "summary": "Lecture notes on the electromagnetic spectrum, sources of EMR, atmospheric transmittance and the physical basis of remote sensing.",
+    "kind": "typed",
+    "year": "2021-22",
+    "credit": "Dr. Rizwan Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Remote-Sensing/Sem1/RSMSMJ1007_Digital-Image-Processing/PYQs-and-Assignments/Z_Tutorial_Preprocessing-of-Hyperion-Data.pdf",
+   "s": 1102218,
+   "h": "efc02c5b5c631af3b27c7eaf284d5c8f4030edbb85d5513e909155178ce5d40b",
+   "t": 1797047454,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Dr. Rizwan Ahmad",
+    "title": "Tutorial · Pre-processing of Hyperion hyperspectral data in ENVI",
+    "summary": "ENVI tutorial steps for pre-processing EO-1 Hyperion imagery and deriving vegetation indices for stressed vegetation.",
+    "kind": "typed",
+    "credit": "Dr. Rizwan Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Remote-Sensing/Sem1/RSMSMJ1005_Principles-of-Remote-Sensing/Unit-1/Lecture-Handout_Principles-of-Remote-Sensing_Unit-1.pdf",
+   "s": 7769235,
+   "h": "76329b10077bc0e8d34a620ea0f58e3d3914d12182c38de55464210cf13e4a52",
+   "t": 1797047454,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Dr. Rizwan Ahmad",
+    "title": "Unit 1 handout · Principles of Remote Sensing",
+    "summary": "Lecture handout covering passive and active remote sensing, platforms, airborne and spaceborne systems and information flow.",
+    "kind": "scan-printed",
+    "credit": "Dr. Rizwan Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Remote-Sensing/Electives/RSMSMJ1E11_Hydrology-and-Geospatial-Applications/Unit-4/Lecture-Slides_Quality-of-Groundwater.pdf",
+   "s": 1016704,
+   "h": "13ea5c197f3c9f0b9af201808e6835fc29b67d2c5fae62df981ce783d9a4d975",
+   "t": 1797047454,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Dr. Rizwan Ahmad",
+    "title": "Unit 4 · Quality of ground water and water quality parameters",
+    "summary": "Slides on sources of groundwater salinity, chemical, physical and biological measures of water quality and water-quality criteria.",
+    "kind": "typed",
+    "year": "2021-22",
+    "credit": "Dr. Rizwan Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Remote-Sensing/Sem1/RSMSMJ1005_Principles-of-Remote-Sensing/PYQs-and-Assignments/Z_Quiz-1_2021-22.pdf",
+   "s": 679178,
+   "h": "790f6829c816cc472300f22d40583d38f7166823d71620fe326c0e0f3589ed9f",
+   "t": 1797047454,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Dr. Rizwan Ahmad",
+    "title": "Quiz 1 · Principles of Remote Sensing (18-02-2022)",
+    "summary": "Quiz of 18 February 2022 on the remote sensing process, EMR components, radiation laws and sensor basics.",
+    "kind": "typed",
+    "year": "2021-22",
+    "credit": "Dr. Rizwan Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Remote-Sensing/Sem1/RSMSMJ1005_Principles-of-Remote-Sensing/PYQs-and-Assignments/Z_Quiz_2021-22_Quizlet.pdf",
+   "s": 764698,
+   "h": "b2409576b2022dcbfd285b8ae03c0f3ca73ff148a630bffbd7b2921c530063f1",
+   "t": 1797047454,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Dr. Rizwan Ahmad",
+    "title": "Quizlet · Principles of Remote Sensing (22-03-2021)",
+    "summary": "Multiple-choice quiz of 22 March 2021 on multispectral imagery, spectral signatures, absorption and colour composites.",
+    "kind": "typed",
+    "year": "2021-22",
+    "credit": "Dr. Rizwan Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Remote-Sensing/Sem1/RSMSMJ1005_Principles-of-Remote-Sensing/Complete-Notes/Notes_Introductory-Material-Natural-Resources.pdf",
+   "s": 193410,
+   "h": "cdbf616f7d46dfec80d5894df18ff80356a3fabcf525adb3903a875afda620d9",
+   "t": 1797047454,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Dr. Rizwan Ahmad",
+    "title": "Introductory material · Natural resources",
+    "summary": "Short reading on the definition and classification of natural resources into renewable and non-renewable resources.",
+    "kind": "typed",
+    "credit": "Dr. Rizwan Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Remote-Sensing/Sem1/RSMSMJ1009_Microwave-Remote-Sensing/Unit-4/Lecture-Slides_RISAT-Radar-Imaging-Satellite.pdf",
+   "s": 2843422,
+   "h": "1f6ccdc44d71f0fad54bc4e7c0e35917c3d4e67f3488f13376d27aff7c7c1ded",
+   "t": 1797047454,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Dr. Rizwan Ahmad",
+    "title": "Unit 4 slides · RISAT (Radar Imaging Satellite) mission",
+    "summary": "Slides on ISRO's RISAT radar imaging satellite series, its sensors and applications.",
+    "kind": "slides",
+    "credit": "Dr. Rizwan Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Remote-Sensing/Sem1/RSMSMJ1005_Principles-of-Remote-Sensing/Books-and-Resources/SARAL-Mission-Specifications-and-Applications.pdf",
+   "s": 8180144,
+   "h": "80159b58e52b458c7490398bb6ebd8443fd08fec1bbd51b406fad71785fae3ff",
+   "t": 1797047454,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Dr. Rizwan Ahmad",
+    "title": "SARAL mission · specifications and applications",
+    "summary": "ISRO PSLV-C20/SARAL mission brochure pages detailing the satellite, vehicle configuration and mission specifications.",
+    "kind": "scan-handwritten",
+    "credit": "Dr. Rizwan Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Remote-Sensing/Electives/RSMSMJ1E11_Hydrology-and-Geospatial-Applications/Unit-4/Lecture-Slides_Surface-Exploration-of-Groundwater.pdf",
+   "s": 1939539,
+   "h": "65f430457fa508d9cda2b63cfa0fd6c9282a5d067d38b0482636a26bc0675989",
+   "t": 1797047454,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Dr. Rizwan Ahmad",
+    "title": "Unit 4 slides · Surface exploration of groundwater",
+    "summary": "Lecture slides on surface methods of groundwater exploration: remote sensing, geological, electrical resistivity, seismic and gravimetric methods.",
+    "kind": "slides",
+    "credit": "Dr. Rizwan Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Remote-Sensing/Electives/RSMSMJ1E11_Hydrology-and-Geospatial-Applications/Unit-1/Lecture-Slides_Earths-Hydrosphere.pdf",
+   "s": 6317559,
+   "h": "8d79afdb3aaa2b4f65c1c9e265949c6b04543298cf9ab8f88dd0d18118c38b36",
+   "t": 1797047454,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Dr. Rizwan Ahmad",
+    "title": "Unit 1 slides · The Earth's hydrosphere",
+    "summary": "Slides on the distribution of water on Earth, the hydrosphere, the hydrologic cycle and the cryosphere.",
+    "kind": "slides",
+    "credit": "Dr. Rizwan Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Remote-Sensing/Electives/RSMSMJ1E11_Hydrology-and-Geospatial-Applications/Unit-4/Notes_Vertical-Distribution-of-Groundwater.pdf",
+   "s": 443958,
+   "h": "3bc868737e9e3cf306359beac8ca32a7e0acdfa6592e7541229d0a4792a61346",
+   "t": 1797047454,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Dr. Rizwan Ahmad",
+    "title": "Unit 4 notes · Vertical distribution of groundwater",
+    "summary": "Two-page note on the zones of aeration and saturation, vadose water, soil water and capillary zones.",
+    "kind": "typed",
+    "credit": "Dr. Rizwan Ahmad"
+   }
+  }
+ ]
+}

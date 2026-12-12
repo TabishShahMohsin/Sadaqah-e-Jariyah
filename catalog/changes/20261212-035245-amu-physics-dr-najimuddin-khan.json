@@ -1,0 +1,55 @@
+{
+ "id": "20261212-035245-amu-physics-dr-najimuddin-khan",
+ "created": "2026-12-12T03:52:45+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Najimuddin Khan",
+  "note": "Study material that Dr. Najimuddin Khan (Department of Physics, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/798457540_10080135.pdf, https://api.amu.ac.in/storage/file/study_material/793533164_10080135.pdf, https://api.amu.ac.in/storage/file/study_material/1475264392_10080135.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Sc. (Hons.) Physics (programme id bsc-physics, folder Faculty-of-Science/BSc-Physics, 8 semesters); M.Sc. Physics (one year) (programme id msc-physics, folder Faculty-of-Science/MSc-Physics, 2 semesters). Only today's schemes are on the site; old-scheme material passes to today's course that teaches the same subject, as departments do when a scheme changes. For old M.A./M.Sc. material: the M.Sc. course that teaches the topic, else the 4th-year (Sem7 or Sem8) B.Sc. (Hons.) course that does, else the B.Sc. (Hons.) course that does (say in the reason that it was old M.A./M.Sc. material). Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem2/PHBSMJ2P02_Lab-II-General-Physics/Manuals/Experiment-1_Moment-of-Inertia-of-a-Flywheel.pdf",
+   "s": 4100508,
+   "h": "ccf426a7cf5c940d7e5e6cac61cd7cc40b08c9174afcdf168a8ad9a60dd051ec",
+   "t": 1797047565,
+   "meta": {
+    "professor": "Najimuddin Khan",
+    "title": "Lab II manual · Experiment 1: Moment of inertia of a flywheel",
+    "summary": "Typed lab manual for the B.Sc. (Hons.) Physics second-semester experiment on the moment of inertia of a flywheel, with formula, procedure and observation tables.",
+    "kind": "typed",
+    "credit": "Dr. Najimuddin Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem1/PHBSMJ1P01_Lab-I-General-Physics/Manuals/Experiment-1_Acceleration-due-to-Gravity-by-Bar-Pendulum.pdf",
+   "s": 5730358,
+   "h": "83d974ef97b2331bc2f125e638f54e68997c99b4e20d324d13398a26bb68a92b",
+   "t": 1797047565,
+   "meta": {
+    "professor": "Najimuddin Khan",
+    "title": "Lab I manual · Experiment 1: g by a bar pendulum",
+    "summary": "Typed lab manual for the B.Sc. (Hons.) Physics first-semester experiment determining g with a bar pendulum, with theory, procedure and observations.",
+    "kind": "typed",
+    "credit": "Dr. Najimuddin Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Physics/Electives/PHMSMJ1E32_Particle-Physics-A/Unit-4/Notes_Particle-Detection-Techniques.pdf",
+   "s": 598297,
+   "h": "1b7a4ed598e4338cad94f7f28e531be8380e90d683e8f4938d5c66562c46d512",
+   "t": 1797047565,
+   "meta": {
+    "professor": "Najimuddin Khan",
+    "title": "Unit 4 notes · Particle Detection Techniques",
+    "summary": "Write-up on stopping power, Bethe formula and the interaction of charged particles with matter used for particle detection.",
+    "kind": "typed",
+    "credit": "Dr. Najimuddin Khan"
+   }
+  }
+ ]
+}

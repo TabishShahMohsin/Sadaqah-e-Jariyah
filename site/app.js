@@ -556,6 +556,16 @@ function courseView(node) {
       : `<div class="empty">Nothing here yet. Drop files into <code>${esc(s.p)}/</code> and open a pull request.</div>`;
     blocks.push({ id: 'sec-' + s.n, name: label(s.n), count: s.count, html });
   });
+  // no syllabus of its own yet: show where it is — the theory courses a lab goes with, and the programme's official syllabus
+  const sylSec = sections.find(s => s.n === 'Syllabus');
+  if (!sylSec || !sylSec.count) {
+    const html = syllabusFallback(node);
+    if (html) {
+      const at = blocks.findIndex(b => b.id === 'sec-Syllabus');
+      const blk = { id: 'sec-Syllabus', name: 'Syllabus', count: 0, html, hint: true };
+      at >= 0 ? blocks.splice(at, 1, blk) : blocks.splice(node.f.length ? 1 : 0, 0, blk);
+    }
+  }
   const filled = sections.filter(s => s.count).length;
   return `
   <header class="page-head">
@@ -574,8 +584,30 @@ function courseView(node) {
       return (taught.length ? `<p class="taught">Taught in ${esc(taught.join('  ·  '))}</p>` : '') + (meta.old?.length ? `<p class="taught">Older codes: ${esc(meta.old.join(', '))}</p>` : '');
     })()}
   </header>
-  <nav class="secnav">${blocks.map(b => `<a class="chip${b.count ? '' : ' empty'}" href="#" data-jump="${esc(b.id)}">${esc(b.name)} <em>${b.count}</em></a>`).join('')}</nav>
-  ${blocks.map((b, i) => `<section class="sec" id="${esc(b.id)}"><div class="sec-head"><span class="si">${pad(i + 1)}</span><h2>${esc(b.name)}</h2><span class="sc">${plural(b.count, 'file')}</span></div>${b.html}</section>`).join('')}`;
+  <nav class="secnav">${blocks.map(b => `<a class="chip${b.count || b.hint ? '' : ' empty'}" href="#" data-jump="${esc(b.id)}">${esc(b.name)} <em>${b.hint ? '↗' : b.count}</em></a>`).join('')}</nav>
+  ${blocks.map((b, i) => `<section class="sec" id="${esc(b.id)}"><div class="sec-head"><span class="si">${pad(i + 1)}</span><h2>${esc(b.name)}</h2><span class="sc">${b.hint ? 'in the official documents' : plural(b.count, 'file')}</span></div>${b.html}</section>`).join('')}`;
+}
+
+// A course without its own syllabus file: the syllabi of the courses it names (a lab's theory courses), and the
+// official syllabus of every programme that lists it — so a syllabus is always one click away.
+function syllabusFallback(node) {
+  const meta = S.pg?.courses?.[node.p] || {};
+  const own = new Set([...(parseCourse(node.n)?.codes || []), ...(meta.codes || [])]);
+  const named = [...new Set(((meta.title || '') + ' ' + node.n).match(/[A-Z]{2,6}\d[0-9A-Z]\d{1,3}[A-Z]?/g) || [])].filter(c => !own.has(c));
+  const byCode = c => S.courses.find(x => (parseCourse(x.n)?.codes || []).includes(c) || (S.pg?.courses?.[x.p]?.codes || []).includes(c));
+  const theory = named.map(byCode).filter(Boolean)
+    .map(c => ({ c, f: (c.d.find(d => d.n === 'Syllabus')?.f || []).filter(f => !/Old-Syllabus/.test(f.n)) })).filter(x => x.f.length);
+  const progs = Object.keys(meta.progs || {}).map(id => S.pg.programmes.find(p => p.id === id)).filter(p => p && p.published);
+  const off = [];
+  progs.forEach(p => {
+    const docs = p.official.map(x => S.files.get(x)).filter(Boolean);
+    const syl = docs.filter(f => /syllab/i.test(f.n));
+    (syl.length ? syl : docs).forEach(f => { if (!off.some(o => o.f === f)) off.push({ f, p }); });
+  });
+  if (!theory.length && !off.length) return '';
+  return `<p class="syl-note">This course has no syllabus file of its own yet.${theory.length ? ' It goes with the course' + (theory.length > 1 ? 's' : '') + ' below.' : ''}${off.length ? ` Its syllabus is in the official ${off.length > 1 ? 'documents' : 'document'} of the programme${progs.length > 1 ? 's' : ''} that teach${progs.length > 1 ? '' : 'es'} it.` : ''}</p>
+    ${theory.map(x => `<div class="sub-head">${esc(label(x.c.n))} <span>· its syllabus</span></div>${fileRows(x.f)}`).join('')}
+    ${off.length ? `<div class="official">${off.map(({ f, p }) => `<a class="off" href="${href(f.p)}" data-p="${esc(f.p)}"><span class="ext k-pdf">pdf</span><span><b>${esc(p.degree + ' ' + p.name)}</b><small>Official ${/curricul|structure/i.test(f.n) && !/syllab/i.test(f.n) ? 'curriculum' : 'syllabus'} · ${fmtSize(f.s)}</small></span></a>`).join('')}</div>` : ''}`;
 }
 
 /* ── pick and download (Download & API page) ───────── */
@@ -1242,10 +1274,27 @@ function step(delta) {
 }
 
 /* ── search ─────────────────────────────────────────── */
-const norm = s => s.toLowerCase().replace(/[_\-/.·]+/g, ' ');
+// degrees are written many ways (B.Sc., B Sc, BSc, B.Sc.(Hons.)): all become one word, "bsc"
+const DEG = /\b([bm])\s*\.?\s*(sc|tech|com|arch|ca|plan|phil|ba|a|e)\b\.?/g;
+const norm = s => s.toLowerCase().replace(DEG, '$1$2').replace(/[_\-/.·()]+/g, ' ').replace(/\s+/g, ' ');
+const DEG_WORDS = { bsc: 'bachelor of science', msc: 'master of science', btech: 'bachelor of technology', mtech: 'master of technology',
+  be: 'bachelor of engineering', bcom: 'bachelor of commerce', bba: 'bachelor of business administration', barch: 'bachelor of architecture',
+  march: 'master of architecture', mplan: 'master of planning', mca: 'master of computer applications', bca: 'bachelor of computer applications',
+  mbbs: 'bachelor of medicine', ma: 'master of arts' };
 let searchItems = null, results = [], active = 0;
 function buildSearch() {
+  // programmes first-class: "bsc geo", "mtech vlsi", "mca", "bachelor of commerce" find the degree's page
+  const progs = (S.pg?.programmes || []).filter(p => p.published && S.nodes.has(p.branch)).map(p => {
+    const node = S.nodes.get(p.branch);
+    const deg = norm(p.degree + ' ' + (p.short || '')).trim();
+    const words = deg.split(' ').map(d => DEG_WORDS[d] || '').join(' ');
+    const name = norm(`${p.degree} ${p.name}`);
+    return { type: 'prog', prog: p, node, name, hay: norm(`${p.degree} ${p.name} ${label(node.n)} ${p.id} ${p.branch} ${ancestors(node).map(a => label(a.n)).join(' ')}`) + ' ' + words +
+      (p.branch.endsWith('/BCA') ? ' bca' : '') };
+  });
+  const facs = S.root.d.filter(d => /^Faculty-of-/.test(d.n)).map(node => ({ type: 'folder', node, name: norm(label(node.n)), hay: norm(label(node.n) + ' faculty') }));
   searchItems = [
+    ...progs, ...facs,
     ...S.courses.map(c => { const m = S.pg?.courses?.[c.p]; const alt = m ? [...m.codes, ...m.be, ...m.old].join(' ') : ''; return { type: 'course', node: c, hay: norm(c.p + ' ' + alt + ' ' + label(c.n) + ' ' + ancestors(c).map(a => label(a.n)).join(' ')), name: norm(c.n + ' ' + alt) }; }),
     ...S.all.map(f => { const aka = (f.meta?.aka || []).map(a => a.split('/').pop()).join(' '); return { type: 'file', f, hay: norm(f.p + ' ' + aka + ' ' + ancestors(f.parent).map(a => label(a.n)).join(' ')), name: norm(f.n + ' ' + aka) }; }),
   ];
@@ -1268,6 +1317,7 @@ function search(q) {
     }
     if (!ok) continue;
     if (it.type === 'course') score += 6;
+    if (it.type === 'prog' || it.type === 'folder') score += 12;
     score -= (it.type === 'file' ? it.f.p : it.node.p).length / 200;
     out.push([score, it]);
   }
@@ -1295,6 +1345,16 @@ function renderResults() {
   box.innerHTML = results.length ? results.map((r, i) => resRow(r, i, q)).join('') : `<div class="pal-empty">Nothing matches “${esc(q)}”.</div>`;
 }
 function resRow(r, i, q) {
+  if (r.type === 'prog' || r.type === 'folder') {
+    const p = r.prog;
+    const sems = p ? Object.keys(p.semesters).length : 0;
+    const courses = p ? Object.values(p.semesters).flat().length : 0;
+    const title = p ? `${p.degree} ${p.name}` : label(r.node.n);
+    const where = p ? ancestors(r.node).slice(0, -1).map(a => label(a.n)).join(' › ') : 'Faculty';
+    return `<div class="res${i === active ? ' on' : ''}" data-i="${i}"><span class="ext k-prog" aria-label="${p ? 'Programme' : 'Faculty'}"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></span>
+      <span class="rn">${highlight(title, q)}<span class="rc">${esc(p ? `Programme · ${where}${sems ? ` · ${sems} semesters · ${courses} courses` : ''}` : where)}</span></span>
+      <span class="rs">${plural(r.node.count, 'file')}</span></div>`;
+  }
   if (r.type === 'course') {
     const codes = courseCodes(r.node.p);
     return `<div class="res${i === active ? ' on' : ''}" data-i="${i}"><span class="ext k-dir" aria-label="Course"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></span>
@@ -1316,7 +1376,8 @@ function choose(i) {
   const r = results[i];
   if (!r) return;
   closePalette();
-  nav(r.type === 'course' ? r.node.p : r.f.p);
+  if (r.type === 'prog') { try { localStorage.setItem('sej-prog:' + r.prog.branch, r.prog.id); } catch { /* storage unavailable */ } }
+  nav(r.type === 'file' ? r.f.p : r.node.p);
 }
 function openPalette() {
   if (!searchItems) buildSearch();

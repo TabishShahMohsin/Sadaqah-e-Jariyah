@@ -1,0 +1,87 @@
+{
+ "id": "20261212-035013-amu-botany-department-useful-downloads",
+ "created": "2026-12-12T03:50:13+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Department of Botany, AMU",
+  "note": "Files the Department of Botany posts under 'Useful Downloads' on amu.ac.in (lab manuals, syllabi, notices and forms mixed together; only study material is kept). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Sc. (Hons.) Botany (programme id bsc-botany, folder Faculty-of-Life-Sciences/BSc-Botany, 8 semesters); M.Sc. Botany (programme id msc-botany, folder Faculty-of-Life-Sciences/MSc-Botany, 2 semesters). Only today's schemes are on the site; old-scheme material passes to today's course that teaches the same subject, as departments do when a scheme changes. For old M.A./M.Sc. material: the M.Sc. course that teaches the topic, else the 4th-year (Sem7 or Sem8) B.Sc. (Hons.) course that does, else the B.Sc. (Hons.) course that does (say in the reason that it was old M.A./M.Sc. material). Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/_Curriculum/BSc_Botany_Syllabus_POs_PSOs.pdf",
+   "s": 541991,
+   "h": "18a62dac7ed2e8027e65bdf7e9ed2d52389cef6cab6dd31b7b61d3883808b732",
+   "t": 1797047413,
+   "meta": {
+    "source": "Department of Botany, AMU",
+    "title": "B.Sc. Botany syllabus · vision, mission, programme outcomes and course syllabi",
+    "summary": "Department of Botany's undergraduate (B.Sc. Hons. Botany) programme outcomes and full course-wise syllabi.",
+    "kind": "typed",
+    "credit": "Department of Botany, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Botany/_Curriculum/MSc_Botany_Syllabus_POs_PSOs.pdf",
+   "s": 644384,
+   "h": "e7cdc5f1e882d1a5436d214024f6056e04c4282e974edf9992e91fcfa23a2af2",
+   "t": 1797047413,
+   "meta": {
+    "source": "Department of Botany, AMU",
+    "title": "M.Sc. Botany syllabus · programme outcomes and course syllabi",
+    "summary": "Department of Botany's postgraduate (M.Sc.) programme outcomes and course-wise syllabi, e.g. BTB-1001 Diversity of Microbes.",
+    "kind": "typed",
+    "year": "2020-21",
+    "credit": "Department of Botany, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/_Curriculum/BSc_Botany_NEP_Syllabus.pdf",
+   "s": 1424549,
+   "h": "80baf38d60511ce0e0c4f64419d313cbf70de95b0bda7388df914f3cbd48a4b8",
+   "t": 1797047413,
+   "meta": {
+    "source": "Department of Botany, AMU",
+    "title": "Revised NEP syllabus · B.Sc. (Hons.) Botany",
+    "summary": "NEP (2022) B.Sc. Botany semester-wise Major/Minor course syllabi and course codes, approved by BOS 25.06.2022.",
+    "kind": "typed",
+    "year": "2022-23",
+    "credit": "Department of Botany, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/_Curriculum/BSc_Botany_NEP_Syllabus-Revision_BOS-Minutes_2022-23.pdf",
+   "s": 1027623,
+   "h": "2ccbe1b2c0b92429aed33a558ff590c44da8fd425f6b23ff4862ef6a81470474",
+   "t": 1797047413,
+   "meta": {
+    "source": "Department of Botany, AMU",
+    "title": "BOS minutes 25.06.2022 · NEP syllabus revision for B.Sc. Botany",
+    "summary": "Minutes of the Botany Board of Studies special meeting approving the NEP undergraduate curriculum for 2022-23, with the approved syllabus annexed.",
+    "kind": "typed",
+    "year": "2022-23",
+    "credit": "Department of Botany, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/_Curriculum/BSc_Botany_NEP_Syllabus_BOS-25.06.2022.pdf",
+   "s": 1125222,
+   "h": "fbb5990c03d1cf88e5beb9c8889847ba6ef60c77da489cc463199bbd592c13af",
+   "t": 1797047413,
+   "meta": {
+    "source": "Department of Botany, AMU",
+    "title": "Syllabi of B.Sc. (NEP), BOS 25.06.2022",
+    "summary": "NEP B.Sc. Botany semester-wise course syllabi (BTBLMJ1001 and others) approved by the BOS on 25.06.2022.",
+    "kind": "typed",
+    "year": "2022-23",
+    "credit": "Department of Botany, AMU"
+   }
+  }
+ ]
+}

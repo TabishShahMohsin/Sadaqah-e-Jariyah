@@ -1,0 +1,88 @@
+{
+ "id": "20261212-035334-amu-chemistry-dr-ishaat-mohammad-khan",
+ "created": "2026-12-12T03:53:34+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Ishaat Mohammad Khan",
+  "note": "Study material that Dr. Ishaat Mohammad Khan (Department of Chemistry, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/99999019.pdf, https://api.amu.ac.in/storage/file/study_material/100008982.pdf, https://api.amu.ac.in/storage/file/study_material/100009030.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Sc. (Hons.) Chemistry (programme id bsc-chem, folder Faculty-of-Science/BSc-Chemistry, 8 semesters); M.Sc. Chemistry (one year) (programme id msc-chem, folder Faculty-of-Science/MSc-Chemistry, 2 semesters). Only today's schemes are on the site; old-scheme material passes to today's course that teaches the same subject, as departments do when a scheme changes. For old M.A./M.Sc. material: the M.Sc. course that teaches the topic, else the 4th-year (Sem7 or Sem8) B.Sc. (Hons.) course that does, else the B.Sc. (Hons.) course that does (say in the reason that it was old M.A./M.Sc. material). Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Chemistry/Sem3/CHBSMJ3001_Thermodynamics-and-Electrochemistry/Unit-1/Class-Notes_Unit-1_First-Law-of-Thermodynamics.pdf",
+   "s": 8726340,
+   "h": "d70c66c049501f1dd2ce32120f4ee20abbf7d27c2c04e3f01c7742b60d8f4bdb",
+   "t": 1797047614,
+   "meta": {
+    "source": "AMU website (official) — Dr. Ishaat Mohammad Khan faculty pr",
+    "professor": "Ishaat Mohammad Khan",
+    "title": "Unit 1 notes · First Law of Thermodynamics (old CHB-253)",
+    "summary": "Printed notes on the First Law of Thermodynamics: statement, internal energy and enthalpy, with worked problems.",
+    "kind": "scan-printed",
+    "credit": "Dr. Ishaat Mohammad Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Chemistry/Sem3/CHBSMJ3001_Thermodynamics-and-Electrochemistry/Unit-2/Class-Notes_Unit-2_Second-Law-of-Thermodynamics.pdf",
+   "s": 7909152,
+   "h": "0fd40e09df75ec73d28e357977365f39214aa8902aaf1a501bd4ba6fbf0acd0e",
+   "t": 1797047614,
+   "meta": {
+    "source": "AMU website (official) — Dr. Ishaat Mohammad Khan faculty pr",
+    "professor": "Ishaat Mohammad Khan",
+    "title": "Unit 2 notes · Second Law of Thermodynamics (old CHB-253)",
+    "summary": "Printed notes on the Second Law of Thermodynamics: limitations of the first law, need for the second law, entropy.",
+    "kind": "scan-printed",
+    "credit": "Dr. Ishaat Mohammad Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Chemistry/Sem1/CHMSMJ1006_Advanced-Physical-Chemistry/Unit-1/Class-Notes_Unit-1_Transformation-Properties-of-Fluxes-and-Forces.pdf",
+   "s": 1368672,
+   "h": "1c2ee8e873f334f7f79497fcb0c69e0d4bc1fe4a26cf0d1cd366cf8ff9ee5546",
+   "t": 1797047614,
+   "meta": {
+    "source": "AMU website (official) — Dr. Ishaat Mohammad Khan faculty pr",
+    "professor": "Ishaat Mohammad Khan",
+    "title": "Unit 1 notes · Transformation Properties of Fluxes and Forces (old CHM 2004)",
+    "summary": "Handwritten notes on the transformation properties of fluxes and forces in non-equilibrium thermodynamics, from old M.Sc. Physical Chemistry-II.",
+    "kind": "scan-handwritten",
+    "credit": "Dr. Ishaat Mohammad Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Chemistry/Sem1/CHMSMJ1006_Advanced-Physical-Chemistry/Unit-1/Class-Notes_Unit-1_Non-Equilibrium-Thermodynamics.pdf",
+   "s": 3325715,
+   "h": "a1b1c028b68f4de83c89eb58d6905283ef23263e61a548e40ef114109f8510ff",
+   "t": 1797047614,
+   "meta": {
+    "source": "AMU website (official) — Dr. Ishaat Mohammad Khan faculty pr",
+    "professor": "Ishaat Mohammad Khan",
+    "title": "Unit 1 notes · Non Equilibrium Thermodynamics (old CHM 2004)",
+    "summary": "Handwritten notes on conservation of energy in open systems and the beginnings of non-equilibrium thermodynamics, from old M.Sc. Physical Chemistry-II.",
+    "kind": "scan-handwritten",
+    "credit": "Dr. Ishaat Mohammad Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Chemistry/Sem1/CHMSMJ1006_Advanced-Physical-Chemistry/Unit-2/Class-Notes_Unit-2_Chemical-Dynamics.pdf",
+   "s": 10989786,
+   "h": "b439c353d8b2e77ce051e2084d72ce80c4a3bf74bebe55b8946e3a8eb9a9f5e4",
+   "t": 1797047614,
+   "meta": {
+    "source": "AMU website (official) — Dr. Ishaat Mohammad Khan faculty pr",
+    "professor": "Ishaat Mohammad Khan",
+    "title": "Unit 2 notes · Chemical Dynamics (old CHM 2004)",
+    "summary": "Printed notes on analysing kinetic results: differential and integration methods for determining rate laws and temperature effects, from old M.Sc. Physical Chemistry-II.",
+    "kind": "scan-printed",
+    "credit": "Dr. Ishaat Mohammad Khan"
+   }
+  }
+ ]
+}

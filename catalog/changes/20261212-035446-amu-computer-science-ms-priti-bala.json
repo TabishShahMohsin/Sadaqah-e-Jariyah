@@ -1,0 +1,69 @@
+{
+ "id": "20261212-035446-amu-computer-science-ms-priti-bala",
+ "created": "2026-12-12T03:54:46+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Ms. Priti Bala",
+  "note": "Study material that Ms. Priti Bala (Department of Computer Science, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/99999943.pdf, https://api.amu.ac.in/storage/file/study_material/99999944.pdf, https://api.amu.ac.in/storage/file/study_material/99996010.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: MCA Master of Computer Applications (programme id mca, folder Faculty-of-Science/MCA, 4 semesters); B.Sc. (Hons.) Computer Science and Applications (programme id bsc-csa, folder Faculty-of-Science/BCA, 8 semesters). Only today's schemes are on the site; old-scheme material passes to today's course that teaches the same subject, as departments do when a scheme changes. For old M.A./M.Sc. material: the M.Sc. course that teaches the topic, else the 4th-year (Sem7 or Sem8) B.Sc. (Hons.) course that does, else the B.Sc. (Hons.) course that does (say in the reason that it was old M.A./M.Sc. material). Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS4491_Fundamentals-of-IT-Open-Elective-for-other-departments/Unit-3/Lecture-Slides_Modern-Information-Technology.pdf",
+   "s": 674005,
+   "h": "76491c023436b252f02bf2ad0f446eaea023b829618b91988de735bff8cb4836",
+   "t": 1797047686,
+   "meta": {
+    "professor": "Priti Bala",
+    "title": "Unit 3 slides · Modern Information Technology (ICT, networks, Internet, multimedia)",
+    "summary": "Slides on information and communication technology: network classifications, e-mail, Internet technologies, WWW and multimedia.",
+    "kind": "slides",
+    "credit": "Ms. Priti Bala"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS4491_Fundamentals-of-IT-Open-Elective-for-other-departments/Unit-4/Lecture-Slides_Introduction-to-Operating-System.pdf",
+   "s": 777360,
+   "h": "7fbe549710c471f341ed97f1fb1206e1fdd972ccebe07a760e95edd144e268e6",
+   "t": 1797047686,
+   "meta": {
+    "professor": "Priti Bala",
+    "title": "Unit 4 slides · Introduction to Operating System",
+    "summary": "Slides on operating system concepts, functions of an OS, application software, programming languages and Windows/UNIX basics.",
+    "kind": "slides",
+    "credit": "Ms. Priti Bala"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS4491_Fundamentals-of-IT-Open-Elective-for-other-departments/Unit-1/Lecture-Slides_Information-Technology-and-Computer-Hardware.pdf",
+   "s": 983522,
+   "h": "29a995e1b0335ac553b3e26b2a5fa8f80e2f17c4ae9b1017b510d8a9fd9efbc4",
+   "t": 1797047686,
+   "meta": {
+    "professor": "Priti Bala",
+    "title": "Unit 1 slides · Information Technology and computer hardware",
+    "summary": "Introductory slides on IT, its advantages, computer system as an information processing system, types of computers, CPU and input/output/storage devices.",
+    "kind": "slides",
+    "credit": "Ms. Priti Bala"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS4491_Fundamentals-of-IT-Open-Elective-for-other-departments/Unit-2/Lecture-Slides_Memory-and-IO-in-Computers.pdf",
+   "s": 642322,
+   "h": "3dae82dd830cfa40cc8277797964805ab58dccb031b6cd581023f385cbad38e1",
+   "t": 1797047686,
+   "meta": {
+    "professor": "Priti Bala",
+    "title": "Unit 2 slides · Memory and I/O in computers",
+    "summary": "Slides on primary and secondary memory, cache and registers, and peripheral/input-output devices of a PC.",
+    "kind": "slides",
+    "credit": "Ms. Priti Bala"
+   }
+  }
+ ]
+}

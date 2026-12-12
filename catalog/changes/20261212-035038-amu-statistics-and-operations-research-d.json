@@ -1,0 +1,103 @@
+{
+ "id": "20261212-035038-amu-statistics-and-operations-research-d",
+ "created": "2026-12-12T03:50:38+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Zaki Anwar",
+  "note": "Study material that Dr. Zaki Anwar (Department of Statistics and Operations Research, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/99996514.pdf, https://api.amu.ac.in/storage/file/study_material/99997199.pdf, https://api.amu.ac.in/storage/file/study_material/99997200.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Sc. (Hons.) Statistics (programme id bsc-stats, folder Faculty-of-Science/BSc-Statistics, 8 semesters); M.Sc. Operations Research (programme id msc-or, folder Faculty-of-Science/MSc-Operations-Research, 2 semesters); M.Sc. Statistics (programme id msc-stats, folder Faculty-of-Science/MSc-Statistics, 2 semesters); M.Sc. Data Science (programme id msc-ds, folder Faculty-of-Science/MSc-Data-Science, 2 semesters). Only today's schemes are on the site; old-scheme material passes to today's course that teaches the same subject, as departments do when a scheme changes. For old M.A./M.Sc. material: the M.Sc. course that teaches the topic, else the 4th-year (Sem7 or Sem8) B.Sc. (Hons.) course that does, else the B.Sc. (Hons.) course that does (say in the reason that it was old M.A./M.Sc. material). Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Statistics/Sem3/STBSMJ3001_Statistical-Inference/Unit-1/Class-Notes_STB551-Unit-1_Statistical-Inference.pdf",
+   "s": 8490575,
+   "h": "11072867ef37a2536e04f2dc9caa2a3980d26765165f8cf42f2b85930e798666",
+   "t": 1797047438,
+   "meta": {
+    "source": "amu.ac.in faculty profile (study material)",
+    "professor": "Zaki Anwar",
+    "title": "STB551 Unit 1 · Statistical Inference: estimation theory",
+    "summary": "Scanned notes introducing statistical inference: estimation problems, estimators and their properties up to MVUE.",
+    "kind": "scan-printed",
+    "credit": "Dr. Zaki Anwar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Statistics/Sem3/STBSMJ3001_Statistical-Inference/Unit-2/Class-Notes_STB551-Unit-2_Methods-of-Estimation.pdf",
+   "s": 5330488,
+   "h": "53414deb7b6a9269707217c29a403dbc1022ef71fd6cb4b8fb9a92590ee70bcf",
+   "t": 1797047438,
+   "meta": {
+    "source": "amu.ac.in faculty profile (study material)",
+    "professor": "Zaki Anwar",
+    "title": "STB551 Unit 2 · Methods of estimation",
+    "summary": "Maximum likelihood, method of moments and minimum chi-square methods for obtaining estimators.",
+    "kind": "scan-printed",
+    "credit": "Dr. Zaki Anwar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Statistics/Sem7/STBSMJ7E01_Demography-and-Vital-Statistics/Complete-Notes/Class-Notes_STB554-Unit-1_Demography-Basics.pdf",
+   "s": 7944614,
+   "h": "bd2a5b60a9c69b34dafe613c472747d04e27472e2109f0beddd9f2e2c89edcf1",
+   "t": 1797047438,
+   "meta": {
+    "source": "amu.ac.in faculty profile (study material)",
+    "professor": "Zaki Anwar",
+    "title": "STB554 Unit 1 · Demography: basic concepts",
+    "summary": "Introduction to demography: definition, cohorts, ratios including sex and dependency ratio, and demographic processes.",
+    "kind": "scan-printed",
+    "credit": "Dr. Zaki Anwar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Statistics/Sem7/STBSMJ7E01_Demography-and-Vital-Statistics/Unit-2/Class-Notes_STB554-Unit-2_Vital-Statistics.pdf",
+   "s": 4985950,
+   "h": "e35de800bd40805d58bb3fe735e7d512def244bf50599094b193aaac3f6709d2",
+   "t": 1797047438,
+   "meta": {
+    "source": "amu.ac.in faculty profile (study material)",
+    "professor": "Zaki Anwar",
+    "title": "STB554 Unit 2 · Vital statistics: live birth, death and mortality rates",
+    "summary": "Definitions of live birth, still birth, foetal death and mortality rate, part of vital statistics measurement.",
+    "kind": "scan-printed",
+    "credit": "Dr. Zaki Anwar"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/MCA/Electives/STM4091_Applied-Statistics/Unit-2/Notes_Bivariate-Data-Analysis-Regression-and-Correlation_2024-25.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Zaki Anwar",
+    "aka": [
+     "MSc Open Elective Statistics Unit II.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/MCA/Electives/STM4091_Applied-Statistics/Unit-3/Class-Notes_Unit-3_2024-25.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Zaki Anwar",
+    "aka": [
+     "MSc Open Elective Statistics Unit III.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/MCA/Electives/STM4091_Applied-Statistics/Unit-4/Notes_Sample-Surveys_Unit-4.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Zaki Anwar",
+    "aka": [
+     "MSc Open Elective Statistics Unit IV.pdf"
+    ]
+   }
+  }
+ ]
+}

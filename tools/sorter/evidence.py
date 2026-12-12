@@ -43,8 +43,11 @@ def render(path, ext, page=1, px=1100):
     """A JPEG of one page (PDF) or the image itself, scaled to at most px on its long side."""
     if ext == "pdf":
         with tempfile.TemporaryDirectory() as td:
-            subprocess.run(["pdftoppm", "-f", str(page), "-l", str(page), "-scale-to", str(px), "-jpeg", "-singlefile", path,
-                            os.path.join(td, "p")], capture_output=True, timeout=120)
+            try:
+                subprocess.run(["pdftoppm", "-f", str(page), "-l", str(page), "-scale-to", str(px), "-jpeg", "-singlefile", path,
+                                os.path.join(td, "p")], capture_output=True, timeout=90)
+            except subprocess.TimeoutExpired:
+                return None
             fp = os.path.join(td, "p.jpg")
             if not os.path.exists(fp):
                 return None
@@ -101,8 +104,11 @@ def ocr_page(path, ext, page=1):
     with tempfile.TemporaryDirectory() as td:
         img = os.path.join(td, "p.png")
         if ext == "pdf":
-            subprocess.run(["pdftoppm", "-f", str(page), "-l", str(page), "-r", "150", "-gray", "-png", "-singlefile", path,
-                            os.path.join(td, "p")], capture_output=True, timeout=120)
+            try:                                     # a huge scanned page can take minutes: OCR is skipped then
+                subprocess.run(["pdftoppm", "-f", str(page), "-l", str(page), "-r", "150", "-gray", "-png", "-singlefile", path,
+                                os.path.join(td, "p")], capture_output=True, timeout=60)
+            except subprocess.TimeoutExpired:
+                return ""
         else:
             try:
                 im = Image.open(path)

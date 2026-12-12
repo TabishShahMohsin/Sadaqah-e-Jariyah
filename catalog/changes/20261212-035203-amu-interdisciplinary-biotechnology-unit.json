@@ -1,0 +1,193 @@
+{
+ "id": "20261212-035203-amu-interdisciplinary-biotechnology-unit",
+ "created": "2026-12-12T03:52:03+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Prof. Asad U Khan",
+  "note": "Study material that Prof. Asad U Khan (Department of Interdisciplinary Biotechnology Unit, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/1926960835_10057753.ppt, https://api.amu.ac.in/storage/file/study_material/887781311_10057753.ppt, https://api.amu.ac.in/storage/file/study_material/1078103788_10057753.ppt). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: M.Sc. Biotechnology (programme id msc-biotech, folder Faculty-of-Life-Sciences/MSc-Biotechnology, 2 semesters). Only today's schemes are on the site; old-scheme material passes to today's course that teaches the same subject, as departments do when a scheme changes. For old M.A./M.Sc. material: the M.Sc. course that teaches the topic, else the 4th-year (Sem7 or Sem8) B.Sc. (Hons.) course that does, else the B.Sc. (Hons.) course that does (say in the reason that it was old M.A./M.Sc. material). Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem2/BYMLMJ2005_Microbiology-and-Industrial-Applications/Unit-1/Lecture-Slides_Microbial-Classification-and-Diversity.pdf",
+   "s": 2673538,
+   "h": "131256ce6d33bbfd46b91713220297c98d5b0b7bc9e5ae62f22ab6a5d971ca4c",
+   "t": 1797047523,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Asad U Khan",
+    "title": "Microbial classification and diversity — taxonomy and binomial nomenclature",
+    "summary": "Slides on Linnaean taxonomy, taxa and binomial nomenclature as an introduction to the classification of organisms/microorganisms (Unit I).",
+    "kind": "slides",
+    "credit": "Prof. Asad U Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem1/BYMLMJ1006_Cell-and-Molecular-Biology-I/Unit-3/Lecture-Slides_DNA-Replication-Mutation-and-Repair.pdf",
+   "s": 751361,
+   "h": "e9456d3bb6fd1c9b20d228bd92ff449c624b1483f360edc35664ae105ca6b212",
+   "t": 1797047523,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Asad U Khan",
+    "title": "DNA replication, mutation and repair",
+    "summary": "Slides on the cell cycle and semi-conservative replication, the replication apparatus, types of mutation and DNA repair mechanisms (Unit III).",
+    "kind": "slides",
+    "credit": "Prof. Asad U Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem1/BYMLMJ1006_Cell-and-Molecular-Biology-I/Unit-3/Lecture-Slides_DNA-Basics-and-Replication.pdf",
+   "s": 2029609,
+   "h": "ecc6b2da9eeb9f1377b3a5084fc61499a27331b481697b2582b4bba0cd066d1a",
+   "t": 1797047523,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Asad U Khan",
+    "title": "DNA basics: structure, genes, chromatin and replication",
+    "summary": "Slides on DNA structure and chemistry, genomic DNA/genes/chromatin and DNA replication, part of the flow-of-genetic-information sequence (Unit III).",
+    "kind": "slides",
+    "credit": "Prof. Asad U Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem1/BYMLMJ1006_Cell-and-Molecular-Biology-I/Unit-3/Lecture-Slides_DNA-Structure-and-Topology.pdf",
+   "s": 1540520,
+   "h": "f936039891cb0ebe5e83ba2d537216a3bf24cb9d38c449a5011049ee6a61de3b",
+   "t": 1797047523,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Asad U Khan",
+    "title": "DNA structure and topology",
+    "summary": "Slides on the polynucleotide chain, nucleosides and nucleotides, the double helix and DNA topology, supporting the chromatin and replication topics of Unit III.",
+    "kind": "slides",
+    "credit": "Prof. Asad U Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem1/BYMLMJ1006_Cell-and-Molecular-Biology-I/Unit-4/Lecture-Slides_Eukaryotic-Transcriptional-Regulation.pdf",
+   "s": 800172,
+   "h": "e72dc80d5c4a70eb75959476ce765ea1c671865732c5b39803ba4e5a25b16c1a",
+   "t": 1797047523,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Asad U Khan",
+    "title": "Eukaryotic transcriptional regulation",
+    "summary": "Slides on classes of cellular RNA, RNA polymerases I–III, eukaryotic mRNA structure, promoters and transcription factors (Unit IV).",
+    "kind": "slides",
+    "credit": "Prof. Asad U Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem1/BYMLMJ1007_Genetics-and-Genetic-Engineering-I/Unit-4/Lecture-Slides_Control-of-Gene-Expression-Repression.pdf",
+   "s": 907911,
+   "h": "7bfdc5af0af13eb43db13838427f46d24eb7b69b598784dbe161cf7a3b4f33dc",
+   "t": 1797047523,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Asad U Khan",
+    "title": "Control of gene expression — repression of transcription",
+    "summary": "Slides on negative regulation: repressors binding promoters, blocking preinitiation complex assembly and modifying chromatin (Unit IV).",
+    "kind": "slides",
+    "credit": "Prof. Asad U Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem1/BYMLMJ1006_Cell-and-Molecular-Biology-I/Unit-3/Lecture-Slides_Homologous-Recombination.pdf",
+   "s": 2704259,
+   "h": "1fd33391e14385103de9f3dbe5d44927a52fb099e2e0d8f894d9e00123cd66cb",
+   "t": 1797047523,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Asad U Khan",
+    "title": "Homologous recombination",
+    "summary": "Slides on the classes of recombination, the Holliday model and the Meselson–Radding model of homologous recombination (Unit III).",
+    "kind": "slides",
+    "credit": "Prof. Asad U Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem2/BYMLMJ2006_Immunotechnology-and-Molecular-Virology/Complete-Notes/Complete-Notes_Virology-Unit-II.pdf",
+   "s": 2309100,
+   "h": "48a7ff77160c36fc38c548ca4f714e4c4eb5ed0dca5435b8b5c0fdec20736c1f",
+   "t": 1797047523,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Asad U Khan",
+    "title": "Virology: lecture 1 notes (Unit II)",
+    "summary": "Lecture slides on the nature, components and capsid structure of viruses, part of the microbiology course's virology coverage (Unit II).",
+    "kind": "slides",
+    "credit": "Prof. Asad U Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem1/BYMLMJ1006_Cell-and-Molecular-Biology-I/Unit-3/Lecture-Slides_Nucleosome-Positioning-and-Remodeling.pdf",
+   "s": 9736652,
+   "h": "71298d52f4080ef6583c31326503c5256bb393c5c7be3767a2134bf514ce0bf3",
+   "t": 1797047523,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Asad U Khan",
+    "title": "Nucleosome positioning and remodeling",
+    "summary": "Slides on translational and rotational nucleosome phasing and remodeling and how positioning affects transcription-factor binding (Unit III, nucleosome phasing).",
+    "kind": "slides",
+    "credit": "Prof. Asad U Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem1/BYMLMJ1006_Cell-and-Molecular-Biology-I/Unit-3/Lecture-Slides_Site-Specific-Recombination-and-Transposition.pdf",
+   "s": 2447806,
+   "h": "342abb8a8ccfe0f295528a1bd1dd4cf4653dbbaa130d1eb194ba19f702c1f9d0",
+   "t": 1797047523,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Asad U Khan",
+    "title": "Site-specific recombination and transposition of DNA",
+    "summary": "Slides on conservative site-specific recombination, transpositional recombination and mobile genetic elements (Unit III).",
+    "kind": "slides",
+    "credit": "Prof. Asad U Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem1/BYMLMJ1006_Cell-and-Molecular-Biology-I/Unit-4/Lecture-Slides_Elongation-and-mRNA-Processing.pdf",
+   "s": 2626270,
+   "h": "bd551229ea8e54687e89ccdbed8cce0636b495ea950964ad016856ce01fc4ba3",
+   "t": 1797047523,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Asad U Khan",
+    "title": "Transcription elongation and mRNA processing",
+    "summary": "Slides on RNA polymerase II elongation factors, chromatin and pre-mRNA capping, splicing and 3′ cleavage/polyadenylation (Unit IV).",
+    "kind": "slides",
+    "credit": "Prof. Asad U Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem1/BYMLMJ1006_Cell-and-Molecular-Biology-I/Unit-4/Lecture-Slides_Elongation-and-pre-mRNA-Processing.pdf",
+   "s": 4773505,
+   "h": "b2ff657a02da92e8b4d63ed92f71c64291313aff469fcaea5075a4171721290f",
+   "t": 1797047523,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Asad U Khan",
+    "title": "Elongation and pre-mRNA processing",
+    "summary": "Slides on regulation of RNA polymerase II elongation, elongation factors, chromatin and pre-mRNA capping, splicing and 3′ processing (Unit IV).",
+    "kind": "slides",
+    "credit": "Prof. Asad U Khan"
+   }
+  }
+ ]
+}

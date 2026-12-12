@@ -1,0 +1,774 @@
+{
+ "id": "20261212-035331-amu-chemistry-dr-amjad-mumtaz-tahir-khan",
+ "created": "2026-12-12T03:53:31+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Amjad Mumtaz Tahir Khan",
+  "note": "Study material that Dr. Amjad Mumtaz Tahir Khan (Department of Chemistry, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/117611416_202.pdf, https://api.amu.ac.in/storage/file/study_material/100003870.pdf, https://api.amu.ac.in/storage/file/study_material/100003248.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Sc. (Hons.) Chemistry (programme id bsc-chem, folder Faculty-of-Science/BSc-Chemistry, 8 semesters); M.Sc. Chemistry (one year) (programme id msc-chem, folder Faculty-of-Science/MSc-Chemistry, 2 semesters). Only today's schemes are on the site; old-scheme material passes to today's course that teaches the same subject, as departments do when a scheme changes. For old M.A./M.Sc. material: the M.Sc. course that teaches the topic, else the 4th-year (Sem7 or Sem8) B.Sc. (Hons.) course that does, else the B.Sc. (Hons.) course that does (say in the reason that it was old M.A./M.Sc. material). Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Chemistry/Sem6/CHBSXO6004_Instrumental-Analysis/Unit-3/Class-Notes_Atomic-Absorption-Spectroscopy.pdf",
+   "s": 421808,
+   "h": "01a12f9fda19c2b827d398e209e8cdc91a84a94b1f32014fca86780cffe76fc6",
+   "t": 1797047611,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Dr. Amjad Mumtaz Tahir Khan",
+    "title": "Atomic Absorption Spectroscopy · introduction and history",
+    "summary": "Typed notes on the principle, history and development of atomic absorption spectroscopy.",
+    "kind": "typed",
+    "credit": "Dr. Amjad Mumtaz Tahir Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Chemistry/Sem5/CHBSXO5003_Environmental-Analytical-Chemistry/Unit-1/Class-Notes_Water-Treatment_2020-21.pdf",
+   "s": 7149520,
+   "h": "2be3393272cf57f90454ba3665e36591e9ccb3575629b7946d0bbfa566546c8a",
+   "t": 1797047611,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Dr. Amjad Mumtaz Tahir Khan",
+    "title": "AE Unit 4 · Water Treatment",
+    "summary": "Scanned chapter on water purification and wastewater treatment processes.",
+    "kind": "scan-printed",
+    "credit": "Dr. Amjad Mumtaz Tahir Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Chemistry/Sem8/CHBSMJ8103_Bio-Analytical-and-Organic-Synthesis-II/Complete-Notes/Class-Notes_Bio-transduction.pdf",
+   "s": 148274,
+   "h": "9ac86470ed166f545afe25294cfa139a5375525d877c381d68d4d5c0ca4a975d",
+   "t": 1797047611,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Dr. Amjad Mumtaz Tahir Khan",
+    "title": "Analytical Chemistry DC Unit 1 · Bio-transduction",
+    "summary": "Typed notes on biotransducers, bio-recognition layers and transducers in biosensor systems.",
+    "kind": "typed",
+    "credit": "Dr. Amjad Mumtaz Tahir Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Chemistry/Sem5/CHBSXO5003_Environmental-Analytical-Chemistry/PYQs-and-Assignments/Z_Assignment-1_2019-20_AE.pdf",
+   "s": 528071,
+   "h": "86b5e6f1bac39eec759901b60542d264680b997df67e4184dc67301121914de8",
+   "t": 1797047611,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Dr. Amjad Mumtaz Tahir Khan",
+    "title": "B.Sc. VI Semester CHB-674 AE · sessional/home assignment 2019-20",
+    "summary": "Handwritten assignment sheet on anti-inflammatory drugs, CO sources, water treatment methods and pesticides.",
+    "kind": "scan-handwritten",
+    "credit": "Dr. Amjad Mumtaz Tahir Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Chemistry/Sem5/CHBSMJ5001_Analytical-Chemistry-I/PYQs-and-Assignments/Z_Sessional-Test-3_2020-21_CHB-554.pdf",
+   "s": 297470,
+   "h": "bac14335bba489ab66a3989e0cbb06e0f24e05c66e7821dbb41408cb80fcd944",
+   "t": 1797047611,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Dr. Amjad Mumtaz Tahir Khan",
+    "title": "3rd Sessional Test 2020-21 · CHB 554 Analytical Chemistry",
+    "summary": "Third sessional test on distribution ratio and solvent extraction calculations.",
+    "kind": "typed",
+    "credit": "Dr. Amjad Mumtaz Tahir Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Chemistry/Sem5/CHBSMJ5001_Analytical-Chemistry-I/PYQs-and-Assignments/Z_Assignment-2_2020-21_CHB-554.pdf",
+   "s": 403423,
+   "h": "b668d8e5c5a3d0a743deb99350cf2ea3aff74281d88df7a291f7e8209e5b5930",
+   "t": 1797047611,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Dr. Amjad Mumtaz Tahir Khan",
+    "title": "2nd Sessional Test/Assignment · CHB 554 Analytical Chemistry",
+    "summary": "Assignment on Beer-Lambert law, single and double beam spectrophotometers, monochromators and absorption spectra.",
+    "kind": "typed",
+    "credit": "Dr. Amjad Mumtaz Tahir Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Chemistry/Sem6/CHBSMJ6P06_Chemistry-Lab-6/Manuals/Chemistry-Lab-Experiment-Sheets.pdf",
+   "s": 504196,
+   "h": "998474a0b47b3bde7bf9f3e1b69f6dfaf4c2ed01b68707c54579478450d1a032",
+   "t": 1797047611,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Dr. Amjad Mumtaz Tahir Khan",
+    "title": "Chemistry lab experiment sheets · ion-exchange and volumetric experiments",
+    "summary": "Eighteen pages of B.Sc. chemistry practical experiment write-ups with objects, reagents and procedures.",
+    "kind": "typed",
+    "credit": "Dr. Amjad Mumtaz Tahir Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Chemistry/Sem5/CHBSMJ5001_Analytical-Chemistry-I/Unit-4/Notes_Beers-Law.pdf",
+   "s": 4595361,
+   "h": "a3e412a995609d50bffd1ff506c47764193ec6b516b754e518ccc7673201e559",
+   "t": 1797047611,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Dr. Amjad Mumtaz Tahir Khan",
+    "title": "Beer's Law · handwritten notes",
+    "summary": "Handwritten notes on the Beer-Lambert law and its application in spectrophotometry.",
+    "kind": "scan-handwritten",
+    "credit": "Dr. Amjad Mumtaz Tahir Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Chemistry/Sem5/CHBSMJ5001_Analytical-Chemistry-I/PYQs-and-Assignments/Z_Assignment-1_2020-21_CHB-554.pdf",
+   "s": 331439,
+   "h": "aa9d35825946295d9b04fad67440ac92530e852b34820823d329cb25fcc87232",
+   "t": 1797047611,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Dr. Amjad Mumtaz Tahir Khan",
+    "title": "1st Sessional Test/Assignment · CHB 554 Analytical Chemistry",
+    "summary": "Assignment on principles of chromatography, resins, Van Deemter equation, retention time and column resolution.",
+    "kind": "typed",
+    "credit": "Dr. Amjad Mumtaz Tahir Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Chemistry/Sem5/CHBSMJ5001_Analytical-Chemistry-I/PYQs-and-Assignments/Z_Assignment-2_2020-21_CHB-652.pdf",
+   "s": 355353,
+   "h": "2f01845e7c242c0d0a94c0dede57bc55c59ecb9ce9167bf955f0148e366cf004",
+   "t": 1797047611,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Dr. Amjad Mumtaz Tahir Khan",
+    "title": "B.Sc. VI Semester CHB-652 · 2nd Assignment 2019-20 (EDTA)",
+    "summary": "Handwritten assignment on EDTA titration, species distribution with pH and chelating agents.",
+    "kind": "scan-handwritten",
+    "credit": "Dr. Amjad Mumtaz Tahir Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Chemistry/Sem5/CHBSXO5003_Environmental-Analytical-Chemistry/PYQs-and-Assignments/Z_Assignment-2_2019-20_CHB-674.pdf",
+   "s": 269723,
+   "h": "123cc9d78c2b50641ae645f9d8bff9ba5df56074e238b27dd6aae6590d98724b",
+   "t": 1797047611,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Dr. Amjad Mumtaz Tahir Khan",
+    "title": "B.Sc. VI Semester CHB-674 AE · 2nd Assignment 2019-20",
+    "summary": "Second assignment sheet for the environmental analytical chemistry course.",
+    "kind": "scan-handwritten",
+    "credit": "Dr. Amjad Mumtaz Tahir Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Chemistry/Sem5/CHBSXO5003_Environmental-Analytical-Chemistry/Unit-3/Class-Notes_Pesticides-and-Degradation-Products.pdf",
+   "s": 1069296,
+   "h": "ab258c45bfbf904a1c61fbd3bc7f42512bf3c9c69480498244062f18cc15c483",
+   "t": 1797047611,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Dr. Amjad Mumtaz Tahir Khan",
+    "title": "CHB 674 Analytical DC Unit 2 · Pesticides and Their Degradation Products",
+    "summary": "Typed notes on pesticides, their classification and degradation products in the environment.",
+    "kind": "typed",
+    "credit": "Dr. Amjad Mumtaz Tahir Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Chemistry/Sem8/CHBSMJ8103_Bio-Analytical-and-Organic-Synthesis-II/Complete-Notes/Class-Notes_Electrochemical-Biosensors-Unit-1.pdf",
+   "s": 524914,
+   "h": "61cbe17ffc77222498865a8ed1967cbfc179e94177cd852161252a59d92cfa86",
+   "t": 1797047611,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Dr. Amjad Mumtaz Tahir Khan",
+    "title": "CHM 2001 Unit 1 · Electrochemical Biosensors",
+    "summary": "Typed unit notes on definitions, background and principles of electrochemical biosensors.",
+    "kind": "typed",
+    "credit": "Dr. Amjad Mumtaz Tahir Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Chemistry/Sem2/CHMSMJ2005_Atomic-and-Molecular-Spectrometry/PYQs-and-Assignments/Z_Assignment-2_2019-20_CHM-2011.pdf",
+   "s": 293589,
+   "h": "2e514e3abb4294a64d005e48e51a11f664469221e207b4da74a10460482acb67",
+   "t": 1797047611,
+   "meta": {
+    "professor": "Dr. Amjad Mumtaz Tahir Khan",
+    "title": "Assignment 2 · Analytical Chemistry (M.Sc. II semester, CHM-2011)",
+    "summary": "Second sessional assignment of the old M.Sc. II semester paper CHM-2011 on extrinsic labelled assay, circular dichroism/ORD, AFM tapping mode and photoacoustic spectroscopy.",
+    "kind": "scan-handwritten",
+    "year": "2019-20",
+    "credit": "Dr. Amjad Mumtaz Tahir Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Chemistry/Sem2/CHMSMJ2005_Atomic-and-Molecular-Spectrometry/Unit-4/Lecture-Slides_Photoacoustic-Spectroscopy.pdf",
+   "s": 1190879,
+   "h": "8087a57d31f9c56f399d72c0d43304de62c528b01e52016218c9d7da9bf3ff0a",
+   "t": 1797047611,
+   "meta": {
+    "professor": "Dr. Amjad Mumtaz Tahir Khan",
+    "title": "Photoacoustic spectroscopy · Advanced topics: laser spectroscopy",
+    "summary": "Slides on the photoacoustic effect and photoacoustic spectroscopy in gases and condensed phases.",
+    "kind": "slides",
+    "year": "2019-20",
+    "credit": "Dr. Amjad Mumtaz Tahir Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Chemistry/Sem2/CHMSMJ2005_Atomic-and-Molecular-Spectrometry/Unit-2/Notes_Faraday-and-Kerr-Effects.pdf",
+   "s": 942907,
+   "h": "df6b577244c081554efb4a0e7cc77771d8b91841b1eec0ef371dd66d4c3966f1",
+   "t": 1797047611,
+   "meta": {
+    "title": "Faraday and Kerr effects notes",
+    "summary": "Typed note on the Faraday and Kerr effects and their relation to circular dichroism.",
+    "kind": "typed",
+    "year": "2019-20",
+    "credit": "Dr. Amjad Mumtaz Tahir Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Chemistry/Sem2/CHMSMJ2005_Atomic-and-Molecular-Spectrometry/PYQs-and-Assignments/Z_Assignment-1_2019-20_CHM-2011.pdf",
+   "s": 394185,
+   "h": "a253dbf768d5949904ec515711e57f1ead93b64b2ee1664a47145ca0d135cf56",
+   "t": 1797047611,
+   "meta": {
+    "professor": "Dr. Amjad Mumtaz Tahir Khan",
+    "title": "Sessional assignment · Analytical Chemistry (M.Sc. II semester, CHM-2011)",
+    "summary": "Sessional assignment of 2019-20 asking about biosensors, Faraday and Kerr effects, AFM modes and photoacoustic spectroscopy.",
+    "kind": "scan-handwritten",
+    "year": "2019-20",
+    "credit": "Dr. Amjad Mumtaz Tahir Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Chemistry/Electives/CHMSMJ2E11_Instrumental-Methods-of-Analysis/PYQs-and-Assignments/Z_Assignment-2_2019-20_CHM-4001.pdf",
+   "s": 335701,
+   "h": "c3ba71de18903c27c895820c4e985317935741d0601524802283cf97f0c4f06b",
+   "t": 1797047611,
+   "meta": {
+    "professor": "Dr. Amjad Mumtaz Tahir Khan",
+    "title": "Assignment 2 · Instrumental Methods of Analysis (old CHM-4001)",
+    "summary": "Second sessional assignment of old M.Sc. IV semester CHM-4001 on XPS chemical shifts, Auger electron spectroscopy, and TEM/SEM instrumentation.",
+    "kind": "scan-handwritten",
+    "year": "2019-20",
+    "credit": "Dr. Amjad Mumtaz Tahir Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Chemistry/Electives/CHMSMJ2E11_Instrumental-Methods-of-Analysis/PYQs-and-Assignments/Z_Assignment-1_2019-20_CHM-4001.pdf",
+   "s": 335991,
+   "h": "b638a77f578723a0753da15fa355e1a2f7e1d4a28c54ad90edb19e9a9ea7d058",
+   "t": 1797047611,
+   "meta": {
+    "professor": "Dr. Amjad Mumtaz Tahir Khan",
+    "title": "Sessional assignment · Instrumental Methods of Analysis (old CHM-4001)",
+    "summary": "Sessional assignment of 2019-20 on XPS, Auger electron spectroscopy, TEM and SEM.",
+    "kind": "scan-handwritten",
+    "year": "2019-20",
+    "credit": "Dr. Amjad Mumtaz Tahir Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Chemistry/Electives/CHMSMJ1E12_Ion-exchange-Principles-Equilibria-and-Kinetics/PYQs-and-Assignments/Z_Assignment-2_2019-20_CHM-4041.pdf",
+   "s": 337920,
+   "h": "f31562c3c1405c86aa36177667f14470202a83bde04b1d8c76ea4d648d7612c6",
+   "t": 1797047611,
+   "meta": {
+    "professor": "Dr. Amjad Mumtaz Tahir Khan",
+    "title": "Assignment 2 · Ion Exchange and Polymers (M.Sc. IV semester, CHM-4041)",
+    "summary": "Second sessional assignment of 2019-20 on step polymerization, polymer types, light scattering molecular weight and poly-dispersity.",
+    "kind": "scan-handwritten",
+    "year": "2019-20",
+    "credit": "Dr. Amjad Mumtaz Tahir Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Chemistry/Electives/CHMSMJ1E12_Ion-exchange-Principles-Equilibria-and-Kinetics/PYQs-and-Assignments/Z_Assignment-1_2019-20_CHM-4041.pdf",
+   "s": 328037,
+   "h": "662516931e12db5747c04064b03a91f7c79bb493fc2bd4c081a74b313faf51cf",
+   "t": 1797047611,
+   "meta": {
+    "professor": "Dr. Amjad Mumtaz Tahir Khan",
+    "title": "Sessional assignment · Ion Exchange and Polymers (M.Sc. IV semester, CHM-4041)",
+    "summary": "Sessional assignment of 2019-20 on chain polymerization, molar mass, end-group method and Tg/Tm relation.",
+    "kind": "scan-handwritten",
+    "year": "2019-20",
+    "credit": "Dr. Amjad Mumtaz Tahir Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Chemistry/Sem2/CHMSMJ2006_Structural-Elucidation-of-Organic-Systems-by-Spectroscopic-Methods/Unit-3/Notes_ORD-and-CD.pdf",
+   "s": 2357283,
+   "h": "4c80b0301ce7d9adf9ede8756656cca42b3484c9e59e50f1ac32a1dac0717233",
+   "t": 1797047611,
+   "meta": {
+    "title": "Optical rotatory dispersion and circular dichroism notes",
+    "summary": "Typed notes on ORD and CD: fundamentals, Cotton effect, instrumentation and applications.",
+    "kind": "typed",
+    "credit": "Dr. Amjad Mumtaz Tahir Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Chemistry/Sem1/CHMSMJ1007_Particle-Size-Surface-Area-Analysis-and-Inorganic-Spectroscopy/PYQs-and-Assignments/Z_Assignment-2_2020-21_CHM-3011.pdf",
+   "s": 129994,
+   "h": "7a0e5456b3876b2c4b9f575a6a9f476071a962c728a3cbf2138db8840246ef2d",
+   "t": 1797047611,
+   "meta": {
+    "professor": "Dr. Amjad Mumtaz Tahir Khan",
+    "title": "2nd sessional test · Solid phase extraction (M.Sc. III semester, CHM-3011)",
+    "summary": "Second sessional test of 2020-21 on solid phase extraction, its apparatus and sorbents.",
+    "kind": "typed",
+    "year": "2020-21",
+    "credit": "Dr. Amjad Mumtaz Tahir Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Chemistry/Sem5/CHBSMJ5001_Analytical-Chemistry-I/Unit-3/Class-Notes_Chromatography-Continued.pdf",
+   "s": 10090270,
+   "h": "0e84c04187fb20502a1b10b72706e091913be111b9af21a3f73617b14b6fe0b3",
+   "t": 1797047611,
+   "meta": {
+    "title": "Notes · chromatography (migration rates and column performance)",
+    "summary": "Handwritten notes on migration rates of solutes, distribution constants and column efficiency in chromatography.",
+    "kind": "scan-handwritten",
+    "credit": "Dr. Amjad Mumtaz Tahir Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Chemistry/Sem5/CHBSMJ5001_Analytical-Chemistry-I/Unit-3/Class-Notes_Chromatography-Basics.pdf",
+   "s": 6728048,
+   "h": "b8c029778d8106a6003fb86d3345e66101959366f6fa23917958bf8b346945f1",
+   "t": 1797047611,
+   "meta": {
+    "title": "Notes · chromatography basics",
+    "summary": "Handwritten notes introducing chromatography: definition, principles, classification and stationary/mobile phases.",
+    "kind": "scan-handwritten",
+    "credit": "Dr. Amjad Mumtaz Tahir Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Chemistry/Electives/CHMSMJ2E11_Instrumental-Methods-of-Analysis/Unit-4/Lecture-Slides_Electron-Microscopy.pdf",
+   "s": 982778,
+   "h": "14f7bc25ea056a4efa532e1b19c40f63d317cc848ba820904eed4af06c00650b",
+   "t": 1797047611,
+   "meta": {
+    "title": "Electron microscopy slides",
+    "summary": "Slides on electron microscopy: TEM and SEM principles, instrumentation and applications.",
+    "kind": "slides",
+    "credit": "Dr. Amjad Mumtaz Tahir Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Chemistry/Electives/CHMSMJ1E11_Electroanalytical-Methods/Unit-4/Lecture-Slides_Ion-Selective-Electrodes.pdf",
+   "s": 804256,
+   "h": "1963e6579d3d5ecfe187620c1633d61c1b1b6f6494d883b8d426a1c58c30afe9",
+   "t": 1797047611,
+   "meta": {
+    "title": "Ion-selective electrodes slides",
+    "summary": "Slides on ion-selective (membrane) electrodes and their use in potentiometric measurements.",
+    "kind": "slides",
+    "credit": "Dr. Amjad Mumtaz Tahir Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Chemistry/Sem5/CHBSMJ5P05_Chemistry-Lab-5/Manuals/Experiment-1_Determination-of-Sulfate-by-Ion-Exchange.pdf",
+   "s": 218046,
+   "h": "58ce6a1245c9216d8bda65f1a43b0e7c20d4332a23c5ae6f29ec6ab415e1d0cb",
+   "t": 1797047611,
+   "meta": {
+    "professor": "Dr. Amjad Mumtaz Tahir Khan",
+    "title": "Experiment 1 · Determination of milliequivalents of SO4²⁻ by ion-exchange",
+    "summary": "Typed lab experiment: ion-exchange determination of sulphate in ferrous ammonium sulphate using a Dowex-50 column, with solutions prepared in Part A.",
+    "kind": "typed",
+    "credit": "Dr. Amjad Mumtaz Tahir Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Chemistry/Electives/CHMSMJ2E12_Thermal-Methods-and-Supercritical-Fluid-Chromatography/PYQs-and-Assignments/Z_Assignment-1_2019-20.pdf",
+   "s": 330583,
+   "h": "78e831e394b29bf11f6f838e5561cb45e06836465b61062c0c220ab1c90f85a0",
+   "t": 1797047611,
+   "meta": {
+    "professor": "Dr. Amjad Mumtaz Tahir Khan",
+    "title": "M.Sc. Analytical Chemistry · 1st sessional test/assignment 2019-20 (SFC and SPE)",
+    "summary": "Assignment questions on properties of supercritical fluids, SFC instrumentation and applications, and SPE versus liquid-liquid extraction.",
+    "kind": "typed",
+    "year": "2019-20",
+    "credit": "Dr. Amjad Mumtaz Tahir Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Chemistry/Sem2/CHMSMJ2005_Atomic-and-Molecular-Spectrometry/Unit-2/Lecture-Slides_Fluorescence-and-Phosphorescence.pdf",
+   "s": 628292,
+   "h": "c3f4e9cea5546157b64763f06a86d0badaa69f95300138e4ea9201c6328eecb3",
+   "t": 1797047611,
+   "meta": {
+    "professor": "Dr. Amjad Mumtaz Tahir Khan",
+    "title": "Lecture slides · Fluorescence and phosphorescence",
+    "summary": "Slides on molecular luminescence: fluorescence versus phosphorescence, excitation and emission, and analysis by photoluminescence.",
+    "kind": "slides",
+    "credit": "Dr. Amjad Mumtaz Tahir Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Chemistry/Sem6/CHBSMJ6P06_Chemistry-Lab-6/PYQs-and-Assignments/Z_Assignment_2020-21_Practical-Sessional.pdf",
+   "s": 90825,
+   "h": "906631837fb67b0fddb9c17e8acf9bb3296a76aec84551425402d0efc59bdfde",
+   "t": 1797047611,
+   "meta": {
+    "professor": "Dr. Amjad Mumtaz Tahir Khan",
+    "title": "B.Sc. VI semester practical sessional assignment",
+    "summary": "Ten practical-chemistry questions on titration, conductometry, primary standards, buffers and ion exchange.",
+    "kind": "typed",
+    "year": "2020-21",
+    "credit": "Dr. Amjad Mumtaz Tahir Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Chemistry/Electives/CHMSMJ2E12_Thermal-Methods-and-Supercritical-Fluid-Chromatography/Unit-3/Notes_Unit-3_Supercritical-Fluids.pdf",
+   "s": 770314,
+   "h": "6960aad3c00ec3ed5496cf7ca1473b40c191a8f300970774d51d36d3f429860e",
+   "t": 1797047611,
+   "meta": {
+    "professor": "Dr. Amjad Mumtaz Tahir Khan",
+    "title": "Unit 3 notes · supercritical fluids",
+    "summary": "Scanned notes defining supercritical fluids, their properties above the critical point and behaviour with pressure and temperature.",
+    "kind": "scan-printed",
+    "credit": "Dr. Amjad Mumtaz Tahir Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Chemistry/Electives/CHMSMJ2E12_Thermal-Methods-and-Supercritical-Fluid-Chromatography/Unit-3/Notes_Unit-3_SFC-Page-7.pdf",
+   "s": 376768,
+   "h": "43ed323b03552a062c489f406b870fa70112f07035e4968a55edb77780977a0a",
+   "t": 1797047611,
+   "meta": {
+    "professor": "Dr. Amjad Mumtaz Tahir Khan",
+    "title": "Unit 3 notes · SFC performance compared with HPLC/GC",
+    "summary": "One page from a textbook on supercritical fluid chromatography, comparing its chromatographic performance with HPLC and GC.",
+    "kind": "scan",
+    "credit": "Dr. Amjad Mumtaz Tahir Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Chemistry/Electives/CHMSMJ2E12_Thermal-Methods-and-Supercritical-Fluid-Chromatography/Unit-3/Notes_Unit-3_SFC-Page-1.pdf",
+   "s": 247302,
+   "h": "f02323bad57665d084f1a4afe9361497cf2722a6a6381d915be2a5b1c14775a9",
+   "t": 1797047611,
+   "meta": {
+    "professor": "Dr. Amjad Mumtaz Tahir Khan",
+    "title": "Unit 3 notes · properties of supercritical fluids (page 1)",
+    "summary": "First page of textbook notes on supercritical fluid chromatography and extraction, starting with properties of supercritical fluids.",
+    "kind": "scan",
+    "credit": "Dr. Amjad Mumtaz Tahir Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Chemistry/Electives/CHMSMJ2E12_Thermal-Methods-and-Supercritical-Fluid-Chromatography/Unit-3/Notes_Unit-3_SFC-Stationary-and-Mobile-Phases.pdf",
+   "s": 288981,
+   "h": "490971196c06f60a0352e02263e2db5c34e10885d234919af533fb1aa5f5135e",
+   "t": 1797047611,
+   "meta": {
+    "professor": "Dr. Amjad Mumtaz Tahir Khan",
+    "title": "Unit 3 notes · SFC stationary and mobile phases, detectors",
+    "summary": "Textbook page on SFC columns, carbon dioxide and modifier mobile phases, detectors and comparison with other chromatography.",
+    "kind": "scan",
+    "credit": "Dr. Amjad Mumtaz Tahir Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Chemistry/Electives/CHMSMJ2E12_Thermal-Methods-and-Supercritical-Fluid-Chromatography/Unit-3/Notes_Unit-3_Comparison-of-Supercritical-Fluids.pdf",
+   "s": 311323,
+   "h": "0c23159f38d8fa7142c70b567c1ad752f244d1efe7dc1a83efec271d0412ed90",
+   "t": 1797047611,
+   "meta": {
+    "professor": "Dr. Amjad Mumtaz Tahir Khan",
+    "title": "Unit 3 notes · comparison of supercritical fluids with liquids and gases",
+    "summary": "Textbook table comparing density, diffusivity and viscosity of gases, supercritical fluids and liquids, with notes on supercritical CO2.",
+    "kind": "scan-printed",
+    "credit": "Dr. Amjad Mumtaz Tahir Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Chemistry/Electives/CHMSMJ2E12_Thermal-Methods-and-Supercritical-Fluid-Chromatography/Unit-3/Notes_Unit-3_SFC-Operating-Variables.pdf",
+   "s": 199714,
+   "h": "8c58d9703e26c8315c892f2f6b1a388b804e63a54ea43f76b40c6c772596250f",
+   "t": 1797047611,
+   "meta": {
+    "professor": "Dr. Amjad Mumtaz Tahir Khan",
+    "title": "Unit 3 notes · SFC operating variables (pressure and temperature)",
+    "summary": "Textbook page on effects of pressure and temperature programming on retention in supercritical fluid chromatography.",
+    "kind": "scan",
+    "credit": "Dr. Amjad Mumtaz Tahir Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Chemistry/Electives/CHMSMJ2E12_Thermal-Methods-and-Supercritical-Fluid-Chromatography/Unit-4/Class-Notes_Supercritical-Fluid-Extraction.pdf",
+   "s": 5154963,
+   "h": "f6a3073a2939fbf09fa8f3d39f19d92fcae70b20272792d36fb4a3a1166b7202",
+   "t": 1797047611,
+   "meta": {
+    "professor": "Amjad Mumtaz Tahir Khan",
+    "title": "Supercritical Fluid Extraction · properties of supercritical fluids, instrumentation and a",
+    "summary": "Scanned chapter pages on SFC and SFE: properties of supercritical fluids, theory, instrumentation and applications of supercritical fluid extraction.",
+    "kind": "scan-printed",
+    "credit": "Dr. Amjad Mumtaz Tahir Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Chemistry/Electives/CHMSMJ2E12_Thermal-Methods-and-Supercritical-Fluid-Chromatography/Unit-4/Class-Notes_Solid-Phase-Extraction.pdf",
+   "s": 15188857,
+   "h": "9ab6210fd6f9f4ab81e08d6e817ccbd32d9e01e2b3fb2490149e60de844582f1",
+   "t": 1797047611,
+   "meta": {
+    "professor": "Amjad Mumtaz Tahir Khan",
+    "title": "Solid Phase Extraction · trends, opportunities and applications (review paper)",
+    "summary": "Review article on solid phase extraction used as reading material for sample preparation preceding SFC/SFE.",
+    "kind": "scan-printed",
+    "credit": "Dr. Amjad Mumtaz Tahir Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Chemistry/Sem6/CHBSXO6006_Organic-Molecules-in-Everyday-Life/Unit-1/Class-Notes_Soaps-and-Detergents.pdf",
+   "s": 4113226,
+   "h": "0062afbc4b85f01ca697bdca8ede1113728e9590cf8df27bf29787a185bddb9b",
+   "t": 1797047611,
+   "meta": {
+    "professor": "Amjad Mumtaz Tahir Khan",
+    "title": "Unit 1 notes · Soaps and Detergents",
+    "summary": "Scanned chapter on soaps and detergents: saponification of fats and oils, syndets and alkylbenzene sulfonates, hydrophilic-hydrophobic balance.",
+    "kind": "scan-printed",
+    "credit": "Dr. Amjad Mumtaz Tahir Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Chemistry/Sem5/CHBSMJ5001_Analytical-Chemistry-I/Unit-4/Class-Notes_UV-Visible-Spectrophotometry.pdf",
+   "s": 16127800,
+   "h": "dc236ef7ddf8cfa55c1f885425cb1274aeef67b45bddfacebd0a4c9216b63edd",
+   "t": 1797047611,
+   "meta": {
+    "professor": "Amjad Mumtaz Tahir Khan",
+    "title": "Unit 4 notes · UV-Visible Spectrophotometry",
+    "summary": "Handwritten notes on absorption spectroscopy: Beer-Lambert law, absorbance and transmittance, absorption spectra, monochromators, cells and instrumentation.",
+    "kind": "scan-handwritten",
+    "credit": "Dr. Amjad Mumtaz Tahir Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Chemistry/Sem5/CHBSMJ5001_Analytical-Chemistry-I/Unit-4/Notes_UV-Visible-Spectrophotometry.pdf",
+   "s": 657393,
+   "h": "6ecf6208c4b969bd741c83290a8905fa2be3bfabf53b3d7a9cc7404aff2e6829",
+   "t": 1797047611,
+   "meta": {
+    "professor": "Amjad Mumtaz Tahir Khan",
+    "title": "Unit 4 notes · UV-Visible Spectrophotometry",
+    "summary": "Typed notes on UV-Visible spectrophotometry: principle, Beer-Lambert law, calibration curve, deviations and instrument components.",
+    "kind": "typed",
+    "credit": "Dr. Amjad Mumtaz Tahir Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Chemistry/Electives/CHMSMJ2E11_Instrumental-Methods-of-Analysis/Unit-3/Lecture-Slides_Auger-Electron-Spectroscopy.pdf",
+   "s": 4343976,
+   "h": "7771e7dbb80469503198cd1495f3bee0b7a94628b5d3a70953d9bf866e5c3662",
+   "t": 1797047611,
+   "meta": {
+    "professor": "Amjad Mumtaz Tahir Khan",
+    "title": "Lecture slides · Auger Electron Spectroscopy",
+    "summary": "Slides on Auger electron spectroscopy: principles, instrumentation, qualitative and quantitative analysis, depth profiling, mapping and examples.",
+    "kind": "slides",
+    "credit": "Dr. Amjad Mumtaz Tahir Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Chemistry/Sem7/CHBSMJ7107_Bio-Analytical-and-Organic-Synthesis-I/Complete-Notes/Notes_Optical-Biosensors.pdf",
+   "s": 1918927,
+   "h": "a2ad8a848f55f068978b1e6a0606a92390eeb6342ef169ecd4ec5c6bf3614da8",
+   "t": 1797047611,
+   "meta": {
+    "professor": "Amjad Mumtaz Tahir Khan",
+    "title": "Optical biosensors · types, advantages and applications",
+    "summary": "Scanned presentation on optical biosensors: introduction, types, advantages and disadvantages, recent developments and applications.",
+    "kind": "scan",
+    "credit": "Dr. Amjad Mumtaz Tahir Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Chemistry/Sem5/CHBSMJ5001_Analytical-Chemistry-I/Unit-2/Class-Notes_Solvent-Extraction.pdf",
+   "s": 13446234,
+   "h": "73b3450ddc5b37ecde8cb24d61454bd99d10a1554eb629580a850b4c820b05bf",
+   "t": 1797047611,
+   "meta": {
+    "professor": "Amjad Mumtaz Tahir Khan",
+    "title": "Unit 2 notes · Solvent Extraction",
+    "summary": "Handwritten notes headed Unit 2 Solvent extraction: Nernst distribution law, distribution coefficient and ratio, extraction equilibria and metal chelates.",
+    "kind": "scan-handwritten",
+    "credit": "Dr. Amjad Mumtaz Tahir Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Chemistry/Sem5/CHBSMJ5001_Analytical-Chemistry-I/Unit-4/Lecture-Slides_UV-Visible-Spectrometer-Instrumentation.pdf",
+   "s": 35416,
+   "h": "20f739d62af6a6dc9d679a34d4dc721b3feabba1051acd187b272a8b87829e4e",
+   "t": 1797047611,
+   "meta": {
+    "professor": "Amjad Mumtaz Tahir Khan",
+    "title": "Lecture slides · Single and double beam UV-Visible spectrometers",
+    "summary": "One-slide diagram comparing single beam and double beam UV-Visible spectrophotometer optical layouts (source, monochromator, cells, detectors, readout).",
+    "kind": "slides",
+    "credit": "Dr. Amjad Mumtaz Tahir Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Chemistry/Sem5/CHBSXO5003_Environmental-Analytical-Chemistry/Unit-1/Lecture-Slides_Environmental-Analytical-Chemistry-Introduction.pdf",
+   "s": 6877175,
+   "h": "10e8f28cf9e340878a8239f23100fdbe9bfaca9537609548ba20c089d9d7ad9f",
+   "t": 1797047611,
+   "meta": {
+    "professor": "Amjad Mumtaz Tahir Khan",
+    "title": "Unit 1 slides · Introduction to Environmental Analytical Chemistry",
+    "summary": "Handwritten flow-chart slides on environmental analytical chemistry: wet vs instrumental methods, pollutant types, sampling-to-data-analysis chain, drugs as pollutants.",
+    "kind": "scan",
+    "credit": "Dr. Amjad Mumtaz Tahir Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Chemistry/Sem5/CHBSXO5003_Environmental-Analytical-Chemistry/Unit-1/Class-Notes_Suspended-Matter.pdf",
+   "s": 9023116,
+   "h": "e46c07833c71d18e527e5a3f91bce9679cbb1609dcc28f08446c89105e7d7604",
+   "t": 1797047611,
+   "meta": {
+    "professor": "Amjad Mumtaz Tahir Khan",
+    "title": "Unit 1 notes · Suspended Matter (inorganic and organic particles)",
+    "summary": "Scanned chapter on suspended particulate matter: aerosol size range, formation, composition and health and environmental effects.",
+    "kind": "scan-printed",
+    "credit": "Dr. Amjad Mumtaz Tahir Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Chemistry/Sem5/CHBSMJ5001_Analytical-Chemistry-I/Unit-3/Lecture-Slides_Chromatography.pdf",
+   "s": 1980618,
+   "h": "1a12c18d3b05658afc7f5c95483e19df9e1ce2a7286cd5d7fc76c0f79f9c7ee8",
+   "t": 1797047611,
+   "meta": {
+    "professor": "Amjad Mumtaz Tahir Khan",
+    "title": "Lecture slides · Chromatography",
+    "summary": "Slides by Dr. Amjad M. T. Khan on chromatography: history, principles, terms, classification, adsorption and partition chromatography and phase systems.",
+    "kind": "slides",
+    "credit": "Dr. Amjad Mumtaz Tahir Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Chemistry/Sem5/CHBSXO5003_Environmental-Analytical-Chemistry/Unit-2/Class-Notes_Water-Treatment.pdf",
+   "s": 7681183,
+   "h": "800b3f445a486d2310d7519364a63c3ccbf7bac92898ea2f59f8668aaef79570",
+   "t": 1797047611,
+   "meta": {
+    "professor": "Amjad Mumtaz Tahir Khan",
+    "title": "Unit 2 notes · Water Treatment",
+    "summary": "Scanned chapter on water treatment: natural purification of water, sedimentation, filtration, aeration and treatment of polluted water.",
+    "kind": "scan-printed",
+    "credit": "Dr. Amjad Mumtaz Tahir Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Chemistry/Electives/CHMSMJ2E11_Instrumental-Methods-of-Analysis/Unit-3/Lecture-Slides_X-Ray-Photoelectron-Spectroscopy.pdf",
+   "s": 8127421,
+   "h": "70cdb714f19dd0bea7331968d3b87143caff3959f74df052eeeb79510885ac7c",
+   "t": 1797047611,
+   "meta": {
+    "professor": "Amjad Mumtaz Tahir Khan",
+    "title": "Lecture slides · X-Ray Photoelectron Spectroscopy",
+    "summary": "Slides on X-ray photoelectron spectroscopy (ESCA): principle, chemical shifts and oxidation states, instrumentation and applications, dated 16 March 2019.",
+    "kind": "slides",
+    "credit": "Dr. Amjad Mumtaz Tahir Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Chemistry/Electives/CHMSMJ2E11_Instrumental-Methods-of-Analysis/PYQs-and-Assignments/Z_Assignment_2019-20_MSc-CHM-4001-Analytical-Techniques.pdf",
+   "s": 31420,
+   "h": "c7e7adaf5740bc84de86f43db0a395b1c810a52281ce2983c5035075b57dfcbe",
+   "t": 1797047611,
+   "meta": {
+    "professor": "Amjad Mumtaz Tahir Khan",
+    "title": "Assignment · M.Sc. Analytical Techniques (CHM 4001): TEM, Auger, XPS, SEM",
+    "summary": "Sessional assignment asking for a TEM schematic and questions on Auger vs XPS, oxidation states by XPS and SEM vs AFM.",
+    "kind": "typed",
+    "year": "2019-20",
+    "credit": "Dr. Amjad Mumtaz Tahir Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Chemistry/Sem7/CHBSMJ7106_Analytical-Chemistry-III/Unit-1/Class-Notes_GLC-Theory-Theoretical-Plates.pdf",
+   "s": 8960835,
+   "h": "9279338104dbe529821cd0a608579c7655aca70a612979053fbe3c83e2cf12f4",
+   "t": 1797047611,
+   "meta": {
+    "professor": "Amjad Mumtaz Tahir Khan",
+    "title": "Unit 1 notes · Theory of GLC — theoretical plate concept",
+    "summary": "Scanned chapter section on the theory of gas-liquid chromatography: theoretical plate concept and stages of equilibration.",
+    "kind": "scan-printed",
+    "credit": "Dr. Amjad Mumtaz Tahir Khan"
+   }
+  }
+ ]
+}

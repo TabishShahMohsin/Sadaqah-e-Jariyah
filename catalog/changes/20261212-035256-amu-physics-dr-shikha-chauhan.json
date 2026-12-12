@@ -1,0 +1,195 @@
+{
+ "id": "20261212-035256-amu-physics-dr-shikha-chauhan",
+ "created": "2026-12-12T03:52:56+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Shikha Chauhan",
+  "note": "Study material that Dr. Shikha Chauhan (Department of Physics, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/100012944.pdf, https://api.amu.ac.in/storage/file/study_material/100011742.pdf, https://api.amu.ac.in/storage/file/study_material/100006907.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Sc. (Hons.) Physics (programme id bsc-physics, folder Faculty-of-Science/BSc-Physics, 8 semesters); M.Sc. Physics (one year) (programme id msc-physics, folder Faculty-of-Science/MSc-Physics, 2 semesters). Only today's schemes are on the site; old-scheme material passes to today's course that teaches the same subject, as departments do when a scheme changes. For old M.A./M.Sc. material: the M.Sc. course that teaches the topic, else the 4th-year (Sem7 or Sem8) B.Sc. (Hons.) course that does, else the B.Sc. (Hons.) course that does (say in the reason that it was old M.A./M.Sc. material). Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem3/PHBSMJ3002_Thermal-Physics/PYQs-and-Assignments/Z_Assignment-2_Thermal-Physics.pdf",
+   "s": 62299,
+   "h": "8feddb61eac189f4169d00f6fbb5d21340716a608375ebfd4ba2c1177d56cfb4",
+   "t": 1797047576,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Dr. Shikha Chauhan)",
+    "professor": "Shikha Chauhan",
+    "title": "Assignment 2 · Thermal Physics (old PHB-452, B.Sc. IV semester)",
+    "summary": "Five problems on mean free path, Maxwell speed distribution, rms/average/most probable speeds of hydrogen and critical constants, due 06.06.2020.",
+    "kind": "typed",
+    "year": "2019-20",
+    "credit": "Dr. Shikha Chauhan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem3/PHBSMJ3002_Thermal-Physics/PYQs-and-Assignments/Z_Assignment-1_Thermal-Physics.pdf",
+   "s": 59053,
+   "h": "b58fb636b800bf3ce54c56451be13242fdf82a1011b1905b06760bf94dc676f6",
+   "t": 1797047576,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Dr. Shikha Chauhan)",
+    "professor": "Shikha Chauhan",
+    "title": "Assignment 1 · Thermal Physics (old PHB-452, B.Sc. IV semester)",
+    "summary": "Problems on extensive/intensive variables, entropy and temperature, adiabatic expansion, Carnot cycle and Maxwell's thermodynamic relations, due 23.05.2020.",
+    "kind": "typed",
+    "year": "2019-20",
+    "credit": "Dr. Shikha Chauhan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem3/PHBSMJ3002_Thermal-Physics/PYQs-and-Assignments/Z_Problem-Sheet_Thermal-Physics_Unit-1.pdf",
+   "s": 492343,
+   "h": "bfa21ea2c2391a60e46a1007044b3e6e4f023811a60187a42a5d4cb781b338c0",
+   "t": 1797047576,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Dr. Shikha Chauhan)",
+    "professor": "S S Z Ashraf",
+    "title": "Problem sheet · Unit 1 (Zeroth and First Law of Thermodynamics)",
+    "summary": "Problems on PV diagrams, state and path functions, isothermal/adiabatic processes and the first law, with a filled table for an ideal gas.",
+    "kind": "typed",
+    "credit": "Dr. Shikha Chauhan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem3/PHBSMJ3002_Thermal-Physics/Unit-3/Class-Notes_Unit-3_Boltzmann-Canonical-Distribution-Law.pdf",
+   "s": 888264,
+   "h": "189fe43150b19bdb269a51cee5b8c906ea32aa09ac71c0fa6d5cf86aca0d6e5e",
+   "t": 1797047576,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Dr. Shikha Chauhan)",
+    "professor": "Shikha Chauhan",
+    "title": "Unit 3 notes · Boltzmann canonical distribution law",
+    "summary": "Handwritten derivation of the Boltzmann canonical distribution law from the most probable configuration of an ideal gas.",
+    "kind": "scan",
+    "credit": "Dr. Shikha Chauhan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem3/PHBSMJ3002_Thermal-Physics/Unit-3/Class-Notes_Unit-3_Maxwell-Distribution-Law-of-Speeds.pdf",
+   "s": 1830836,
+   "h": "8ffaf3db509039c5de9936de0cfa04c888ee6ef00f68020e218f03350c165023",
+   "t": 1797047576,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Dr. Shikha Chauhan)",
+    "professor": "Shikha Chauhan",
+    "title": "Unit 3 notes · Maxwell distribution law of speeds, mean, rms and most probable speeds",
+    "summary": "Handwritten notes deriving the Maxwell-Boltzmann distribution of speeds and the mean, rms and most probable speeds.",
+    "kind": "scan-handwritten",
+    "credit": "Dr. Shikha Chauhan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem3/PHBSMJ3002_Thermal-Physics/Unit-3/Class-Notes_Unit-3_Maxwell-Distribution-Law-of-Velocities.pdf",
+   "s": 1154403,
+   "h": "55e0f1307fd7bb04c10c2935a02be88145c86a303b831d73e12aaf7803cbd077",
+   "t": 1797047576,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Dr. Shikha Chauhan)",
+    "professor": "Shikha Chauhan",
+    "title": "Unit 3 notes · Maxwell distribution law of velocities",
+    "summary": "Handwritten derivation of the Maxwell distribution of velocities (in terms of velocity components) from the Boltzmann distribution.",
+    "kind": "scan-handwritten",
+    "credit": "Dr. Shikha Chauhan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem3/PHBSMJ3002_Thermal-Physics/Unit-3/Class-Notes_Unit-3_Mean-Free-Path.pdf",
+   "s": 239115,
+   "h": "c8cf12724aa11bf1bcb10822179c8e35aa336bffbc058748ff67db42a411ccee",
+   "t": 1797047576,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Dr. Shikha Chauhan)",
+    "professor": "Shikha Chauhan",
+    "title": "Unit 3 notes · Mean free path and estimates of mean free path",
+    "summary": "Typed notes deriving the mean free path of a hard-sphere gas using the target-and-bullet collision picture.",
+    "kind": "typed",
+    "credit": "Dr. Shikha Chauhan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem3/PHBSMJ3002_Thermal-Physics/Unit-3/Class-Notes_Unit-3_Transport-Phenomena-Viscosity.pdf",
+   "s": 19005470,
+   "h": "4313cb4b630454d2ed85833afcd8a741dd79a8339e547bac05a217c4469288f6",
+   "t": 1797047576,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Dr. Shikha Chauhan)",
+    "professor": "Shikha Chauhan",
+    "title": "Unit 3 notes · Transport phenomena in an ideal gas — viscosity",
+    "summary": "Handwritten notes introducing transport phenomena in gases and the coefficient of viscosity from momentum transport.",
+    "kind": "scan",
+    "credit": "Dr. Shikha Chauhan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem3/PHBSMJ3002_Thermal-Physics/Unit-3/Class-Notes_Unit-3_Transport-Phenomena-Thermal-Conductivity.pdf",
+   "s": 64461692,
+   "h": "56a37e6392bc5d21a028d92f3af0d05bb92c0b75243e32b1123989c42f80124c",
+   "t": 1797047576,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Dr. Shikha Chauhan)",
+    "professor": "Shikha Chauhan",
+    "title": "Unit 3 notes · Transport phenomena in ideal gases — thermal conductivity",
+    "summary": "Handwritten notes on thermal conduction in a gas as transport of energy and the derivation of the conductivity.",
+    "kind": "scan-handwritten",
+    "credit": "Dr. Shikha Chauhan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem3/PHBSMJ3002_Thermal-Physics/Unit-4/Class-Notes_Unit-4_Behaviour-of-Real-Gases-and-Critical-Constants.pdf",
+   "s": 1082073,
+   "h": "7b082ef0fc7d8aa2279e2aac50292a1c66bb39f04ce6dacb4cab6f06d4f7baae",
+   "t": 1797047576,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Dr. Shikha Chauhan)",
+    "professor": "Shikha Chauhan",
+    "title": "Unit 4 notes · Behaviour of real gases, critical constants and corresponding states",
+    "summary": "Handwritten notes on deviations from Boyle's law at high pressure, PV-isotherms of real gases, critical constants and the law of corresponding states.",
+    "kind": "scan-handwritten",
+    "credit": "Dr. Shikha Chauhan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem3/PHBSMJ3002_Thermal-Physics/Unit-4/Class-Notes_Unit-4_Joule-Thomson-Porous-Plug-Experiment.pdf",
+   "s": 1335875,
+   "h": "b70e5ae044dbe7274058daa94eaa278cb8c36271ee363af80034d96100a03b6e",
+   "t": 1797047576,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Dr. Shikha Chauhan)",
+    "professor": "Shikha Chauhan",
+    "title": "Unit 4 notes · Joule-Thomson porous plug experiment and Joule-Thomson effect",
+    "summary": "Handwritten notes describing the porous-plug experiment, throttling of a gas, the Joule-Thomson effect and cooling of real gases.",
+    "kind": "scan-handwritten",
+    "credit": "Dr. Shikha Chauhan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem3/PHBSMJ3002_Thermal-Physics/Unit-4/Class-Notes_Unit-4_Van-der-Waals-Equation-of-State.pdf",
+   "s": 1092627,
+   "h": "e0671d04084bf5203008e350e10931873f94c6b207ef862155ed8e431e8d7f47",
+   "t": 1797047576,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Dr. Shikha Chauhan)",
+    "professor": "Shikha Chauhan",
+    "title": "Unit 4 notes · Van der Waals equation of state for real gases",
+    "summary": "Handwritten notes on Joule's law, the failure of the ideal-gas equation and the derivation of the Van der Waals equation of state.",
+    "kind": "scan",
+    "credit": "Dr. Shikha Chauhan"
+   }
+  }
+ ]
+}

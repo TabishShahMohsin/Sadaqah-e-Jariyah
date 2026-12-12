@@ -1,0 +1,215 @@
+{
+ "id": "20261212-023115-mbbs-syllabi",
+ "created": "2026-12-12T02:31:15+00:00",
+ "source": {
+  "kind": "official",
+  "by": "maintainer",
+  "note": "MBBS syllabi from the JNMC departments' pages and the competency-based curriculum"
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-1/MBBD1001-MBBD1002_Human-Anatomy/Syllabus/MBBD1001_Curriculum_Department-of-Anatomy.pdf",
+   "s": 2573452,
+   "h": "24db77e246ebe6e290663b0b75764a4e15dac6c3ae10f0d97f1f9f6c6d4f8281",
+   "t": 1797042674,
+   "meta": {
+    "credit": "AMU website (official)",
+    "kind": "syllabus",
+    "note": "The Department of Anatomy's MBBS curriculum (JNMC). Downloaded from https://api.amu.ac.in/storage/file/46/under-graduate/currl/1780553196.pdf"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-1/MBBD1003-MBBD1004_Physiology/Syllabus/MBBD1003_Curriculum_Department-of-Physiology.pdf",
+   "s": 425306,
+   "h": "bbf64bc9ab0ef51e601ccf070ab2c757de6c5833851f731d3b862be216d5d12e",
+   "t": 1797042674,
+   "meta": {
+    "credit": "AMU website (official)",
+    "kind": "syllabus",
+    "note": "The Department of Physiology's MBBS curriculum (JNMC). Downloaded from https://api.amu.ac.in/storage/file/60/under-graduate/currl/1775054606.pdf"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-1/MBBD1003-MBBD1004_Physiology/Syllabus/MBBD1003_Syllabus_Department-of-Physiology.pdf",
+   "s": 477484,
+   "h": "39b82a6d0aa4081993c50754bc1036b6e9a63ddd22c9490c7e5f851903a9880a",
+   "t": 1797042674,
+   "meta": {
+    "credit": "AMU website (official)",
+    "kind": "syllabus",
+    "note": "The Department of Physiology's MBBS syllabus (JNMC). Downloaded from https://api.amu.ac.in/storage/file/60/under-graduate/syll/1613545343.pdf"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-1/MBBD1005-MBBD1006_Biochemistry/Syllabus/MBBD1005_Curriculum_Department-of-Bio-chemistry-JNMC.pdf",
+   "s": 1294541,
+   "h": "bce1461cefdd4cd5931d282ad96c9fce66e34671e1fec9fbe9869548a4498bdc",
+   "t": 1797042674,
+   "meta": {
+    "credit": "AMU website (official)",
+    "kind": "syllabus",
+    "note": "The Department of Bio-chemistry (JNMC)'s MBBS curriculum (JNMC). Downloaded from https://api.amu.ac.in/storage/file/39/under-graduate/currl/1638005415.pdf"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-2/MBBS201-MBBS202_Pharmacology/Syllabus/MBBS201_Syllabus_Department-of-Pharmacology.pdf",
+   "s": 3772604,
+   "h": "e69a8564e53158f18271936c98571b8f548b0812f5b78eb029fbd536ba7cd12d",
+   "t": 1797042674,
+   "meta": {
+    "credit": "AMU website (official)",
+    "kind": "syllabus",
+    "note": "The Department of Pharmacology's MBBS syllabus (JNMC). Downloaded from https://api.amu.ac.in/storage/file/59/under-graduate/syll/1610015364.pdf"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-2/MBBD2003-MBBD2004_Pathology/Syllabus/MBBD2003_Curriculum_Department-of-Pathology.pdf",
+   "s": 481209,
+   "h": "2e4254d8e275a1d4a6ed8b00a97bcc117cda5dcf28d4e62748bb8c0bc6f80018",
+   "t": 1797042674,
+   "meta": {
+    "credit": "AMU website (official)",
+    "kind": "syllabus",
+    "note": "The Department of Pathology's MBBS curriculum (JNMC). Downloaded from https://api.amu.ac.in/storage/file/58/under-graduate/currl/1613545470.pdf"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-2/MBBD2003-MBBD2004_Pathology/Syllabus/MBBD2003_Syllabus_Department-of-Pathology.pdf",
+   "s": 338773,
+   "h": "9df395dbaf5a6f27caeb238cd94b35551b3357d475eae8883ddb0a40f939aa5c",
+   "t": 1797042674,
+   "meta": {
+    "credit": "AMU website (official)",
+    "kind": "syllabus",
+    "note": "The Department of Pathology's MBBS syllabus (JNMC). Downloaded from https://api.amu.ac.in/storage/file/58/under-graduate/syll/1774457542.pdf"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-2/MBBD2005-MBBD2006_Microbiology/Syllabus/MBBD2005_Syllabus_Department-of-Microbiology.pdf",
+   "s": 316396,
+   "h": "9e7ec51b2760bee5c4478ef5a2b58126be8e25e3c3cc7dcf1ea3a810217e659d",
+   "t": 1797042674,
+   "meta": {
+    "credit": "AMU website (official)",
+    "kind": "syllabus",
+    "note": "The Department of Microbiology's MBBS syllabus (JNMC). Downloaded from https://api.amu.ac.in/storage/file/54/under-graduate/syll/1702977636.pdf"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-3/MBBD3101_Forensic-Medicine-and-Toxicology/Syllabus/MBBD3101_Curriculum_Department-of-Forensic-Medicine.pdf",
+   "s": 2639900,
+   "h": "c84f2d6c055ff621fc276a4d73df41266a6ebb4f2157cba3d02a661f48325eb2",
+   "t": 1797042674,
+   "meta": {
+    "credit": "AMU website (official)",
+    "kind": "syllabus",
+    "note": "The Department of Forensic Medicine's MBBS curriculum (JNMC). Downloaded from https://api.amu.ac.in/storage/file/course/currl/10223.pdf"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-3/MBBD3101_Forensic-Medicine-and-Toxicology/Syllabus/MBBD3101_Syllabus_Department-of-Forensic-Medicine.pdf",
+   "s": 11246,
+   "h": "e8471d1390fa3a9ec534286c94c5dac93563190c113d2c8a9891b80540af4dd1",
+   "t": 1797042674,
+   "meta": {
+    "credit": "AMU website (official)",
+    "kind": "syllabus",
+    "note": "The Department of Forensic Medicine's MBBS syllabus (JNMC). Downloaded from https://api.amu.ac.in/storage/file/course/syll/10223.pdf"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4103-MBBD4104_General-Surgery/Syllabus/MBBD4103_Curriculum_Department-of-Surgery.pdf",
+   "s": 1067688,
+   "h": "4c99798c77dea1fce99cb8845d36268750240018ac609f1f95b53ceb9085b5e6",
+   "t": 1797042674,
+   "meta": {
+    "credit": "AMU website (official)",
+    "kind": "syllabus",
+    "note": "The Department of Surgery's MBBS curriculum (JNMC). Downloaded from https://api.amu.ac.in/storage/file/52/under-graduate/currl/1638108587.pdf"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4106-MBBD4107_Obstetrics-and-Gynaecology/Syllabus/MBBD4106_Curriculum_Department-of-Obstetrics-and-Gynaecology.pdf",
+   "s": 18613940,
+   "h": "b6d019bd9c459dd1f8c3d9c6c7f0361ec257981013c454a1720f805ef0746d34",
+   "t": 1797042674,
+   "meta": {
+    "credit": "AMU website (official)",
+    "kind": "syllabus",
+    "note": "The Department of Obstetrics and Gynaecology's MBBS curriculum (JNMC). Downloaded from https://api.amu.ac.in/storage/file/55/under-graduate/currl/1775304145.pdf"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4106-MBBD4107_Obstetrics-and-Gynaecology/Syllabus/MBBD4106_Syllabus_Department-of-Obstetrics-and-Gynaecology.pdf",
+   "s": 685688,
+   "h": "d69f6f0ae361cd724339c15722f46db7e12dd77240e599e7ff09dba1ebe16d35",
+   "t": 1797042674,
+   "meta": {
+    "credit": "AMU website (official)",
+    "kind": "syllabus",
+    "note": "The Department of Obstetrics and Gynaecology's MBBS syllabus (JNMC). Downloaded from https://api.amu.ac.in/storage/file/course/syll/10674.pdf"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4108_Paediatrics/Syllabus/MBBD4108_Curriculum_Department-of-Paediatrics.pdf",
+   "s": 659281,
+   "h": "7f3e82405346aa9f2ce5216730e08befbb9176eadc3e20c9b0aab536718b07bb",
+   "t": 1797042674,
+   "meta": {
+    "credit": "AMU website (official)",
+    "kind": "syllabus",
+    "note": "The Department of Paediatrics's MBBS curriculum (JNMC). Downloaded from https://api.amu.ac.in/storage/file/97/under-graduate/currl/1614744378.pdf"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4108_Paediatrics/Syllabus/MBBD4108_Syllabus_Department-of-Paediatrics.pdf",
+   "s": 266468,
+   "h": "7b348e75f242668eb5dcdb9c4f49f92e9bd0609579816957511c983749e3e2e1",
+   "t": 1797042674,
+   "meta": {
+    "credit": "AMU website (official)",
+    "kind": "syllabus",
+    "note": "The Department of Paediatrics's MBBS syllabus (JNMC). Downloaded from https://api.amu.ac.in/storage/file/97/under-graduate/syll/1775299735.pdf"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4105_Orthopaedics/Syllabus/MBBD4105_Syllabus_Department-of-Orthopaedic-Surgery.pdf",
+   "s": 97215,
+   "h": "5b9529e75744e5f2fee5d18d6c067ce7e1affd87fdfb59ca10bdeb1bc721393b",
+   "t": 1797042674,
+   "meta": {
+    "credit": "AMU website (official)",
+    "kind": "syllabus",
+    "note": "The Department of Orthopaedic Surgery's MBBS syllabus (JNMC). Downloaded from https://api.amu.ac.in/storage/file/course/syll/10163.pdf"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/_Curriculum/Official/MBBS_Competency-Based-Curriculum.pdf",
+   "s": 2638932,
+   "h": "dd3fbd6e8e581d531ac4538eee9c8b1435c731cd6b2dbcb803454e2d6a2349d2",
+   "t": 1797042674,
+   "meta": {
+    "credit": "AMU website (official)",
+    "kind": "syllabus",
+    "note": "The competency-based MBBS curriculum (all subjects), as posted by the Department of Microbiology. Downloaded from https://api.amu.ac.in/storage/file/54/under-graduate/currl/1609574942.pdf"
+   }
+  }
+ ]
+}

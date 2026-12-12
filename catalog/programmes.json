@@ -39,7 +39,19 @@
   "MSc-Geology": "M.Sc. · Applied Geology",
   "MSc-Geography": "M.A./M.Sc. · Geography",
   "MSc-Zoology": "M.Sc. · Zoology",
-  "MSc-Botany": "M.Sc. · Botany"
+  "MSc-Botany": "M.Sc. · Botany",
+  "MSc-Chemistry": "M.Sc. · Chemistry",
+  "MSc-Industrial-Chemistry": "M.Sc. · Industrial Chemistry",
+  "MSc-Physics": "M.Sc. · Physics",
+  "MSc-Statistics": "M.Sc. · Statistics",
+  "MSc-Operations-Research": "M.Sc. · Operations Research",
+  "MSc-Data-Science": "M.Sc. · Data Science",
+  "MSc-Remote-Sensing": "M.Sc. · Remote Sensing & GIS Applications",
+  "MSc-Biochemistry": "M.Sc. · Biochemistry",
+  "MSc-Museology": "M.Sc. · Museology",
+  "MSc-Wildlife-Science": "M.Sc. · Wildlife Science",
+  "MSc-Biodiversity": "M.Sc. · Biodiversity Studies and Management",
+  "MSc-Biotechnology": "M.Sc. · Biotechnology"
  },
  "programmes": [
   {
@@ -539,6 +551,7 @@
     ]
    },
    "official": [
+    "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering/_Curriculum/Official/BTech_VLSI-Design-and-Technology_Curriculum.pdf",
     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering/_Curriculum/Official/BTech_Electronics-and-Communication_Syllabus.pdf"
    ],
    "published": true
@@ -2120,7 +2133,7 @@
       "c": "CAMS2E08"
      },
      {
-      "p": "Faculty-of-Science/MCA/Electives/STM4091_Applied-Statistics",
+      "p": "Faculty-of-Science/MSc-Statistics/Electives/STM4091_Applied-Statistics",
       "c": "STM4091"
      }
     ],
@@ -2261,7 +2274,9 @@
      }
     ]
    },
-   "official": [],
+   "official": [
+    "Faculty-of-Medicine/MBBS/_Curriculum/Official/MBBS_Competency-Based-Curriculum.pdf"
+   ],
    "published": true,
    "note": "Jawaharlal Nehru Medical College, Faculty of Medicine, AMU. Course codes from the university's question papers: MBBD-xxxx (CBME scheme, batches from 2019) and MBBS-xxx (older scheme). 3rd Professional = Final Part I, 4th = Final Part II."
   },
@@ -10928,6 +10943,1475 @@
    ],
    "published": true,
    "note": "M.Sc. Botany, course structure effective 2026-27. Electives are listed in the semester they are offered; each sits once in the branch's Electives folder."
+  },
+  {
+   "id": "msc-or",
+   "degree": "M.Sc.",
+   "name": "Operations Research",
+   "short": "M.Sc.",
+   "branch": "Faculty-of-Science/MSc-Operations-Research",
+   "semesters": {
+    "1": [
+     {
+      "p": "Faculty-of-Science/MSc-Operations-Research/Sem1/ORMSMJ1005_Advanced-Linear-Programming",
+      "c": "ORMSMJ1005"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Operations-Research/Sem1/ORMSMJ1006_Inventory-and-Warehouse-Management",
+      "c": "ORMSMJ1006"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Operations-Research/Sem1/ORMSMJ1007_Non-Linear-Optimization",
+      "c": "ORMSMJ1007"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Operations-Research/Electives/ORMSMJ1E01_Reliability-and-Maintenance-Theory",
+      "c": "ORMSMJ1E01"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Operations-Research/Electives/ORMSMJ1E02_Matrix-Computation-and-Machine-Learning",
+      "c": "ORMSMJ1E02"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Operations-Research/Electives/ORMSMJ1E03_Paper-Writing-and-Research-with-AI-Tools",
+      "c": "ORMSMJ1E03"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Operations-Research/Sem1/ORMSMJ1D05_Dissertation-Phase-I",
+      "c": "ORMSMJ1D05"
+     }
+    ],
+    "2": [
+     {
+      "p": "Faculty-of-Science/MSc-Operations-Research/Sem2/ORMSMJ2005_Network-Flows-and-Dynamic-Programming",
+      "c": "ORMSMJ2005"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Operations-Research/Sem2/ORMSMJ2006_Total-Quality-and-Supply-Chain-Management",
+      "c": "ORMSMJ2006"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Operations-Research/Electives/ORMSMJ2E01_Statistical-Computing-with-SPSS",
+      "c": "ORMSMJ2E01"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Operations-Research/Sem2/ORMSMJ2P05_Lab-based-on-Statistical-Computing-with-SPSS",
+      "c": "ORMSMJ2P05"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Operations-Research/Electives/ORMSMJ2E02_Statistical-Computing-with-R",
+      "c": "ORMSMJ2E02"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Operations-Research/Sem2/ORMSMJ2P06_Lab-based-on-Statistical-Computing-with-R",
+      "c": "ORMSMJ2P06"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Operations-Research/Electives/ORMSMJ2E03_Statistical-Computing-with-Python",
+      "c": "ORMSMJ2E03"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Operations-Research/Sem2/ORMSMJ2P07_Lab-based-on-Statistical-Computing-with-Python",
+      "c": "ORMSMJ2P07"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Operations-Research/Electives/ORMSMJ2E04_Statistical-Computing-with-MINITAB",
+      "c": "ORMSMJ2E04"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Operations-Research/Sem2/ORMSMJ2P08_Lab-based-on-Statistical-Computing-with-MINITAB",
+      "c": "ORMSMJ2P08"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Operations-Research/Electives/ORMSMJ2E05_Fuzzy-Logic-and-Intelligent-Methods",
+      "c": "ORMSMJ2E05"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Operations-Research/Electives/ORMSMJ2E06_Applied-Stochastic-Process",
+      "c": "ORMSMJ2E06"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Operations-Research/Sem2/ORMSMJ2D06_Dissertation-Phase-II",
+      "c": "ORMSMJ2D06"
+     }
+    ]
+   },
+   "official": [
+    "Faculty-of-Science/MSc-Operations-Research/_Curriculum/Official/MSc_Operations-Research_Syllabus.pdf"
+   ],
+   "published": true,
+   "note": "M.Sc. Operations Research. Electives are listed in the semester they are offered; each sits once in the branch's Electives folder."
+  },
+  {
+   "id": "msc-biodiversity",
+   "degree": "M.Sc.",
+   "name": "Biodiversity Studies and Management",
+   "short": "M.Sc.",
+   "branch": "Faculty-of-Life-Sciences/MSc-Biodiversity",
+   "semesters": {
+    "1": [
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Biodiversity/Sem1/BDM1001_Floral-Diversity",
+      "c": "BDM1001"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Biodiversity/Sem1/BDM1002_Mammalian-Diversity",
+      "c": "BDM1002"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Biodiversity/Sem1/BDM1003_Avian-Diversity",
+      "c": "BDM1003"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Biodiversity/Electives/BDM1004_Amphibian-Diversity",
+      "c": "BDM1004"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Biodiversity/Electives/BDM1005_Reptilian-Diversity",
+      "c": "BDM1005"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Biodiversity/Sem1/BDM1070_Computer-Exercises",
+      "c": "BDM1070"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Biodiversity/Sem1/BDM1071_Field-Exercises",
+      "c": "BDM1071"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Biodiversity/Sem1/BDM1072_Assignments",
+      "c": "BDM1072"
+     }
+    ],
+    "2": [
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Biodiversity/Sem2/BDM2001_Ecosystem-and-Community-Ecology",
+      "c": "BDM2001"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Biodiversity/Sem2/BDM2002_Population-and-Conservation-Biology",
+      "c": "BDM2002"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Biodiversity/Sem2/BDM2003_Quantitative-Techniques",
+      "c": "BDM2003"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Biodiversity/Electives/BDM2004_Biodiversity-Legislation",
+      "c": "BDM2004"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Biodiversity/Electives/BDM2005_Biodiversity-Conservation",
+      "c": "BDM2005"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Biodiversity/Sem2/BDM2070_Computer-Exercises",
+      "c": "BDM2070"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Biodiversity/Sem2/BDM2071_Field-Exercises",
+      "c": "BDM2071"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Biodiversity/Sem2/BDM2072_Assignments",
+      "c": "BDM2072"
+     }
+    ],
+    "3": [
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Biodiversity/Sem3/BDM3001_Biodiversity-Management",
+      "c": "BDM3001"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Biodiversity/Sem3/BDM3002_Human-Biodiversity-Interface",
+      "c": "BDM3002"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Biodiversity/Sem3/BDM3003_Biostatistics",
+      "c": "BDM3003"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Biodiversity/Electives/BDM3004_RS-and-GIS-Tech-in-Biodiversity-Studies",
+      "c": "BDM3004"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Biodiversity/Electives/BDM3005_Biodiversity-Economics-and-Trade",
+      "c": "BDM3005"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Biodiversity/Sem3/BDM3071_Lab-Exercises",
+      "c": "BDM3071"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Biodiversity/Electives/BDM3091_Wildlife-Conservation-in-India",
+      "c": "BDM3091"
+     }
+    ],
+    "4": [
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Biodiversity/Sem4/BDM4071_Seminar",
+      "c": "BDM4071"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Biodiversity/Sem4/BDM4072_Synopsis-Writing",
+      "c": "BDM4072"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Biodiversity/Sem4/BDM4073_Dissertation",
+      "c": "BDM4073"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Biodiversity/Sem4/BDM4074_Viva-Voce",
+      "c": "BDM4074"
+     }
+    ]
+   },
+   "official": [
+    "Faculty-of-Life-Sciences/MSc-Biodiversity/_Curriculum/Official/MSc_Biodiversity-Studies-and-Management_Curriculum.pdf",
+    "Faculty-of-Life-Sciences/MSc-Biodiversity/_Curriculum/Official/MSc_Biodiversity-Studies-and-Management_Syllabus.pdf"
+   ],
+   "published": true,
+   "note": "M.Sc. Biodiversity Studies and Management. Electives are listed in the semester they are offered; each sits once in the branch's Electives folder."
+  },
+  {
+   "id": "msc-biotech",
+   "degree": "M.Sc.",
+   "name": "Biotechnology",
+   "short": "M.Sc.",
+   "branch": "Faculty-of-Life-Sciences/MSc-Biotechnology",
+   "semesters": {
+    "1": [
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem1/BYMLMJ1005_Analytical-Techniques-I",
+      "c": "BYMLMJ1005"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem1/BYMLMJ1006_Cell-and-Molecular-Biology-I",
+      "c": "BYMLMJ1006"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem1/BYMLMJ1007_Genetics-and-Genetic-Engineering-I",
+      "c": "BYMLMJ1007"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem1/BYMLMJ1P05_Lab-Course-I",
+      "c": "BYMLMJ1P05"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Electives/BYMLMJ1E01_Biochemistry-I",
+      "c": "BYMLMJ1E01"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Electives/BYMLMJ1E02_Immunology-I",
+      "c": "BYMLMJ1E02"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Electives/BYMLMJ1E03_Nanobiotechnology-I",
+      "c": "BYMLMJ1E03"
+     }
+    ],
+    "2": [
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem2/BYMLMJ2005_Microbiology-and-Industrial-Applications",
+      "c": "BYMLMJ2005"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem2/BYMLMJ2006_Immunotechnology-and-Molecular-Virology",
+      "c": "BYMLMJ2006"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Electives/BYMLMJ2E01_Genomics-and-Proteomics",
+      "c": "BYMLMJ2E01"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Electives/BYMLMJ2E02_Bio-entrepreneurship",
+      "c": "BYMLMJ2E02"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Electives/BYMLMJ2E03_Bioprocess-Engineering-and-Technology",
+      "c": "BYMLMJ2E03"
+     }
+    ]
+   },
+   "official": [
+    "Faculty-of-Life-Sciences/MSc-Biotechnology/_Curriculum/Official/MSc_Biotechnology_Curriculum.pdf",
+    "Faculty-of-Life-Sciences/MSc-Biotechnology/_Curriculum/Official/MSc_Biotechnology_Syllabus.pdf"
+   ],
+   "published": true,
+   "note": "M.Sc. Biotechnology, course structure effective 2026-27. Electives are listed in the semester they are offered; each sits once in the branch's Electives folder."
+  },
+  {
+   "id": "msc-indchem",
+   "degree": "M.Sc.",
+   "name": "Industrial Chemistry",
+   "short": "M.Sc.",
+   "branch": "Faculty-of-Science/MSc-Industrial-Chemistry",
+   "semesters": {
+    "1": [
+     {
+      "p": "Faculty-of-Science/MSc-Industrial-Chemistry/Sem1/ICM1001_Transfer-Operations",
+      "c": "ICM1001"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Industrial-Chemistry/Sem1/ICM1003_Advanced-Organic-Synthesis",
+      "c": "ICM1003"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Industrial-Chemistry/Sem1/ICM1005_Green-Chemistry",
+      "c": "ICM1005"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Industrial-Chemistry/Sem1/ICM1006_Statistical-Methods-of-Data-Analysis",
+      "c": "ICM1006"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Industrial-Chemistry/Sem1/ICM1007_Design-of-Experiment",
+      "c": "ICM1007"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Industrial-Chemistry/Sem1/ICM1008_Advance-Analytical-Techniques",
+      "c": "ICM1008"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Industrial-Chemistry/Sem1/ICM1009_Separation-Technology",
+      "c": "ICM1009"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Industrial-Chemistry/Sem1/ICM1071_Industrial-Chemistry-Practical-I-Chemical-Engineering",
+      "c": "ICM1071"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Industrial-Chemistry/Sem1/ICM1072_Industrial-Chemistry-Practical-II-Analytical-Techniques",
+      "c": "ICM1072"
+     }
+    ],
+    "2": [
+     {
+      "p": "Faculty-of-Science/MSc-Industrial-Chemistry/Sem2/ICM2001_Unit-Operation-and-Process-Utilities",
+      "c": "ICM2001"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Industrial-Chemistry/Sem2/ICM2003_Organic-Chemical-Industries",
+      "c": "ICM2003"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Industrial-Chemistry/Sem2/ICM2004_Instrumental-Method-of-Analysis-II",
+      "c": "ICM2004"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Industrial-Chemistry/Sem2/ICM2005_Environmental-Chemistry",
+      "c": "ICM2005"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Industrial-Chemistry/Sem2/ICM2006_Computational-Methods-of-Data-Analysis",
+      "c": "ICM2006"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Industrial-Chemistry/Sem2/ICM2008_Stereochemical-and-Spectroscopic-Analysis",
+      "c": "ICM2008"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Industrial-Chemistry/Sem2/ICM2009_Nuclear-and-Photo-Chemistry",
+      "c": "ICM2009"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Industrial-Chemistry/Sem2/ICM2071_Industrial-Chemistry-Practical-I-Chemical-Engineering",
+      "c": "ICM2071"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Industrial-Chemistry/Sem2/ICM2072_Industrial-Chemistry-Practical-II-Analytical-Techniques",
+      "c": "ICM2072"
+     }
+    ],
+    "3": [
+     {
+      "p": "Faculty-of-Science/MSc-Industrial-Chemistry/Sem3/ICM3001_Chemical-Reaction-Engineering",
+      "c": "ICM3001"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Industrial-Chemistry/Sem3/ICM3002_Pharmaceuticals-I",
+      "c": "ICM3002"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Industrial-Chemistry/Sem3/ICM3004_Catalysis-and-Corrosion",
+      "c": "ICM3004"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Industrial-Chemistry/Sem3/ICM3005_Process-Modelling-and-Simulations",
+      "c": "ICM3005"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Industrial-Chemistry/Sem3/ICM3006_Metalloenzymes-and-Their-applications",
+      "c": "ICM3006"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Industrial-Chemistry/Sem3/ICM3071_Industrial-Chemistry-Practical-I",
+      "c": "ICM3071"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Industrial-Chemistry/Sem3/ICM3072_Industrial-Chemistry-Practical-II-Pharmaceuticals-Catalysis-and-Corrosion",
+      "c": "ICM3072"
+     }
+    ],
+    "4": [
+     {
+      "p": "Faculty-of-Science/MSc-Industrial-Chemistry/Sem4/ICM4001_Chemical-Reaction-Dynamics-and-Plant-Design",
+      "c": "ICM4001"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Industrial-Chemistry/Sem4/ICM4002_Pharmaceuticals-II",
+      "c": "ICM4002"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Industrial-Chemistry/Sem4/ICM4003_Polymer-and-Plastic-Technology",
+      "c": "ICM4003"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Industrial-Chemistry/Sem4/ICM4005_Chemistry-in-Nano-Science-and-Technology",
+      "c": "ICM4005"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Industrial-Chemistry/Sem4/ICM4006_Metal-Catalysts-in-Industries",
+      "c": "ICM4006"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Industrial-Chemistry/Electives/ICM4013_Heterogeneous-Reaction-Engineering-Open-elective-of-Industrial-Chemistry-For-Students-of-Other",
+      "c": "ICM4013"
+     }
+    ]
+   },
+   "official": [
+    "Faculty-of-Science/MSc-Industrial-Chemistry/_Curriculum/Official/MSc_Industrial-Chemistry_Curriculum.pdf",
+    "Faculty-of-Science/MSc-Industrial-Chemistry/_Curriculum/Official/MSc_Industrial-Chemistry_Syllabus.pdf"
+   ],
+   "published": true,
+   "note": "M.Sc. Industrial Chemistry, course structure effective B.O.S. 28-12-2023. Electives are listed in the semester they are offered; each sits once in the branch's Electives folder."
+  },
+  {
+   "id": "msc-rs",
+   "degree": "M.Sc.",
+   "name": "Remote Sensing & GIS Applications",
+   "short": "M.Sc.",
+   "branch": "Faculty-of-Science/MSc-Remote-Sensing",
+   "semesters": {
+    "1": [
+     {
+      "p": "Faculty-of-Science/MSc-Remote-Sensing/Sem1/RSMSMJ1005_Principles-of-Remote-Sensing",
+      "c": "RSMSMJ1005"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Remote-Sensing/Sem1/RSMSMJ1006_Geographical-Information-Systems",
+      "c": "RSMSMJ1006"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Remote-Sensing/Sem1/RSMSMJ1007_Digital-Image-Processing",
+      "c": "RSMSMJ1007"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Remote-Sensing/Sem1/RSMSMJ1008_Geodesy-and-GNSS",
+      "c": "RSMSMJ1008"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Remote-Sensing/Sem1/RSMSMJ1009_Microwave-Remote-Sensing",
+      "c": "RSMSMJ1009"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Remote-Sensing/Electives/RSMSMJ1E11_Hydrology-and-Geospatial-Applications",
+      "c": "RSMSMJ1E11"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Remote-Sensing/Electives/RSMSMJ1E12_Earth-s-Surface-Processes-and-Geospatial-Analysis",
+      "c": "RSMSMJ1E12"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Remote-Sensing/Electives/RSMSMJ1E13_Geosciences-and-Earth-Observation",
+      "c": "RSMSMJ1E13"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Remote-Sensing/Electives/RSMSMJ1E14_Earth-Observation-for-Atmospheric-Processes",
+      "c": "RSMSMJ1E14"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Remote-Sensing/Electives/RSMSMJ1E15_Oceanographic-Processes-and-Earth-Observation",
+      "c": "RSMSMJ1E15"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Remote-Sensing/Electives/RSMSMJ1E16_Earth-Observation-of-the-Biosphere",
+      "c": "RSMSMJ1E16"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Remote-Sensing/Electives/RSMSMJ1E21_Research-Techniques-in-Thrust-Area-with-AI-ML-and-Cloud-Computing",
+      "c": "RSMSMJ1E21"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Remote-Sensing/Electives/RSMSMJ1E22_Computer-Programming",
+      "c": "RSMSMJ1E22"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Remote-Sensing/Electives/RSMSMJ1E23_Statistics-in-Spatial-Science",
+      "c": "RSMSMJ1E23"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Remote-Sensing/Sem1/RSMSMJ1P01_Integrated-Geospatial-Laboratory-I",
+      "c": "RSMSMJ1P01"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Remote-Sensing/Sem1/RSMSMJ1D05_Dissertation-Phase-I",
+      "c": "RSMSMJ1D05"
+     }
+    ],
+    "2": [
+     {
+      "p": "Faculty-of-Science/MSc-Remote-Sensing/Sem2/RSMSMJ2005_Thermal-and-Hyperspectral-Remote-Sensing",
+      "c": "RSMSMJ2005"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Remote-Sensing/Sem2/RSMSMJ2006_UAV-based-Mapping-and-Photogrammetry",
+      "c": "RSMSMJ2006"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Remote-Sensing/Sem2/RSMSMJ2007_Digital-Terrain-Analysis",
+      "c": "RSMSMJ2007"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Remote-Sensing/Electives/RSMSMJ2E11_Integrated-Watershed-Management",
+      "c": "RSMSMJ2E11"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Remote-Sensing/Electives/RSMSMJ2E12_Natural-Hazards-and-Disaster-Management",
+      "c": "RSMSMJ2E12"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Remote-Sensing/Electives/RSMSMJ2E13_Planetary-Remote-Sensing",
+      "c": "RSMSMJ2E13"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Remote-Sensing/Electives/RSMSMJ2E14_Global-Climate-Change",
+      "c": "RSMSMJ2E14"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Remote-Sensing/Electives/RSMSMJ2E15_Geospatial-Applications-in-Urban-Planning",
+      "c": "RSMSMJ2E15"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Remote-Sensing/Electives/RSMSMJ2E16_Geospatial-Applications-in-Agriculture",
+      "c": "RSMSMJ2E16"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Remote-Sensing/Electives/RSMSMJ2E17_Geospatial-Applications-in-Wildlife-and-Forestry",
+      "c": "RSMSMJ2E17"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Remote-Sensing/Electives/RSMSMJ2E21_Python-for-Remote-Sensing",
+      "c": "RSMSMJ2E21"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Remote-Sensing/Electives/RSMSMJ2E22_Cloud-Computing-in-Geospatial-Studies",
+      "c": "RSMSMJ2E22"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Remote-Sensing/Electives/RSMSMJ2E23_Numerical-Modelling-for-Earth-Systems",
+      "c": "RSMSMJ2E23"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Remote-Sensing/Electives/RSMSMJ2E24_Advanced-Microwave-Remote-Sensing",
+      "c": "RSMSMJ2E24"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Remote-Sensing/Sem2/RSMSMJ2P02_Integrated-Geospatial-Laboratory-II",
+      "c": "RSMSMJ2P02"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Remote-Sensing/Sem2/RSMSMJ2D06_Dissertation-Phase-II",
+      "c": "RSMSMJ2D06"
+     }
+    ]
+   },
+   "official": [
+    "Faculty-of-Science/MSc-Remote-Sensing/_Curriculum/Official/MSc_Remote-Sensing-GIS-Applications_Curriculum.pdf",
+    "Faculty-of-Science/MSc-Remote-Sensing/_Curriculum/Official/MSc_Remote-Sensing-GIS-Applications_Syllabus.pdf"
+   ],
+   "published": true,
+   "note": "M.Sc. Remote Sensing & GIS Applications, course structure effective 2026-27. Electives are listed in the semester they are offered; each sits once in the branch's Electives folder."
+  },
+  {
+   "id": "msc-chem",
+   "degree": "M.Sc.",
+   "name": "Chemistry (one year)",
+   "short": "M.Sc.",
+   "branch": "Faculty-of-Science/MSc-Chemistry",
+   "semesters": {
+    "1": [
+     {
+      "p": "Faculty-of-Science/MSc-Chemistry/Sem1/CHMSMJ1005_Advanced-Inorganic-Chemistry",
+      "c": "CHMSMJ1005"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Chemistry/Sem1/CHMSMJ1006_Advanced-Physical-Chemistry",
+      "c": "CHMSMJ1006"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Chemistry/Sem1/CHMSMJ1007_Particle-Size-Surface-Area-Analysis-and-Inorganic-Spectroscopy",
+      "c": "CHMSMJ1007"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Chemistry/Sem1/CHMSMJ1008_Organic-Photochemistry-and-Group-Theory",
+      "c": "CHMSMJ1008"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Chemistry/Electives/CHMSMJ1E11_Electroanalytical-Methods",
+      "c": "CHMSMJ1E11"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Chemistry/Electives/CHMSMJ1E12_Ion-exchange-Principles-Equilibria-and-Kinetics",
+      "c": "CHMSMJ1E12"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Chemistry/Electives/CHMSMJ1E21_Organo-Transition-Metal-Chemistry",
+      "c": "CHMSMJ1E21"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Chemistry/Electives/CHMSMJ1E22_Metal-ions-in-Biological-Processes",
+      "c": "CHMSMJ1E22"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Chemistry/Electives/CHMSMJ1E31_Organic-Synthesis-I",
+      "c": "CHMSMJ1E31"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Chemistry/Electives/CHMSMJ1E32_Heterocyclic-Chemistry",
+      "c": "CHMSMJ1E32"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Chemistry/Electives/CHMSMJ1E41_Chemical-Dynamics-and-Surfactants",
+      "c": "CHMSMJ1E41"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Chemistry/Electives/CHMSMJ1E42_Solid-State-Chemistry",
+      "c": "CHMSMJ1E42"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Chemistry/Electives/CHMSMJ1999_Research-in-Chemistry-using-AI-Tools-Research-Techniques-in-Thrust-Area-with",
+      "c": "CHMSMJ1999"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Chemistry/Sem1/CHMSMJ1D03_Dissertation-Phase-I-Seminar-Presentation-includes-Problem-Identification-Review-Literature-and-Work",
+      "c": "CHMSMJ1D03"
+     }
+    ],
+    "2": [
+     {
+      "p": "Faculty-of-Science/MSc-Chemistry/Sem2/CHMSMJ2005_Atomic-and-Molecular-Spectrometry",
+      "c": "CHMSMJ2005"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Chemistry/Sem2/CHMSMJ2006_Structural-Elucidation-of-Organic-Systems-by-Spectroscopic-Methods",
+      "c": "CHMSMJ2006"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Chemistry/Electives/CHMSMJ2E11_Instrumental-Methods-of-Analysis",
+      "c": "CHMSMJ2E11"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Chemistry/Electives/CHMSMJ2E12_Thermal-Methods-and-Supercritical-Fluid-Chromatography",
+      "c": "CHMSMJ2E12"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Chemistry/Sem2/CHMSMJ2P11_Analytical-Chemistry-Lab",
+      "c": "CHMSMJ2P11"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Chemistry/Electives/CHMSMJ2E21_Supramolecular-Chemistry-and-its-Applications",
+      "c": "CHMSMJ2E21"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Chemistry/Electives/CHMSMJ2E22_Ligand-Field-and-Molecular-Orbital-Theory",
+      "c": "CHMSMJ2E22"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Chemistry/Sem2/CHMSMJ2P21_Inorganic-Chemistry-Lab",
+      "c": "CHMSMJ2P21"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Chemistry/Electives/CHMSMJ2E31_Organic-Synthesis-II",
+      "c": "CHMSMJ2E31"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Chemistry/Electives/CHMSMJ2E32_Chemistry-of-Natural-Products",
+      "c": "CHMSMJ2E32"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Chemistry/Sem2/CHMSMJ2P31_Organic-Chemistry-Lab",
+      "c": "CHMSMJ2P31"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Chemistry/Electives/CHMSMJ2E41_Electrochemistry",
+      "c": "CHMSMJ2E41"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Chemistry/Electives/CHMSMJ2E42_Statistical-Thermodynamics",
+      "c": "CHMSMJ2E42"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Chemistry/Sem2/CHMSMJ2P41_Physical-Chemistry-Lab",
+      "c": "CHMSMJ2P41"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Chemistry/Sem2/CHMSMJ2D04_Dissertation-Phase-II-Dissertation-Cum-Presentation",
+      "c": "CHMSMJ2D04"
+     }
+    ]
+   },
+   "official": [
+    "Faculty-of-Science/MSc-Chemistry/_Curriculum/Official/MSc_Chemistry-one-year_Curriculum.pdf",
+    "Faculty-of-Science/MSc-Chemistry/_Curriculum/Official/MSc_Chemistry-one-year_Syllabus.pdf"
+   ],
+   "published": true,
+   "note": "M.Sc. Chemistry (one year), course structure effective 2026-27. Electives are listed in the semester they are offered; each sits once in the branch's Electives folder."
+  },
+  {
+   "id": "msc-biochem",
+   "degree": "M.Sc.",
+   "name": "Biochemistry",
+   "short": "M.Sc.",
+   "branch": "Faculty-of-Life-Sciences/MSc-Biochemistry",
+   "semesters": {
+    "1": [
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Biochemistry/Sem1/BCM1001_Advanced-Molecular-Biology",
+      "c": "BCM1001"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Biochemistry/Sem1/BCM1002_Metabolism-and-It-s-Integration",
+      "c": "BCM1002"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Biochemistry/Sem1/BCM1071_Laboratory-I",
+      "c": "BCM1071"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Biochemistry/Sem1/BCM1072_Laboratory-II",
+      "c": "BCM1072"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Biochemistry/Electives/BCM1003_Biotechnology-I",
+      "c": "BCM1003"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Biochemistry/Electives/BCM1005_Molecular-Toxicology",
+      "c": "BCM1005"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Biochemistry/Electives/BCM1004_Molecular-Cell-Biology-I",
+      "c": "BCM1004"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Biochemistry/Electives/BCM1006_Endocrinology",
+      "c": "BCM1006"
+     }
+    ],
+    "2": [
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Biochemistry/Sem2/BCM2003_Advanced-Enzymology",
+      "c": "BCM2003"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Biochemistry/Sem2/BCM2004_Molecular-Immunology-I",
+      "c": "BCM2004"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Biochemistry/Sem2/BCM2071_Laboratory-III",
+      "c": "BCM2071"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Biochemistry/Sem2/BCM2072_Laboratory-IV",
+      "c": "BCM2072"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Biochemistry/Electives/BCM2001_Biotechnology-II",
+      "c": "BCM2001"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Biochemistry/Electives/BCM2005_Neuro-biochemistry",
+      "c": "BCM2005"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Biochemistry/Electives/BCM2002_Molecular-Cell-Biology-II",
+      "c": "BCM2002"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Biochemistry/Electives/BCM2006_Diagnostic-Biochemistry",
+      "c": "BCM2006"
+     }
+    ],
+    "3": [
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Biochemistry/Sem3/BCM3001_Microbiology",
+      "c": "BCM3001"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Biochemistry/Sem3/BCM3002_Bio-energetics",
+      "c": "BCM3002"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Biochemistry/Sem3/BCM3003_Molecular-Immunology-II",
+      "c": "BCM3003"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Biochemistry/Sem3/BCM3004_Protein-and-Proteomics",
+      "c": "BCM3004"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Biochemistry/Sem3/BCM3005_Molecular-Genetics",
+      "c": "BCM3005"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Biochemistry/Sem3/BCM3071_Protocol-Development",
+      "c": "BCM3071"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Botany/Electives/BTM3091_General-Botany",
+      "c": "BTM3091"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Electives/BYM3091_Nanobiotechnology",
+      "c": "BYM3091"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Museology/Electives/MUM3091_Preservation-Techniques-in-Bio-Spe",
+      "c": "MUM3091"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Wildlife-Science/Electives/WLM3091_Wildlife-Conservation-in-India",
+      "c": "WLM3091"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Zoology/Electives/ZYM3091_Recent-Trends-in-Zoology",
+      "c": "ZYM3091"
+     }
+    ],
+    "4": [
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Biochemistry/Sem4/BCM4001_Bioinformatics-and-Biotechniques",
+      "c": "BCM4001"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Biochemistry/Sem4/BCM4002_Plant-Biochemistry",
+      "c": "BCM4002"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Biochemistry/Sem4/BCM4003_Poster",
+      "c": "BCM4003"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Biochemistry/Sem4/BCM4071_Seminar",
+      "c": "BCM4071"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Biochemistry/Sem4/BCM4072_Research-Project",
+      "c": "BCM4072"
+     }
+    ]
+   },
+   "official": [
+    "Faculty-of-Life-Sciences/MSc-Biochemistry/_Curriculum/Official/MSc_Biochemistry_Curriculum.pdf",
+    "Faculty-of-Life-Sciences/MSc-Biochemistry/_Curriculum/Official/MSc_Biochemistry_Syllabus.pdf"
+   ],
+   "published": true,
+   "note": "M.Sc. Biochemistry, course structure effective 2018-2019. Electives are listed in the semester they are offered; each sits once in the branch's Electives folder."
+  },
+  {
+   "id": "msc-physics",
+   "degree": "M.Sc.",
+   "name": "Physics (one year)",
+   "short": "M.Sc.",
+   "branch": "Faculty-of-Science/MSc-Physics",
+   "semesters": {
+    "1": [
+     {
+      "p": "Faculty-of-Science/MSc-Physics/Sem1/PHMSMJ1005_Quantum-Mechanics",
+      "c": "PHMSMJ1005"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Physics/Sem1/PHMSMJ1006_Statistical-Mechanics",
+      "c": "PHMSMJ1006"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Physics/Sem1/PHMSMJ1P05_General-Lab-I",
+      "c": "PHMSMJ1P05"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Physics/Sem1/PHMSMJ1D05_Dissertation-Phase-I",
+      "c": "PHMSMJ1D05"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Physics/Electives/PHMSMJ1E11_Atomic-Molecular-and-Laser-Spectroscopy-A",
+      "c": "PHMSMJ1E11"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Physics/Electives/PHMSMJ1E12_Physics-of-Lasers-and-Laser-Applications",
+      "c": "PHMSMJ1E12"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Physics/Sem1/PHMSMJ1P11_Atomic-Molecular-and-Laser-Spectroscopy-Lab-A",
+      "c": "PHMSMJ1P11"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Physics/Electives/PHMSMJ1E21_Condensed-Matter-Physics-A",
+      "c": "PHMSMJ1E21"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Physics/Electives/PHMSMJ1E22_Physics-of-Nanomaterials",
+      "c": "PHMSMJ1E22"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Physics/Sem1/PHMSMJ1P21_Condensed-Matter-Physics-Lab-A",
+      "c": "PHMSMJ1P21"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Physics/Electives/PHMSMJ1E31_Nuclear-Physics-A",
+      "c": "PHMSMJ1E31"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Physics/Electives/PHMSMJ1E33_Hadron-Physics",
+      "c": "PHMSMJ1E33"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Physics/Sem1/PHMSMJ1P31_Nuclear-Physics-Lab-A",
+      "c": "PHMSMJ1P31"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Physics/Electives/PHMSMJ1E32_Particle-Physics-A",
+      "c": "PHMSMJ1E32"
+     }
+    ],
+    "2": [
+     {
+      "p": "Faculty-of-Science/MSc-Physics/Sem2/PHMSMJ2005_Computational-Physics-with-AI-Tools",
+      "c": "PHMSMJ2005"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Physics/Sem2/PHMSMJ2P06_Computational-Physics-Lab",
+      "c": "PHMSMJ2P06"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Physics/Sem2/PHMSMJ2P05_General-Lab-II",
+      "c": "PHMSMJ2P05"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Physics/Sem2/PHMSMJ2D06_Dissertation-Phase-II",
+      "c": "PHMSMJ2D06"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Physics/Electives/PHMSMJ2E11_Atomic-Molecular-and-Laser-Spectroscopy-B",
+      "c": "PHMSMJ2E11"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Physics/Electives/PHMSMJ2E12_Nonlinear-Optics-and-Spectroscopy",
+      "c": "PHMSMJ2E12"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Physics/Sem2/PHMSMJ2P11_Atomic-Molecular-and-Laser-Spectroscopy-Lab-B",
+      "c": "PHMSMJ2P11"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Physics/Electives/PHMSMJ2E21_Condensed-Matter-Physics-B",
+      "c": "PHMSMJ2E21"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Physics/Electives/PHMSMJ2E22_Soft-Matter-Physics",
+      "c": "PHMSMJ2E22"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Physics/Sem2/PHMSMJ2P21_Condensed-Matter-Physics-Lab-B",
+      "c": "PHMSMJ2P21"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Physics/Electives/PHMSMJ2E31_Nuclear-Physics-B",
+      "c": "PHMSMJ2E31"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Physics/Electives/PHMSMJ2E33_Quantum-Field-Theory",
+      "c": "PHMSMJ2E33"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Physics/Sem2/PHMSMJ2P31_Nuclear-Physics-Lab-B",
+      "c": "PHMSMJ2P31"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Physics/Electives/PHMSMJ2E32_Particle-Physics-B",
+      "c": "PHMSMJ2E32"
+     }
+    ]
+   },
+   "official": [
+    "Faculty-of-Science/MSc-Physics/_Curriculum/Official/MSc_Physics-one-year_Curriculum.pdf",
+    "Faculty-of-Science/MSc-Physics/_Curriculum/Official/MSc_Physics-one-year_Syllabus.pdf"
+   ],
+   "published": true,
+   "note": "M.Sc. Physics (one year). Electives are listed in the semester they are offered; each sits once in the branch's Electives folder."
+  },
+  {
+   "id": "msc-stats",
+   "degree": "M.Sc.",
+   "name": "Statistics",
+   "short": "M.Sc.",
+   "branch": "Faculty-of-Science/MSc-Statistics",
+   "semesters": {
+    "1": [
+     {
+      "p": "Faculty-of-Science/MSc-Statistics/Sem1/STMSMJ1005_Real-Analysis-and-Linear-Algebra",
+      "c": "STMSMJ1005"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Statistics/Sem1/STMSMJ1006_Probability-Theory",
+      "c": "STMSMJ1006"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Statistics/Sem1/STMSMJ1007_Advanced-Sampling-Theory",
+      "c": "STMSMJ1007"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Statistics/Electives/STMSMJ1E01_Order-Statistics-and-Nonparametric-Inference",
+      "c": "STMSMJ1E01"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Statistics/Electives/STMSMJ1E02_Time-Series-Analysis-and-Forecasting",
+      "c": "STMSMJ1E02"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Statistics/Electives/STMSMJ1E03_Reliability-Theory-and-Survival-Analysis",
+      "c": "STMSMJ1E03"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Statistics/Electives/STMSMJ1E04_Paper-Writing-and-Research-with-AI-Tools",
+      "c": "STMSMJ1E04"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Statistics/Sem1/STMSMJ1D05_Dissertation-Phase-I",
+      "c": "STMSMJ1D05"
+     }
+    ],
+    "2": [
+     {
+      "p": "Faculty-of-Science/MSc-Statistics/Sem2/STMSMJ2005_Decision-Theory-and-Bayesian-Inference",
+      "c": "STMSMJ2005"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Statistics/Sem2/STMSMJ2006_Advanced-Design-of-Experiments",
+      "c": "STMSMJ2006"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Statistics/Electives/STMSMJ2E01_Statistical-Computing-with-SPSS",
+      "c": "STMSMJ2E01"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Statistics/Sem2/STMSMJ2P05_Lab-based-on-Statistical-Computing-with-SPSS",
+      "c": "STMSMJ2P05"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Statistics/Electives/STMSMJ2E02_Statistical-Computing-with-R",
+      "c": "STMSMJ2E02"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Statistics/Sem2/STMSMJ2P06_Lab-based-on-Statistical-Computing-with-R",
+      "c": "STMSMJ2P06"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Statistics/Electives/STMSMJ2E03_Statistical-Computing-with-Python",
+      "c": "STMSMJ2E03"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Statistics/Sem2/STMSMJ2P07_Lab-based-on-Statistical-Computing-with-Python",
+      "c": "STMSMJ2P07"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Statistics/Electives/STMSMJ2E04_Statistical-Computing-with-MINITAB",
+      "c": "STMSMJ2E04"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Statistics/Sem2/STMSMJ2E08_Lab-based-on-Statistical-Computing-with-MINITAB",
+      "c": "STMSMJ2E08"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Statistics/Electives/STMSMJ2E05_Probability-Distributions",
+      "c": "STMSMJ2E05"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Statistics/Electives/STMSMJ2E06_Applied-Stochastic-Process",
+      "c": "STMSMJ2E06"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Statistics/Electives/STMSMJ2E07_Linear-Models-and-Econometric-Methods",
+      "c": "STMSMJ2E07"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Statistics/Sem2/STMSMJ2D06_Dissertation-Phase-II",
+      "c": "STMSMJ2D06"
+     }
+    ]
+   },
+   "official": [
+    "Faculty-of-Science/MSc-Statistics/_Curriculum/Official/MSc_Statistics_Syllabus.pdf"
+   ],
+   "published": true,
+   "note": "M.Sc. Statistics, course structure effective 2026-27. Electives are listed in the semester they are offered; each sits once in the branch's Electives folder."
+  },
+  {
+   "id": "msc-ds",
+   "degree": "M.Sc.",
+   "name": "Data Science",
+   "short": "M.Sc.",
+   "branch": "Faculty-of-Science/MSc-Data-Science",
+   "semesters": {
+    "1": [
+     {
+      "p": "Faculty-of-Science/MSc-Data-Science/Sem1/DSMSMJ1005_Regression-Analysis-and-Predictive-Modeling",
+      "c": "DSMSMJ1005"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Data-Science/Sem1/DSMSMJ1006_Big-Data-Analytics",
+      "c": "DSMSMJ1006"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Data-Science/Sem1/DSMSMJ1007_Advanced-Machine-Learning",
+      "c": "DSMSMJ1007"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Data-Science/Electives/DSMSMJ1E01_Probability-and-Probability-Distributions",
+      "c": "DSMSMJ1E01"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Data-Science/Electives/DSMSMJ1E02_Time-Series-Analysis-and-Forecasting",
+      "c": "DSMSMJ1E02"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Data-Science/Electives/DSMSMJ1E03_Matrix-Computation-and-Machine-Learning",
+      "c": "DSMSMJ1E03"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Data-Science/Electives/DSMSMJ1E04_Paper-Writing-and-Research-with-AI-Tools",
+      "c": "DSMSMJ1E04"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Data-Science/Sem1/DSMSMJ1D05_Dissertation-Phase-I",
+      "c": "DSMSMJ1D05"
+     }
+    ],
+    "2": [
+     {
+      "p": "Faculty-of-Science/MSc-Data-Science/Sem2/DSMSMJ2005_Database-Management-System",
+      "c": "DSMSMJ2005"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Data-Science/Sem2/DSMSMJ2006_Artificial-Neural-Networks",
+      "c": "DSMSMJ2006"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Data-Science/Electives/DSMSMJ2E01_Statistical-Computing-with-SPSS",
+      "c": "DSMSMJ2E01"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Data-Science/Sem2/DSMSMJ2P05_Lab-based-on-Statistical-Computing-with-SPSS",
+      "c": "DSMSMJ2P05"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Data-Science/Electives/DSMSMJ2E02_Statistical-Computing-with-R",
+      "c": "DSMSMJ2E02"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Data-Science/Sem2/DSMSMJ2P06_Lab-based-on-Statistical-Computing-with-R",
+      "c": "DSMSMJ2P06"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Data-Science/Electives/DSMSMJ2E03_Statistical-Computing-with-Python",
+      "c": "DSMSMJ2E03"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Data-Science/Sem2/DSMSMJ2P07_Lab-based-on-Statistical-Computing-with-Python",
+      "c": "DSMSMJ2P07"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Data-Science/Electives/DSMSMJ2E04_Statistical-Computing-with-MINITAB",
+      "c": "DSMSMJ2E04"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Data-Science/Sem2/DSMSMJ2E08_Lab-based-on-Statistical-Computing-with-MINITAB",
+      "c": "DSMSMJ2E08"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Data-Science/Electives/DSMSMJ2E05_Fuzzy-Logic-and-Intelligent-Methods",
+      "c": "DSMSMJ2E05"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Data-Science/Electives/DSMSMJ2E06_Marketing-Research-and-Analytics",
+      "c": "DSMSMJ2E06"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Data-Science/Electives/DSMSMJ2E07_Image-Analysis-with-R",
+      "c": "DSMSMJ2E07"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Data-Science/Sem2/DSMSMJ2D06_Dissertation-Phase-II",
+      "c": "DSMSMJ2D06"
+     }
+    ]
+   },
+   "official": [
+    "Faculty-of-Science/MSc-Data-Science/_Curriculum/Official/MSc_Data-Science_Syllabus.pdf"
+   ],
+   "published": true,
+   "note": "M.Sc. Data Science, course structure effective B.o.S. 14.05.2026. Electives are listed in the semester they are offered; each sits once in the branch's Electives folder."
+  },
+  {
+   "id": "msc-museology",
+   "degree": "M.Sc.",
+   "name": "Museology",
+   "short": "M.Sc.",
+   "branch": "Faculty-of-Life-Sciences/MSc-Museology",
+   "semesters": {
+    "1": [
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Museology/Sem1/MUM1101_History-and-Development-of-Museum-and-Museology",
+      "c": "MUM1101"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Museology/Sem1/MUM1102_Preservation-and-Conservation-of-Natural-History-Collections",
+      "c": "MUM1102"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Museology/Sem1/MUM1103_Introduction-to-Archeology-and-History",
+      "c": "MUM1103"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Museology/Sem1/MUM1104_Museum-Architecture",
+      "c": "MUM1104"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Museology/Sem1/MUM1171_Preservation-of-Natural-History-Specimens",
+      "c": "MUM1171"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Museology/Sem1/MUM1172_Audio-Visual-Techniques-used-in-museums",
+      "c": "MUM1172"
+     }
+    ],
+    "2": [
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Museology/Sem2/MUM2101_Museum-Exhibition-Display-and-Evaluation",
+      "c": "MUM2101"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Museology/Sem2/MUM2102_Introduction-to-Natural-History-and-History-of-Art",
+      "c": "MUM2102"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Museology/Sem2/MUM2103_Museum-Research-andPublication",
+      "c": "MUM2103"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Museology/Sem2/MUM2104_Heritage-Tourism-and-Museums",
+      "c": "MUM2104"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Museology/Sem2/MUM2171_Field-Trip-and-Field-Collection",
+      "c": "MUM2171"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Museology/Sem2/MUM2172_Museum-Display-and-Exhibition",
+      "c": "MUM2172"
+     }
+    ],
+    "3": [
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Museology/Sem3/MUM3101_Museum-Communication-Interpretation-and-Education",
+      "c": "MUM3101"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Museology/Sem3/MUM3102_Conservation-And-Preservation-Of-Cultural-Properties",
+      "c": "MUM3102"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Museology/Sem3/MUM3103_Museum-Management-And-Administration",
+      "c": "MUM3103"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Museology/Sem3/MUM3171_Conservation-of-Cultural-Property",
+      "c": "MUM3171"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Museology/Sem3/MUM3172_Seminar-I",
+      "c": "MUM3172"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Museology/Electives/MUM3091_Preservation-Techniques-in-Bio-Spe",
+      "c": "MUM3091"
+     }
+    ],
+    "4": [
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Museology/Sem4/MUM4101_Intangible-Heritage",
+      "c": "MUM4101"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Museology/Sem4/MUM4102_Museum-Marketing-And-Public-Relation",
+      "c": "MUM4102"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Museology/Sem4/MUM4103_Museum-collection-and-Documentation",
+      "c": "MUM4103"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Museology/Sem4/MUM4171_Museum-Documentation-Technique-and-Environmental-Monitoring",
+      "c": "MUM4171"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Museology/Sem4/MUM4172_Seminar-II",
+      "c": "MUM4172"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Museology/Sem4/MUM4173_Project-work-Dissertation",
+      "c": "MUM4173"
+     }
+    ]
+   },
+   "official": [
+    "Faculty-of-Life-Sciences/MSc-Museology/_Curriculum/Official/MSc_Museology_Curriculum.pdf",
+    "Faculty-of-Life-Sciences/MSc-Museology/_Curriculum/Official/MSc_Museology_Syllabus.pdf"
+   ],
+   "published": true,
+   "note": "M.Sc. Museology, course structure effective 2019. Electives are listed in the semester they are offered; each sits once in the branch's Electives folder."
+  },
+  {
+   "id": "msc-wildlife",
+   "degree": "M.Sc.",
+   "name": "Wildlife Science",
+   "short": "M.Sc.",
+   "branch": "Faculty-of-Life-Sciences/MSc-Wildlife-Science",
+   "semesters": {
+    "1": [
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Wildlife-Science/Sem1/WLM1001_Phytology",
+      "c": "WLM1001"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Wildlife-Science/Sem1/WLM1002_Mammalogy",
+      "c": "WLM1002"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Wildlife-Science/Sem1/WLM1003_Ornithology",
+      "c": "WLM1003"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Wildlife-Science/Electives/WLM1004_Amphibians",
+      "c": "WLM1004"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Wildlife-Science/Electives/WLM1005_Reptiles",
+      "c": "WLM1005"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Wildlife-Science/Sem1/WLM1070_Computer-Exercises",
+      "c": "WLM1070"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Wildlife-Science/Sem1/WLM1071_Field-Exercises",
+      "c": "WLM1071"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Wildlife-Science/Sem1/WLM1072_Assingements",
+      "c": "WLM1072"
+     }
+    ],
+    "2": [
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Wildlife-Science/Sem2/WLM2001_Ecosystem-and-Community-Ecology",
+      "c": "WLM2001"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Wildlife-Science/Sem2/WLM2002_Population-and-Conservation-Biology",
+      "c": "WLM2002"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Wildlife-Science/Sem2/WLM2003_Quantitative-Techniques",
+      "c": "WLM2003"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Wildlife-Science/Electives/WLM2004_Wildlife-Legislation",
+      "c": "WLM2004"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Wildlife-Science/Electives/WLM2005_Wildlife-Conservation",
+      "c": "WLM2005"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Wildlife-Science/Sem2/WLM2070_Computer-Exercises",
+      "c": "WLM2070"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Wildlife-Science/Sem2/WLM2071_Field-Exercises",
+      "c": "WLM2071"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Wildlife-Science/Sem2/WLM2072_Assingements",
+      "c": "WLM2072"
+     }
+    ],
+    "3": [
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Wildlife-Science/Sem3/WLM3001_Wildlife-Management",
+      "c": "WLM3001"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Wildlife-Science/Sem3/WLM3002_Animal-Behaviour",
+      "c": "WLM3002"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Wildlife-Science/Sem3/WLM3003_Biostatistics",
+      "c": "WLM3003"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Wildlife-Science/Electives/WLM3004_Remote-Sensing-and-GIS-Techniques",
+      "c": "WLM3004"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Wildlife-Science/Electives/WLM3005_Wildlife-Trade",
+      "c": "WLM3005"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Wildlife-Science/Sem3/WLM3071_Lab-Exercises",
+      "c": "WLM3071"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Wildlife-Science/Electives/WLM3091_Wildlife-Conservation-in-India",
+      "c": "WLM3091"
+     }
+    ],
+    "4": [
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Wildlife-Science/Sem4/WLM4071_Seminar",
+      "c": "WLM4071"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Wildlife-Science/Sem4/WLM4072_Synopsis-Writing",
+      "c": "WLM4072"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Wildlife-Science/Sem4/WLM4073_Dissertation",
+      "c": "WLM4073"
+     },
+     {
+      "p": "Faculty-of-Life-Sciences/MSc-Wildlife-Science/Sem4/WLM4074_Viva-Voce",
+      "c": "WLM4074"
+     }
+    ]
+   },
+   "official": [
+    "Faculty-of-Life-Sciences/MSc-Wildlife-Science/_Curriculum/Official/MSc_Wildlife-Science_Curriculum.pdf",
+    "Faculty-of-Life-Sciences/MSc-Wildlife-Science/_Curriculum/Official/MSc_Wildlife-Science_Syllabus.pdf"
+   ],
+   "published": true,
+   "note": "M.Sc. Wildlife Science. Electives are listed in the semester they are offered; each sits once in the branch's Electives folder."
   }
  ],
  "courses": {
@@ -19429,20 +20913,6 @@
    "title": "Web Based Programming",
    "codes": [
     "CAMS2E09"
-   ],
-   "be": [],
-   "old": [],
-   "progs": {
-    "mca": [
-     2
-    ]
-   },
-   "kind": "elective"
-  },
-  "Faculty-of-Science/MCA/Electives/STM4091_Applied-Statistics": {
-   "title": "Applied Statistics",
-   "codes": [
-    "STM4091"
    ],
    "be": [],
    "old": [],
@@ -45063,6 +46533,4405 @@
     ]
    },
    "kind": "elective"
+  },
+  "Faculty-of-Science/MSc-Operations-Research/Sem1/ORMSMJ1005_Advanced-Linear-Programming": {
+   "title": "Advanced Linear Programming",
+   "codes": [
+    "ORMSMJ1005"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-or": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Operations-Research/Sem1/ORMSMJ1006_Inventory-and-Warehouse-Management": {
+   "title": "Inventory and Warehouse Management",
+   "codes": [
+    "ORMSMJ1006"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-or": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Operations-Research/Sem1/ORMSMJ1007_Non-Linear-Optimization": {
+   "title": "Non-Linear Optimization",
+   "codes": [
+    "ORMSMJ1007"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-or": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Operations-Research/Electives/ORMSMJ1E01_Reliability-and-Maintenance-Theory": {
+   "title": "Reliability and Maintenance Theory",
+   "codes": [
+    "ORMSMJ1E01"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-or": [
+     1
+    ]
+   },
+   "kind": "elective",
+   "pool": "Elective"
+  },
+  "Faculty-of-Science/MSc-Operations-Research/Electives/ORMSMJ1E02_Matrix-Computation-and-Machine-Learning": {
+   "title": "Matrix Computation and Machine Learning",
+   "codes": [
+    "ORMSMJ1E02"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-or": [
+     1
+    ]
+   },
+   "kind": "elective",
+   "pool": "Elective"
+  },
+  "Faculty-of-Science/MSc-Operations-Research/Electives/ORMSMJ1E03_Paper-Writing-and-Research-with-AI-Tools": {
+   "title": "Paper Writing and Research with AI Tools",
+   "codes": [
+    "ORMSMJ1E03"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-or": [
+     1
+    ]
+   },
+   "kind": "elective",
+   "pool": "Elective"
+  },
+  "Faculty-of-Science/MSc-Operations-Research/Sem1/ORMSMJ1D05_Dissertation-Phase-I": {
+   "title": "Dissertation Phase-I",
+   "codes": [
+    "ORMSMJ1D05"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-or": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Operations-Research/Sem2/ORMSMJ2005_Network-Flows-and-Dynamic-Programming": {
+   "title": "Network Flows and Dynamic Programming",
+   "codes": [
+    "ORMSMJ2005"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-or": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Operations-Research/Sem2/ORMSMJ2006_Total-Quality-and-Supply-Chain-Management": {
+   "title": "Total Quality & Supply Chain Management",
+   "codes": [
+    "ORMSMJ2006"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-or": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Operations-Research/Electives/ORMSMJ2E01_Statistical-Computing-with-SPSS": {
+   "title": "Statistical Computing with SPSS",
+   "codes": [
+    "ORMSMJ2E01"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-or": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "Elective"
+  },
+  "Faculty-of-Science/MSc-Operations-Research/Sem2/ORMSMJ2P05_Lab-based-on-Statistical-Computing-with-SPSS": {
+   "title": "Lab based on Statistical Computing with SPSS",
+   "codes": [
+    "ORMSMJ2P05"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-or": [
+     2
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Science/MSc-Operations-Research/Electives/ORMSMJ2E02_Statistical-Computing-with-R": {
+   "title": "Statistical Computing with R",
+   "codes": [
+    "ORMSMJ2E02"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-or": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "Elective"
+  },
+  "Faculty-of-Science/MSc-Operations-Research/Sem2/ORMSMJ2P06_Lab-based-on-Statistical-Computing-with-R": {
+   "title": "Lab based on Statistical Computing with R",
+   "codes": [
+    "ORMSMJ2P06"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-or": [
+     2
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Science/MSc-Operations-Research/Electives/ORMSMJ2E03_Statistical-Computing-with-Python": {
+   "title": "Statistical Computing with Python",
+   "codes": [
+    "ORMSMJ2E03"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-or": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "Elective"
+  },
+  "Faculty-of-Science/MSc-Operations-Research/Sem2/ORMSMJ2P07_Lab-based-on-Statistical-Computing-with-Python": {
+   "title": "Lab based on Statistical Computing with Python",
+   "codes": [
+    "ORMSMJ2P07"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-or": [
+     2
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Science/MSc-Operations-Research/Electives/ORMSMJ2E04_Statistical-Computing-with-MINITAB": {
+   "title": "Statistical Computing with MINITAB",
+   "codes": [
+    "ORMSMJ2E04"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-or": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "Elective"
+  },
+  "Faculty-of-Science/MSc-Operations-Research/Sem2/ORMSMJ2P08_Lab-based-on-Statistical-Computing-with-MINITAB": {
+   "title": "Lab based on Statistical Computing with MINITAB",
+   "codes": [
+    "ORMSMJ2P08"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-or": [
+     2
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Science/MSc-Operations-Research/Electives/ORMSMJ2E05_Fuzzy-Logic-and-Intelligent-Methods": {
+   "title": "Fuzzy Logic and Intelligent Methods",
+   "codes": [
+    "ORMSMJ2E05"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-or": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "Elective"
+  },
+  "Faculty-of-Science/MSc-Operations-Research/Electives/ORMSMJ2E06_Applied-Stochastic-Process": {
+   "title": "Applied Stochastic Process",
+   "codes": [
+    "ORMSMJ2E06"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-or": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "Elective"
+  },
+  "Faculty-of-Science/MSc-Operations-Research/Sem2/ORMSMJ2D06_Dissertation-Phase-II": {
+   "title": "Dissertation Phase-II",
+   "codes": [
+    "ORMSMJ2D06"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-or": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Biodiversity/Sem1/BDM1001_Floral-Diversity": {
+   "title": "Floral Diversity",
+   "codes": [
+    "BDM1001"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-biodiversity": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Biodiversity/Sem1/BDM1002_Mammalian-Diversity": {
+   "title": "Mammalian Diversity",
+   "codes": [
+    "BDM1002"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-biodiversity": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Biodiversity/Sem1/BDM1003_Avian-Diversity": {
+   "title": "Avian Diversity",
+   "codes": [
+    "BDM1003"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-biodiversity": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Biodiversity/Electives/BDM1004_Amphibian-Diversity": {
+   "title": "Amphibian Diversity",
+   "codes": [
+    "BDM1004"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-biodiversity": [
+     1
+    ]
+   },
+   "kind": "elective",
+   "pool": "Open Elective"
+  },
+  "Faculty-of-Life-Sciences/MSc-Biodiversity/Electives/BDM1005_Reptilian-Diversity": {
+   "title": "Reptilian Diversity",
+   "codes": [
+    "BDM1005"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-biodiversity": [
+     1
+    ]
+   },
+   "kind": "elective",
+   "pool": "Open Elective"
+  },
+  "Faculty-of-Life-Sciences/MSc-Biodiversity/Sem1/BDM1070_Computer-Exercises": {
+   "title": "Computer Exercises",
+   "codes": [
+    "BDM1070"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-biodiversity": [
+     1
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Life-Sciences/MSc-Biodiversity/Sem1/BDM1071_Field-Exercises": {
+   "title": "Field Exercises",
+   "codes": [
+    "BDM1071"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-biodiversity": [
+     1
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Life-Sciences/MSc-Biodiversity/Sem1/BDM1072_Assignments": {
+   "title": "Assignments",
+   "codes": [
+    "BDM1072"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-biodiversity": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Biodiversity/Sem2/BDM2001_Ecosystem-and-Community-Ecology": {
+   "title": "Ecosystem & Community Ecology",
+   "codes": [
+    "BDM2001"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-biodiversity": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Biodiversity/Sem2/BDM2002_Population-and-Conservation-Biology": {
+   "title": "Population & Conservation Biology",
+   "codes": [
+    "BDM2002"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-biodiversity": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Biodiversity/Sem2/BDM2003_Quantitative-Techniques": {
+   "title": "Quantitative Techniques",
+   "codes": [
+    "BDM2003"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-biodiversity": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Biodiversity/Electives/BDM2004_Biodiversity-Legislation": {
+   "title": "Biodiversity Legislation",
+   "codes": [
+    "BDM2004"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-biodiversity": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "Open Elective"
+  },
+  "Faculty-of-Life-Sciences/MSc-Biodiversity/Electives/BDM2005_Biodiversity-Conservation": {
+   "title": "Biodiversity Conservation",
+   "codes": [
+    "BDM2005"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-biodiversity": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "Open Elective"
+  },
+  "Faculty-of-Life-Sciences/MSc-Biodiversity/Sem2/BDM2070_Computer-Exercises": {
+   "title": "Computer Exercises",
+   "codes": [
+    "BDM2070"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-biodiversity": [
+     2
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Life-Sciences/MSc-Biodiversity/Sem2/BDM2071_Field-Exercises": {
+   "title": "Field Exercises",
+   "codes": [
+    "BDM2071"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-biodiversity": [
+     2
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Life-Sciences/MSc-Biodiversity/Sem2/BDM2072_Assignments": {
+   "title": "Assignments",
+   "codes": [
+    "BDM2072"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-biodiversity": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Biodiversity/Sem3/BDM3001_Biodiversity-Management": {
+   "title": "Biodiversity Management",
+   "codes": [
+    "BDM3001"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-biodiversity": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Biodiversity/Sem3/BDM3002_Human-Biodiversity-Interface": {
+   "title": "Human Biodiversity Interface",
+   "codes": [
+    "BDM3002"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-biodiversity": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Biodiversity/Sem3/BDM3003_Biostatistics": {
+   "title": "Biostatistics",
+   "codes": [
+    "BDM3003"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-biodiversity": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Biodiversity/Electives/BDM3004_RS-and-GIS-Tech-in-Biodiversity-Studies": {
+   "title": "RS & GIS Tech. in Biodiversity Studies",
+   "codes": [
+    "BDM3004"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-biodiversity": [
+     3
+    ]
+   },
+   "kind": "elective",
+   "pool": "Open Elective"
+  },
+  "Faculty-of-Life-Sciences/MSc-Biodiversity/Electives/BDM3005_Biodiversity-Economics-and-Trade": {
+   "title": "Biodiversity Economics & Trade",
+   "codes": [
+    "BDM3005"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-biodiversity": [
+     3
+    ]
+   },
+   "kind": "elective",
+   "pool": "Open Elective"
+  },
+  "Faculty-of-Life-Sciences/MSc-Biodiversity/Sem3/BDM3071_Lab-Exercises": {
+   "title": "Lab Exercises",
+   "codes": [
+    "BDM3071"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-biodiversity": [
+     3
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Life-Sciences/MSc-Biodiversity/Electives/BDM3091_Wildlife-Conservation-in-India": {
+   "title": "Wildlife Conservation in India",
+   "codes": [
+    "BDM3091"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-biodiversity": [
+     3
+    ]
+   },
+   "kind": "elective",
+   "pool": "Elective"
+  },
+  "Faculty-of-Life-Sciences/MSc-Biodiversity/Sem4/BDM4071_Seminar": {
+   "title": "Seminar",
+   "codes": [
+    "BDM4071"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-biodiversity": [
+     4
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Biodiversity/Sem4/BDM4072_Synopsis-Writing": {
+   "title": "Synopsis Writing",
+   "codes": [
+    "BDM4072"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-biodiversity": [
+     4
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Biodiversity/Sem4/BDM4073_Dissertation": {
+   "title": "Dissertation",
+   "codes": [
+    "BDM4073"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-biodiversity": [
+     4
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Biodiversity/Sem4/BDM4074_Viva-Voce": {
+   "title": "Viva-Voce",
+   "codes": [
+    "BDM4074"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-biodiversity": [
+     4
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem1/BYMLMJ1005_Analytical-Techniques-I": {
+   "title": "Analytical Techniques I",
+   "codes": [
+    "BYMLMJ1005"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-biotech": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem1/BYMLMJ1006_Cell-and-Molecular-Biology-I": {
+   "title": "Cell and Molecular Biology I",
+   "codes": [
+    "BYMLMJ1006"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-biotech": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem1/BYMLMJ1007_Genetics-and-Genetic-Engineering-I": {
+   "title": "Genetics and Genetic Engineering I",
+   "codes": [
+    "BYMLMJ1007"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-biotech": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem1/BYMLMJ1P05_Lab-Course-I": {
+   "title": "Lab Course I",
+   "codes": [
+    "BYMLMJ1P05"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-biotech": [
+     1
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Life-Sciences/MSc-Biotechnology/Electives/BYMLMJ1E01_Biochemistry-I": {
+   "title": "Biochemistry I",
+   "codes": [
+    "BYMLMJ1E01"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-biotech": [
+     1
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE*"
+  },
+  "Faculty-of-Life-Sciences/MSc-Biotechnology/Electives/BYMLMJ1E02_Immunology-I": {
+   "title": "Immunology I",
+   "codes": [
+    "BYMLMJ1E02"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-biotech": [
+     1
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE*"
+  },
+  "Faculty-of-Life-Sciences/MSc-Biotechnology/Electives/BYMLMJ1E03_Nanobiotechnology-I": {
+   "title": "Nanobiotechnology I",
+   "codes": [
+    "BYMLMJ1E03"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-biotech": [
+     1
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE*"
+  },
+  "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem2/BYMLMJ2005_Microbiology-and-Industrial-Applications": {
+   "title": "Microbiology and Industrial Applications",
+   "codes": [
+    "BYMLMJ2005"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-biotech": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem2/BYMLMJ2006_Immunotechnology-and-Molecular-Virology": {
+   "title": "Immunotechnology and Molecular Virology",
+   "codes": [
+    "BYMLMJ2006"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-biotech": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Biotechnology/Electives/BYMLMJ2E01_Genomics-and-Proteomics": {
+   "title": "Genomics and Proteomics",
+   "codes": [
+    "BYMLMJ2E01"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-biotech": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE*"
+  },
+  "Faculty-of-Life-Sciences/MSc-Biotechnology/Electives/BYMLMJ2E02_Bio-entrepreneurship": {
+   "title": "Bio-entrepreneurship",
+   "codes": [
+    "BYMLMJ2E02"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-biotech": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE*"
+  },
+  "Faculty-of-Life-Sciences/MSc-Biotechnology/Electives/BYMLMJ2E03_Bioprocess-Engineering-and-Technology": {
+   "title": "Bioprocess Engineering & Technology",
+   "codes": [
+    "BYMLMJ2E03"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-biotech": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE*"
+  },
+  "Faculty-of-Science/MSc-Industrial-Chemistry/Sem1/ICM1001_Transfer-Operations": {
+   "title": "Transfer Operations",
+   "codes": [
+    "ICM1001"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-indchem": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Industrial-Chemistry/Sem1/ICM1003_Advanced-Organic-Synthesis": {
+   "title": "Advanced Organic Synthesis",
+   "codes": [
+    "ICM1003"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-indchem": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Industrial-Chemistry/Sem1/ICM1005_Green-Chemistry": {
+   "title": "Green Chemistry",
+   "codes": [
+    "ICM1005"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-indchem": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Industrial-Chemistry/Sem1/ICM1006_Statistical-Methods-of-Data-Analysis": {
+   "title": "Statistical Methods of Data Analysis",
+   "codes": [
+    "ICM1006"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-indchem": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Industrial-Chemistry/Sem1/ICM1007_Design-of-Experiment": {
+   "title": "Design of Experiment",
+   "codes": [
+    "ICM1007"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-indchem": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Industrial-Chemistry/Sem1/ICM1008_Advance-Analytical-Techniques": {
+   "title": "Advance Analytical Techniques",
+   "codes": [
+    "ICM1008"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-indchem": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Industrial-Chemistry/Sem1/ICM1009_Separation-Technology": {
+   "title": "Separation Technology",
+   "codes": [
+    "ICM1009"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-indchem": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Industrial-Chemistry/Sem1/ICM1071_Industrial-Chemistry-Practical-I-Chemical-Engineering": {
+   "title": "Industrial Chemistry Practical-I (Chemical Engineering)",
+   "codes": [
+    "ICM1071"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-indchem": [
+     1
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Science/MSc-Industrial-Chemistry/Sem1/ICM1072_Industrial-Chemistry-Practical-II-Analytical-Techniques": {
+   "title": "Industrial Chemistry Practical-II (Analytical Techniques)",
+   "codes": [
+    "ICM1072"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-indchem": [
+     1
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Science/MSc-Industrial-Chemistry/Sem2/ICM2001_Unit-Operation-and-Process-Utilities": {
+   "title": "Unit Operation & Process Utilities",
+   "codes": [
+    "ICM2001"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-indchem": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Industrial-Chemistry/Sem2/ICM2003_Organic-Chemical-Industries": {
+   "title": "Organic Chemical Industries",
+   "codes": [
+    "ICM2003"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-indchem": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Industrial-Chemistry/Sem2/ICM2004_Instrumental-Method-of-Analysis-II": {
+   "title": "Instrumental Method of Analysis-II",
+   "codes": [
+    "ICM2004"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-indchem": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Industrial-Chemistry/Sem2/ICM2005_Environmental-Chemistry": {
+   "title": "Environmental Chemistry",
+   "codes": [
+    "ICM2005"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-indchem": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Industrial-Chemistry/Sem2/ICM2006_Computational-Methods-of-Data-Analysis": {
+   "title": "Computational Methods of Data Analysis",
+   "codes": [
+    "ICM2006"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-indchem": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Industrial-Chemistry/Sem2/ICM2008_Stereochemical-and-Spectroscopic-Analysis": {
+   "title": "Stereochemical and Spectroscopic Analysis",
+   "codes": [
+    "ICM2008"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-indchem": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Industrial-Chemistry/Sem2/ICM2009_Nuclear-and-Photo-Chemistry": {
+   "title": "Nuclear and Photo Chemistry",
+   "codes": [
+    "ICM2009"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-indchem": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Industrial-Chemistry/Sem2/ICM2071_Industrial-Chemistry-Practical-I-Chemical-Engineering": {
+   "title": "Industrial Chemistry Practical - I (Chemical Engineering)",
+   "codes": [
+    "ICM2071"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-indchem": [
+     2
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Science/MSc-Industrial-Chemistry/Sem2/ICM2072_Industrial-Chemistry-Practical-II-Analytical-Techniques": {
+   "title": "Industrial Chemistry Practical II (Analytical Techniques)",
+   "codes": [
+    "ICM2072"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-indchem": [
+     2
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Science/MSc-Industrial-Chemistry/Sem3/ICM3001_Chemical-Reaction-Engineering": {
+   "title": "Chemical Reaction Engineering",
+   "codes": [
+    "ICM3001"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-indchem": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Industrial-Chemistry/Sem3/ICM3002_Pharmaceuticals-I": {
+   "title": "Pharmaceuticals - I",
+   "codes": [
+    "ICM3002"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-indchem": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Industrial-Chemistry/Sem3/ICM3004_Catalysis-and-Corrosion": {
+   "title": "Catalysis & Corrosion",
+   "codes": [
+    "ICM3004"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-indchem": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Industrial-Chemistry/Sem3/ICM3005_Process-Modelling-and-Simulations": {
+   "title": "Process Modelling and Simulations",
+   "codes": [
+    "ICM3005"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-indchem": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Industrial-Chemistry/Sem3/ICM3006_Metalloenzymes-and-Their-applications": {
+   "title": "Metalloenzymes and Their applications",
+   "codes": [
+    "ICM3006"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-indchem": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Industrial-Chemistry/Sem3/ICM3071_Industrial-Chemistry-Practical-I": {
+   "title": "Industrial Chemistry Practical – I",
+   "codes": [
+    "ICM3071"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-indchem": [
+     3
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Science/MSc-Industrial-Chemistry/Sem3/ICM3072_Industrial-Chemistry-Practical-II-Pharmaceuticals-Catalysis-and-Corrosion": {
+   "title": "Industrial Chemistry Practical – II (Pharmaceuticals / Catalysis & Corrosion)",
+   "codes": [
+    "ICM3072"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-indchem": [
+     3
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Science/MSc-Industrial-Chemistry/Sem4/ICM4001_Chemical-Reaction-Dynamics-and-Plant-Design": {
+   "title": "Chemical Reaction Dynamics and Plant Design",
+   "codes": [
+    "ICM4001"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-indchem": [
+     4
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Industrial-Chemistry/Sem4/ICM4002_Pharmaceuticals-II": {
+   "title": "Pharmaceuticals –II",
+   "codes": [
+    "ICM4002"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-indchem": [
+     4
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Industrial-Chemistry/Sem4/ICM4003_Polymer-and-Plastic-Technology": {
+   "title": "Polymer and Plastic Technology",
+   "codes": [
+    "ICM4003"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-indchem": [
+     4
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Industrial-Chemistry/Sem4/ICM4005_Chemistry-in-Nano-Science-and-Technology": {
+   "title": "Chemistry in Nano Science and Technology",
+   "codes": [
+    "ICM4005"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-indchem": [
+     4
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Industrial-Chemistry/Sem4/ICM4006_Metal-Catalysts-in-Industries": {
+   "title": "Metal Catalysts in Industries",
+   "codes": [
+    "ICM4006"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-indchem": [
+     4
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Industrial-Chemistry/Electives/ICM4013_Heterogeneous-Reaction-Engineering-Open-elective-of-Industrial-Chemistry-For-Students-of-Other": {
+   "title": "Heterogeneous Reaction Engineering (Open elective of Industrial Chemistry) (For Students of Other Departments)",
+   "codes": [
+    "ICM4013"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-indchem": [
+     4
+    ]
+   },
+   "kind": "elective",
+   "pool": "Open elective"
+  },
+  "Faculty-of-Science/MSc-Remote-Sensing/Sem1/RSMSMJ1005_Principles-of-Remote-Sensing": {
+   "title": "Principles of Remote Sensing",
+   "codes": [
+    "RSMSMJ1005"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-rs": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Remote-Sensing/Sem1/RSMSMJ1006_Geographical-Information-Systems": {
+   "title": "Geographical Information Systems",
+   "codes": [
+    "RSMSMJ1006"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-rs": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Remote-Sensing/Sem1/RSMSMJ1007_Digital-Image-Processing": {
+   "title": "Digital Image Processing",
+   "codes": [
+    "RSMSMJ1007"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-rs": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Remote-Sensing/Sem1/RSMSMJ1008_Geodesy-and-GNSS": {
+   "title": "Geodesy and GNSS",
+   "codes": [
+    "RSMSMJ1008"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-rs": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Remote-Sensing/Sem1/RSMSMJ1009_Microwave-Remote-Sensing": {
+   "title": "Microwave Remote Sensing",
+   "codes": [
+    "RSMSMJ1009"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-rs": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Remote-Sensing/Electives/RSMSMJ1E11_Hydrology-and-Geospatial-Applications": {
+   "title": "Hydrology and Geospatial Applications",
+   "codes": [
+    "RSMSMJ1E11"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-rs": [
+     1
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-1"
+  },
+  "Faculty-of-Science/MSc-Remote-Sensing/Electives/RSMSMJ1E12_Earth-s-Surface-Processes-and-Geospatial-Analysis": {
+   "title": "Earth's Surface Processes and Geospatial Analysis",
+   "codes": [
+    "RSMSMJ1E12"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-rs": [
+     1
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-1"
+  },
+  "Faculty-of-Science/MSc-Remote-Sensing/Electives/RSMSMJ1E13_Geosciences-and-Earth-Observation": {
+   "title": "Geosciences and Earth Observation",
+   "codes": [
+    "RSMSMJ1E13"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-rs": [
+     1
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-1"
+  },
+  "Faculty-of-Science/MSc-Remote-Sensing/Electives/RSMSMJ1E14_Earth-Observation-for-Atmospheric-Processes": {
+   "title": "Earth Observation for Atmospheric Processes",
+   "codes": [
+    "RSMSMJ1E14"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-rs": [
+     1
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-1"
+  },
+  "Faculty-of-Science/MSc-Remote-Sensing/Electives/RSMSMJ1E15_Oceanographic-Processes-and-Earth-Observation": {
+   "title": "Oceanographic Processes and Earth Observation",
+   "codes": [
+    "RSMSMJ1E15"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-rs": [
+     1
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-1"
+  },
+  "Faculty-of-Science/MSc-Remote-Sensing/Electives/RSMSMJ1E16_Earth-Observation-of-the-Biosphere": {
+   "title": "Earth Observation of the Biosphere",
+   "codes": [
+    "RSMSMJ1E16"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-rs": [
+     1
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-1"
+  },
+  "Faculty-of-Science/MSc-Remote-Sensing/Electives/RSMSMJ1E21_Research-Techniques-in-Thrust-Area-with-AI-ML-and-Cloud-Computing": {
+   "title": "Research Techniques in Thrust Area with AI/ML and Cloud Computing",
+   "codes": [
+    "RSMSMJ1E21"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-rs": [
+     1
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-2"
+  },
+  "Faculty-of-Science/MSc-Remote-Sensing/Electives/RSMSMJ1E22_Computer-Programming": {
+   "title": "Computer Programming",
+   "codes": [
+    "RSMSMJ1E22"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-rs": [
+     1
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-2"
+  },
+  "Faculty-of-Science/MSc-Remote-Sensing/Electives/RSMSMJ1E23_Statistics-in-Spatial-Science": {
+   "title": "Statistics in Spatial Science",
+   "codes": [
+    "RSMSMJ1E23"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-rs": [
+     1
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-2"
+  },
+  "Faculty-of-Science/MSc-Remote-Sensing/Sem1/RSMSMJ1P01_Integrated-Geospatial-Laboratory-I": {
+   "title": "Integrated Geospatial Laboratory-I",
+   "codes": [
+    "RSMSMJ1P01"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-rs": [
+     1
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Science/MSc-Remote-Sensing/Sem1/RSMSMJ1D05_Dissertation-Phase-I": {
+   "title": "Dissertation Phase-I",
+   "codes": [
+    "RSMSMJ1D05"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-rs": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Remote-Sensing/Sem2/RSMSMJ2005_Thermal-and-Hyperspectral-Remote-Sensing": {
+   "title": "Thermal and Hyperspectral Remote Sensing",
+   "codes": [
+    "RSMSMJ2005"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-rs": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Remote-Sensing/Sem2/RSMSMJ2006_UAV-based-Mapping-and-Photogrammetry": {
+   "title": "UAV-based Mapping and Photogrammetry",
+   "codes": [
+    "RSMSMJ2006"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-rs": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Remote-Sensing/Sem2/RSMSMJ2007_Digital-Terrain-Analysis": {
+   "title": "Digital Terrain Analysis",
+   "codes": [
+    "RSMSMJ2007"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-rs": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Remote-Sensing/Electives/RSMSMJ2E11_Integrated-Watershed-Management": {
+   "title": "Integrated Watershed Management",
+   "codes": [
+    "RSMSMJ2E11"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-rs": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-1"
+  },
+  "Faculty-of-Science/MSc-Remote-Sensing/Electives/RSMSMJ2E12_Natural-Hazards-and-Disaster-Management": {
+   "title": "Natural Hazards and Disaster Management",
+   "codes": [
+    "RSMSMJ2E12"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-rs": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-1"
+  },
+  "Faculty-of-Science/MSc-Remote-Sensing/Electives/RSMSMJ2E13_Planetary-Remote-Sensing": {
+   "title": "Planetary Remote Sensing",
+   "codes": [
+    "RSMSMJ2E13"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-rs": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-1"
+  },
+  "Faculty-of-Science/MSc-Remote-Sensing/Electives/RSMSMJ2E14_Global-Climate-Change": {
+   "title": "Global Climate Change",
+   "codes": [
+    "RSMSMJ2E14"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-rs": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-1"
+  },
+  "Faculty-of-Science/MSc-Remote-Sensing/Electives/RSMSMJ2E15_Geospatial-Applications-in-Urban-Planning": {
+   "title": "Geospatial Applications in Urban Planning",
+   "codes": [
+    "RSMSMJ2E15"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-rs": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-1"
+  },
+  "Faculty-of-Science/MSc-Remote-Sensing/Electives/RSMSMJ2E16_Geospatial-Applications-in-Agriculture": {
+   "title": "Geospatial Applications in Agriculture",
+   "codes": [
+    "RSMSMJ2E16"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-rs": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-1"
+  },
+  "Faculty-of-Science/MSc-Remote-Sensing/Electives/RSMSMJ2E17_Geospatial-Applications-in-Wildlife-and-Forestry": {
+   "title": "Geospatial Applications in Wildlife and Forestry",
+   "codes": [
+    "RSMSMJ2E17"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-rs": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-1"
+  },
+  "Faculty-of-Science/MSc-Remote-Sensing/Electives/RSMSMJ2E21_Python-for-Remote-Sensing": {
+   "title": "Python for Remote Sensing",
+   "codes": [
+    "RSMSMJ2E21"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-rs": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-1"
+  },
+  "Faculty-of-Science/MSc-Remote-Sensing/Electives/RSMSMJ2E22_Cloud-Computing-in-Geospatial-Studies": {
+   "title": "Cloud Computing in Geospatial Studies",
+   "codes": [
+    "RSMSMJ2E22"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-rs": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-1"
+  },
+  "Faculty-of-Science/MSc-Remote-Sensing/Electives/RSMSMJ2E23_Numerical-Modelling-for-Earth-Systems": {
+   "title": "Numerical Modelling for Earth Systems",
+   "codes": [
+    "RSMSMJ2E23"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-rs": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-1"
+  },
+  "Faculty-of-Science/MSc-Remote-Sensing/Electives/RSMSMJ2E24_Advanced-Microwave-Remote-Sensing": {
+   "title": "Advanced Microwave Remote Sensing",
+   "codes": [
+    "RSMSMJ2E24"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-rs": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-1"
+  },
+  "Faculty-of-Science/MSc-Remote-Sensing/Sem2/RSMSMJ2P02_Integrated-Geospatial-Laboratory-II": {
+   "title": "Integrated Geospatial Laboratory-II",
+   "codes": [
+    "RSMSMJ2P02"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-rs": [
+     2
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Science/MSc-Remote-Sensing/Sem2/RSMSMJ2D06_Dissertation-Phase-II": {
+   "title": "Dissertation Phase-II",
+   "codes": [
+    "RSMSMJ2D06"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-rs": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Chemistry/Sem1/CHMSMJ1005_Advanced-Inorganic-Chemistry": {
+   "title": "Advanced Inorganic Chemistry",
+   "codes": [
+    "CHMSMJ1005"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-chem": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Chemistry/Sem1/CHMSMJ1006_Advanced-Physical-Chemistry": {
+   "title": "Advanced Physical Chemistry",
+   "codes": [
+    "CHMSMJ1006"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-chem": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Chemistry/Sem1/CHMSMJ1007_Particle-Size-Surface-Area-Analysis-and-Inorganic-Spectroscopy": {
+   "title": "Particle Size, Surface Area Analysis and Inorganic Spectroscopy",
+   "codes": [
+    "CHMSMJ1007"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-chem": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Chemistry/Sem1/CHMSMJ1008_Organic-Photochemistry-and-Group-Theory": {
+   "title": "Organic Photochemistry and Group Theory",
+   "codes": [
+    "CHMSMJ1008"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-chem": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Chemistry/Electives/CHMSMJ1E11_Electroanalytical-Methods": {
+   "title": "Electroanalytical Methods",
+   "codes": [
+    "CHMSMJ1E11"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-chem": [
+     1
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-1"
+  },
+  "Faculty-of-Science/MSc-Chemistry/Electives/CHMSMJ1E12_Ion-exchange-Principles-Equilibria-and-Kinetics": {
+   "title": "Ion-exchange Principles, Equilibria and Kinetics",
+   "codes": [
+    "CHMSMJ1E12"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-chem": [
+     1
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-2"
+  },
+  "Faculty-of-Science/MSc-Chemistry/Electives/CHMSMJ1E21_Organo-Transition-Metal-Chemistry": {
+   "title": "Organo-Transition Metal Chemistry",
+   "codes": [
+    "CHMSMJ1E21"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-chem": [
+     1
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-1"
+  },
+  "Faculty-of-Science/MSc-Chemistry/Electives/CHMSMJ1E22_Metal-ions-in-Biological-Processes": {
+   "title": "Metal ions in Biological Processes",
+   "codes": [
+    "CHMSMJ1E22"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-chem": [
+     1
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-2"
+  },
+  "Faculty-of-Science/MSc-Chemistry/Electives/CHMSMJ1E31_Organic-Synthesis-I": {
+   "title": "Organic Synthesis-I",
+   "codes": [
+    "CHMSMJ1E31"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-chem": [
+     1
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-1"
+  },
+  "Faculty-of-Science/MSc-Chemistry/Electives/CHMSMJ1E32_Heterocyclic-Chemistry": {
+   "title": "Heterocyclic Chemistry",
+   "codes": [
+    "CHMSMJ1E32"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-chem": [
+     1
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-2"
+  },
+  "Faculty-of-Science/MSc-Chemistry/Electives/CHMSMJ1E41_Chemical-Dynamics-and-Surfactants": {
+   "title": "Chemical Dynamics and Surfactants",
+   "codes": [
+    "CHMSMJ1E41"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-chem": [
+     1
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-1"
+  },
+  "Faculty-of-Science/MSc-Chemistry/Electives/CHMSMJ1E42_Solid-State-Chemistry": {
+   "title": "Solid State Chemistry",
+   "codes": [
+    "CHMSMJ1E42"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-chem": [
+     1
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-2"
+  },
+  "Faculty-of-Science/MSc-Chemistry/Electives/CHMSMJ1999_Research-in-Chemistry-using-AI-Tools-Research-Techniques-in-Thrust-Area-with": {
+   "title": "Research in Chemistry using AI Tools (Research Techniques in Thrust Area with AI Tools)",
+   "codes": [
+    "CHMSMJ1999"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-chem": [
+     1
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-3"
+  },
+  "Faculty-of-Science/MSc-Chemistry/Sem1/CHMSMJ1D03_Dissertation-Phase-I-Seminar-Presentation-includes-Problem-Identification-Review-Literature-and-Work": {
+   "title": "Dissertation Phase-I (Seminar Presentation: includes Problem Identification, Review Literature and Work Plan)",
+   "codes": [
+    "CHMSMJ1D03"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-chem": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Chemistry/Sem2/CHMSMJ2005_Atomic-and-Molecular-Spectrometry": {
+   "title": "Atomic and Molecular Spectrometry",
+   "codes": [
+    "CHMSMJ2005"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-chem": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Chemistry/Sem2/CHMSMJ2006_Structural-Elucidation-of-Organic-Systems-by-Spectroscopic-Methods": {
+   "title": "Structural Elucidation of Organic Systems by Spectroscopic Methods",
+   "codes": [
+    "CHMSMJ2006"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-chem": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Chemistry/Electives/CHMSMJ2E11_Instrumental-Methods-of-Analysis": {
+   "title": "Instrumental Methods of Analysis",
+   "codes": [
+    "CHMSMJ2E11"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-chem": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-4"
+  },
+  "Faculty-of-Science/MSc-Chemistry/Electives/CHMSMJ2E12_Thermal-Methods-and-Supercritical-Fluid-Chromatography": {
+   "title": "Thermal Methods and Supercritical Fluid Chromatography",
+   "codes": [
+    "CHMSMJ2E12"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-chem": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-5"
+  },
+  "Faculty-of-Science/MSc-Chemistry/Sem2/CHMSMJ2P11_Analytical-Chemistry-Lab": {
+   "title": "Analytical Chemistry Lab",
+   "codes": [
+    "CHMSMJ2P11"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-chem": [
+     2
+    ]
+   },
+   "kind": "lab",
+   "pool": "DSE-6"
+  },
+  "Faculty-of-Science/MSc-Chemistry/Electives/CHMSMJ2E21_Supramolecular-Chemistry-and-its-Applications": {
+   "title": "Supramolecular Chemistry and its Applications",
+   "codes": [
+    "CHMSMJ2E21"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-chem": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-4"
+  },
+  "Faculty-of-Science/MSc-Chemistry/Electives/CHMSMJ2E22_Ligand-Field-and-Molecular-Orbital-Theory": {
+   "title": "Ligand Field and Molecular Orbital Theory",
+   "codes": [
+    "CHMSMJ2E22"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-chem": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-5"
+  },
+  "Faculty-of-Science/MSc-Chemistry/Sem2/CHMSMJ2P21_Inorganic-Chemistry-Lab": {
+   "title": "Inorganic Chemistry Lab",
+   "codes": [
+    "CHMSMJ2P21"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-chem": [
+     2
+    ]
+   },
+   "kind": "lab",
+   "pool": "DSE-6"
+  },
+  "Faculty-of-Science/MSc-Chemistry/Electives/CHMSMJ2E31_Organic-Synthesis-II": {
+   "title": "Organic Synthesis-II",
+   "codes": [
+    "CHMSMJ2E31"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-chem": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-4"
+  },
+  "Faculty-of-Science/MSc-Chemistry/Electives/CHMSMJ2E32_Chemistry-of-Natural-Products": {
+   "title": "Chemistry of Natural Products",
+   "codes": [
+    "CHMSMJ2E32"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-chem": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-5"
+  },
+  "Faculty-of-Science/MSc-Chemistry/Sem2/CHMSMJ2P31_Organic-Chemistry-Lab": {
+   "title": "Organic Chemistry Lab",
+   "codes": [
+    "CHMSMJ2P31"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-chem": [
+     2
+    ]
+   },
+   "kind": "lab",
+   "pool": "DSE-6"
+  },
+  "Faculty-of-Science/MSc-Chemistry/Electives/CHMSMJ2E41_Electrochemistry": {
+   "title": "Electrochemistry",
+   "codes": [
+    "CHMSMJ2E41"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-chem": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-4"
+  },
+  "Faculty-of-Science/MSc-Chemistry/Electives/CHMSMJ2E42_Statistical-Thermodynamics": {
+   "title": "Statistical Thermodynamics",
+   "codes": [
+    "CHMSMJ2E42"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-chem": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "DSE-5"
+  },
+  "Faculty-of-Science/MSc-Chemistry/Sem2/CHMSMJ2P41_Physical-Chemistry-Lab": {
+   "title": "Physical Chemistry Lab",
+   "codes": [
+    "CHMSMJ2P41"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-chem": [
+     2
+    ]
+   },
+   "kind": "lab",
+   "pool": "DSE-6"
+  },
+  "Faculty-of-Science/MSc-Chemistry/Sem2/CHMSMJ2D04_Dissertation-Phase-II-Dissertation-Cum-Presentation": {
+   "title": "Dissertation Phase-II (Dissertation-Cum-Presentation)",
+   "codes": [
+    "CHMSMJ2D04"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-chem": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Biochemistry/Sem1/BCM1001_Advanced-Molecular-Biology": {
+   "title": "Advanced Molecular Biology",
+   "codes": [
+    "BCM1001"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-biochem": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Biochemistry/Sem1/BCM1002_Metabolism-and-It-s-Integration": {
+   "title": "Metabolism and It's Integration",
+   "codes": [
+    "BCM1002"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-biochem": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Biochemistry/Sem1/BCM1071_Laboratory-I": {
+   "title": "Laboratory-I",
+   "codes": [
+    "BCM1071"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-biochem": [
+     1
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Life-Sciences/MSc-Biochemistry/Sem1/BCM1072_Laboratory-II": {
+   "title": "Laboratory-II",
+   "codes": [
+    "BCM1072"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-biochem": [
+     1
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Life-Sciences/MSc-Biochemistry/Electives/BCM1003_Biotechnology-I": {
+   "title": "Biotechnology-I",
+   "codes": [
+    "BCM1003"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-biochem": [
+     1
+    ]
+   },
+   "kind": "elective",
+   "pool": "Optional Course"
+  },
+  "Faculty-of-Life-Sciences/MSc-Biochemistry/Electives/BCM1005_Molecular-Toxicology": {
+   "title": "Molecular Toxicology",
+   "codes": [
+    "BCM1005"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-biochem": [
+     1
+    ]
+   },
+   "kind": "elective",
+   "pool": "Optional Course"
+  },
+  "Faculty-of-Life-Sciences/MSc-Biochemistry/Electives/BCM1004_Molecular-Cell-Biology-I": {
+   "title": "Molecular Cell Biology-I",
+   "codes": [
+    "BCM1004"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-biochem": [
+     1
+    ]
+   },
+   "kind": "elective",
+   "pool": "Optional Course"
+  },
+  "Faculty-of-Life-Sciences/MSc-Biochemistry/Electives/BCM1006_Endocrinology": {
+   "title": "Endocrinology",
+   "codes": [
+    "BCM1006"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-biochem": [
+     1
+    ]
+   },
+   "kind": "elective",
+   "pool": "Optional Course"
+  },
+  "Faculty-of-Life-Sciences/MSc-Biochemistry/Sem2/BCM2003_Advanced-Enzymology": {
+   "title": "Advanced Enzymology",
+   "codes": [
+    "BCM2003"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-biochem": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Biochemistry/Sem2/BCM2004_Molecular-Immunology-I": {
+   "title": "Molecular Immunology-I",
+   "codes": [
+    "BCM2004"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-biochem": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Biochemistry/Sem2/BCM2071_Laboratory-III": {
+   "title": "Laboratory-III",
+   "codes": [
+    "BCM2071"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-biochem": [
+     2
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Life-Sciences/MSc-Biochemistry/Sem2/BCM2072_Laboratory-IV": {
+   "title": "Laboratory-IV",
+   "codes": [
+    "BCM2072"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-biochem": [
+     2
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Life-Sciences/MSc-Biochemistry/Electives/BCM2001_Biotechnology-II": {
+   "title": "Biotechnology-II",
+   "codes": [
+    "BCM2001"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-biochem": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "Optional Course"
+  },
+  "Faculty-of-Life-Sciences/MSc-Biochemistry/Electives/BCM2005_Neuro-biochemistry": {
+   "title": "Neuro-biochemistry",
+   "codes": [
+    "BCM2005"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-biochem": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "Optional Course"
+  },
+  "Faculty-of-Life-Sciences/MSc-Biochemistry/Electives/BCM2002_Molecular-Cell-Biology-II": {
+   "title": "Molecular Cell Biology-II",
+   "codes": [
+    "BCM2002"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-biochem": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "Optional Course"
+  },
+  "Faculty-of-Life-Sciences/MSc-Biochemistry/Electives/BCM2006_Diagnostic-Biochemistry": {
+   "title": "Diagnostic Biochemistry",
+   "codes": [
+    "BCM2006"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-biochem": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "Optional Course"
+  },
+  "Faculty-of-Life-Sciences/MSc-Biochemistry/Sem3/BCM3001_Microbiology": {
+   "title": "Microbiology",
+   "codes": [
+    "BCM3001"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-biochem": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Biochemistry/Sem3/BCM3002_Bio-energetics": {
+   "title": "Bio-energetics",
+   "codes": [
+    "BCM3002"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-biochem": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Biochemistry/Sem3/BCM3003_Molecular-Immunology-II": {
+   "title": "Molecular Immunology-II",
+   "codes": [
+    "BCM3003"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-biochem": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Biochemistry/Sem3/BCM3004_Protein-and-Proteomics": {
+   "title": "Protein and Proteomics",
+   "codes": [
+    "BCM3004"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-biochem": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Biochemistry/Sem3/BCM3005_Molecular-Genetics": {
+   "title": "Molecular Genetics",
+   "codes": [
+    "BCM3005"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-biochem": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Biochemistry/Sem3/BCM3071_Protocol-Development": {
+   "title": "Protocol Development",
+   "codes": [
+    "BCM3071"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-biochem": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Biochemistry/Sem4/BCM4001_Bioinformatics-and-Biotechniques": {
+   "title": "Bioinformatics and Biotechniques",
+   "codes": [
+    "BCM4001"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-biochem": [
+     4
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Biochemistry/Sem4/BCM4002_Plant-Biochemistry": {
+   "title": "Plant Biochemistry",
+   "codes": [
+    "BCM4002"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-biochem": [
+     4
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Biochemistry/Sem4/BCM4003_Poster": {
+   "title": "Poster",
+   "codes": [
+    "BCM4003"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-biochem": [
+     4
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Biochemistry/Sem4/BCM4071_Seminar": {
+   "title": "Seminar",
+   "codes": [
+    "BCM4071"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-biochem": [
+     4
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Biochemistry/Sem4/BCM4072_Research-Project": {
+   "title": "Research Project",
+   "codes": [
+    "BCM4072"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-biochem": [
+     4
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Physics/Sem1/PHMSMJ1005_Quantum-Mechanics": {
+   "title": "Quantum Mechanics",
+   "codes": [
+    "PHMSMJ1005"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-physics": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Physics/Sem1/PHMSMJ1006_Statistical-Mechanics": {
+   "title": "Statistical Mechanics",
+   "codes": [
+    "PHMSMJ1006"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-physics": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Physics/Sem1/PHMSMJ1P05_General-Lab-I": {
+   "title": "General Lab - I",
+   "codes": [
+    "PHMSMJ1P05"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-physics": [
+     1
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Science/MSc-Physics/Sem1/PHMSMJ1D05_Dissertation-Phase-I": {
+   "title": "Dissertation Phase - I",
+   "codes": [
+    "PHMSMJ1D05"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-physics": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Physics/Electives/PHMSMJ1E11_Atomic-Molecular-and-Laser-Spectroscopy-A": {
+   "title": "Atomic, Molecular and Laser Spectroscopy - A",
+   "codes": [
+    "PHMSMJ1E11"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-physics": [
+     1
+    ]
+   },
+   "kind": "elective",
+   "pool": "Elective Paper - I"
+  },
+  "Faculty-of-Science/MSc-Physics/Electives/PHMSMJ1E12_Physics-of-Lasers-and-Laser-Applications": {
+   "title": "Physics of Lasers and Laser Applications",
+   "codes": [
+    "PHMSMJ1E12"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-physics": [
+     1
+    ]
+   },
+   "kind": "elective",
+   "pool": "Elective Paper - I"
+  },
+  "Faculty-of-Science/MSc-Physics/Sem1/PHMSMJ1P11_Atomic-Molecular-and-Laser-Spectroscopy-Lab-A": {
+   "title": "Atomic, Molecular and Laser Spectroscopy Lab - A",
+   "codes": [
+    "PHMSMJ1P11"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-physics": [
+     1
+    ]
+   },
+   "kind": "lab",
+   "pool": "Elective Paper - I"
+  },
+  "Faculty-of-Science/MSc-Physics/Electives/PHMSMJ1E21_Condensed-Matter-Physics-A": {
+   "title": "Condensed Matter Physics - A",
+   "codes": [
+    "PHMSMJ1E21"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-physics": [
+     1
+    ]
+   },
+   "kind": "elective",
+   "pool": "Elective Paper - I"
+  },
+  "Faculty-of-Science/MSc-Physics/Electives/PHMSMJ1E22_Physics-of-Nanomaterials": {
+   "title": "Physics of Nanomaterials",
+   "codes": [
+    "PHMSMJ1E22"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-physics": [
+     1
+    ]
+   },
+   "kind": "elective",
+   "pool": "Elective Paper - I"
+  },
+  "Faculty-of-Science/MSc-Physics/Sem1/PHMSMJ1P21_Condensed-Matter-Physics-Lab-A": {
+   "title": "Condensed Matter Physics Lab - A",
+   "codes": [
+    "PHMSMJ1P21"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-physics": [
+     1
+    ]
+   },
+   "kind": "lab",
+   "pool": "Elective Paper - I"
+  },
+  "Faculty-of-Science/MSc-Physics/Electives/PHMSMJ1E31_Nuclear-Physics-A": {
+   "title": "Nuclear Physics - A",
+   "codes": [
+    "PHMSMJ1E31"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-physics": [
+     1
+    ]
+   },
+   "kind": "elective",
+   "pool": "Elective Paper - I"
+  },
+  "Faculty-of-Science/MSc-Physics/Electives/PHMSMJ1E33_Hadron-Physics": {
+   "title": "Hadron Physics",
+   "codes": [
+    "PHMSMJ1E33"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-physics": [
+     1
+    ]
+   },
+   "kind": "elective",
+   "pool": "Elective Paper - I"
+  },
+  "Faculty-of-Science/MSc-Physics/Sem1/PHMSMJ1P31_Nuclear-Physics-Lab-A": {
+   "title": "Nuclear Physics Lab - A",
+   "codes": [
+    "PHMSMJ1P31"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-physics": [
+     1
+    ]
+   },
+   "kind": "lab",
+   "pool": "Elective Paper - I"
+  },
+  "Faculty-of-Science/MSc-Physics/Electives/PHMSMJ1E32_Particle-Physics-A": {
+   "title": "Particle Physics - A",
+   "codes": [
+    "PHMSMJ1E32"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-physics": [
+     1
+    ]
+   },
+   "kind": "elective",
+   "pool": "Elective Paper - I"
+  },
+  "Faculty-of-Science/MSc-Physics/Sem2/PHMSMJ2005_Computational-Physics-with-AI-Tools": {
+   "title": "Computational Physics with AI Tools",
+   "codes": [
+    "PHMSMJ2005"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-physics": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Physics/Sem2/PHMSMJ2P06_Computational-Physics-Lab": {
+   "title": "Computational Physics Lab",
+   "codes": [
+    "PHMSMJ2P06"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-physics": [
+     2
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Science/MSc-Physics/Sem2/PHMSMJ2P05_General-Lab-II": {
+   "title": "General Lab - II",
+   "codes": [
+    "PHMSMJ2P05"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-physics": [
+     2
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Science/MSc-Physics/Sem2/PHMSMJ2D06_Dissertation-Phase-II": {
+   "title": "Dissertation Phase - II",
+   "codes": [
+    "PHMSMJ2D06"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-physics": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Physics/Electives/PHMSMJ2E11_Atomic-Molecular-and-Laser-Spectroscopy-B": {
+   "title": "Atomic, Molecular and Laser Spectroscopy - B",
+   "codes": [
+    "PHMSMJ2E11"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-physics": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "Elective Paper - II"
+  },
+  "Faculty-of-Science/MSc-Physics/Electives/PHMSMJ2E12_Nonlinear-Optics-and-Spectroscopy": {
+   "title": "Nonlinear Optics and Spectroscopy",
+   "codes": [
+    "PHMSMJ2E12"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-physics": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "Elective Paper - II"
+  },
+  "Faculty-of-Science/MSc-Physics/Sem2/PHMSMJ2P11_Atomic-Molecular-and-Laser-Spectroscopy-Lab-B": {
+   "title": "Atomic, Molecular and Laser Spectroscopy Lab - B",
+   "codes": [
+    "PHMSMJ2P11"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-physics": [
+     2
+    ]
+   },
+   "kind": "lab",
+   "pool": "Elective Paper - II"
+  },
+  "Faculty-of-Science/MSc-Physics/Electives/PHMSMJ2E21_Condensed-Matter-Physics-B": {
+   "title": "Condensed Matter Physics-B",
+   "codes": [
+    "PHMSMJ2E21"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-physics": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "Elective Paper - II"
+  },
+  "Faculty-of-Science/MSc-Physics/Electives/PHMSMJ2E22_Soft-Matter-Physics": {
+   "title": "Soft Matter Physics",
+   "codes": [
+    "PHMSMJ2E22"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-physics": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "Elective Paper - II"
+  },
+  "Faculty-of-Science/MSc-Physics/Sem2/PHMSMJ2P21_Condensed-Matter-Physics-Lab-B": {
+   "title": "Condensed Matter Physics Lab - B",
+   "codes": [
+    "PHMSMJ2P21"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-physics": [
+     2
+    ]
+   },
+   "kind": "lab",
+   "pool": "Elective Paper - II"
+  },
+  "Faculty-of-Science/MSc-Physics/Electives/PHMSMJ2E31_Nuclear-Physics-B": {
+   "title": "Nuclear Physics - B",
+   "codes": [
+    "PHMSMJ2E31"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-physics": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "Elective Paper - II"
+  },
+  "Faculty-of-Science/MSc-Physics/Electives/PHMSMJ2E33_Quantum-Field-Theory": {
+   "title": "Quantum Field Theory",
+   "codes": [
+    "PHMSMJ2E33"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-physics": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "Elective Paper - II"
+  },
+  "Faculty-of-Science/MSc-Physics/Sem2/PHMSMJ2P31_Nuclear-Physics-Lab-B": {
+   "title": "Nuclear Physics Lab - B",
+   "codes": [
+    "PHMSMJ2P31"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-physics": [
+     2
+    ]
+   },
+   "kind": "lab",
+   "pool": "Elective Paper - II"
+  },
+  "Faculty-of-Science/MSc-Physics/Electives/PHMSMJ2E32_Particle-Physics-B": {
+   "title": "Particle Physics - B",
+   "codes": [
+    "PHMSMJ2E32"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-physics": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "Elective Paper - II"
+  },
+  "Faculty-of-Science/MSc-Statistics/Sem1/STMSMJ1005_Real-Analysis-and-Linear-Algebra": {
+   "title": "Real Analysis and Linear Algebra",
+   "codes": [
+    "STMSMJ1005"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-stats": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Statistics/Sem1/STMSMJ1006_Probability-Theory": {
+   "title": "Probability Theory",
+   "codes": [
+    "STMSMJ1006"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-stats": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Statistics/Sem1/STMSMJ1007_Advanced-Sampling-Theory": {
+   "title": "Advanced Sampling Theory",
+   "codes": [
+    "STMSMJ1007"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-stats": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Statistics/Electives/STMSMJ1E01_Order-Statistics-and-Nonparametric-Inference": {
+   "title": "Order Statistics and Nonparametric Inference",
+   "codes": [
+    "STMSMJ1E01"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-stats": [
+     1
+    ]
+   },
+   "kind": "elective",
+   "pool": "Elective I"
+  },
+  "Faculty-of-Science/MSc-Statistics/Electives/STMSMJ1E02_Time-Series-Analysis-and-Forecasting": {
+   "title": "Time Series Analysis and Forecasting",
+   "codes": [
+    "STMSMJ1E02"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-stats": [
+     1
+    ]
+   },
+   "kind": "elective",
+   "pool": "Elective I"
+  },
+  "Faculty-of-Science/MSc-Statistics/Electives/STMSMJ1E03_Reliability-Theory-and-Survival-Analysis": {
+   "title": "Reliability Theory & Survival Analysis",
+   "codes": [
+    "STMSMJ1E03"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-stats": [
+     1
+    ]
+   },
+   "kind": "elective",
+   "pool": "Elective I"
+  },
+  "Faculty-of-Science/MSc-Statistics/Electives/STMSMJ1E04_Paper-Writing-and-Research-with-AI-Tools": {
+   "title": "Paper Writing and Research with AI Tools",
+   "codes": [
+    "STMSMJ1E04"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-stats": [
+     1
+    ]
+   },
+   "kind": "elective",
+   "pool": "Elective I"
+  },
+  "Faculty-of-Science/MSc-Statistics/Sem1/STMSMJ1D05_Dissertation-Phase-I": {
+   "title": "Dissertation Phase-I",
+   "codes": [
+    "STMSMJ1D05"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-stats": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Statistics/Sem2/STMSMJ2005_Decision-Theory-and-Bayesian-Inference": {
+   "title": "Decision Theory and Bayesian Inference",
+   "codes": [
+    "STMSMJ2005"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-stats": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Statistics/Sem2/STMSMJ2006_Advanced-Design-of-Experiments": {
+   "title": "Advanced Design of Experiments",
+   "codes": [
+    "STMSMJ2006"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-stats": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Statistics/Electives/STMSMJ2E01_Statistical-Computing-with-SPSS": {
+   "title": "Statistical Computing with SPSS",
+   "codes": [
+    "STMSMJ2E01"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-stats": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "Elective II"
+  },
+  "Faculty-of-Science/MSc-Statistics/Sem2/STMSMJ2P05_Lab-based-on-Statistical-Computing-with-SPSS": {
+   "title": "Lab based on Statistical Computing with SPSS",
+   "codes": [
+    "STMSMJ2P05"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-stats": [
+     2
+    ]
+   },
+   "kind": "lab",
+   "pool": "Elective II"
+  },
+  "Faculty-of-Science/MSc-Statistics/Electives/STMSMJ2E02_Statistical-Computing-with-R": {
+   "title": "Statistical Computing with R",
+   "codes": [
+    "STMSMJ2E02"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-stats": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "Elective II"
+  },
+  "Faculty-of-Science/MSc-Statistics/Sem2/STMSMJ2P06_Lab-based-on-Statistical-Computing-with-R": {
+   "title": "Lab based on Statistical Computing with R",
+   "codes": [
+    "STMSMJ2P06"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-stats": [
+     2
+    ]
+   },
+   "kind": "lab",
+   "pool": "Elective II"
+  },
+  "Faculty-of-Science/MSc-Statistics/Electives/STMSMJ2E03_Statistical-Computing-with-Python": {
+   "title": "Statistical Computing with Python",
+   "codes": [
+    "STMSMJ2E03"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-stats": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "Elective II"
+  },
+  "Faculty-of-Science/MSc-Statistics/Sem2/STMSMJ2P07_Lab-based-on-Statistical-Computing-with-Python": {
+   "title": "Lab based on Statistical Computing with Python",
+   "codes": [
+    "STMSMJ2P07"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-stats": [
+     2
+    ]
+   },
+   "kind": "lab",
+   "pool": "Elective II"
+  },
+  "Faculty-of-Science/MSc-Statistics/Electives/STMSMJ2E04_Statistical-Computing-with-MINITAB": {
+   "title": "Statistical Computing with MINITAB",
+   "codes": [
+    "STMSMJ2E04"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-stats": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "Elective II"
+  },
+  "Faculty-of-Science/MSc-Statistics/Sem2/STMSMJ2E08_Lab-based-on-Statistical-Computing-with-MINITAB": {
+   "title": "Lab based on Statistical Computing with MINITAB",
+   "codes": [
+    "STMSMJ2E08"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-stats": [
+     2
+    ]
+   },
+   "kind": "lab",
+   "pool": "Elective III"
+  },
+  "Faculty-of-Science/MSc-Statistics/Electives/STMSMJ2E05_Probability-Distributions": {
+   "title": "Probability Distributions",
+   "codes": [
+    "STMSMJ2E05"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-stats": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "Elective III"
+  },
+  "Faculty-of-Science/MSc-Statistics/Electives/STMSMJ2E06_Applied-Stochastic-Process": {
+   "title": "Applied Stochastic Process",
+   "codes": [
+    "STMSMJ2E06"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-stats": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "Elective III"
+  },
+  "Faculty-of-Science/MSc-Statistics/Electives/STMSMJ2E07_Linear-Models-and-Econometric-Methods": {
+   "title": "Linear Models and Econometric Methods",
+   "codes": [
+    "STMSMJ2E07"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-stats": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "Elective III"
+  },
+  "Faculty-of-Science/MSc-Statistics/Sem2/STMSMJ2D06_Dissertation-Phase-II": {
+   "title": "Dissertation Phase-II",
+   "codes": [
+    "STMSMJ2D06"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-stats": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Data-Science/Sem1/DSMSMJ1005_Regression-Analysis-and-Predictive-Modeling": {
+   "title": "Regression Analysis and Predictive Modeling",
+   "codes": [
+    "DSMSMJ1005"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-ds": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Data-Science/Sem1/DSMSMJ1006_Big-Data-Analytics": {
+   "title": "Big Data Analytics",
+   "codes": [
+    "DSMSMJ1006"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-ds": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Data-Science/Sem1/DSMSMJ1007_Advanced-Machine-Learning": {
+   "title": "Advanced Machine Learning",
+   "codes": [
+    "DSMSMJ1007"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-ds": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Data-Science/Electives/DSMSMJ1E01_Probability-and-Probability-Distributions": {
+   "title": "Probability and Probability Distributions",
+   "codes": [
+    "DSMSMJ1E01"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-ds": [
+     1
+    ]
+   },
+   "kind": "elective",
+   "pool": "Elective I"
+  },
+  "Faculty-of-Science/MSc-Data-Science/Electives/DSMSMJ1E02_Time-Series-Analysis-and-Forecasting": {
+   "title": "Time Series Analysis and Forecasting",
+   "codes": [
+    "DSMSMJ1E02"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-ds": [
+     1
+    ]
+   },
+   "kind": "elective",
+   "pool": "Elective I"
+  },
+  "Faculty-of-Science/MSc-Data-Science/Electives/DSMSMJ1E03_Matrix-Computation-and-Machine-Learning": {
+   "title": "Matrix Computation and Machine Learning",
+   "codes": [
+    "DSMSMJ1E03"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-ds": [
+     1
+    ]
+   },
+   "kind": "elective",
+   "pool": "Elective I"
+  },
+  "Faculty-of-Science/MSc-Data-Science/Electives/DSMSMJ1E04_Paper-Writing-and-Research-with-AI-Tools": {
+   "title": "Paper Writing and Research with AI Tools",
+   "codes": [
+    "DSMSMJ1E04"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-ds": [
+     1
+    ]
+   },
+   "kind": "elective",
+   "pool": "Elective I"
+  },
+  "Faculty-of-Science/MSc-Data-Science/Sem1/DSMSMJ1D05_Dissertation-Phase-I": {
+   "title": "Dissertation Phase-I",
+   "codes": [
+    "DSMSMJ1D05"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-ds": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Data-Science/Sem2/DSMSMJ2005_Database-Management-System": {
+   "title": "Database Management System",
+   "codes": [
+    "DSMSMJ2005"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-ds": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Data-Science/Sem2/DSMSMJ2006_Artificial-Neural-Networks": {
+   "title": "Artificial Neural Networks",
+   "codes": [
+    "DSMSMJ2006"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-ds": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Data-Science/Electives/DSMSMJ2E01_Statistical-Computing-with-SPSS": {
+   "title": "Statistical Computing with SPSS",
+   "codes": [
+    "DSMSMJ2E01"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-ds": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "Elective II"
+  },
+  "Faculty-of-Science/MSc-Data-Science/Sem2/DSMSMJ2P05_Lab-based-on-Statistical-Computing-with-SPSS": {
+   "title": "Lab based on Statistical Computing with SPSS",
+   "codes": [
+    "DSMSMJ2P05"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-ds": [
+     2
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Science/MSc-Data-Science/Electives/DSMSMJ2E02_Statistical-Computing-with-R": {
+   "title": "Statistical Computing with R",
+   "codes": [
+    "DSMSMJ2E02"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-ds": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "Elective II"
+  },
+  "Faculty-of-Science/MSc-Data-Science/Sem2/DSMSMJ2P06_Lab-based-on-Statistical-Computing-with-R": {
+   "title": "Lab based on Statistical Computing with R",
+   "codes": [
+    "DSMSMJ2P06"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-ds": [
+     2
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Science/MSc-Data-Science/Electives/DSMSMJ2E03_Statistical-Computing-with-Python": {
+   "title": "Statistical Computing with Python",
+   "codes": [
+    "DSMSMJ2E03"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-ds": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "Elective II"
+  },
+  "Faculty-of-Science/MSc-Data-Science/Sem2/DSMSMJ2P07_Lab-based-on-Statistical-Computing-with-Python": {
+   "title": "Lab based on Statistical Computing with Python",
+   "codes": [
+    "DSMSMJ2P07"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-ds": [
+     2
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Science/MSc-Data-Science/Electives/DSMSMJ2E04_Statistical-Computing-with-MINITAB": {
+   "title": "Statistical Computing with MINITAB",
+   "codes": [
+    "DSMSMJ2E04"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-ds": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "Elective II"
+  },
+  "Faculty-of-Science/MSc-Data-Science/Sem2/DSMSMJ2E08_Lab-based-on-Statistical-Computing-with-MINITAB": {
+   "title": "Lab based on Statistical Computing with MINITAB",
+   "codes": [
+    "DSMSMJ2E08"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-ds": [
+     2
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Science/MSc-Data-Science/Electives/DSMSMJ2E05_Fuzzy-Logic-and-Intelligent-Methods": {
+   "title": "Fuzzy Logic and Intelligent Methods",
+   "codes": [
+    "DSMSMJ2E05"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-ds": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "Elective II"
+  },
+  "Faculty-of-Science/MSc-Data-Science/Electives/DSMSMJ2E06_Marketing-Research-and-Analytics": {
+   "title": "Marketing Research and Analytics",
+   "codes": [
+    "DSMSMJ2E06"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-ds": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "Elective II"
+  },
+  "Faculty-of-Science/MSc-Data-Science/Electives/DSMSMJ2E07_Image-Analysis-with-R": {
+   "title": "Image Analysis with R",
+   "codes": [
+    "DSMSMJ2E07"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-ds": [
+     2
+    ]
+   },
+   "kind": "elective",
+   "pool": "Elective II"
+  },
+  "Faculty-of-Science/MSc-Data-Science/Sem2/DSMSMJ2D06_Dissertation-Phase-II": {
+   "title": "Dissertation Phase-II",
+   "codes": [
+    "DSMSMJ2D06"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-ds": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Museology/Sem1/MUM1101_History-and-Development-of-Museum-and-Museology": {
+   "title": "History and Development of Museum and Museology",
+   "codes": [
+    "MUM1101"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-museology": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Museology/Sem1/MUM1102_Preservation-and-Conservation-of-Natural-History-Collections": {
+   "title": "Preservation & Conservation of Natural History Collections",
+   "codes": [
+    "MUM1102"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-museology": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Museology/Sem1/MUM1103_Introduction-to-Archeology-and-History": {
+   "title": "Introduction to Archeology & History",
+   "codes": [
+    "MUM1103"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-museology": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Museology/Sem1/MUM1104_Museum-Architecture": {
+   "title": "Museum Architecture",
+   "codes": [
+    "MUM1104"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-museology": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Museology/Sem1/MUM1171_Preservation-of-Natural-History-Specimens": {
+   "title": "Preservation of Natural History Specimens",
+   "codes": [
+    "MUM1171"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-museology": [
+     1
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Life-Sciences/MSc-Museology/Sem1/MUM1172_Audio-Visual-Techniques-used-in-museums": {
+   "title": "Audio- Visual Techniques used in museums",
+   "codes": [
+    "MUM1172"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-museology": [
+     1
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Life-Sciences/MSc-Museology/Sem2/MUM2101_Museum-Exhibition-Display-and-Evaluation": {
+   "title": "Museum Exhibition, Display and Evaluation",
+   "codes": [
+    "MUM2101"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-museology": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Museology/Sem2/MUM2102_Introduction-to-Natural-History-and-History-of-Art": {
+   "title": "Introduction to Natural History and History of Art",
+   "codes": [
+    "MUM2102"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-museology": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Museology/Sem2/MUM2103_Museum-Research-andPublication": {
+   "title": "Museum Research &Publication",
+   "codes": [
+    "MUM2103"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-museology": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Museology/Sem2/MUM2104_Heritage-Tourism-and-Museums": {
+   "title": "Heritage Tourism & Museums",
+   "codes": [
+    "MUM2104"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-museology": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Museology/Sem2/MUM2171_Field-Trip-and-Field-Collection": {
+   "title": "Field Trip and Field Collection",
+   "codes": [
+    "MUM2171"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-museology": [
+     2
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Life-Sciences/MSc-Museology/Sem2/MUM2172_Museum-Display-and-Exhibition": {
+   "title": "Museum Display and Exhibition",
+   "codes": [
+    "MUM2172"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-museology": [
+     2
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Life-Sciences/MSc-Museology/Sem3/MUM3101_Museum-Communication-Interpretation-and-Education": {
+   "title": "Museum Communication, Interpretation & Education",
+   "codes": [
+    "MUM3101"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-museology": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Museology/Sem3/MUM3102_Conservation-And-Preservation-Of-Cultural-Properties": {
+   "title": "Conservation And Preservation Of Cultural Properties",
+   "codes": [
+    "MUM3102"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-museology": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Museology/Sem3/MUM3103_Museum-Management-And-Administration": {
+   "title": "Museum Management And Administration",
+   "codes": [
+    "MUM3103"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-museology": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Museology/Sem3/MUM3171_Conservation-of-Cultural-Property": {
+   "title": "Conservation of Cultural Property",
+   "codes": [
+    "MUM3171"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-museology": [
+     3
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Life-Sciences/MSc-Museology/Sem3/MUM3172_Seminar-I": {
+   "title": "Seminar I",
+   "codes": [
+    "MUM3172"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-museology": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Museology/Sem4/MUM4101_Intangible-Heritage": {
+   "title": "Intangible Heritage",
+   "codes": [
+    "MUM4101"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-museology": [
+     4
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Museology/Sem4/MUM4102_Museum-Marketing-And-Public-Relation": {
+   "title": "Museum Marketing And Public Relation",
+   "codes": [
+    "MUM4102"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-museology": [
+     4
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Museology/Sem4/MUM4103_Museum-collection-and-Documentation": {
+   "title": "Museum collection & Documentation",
+   "codes": [
+    "MUM4103"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-museology": [
+     4
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Museology/Sem4/MUM4171_Museum-Documentation-Technique-and-Environmental-Monitoring": {
+   "title": "Museum Documentation Technique and Environmental Monitoring",
+   "codes": [
+    "MUM4171"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-museology": [
+     4
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Life-Sciences/MSc-Museology/Sem4/MUM4172_Seminar-II": {
+   "title": "Seminar II",
+   "codes": [
+    "MUM4172"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-museology": [
+     4
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Museology/Sem4/MUM4173_Project-work-Dissertation": {
+   "title": "Project work / Dissertation",
+   "codes": [
+    "MUM4173"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-museology": [
+     4
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Wildlife-Science/Sem1/WLM1001_Phytology": {
+   "title": "Phytology",
+   "codes": [
+    "WLM1001"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-wildlife": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Wildlife-Science/Sem1/WLM1002_Mammalogy": {
+   "title": "Mammalogy",
+   "codes": [
+    "WLM1002"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-wildlife": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Wildlife-Science/Sem1/WLM1003_Ornithology": {
+   "title": "Ornithology",
+   "codes": [
+    "WLM1003"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-wildlife": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Wildlife-Science/Electives/WLM1004_Amphibians": {
+   "title": "Amphibians",
+   "codes": [
+    "WLM1004"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-wildlife": [
+     1
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Life-Sciences/MSc-Wildlife-Science/Electives/WLM1005_Reptiles": {
+   "title": "Reptiles",
+   "codes": [
+    "WLM1005"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-wildlife": [
+     1
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Life-Sciences/MSc-Wildlife-Science/Sem1/WLM1070_Computer-Exercises": {
+   "title": "Computer Exercises",
+   "codes": [
+    "WLM1070"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-wildlife": [
+     1
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Life-Sciences/MSc-Wildlife-Science/Sem1/WLM1071_Field-Exercises": {
+   "title": "Field Exercises",
+   "codes": [
+    "WLM1071"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-wildlife": [
+     1
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Life-Sciences/MSc-Wildlife-Science/Sem1/WLM1072_Assingements": {
+   "title": "Assingements",
+   "codes": [
+    "WLM1072"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-wildlife": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Wildlife-Science/Sem2/WLM2001_Ecosystem-and-Community-Ecology": {
+   "title": "Ecosystem & Community Ecology",
+   "codes": [
+    "WLM2001"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-wildlife": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Wildlife-Science/Sem2/WLM2002_Population-and-Conservation-Biology": {
+   "title": "Population & Conservation Biology",
+   "codes": [
+    "WLM2002"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-wildlife": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Wildlife-Science/Sem2/WLM2003_Quantitative-Techniques": {
+   "title": "Quantitative Techniques",
+   "codes": [
+    "WLM2003"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-wildlife": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Wildlife-Science/Electives/WLM2004_Wildlife-Legislation": {
+   "title": "Wildlife Legislation",
+   "codes": [
+    "WLM2004"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-wildlife": [
+     2
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Life-Sciences/MSc-Wildlife-Science/Electives/WLM2005_Wildlife-Conservation": {
+   "title": "Wildlife Conservation",
+   "codes": [
+    "WLM2005"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-wildlife": [
+     2
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Life-Sciences/MSc-Wildlife-Science/Sem2/WLM2070_Computer-Exercises": {
+   "title": "Computer Exercises",
+   "codes": [
+    "WLM2070"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-wildlife": [
+     2
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Life-Sciences/MSc-Wildlife-Science/Sem2/WLM2071_Field-Exercises": {
+   "title": "Field Exercises",
+   "codes": [
+    "WLM2071"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-wildlife": [
+     2
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Life-Sciences/MSc-Wildlife-Science/Sem2/WLM2072_Assingements": {
+   "title": "Assingements",
+   "codes": [
+    "WLM2072"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-wildlife": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Wildlife-Science/Sem3/WLM3001_Wildlife-Management": {
+   "title": "Wildlife Management",
+   "codes": [
+    "WLM3001"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-wildlife": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Wildlife-Science/Sem3/WLM3002_Animal-Behaviour": {
+   "title": "Animal Behaviour",
+   "codes": [
+    "WLM3002"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-wildlife": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Wildlife-Science/Sem3/WLM3003_Biostatistics": {
+   "title": "Biostatistics",
+   "codes": [
+    "WLM3003"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-wildlife": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Wildlife-Science/Electives/WLM3004_Remote-Sensing-and-GIS-Techniques": {
+   "title": "Remote Sensing & GIS Techniques",
+   "codes": [
+    "WLM3004"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-wildlife": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Life-Sciences/MSc-Wildlife-Science/Electives/WLM3005_Wildlife-Trade": {
+   "title": "Wildlife Trade",
+   "codes": [
+    "WLM3005"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-wildlife": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Life-Sciences/MSc-Wildlife-Science/Sem3/WLM3071_Lab-Exercises": {
+   "title": "Lab Exercises",
+   "codes": [
+    "WLM3071"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-wildlife": [
+     3
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Life-Sciences/MSc-Wildlife-Science/Sem4/WLM4071_Seminar": {
+   "title": "Seminar",
+   "codes": [
+    "WLM4071"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-wildlife": [
+     4
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Wildlife-Science/Sem4/WLM4072_Synopsis-Writing": {
+   "title": "Synopsis Writing",
+   "codes": [
+    "WLM4072"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-wildlife": [
+     4
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Wildlife-Science/Sem4/WLM4073_Dissertation": {
+   "title": "Dissertation",
+   "codes": [
+    "WLM4073"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-wildlife": [
+     4
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Life-Sciences/MSc-Wildlife-Science/Sem4/WLM4074_Viva-Voce": {
+   "title": "Viva-Voce",
+   "codes": [
+    "WLM4074"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-wildlife": [
+     4
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Statistics/Electives/STM4091_Applied-Statistics": {
+   "title": "Applied Statistics",
+   "codes": [
+    "STM4091"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "mca": [
+     2
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Life-Sciences/MSc-Botany/Electives/BTM3091_General-Botany": {
+   "title": "General Botany",
+   "codes": [
+    "BTM3091"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-biochem": [
+     3
+    ]
+   },
+   "kind": "elective",
+   "pool": "Open Elective"
+  },
+  "Faculty-of-Life-Sciences/MSc-Biotechnology/Electives/BYM3091_Nanobiotechnology": {
+   "title": "Nanobiotechnology",
+   "codes": [
+    "BYM3091"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-biochem": [
+     3
+    ]
+   },
+   "kind": "elective",
+   "pool": "Open Elective"
+  },
+  "Faculty-of-Life-Sciences/MSc-Museology/Electives/MUM3091_Preservation-Techniques-in-Bio-Spe": {
+   "title": "Preservation Techniques in Bio.Spe",
+   "codes": [
+    "MUM3091"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-biochem": [
+     3
+    ],
+    "msc-museology": [
+     3
+    ]
+   },
+   "kind": "elective",
+   "pool": "OPEN ELECTIVE"
+  },
+  "Faculty-of-Life-Sciences/MSc-Wildlife-Science/Electives/WLM3091_Wildlife-Conservation-in-India": {
+   "title": "Wildlife Conservation in India",
+   "codes": [
+    "WLM3091"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-biochem": [
+     3
+    ],
+    "msc-wildlife": [
+     3
+    ]
+   },
+   "kind": "elective",
+   "pool": "Open Elective"
+  },
+  "Faculty-of-Life-Sciences/MSc-Zoology/Electives/ZYM3091_Recent-Trends-in-Zoology": {
+   "title": "Recent Trends in Zoology",
+   "codes": [
+    "ZYM3091"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-biochem": [
+     3
+    ]
+   },
+   "kind": "elective",
+   "pool": "Open Elective"
   }
  },
  "umbrellas": {
@@ -45464,6 +51333,12 @@
   "Faculty-of-Engineering-and-Technology/MTech/Nanotechnology/_Old-Syllabus-Subjects/AP723_Semiconductor-Nanostructures-Nanoparticles": "Faculty-of-Engineering-and-Technology/MTech/Applied-Physics/Sem2/APC6160_Nanostructured-Materials",
   "Faculty-of-Engineering-and-Technology/MTech/Chemical-Technology/_Old-Syllabus-Subjects/PK608_Gas-Processing": "Faculty-of-Engineering-and-Technology/MTech/Chemical-Technology/Electives/PKE6150_Natural-Gas-Processing",
   "Faculty-of-Engineering-and-Technology/MTech/Chemical-Technology/_Old-Syllabus-Subjects/PK721_Petroleum-Refinery-Engg": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Technology/Sem5/PKC3112_Petroleum-Refining-Processes",
-  "Faculty-of-Engineering-and-Technology/MTech/Chemical-Technology/_Old-Syllabus-Subjects/PK731_Petroleum-Refinery-Enigineering": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Technology/Sem5/PKC3112_Petroleum-Refining-Processes"
+  "Faculty-of-Engineering-and-Technology/MTech/Chemical-Technology/_Old-Syllabus-Subjects/PK731_Petroleum-Refinery-Enigineering": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Technology/Sem5/PKC3112_Petroleum-Refining-Processes",
+  "Faculty-of-Science/MCA/Electives/STM4091_Applied-Statistics": "Faculty-of-Science/MSc-Statistics/Electives/STM4091_Applied-Statistics",
+  "Faculty-of-Life-Sciences/MSc-Biochemistry/Electives/BTM3091_General-Botany": "Faculty-of-Life-Sciences/MSc-Botany/Electives/BTM3091_General-Botany",
+  "Faculty-of-Life-Sciences/MSc-Biochemistry/Electives/BYM3091_Nanobiotechnology": "Faculty-of-Life-Sciences/MSc-Biotechnology/Electives/BYM3091_Nanobiotechnology",
+  "Faculty-of-Life-Sciences/MSc-Biochemistry/Electives/MUM3091_Preservation-Techniques-in-Bio-Spe": "Faculty-of-Life-Sciences/MSc-Museology/Electives/MUM3091_Preservation-Techniques-in-Bio-Spe",
+  "Faculty-of-Life-Sciences/MSc-Biochemistry/Electives/WLM3091_Wildlife-Conservation-in-India": "Faculty-of-Life-Sciences/MSc-Wildlife-Science/Electives/WLM3091_Wildlife-Conservation-in-India",
+  "Faculty-of-Life-Sciences/MSc-Biochemistry/Electives/ZYM3091_Recent-Trends-in-Zoology": "Faculty-of-Life-Sciences/MSc-Zoology/Electives/ZYM3091_Recent-Trends-in-Zoology"
  }
 }

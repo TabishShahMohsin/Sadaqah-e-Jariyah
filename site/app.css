@@ -172,6 +172,10 @@ main { width: 100%; max-width: var(--w); margin: 0 auto; padding-block: 0 120px;
 .card.small { min-height: 190px; padding: 28px; }
 .card.small h3 { font-size: 26px; }
 
+.ext.k-prog { background: var(--accent-fill); color: #fff; }
+
+.syl-note { font-size: 15px; color: var(--mute); margin: 0 0 18px; max-width: 64ch; }
+
 /* home: one card per faculty */
 .fcards { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .fcard.lead { grid-column: span 2; }

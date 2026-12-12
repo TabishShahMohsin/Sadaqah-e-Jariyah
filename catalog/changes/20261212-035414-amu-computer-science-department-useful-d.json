@@ -1,0 +1,1680 @@
+{
+ "id": "20261212-035414-amu-computer-science-department-useful-d",
+ "created": "2026-12-12T03:54:14+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Department of Computer Science, AMU",
+  "note": "Files the Department of Computer Science posts under 'Useful Downloads' on amu.ac.in (lab manuals, syllabi, notices and forms mixed together; only study material is kept). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: MCA Master of Computer Applications (programme id mca, folder Faculty-of-Science/MCA, 4 semesters); B.Sc. (Hons.) Computer Science and Applications (programme id bsc-csa, folder Faculty-of-Science/BCA, 8 semesters). Only today's schemes are on the site; old-scheme material passes to today's course that teaches the same subject, as departments do when a scheme changes. For old M.A./M.Sc. material: the M.Sc. course that teaches the topic, else the 4th-year (Sem7 or Sem8) B.Sc. (Hons.) course that does, else the B.Sc. (Hons.) course that does (say in the reason that it was old M.A./M.Sc. material). Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem1/CABSMJ1001_Problem-Solving-using-C/Syllabus/CAJB101_Old-Syllabus_5-Years-Integrated-BSc-MCA.pdf",
+   "s": 1521139,
+   "h": "79d1a58e7a6d7b7e2ca4a6a1981cb0d66ecaaaea1e92829324737abe26b90c78",
+   "t": 1797047654,
+   "meta": {
+    "source": "Department of Computer Science, AMU",
+    "title": "Syllabus · 5 Years Integrated B.Sc. and MCA Programme",
+    "summary": "Department syllabus booklet for the five-year integrated B.Sc.–MCA programme; its first-semester course is Problem Solving Using C (CAJB101), today's CABSMJ1001.",
+    "kind": "typed",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem3/CABSGE3004_Discrete-Structures/PYQs-and-Assignments/Sem-End_2023-24_CCB-654.pdf",
+   "s": 1440498,
+   "h": "449c67aaef702367898903e10973f4949d78e6d9739261629abf0a532dde3544",
+   "t": 1797047654,
+   "meta": {
+    "source": "Department of Computer Science, AMU",
+    "title": "Sem-End 2023-24 · Discrete Structures (CCB-654)",
+    "summary": "CBCS B.Sc. (Computer Applications) VI-semester paper of 2023-24: set theory, logic, FSM, relations and graph questions.",
+    "kind": "scan-printed",
+    "year": "2023-24",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/_Curriculum/Course-Syllabi-Revision-Committee-2021-22.pdf",
+   "s": 4483925,
+   "h": "5b186bfd10d4fce4af465cf72e5dd3b7098f7c3e95546eaa79abc98b6b9cf105",
+   "t": 1797047654,
+   "meta": {
+    "title": "MCA and B.Sc. (Computer Application) course syllabi revision committee, 2021",
+    "summary": "Departmental list of papers for the MCA and B.Sc. (Computer Application) programmes with the teachers who revised each syllabus.",
+    "kind": "slides",
+    "year": "2021-22",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/_Curriculum/FYUP-Course-Structure_BSc-Hons-Computer-Applications_2022-23.pdf",
+   "s": 7366812,
+   "h": "abf4d19604417b41a3a003e6888dcbec6bc66ef17294efa6a340cf7c086bf71d",
+   "t": 1797047654,
+   "meta": {
+    "title": "FYUP course structure · B.Sc. (Hons.) Computer Applications (2022-23)",
+    "summary": "Semester-wise FYUP course structure of B.Sc. (Hons.) Computer Applications with course codes, credits and marks.",
+    "kind": "slides",
+    "year": "2022-23",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/_Curriculum/Guidelines_BSc-Hons-Computer-Applications-SVll-Mini-Project.pdf",
+   "s": 184738,
+   "h": "c242aaca05ff2098ea103b120f0a9e2df054b11ee38bfdb333a41bf4816681c6",
+   "t": 1797047654,
+   "meta": {
+    "title": "Guidelines · B.Sc. (Hons.) Computer Applications Sem 7 mini project",
+    "summary": "Departmental guidelines and report format for the seventh-semester mini project of B.Sc. (Hons.) Computer Applications.",
+    "kind": "typed",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/_Curriculum/Guidelines_BSc-Hons-with-Research-Computer-Applications-SVll-Project-I.pdf",
+   "s": 153160,
+   "h": "012bd95b4a249ca8a24382a0c37efcaafafa3f19bf0d71187966473b85b18665",
+   "t": 1797047654,
+   "meta": {
+    "title": "Guidelines · B.Sc. (Hons. with Research) Computer Applications Sem 7 Project-I",
+    "summary": "Departmental guidelines and report format for Project-I in the seventh semester of B.Sc. (Hons. with Research) Computer Applications.",
+    "kind": "typed",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem4/CAMS4D01_Dissertation-Project/Syllabus/Guidelines_MSc-Computer-Science-Dissertation.pdf",
+   "s": 160489,
+   "h": "eb26110e2fe3167663a1a6c52ad014724edb4acbf716dcf3b45d1ab4e8e9d487",
+   "t": 1797047654,
+   "meta": {
+    "title": "Guidelines for M.Sc. (Computer Science) one-year dissertation",
+    "summary": "Department guidelines for the M.Sc. (Computer Science) dissertation: title page format, submission and viva-voce requirements.",
+    "kind": "typed",
+    "year": "2021-22",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem7/CABSMJ7P08_Mini-Project/Syllabus/Guidelines_Mini-Project-Synopsis.pdf",
+   "s": 84379,
+   "h": "5917642578e7eca76cd37a2622b69136121f824158a9cf2f3895cca8c78929a3",
+   "t": 1797047654,
+   "meta": {
+    "title": "Guidelines for submission of Mini Project Synopsis",
+    "summary": "Department guidelines for writing the mini project synopsis: topic, objective and scope, features, tools and approval by the mentor.",
+    "kind": "typed",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1P01_Laboratory-Course-I/Manuals/Lab-Manual_Laboratory-Course-I_2021-22.pdf",
+   "s": 1765214,
+   "h": "ed8c5074662e13d32697d58284cab03053857a96838436afccd4a77520a4e33c",
+   "t": 1797047654,
+   "meta": {
+    "title": "M.C.A. Semester I lab manual · Laboratory Course I",
+    "summary": "Lab manual for MCA Semester I Laboratory Course I (CSD-10P1) with the lab exercises and Covid-19 online-lab instructions.",
+    "kind": "typed",
+    "year": "2021-22",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem2/CABSMJ2P02_Lab-II/Manuals/Lab-Manual_Lab-II_2021-22.pdf",
+   "s": 1152232,
+   "h": "c7cfa2ec1b883bef64f802ddc4c0b4c6741c30024d7e08c59ff7de53d18c09eb",
+   "t": 1797047654,
+   "meta": {
+    "title": "B.Sc. (C.A.) Semester II lab manual · Practical Lab II",
+    "summary": "Lab manual for B.Sc. (CA) Semester II Practical Lab II (CCB-2P1) with the practical exercises and online-lab instructions for 2021-22.",
+    "kind": "typed",
+    "year": "2021-22",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem3/CABSMJ3P03_Lab-III/Manuals/Lab-Manual_Lab-III_2018-19.pdf",
+   "s": 3568810,
+   "h": "3275f72240270c2b68a02439fb5ee655dbc8462812a4e1dde8edef086b2cb547",
+   "t": 1797047654,
+   "meta": {
+    "title": "B.Sc. (CA) Semester III lab manual · Laboratory Course III",
+    "summary": "Lab manual (July 2018 second edition) for B.Sc. (CA) Semester III Laboratory Course III (CCB-3P1): course structure and practical exercises.",
+    "kind": "typed",
+    "year": "2018-19",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem1/CABSMJ1P01_Lab-I/Manuals/Lab-Manual_Lab-I_2018-19.pdf",
+   "s": 11786259,
+   "h": "3824b2753d37b63a4b4273f87cf5c00f05cc31af180adf6e94c6b64ef6486291",
+   "t": 1797047654,
+   "meta": {
+    "title": "B.Sc. (CA) Semester I lab manual · Laboratory Course I",
+    "summary": "Lab manual (July 2018 second edition) for B.Sc. (CA) Semester I Laboratory Course I (CCB-1P1): course structure and practical exercises.",
+    "kind": "typed",
+    "year": "2018-19",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Manuals/Lab-Manual_Mini-Project-Computer-Lab-V_2018-19.pdf",
+   "s": 2904141,
+   "h": "fda23b29724ce05effdebbc5b073d5f9aa1d5a52caf1b4798b3f42bc9654a5b1",
+   "t": 1797047654,
+   "meta": {
+    "title": "B.Sc. (CA) Semester V lab manual · Mini Project / Computer Lab V",
+    "summary": "Lab manual (July 2018 second edition) for B.Sc. (CA) Semester V Mini Project/Computer Lab V (CCB-5P1): description, objectives and project guidelines.",
+    "kind": "typed",
+    "year": "2018-19",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Manuals/Lab-Manual_CCB5P2_2018-19.pdf",
+   "s": 3763598,
+   "h": "09c5e9af26c2df89822346bbb05a84cd84c146b45930c3645b9897de961bdec7",
+   "t": 1797047654,
+   "meta": {
+    "source": "Department of Computer Science, AMU (amu.ac.in Useful Downlo",
+    "title": "Seminar Presentation lab manual 2018-19 (CCB-5P2)",
+    "summary": "Old-scheme B.Sc. (CA) Semester-V Seminar Presentation manual: presentation/paper-writing rules, topics and IEEE-format templates.",
+    "kind": "typed",
+    "year": "2018-19",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem1/CABSMJ1P01_Lab-I/Manuals/Lab-Manual_CABSMJ1P01_2024-25.pdf",
+   "s": 1325141,
+   "h": "aacef0141bf293fad2e158d0bf382dbb351d982a77522f2ddf1de517dea9ff02",
+   "t": 1797047654,
+   "meta": {
+    "source": "Department of Computer Science, AMU (amu.ac.in Useful Downlo",
+    "title": "Lab-I lab manual 2024-25 (CABSMJ1P01)",
+    "summary": "B.Sc. (CA) first-semester Lab-I manual: course description, week-wise exercises and lab file templates.",
+    "kind": "typed",
+    "year": "2024-25",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem2/CABSMJ2P02_Lab-II/Manuals/Lab-Manual_CCB2P1_2020-21.pdf",
+   "s": 1246114,
+   "h": "91b2646b672c85c9a0898bca134480d49a37ff4313c628a167e15296c76f15d8",
+   "t": 1797047654,
+   "meta": {
+    "source": "Department of Computer Science, AMU (amu.ac.in Useful Downlo",
+    "title": "Practical Lab II lab manual 2020-21 (CCB-2P1)",
+    "summary": "Old-scheme B.Sc. (CA) Semester-II Practical Lab-II manual with Covid-19 online-lab instructions and weekly exercises.",
+    "kind": "typed",
+    "year": "2020-21",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem2/CABSMJ2P02_Lab-II/Manuals/Lab-Manual_CABSMJ2P02_2023-24.pdf",
+   "s": 858740,
+   "h": "bb018f2333408ab4dce198329163e11fd469a57625638e4278da800cedf72360",
+   "t": 1797047654,
+   "meta": {
+    "source": "Department of Computer Science, AMU (amu.ac.in Useful Downlo",
+    "title": "Lab-II lab manual 2023-24 (CABSMJ2P02)",
+    "summary": "B.Sc. (CA) second-semester Lab-II manual: week-wise exercises, index and lab-file templates.",
+    "kind": "typed",
+    "year": "2023-24",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem3/CABSMJ3P03_Lab-III/Manuals/Lab-Manual_CABSMJ3P01_2024-25.pdf",
+   "s": 1234876,
+   "h": "151864042d01f963414578fffa0f6e4f8319a83ff207f305b2169c37501fafd8",
+   "t": 1797047654,
+   "meta": {
+    "source": "Department of Computer Science, AMU (amu.ac.in Useful Downlo",
+    "title": "Lab-III lab manual 2024-25 (CABSMJ3P01)",
+    "summary": "B.Sc. (CA) third-semester Lab-III manual with week-wise exercise schedule and lab-file index template.",
+    "kind": "typed",
+    "year": "2024-25",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem4/CABSMJ4P04_Lab-IV/Manuals/Lab-Manual_CCB4P1_2020-21.pdf",
+   "s": 2558538,
+   "h": "f967dc9393cf40e44706ce47780de4e488fd7b8197265836710dd560dc3b0855",
+   "t": 1797047654,
+   "meta": {
+    "source": "Department of Computer Science, AMU (amu.ac.in Useful Downlo",
+    "title": "Practical Lab IV lab manual 2020-21 (CCB-4P1)",
+    "summary": "Old-scheme B.Sc. (CA) Semester-IV Practical Lab-IV manual with Covid-19 online-lab instructions and exercises.",
+    "kind": "typed",
+    "year": "2020-21",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem4/CABSMJ4P04_Lab-IV/Manuals/Lab-Manual_CABSMJ4P04_2023-24.pdf",
+   "s": 1055321,
+   "h": "a20523a538811e8d95e4f9ba9422a5ed1b9a5b4b692fa30a8ee63029c1f421b9",
+   "t": 1797047654,
+   "meta": {
+    "source": "Department of Computer Science, AMU (amu.ac.in Useful Downlo",
+    "title": "Practical Lab IV lab manual 2023-24 (CABSMJ4P04)",
+    "summary": "B.Sc. (CA) fourth-semester Practical Lab-4 manual with week-wise exercises and index template.",
+    "kind": "typed",
+    "year": "2023-24",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem4/CABSMJ4P04_Lab-IV/Manuals/Lab-Manual_CCB4P1_2021-22.pdf",
+   "s": 3742191,
+   "h": "0f1e421b0cf84619dc2828046ec3ceab66e536eb411763e39128b47182157666",
+   "t": 1797047654,
+   "meta": {
+    "title": "Lab Manual 2021-22 · B.Sc. (C.A.) Sem-IV Practical Lab-IV (CCB-4P1)",
+    "summary": "Department lab manual for the old CBCS B.Sc. (C.A.) Sem-IV practical lab CCB-4P1, today's Lab-IV (CABSMJ4P04), with Covid-19 online-lab instructions.",
+    "kind": "typed",
+    "year": "2021-22",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Manuals/Lab-Manual_CABSMJ5P05_2024-25.pdf",
+   "s": 1148035,
+   "h": "b6afa9dd9933441b1be8dea29ab223f8bda24108ca29cf2ee3bd8e3304fcfb92",
+   "t": 1797047654,
+   "meta": {
+    "title": "Lab Manual 2024-25 · B.Sc. (CA) Sem-V Lab-V (CABSMJ5P05)",
+    "summary": "Department lab manual for Sem-V Lab-V (CABSMJ5P05) in the current scheme, with the up-gradation committee's credits.",
+    "kind": "typed",
+    "year": "2024-25",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem5/CABSXO5P03_Lab-V-E3/Manuals/Lab-Manual_CABSXO5P03_2024-25.pdf",
+   "s": 1190068,
+   "h": "0aaa51f0918f78aa82b77039bc49277521ff56cf6eaa22c393b31481c7168099",
+   "t": 1797047654,
+   "meta": {
+    "title": "Lab Manual 2024-25 · B.Sc. (CA) Sem-V Lab-V (CABSXO5P03)",
+    "summary": "Department lab manual for the Sem-V open-elective Lab-V-E3 (CABSXO5P03), 2024-25 edition.",
+    "kind": "typed",
+    "year": "2024-25",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem6/CABSMJ6P06_Lab-VI/Manuals/Lab-Manual_CCB6P1_2020-21.pdf",
+   "s": 762334,
+   "h": "23c06a575ec4a43099931e1cc38fd3c54f32ce55384a62200916a3dae9ba8e8f",
+   "t": 1797047654,
+   "meta": {
+    "title": "Lab Manual 2020-21 · B.Sc. (C.A.) Sem-VI Practical Lab-VI (CCB-6P1)",
+    "summary": "Department lab manual for the old CBCS B.Sc. (C.A.) Sem-VI practical lab CCB-6P1, with online-lab instructions for Covid-19.",
+    "kind": "typed",
+    "year": "2020-21",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem6/CABSMJ6P06_Lab-VI/Manuals/Lab-Manual_CCB6P1_2022-23.pdf",
+   "s": 907429,
+   "h": "74b2c9554d56904709521577b91d5dfd81d3778dc1fbfc5646b4ed2b6be9c097",
+   "t": 1797047654,
+   "meta": {
+    "title": "Lab Manual 2022-23 · B.Sc. (CA) Sem-VI Practical Lab-6 (CCB-6P1)",
+    "summary": "Revised January 2023 department lab manual for the old B.Sc. (CA) Sem-VI Practical Lab-6 (CCB-6P1), today's Lab-VI.",
+    "kind": "typed",
+    "year": "2022-23",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem2/CABSMJ2P02_Lab-II/Manuals/Lab-Manual_CABSMJ2P02_2024-25.pdf",
+   "s": 1750334,
+   "h": "35ead4564b41c0a5d3eb834fd8369c5558b0794ea936abb19a5cb0e4462a9410",
+   "t": 1797047654,
+   "meta": {
+    "source": "Department of Computer Science, AMU",
+    "title": "Lab-II manual · CABSMJ2P02 (2024-25)",
+    "summary": "Department lab manual (revised Jan 2025) for Laboratory Course-II of B.Sc. (CA) Semester II: objectives, rules, experiments and viva questions.",
+    "kind": "typed",
+    "year": "2024-25",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem4/CABSMJ4P04_Lab-IV/Manuals/Lab-Manual_CABSMJ4P04_2024-25.pdf",
+   "s": 1238907,
+   "h": "42f4fdb667f9aa4dfc16a29f6147988580b96b1beb1dc67c092fdcb76dd5c6fc",
+   "t": 1797047654,
+   "meta": {
+    "source": "Department of Computer Science, AMU",
+    "title": "Lab-IV manual · CABSMJ4P04 (2024-25)",
+    "summary": "Department lab manual for Laboratory Course-IV of B.Sc. (CA) Semester IV: objectives, rules, experiments and viva questions.",
+    "kind": "typed",
+    "year": "2024-25",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem6/CABSXO6003_Cyber-Security/Manuals/Lab-Manual_CABSXO6003_2024-25.pdf",
+   "s": 2142551,
+   "h": "21952679a72a57019228c906c49adcf9b70814f6044044932e61ca68957d5e6a",
+   "t": 1797047654,
+   "meta": {
+    "source": "Department of Computer Science, AMU",
+    "title": "Cyber Security lab manual (Elective) · CABSXO6003 (2024-25)",
+    "summary": "Department lab manual for the Laboratory Course VI elective in Cyber Security: classical ciphers, hashing, SageMath, Burp Suite/Kali audits, IT Act, buffer-overflow bugs.",
+    "kind": "typed",
+    "year": "2024-25",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem6/CABSMJ6P06_Lab-VI/Manuals/Lab-Manual_CABSMJ6P06_2024-25.pdf",
+   "s": 1285070,
+   "h": "db8d7f25f3a7b44f6ff0c32476ad9b313daefc08c5624a52c93b88dc69e77df6",
+   "t": 1797047654,
+   "meta": {
+    "source": "Department of Computer Science, AMU",
+    "title": "Lab-VI manual · CABSMJ6P06 (2024-25)",
+    "summary": "Department lab manual for Laboratory Course-VI of B.Sc. (CA) Semester VI: objectives, rules, experiments and viva questions.",
+    "kind": "typed",
+    "year": "2024-25",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem2/CABSMJ2P02_Lab-II/Manuals/Lab-Manual_CCB2P1_2017-18.pdf",
+   "s": 775589,
+   "h": "f90bb15b720675fd3cbf433cb64f89f2b28bbe943f99a207e5534144a9f57afa",
+   "t": 1797047654,
+   "meta": {
+    "source": "Department of Computer Science, AMU",
+    "title": "Laboratory Course-II manual · CCB-2P1 (2017 first edition)",
+    "summary": "First edition (July 2017) of the department lab manual for old-scheme CCB-2P1, Laboratory Course-II of B.Sc. (Computer Applications) Semester II.",
+    "kind": "typed",
+    "year": "2017-18",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem4/CABSMJ4P04_Lab-IV/Manuals/Lab-Manual_CCB4P1_2017-18.pdf",
+   "s": 618942,
+   "h": "f9b5c377d92840e26690c0c209195ff66baa7abccfb644afd4bc50d1270f2a11",
+   "t": 1797047654,
+   "meta": {
+    "source": "Department of Computer Science, AMU",
+    "title": "Laboratory Course-IV manual · CCB-4P1 (2017 first edition)",
+    "summary": "First edition (July 2017) of the department lab manual for old-scheme CCB-4P1, Laboratory Course-IV of B.Sc. (Computer Applications) Semester IV.",
+    "kind": "typed",
+    "year": "2017-18",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem6/CABSMJ6P06_Lab-VI/Manuals/Lab-Manual_CCB6P1_2017-18.pdf",
+   "s": 987754,
+   "h": "914268bf2ecc7b33e6936d654a7fcf0de0c40412c663a10aefd21e076240de47",
+   "t": 1797047654,
+   "meta": {
+    "source": "Department of Computer Science, AMU",
+    "title": "Laboratory Course-VII manual · CCB-6P1 (2017 first edition)",
+    "summary": "First edition (July 2017) of the department lab manual for old-scheme CCB-6P1 (print runs on from Course-VI to Course-VII), Laboratory Course of B.Sc. (CA) Semester VI.",
+    "kind": "typed",
+    "year": "2017-18",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Manuals/Lab-Manual_CCB6P2_2017-18.pdf",
+   "s": 763861,
+   "h": "069a91a8af55f4b43da47deaf93d315b05964ddf3b9461ab1c7f45b1811d1a47",
+   "t": 1797047654,
+   "meta": {
+    "source": "Department of Computer Science, AMU",
+    "title": "Laboratory Course-VIII (Viva) manual · CCB-6P2 (2017 first edition)",
+    "summary": "First edition (July 2017) of the old-scheme CCB-6P2 Lab Manual – Viva: presentation topics, viva questions and lab rules for B.Sc. (CA) Semester VI.",
+    "kind": "typed",
+    "year": "2017-18",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem1/CABSMJ1P01_Lab-I/Manuals/Lab-Manual_CCB1P1_2019-20.pdf",
+   "s": 1174563,
+   "h": "98ae2c498bc2d3238ecce78b40964eb06816c6176e4193164a0ead1bec924732",
+   "t": 1797047654,
+   "meta": {
+    "title": "Lab Manual · CCB-1P1 Laboratory Course I (B.Sc. Semester I, 3rd edition)",
+    "summary": "Department lab manual for the first-semester laboratory course (2019 edition) with its lab exercises and course objectives.",
+    "kind": "typed",
+    "year": "2019-20",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem2/CABSMJ2P02_Lab-II/Manuals/Lab-Manual_CCB2P1_2019-20.pdf",
+   "s": 251920,
+   "h": "a205739677ece819babc76abb2a135d3417b27ab2044456a20e54a2458bdd152",
+   "t": 1797047654,
+   "meta": {
+    "title": "Lab Manual · CCB-2P1 Practical Lab II (B.Sc. (C.A.) Semester II)",
+    "summary": "Department practical lab manual for the second-semester lab course, with its experiment list and objectives.",
+    "kind": "typed",
+    "year": "2019-20",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem3/CABSMJ3P03_Lab-III/Manuals/Lab-Manual_CCB3P1_2019-20.pdf",
+   "s": 845197,
+   "h": "7ff31d29af0a223219b53804fa464a37b2af4f60d07269c479ecbfd3042f4a6f",
+   "t": 1797047654,
+   "meta": {
+    "title": "Lab Manual · CCB-3P1 Laboratory Course III (B.Sc. Semester III, 3rd edition)",
+    "summary": "Department lab manual for the third-semester laboratory course (July 2019 edition), listing its lab exercises.",
+    "kind": "typed",
+    "year": "2019-20",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem3/CABSMJ3P03_Lab-III/Manuals/Lab-Manual_CCB3P1_2020-21.pdf",
+   "s": 1745929,
+   "h": "a6c80d0a066c363d77ed4842d31f9830d2c9acf8b17d2768b86c13d0c99ca6e4",
+   "t": 1797047654,
+   "meta": {
+    "title": "Lab Manual · CCB-3P1 Practical Lab III (2020-21)",
+    "summary": "Third-semester practical lab manual of 2020-21, including Covid-19 online-lab instructions and the lab exercises.",
+    "kind": "typed",
+    "year": "2020-21",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem4/CABSMJ4P04_Lab-IV/Manuals/Lab-Manual_CCB4P1_2019-20.pdf",
+   "s": 188468,
+   "h": "9f9e63ec320260b462a5f1a96b4f330f969b6b4d0ca3c3d893b925b6f9482406",
+   "t": 1797047654,
+   "meta": {
+    "title": "Lab Manual · CCB-4P1 Practical Lab IV (B.Sc. (C.A.) Semester IV)",
+    "summary": "Department practical lab manual for the fourth-semester lab course, covering the prescribed lab exercises.",
+    "kind": "typed",
+    "year": "2019-20",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Manuals/Lab-Manual_CCB5P1_2019-20.pdf",
+   "s": 848980,
+   "h": "ad7523a7ffc6220bda4f004edc3aa531c4a153ba68c420cc79ef630e4acacf54",
+   "t": 1797047654,
+   "meta": {
+    "title": "Lab Manual · CCB-5P1 Laboratory Course V (B.Sc. Semester V, 3rd edition)",
+    "summary": "Department lab manual for the fifth-semester laboratory course (July 2019 edition) with its lab exercises.",
+    "kind": "typed",
+    "year": "2019-20",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Manuals/Lab-Manual_CCB5P2_2020-21.pdf",
+   "s": 1565757,
+   "h": "2e4acfa94cc0efeaac0ca89cd4f37bc2167a821f4ed8fb26a78c0fa8edc1852f",
+   "t": 1797047654,
+   "meta": {
+    "title": "Lab Manual · CCB-5P2 Practical Lab V (2020-21)",
+    "summary": "Fifth-semester practical lab manual of 2020-21 with Covid-19 online-lab instructions and the prescribed exercises.",
+    "kind": "typed",
+    "year": "2020-21",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem6/CABSMJ6P06_Lab-VI/Manuals/Lab-Manual_CCB6P1_2019-20.pdf",
+   "s": 264670,
+   "h": "1605cafffe48b4fcf1ec10fabdd6f8fefd72ab43f6e4c7b73af19900250ab505",
+   "t": 1797047654,
+   "meta": {
+    "title": "Lab manual · Lab VI (CCB-6P1), 2019-20",
+    "summary": "Department lab manual for the Sem-6 practical lab (CCB-6P1, now CABSMJ6P06), 2019-20 edition.",
+    "kind": "typed",
+    "year": "2019-20",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem3/CABSMJ3P03_Lab-III/Manuals/Lab-Manual_CCB3P1_2017-18.pdf",
+   "s": 1015991,
+   "h": "2e918ef3d2bd4eb502898add942e11681e1986b85102e9a1d6ea7e9d8abd05a6",
+   "t": 1797047654,
+   "meta": {
+    "title": "Lab manual · Laboratory Course III (CCB-3P1), first edition 2017",
+    "summary": "Department lab manual for the Sem-3 laboratory course (old code CCB-3P1, now CABSMJ3P03).",
+    "kind": "typed",
+    "year": "2017-18",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem4/CABSMJ4P04_Lab-IV/Manuals/Lab-Manual_CCB4P1_2018-19.pdf",
+   "s": 860774,
+   "h": "b19eb4b7d0ae8e7eaa82f017a2612a4451a577846fbcd01efbfc2489166cdef9",
+   "t": 1797047654,
+   "meta": {
+    "title": "Lab manual · Laboratory Course IV (CCB-4P1), 2018-19",
+    "summary": "Department lab manual for the Sem-4 laboratory course (old code CCB-4P1, now CABSMJ4P04), 2018-19 printing.",
+    "kind": "typed",
+    "year": "2018-19",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem1/CABSMJ1P01_Lab-I/Manuals/Lab-Manual_CCB1P1_2017-18.pdf",
+   "s": 1686638,
+   "h": "b9332529f89e2749b0a18a21acaa7bfd1ffe89dc6a5b9c5e2194d180494a5ec2",
+   "t": 1797047654,
+   "meta": {
+    "title": "Lab manual · Laboratory Course I (CCB-1P1), first edition 2017",
+    "summary": "Department lab manual for the Sem-1 laboratory course (old code CCB-1P1, now CABSMJ1P01), first edition July 2017.",
+    "kind": "typed",
+    "year": "2017-18",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem6/CABSMJ6P06_Lab-VI/Manuals/Lab-Manual_CCB6P1_2018-19.pdf",
+   "s": 1130967,
+   "h": "3a60d1af192283567f747b1e803c15af531389d8fca68539b2ac275bcfedd261",
+   "t": 1797047654,
+   "meta": {
+    "title": "Lab manual · Laboratory Course VI (CCB-6P1), 2018-19",
+    "summary": "Department lab manual for the Sem-6 laboratory course (old code CCB-6P1, now CABSMJ6P06), 2018-19 edition.",
+    "kind": "typed",
+    "year": "2018-19",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Manuals/Lab-Manual_CCB-5P1_Mini-Project.pdf",
+   "s": 868678,
+   "h": "6f39a4f8f9ede112ea3ccbef1bb3d6b900e336bf5661f7d85f183b54c81f9b1d",
+   "t": 1797047654,
+   "meta": {
+    "source": "Department of Computer Science, AMU",
+    "professor": "Faraz Hasan",
+    "title": "Lab manual · CCB-5P1 Mini Project / Computer Lab-V",
+    "summary": "First edition (July 2017) of the Sem-V mini-project / computer lab manual for the old B.Sc. (Hons.) Computer Application course CCB-5P1, with objectives, teaching methods and project exercises.",
+    "kind": "typed",
+    "year": "2017-18",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Manuals/Lab-Manual_CCB-5P2_Seminar-Presentation.pdf",
+   "s": 1244740,
+   "h": "935213863e75ccff31033a6cdf0a9f2824573469b0618dc0691adcf5a06f442e",
+   "t": 1797047654,
+   "meta": {
+    "source": "Department of Computer Science, AMU",
+    "professor": "Mohammad Sajid",
+    "title": "Lab manual · CCB-5P2 Seminar Presentation",
+    "summary": "First edition (July 2017) of the seminar-presentation lab manual for the old B.Sc. (Hons.) Computer Application course CCB-5P2: objectives, outcomes and presentation guidelines.",
+    "kind": "typed",
+    "year": "2017-18",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem3/CAMS3P01_Laboratory-Course-III/Manuals/Lab-Manual_CSM-33P1_2018-19.pdf",
+   "s": 7776346,
+   "h": "886f54005125b7b65f2c07affe05980ffd022ea3d0251cd88c5bacda65c4e517",
+   "t": 1797047654,
+   "meta": {
+    "source": "Department of Computer Science, AMU",
+    "title": "Lab manual · CSM-33P1 Laboratory Course-III (2018-19)",
+    "summary": "Department lab manual, second edition July 2018, for the old M.C.A. third-semester Laboratory Course-III (CSM-33P1), now MCA Laboratory Course III (CAMS3P01).",
+    "kind": "typed",
+    "year": "2018-19",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1P01_Laboratory-Course-I/Manuals/Lab-Manual_CSM-11P1_2018-19.pdf",
+   "s": 11855852,
+   "h": "5cdddd537c0c59b9e179105dc8f7948c26329b2a4069b77186d7fdca67b0ab07",
+   "t": 1797047654,
+   "meta": {
+    "source": "Department of Computer Science, AMU",
+    "title": "Lab manual · CSM-11P1 Laboratory Course-I (2018-19)",
+    "summary": "Department lab manual, second edition July 2018, for the old M.C.A. first-semester Laboratory Course-I (CSM-11P1), now MCA Laboratory Course I (CAMS1P01).",
+    "kind": "typed",
+    "year": "2018-19",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1P01_Laboratory-Course-I/Manuals/CAMS1P01_Lab-Manual_2020-21_CSM-1171.pdf",
+   "s": 1516297,
+   "h": "4616b25e82ac496f76923c0ba14c048699078ce02a097f6b17852b3b64ad38be",
+   "t": 1797047654,
+   "meta": {
+    "source": "Department of Computer Science, AMU",
+    "title": "Lab Manual 2020-21 · Laboratory Course I (CSM-1171)",
+    "summary": "Old-code MCA Semester-I laboratory course I manual (revised edition January 2021).",
+    "kind": "typed",
+    "year": "2020-21",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1P01_Laboratory-Course-I/Manuals/CAMS1P01_Lab-Manual_2021-22_CSD-10P1.pdf",
+   "s": 955262,
+   "h": "fdf9e6399c88064dba89181bd3ff0a406e2cf3e1d30971487af57621f5e871a9",
+   "t": 1797047654,
+   "meta": {
+    "source": "Department of Computer Science, AMU",
+    "title": "Lab Manual 2021-22 · Laboratory Course I (CSD-10P1, Bridge Course)",
+    "summary": "MCA Semester-I laboratory course I manual, 2021-22 bridge-course edition (revised July 2021).",
+    "kind": "typed",
+    "year": "2021-22",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1P01_Laboratory-Course-I/Manuals/CAMS1P01_Lab-Manual_2026-27.pdf",
+   "s": 1667855,
+   "h": "11915e3cb85a8855df1c0bf39ae486a0a8c5de413afbbc25f49aff82e83a5a2d",
+   "t": 1797047654,
+   "meta": {
+    "source": "Department of Computer Science, AMU",
+    "title": "MCA I Semester Lab Manual 2026-27 · Laboratory Course I (CAMS1P01)",
+    "summary": "Department lab manual for MCA Semester I Laboratory Course I, 2026-27 edition (week-wise exercises, instructions and regulations).",
+    "kind": "typed",
+    "year": "2026-27",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem2/CAMS2P01_Laboratory-Course-II/Manuals/CAMS2P01_Lab-Manual_2020-21.pdf",
+   "s": 4379987,
+   "h": "67a1206853b67166b5c4e0de9cc95fc9acf45a4942706f7185d8846940003bf9",
+   "t": 1797047654,
+   "meta": {
+    "source": "Department of Computer Science, AMU",
+    "title": "MCA II Semester Lab Manual 2020-21 · Laboratory Course II (old code CSM-2271)",
+    "summary": "Department lab manual for MCA Semester II Laboratory Course II (CSM-2271), revised January 2021: Java programming exercises week by week with Covid-19 online-lab instructions.",
+    "kind": "typed",
+    "year": "2020-21",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem2/CAMS2P01_Laboratory-Course-II/Manuals/CAMS2P01_Lab-Manual_2021-22.pdf",
+   "s": 4423998,
+   "h": "26ce60a5b7eeefa554186cc456d5554bbb6fca487b353c12a0bfc894a4f8074a",
+   "t": 1797047654,
+   "meta": {
+    "source": "Department of Computer Science, AMU",
+    "title": "MCA II Semester Lab Manual 2021-22 · Laboratory Course II (old code CSM-2271)",
+    "summary": "Department lab manual for MCA Semester II Laboratory Course II (CSM-2271), revised July 2021 edition with Java and SQL/PL-SQL exercises added.",
+    "kind": "typed",
+    "year": "2021-22",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem2/CAMS2P01_Laboratory-Course-II/Manuals/CAMS2P01_Lab-Manual_2023-24.pdf",
+   "s": 1243049,
+   "h": "1d4ef6a62806f8356425c0149eeab3759a7dcd47788dc995f7c5fcfa26879784",
+   "t": 1797047654,
+   "meta": {
+    "source": "Department of Computer Science, AMU",
+    "title": "MCA Semester II lab manual 2023-24 · Laboratory Course-II",
+    "summary": "Department lab manual for the MCA second-semester Laboratory Course-II (CAMS2P01), 2023-24 edition.",
+    "kind": "typed",
+    "year": "2023-24",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem3/CAMS3P01_Laboratory-Course-III/Manuals/Lab-Manual_CSM-3371_2020-21.pdf",
+   "s": 1016834,
+   "h": "6ca2be9410fe627673a60bbcba4b53563fe4319d987c1e039e47d9d45d5f0c83",
+   "t": 1797047654,
+   "meta": {
+    "title": "Lab Manual 2020-21 · Laboratory Course III (CSM-3371)",
+    "summary": "Department lab manual for the old MCA Semester-III laboratory course, with experiment instructions and the Covid-19 online-lab guidelines.",
+    "kind": "typed",
+    "year": "2020-21",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem3/CAMS3P01_Laboratory-Course-III/Manuals/CAMS3P01_Lab-Manual_2026-27.pdf",
+   "s": 1170228,
+   "h": "b9bcfd4a3ae0dec2cbf1add4323d878eb77f054a0a2d8a5bface0a0e5f8bbacd",
+   "t": 1797047654,
+   "meta": {
+    "source": "Department of Computer Science, AMU",
+    "title": "MCA Semester III lab manual 2026-27 · Lab-III (Software Engineering Project)",
+    "summary": "Department lab manual for MCA Semester III Lab-III, CAMS3P01 (Software Engineering Project), 2026-27 edition.",
+    "kind": "typed",
+    "year": "2026-27",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem4/CAMS4D01_Dissertation-Project/Manuals/Lab-Manual_CSM-4471_2020-21.pdf",
+   "s": 653483,
+   "h": "019f610c471a2ffaf3382959fb2ae8582d682595d3b479013f4b53e00b1f1f8f",
+   "t": 1797047654,
+   "meta": {
+    "source": "Department of Computer Science, AMU",
+    "title": "Old CSM-4471 Laboratory Course IV (MCA Sem-IV) lab manual 2020-21",
+    "summary": "Covid-era MCA Semester-IV Laboratory Course-IV manual (old code CSM-4471), the former mini-project/dissertation lab.",
+    "kind": "typed",
+    "year": "2020-21",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem4/CAMS4D01_Dissertation-Project/Manuals/Lab-Manual_CSM-4471_2020-21_2.pdf",
+   "s": 748939,
+   "h": "98ede67b4f82b99d72932cd847d4186b69b62077118f378fbfd1791d8f529b35",
+   "t": 1797047654,
+   "meta": {
+    "title": "Lab manual · Laboratory Course IV (mini-project), MCA Sem-IV, 2020-21",
+    "summary": "MCA Semester-IV Laboratory Course-IV (CSM-4471) mini-project manual: deliverables, milestones, assessment and topical calendar, revised Jan 2021.",
+    "kind": "typed",
+    "year": "2020-21",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1P01_Laboratory-Course-I/Manuals/Lab-Manual_CSM-1171_2019-20.pdf",
+   "s": 1045345,
+   "h": "58c43a6c4f227de1d70dd960228f90571359c20d1e4dfe2dee5498680fffe8d3",
+   "t": 1797047654,
+   "meta": {
+    "title": "Lab manual · Laboratory Course I (C++ and system analysis, week-wise), MCA Sem-I, 2019-20",
+    "summary": "First-semester MCA Laboratory Course-I (CSM-1171) manual, third edition July 2019: week-wise C++ and systems-analysis exercises with rules and deliverables.",
+    "kind": "typed",
+    "year": "2019-20",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1P01_Laboratory-Course-I/Manuals/Lab-Manual_CAMS1P01_2020-21.pdf",
+   "s": 1612613,
+   "h": "6aec28bb0ae9d597a31844620b07689d6961bc0ab0c0cd976468be6bb9ece941",
+   "t": 1797047654,
+   "meta": {
+    "title": "MCA Semester-I Laboratory Course-I lab manual (2020-21)",
+    "summary": "Department lab manual for MCA Laboratory Course-I (old code CSM-1171, first edition July 2017) with Covid-19 online-lab instructions and Semester-I lab exercises.",
+    "kind": "typed",
+    "year": "2020-21",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem2/CAMS2P01_Laboratory-Course-II/Manuals/Lab-Manual_CAMS2P01_2019-20.pdf",
+   "s": 451806,
+   "h": "16d0df88c10256191147008e09ff3da1ebf181ac55044dd1305aae6d267d509f",
+   "t": 1797047654,
+   "meta": {
+    "title": "MCA Semester-II Laboratory Course-II lab manual (2019-20)",
+    "summary": "Department lab manual for MCA Laboratory Course-II (old code CSM-22P1) with course description, objectives and the Semester-II lab exercises.",
+    "kind": "typed",
+    "year": "2019-20",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem3/CAMS3P01_Laboratory-Course-III/Manuals/Lab-Manual_CAMS3P01_2019.pdf",
+   "s": 879667,
+   "h": "2521dbe59a113912c55b11789539b157bc6afe301230a71cf41432ded4b0e906",
+   "t": 1797047654,
+   "meta": {
+    "title": "MCA Semester-III Laboratory Course-III lab manual (2019, third edition)",
+    "summary": "Third edition (July 2019) department lab manual for MCA Laboratory Course-III (old code CSM-3371): course description, objectives, outcomes and lab exercises.",
+    "kind": "typed",
+    "year": "2019-20",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem4/CAMS4D01_Dissertation-Project/Manuals/Lab-Manual_CSM-4471_2019-20.pdf",
+   "s": 431955,
+   "h": "4a6032a39a5eb7248ae60a9a9e0be5d463d876cbcca8f416029e1f6b56c291d1",
+   "t": 1797047654,
+   "meta": {
+    "title": "Lab manual 2019-20 · MCA Semester IV, Laboratory Course IV (CSM-4471)",
+    "summary": "Department lab manual for the old MCA Sem-4 Laboratory Course IV (CSM-4471), the semester's project lab.",
+    "kind": "typed",
+    "year": "2019-20",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem3/CAMS3P01_Laboratory-Course-III/Manuals/Lab-Manual_CSM-3371_2021-22.pdf",
+   "s": 976579,
+   "h": "6158cbaef9350f1b3ea0d489c6bf56c31e456789fb31981c601336b74337005a",
+   "t": 1797047654,
+   "meta": {
+    "title": "Lab Manual 2021-22 · Laboratory Course III (CSM-3371)",
+    "summary": "Department lab manual for the old MCA Semester-III laboratory course, with experiment instructions and the Covid-19 online-lab guidelines.",
+    "kind": "typed",
+    "year": "2021-22",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem3/CAMS3P01_Laboratory-Course-III/Manuals/Lab-Manual_CSM-3071_2017-18.pdf",
+   "s": 867823,
+   "h": "497047ed9f2d7ac843772d2a2af5d7bbb459880c15f974c9f3177c95e4047a5e",
+   "t": 1797047654,
+   "meta": {
+    "title": "Lab Manual 2017-18 · Laboratory Course III (CSM-3071)",
+    "summary": "First edition (July 2017) of the MCA Semester-III laboratory manual, with the course's experiment list and lab instructions.",
+    "kind": "typed",
+    "year": "2017-18",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem2/CAMS2P01_Laboratory-Course-II/Manuals/Lab-Manual_CAMS-20P1_2021-22.pdf",
+   "s": 2209399,
+   "h": "5058cc938d95af90ca15c03f6e51fcfb519ee8d322a1ca036245dc8993859c9c",
+   "t": 1797047654,
+   "meta": {
+    "title": "Lab Manual 2021-22 · Laboratory Course II (CAMS-20P1)",
+    "summary": "Revised (March 2022) MCA Semester-II laboratory manual with the course's weekly lab exercises and online-lab instructions.",
+    "kind": "typed",
+    "year": "2021-22",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem2/CAMS2P01_Laboratory-Course-II/Manuals/Lab-Manual_CSM-22P1_2019-20.pdf",
+   "s": 1221561,
+   "h": "5ee79bdc728807f4056fbfbf12a1983774d84ad9bdcb5a7fc9e4068cb696670d",
+   "t": 1797047654,
+   "meta": {
+    "title": "Lab Manual 2019 · Laboratory Course II (CSM-22P1)",
+    "summary": "MCA Semester-II laboratory manual listing the experiments of Laboratory Course II with instructions and expected output.",
+    "kind": "typed",
+    "year": "2019-20",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem2/CAMS2P01_Laboratory-Course-II/Manuals/Lab-Manual_CSM-22P1_2017-18.pdf",
+   "s": 1136269,
+   "h": "440b152499512b3227255e13bec71cfe71aa50e5816259072a023b5e26ed9b7a",
+   "t": 1797047654,
+   "meta": {
+    "title": "Lab Manual 2017-18 · Laboratory Course II (CSM-22P1)",
+    "summary": "First edition (July 2017) of the MCA Semester-II laboratory manual with the course description and lab exercises.",
+    "kind": "typed",
+    "year": "2017-18",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem4/CAMS4D01_Dissertation-Project/Manuals/Lab-Manual_CSM-4471_2021-22.pdf",
+   "s": 1878129,
+   "h": "916f84bb7097641b1140089eb97ad744034edd221f27b6ef72e747512edbd51b",
+   "t": 1797047654,
+   "meta": {
+    "title": "Lab Manual 2021-22 · Laboratory Course IV (CSM-4471)",
+    "summary": "Revised (March 2022) MCA Laboratory Course IV manual: Covid-19 lab instructions, mini-project milestones, deliverables and grading scheme.",
+    "kind": "typed",
+    "year": "2021-22",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem4/CAMS4D01_Dissertation-Project/Manuals/Lab-Manual_CSM-44P1_2019-20.pdf",
+   "s": 967390,
+   "h": "76c25da95914e954e27d5e674c9453858247e290c6ab525cf455016cf2c61d93",
+   "t": 1797047654,
+   "meta": {
+    "title": "Lab Manual 2019 · Laboratory Course IV (CSM-44P1)",
+    "summary": "MCA Semester-IV laboratory manual covering the mini-project milestones, deliverables, evaluation scheme and reports.",
+    "kind": "typed",
+    "year": "2019-20",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem4/CAMS4D01_Dissertation-Project/Manuals/Lab-Manual_CSM-4071_2017-18.pdf",
+   "s": 917744,
+   "h": "204fac94429bbf26d4e63215226d576f33147376026551c7753cb1c05776c6cc",
+   "t": 1797047654,
+   "meta": {
+    "title": "Laboratory Course IV lab manual (CSM-4071, MCA IV semester, first edition 2017)",
+    "summary": "Department lab manual for old MCA Semester IV Laboratory Course IV (CSM-4071), with rules and the prescribed exercises; no Sem-4 lab in today's MCA, so stored with the Dissertation/Project course.",
+    "kind": "typed",
+    "year": "2017-18",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1P01_Laboratory-Course-I/Manuals/Lab-Manual_CSM-11P1_2017-18.pdf",
+   "s": 743906,
+   "h": "6611183adc95c8b3761a0c0db0d414125335e165e1b339cee83cdf6fa1df10a6",
+   "t": 1797047654,
+   "meta": {
+    "title": "Laboratory Course I lab manual (CSM-11P1, MCA I semester, first edition July 2017)",
+    "summary": "Department lab manual for old MCA Semester I Laboratory Course I (CSM-11P1), containing the rules and the prescribed practical exercises.",
+    "kind": "typed",
+    "year": "2017-18",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem4/CAMS4D01_Dissertation-Project/Manuals/Lab-Manual_CSM-5071_2017-18.pdf",
+   "s": 868287,
+   "h": "fa1763126d2f0f71f6f9d92c467d891689c728de572bbe86c6efb649d4b53cbf",
+   "t": 1797047654,
+   "meta": {
+    "title": "Laboratory Course V mini-project manual (CSM-5071, MCA V semester, first edition 2017)",
+    "summary": "Department manual for the old MCA Semester V laboratory course CSM-5071 (mini-project), with rules and project guidance.",
+    "kind": "typed",
+    "year": "2017-18",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem1/CABSMJ1P01_Lab-I/Manuals/Lab-Manual_CCB1P1_2023-24.pdf",
+   "s": 1620345,
+   "h": "d70f462fb57600bc9c1d7d22936f85c24b241932f21bf20642ec0e59b8d8b71c",
+   "t": 1797047654,
+   "meta": {
+    "title": "Lab Manual · Lab-I (2023-24)",
+    "summary": "Department lab manual for B.Sc. (Hons.) CSA Sem-1 Lab-I (CABSMJ1P01), 2023-24 upgraded edition with practical exercises.",
+    "kind": "typed",
+    "year": "2023-24",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem3/CABSMJ3P03_Lab-III/Manuals/Lab-Manual_CCB3P1_2023-24.pdf",
+   "s": 1998128,
+   "h": "a81c84543de30488b104c88ae9e827438bab76c9edf9d6b11e8226459a3d9c6d",
+   "t": 1797047654,
+   "meta": {
+    "title": "Lab Manual · Lab-III (2023-24)",
+    "summary": "Department lab manual for B.Sc. (Hons.) CSA Sem-3 Lab-III (CABSMJ3P03), 2023-24 upgraded edition with practical exercises.",
+    "kind": "typed",
+    "year": "2023-24",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1P01_Laboratory-Course-I/Manuals/Lab-Manual_CAMS1P01_2023-24.pdf",
+   "s": 1755267,
+   "h": "d114ed4d7ddbc84dbfe9b003ca093f5e629c8672046aa1f6fd1a2a8ec85f5b26",
+   "t": 1797047654,
+   "meta": {
+    "title": "MCA Sem-I Laboratory Course I lab manual (2023-24)",
+    "summary": "Department lab manual for MCA Semester-I Laboratory Course I (CAMS1P01), 2023-24 edition.",
+    "kind": "typed",
+    "year": "2023-24",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem3/CAMS3P01_Laboratory-Course-III/Manuals/Lab-Manual_CAMS3P01_2023-24.pdf",
+   "s": 1201090,
+   "h": "87b3199f65ff20bf91b25ad100b3a8eecc730a921423e0f58e19b8581378c065",
+   "t": 1797047654,
+   "meta": {
+    "title": "MCA Sem-III Laboratory Course III lab manual (2023-24)",
+    "summary": "Department lab manual for MCA Semester-III Laboratory Course III (CAMS3P01), 2023-24 edition.",
+    "kind": "typed",
+    "year": "2023-24",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem7/CABSMJ7P07_Lab-VII/Manuals/Lab-Manual_CABSMJ7P01_2025-26.pdf",
+   "s": 1541295,
+   "h": "407ab3dd6975636cd2fcabb8ea412894711eb334adfac58eb557f43735f5e1d2",
+   "t": 1797047654,
+   "meta": {
+    "title": "Lab-VII lab manual 2025-26 (CABSMJ7P01)",
+    "summary": "Department lab manual for the B.Sc. (CA) VII-semester Lab-VII, 2025-26 edition, with the up-gradation committee's credits.",
+    "kind": "typed",
+    "year": "2025-26",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem2/CABSMJ2P02_Lab-II/Manuals/Lab-Manual_CABSMJ2P02_2022-23.pdf",
+   "s": 826556,
+   "h": "0e398a9db839b7b5a1f55646241d54c82ffdd801abce51c546b67d681de283d8",
+   "t": 1797047654,
+   "meta": {
+    "title": "Lab-II lab manual 2022-23",
+    "summary": "Department lab manual for the B.Sc. (Hons.) Computer Applications second-semester laboratory course, 2022-23 edition.",
+    "kind": "typed",
+    "year": "2022-23",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem8/CABSMJ8P02_Lab-VIII-R/Manuals/Lab-Manual_CABSMJ8P02_2025-26.pdf",
+   "s": 1053199,
+   "h": "aa27eac83f51bc2dcff8701af5544f1e429bb4d4ea06e128e0d79d21389be1e2",
+   "t": 1797047654,
+   "meta": {
+    "title": "Lab-VIII (R) lab manual 2025-26",
+    "summary": "Department lab manual for the B.Sc. (Hons.) (Research) CA eighth-semester Laboratory Course-VIII (R), 2025-26 edition.",
+    "kind": "typed",
+    "year": "2025-26",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem1/CABSMJ1P01_Lab-I/Manuals/Lab-Manual_CABSMJ1P01_2025-26.pdf",
+   "s": 1424254,
+   "h": "b4ccdf5687eea2b7c26c88eb064a2757e62c1faf22c769ea4d5e1452c126e081",
+   "t": 1797047654,
+   "meta": {
+    "title": "Lab-I lab manual 2025-26 (B.Sc. (Hons.) CA, Sem I)",
+    "summary": "Department lab manual for Lab-I (CABSMJ1P01) with the 2025-26 up-graded experiments and exercises.",
+    "kind": "typed",
+    "year": "2025-26",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem2/CABSMJ2P02_Lab-II/Manuals/Lab-Manual_CABSMJ2P02_2025-26.pdf",
+   "s": 2889269,
+   "h": "e2f5901ca365166d3c544fca691a1697d23ac1c984a73998026da9e4bd67713f",
+   "t": 1797047654,
+   "meta": {
+    "title": "Laboratory Course-II lab manual 2025-26 (B.Sc. (Hons.) CA, Sem II)",
+    "summary": "Department lab manual for Laboratory Course-II (CABSMJ2P02) with the 2025-26 experiments and exercises.",
+    "kind": "typed",
+    "year": "2025-26",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem3/CABSMJ3P03_Lab-III/Manuals/Lab-Manual_CABSMJ3P03_2025-26.pdf",
+   "s": 1300563,
+   "h": "9aa0d8c6bf0bd628f432d03119c69d0fd885acdfa2c8c89eca7d87d20212b758",
+   "t": 1797047654,
+   "meta": {
+    "title": "Lab-III lab manual 2025-26 (B.Sc. (Hons.) CA, Sem III)",
+    "summary": "Department lab manual for Lab-III with the 2025-26 exercises; cover prints old code CABSMJ3P01.",
+    "kind": "typed",
+    "year": "2025-26",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem4/CABSMJ4P04_Lab-IV/Manuals/Lab-Manual_CABSMJ4P04_2025-26.pdf",
+   "s": 1574268,
+   "h": "c0a72d5cde105770e0c1e6972388ae7a9c4f30b5d4f799cc1b2c7098724ea360",
+   "t": 1797047654,
+   "meta": {
+    "title": "DQMS Lab (Laboratory Course-IV) · lab manual 2025-26",
+    "summary": "Department lab manual for the Semester-IV DBMS lab (CABSMJ4P04), Revised Edition for 2025-26 with course description, objectives, outcomes and rules.",
+    "kind": "typed",
+    "year": "2025-26",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Manuals/Lab-Manual_CABSMJ5P05_2025-26.pdf",
+   "s": 1242916,
+   "h": "166a14fd66c224c065b87906ba835d9dee1c67bc2c7af21502b668c771453b43",
+   "t": 1797047654,
+   "meta": {
+    "title": "Lab-V (CABSMJ5P05) · lab manual 2025-26",
+    "summary": "Lab manual for Semester-V Lab-V covering programming constructs, data structures (arrays, stacks, queues), sorting/searching and shell scripting, OS concepts; revised July 2025.",
+    "kind": "typed",
+    "year": "2025-26",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem5/CABSXO5P01_Lab-V-E1/Manuals/Lab-Manual_CABSXO5P01_2025-26.pdf",
+   "s": 2002380,
+   "h": "f60f60ce380aff60d00da8b1452e810d67a2241920ceb07f34fa80f6bf9fffbf",
+   "t": 1797047654,
+   "meta": {
+    "title": "Lab-V elective (CABSXO-5P01) · Parallel and Cloud Computing lab manual 2025-26",
+    "summary": "2025-26 lab manual for the Sem-V elective lab on parallel and cloud computing (parallel classifications, OpenMP/MPI, cloud architecture and resource management).",
+    "kind": "typed",
+    "year": "2025-26",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem6/CABSMJ6P06_Lab-VI/Manuals/Lab-Manual_CABSMJ6P06_2025-26.pdf",
+   "s": 1882628,
+   "h": "c00aabb970d06b29a1787b151c06c883d8d35576bfbd267e5b667b283690b789",
+   "t": 1797047654,
+   "meta": {
+    "source": "Department of Computer Science, AMU (Useful Downloads)",
+    "title": "Lab-VI manual (2025-26)",
+    "summary": "Department lab manual for the Sem6 Laboratory Course-VI (CABSMJ6P06), 2025-26 up-graded edition.",
+    "kind": "typed",
+    "year": "2025-26",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem6/CABSXO6P04_Lab-VI-E1/Manuals/Lab-Manual_CABSXO6P04_2025-26.pdf",
+   "s": 1052748,
+   "h": "c1028c4436dc6fd52e7b50ca1c388b79492ad46609661ceb8dac474d54364439",
+   "t": 1797047654,
+   "meta": {
+    "source": "Department of Computer Science, AMU (Useful Downloads)",
+    "title": "Lab-VI-E1 manual (2025-26)",
+    "summary": "Department lab manual for the Sem6 elective Laboratory Course-VI (CABSXO6P04), 2025-26 edition; first manual in this folder.",
+    "kind": "typed",
+    "year": "2025-26",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem8/CABSMJ8P01_Lab-VIII-H/Manuals/Lab-Manual_CABSMJ8P01_2025-26.pdf",
+   "s": 1081822,
+   "h": "05c27616aad6b374558b29ccfb2d69eda09a137482633c0364a078ba4d86e5bc",
+   "t": 1797047654,
+   "meta": {
+    "source": "Department of Computer Science, AMU (Useful Downloads)",
+    "title": "Lab-VIII (H) manual (2025-26)",
+    "summary": "Department lab manual for the Sem8 Laboratory Course-VIII (Hons.) (CABSMJ8P01), 2025-26 up-graded edition.",
+    "kind": "typed",
+    "year": "2025-26",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1P01_Laboratory-Course-I/Manuals/CAMS1P01_Lab-Manual_2025-26.pdf",
+   "s": 1803946,
+   "h": "b39559d75bbb3f651ed1f8d9e959a9a882854cc41b8aa17c6c2a9f98999cb4ac",
+   "t": 1797047654,
+   "meta": {
+    "source": "Department of Computer Science, AMU (website)",
+    "title": "Lab Manual 2025-26 · Laboratory Course I (MCA I Semester)",
+    "summary": "Department lab manual for MCA Semester I Laboratory Course-I (CAMS1P01), 2025-26 edition with experiments and exercises.",
+    "kind": "typed",
+    "year": "2025-26",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem2/CAMS2P01_Laboratory-Course-II/Manuals/CAMS2P01_Lab-Manual_2025-26.pdf",
+   "s": 1467976,
+   "h": "f22942ffa1e7da01fc4d5c8c56c3ff4afae7741d0cdf7fe09607cac11087786f",
+   "t": 1797047654,
+   "meta": {
+    "source": "Department of Computer Science, AMU (website)",
+    "title": "Lab Manual 2025-26 · Laboratory Course II (MCA II Semester)",
+    "summary": "Department lab manual for MCA Semester II Laboratory Course-II (CAMS2P01), 2025-26 edition with experiments and exercises.",
+    "kind": "typed",
+    "year": "2025-26",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem2/CAMS2P01_Laboratory-Course-II/Manuals/Lab-Manual_CAMS2P01_2022-23.pdf",
+   "s": 1316268,
+   "h": "0ff6814ed00ec4425dc417eaa699cffcf015fc1ba8b2dde7de2fc78c7b0af8af",
+   "t": 1797047654,
+   "meta": {
+    "title": "MCA Semester II lab manual · Laboratory Course-II (CAMS2P01), revised January 2023",
+    "summary": "Department lab manual for MCA Laboratory Course-II: Java programs on OOP, inheritance, interfaces, exceptions, applets, AWT and Swing, with index template and rules.",
+    "kind": "typed",
+    "year": "2022-23",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem1/CABSMJ1P01_Lab-I/Manuals/Lab-Manual_CABSMJ1P01_2026-27.pdf",
+   "s": 1110038,
+   "h": "5db19359385b3ecdde04b7ac69ac72a10ca8eff27b53e27b68f89317f38a4dfe",
+   "t": 1797047654,
+   "meta": {
+    "title": "B.Sc. (CA) Semester I lab manual · Lab-I (CABSMJ1P01), 2026-27",
+    "summary": "Department lab manual for Lab-I of the B.Sc. (Hons.) Computer Science and Applications first semester, 2026-27 edition.",
+    "kind": "typed",
+    "year": "2026-27",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem3/CABSMJ3P03_Lab-III/Manuals/Lab-Manual_CABSMJ3P03_2026-27.pdf",
+   "s": 1047528,
+   "h": "28541a981607589dc6afff9659aa38023ee3c21c94aa5222ffb91b5b854ccdb1",
+   "t": 1797047654,
+   "meta": {
+    "title": "B.Sc. (CA) Semester III lab manual · Lab-III (CABSMJ3P03), 2026-27",
+    "summary": "Department lab manual for Lab-III of the B.Sc. (Hons.) Computer Science and Applications third semester, 2026-27 edition.",
+    "kind": "typed",
+    "year": "2026-27",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Manuals/Lab-Manual_CCB-5P2_2021-22.pdf",
+   "s": 1387156,
+   "h": "0864dc38e3350646cbe77d4f5501650d9e2507b2d2b25addf17f84b4401915fc",
+   "t": 1797047654,
+   "meta": {
+    "source": "Department of Computer Science, AMU",
+    "title": "Lab Manual · Practical Lab – V (CCB-5P2), 2021-22",
+    "summary": "Department lab manual for B.Sc. (C.A.) Semester-V Practical Lab–V; 2021-22 revised edition, the old CBCS code CCB-5P2 for today's CABSMJ5P05 Lab-V.",
+    "kind": "typed",
+    "year": "2021-22",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Manuals/Lab-Manual_CABSMJ5P05_2026-27.pdf",
+   "s": 1032366,
+   "h": "f48ab0eb2fd95c9d11617e711194ba7566aaa707ba0e158abce735a34d63537d",
+   "t": 1797047654,
+   "meta": {
+    "source": "Department of Computer Science, AMU",
+    "title": "Lab Manual · Lab-V (CABSMJ5P05), 2026-27",
+    "summary": "2026-27 (revised July 2026) department lab manual for B.Sc. (CA) Semester-V Lab-V, CABSMJ5P05.",
+    "kind": "typed",
+    "year": "2026-27",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem5/CABSXO5P01_Lab-V-E1/Manuals/Lab-Manual_CABSXO5P01_Lab-V_2026-27.pdf",
+   "s": 1892456,
+   "h": "6d31ee08eff096777b39dfb07eceaf4d857eb12cf12c8e3681ab1741ff22499a",
+   "t": 1797047654,
+   "meta": {
+    "title": "Lab-V (CABSXO5P01) lab manual · Parallel Computing and Cloud Computing, 2026-27",
+    "summary": "2026-27 revised department lab manual for B.Sc. (CA) Sem-V Lab-V (CABSXO5P01): Parallel and Cloud Computing practicals.",
+    "kind": "typed",
+    "year": "2026-27",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem7/CABSMJ7P07_Lab-VII/Manuals/Lab-Manual_CABSMJ7P07_Lab-VII_2026-27.pdf",
+   "s": 1203119,
+   "h": "fb27a4090f20fdc64fd374ec73595e3b60ec7aefa2f7f7a8cd66d0772d9d54d1",
+   "t": 1797047654,
+   "meta": {
+    "title": "Lab-VII lab manual · AI & Machine Learning, 2026-27",
+    "summary": "2026-27 department lab manual for B.Sc. (CA) Sem-VII Lab-VII: Python, search, ML and neural-network exercises.",
+    "kind": "typed",
+    "year": "2026-27",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem7/CABSMJ7S01_Seminar/Manuals/Lab-Manual_CABSMJ7S01_2026-27.pdf",
+   "s": 1091283,
+   "h": "cc47eaaf3ff29899516feeae6f94e4239f0195d61d493e1f0f53ae15c4e0d2c6",
+   "t": 1797047654,
+   "meta": {
+    "title": "Seminar (CABSMJ7S01) lab manual, 2026-27",
+    "summary": "Revised July 2026 department manual for the Sem-VII Seminar course: seminar report/presentation and community-outreach guidance.",
+    "kind": "typed",
+    "year": "2026-27",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem4/CAMS4D01_Dissertation-Project/Manuals/Lab-Manual_CSM-5571_2021-22.pdf",
+   "s": 807091,
+   "h": "08dea16ad45e89d2b7aac6d7a49cf01fd36b50ffef6a0a8bf516f536d25fdd66",
+   "t": 1797047654,
+   "meta": {
+    "source": "Department of Computer Science, AMU",
+    "title": "MCA Semester-V · Laboratory Course V (CSM-5571) — lab manual, revised July 2021",
+    "summary": "Department lab manual for the old MCA Semester-V Laboratory Course V (CSM-5571), with exercises and Covid-19 online-lab instructions.",
+    "kind": "typed",
+    "year": "2021-22",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem4/CAMS4D01_Dissertation-Project/Books-and-Resources/Z_Guidelines_Dissertation-Project-IV-Semester.pdf",
+   "s": 324220,
+   "h": "56286cec90e1fe37bfe9dd50698fd06ecf71624b42ce55db89cfa7939e9e05bc",
+   "t": 1797047654,
+   "meta": {
+    "source": "Department of Computer Science, AMU",
+    "title": "Dissertation project guidelines · MCA / M.Sc. (CS & DF) IV semester",
+    "summary": "Departmental guidelines for the IV-semester dissertation project: cover and certificate formats, chapter order, margins, copies and submission procedure.",
+    "kind": "typed",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem4/CAMS4D01_Dissertation-Project/Books-and-Resources/Dissertation-Project-Format-Guidelines_MCA.pdf",
+   "s": 613485,
+   "h": "865d1f075c248bd5865e40d6b53b30058bcb0615545523c3c68203f4a2008563",
+   "t": 1797047654,
+   "meta": {
+    "source": "AMU website (official) — Department of Computer Science",
+    "title": "MCA dissertation/project format and guidelines",
+    "summary": "Department guidelines and standard title-page format for MCA (and PDCA/BCA-III/BIT-III/BCM-III) dissertations: margins, chapter order, copies, screening and viva procedure.",
+    "kind": "typed",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem8/CABSMJ8D01_Dissertation/Syllabus/CABSMJ8D01_Project-Guidelines.pdf",
+   "s": 233635,
+   "h": "7e0a5806ee499c807ad8155a05bb431f61b41c8601f004d7ebdd3e6d20636827",
+   "t": 1797047654,
+   "meta": {
+    "title": "Project guidelines · B.Sc. (Hons. with Research) Computer Applications VIII semester disse",
+    "summary": "Departmental format and submission guidelines (title page, report layout) for the B.Sc. (Hons. with Research) Computer Applications VIII-semester dissertation project.",
+    "kind": "typed",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem8/CABSMJ8D02_Project-II/Books-and-Resources/Dissertation-Project-Guidelines_BSc-CA-Sem8.pdf",
+   "s": 255567,
+   "h": "d43f23e2bb63f77eab7e00bd751e38ed9f9c4bc67a6d35ae2bfbf374a79d3104",
+   "t": 1797047654,
+   "meta": {
+    "title": "Project guidelines · B.Sc. (Hons.) Computer Applications, Semester VIII dissertation",
+    "summary": "Department guidelines and prescribed title-page format for the Semester VIII dissertation project in B.Sc. (Hons.) Computer Science and Applications.",
+    "kind": "typed",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem1/CABSMJ1002_Introduction-to-CS-and-IT/Complete-Notes/CABSVO2005_Syllabus.pdf",
+   "s": 72670,
+   "h": "7ef948fa1ae6313a7c0b5a504b09001724c0d7f3bf4c03b52376c05bab3048c7",
+   "t": 1797047654,
+   "meta": {
+    "title": "Syllabus · Fundamentals of Information Technology (CABSVO2005, VOC)",
+    "summary": "Two-page outline of the FYUP Semester-II Vocational course Fundamentals of Information Technology: objectives, outcomes and four units on IT basics, networks/Internet, maintenance and cyber security.",
+    "kind": "typed",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem8/CABSMJ8D02_Project-II/Books-and-Resources/Senior-Project-Guidelines.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Department of Computer Science, AMU",
+    "aka": [
+     "BCA Project-Dissertation Format.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem1/CABSMJ1P01_Lab-I/Manuals/Lab-Manual_CCB1P1_2020-21.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Department of Computer Science, AMU",
+    "aka": [
+     "Lab Manual B.Sc. (CA) I Sem (CCB-1P1) 2020-21.pdf",
+     "Lab Manual BCA-1st Semester (CCB-1P1) 2020-21.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem3/CABSMJ3P03_Lab-III/Manuals/Lab-Manual_Practical-Lab-3_2021-22.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Department of Computer Science, AMU",
+    "aka": [
+     "Lab Manual B.Sc. (CA) III Semester (CCB-3P1)-2021-22.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem2/CABSMJ2P02_Lab-II/Manuals/Viva-Questions_Practical-Lab-2_Manual_2021-22_2.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Department of Computer Science, AMU",
+    "aka": [
+     "Lab Manual B.Sc. (CA) IInd Semester (CCB-2P1)-2021-22.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem4/CABSMJ4P04_Lab-IV/Manuals/Lab-Manual_CCB4P1_2022-23.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Department of Computer Science, AMU",
+    "aka": [
+     "Lab Manual B.Sc. (CA) IV-Semester (CCB-4P1)-2022-23.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem6/CABSMJ6P06_Lab-VI/Manuals/CCB6P1_Lab-Manual_2023-24.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Department of Computer Science, AMU",
+    "aka": [
+     "Lab Manual B.Sc. (CA) VI-Semester (CCB-6P1)-2023-24.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem7/CABSMJ7S01_Seminar/Manuals/CCB6S3_Lab-Manual_2023-24.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Department of Computer Science, AMU",
+    "aka": [
+     "Lab Manual B.Sc. (CA) VI-Semester (CCB-6S3) Seminar Presentation-2023-24.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1P01_Laboratory-Course-I/Manuals/CAMS1P01_Lab-Manual_2024-25.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Department of Computer Science, AMU",
+    "aka": [
+     "Lab Manual MCA I-Semester (CAMS-1P01)-2024-25.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/MCA/Sem3/CAMS3P01_Laboratory-Course-III/Manuals/CAMS3P01_Lab-Manual_2024-25.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Department of Computer Science, AMU",
+    "aka": [
+     "Lab Manual MCA III-Semester (CAMS-3P01)-2024-25.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/MCA/Sem2/CAMS2P01_Laboratory-Course-II/Manuals/CAMS2P01_Lab-Manual_2024-25.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Department of Computer Science, AMU",
+    "aka": [
+     "Lab Manual MCA-II Semester (CAMS2P01) 2024-25.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/MCA/Sem3/CAMS3P01_Laboratory-Course-III/Manuals/Lab-Manual_CAMS-3P01_2022-23.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Department of Computer Science, AMU",
+    "aka": [
+     "Lab Manual MCA-IIIrd Semester (CAMS-3P01) 2022-23.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Manuals/Lab-Manual_CCB5P2.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Department of Computer Science, AMU",
+    "aka": [
+     "Lab Manual for B.Sc. (CA)-V Sem. (CCB5P2) 2023-24.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem7/CABSMJ7D01_Project-I/Manuals/Lab-Manual_Senior-Project_2023.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Department of Computer Science, AMU",
+    "aka": [
+     "Lab Manual for B.Sc. (CA)-V Sem. (CCB5S2) Senior Project-I 2023-24.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/MCA/Sem3/CAMS3P01_Laboratory-Course-III/Manuals/Lab-Manual_CAMS-3P01_2025-26.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Department of Computer Science, AMU",
+    "aka": [
+     "Lab Manual of MCA III-Sem (CAMS3P01) 2025-26.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/MCA/Sem2/CAMS2001_Object-Oriented-Programming-Using-Java/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Department of Computer Science, AMU",
+    "aka": [
+     "MCA-II Semester Question Papers 2023-24.pdf"
+    ]
+   }
+  }
+ ]
+}

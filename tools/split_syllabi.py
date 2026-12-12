@@ -70,6 +70,17 @@ def main():
                 if len(hits) == 1:
                     heads.append((hits[0], c))
                     starts.add(hits[0])
+            # still missing: the code or the full title a little lower on the page (a form-style header puts it
+            # below "Course Title"/"Credits" boxes, or prints the code cut off)
+            for c in need:
+                if c in {x[1] for x in heads}:
+                    continue
+                title = tnorm(pg["courses"].get(own[c], {}).get("title", ""))
+                hits = [i for i, t in enumerate(texts) if i not in starts and sum(1 for cc in own if cc in t) < 2
+                        and (c in t[:1500] or (len(title) >= 12 and title in tnorm(t)[:900]))]
+                if len(hits) == 1:
+                    heads.append((hits[0], c))
+                    starts.add(hits[0])
             heads.sort()
             for k, (i, c) in enumerate(heads):
                 if c not in need or c in found:

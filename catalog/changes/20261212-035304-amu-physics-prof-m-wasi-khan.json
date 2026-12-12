@@ -1,0 +1,58 @@
+{
+ "id": "20261212-035304-amu-physics-prof-m-wasi-khan",
+ "created": "2026-12-12T03:53:04+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Prof. M. Wasi Khan",
+  "note": "Study material that Prof. M. Wasi Khan (Department of Physics, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/99996928.pdf, https://api.amu.ac.in/storage/file/study_material/99996932.pdf, https://api.amu.ac.in/storage/file/study_material/99996930.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Sc. (Hons.) Physics (programme id bsc-physics, folder Faculty-of-Science/BSc-Physics, 8 semesters); M.Sc. Physics (one year) (programme id msc-physics, folder Faculty-of-Science/MSc-Physics, 2 semesters). Only today's schemes are on the site; old-scheme material passes to today's course that teaches the same subject, as departments do when a scheme changes. For old M.A./M.Sc. material: the M.Sc. course that teaches the topic, else the 4th-year (Sem7 or Sem8) B.Sc. (Hons.) course that does, else the B.Sc. (Hons.) course that does (say in the reason that it was old M.A./M.Sc. material). Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem8/PHBSMJ8E01_Fundamentals-of-Astrophysics/Unit-3/Lecture-Slides_X-ray-Photoelectron-Spectroscopy.pdf",
+   "s": 687146,
+   "h": "f243866f8abfd836a689fa77d08f0e5273f5564d9c3b8ba9bb696a8bf065444b",
+   "t": 1797047584,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Prof. M. Wasi Khan)",
+    "professor": "M. Wasi Khan",
+    "title": "Lecture slides · X-ray Photoelectron Spectroscopy (XPS)",
+    "summary": "Slides on XPS/ESCA: photoelectric basis, UHV instrumentation and X-ray sources, and reading an XPS spectrum.",
+    "kind": "slides",
+    "credit": "Prof. M. Wasi Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem2/PHBSVO2005_Basic-Instrumentation-Skills/Syllabus/PHB-653_Old-Syllabus.pdf",
+   "s": 293145,
+   "h": "e8c7ed9dd289a4e5958efb82b4218f1d8be799a76fedae2b8f363cbc83aec2a3",
+   "t": 1797047584,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Prof. M. Wasi Khan)",
+    "professor": "M. Wasi Khan",
+    "title": "Old B.Sc. VI Sem · Basic Instrumentation Skills syllabus (PHB-653)",
+    "summary": "Old-scheme syllabus with course objectives and outcomes of Basic Instrumentation Skills (PHB-653): measurement errors, CRO, signal generators, bridges and analog/digital devices.",
+    "kind": "typed",
+    "credit": "Prof. M. Wasi Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem8/PHBSMJ8E01_Fundamentals-of-Astrophysics/Unit-4/PHM-4035_Old-Syllabus.pdf",
+   "s": 429262,
+   "h": "5c0ff98daae1b23c9583d7086f93754a6e00bf0d0baf8b62e59378004a811aa7",
+   "t": 1797047584,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Prof. M. Wasi Khan)",
+    "professor": "M. Wasi Khan",
+    "title": "Old M.Sc. Physics Sem IV · Instrumentation and Analytical Methods-B syllabus (PHM-4035)",
+    "summary": "Syllabus of the old M.Sc. Physics Semester-IV elective Instrumentation and Analytical Methods-B (PHM-4035): unit-wise topics, course outcomes and references.",
+    "kind": "typed",
+    "credit": "Prof. M. Wasi Khan"
+   }
+  }
+ ]
+}

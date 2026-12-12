@@ -1,0 +1,97 @@
+{
+ "id": "20261212-035034-amu-statistics-and-operations-research-d",
+ "created": "2026-12-12T03:50:34+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Ahmad Yusuf Adhami",
+  "note": "Study material that Dr. Ahmad Yusuf Adhami (Department of Statistics and Operations Research, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/332151214_10056210.pdf, https://api.amu.ac.in/storage/file/study_material/2089246016_10056210.pdf, https://api.amu.ac.in/storage/file/study_material/1496271381_10056210.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Sc. (Hons.) Statistics (programme id bsc-stats, folder Faculty-of-Science/BSc-Statistics, 8 semesters); M.Sc. Operations Research (programme id msc-or, folder Faculty-of-Science/MSc-Operations-Research, 2 semesters); M.Sc. Statistics (programme id msc-stats, folder Faculty-of-Science/MSc-Statistics, 2 semesters); M.Sc. Data Science (programme id msc-ds, folder Faculty-of-Science/MSc-Data-Science, 2 semesters). Only today's schemes are on the site; old-scheme material passes to today's course that teaches the same subject, as departments do when a scheme changes. For old M.A./M.Sc. material: the M.Sc. course that teaches the topic, else the 4th-year (Sem7 or Sem8) B.Sc. (Hons.) course that does, else the B.Sc. (Hons.) course that does (say in the reason that it was old M.A./M.Sc. material). Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Operations-Research/Sem2/ORMSMJ2005_Network-Flows-and-Dynamic-Programming/Unit-1/Lecture-01_Network-Flow-Theory.pdf",
+   "s": 377619,
+   "h": "25cd911ed5624b33803011475dd7f7280eb7e12e1ec51abadb4987389085a13e",
+   "t": 1797047434,
+   "meta": {
+    "professor": "Ahmad Yusuf Adhami",
+    "title": "Lecture 1 · Network Flow Theory",
+    "summary": "Unit I introduction to network theory: network representation, terminology and typical solution goals such as maximal flow, shortest path and minimal spanning tree.",
+    "kind": "typed",
+    "credit": "Dr. Ahmad Yusuf Adhami"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Operations-Research/Sem2/ORMSMJ2005_Network-Flows-and-Dynamic-Programming/Unit-1/Lecture-02_Network-Terminology-and-Paths.pdf",
+   "s": 403864,
+   "h": "9690c91dd21896b51e7c2e8778f616f137fb9233bc36130d1c8898aec902282f",
+   "t": 1797047434,
+   "meta": {
+    "professor": "Ahmad Yusuf Adhami",
+    "title": "Lecture 2 · Network Representation: Adjacency Lists, Paths and Chains",
+    "summary": "Arc and node adjacency lists, paths, chains and related network notation used in Unit I.",
+    "kind": "typed",
+    "credit": "Dr. Ahmad Yusuf Adhami"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Operations-Research/Sem2/ORMSMJ2005_Network-Flows-and-Dynamic-Programming/Unit-1/Lecture-03_The-Maximal-Flow-Problem.pdf",
+   "s": 275747,
+   "h": "05af6aea7e50d309aeb22561ecd3606385fe4e18daff0b3f7ff382e4ef10967d",
+   "t": 1797047434,
+   "meta": {
+    "professor": "Ahmad Yusuf Adhami",
+    "title": "Lecture 3 · The Maximal Flow Problem",
+    "summary": "Formulation of the maximal flow problem with source, sink, transshipment nodes and arc capacity bounds.",
+    "kind": "typed",
+    "credit": "Dr. Ahmad Yusuf Adhami"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Operations-Research/Sem2/ORMSMJ2005_Network-Flows-and-Dynamic-Programming/Unit-1/Lecture-04_Augmenting-Path-Algorithm.pdf",
+   "s": 292431,
+   "h": "25fc24b9c1860bbcc242bc773a11690d06a4e7cc149d3deabec9592acb2af6ba",
+   "t": 1797047434,
+   "meta": {
+    "professor": "Ahmad Yusuf Adhami",
+    "title": "Lecture 4 · Augmenting Path Algorithm and Residual Networks",
+    "summary": "Residual networks and the augmenting path (max-flow labeling) algorithm for the maximal flow problem.",
+    "kind": "typed",
+    "credit": "Dr. Ahmad Yusuf Adhami"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Operations-Research/Sem2/ORMSMJ2005_Network-Flows-and-Dynamic-Programming/Unit-1/Lecture-05_Augmenting-Path-Example.pdf",
+   "s": 459139,
+   "h": "3f4e41c24d885ab828d692590c0522dfb26054280ea5453b87a16edc64ba073a",
+   "t": 1797047434,
+   "meta": {
+    "professor": "Ahmad Yusuf Adhami",
+    "title": "Lecture 5 · Worked Example: Augmenting Path Algorithm",
+    "summary": "Step-by-step iterations of the augmenting path algorithm on a capacity network to obtain the maximum flow pattern.",
+    "kind": "typed",
+    "credit": "Dr. Ahmad Yusuf Adhami"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Operations-Research/Sem2/ORMSMJ2005_Network-Flows-and-Dynamic-Programming/Unit-1/Lecture-06_Minimal-Cut-and-Max-Flow-Min-Cut-Theorem.pdf",
+   "s": 411353,
+   "h": "221d65e776f57bc0504ec03c7c91e5de9d9de795e12fb5f010480cd6e1ca615c",
+   "t": 1797047434,
+   "meta": {
+    "professor": "Ahmad Yusuf Adhami",
+    "title": "Lecture 6 · Minimal Cut and Max-Flow Min-Cut Theorem",
+    "summary": "Definition of cuts and cut values, leading to the max-flow min-cut theorem of Unit I.",
+    "kind": "typed",
+    "credit": "Dr. Ahmad Yusuf Adhami"
+   }
+  }
+ ]
+}

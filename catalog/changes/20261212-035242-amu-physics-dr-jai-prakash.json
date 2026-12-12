@@ -1,0 +1,154 @@
+{
+ "id": "20261212-035242-amu-physics-dr-jai-prakash",
+ "created": "2026-12-12T03:52:42+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Jai Prakash",
+  "note": "Study material that Dr. Jai Prakash (Department of Physics, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/1944150090_10060439.pdf, https://api.amu.ac.in/storage/file/study_material/100007564.pdf, https://api.amu.ac.in/storage/file/study_material/100001308.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Sc. (Hons.) Physics (programme id bsc-physics, folder Faculty-of-Science/BSc-Physics, 8 semesters); M.Sc. Physics (one year) (programme id msc-physics, folder Faculty-of-Science/MSc-Physics, 2 semesters). Only today's schemes are on the site; old-scheme material passes to today's course that teaches the same subject, as departments do when a scheme changes. For old M.A./M.Sc. material: the M.Sc. course that teaches the topic, else the 4th-year (Sem7 or Sem8) B.Sc. (Hons.) course that does, else the B.Sc. (Hons.) course that does (say in the reason that it was old M.A./M.Sc. material). Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem6/PHBSXO6004_Physics-of-Materials/Unit-2/Notes_Liquid-Crystal-Materials-and-Their-Applications.pdf",
+   "s": 153873,
+   "h": "b53dc59aacffbea9b1a2a2851e22b0a2b7018ece67f3ec75e59308879aeb9208",
+   "t": 1797047562,
+   "meta": {
+    "professor": "Jai Prakash",
+    "title": "Liquid crystal materials and their applications",
+    "summary": "Reading material on the liquid crystal state, its ordering and the applications of liquid crystal materials.",
+    "kind": "typed",
+    "credit": "Dr. Jai Prakash"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem6/PHBSXO6004_Physics-of-Materials/Unit-3/Class-Notes_Unit-3_Nanomaterials-and-Applications_Part-1.pdf",
+   "s": 1490159,
+   "h": "305745891beeb783994670a827812f57aba843cf7aac5934343c41653f892b4c",
+   "t": 1797047562,
+   "meta": {
+    "professor": "Jai Prakash",
+    "title": "Unit 3 notes · Nanomaterials and applications: size effects and luminescence",
+    "summary": "Size-dependent band gap and colour of semiconductor nanoparticles, with photoluminescence, electroluminescence, cathodoluminescence and thermoluminescence.",
+    "kind": "scan-printed",
+    "credit": "Dr. Jai Prakash"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem6/PHBSXO6004_Physics-of-Materials/Unit-3/Class-Notes_Unit-4_Nanomaterials-and-Applications_Quantum-Dot-LEDs.pdf",
+   "s": 271139,
+   "h": "c74b0c200d4fd43d6deda00d231e99d2547849a2a0e920111eae3f13afd6e48b",
+   "t": 1797047562,
+   "meta": {
+    "professor": "Praveen K Varshney",
+    "title": "Unit 4 notes · Quantum-dot based LEDs",
+    "summary": "Working of LEDs and the use of quantum dots as light emitters in quantum-dot LEDs.",
+    "kind": "typed",
+    "credit": "Dr. Jai Prakash"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem6/PHBSXO6004_Physics-of-Materials/Unit-3/Class-Notes_Unit-4_Nanomaterials-and-Applications_Quantum-Dot-Solar-Cells.pdf",
+   "s": 370149,
+   "h": "1a335c468114a99457f3ad4b040ce56507d0128f0f1780e0570fbb56af0669b0",
+   "t": 1797047562,
+   "meta": {
+    "professor": "Praveen K Varshney",
+    "title": "Unit 4 notes · Quantum-dot based solar cells",
+    "summary": "Next-generation photovoltaics: quantum-dot solar cells, their efficiency, stability and toxicity issues.",
+    "kind": "typed",
+    "credit": "Dr. Jai Prakash"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem6/PHBSXO6004_Physics-of-Materials/Unit-3/Class-Notes_Unit-4_Nanomaterials-and-Applications_Carbon-Nanotube-FETs.pdf",
+   "s": 103982,
+   "h": "e98f36e4f5008953034c9c8fdbd6d9f99c831b04de219febb8109fd7e4a840d7",
+   "t": 1797047562,
+   "meta": {
+    "professor": "Jai Prakash",
+    "title": "Unit 4 notes · Carbon-nanotube based FETs and sensors",
+    "summary": "Carbon-nanotube gas sensors and their use as the channel of field-effect devices.",
+    "kind": "typed",
+    "credit": "Dr. Jai Prakash"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem6/PHBSXO6004_Physics-of-Materials/Unit-3/Class-Notes_Unit-4_Nanomaterials-and-Applications_Microelectromechanical-Systems.pdf",
+   "s": 2706827,
+   "h": "076925f6d373dd26e53759d19a9d47d1a07b25ed6afcb18a8c6b47d6b5108049",
+   "t": 1797047562,
+   "meta": {
+    "professor": "Jai Prakash",
+    "title": "Unit 4 notes · Microelectromechanical systems (MEMS)",
+    "summary": "MEMS fabrication and behaviour at micrometer scale as a basis for understanding nanomachines.",
+    "kind": "scan-printed",
+    "credit": "Dr. Jai Prakash"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem6/PHBSXO6004_Physics-of-Materials/Unit-3/Class-Notes_Unit-4_Nanomaterials-and-Applications_Molecular-Switches.pdf",
+   "s": 6044631,
+   "h": "82b95ad14e9771d6d6f50f44bc614574b8cde2f39403718f51b76a6bdb1dcd60",
+   "t": 1797047562,
+   "meta": {
+    "professor": "Jai Prakash",
+    "title": "Unit 4 notes · Molecular switches",
+    "summary": "Molecular switching behaviour, azobenzene cis-trans isomerisation and light-driven molecular machines.",
+    "kind": "scan-printed",
+    "credit": "Dr. Jai Prakash"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem6/PHBSXO6004_Physics-of-Materials/Unit-3/Class-Notes_Unit-4_Nanomaterials-and-Applications_Nanoelectromechanical-Systems.pdf",
+   "s": 3303711,
+   "h": "015a2baf2e2f2524d4823927eab4b30db5f388840b633b4e3c75ef96823c3a2b",
+   "t": 1797047562,
+   "meta": {
+    "professor": "Jai Prakash",
+    "title": "Unit 4 notes · Nanoelectromechanical systems (NEMS)",
+    "summary": "Fabrication and working of nanoelectromechanical systems.",
+    "kind": "scan-printed",
+    "year": "2025-26",
+    "credit": "Dr. Jai Prakash"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem6/PHBSXO6004_Physics-of-Materials/Unit-3/Class-Notes_Unit-4_Nanomaterials-and-Applications_Quantum-Dot-Heterostructure-Lasers.pdf",
+   "s": 1629261,
+   "h": "13cf5614cca605be538dd7959fbe31a59b9e00808c1f161ba24c5ff1c8f8fa8c",
+   "t": 1797047562,
+   "meta": {
+    "professor": "Jai Prakash",
+    "title": "Unit 4 notes · Quantum-dot heterostructure lasers",
+    "summary": "Quantum-dot and quantum-well lasers: discrete levels, population inversion and laser emission.",
+    "kind": "scan-printed",
+    "credit": "Dr. Jai Prakash"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem6/PHBSXO6004_Physics-of-Materials/Unit-3/Class-Notes_Unit-4_Nanomaterials-and-Applications_Single-Electron-Transistors.pdf",
+   "s": 393419,
+   "h": "52844020b3534c3fee9c6bb5ef8ed139a8747e5e78455973cb7bc6940f9ed459",
+   "t": 1797047562,
+   "meta": {
+    "professor": "Jai Prakash",
+    "title": "Unit 4 notes · Single electron transistors (SET)",
+    "summary": "Quantum-effect single electron devices: charge confinement on a small island, Coulomb blockade and the SET.",
+    "kind": "typed",
+    "credit": "Dr. Jai Prakash"
+   }
+  }
+ ]
+}

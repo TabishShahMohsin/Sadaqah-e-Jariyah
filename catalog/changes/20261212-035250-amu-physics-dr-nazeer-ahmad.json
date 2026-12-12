@@ -1,0 +1,372 @@
+{
+ "id": "20261212-035250-amu-physics-dr-nazeer-ahmad",
+ "created": "2026-12-12T03:52:50+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. NAZEER AHMAD",
+  "note": "Study material that Dr. NAZEER AHMAD (Department of Physics, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/1662842885_104.pdf, https://api.amu.ac.in/storage/file/study_material/984400717_104.pdf, https://api.amu.ac.in/storage/file/study_material/1534767682_104.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Sc. (Hons.) Physics (programme id bsc-physics, folder Faculty-of-Science/BSc-Physics, 8 semesters); M.Sc. Physics (one year) (programme id msc-physics, folder Faculty-of-Science/MSc-Physics, 2 semesters). Only today's schemes are on the site; old-scheme material passes to today's course that teaches the same subject, as departments do when a scheme changes. For old M.A./M.Sc. material: the M.Sc. course that teaches the topic, else the 4th-year (Sem7 or Sem8) B.Sc. (Hons.) course that does, else the B.Sc. (Hons.) course that does (say in the reason that it was old M.A./M.Sc. material). Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem4/PHBSMJ4001_Classical-Mechanics/Complete-Notes/Class-Notes_Lecture-Note-1_2021-22.pdf",
+   "s": 3642884,
+   "h": "47d5dd201ecf0c2d785c543eb12cb6e1140719bd5574958522ec40e4746ebe3e",
+   "t": 1797047570,
+   "meta": {
+    "professor": "Dr. Nazeer Ahmad",
+    "title": "Unit 1 notes · Constraints and generalized coordinates (PHB651)",
+    "summary": "Handwritten PHB651 notes on motion of a system of N particles, constraints (holonomic) and their equations, with worked examples.",
+    "kind": "scan",
+    "year": "2021-22",
+    "credit": "Dr. NAZEER AHMAD"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem4/PHBSMJ4001_Classical-Mechanics/Complete-Notes/Class-Notes_Problems-Using-Hamiltons-Equations_2021-22.pdf",
+   "s": 4695606,
+   "h": "286d67295b1d95ae21def5d4ed84a4792fa5d1894a43e563ae5999be6ad2faaa",
+   "t": 1797047570,
+   "meta": {
+    "professor": "Dr. Nazeer Ahmad",
+    "title": "Unit 2 notes · Problems using Hamilton's equations (PHB651)",
+    "summary": "Worked problems obtaining Hamiltonians and equations of motion from given Lagrangians (e.g. simple pendulum).",
+    "kind": "scan-handwritten",
+    "year": "2021-22",
+    "credit": "Dr. NAZEER AHMAD"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem4/PHBSMJ4001_Classical-Mechanics/Unit-4/Class-Notes_Central-Force-Orbit-Equation_2021-22.pdf",
+   "s": 1970611,
+   "h": "15ad4aa0e0ac63af09946c38310076e00900bcc4a9d56df5202a584db6411e3c",
+   "t": 1797047570,
+   "meta": {
+    "professor": "Dr. Nazeer Ahmad",
+    "title": "Unit 4 notes · Central force motion and the orbit equation (PHB651)",
+    "summary": "Lagrangian for central force motion, radial equation, and substitution u=1/r giving the differential equation of the orbit.",
+    "kind": "scan",
+    "year": "2021-22",
+    "credit": "Dr. NAZEER AHMAD"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem4/PHBSMJ4001_Classical-Mechanics/Unit-4/Class-Notes_Keplers-Problem-Planetary-Motion_2021-22.pdf",
+   "s": 4666383,
+   "h": "b099d6423c5a00a8c329cc4489b9561629ca2df162e93a50e476f5b153014b61",
+   "t": 1797047570,
+   "meta": {
+    "professor": "Dr. Nazeer Ahmad",
+    "title": "Unit 4 notes · Kepler's problem — planetary motion (PHB651)",
+    "summary": "Integral equation of the orbit for an inverse-square force, derivation of Kepler's orbit equation.",
+    "kind": "scan",
+    "year": "2021-22",
+    "credit": "Dr. NAZEER AHMAD"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem4/PHBSMJ4001_Classical-Mechanics/Unit-4/Class-Notes_Scattering-and-Scattering-Cross-Section_2021-22.pdf",
+   "s": 7527991,
+   "h": "7caabcaeaa3ac416b949900d20c17aa3db97d3a789c704d9671cebc955b54ae9",
+   "t": 1797047570,
+   "meta": {
+    "professor": "Dr. Nazeer Ahmad",
+    "title": "Unit 4 notes · Scattering and scattering cross-section (PHB651)",
+    "summary": "Two-body scattering: definition of scattering cross-section, incident flux and Rutherford scattering treatment.",
+    "kind": "scan-handwritten",
+    "year": "2021-22",
+    "credit": "Dr. NAZEER AHMAD"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem4/PHBSMJ4001_Classical-Mechanics/Unit-4/Class-Notes_Rutherford-Scattering-Numerical-Problem_2021-22.pdf",
+   "s": 4694455,
+   "h": "4f36f65de71d424329388b42075dc60e8770bd2aa51731cd2634479f9020c101",
+   "t": 1797047570,
+   "meta": {
+    "professor": "Dr. Nazeer Ahmad",
+    "title": "Unit 4 notes · Rutherford scattering worked problem (PHB651)",
+    "summary": "Worked problem: counting rate of 8 MeV alpha particles scattered from a gold foil, with numerical solution.",
+    "kind": "scan",
+    "year": "2021-22",
+    "credit": "Dr. NAZEER AHMAD"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem4/PHBSMJ4001_Classical-Mechanics/Unit-1/Class-Notes_Review-of-Maxwell-Equations_2021-22.pdf",
+   "s": 4812451,
+   "h": "33a21f41f202e860cb1b00a2e47cbb5c7e6c83d99e1629d2cd1ba61ac66ab033",
+   "t": 1797047570,
+   "meta": {
+    "professor": "Dr. Nazeer Ahmad",
+    "title": "Unit 3 notes · Review of Maxwell's equations (PHB651)",
+    "summary": "Review of Maxwell's equations in dielectric media, displacement vector D and linear/homogeneous media relations.",
+    "kind": "scan",
+    "year": "2021-22",
+    "credit": "Dr. NAZEER AHMAD"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem4/PHBSMJ4001_Classical-Mechanics/Unit-1/Class-Notes_Energy-Density-and-Conservation-in-EM-Field_2021-22.pdf",
+   "s": 6658542,
+   "h": "a76122bbf61a4433d199ee9a4b52be133f9186687a1604446fc468e188308a62",
+   "t": 1797047570,
+   "meta": {
+    "professor": "Dr. Nazeer Ahmad",
+    "title": "Unit 3 notes · Energy density and energy conservation of the EM field (PHB651)",
+    "summary": "Poynting theorem derivation, Poynting vector and electromagnetic energy density of the field.",
+    "kind": "scan",
+    "year": "2021-22",
+    "credit": "Dr. NAZEER AHMAD"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem4/PHBSMJ4001_Classical-Mechanics/Complete-Notes/Class-Notes_Lecture-Note-2_2021-22.pdf",
+   "s": 2619440,
+   "h": "93f527dae7ceacff0f9b11976b69ff622d284ba3a0710affb72d269c41c72509",
+   "t": 1797047570,
+   "meta": {
+    "professor": "Dr. Nazeer Ahmad",
+    "title": "Unit 1 notes · Generalized velocity and coordinates (PHB651)",
+    "summary": "Handwritten notes deriving generalized velocities from generalized coordinates for a constrained system.",
+    "kind": "scan-handwritten",
+    "year": "2021-22",
+    "credit": "Dr. NAZEER AHMAD"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem4/PHBSMJ4001_Classical-Mechanics/Complete-Notes/Class-Notes_Lagranges-Equation-from-DAlemberts-Principle_2021-22.pdf",
+   "s": 2704328,
+   "h": "bfd2cbdc87a902cd7ac7f50c665f40b5b93a8add4a842348bff49706c7970693",
+   "t": 1797047570,
+   "meta": {
+    "professor": "Dr. Nazeer Ahmad",
+    "title": "Unit 1 notes · Lagrange's equation from D'Alembert's principle (PHB651)",
+    "summary": "Handwritten derivation of Lagrange's equations from D'Alembert's principle using virtual displacements and generalized forces.",
+    "kind": "scan-handwritten",
+    "year": "2021-22",
+    "credit": "Dr. NAZEER AHMAD"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem4/PHBSMJ4001_Classical-Mechanics/Complete-Notes/Class-Notes_Virtual-Work-Principle_2021-22.pdf",
+   "s": 4013998,
+   "h": "be223bf9975802d8fb0751769314c94ddf15c34edc23f0d25a122f12270be905",
+   "t": 1797047570,
+   "meta": {
+    "professor": "Dr. Nazeer Ahmad",
+    "title": "Unit 1 notes · Virtual work principle (revision) (PHB651)",
+    "summary": "Revision notes on the principle of virtual work and virtual displacements, dated 12-2-2021, used to derive Lagrange's equations.",
+    "kind": "scan-handwritten",
+    "year": "2021-22",
+    "credit": "Dr. NAZEER AHMAD"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem4/PHBSMJ4001_Classical-Mechanics/Complete-Notes/Class-Notes_Fixed-Support-Simple-Pendulum-Lagrangian_2021-22.pdf",
+   "s": 5623910,
+   "h": "a52c65479184aa5bd825d900cdab1598f994095eeb13c61ba495835248ec1317",
+   "t": 1797047570,
+   "meta": {
+    "professor": "Dr. Nazeer Ahmad",
+    "title": "Unit 1 notes · Application of Lagrangian formalism: simple pendulum (PHB651)",
+    "summary": "Worked application of Lagrangian formalism: equation of motion and time period of a simple pendulum on a fixed support.",
+    "kind": "scan",
+    "year": "2021-22",
+    "credit": "Dr. NAZEER AHMAD"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem4/PHBSMJ4001_Classical-Mechanics/Unit-1/Class-Notes_Lagrange-Equations-from-Variational-Principle_2021-22.pdf",
+   "s": 2621504,
+   "h": "89d7088ee9b6aa0c9d1e139939437ac6592f2f66ddc2634aac8e639c122e95a5",
+   "t": 1797047570,
+   "meta": {
+    "professor": "Dr. Nazeer Ahmad",
+    "title": "Unit 1 notes · Lagrange's equation from the variational principle (PHB651)",
+    "summary": "Calculus of variations: action functional and its variation leading to Lagrange's equations of motion from Hamilton's principle.",
+    "kind": "scan",
+    "year": "2021-22",
+    "credit": "Dr. NAZEER AHMAD"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem4/PHBSMJ4001_Classical-Mechanics/Unit-1/Class-Notes_Generalized-Momenta-and-Cyclic-Coordinates_2021-22.pdf",
+   "s": 4147191,
+   "h": "5cc2b59b74d69a37a8da156c9e485d8f171d42533123b5f18bcfaa22587d0c01",
+   "t": 1797047570,
+   "meta": {
+    "professor": "Dr. Nazeer Ahmad",
+    "title": "Unit 1 notes · Generalized momenta and cyclic coordinates (PHB651)",
+    "summary": "Generalized (canonical conjugate) momenta definition and cyclic coordinates with a simple one-dimensional example.",
+    "kind": "scan",
+    "year": "2021-22",
+    "credit": "Dr. NAZEER AHMAD"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem4/PHBSMJ4001_Classical-Mechanics/Complete-Notes/Class-Notes_Hamiltonian-of-Free-Particle-Workout_2021-22.pdf",
+   "s": 2336754,
+   "h": "67bfa8dbb6ffb88f76baa5c35b56a3fe5c19eded729f67db4917d47b9a8efb8e",
+   "t": 1797047570,
+   "meta": {
+    "professor": "Dr. Nazeer Ahmad",
+    "title": "Unit 2 notes · Workout: Hamiltonian of a free particle in polar coordinates (PHB651)",
+    "summary": "Worked exercise determining the Hamiltonian of a free particle in Cartesian and plane polar coordinates.",
+    "kind": "scan",
+    "year": "2021-22",
+    "credit": "Dr. NAZEER AHMAD"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem4/PHBSMJ4001_Classical-Mechanics/Complete-Notes/Class-Notes_Hamiltons-Equations-from-Variational-Principle_2021-22.pdf",
+   "s": 2405091,
+   "h": "9d2e95e265ea34014fec708c95b612c93cfa13f0b4246aca91a704cdcc29c564",
+   "t": 1797047570,
+   "meta": {
+    "professor": "Dr. Nazeer Ahmad",
+    "title": "Unit 2 notes · Hamilton's equations of motion from the variational principle (PHB651)",
+    "summary": "Modified Hamilton's principle in phase space and derivation of Hamilton's equations of motion from it.",
+    "kind": "scan-handwritten",
+    "year": "2021-22",
+    "credit": "Dr. NAZEER AHMAD"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem4/PHBSMJ4001_Classical-Mechanics/Complete-Notes/Class-Notes_Skin-Effect-and-EM-Waves-in-Plasma_2021-22.pdf",
+   "s": 3233929,
+   "h": "0abfa4e1f9f2a9d2e3be9d7f38630de00e8486d9e2c536935aaf6d4495ee4952",
+   "t": 1797047570,
+   "meta": {
+    "professor": "Dr. Nazeer Ahmad",
+    "title": "Unit 3 notes · Applications of skin effect; EM waves in plasma (PHB651)",
+    "summary": "Applications of skin effect and derivation of EM wave propagation in a dilute plasma from the classical electron equation of motion.",
+    "kind": "scan-handwritten",
+    "year": "2021-22",
+    "credit": "Dr. NAZEER AHMAD"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem4/PHBSMJ4001_Classical-Mechanics/Complete-Notes/Class-Notes_Boundary-Conditions_2021-22.pdf",
+   "s": 2159313,
+   "h": "7e20010722b659309b98ee11179ace9915f944f1e81bd7b363d16a631608ddd8",
+   "t": 1797047570,
+   "meta": {
+    "professor": "Dr. Nazeer Ahmad",
+    "title": "Unit 3 notes · Boundary conditions on field vectors (PHB651)",
+    "summary": "Handwritten notes deriving the boundary conditions on D and E across an interface between two media.",
+    "kind": "scan",
+    "year": "2021-22",
+    "credit": "Dr. NAZEER AHMAD"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem4/PHBSMJ4001_Classical-Mechanics/Complete-Notes/Class-Notes_Oblique-Incidence-and-Snells-Law_2021-22.pdf",
+   "s": 4033654,
+   "h": "c3030be807914807c1061e805c3641191bf92ee62955a8b34da8609be1e9fbff",
+   "t": 1797047570,
+   "meta": {
+    "professor": "Dr. Nazeer Ahmad",
+    "title": "Unit 3 notes · Oblique incidence, boundary conditions and Snell's law (PHB651)",
+    "summary": "Oblique incidence at a plane interface: continuity of tangential fields, phase matching giving Snell's law and n1 sin θ1 = n2 sin θ2.",
+    "kind": "scan",
+    "year": "2021-22",
+    "credit": "Dr. NAZEER AHMAD"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem4/PHBSMJ4001_Classical-Mechanics/Complete-Notes/Class-Notes_Planar-Waveguides_2021-22.pdf",
+   "s": 1464352,
+   "h": "f54868a950e1c86665336a8ba16ae4140498119ea3a766d9645b3e56a4cd192b",
+   "t": 1797047570,
+   "meta": {
+    "professor": "Dr. Nazeer Ahmad",
+    "title": "Unit 4 notes · Planar wave guides (PHB651)",
+    "summary": "EM waves between two parallel conducting planes: boundary conditions and TE/TM wave analysis for planar wave guides.",
+    "kind": "scan",
+    "year": "2021-22",
+    "credit": "Dr. NAZEER AHMAD"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem4/PHBSMJ4001_Classical-Mechanics/Complete-Notes/Class-Notes_EM-Waves-in-Conducting-Pipe_2021-22.pdf",
+   "s": 3421498,
+   "h": "a413248a41dcedf26a8e1a9084ae6b43148203de4773d1c10f03748ef6cd2a62",
+   "t": 1797047570,
+   "meta": {
+    "professor": "Dr. Nazeer Ahmad",
+    "title": "Unit 4 notes · EM waves in conducting pipe; Helmholtz equation (PHB651)",
+    "summary": "Derivation of the wave equation and transverse Helmholtz equation for EM waves in a hollow conducting pipe of arbitrary cross-section.",
+    "kind": "scan-printed",
+    "year": "2021-22",
+    "credit": "Dr. NAZEER AHMAD"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem4/PHBSMJ4001_Classical-Mechanics/Complete-Notes/Class-Notes_EM-Waves-in-Rectangular-Waveguide_2021-22.pdf",
+   "s": 2983229,
+   "h": "b143d840aaac1daeb5bc9006af39a3fa82b5ec9d4d858fa5f7eb3b3dcdda7238",
+   "t": 1797047570,
+   "meta": {
+    "professor": "Dr. Nazeer Ahmad",
+    "title": "Unit 4 notes · EM waves in a rectangular wave guide (PHB651)",
+    "summary": "Field solutions in a rectangular wave guide from Maxwell's equations and boundary conditions (TE and TM modes).",
+    "kind": "scan-handwritten",
+    "year": "2021-22",
+    "credit": "Dr. NAZEER AHMAD"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem4/PHBSMJ4001_Classical-Mechanics/Complete-Notes/PHB651_Syllabus.pdf",
+   "s": 414058,
+   "h": "b43c598031e7eb0be73daf1040b034aef7158212b3ffd70c298215a36fed5b97",
+   "t": 1797047570,
+   "meta": {
+    "professor": "Dr. Nazeer Ahmad",
+    "title": "PHB651 syllabus · Classical Mechanics and Electromagnetic Theory (B.Sc. Hons. Physics VI S",
+    "summary": "Official syllabus of PHB651 Classical Mechanics and Electromagnetic Theory: Lagrangian/Hamiltonian dynamics, central-force scattering, Maxwell equations and EM waves, wave guides and optical fibres.",
+    "kind": "scan-printed",
+    "credit": "Dr. NAZEER AHMAD"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem4/PHBSMJ4001_Classical-Mechanics/Complete-Notes/Z_Assignment-Degrees-of-Freedom-Problems_2021-22.pdf",
+   "s": 1991414,
+   "h": "b3ab16f0916dd2e47ce55d9466b7ee549d97120e2d3df9850acea4f0591c679e",
+   "t": 1797047570,
+   "meta": {
+    "professor": "Dr. Nazeer Ahmad",
+    "title": "Problem sheet · Degrees of freedom (PHB651)",
+    "summary": "Handwritten problem sheet with solved examples on degrees of freedom for constrained particle systems.",
+    "kind": "scan-handwritten",
+    "year": "2021-22",
+    "credit": "Dr. NAZEER AHMAD"
+   }
+  }
+ ]
+}

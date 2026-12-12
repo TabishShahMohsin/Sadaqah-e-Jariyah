@@ -1,0 +1,275 @@
+{
+ "id": "20261212-035602-amu-interdisciplinary-biotechnology-unit",
+ "created": "2026-12-12T03:56:02+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Prof. Rizwan Hasan Khan",
+  "note": "Study material that Prof. Rizwan Hasan Khan (Department of Interdisciplinary Biotechnology Unit, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/182417153_10058142.pptx, https://api.amu.ac.in/storage/file/study_material/389823229_10058142.pptx, https://api.amu.ac.in/storage/file/study_material/1214856269_10058142.pptx). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: M.Sc. Biotechnology (programme id msc-biotech, folder Faculty-of-Life-Sciences/MSc-Biotechnology, 2 semesters). Only today's schemes are on the site; old-scheme material passes to today's course that teaches the same subject, as departments do when a scheme changes. For old M.A./M.Sc. material: the M.Sc. course that teaches the topic, else the 4th-year (Sem7 or Sem8) B.Sc. (Hons.) course that does, else the B.Sc. (Hons.) course that does (say in the reason that it was old M.A./M.Sc. material). Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem1/BYMLMJ1005_Analytical-Techniques-I/Unit-2/Lecture-Slides_Electrophoresis_2.pdf",
+   "s": 2598255,
+   "h": "aeb5bfe596c0932894003dffca4fb994671b65ff397c4f333a82b73330c5b33d",
+   "t": 1797047762,
+   "meta": {
+    "source": "amu.ac.in faculty profile",
+    "professor": "Dr. Rizwan A. Khan",
+    "title": "Electrophoresis · introduction and principle",
+    "summary": "Slides on electrophoresis: definition, historical introduction (Tiselius, 1937), electrophoretic mobility and the factors governing protein migration.",
+    "kind": "slides",
+    "credit": "Prof. Rizwan Hasan Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem1/BYMLMJ1005_Analytical-Techniques-I/Unit-2/Lecture-Slides_Gel-Electrophoresis.pdf",
+   "s": 1405808,
+   "h": "be5a8197b045c9a9fc438b6eeafe641d4b08d15ad5f536395caa2085d04291ac",
+   "t": 1797047762,
+   "meta": {
+    "source": "amu.ac.in faculty profile",
+    "professor": "Dr. Rizwan A. Khan",
+    "title": "Gel electrophoresis · types, equipment and procedure",
+    "summary": "Slides listing ten gel-electrophoresis types (agarose, native/SDS/gradient PAGE, urea PAGE, IEF, capillary, 2D, PFGE) with equipment and basic procedure.",
+    "kind": "slides",
+    "credit": "Prof. Rizwan Hasan Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem1/BYMLMJ1005_Analytical-Techniques-I/Unit-2/Lecture-Slides_Electrophoresis-Techniques.pdf",
+   "s": 1159590,
+   "h": "8abe75fc72156793dd754eecbda2e6b9cd8accbab4497992dae2d64f48636559",
+   "t": 1797047762,
+   "meta": {
+    "source": "amu.ac.in faculty profile",
+    "professor": "Dr. Rizwan A. Khan",
+    "title": "Electrophoresis techniques · PAGE, agarose and discontinuous electrophoresis",
+    "summary": "Full lecture slides on electrophoresis: principle, equipment, reagents, types, PAGE and agarose gels, discontinuous electrophoresis and applications.",
+    "kind": "slides",
+    "credit": "Prof. Rizwan Hasan Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem1/BYMLMJ1005_Analytical-Techniques-I/Unit-2/Lecture-Slides_Electrophoresis.pdf",
+   "s": 2750190,
+   "h": "e2fa494cc7481fe3d5d3cdeec382d7f8303680aa4a2e00eed213b5d4e9772dd8",
+   "t": 1797047762,
+   "meta": {
+    "professor": "Dr. Rizwan A. Khan",
+    "title": "Lecture slides · Electrophoresis",
+    "summary": "Slides on electrophoresis: definition, principle (electrophoretic mobility), and the procedure for casting and running SDS-PAGE gels.",
+    "kind": "slides",
+    "credit": "Prof. Rizwan Hasan Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem1/BYMLMJ1005_Analytical-Techniques-I/Unit-1/Lecture-Slides_Emission-Spectroscopy-Plasma-Arc-Spark.pdf",
+   "s": 861738,
+   "h": "8f32370b91df80e81d0dda1ed1e4679b7e2f988868b5c9db4d11a7afe5a70656",
+   "t": 1797047762,
+   "meta": {
+    "professor": "Dr. Rizwan A. Khan",
+    "title": "Lecture slides · Emission spectroscopy based on plasma, arc and spark atomization",
+    "summary": "Slides on atomic emission spectroscopy with plasma (ICP, DCP), arc and spark atomization sources, comparison of sources and their instrumentation.",
+    "kind": "slides",
+    "credit": "Prof. Rizwan Hasan Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem1/BYMLMJ1007_Genetics-and-Genetic-Engineering-I/Unit-1/Lecture-Slides_Enzymes-in-Recombinant-DNA-Technology.pdf",
+   "s": 5161188,
+   "h": "333985575f98a70e483a3aecc0be5c25672acc0c40f8358afbeffd1e649be726",
+   "t": 1797047762,
+   "meta": {
+    "professor": "Dr. Rizwan A. Khan",
+    "title": "Lecture slides · Enzymes in recombinant DNA technology",
+    "summary": "Slides on DNA structure and the enzymes of recombinant DNA technology, e.g. T4 DNA polymerase fill-in and exonuclease digestion, with rapid diagnostic test context.",
+    "kind": "slides",
+    "credit": "Prof. Rizwan Hasan Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem1/BYMLMJ1007_Genetics-and-Genetic-Engineering-I/Unit-1/Lecture-Slides_Recombinant-DNA-Technology.pdf",
+   "s": 5161188,
+   "h": "ea36446857d14b0045df0d5f3a2986fbfd85e066e3aa09b958669d6b9f57de75",
+   "t": 1797047762,
+   "meta": {
+    "source": "AMU website (official) — faculty profile",
+    "professor": "Dr. Rizwan A. Khan",
+    "title": "Slides · Recombinant DNA technology (DNA structure, enzymes, linkers, labelling, genomic l",
+    "summary": "Teacher's slides on rDNA basics: DNA structure, restriction nucleases and ligases, linkers/adaptors, random-primed labelling and construction of a genomic DNA library.",
+    "kind": "slides",
+    "credit": "Prof. Rizwan Hasan Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem1/BYMLMJ1007_Genetics-and-Genetic-Engineering-I/Unit-1/Lecture-Slides_DNA-Structure-and-Properties.pdf",
+   "s": 2815772,
+   "h": "c59df80a24ede8f6834faa20fa8ca0eef373e2c516941415a2adbf9ff8ecc072",
+   "t": 1797047762,
+   "meta": {
+    "source": "AMU website (official) — faculty profile",
+    "professor": "Dr. Rizwan A. Khan",
+    "title": "Slides · DNA structure and properties",
+    "summary": "Slides introducing DNA as the genetic material: its sugar–phosphate–base components and the basics of the DNA double helix.",
+    "kind": "slides",
+    "credit": "Prof. Rizwan Hasan Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Electives/BYMLMJ1E01_Biochemistry-I/Unit-2/Lecture-Slides_Electron-Spin-Resonance-Spectroscopy.pdf",
+   "s": 1381902,
+   "h": "9ce891da3bc07a5a78d202830f13905d158561cb6b4a4a6248ff469b86fbaeb3",
+   "t": 1797047762,
+   "meta": {
+    "source": "AMU website (official) — faculty profile",
+    "professor": "Dr. Rizwan A. Khan",
+    "title": "Slides · Electron Spin Resonance (EPR) spectroscopy",
+    "summary": "Slides on ESR/EPR spectroscopy: what it measures, which paramagnetic species it suits, energy transitions and how the spectrometer works.",
+    "kind": "slides",
+    "credit": "Prof. Rizwan Hasan Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem1/BYMLMJ1005_Analytical-Techniques-I/Unit-1/Lecture-Slides_Electron-Spin-Resonance.pdf",
+   "s": 592630,
+   "h": "312d406c2cf9f8f8f6634c0ee2294a6d724e4981c0176b4580c8dc4ae5cfe05d",
+   "t": 1797047762,
+   "meta": {
+    "professor": "Dr. Rizwan A. Khan",
+    "title": "Electron Spin Resonance",
+    "summary": "Slides on ESR/EPR spectroscopy: microwave absorption by unpaired electrons, electron-Zeeman interaction, instrumentation and spectra.",
+    "kind": "slides",
+    "credit": "Prof. Rizwan Hasan Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem1/BYMLMJ1007_Genetics-and-Genetic-Engineering-I/Unit-2/Class-Notes_Expression-Vectors_Eukaryotic-Gene-Expression-and-Inclusion-Bodies_Handwritten.pdf",
+   "s": 6938895,
+   "h": "56f6920d2d5a362f0a188997e5b3425c3d0611fc58aa34f8b08938b8e64123cb",
+   "t": 1797047762,
+   "meta": {
+    "professor": "Dr. Rizwan A. Khan",
+    "title": "Expression vectors · eukaryotic protein expression in E. coli and inclusion bodies",
+    "summary": "Handwritten notes and text-figure pages on producing a eukaryotic protein in a bacterium: promoters (-10/-35, lac, trp, tac, λPL, T7), ribosome binding sites, problems such as introns, premature termination and codon bia",
+    "kind": "slides",
+    "credit": "Prof. Rizwan Hasan Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem1/BYMLMJ1007_Genetics-and-Genetic-Engineering-I/Unit-2/Lecture-Slides_Expression-Vectors.pdf",
+   "s": 6556628,
+   "h": "730084e710767d611047ce0c8ebd31e36a8ce5f099cffeba6f7ec6f9f30c57a0",
+   "t": 1797047762,
+   "meta": {
+    "professor": "Dr. Rizwan A. Khan",
+    "title": "Expression vectors · handwritten class notes with textbook figures",
+    "summary": "Handwritten notes on expression in E. coli: animal protein production, promoter/RBS/terminator signals, prokaryotic vs. eukaryotic promoters, frequently used promoters and Rho-dependent termination, with book figures.",
+    "kind": "slides",
+    "year": "2023-24",
+    "credit": "Prof. Rizwan Hasan Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem1/BYMLMJ1007_Genetics-and-Genetic-Engineering-I/Unit-2/Lecture-Slides_Cloning-Vectors_3.pdf",
+   "s": 6265958,
+   "h": "bc784cd9d7b2bf77ee9b1c026a68bf36da8700694a72eb56c1cc7d4520554ce7",
+   "t": 1797047762,
+   "meta": {
+    "professor": "Dr. Rizwan A. Khan",
+    "title": "Cloning vectors · plasmids, phage lambda and gene libraries",
+    "summary": "83-slide lecture on cloning vectors (plasmids, lambda phage, hybrid vectors), what cloning is and how genomic and cDNA libraries are constructed.",
+    "kind": "slides",
+    "year": "2023-24",
+    "credit": "Prof. Rizwan Hasan Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem1/BYMLMJ1005_Analytical-Techniques-I/Unit-1/Lecture-Slides_Fluorescence-Spectroscopy_2.pdf",
+   "s": 2834224,
+   "h": "9ce7123fbbe08d3363620ce097cb17178434886b87fca26f4ec44c63b46d751a",
+   "t": 1797047762,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Dr. Rizwan A. Khan",
+    "title": "Fluorescence spectroscopy · slides",
+    "summary": "Slides on fluorescence spectroscopy: excitation of a molecule by photon absorption, principle of fluorescence and instrumental setup.",
+    "kind": "slides",
+    "credit": "Prof. Rizwan Hasan Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem1/BYMLMJ1005_Analytical-Techniques-I/Unit-1/Lecture-Slides_Circular-Dichroism-and-UV-Spectroscopy_2.pdf",
+   "s": 5003518,
+   "h": "b738581f6dd97eadc22df22e45845cdd6f39bb8e94f861e5d726f5a40d8a9cc0",
+   "t": 1797047762,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Dr. Rizwan A. Khan",
+    "title": "Circular dichroism, UV and protein structure · slides",
+    "summary": "Slides on circular dichroism (RCPL/LCPL absorption), determination of protein structure, levels of protein organisation, and UV/CD studies of structural change.",
+    "kind": "slides",
+    "credit": "Prof. Rizwan Hasan Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem1/BYMLMJ1005_Analytical-Techniques-I/Unit-1/Lecture-Slides_Fluorescence-Spectroscopy.pdf",
+   "s": 1402208,
+   "h": "6f90d5c259f3971a519903db97ff4a31f8aa04a0dcc91e5e82b493bc7ad82e07",
+   "t": 1797047762,
+   "meta": {
+    "professor": "Dr. Rizwan A. Khan",
+    "title": "Lecture slides · Fluorescence Spectroscopy",
+    "summary": "Full slide deck on fluorescence spectroscopy: principle, instrumentation, fluorophores, quenching, the Stern-Volmer plot, applications, limitations and precautions.",
+    "kind": "slides",
+    "credit": "Prof. Rizwan Hasan Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem1/BYMLMJ1005_Analytical-Techniques-I/Unit-1/Lecture-Slides_Fluorescence-Spectroscopy-Ahmad.pdf",
+   "s": 700630,
+   "h": "fe1a31a8086c95ea31a71041caca7090aea334d96aeebb80aa00051f7776ac61",
+   "t": 1797047762,
+   "meta": {
+    "professor": "Dr. Rizwan A. Khan",
+    "title": "Lecture slides · Fluorescence Spectroscopy (student presentation)",
+    "summary": "Student presentation (14MBT11) on fluorescence spectroscopy: introduction, history, principle, instrumentation and applications.",
+    "kind": "slides",
+    "credit": "Prof. Rizwan Hasan Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem1/BYMLMJ1005_Analytical-Techniques-I/Unit-2/Lecture-Slides_Gel-Filtration-Chromatography_2.pdf",
+   "s": 3528628,
+   "h": "8fd0cc85d27aba6de28032931d4e80421d91271b7bb23426db20193f54b5a1ca",
+   "t": 1797047762,
+   "meta": {
+    "professor": "Dr. Rizwan A. Khan",
+    "title": "Lecture slides · Gel Filtration Chromatography",
+    "summary": "Slides on chromatography and gel filtration (gel permeation): phases, distribution coefficient and separation of macromolecules.",
+    "kind": "slides",
+    "credit": "Prof. Rizwan Hasan Khan"
+   }
+  }
+ ]
+}

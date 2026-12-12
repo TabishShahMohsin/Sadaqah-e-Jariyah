@@ -1,0 +1,88 @@
+{
+ "id": "20261212-035036-amu-statistics-and-operations-research-d",
+ "created": "2026-12-12T03:50:36+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Mohd Khalid",
+  "note": "Study material that Dr. Mohd Khalid (Department of Statistics and Operations Research, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/1562159842_10077500.pdf, https://api.amu.ac.in/storage/file/study_material/25985082_10077500.pdf, https://api.amu.ac.in/storage/file/study_material/1936062247_10077500.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Sc. (Hons.) Statistics (programme id bsc-stats, folder Faculty-of-Science/BSc-Statistics, 8 semesters); M.Sc. Operations Research (programme id msc-or, folder Faculty-of-Science/MSc-Operations-Research, 2 semesters); M.Sc. Statistics (programme id msc-stats, folder Faculty-of-Science/MSc-Statistics, 2 semesters); M.Sc. Data Science (programme id msc-ds, folder Faculty-of-Science/MSc-Data-Science, 2 semesters). Only today's schemes are on the site; old-scheme material passes to today's course that teaches the same subject, as departments do when a scheme changes. For old M.A./M.Sc. material: the M.Sc. course that teaches the topic, else the 4th-year (Sem7 or Sem8) B.Sc. (Hons.) course that does, else the B.Sc. (Hons.) course that does (say in the reason that it was old M.A./M.Sc. material). Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Statistics/Sem3/STBSMJ3001_Statistical-Inference/Unit-1/Lecture-04_Order-Statistics-Examples.pdf",
+   "s": 43414,
+   "h": "dbc0b0b0d5be67ec97e4a7238480e95799796a37abf52f0f93022977380778ca",
+   "t": 1797047436,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Mohd Khalid",
+    "title": "Lecture 4 · Largest and Smallest Order Statistics (examples)",
+    "summary": "Worked examples deriving the pdf of the largest and smallest order statistics for exponential and uniform populations.",
+    "kind": "typed",
+    "credit": "Dr. Mohd Khalid"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Statistics/Sem3/STBSMJ3001_Statistical-Inference/Unit-1/Z_Problems_Order-Statistics-2.pdf",
+   "s": 50987,
+   "h": "d3b0b04b801f18cc85894146cb22db606fd164631543d542ed2ed6a5893857ec",
+   "t": 1797047436,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Mohd Khalid",
+    "title": "Practice problems · Order statistics (set 2)",
+    "summary": "Practice problems on joint density of samples, distributions of smallest order statistic and sample range.",
+    "kind": "typed",
+    "credit": "Dr. Mohd Khalid"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Statistics/Sem3/STBSMJ3001_Statistical-Inference/Unit-1/Z_Problems_Order-Statistics-1.pdf",
+   "s": 64245,
+   "h": "14932e78e52c95e8616f1cb63f1febffaa036a9742efdf627b66d99218f4c376",
+   "t": 1797047436,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Mohd Khalid",
+    "title": "Practice problems · Order statistics (set 1)",
+    "summary": "Practice problems on finding the pdf of smallest and largest order statistics for uniform and exponential populations.",
+    "kind": "typed",
+    "credit": "Dr. Mohd Khalid"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Statistics/Sem3/STBSMJ3002_Advanced-Probability/Unit-1/Z_Problems_Convergence-in-Distribution.pdf",
+   "s": 121499,
+   "h": "5882862468e32c0d24a7d4b160295a9a25182d75b8f4a1511b44120d7307efec",
+   "t": 1797047436,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Mohd Khalid",
+    "title": "Practice problems · Convergence in distribution",
+    "summary": "Practice problems showing convergence in distribution of sequences of random variables to exponential and Bernoulli-type limits.",
+    "kind": "typed",
+    "credit": "Dr. Mohd Khalid"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Statistics/Sem3/STBSMJ3002_Advanced-Probability/Unit-1/Z_Problems_Convergence-in-Probability.pdf",
+   "s": 86898,
+   "h": "9db949e08e13c4c5d36e99f8d008d24c82f40a4a94dc0f088ceb8a1df34980eb",
+   "t": 1797047436,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Mohd Khalid",
+    "title": "Practice problems · Convergence in probability",
+    "summary": "Practice problems on showing convergence in probability of sequences of random variables using Chebyshev-type arguments.",
+    "kind": "typed",
+    "credit": "Dr. Mohd Khalid"
+   }
+  }
+ ]
+}

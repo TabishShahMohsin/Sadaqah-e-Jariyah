@@ -1,0 +1,736 @@
+{
+ "id": "20261212-035503-amu-computer-science-prof-mohammad-ubaid",
+ "created": "2026-12-12T03:55:03+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Prof. Mohammad Ubaidullah Bokhari",
+  "note": "Study material that Prof. Mohammad Ubaidullah Bokhari (Department of Computer Science, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/290643440_302.pdf, https://api.amu.ac.in/storage/file/study_material/1179422401_302.pdf, https://api.amu.ac.in/storage/file/study_material/1426713859_302.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: MCA Master of Computer Applications (programme id mca, folder Faculty-of-Science/MCA, 4 semesters); B.Sc. (Hons.) Computer Science and Applications (programme id bsc-csa, folder Faculty-of-Science/BCA, 8 semesters). Only today's schemes are on the site; old-scheme material passes to today's course that teaches the same subject, as departments do when a scheme changes. For old M.A./M.Sc. material: the M.Sc. course that teaches the topic, else the 4th-year (Sem7 or Sem8) B.Sc. (Hons.) course that does, else the B.Sc. (Hons.) course that does (say in the reason that it was old M.A./M.Sc. material). Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS2E07_Advanced-DBMS-and-Data-Warehouse-Design/Unit-1/Class-Notes_Unit-1_2022-23.pdf",
+   "s": 1345548,
+   "h": "ca02e6ecdf28ca519282adf4b50067cd89d160f671daf18f15b63092855446b6",
+   "t": 1797047703,
+   "meta": {
+    "professor": "Mohammad Ubaidullah Bokhari",
+    "title": "Unit 1 notes · Advanced DBMS and DBA",
+    "summary": "Unit 1 notes on relational database limitations, need for advanced DBMS, object-oriented/object-relational and temporal databases, and distributed DBMS architecture, design and query processing.",
+    "kind": "typed",
+    "year": "2022-23",
+    "credit": "Prof. Mohammad Ubaidullah Bokhari"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS2E07_Advanced-DBMS-and-Data-Warehouse-Design/Unit-2/Class-Notes_Unit-2_2022-23.pdf",
+   "s": 651241,
+   "h": "fdd833c831c1fcb1a5f5dab54d371ce8d54d5e92a4941310f5b48060e6296032",
+   "t": 1797047703,
+   "meta": {
+    "professor": "Mohammad Ubaidullah Bokhari",
+    "title": "Unit 2 notes · Advanced DBMS and DBA",
+    "summary": "Unit 2 notes on concurrency control and 2-phase locking, distributed transaction protocols, ODBC, DSS/OLAP/OLTP, deductive and parallel databases.",
+    "kind": "typed",
+    "year": "2022-23",
+    "credit": "Prof. Mohammad Ubaidullah Bokhari"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS2E07_Advanced-DBMS-and-Data-Warehouse-Design/Unit-3/Class-Notes_Unit-3_2022-23.pdf",
+   "s": 1049160,
+   "h": "490d02466cdd57ccb5d866d411fa489771b81e13afb384750e52aee61011180b",
+   "t": 1797047703,
+   "meta": {
+    "professor": "Mohammad Ubaidullah Bokhari",
+    "title": "Unit 3 notes · Advanced DBMS and DBA",
+    "summary": "Unit 3 notes on databases on the World Wide Web, mobile databases and data management issues, genome databases, knowledge-base and expert database systems.",
+    "kind": "typed",
+    "year": "2022-23",
+    "credit": "Prof. Mohammad Ubaidullah Bokhari"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS2E07_Advanced-DBMS-and-Data-Warehouse-Design/Unit-4/Notes_Unit-4_2022-23.pdf",
+   "s": 413185,
+   "h": "6655a6cba9b7eb4a1834cd3acf4b637469484646c986049c0a1d05aa05f0c0e1",
+   "t": 1797047703,
+   "meta": {
+    "professor": "Mohammad Ubaidullah Bokhari",
+    "title": "Unit 4 notes · Image and Multimedia Databases, GIS and Web Databases",
+    "summary": "Typed MCA unit notes on image/multimedia databases (R-tree, k-d tree, quad trees), content-based retrieval, GIS and web/XML databases, with a contents page.",
+    "kind": "typed",
+    "year": "2022-23",
+    "credit": "Prof. Mohammad Ubaidullah Bokhari"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS2E07_Advanced-DBMS-and-Data-Warehouse-Design/Unit-4/Lecture-Slides_Multimedia-Database-Data-Structures.pdf",
+   "s": 3980910,
+   "h": "5ba87cb1b9003d8b555eea277b3e6040d62310266607ab18f1b791ab722d5fdd",
+   "t": 1797047703,
+   "meta": {
+    "professor": "Mohammad Ubaidullah Bokhari",
+    "title": "Slides · Uses of data structures in multimedia database (K-d tree, quad tree)",
+    "summary": "Slides on multimedia databases: requirements, contents, data structures for representing multimedia data (k-d tree, quad tree) and their uses.",
+    "kind": "slides",
+    "credit": "Prof. Mohammad Ubaidullah Bokhari"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS2E07_Advanced-DBMS-and-Data-Warehouse-Design/Unit-4/Lecture-Slides_XML-and-Web-Server.pdf",
+   "s": 364164,
+   "h": "f8f42238ef2b21519736f17cda5e4a3b667ea1c29d0bd75030706a5037c1d3a3",
+   "t": 1797047703,
+   "meta": {
+    "professor": "Mohammad Ubaidullah Bokhari",
+    "title": "Slides · Use of XML and the web server",
+    "summary": "Tutorial slides on XML: why XML, basic rules, HTML vs XML, validation, DTD and schemas, parsers, and its use with web servers.",
+    "kind": "slides",
+    "credit": "Prof. Mohammad Ubaidullah Bokhari"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem4/CABSMJ4P04_Lab-IV/Manuals/Z_Assignment_2019-20.pdf",
+   "s": 223760,
+   "h": "f30671a95241d4bdb388c884357426570ad8dee065d2e83a10cb55dd1df612d5",
+   "t": 1797047703,
+   "meta": {
+    "author": "M.U.B",
+    "professor": "Mohammad Ubaidullah Bokhari",
+    "title": "Assignment · DBMS (CSM-2202), Session 2019-2020",
+    "summary": "Assignment sheet with six questions on database concepts, DBMS types, relational model, ER modeling, integrity constraints, UML, relational algebra and triggers (last date 25 April 2020).",
+    "kind": "typed",
+    "year": "2019-20",
+    "credit": "Prof. Mohammad Ubaidullah Bokhari"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1003_Database-Management-System/Unit-2/Lecture-Slides_SQL-Unit-2-Second-Part.pdf",
+   "s": 1674065,
+   "h": "ec1dfcd95063a048cf9cd145f99a4ad64f46b137540873a3d894e43dd99a18a6",
+   "t": 1797047703,
+   "meta": {
+    "professor": "Mohammad Ubaidullah Bokhari",
+    "title": "SQL · Unit 2 slides (second part)",
+    "summary": "Embedded SQL constructs, dynamic SQL and hierarchical-model DML — continuation of the Unit 2 SQL slides.",
+    "kind": "slides",
+    "credit": "Prof. Mohammad Ubaidullah Bokhari"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1003_Database-Management-System/Unit-3/Lecture-Slides_Unit-3-Relational-Database-Design-Part-2.pdf",
+   "s": 1110782,
+   "h": "46097113cf0982ecfcc859a825f366ba52fb9aebbeba89d97d072607bf6457bd",
+   "t": 1797047703,
+   "meta": {
+    "professor": "Mohammad Ubaidullah Bokhari",
+    "title": "Unit 3 slides · Relational Database Design (functional dependency and normalization)",
+    "summary": "Functional dependencies, Armstrong's axioms and normalization of relational schemas.",
+    "kind": "slides",
+    "credit": "Prof. Mohammad Ubaidullah Bokhari"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1003_Database-Management-System/Unit-4/Lecture-Slides_Database-Security-and-Authorization.pdf",
+   "s": 486513,
+   "h": "0dc9b6d62559792af7f6b388fe635ffc667fd83bb9133430475adb5886d86d1a",
+   "t": 1797047703,
+   "meta": {
+    "professor": "Mohammad Ubaidullah Bokhari",
+    "title": "Unit 4 slides · Database Security and Authorization",
+    "summary": "Slides on database security: security issues and types, DBA's role, access protection and audits, discretionary access control with GRANT/REVOKE, mandatory access control and roles.",
+    "kind": "slides",
+    "year": "2020-21",
+    "credit": "Prof. Mohammad Ubaidullah Bokhari"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1003_Database-Management-System/Unit-3/Lecture-Slides_Concurrency-Control-Techniques.pdf",
+   "s": 668812,
+   "h": "36b1e69a6010f5bc57ebd839038d1bb956ddd40ab3c232b097c46f2bd50910b4",
+   "t": 1797047703,
+   "meta": {
+    "professor": "Mohammad Ubaidullah Bokhari",
+    "title": "Slides · Concurrency Control Techniques",
+    "summary": "Slides on concurrency control: basic concepts, locking techniques, binary and shared/exclusive locks, lost-update and serializability problems, timestamps.",
+    "kind": "slides",
+    "credit": "Prof. Mohammad Ubaidullah Bokhari"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1003_Database-Management-System/Unit-1/Lecture-Slides_Data-Models.pdf",
+   "s": 656102,
+   "h": "e9d5e868caa124d4b1d5768694a079c194c96adae511aa88fd1126e5aed829ed",
+   "t": 1797047703,
+   "meta": {
+    "professor": "Mohammad Ubaidullah Bokhari",
+    "title": "Slides · Data Models",
+    "summary": "Slides defining data models, their operations and categories (conceptual, representational, physical), with the hierarchical and network models and schema versus instance.",
+    "kind": "slides",
+    "credit": "Prof. Mohammad Ubaidullah Bokhari"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1003_Database-Management-System/Unit-4/Lecture-Slides_Database-Security_2.pdf",
+   "s": 909134,
+   "h": "8f11cc176754016e01475919f5378d902890901c3e027e88018a7f41ca266aee",
+   "t": 1797047703,
+   "meta": {
+    "professor": "Mohammad Ubaidullah Bokhari",
+    "title": "Lecture slides · Database Security",
+    "summary": "Slides on database security: threats, integrity/confidentiality/availability requirements, discretionary and mandatory access control and encryption.",
+    "kind": "slides",
+    "credit": "Prof. Mohammad Ubaidullah Bokhari"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1003_Database-Management-System/Unit-1/Lecture-Slides_Entity-Relationship-Diagram.pdf",
+   "s": 539233,
+   "h": "f56858b4ca5c36eff71ff3133c5a43e2d09a276cfed12d8eafc165e7db649fb0",
+   "t": 1797047703,
+   "meta": {
+    "professor": "Mohammad Ubaidullah Bokhari",
+    "title": "Lecture slides · Entity Relationship Diagram",
+    "summary": "Slides introducing ER modelling: entities, entity sets, attributes, relationships and relationship sets with examples.",
+    "kind": "slides",
+    "credit": "Prof. Mohammad Ubaidullah Bokhari"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1003_Database-Management-System/Unit-2/Lecture-Slides_Indexes-in-Databases.pdf",
+   "s": 195407,
+   "h": "2ebe8aeb028d948a18fae34cefd5e472fe8729930c1e9a4df95c974ea7d4414b",
+   "t": 1797047703,
+   "meta": {
+    "professor": "Mohammad Ubaidullah Bokhari",
+    "title": "Indexes in databases",
+    "summary": "Slides on database indexing in Oracle: why indexes speed retrieval, search keys and row IDs, and index types.",
+    "kind": "slides",
+    "credit": "Prof. Mohammad Ubaidullah Bokhari"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1003_Database-Management-System/Unit-1/Lecture-Slides_Relational-Model-Chapter-2.pdf",
+   "s": 2461813,
+   "h": "ab28e95dc2b4762a894f18c0b305698e9680a4d7163cfd99160b77d3a7d39f68",
+   "t": 1797047703,
+   "meta": {
+    "professor": "Mohammad Ubaidullah Bokhari",
+    "title": "Relational model",
+    "summary": "Slides on the relational model: relations and tuples, domains and attribute types, relation schemas and data models.",
+    "kind": "slides",
+    "credit": "Prof. Mohammad Ubaidullah Bokhari"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1003_Database-Management-System/Unit-1/Lecture-Slides_Relational-Model-Concepts.pdf",
+   "s": 670883,
+   "h": "6b214ba0d05c07fb5fa634529ddf77fe65203aa50e36e77f075c254c248e7a3c",
+   "t": 1797047703,
+   "meta": {
+    "professor": "Mohammad Ubaidullah Bokhari",
+    "title": "Relational model concepts",
+    "summary": "Slides defining relational-model concepts - relation, tuple, attribute, domain and degree - and the categories of data models.",
+    "kind": "slides",
+    "credit": "Prof. Mohammad Ubaidullah Bokhari"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1003_Database-Management-System/Unit-3/Lecture-Slides_Transaction-in-Database.pdf",
+   "s": 775210,
+   "h": "f15a42910dc52a2da879da73101508ca3e1bdb46158ea5df8dae53ffcc1eac9e",
+   "t": 1797047703,
+   "meta": {
+    "professor": "Mohammad Ubaidullah Bokhari",
+    "title": "Lecture slides · Transaction in Database",
+    "summary": "Slides on transactions in a database: basic definitions, ACID-style consistent-state transformations, and transaction execution.",
+    "kind": "slides",
+    "credit": "Prof. Mohammad Ubaidullah Bokhari"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1003_Database-Management-System/Unit-1/Lecture-Slides_Data-Models_2.pdf",
+   "s": 515099,
+   "h": "4e8f3810fc3f4df904825c19038d4eb524ae526d7b740a41910223bc62839ae5",
+   "t": 1797047703,
+   "meta": {
+    "professor": "Mohammad Ubaidullah Bokhari",
+    "title": "Lecture slides · Data Models",
+    "summary": "Slides on data abstraction and data models, the concepts used to describe database structure and constraints.",
+    "kind": "slides",
+    "credit": "Prof. Mohammad Ubaidullah Bokhari"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1003_Database-Management-System/Unit-1/Lecture-3_Database-System-Concepts.pdf",
+   "s": 1273924,
+   "h": "685135ceb7b10eb818105308f264dad4a2821f2b8a516fafc7f7b13482bd0ad5",
+   "t": 1797047703,
+   "meta": {
+    "source": "AMU website (official) · Prof. Mohammad Ubaidullah Bokhari's",
+    "professor": "Mohammad Ubaidullah Bokhari",
+    "title": "Database System Concepts: schema vs state and the three-schema architecture",
+    "summary": "Slides on database schema and state, data models, metadata, data dictionary and the three-schema architecture.",
+    "kind": "slides",
+    "credit": "Prof. Mohammad Ubaidullah Bokhari"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS2E07_Advanced-DBMS-and-Data-Warehouse-Design/PYQs-and-Assignments/Z_Assignment-1_2022-23.pdf",
+   "s": 151840,
+   "h": "a176aa6657fe11cc83adcc577d9c2954e7c5b621f8be5201aa98e5c1e0727ac3",
+   "t": 1797047703,
+   "meta": {
+    "author": "Mohammad Ubaidullah Bokhari",
+    "source": "AMU website (official) · Prof. Mohammad Ubaidullah Bokhari's",
+    "professor": "Mohammad Ubaidullah Bokhari",
+    "title": "Assignment 1 · Advanced DBMS and Data Warehouse Design (2022-23)",
+    "summary": "First assignment sheet (30 marks) on object-relational databases, warehousing vs mining, distributed databases, transactions and OLAP.",
+    "kind": "typed",
+    "year": "2022-23",
+    "credit": "Prof. Mohammad Ubaidullah Bokhari"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1003_Database-Management-System/PYQs-and-Assignments/Z_Assignment-1_2021-22.pdf",
+   "s": 89355,
+   "h": "c80913b47f7bcfc6d581f3eca5dcbf3f3c87b15fc4ae707be2c0e64d534048da",
+   "t": 1797047703,
+   "meta": {
+    "source": "AMU website (official) · Prof. Mohammad Ubaidullah Bokhari's",
+    "title": "Assignment 1 · Database Management System (CSD-1003)",
+    "summary": "First assignment sheet (50 marks) on data and metadata concepts, candidate keys and functional dependencies, and normal forms.",
+    "kind": "typed",
+    "year": "2021-22",
+    "credit": "Prof. Mohammad Ubaidullah Bokhari"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS3E05_Cyber-Security/Unit-2/Notes_Unit-2_Cryptography_CSM-5026.pdf",
+   "s": 539940,
+   "h": "47fe0af3496b69f236eb6bf110a7ebd1908c43ef13a739e9493b3dd875e14ccb",
+   "t": 1797047703,
+   "meta": {
+    "professor": "Mohammad Ubaidullah Bokhari",
+    "title": "Information Security (CSM-5026) · Unit 2 notes: Cryptography",
+    "summary": "Unit 2 notes on cryptography: confidentiality, data integrity, entity and data-origin authentication, cryptosystems and the role of cryptography in information security.",
+    "kind": "typed",
+    "credit": "Prof. Mohammad Ubaidullah Bokhari"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS3E05_Cyber-Security/Unit-1/Notes_Unit-1_Introduction-to-Information-Security_CSM-5026.pdf",
+   "s": 339552,
+   "h": "c753999cc88b8508747d1e6d4e6c1214df8c9f574478cab781033748796f5fe9",
+   "t": 1797047703,
+   "meta": {
+    "professor": "Mohammad Ubaidullah Bokhari",
+    "title": "Information Security (CSM-5026) · Unit 1 notes: Introduction",
+    "summary": "Unit 1 notes: need for information security education, security principles, CIA triad and the three security goals, defense in depth, security requirements and risk management.",
+    "kind": "typed",
+    "credit": "Prof. Mohammad Ubaidullah Bokhari"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1003_Database-Management-System/Unit-1/Lecture-Slides_Introduction-to-DBMS.pdf",
+   "s": 378794,
+   "h": "c7508f9a7468d07bb54d85a5dd00704cd9180f19c3473cbbff489226543d3339",
+   "t": 1797047703,
+   "meta": {
+    "professor": "Mohammad Ubaidullah Bokhari",
+    "title": "Lecture slides · Introduction to Database Management System",
+    "summary": "Opening slides defining data, database, DBMS and database systems, with database-system applications and the course's cited sources (Elmasri & Navathe, Silberschatz).",
+    "kind": "slides",
+    "credit": "Prof. Mohammad Ubaidullah Bokhari"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS3E05_Cyber-Security/PYQs-and-Assignments/Z_Assignment-1_2021-22.pdf",
+   "s": 123544,
+   "h": "52f0874c152b762cb5e308c6abda9f6e4de10e3b83ea9149146cbe4e45a096d8",
+   "t": 1797047703,
+   "meta": {
+    "professor": "Mohammad Ubaidullah Bokhari",
+    "title": "Assignment 1 (2021-22) · Cyber Security",
+    "summary": "First assignment of CSC-1001 Introduction to Cyber Security and Cryptography: cyber security risks in business applications, cyber criminals, CIA triad, professional ethics and security terms.",
+    "kind": "typed",
+    "year": "2021-22",
+    "credit": "Prof. Mohammad Ubaidullah Bokhari"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS3E05_Cyber-Security/PYQs-and-Assignments/Z_Assignment-2_2021-22.pdf",
+   "s": 126214,
+   "h": "526e59dccd2b1a64fc984b11c859b66aff0ff73265ac985d9e3429d1201dfb24",
+   "t": 1797047703,
+   "meta": {
+    "professor": "Mohammad Ubaidullah Bokhari",
+    "title": "Assignment 2 (2021-22) · Cyber Security",
+    "summary": "Second assignment of CSC-1001: RSA, cryptanalysis and symmetric/asymmetric cryptography, steganography, elliptic curve cryptography, AES and message authentication/digital signatures.",
+    "kind": "typed",
+    "year": "2021-22",
+    "credit": "Prof. Mohammad Ubaidullah Bokhari"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS3E05_Cyber-Security/Unit-1/Lecture-Slides_Unit-1_Introduction-to-Cyber-Security.pdf",
+   "s": 1680207,
+   "h": "04f7d820aad5fd00718fe555e5aab8e9ff163933fec5a26a3311770652ed9afb",
+   "t": 1797047703,
+   "meta": {
+    "professor": "Mohammad Ubaidullah Bokhari",
+    "title": "Unit 1 notes · Introduction to Cyber Security and Cryptography",
+    "summary": "Unit 1 slides: cyber security concepts, layers of security, harmful acts, internet governance, computer criminals, CIA triad, threats and attack taxonomy, security models.",
+    "kind": "typed",
+    "year": "2024-25",
+    "credit": "Prof. Mohammad Ubaidullah Bokhari"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS3E05_Cyber-Security/Unit-1/Lecture-Slides_Unit-2_Mobile-and-Wireless-Device-Cybercrime.pdf",
+   "s": 439339,
+   "h": "f0b4bff43d0f9df39a3a1b0b203e5546ae0cee08c73274fa12a1e82764f921a0",
+   "t": 1797047703,
+   "meta": {
+    "professor": "Mohammad Ubaidullah Bokhari",
+    "title": "Unit 2 notes · Cybercrime: Mobile and Wireless Devices",
+    "summary": "Unit 2 slides: cybercrime with mobile and wireless devices, trends in mobility, credit-card frauds, wireless attack types, mobile security challenges and authentication services.",
+    "kind": "typed",
+    "year": "2024-25",
+    "credit": "Prof. Mohammad Ubaidullah Bokhari"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS3E05_Cyber-Security/Unit-2/Lecture-Slides_Unit-3-Introduction-to-Cryptography.pdf",
+   "s": 283253,
+   "h": "b18a9eac087d9463a28cf8f01e61c5ab2bf4a7a3eb62868afc8e05e1b3e26bd5",
+   "t": 1797047703,
+   "meta": {
+    "professor": "Mohammad Ubaidullah Bokhari",
+    "title": "Unit 3 notes · Introduction to Cryptography",
+    "summary": "Unit 3 slides: introduction to cryptography, network security model, cryptographic systems, cryptanalysis and classical ciphers such as the Caesar cipher.",
+    "kind": "typed",
+    "year": "2024-25",
+    "credit": "Prof. Mohammad Ubaidullah Bokhari"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS3E05_Cyber-Security/Unit-2/Notes_Unit-4_CSM-1001_Cryptanalysis-and-Public-Key-Cryptography.pdf",
+   "s": 547056,
+   "h": "2b89cbaa633ee5177a1b226d0f803d307d43e06d1fe5053eae84265a593d8794",
+   "t": 1797047703,
+   "meta": {
+    "professor": "Mohammad Ubaidullah Bokhari",
+    "title": "Unit 4 notes · Cryptanalysis, Digital Signatures and Public Key Cryptography",
+    "summary": "Unit-wise notes on linear and differential cryptanalysis, message authentication and digital signatures, protocol attacks, elliptic curve cryptography, public key cryptography, AES and RSA.",
+    "kind": "typed",
+    "credit": "Prof. Mohammad Ubaidullah Bokhari"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1003_Database-Management-System/Unit-1/Lecture-Slides_Relational-Model-Concepts_2.pdf",
+   "s": 371461,
+   "h": "e081a8352c3be5477c781b12ef67fcfba019f05712b6e2077b75b567532daa6f",
+   "t": 1797047703,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Mohammad Ubaidullah Bokhari",
+    "title": "Relational Model: concepts",
+    "summary": "Slides defining relations, tuples, attributes, degree and cardinality, and the data types of the relational model.",
+    "kind": "slides",
+    "credit": "Prof. Mohammad Ubaidullah Bokhari"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1003_Database-Management-System/Unit-1/Lecture-Slides_EER-Model.pdf",
+   "s": 1241968,
+   "h": "faa4241dbe8fa488bcf68da59e8a0a45e2557a140312862d43c523c4d26e4060",
+   "t": 1797047703,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Mohammad Ubaidullah Bokhari",
+    "title": "Enhanced Entity-Relationship (EER) model",
+    "summary": "Slides on EER modelling: superclass/subclass, specialization, generalization, categories and attribute inheritance.",
+    "kind": "slides",
+    "credit": "Prof. Mohammad Ubaidullah Bokhari"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem7/CABSMJ7V02_Advance-Research-Methodology/Unit-1/Class-Notes_Unit-4_Developing-a-Research-Proposal_PHDCS-101.pdf",
+   "s": 960581,
+   "h": "dcb44a29ae755195096d187fc33f7ea97f992c23e3ac2ca47fd523553504da79",
+   "t": 1797047703,
+   "meta": {
+    "professor": "Mohammad Ubaidullah Bokhari",
+    "title": "Unit 4 notes · Developing a Research Proposal (Ph.D. coursework PHDCS-101)",
+    "summary": "Unit IV of the Ph.D. coursework Research Methodology: what a research proposal is, its format, individual and institutional proposals, and student proposal assessment by a review committee.",
+    "kind": "typed",
+    "credit": "Prof. Mohammad Ubaidullah Bokhari"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem7/CABSMJ7V01_Basic-Research-Methodology/Unit-1/Class-Notes_Unit-1_Concepts-of-Research-Design_PHDCS-101.pdf",
+   "s": 256769,
+   "h": "2147ca754ea7e7c77807ee38cb9bc545c21c8670c9f0360b4689b9dcf90e9e77",
+   "t": 1797047703,
+   "meta": {
+    "professor": "Mohammad Ubaidullah Bokhari",
+    "title": "Unit 1 notes · Concepts of Research Design (Ph.D. coursework PHDCS-101)",
+    "summary": "Unit I of the Ph.D. coursework Research Methodology: what research is, objectives, and concepts of research design — neutrality, reliability, validity, generalisation and literature review.",
+    "kind": "typed",
+    "credit": "Prof. Mohammad Ubaidullah Bokhari"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem7/CABSMJ7V02_Advance-Research-Methodology/Unit-1/Class-Notes_Unit-2_Scientific-Research-and-Statistical-Analysis_PHDCS-101.pdf",
+   "s": 1338410,
+   "h": "a74fc52af3b209a73d0d6ca10d1769209c97bc61feacba5f01cd7ef45448e61f",
+   "t": 1797047703,
+   "meta": {
+    "professor": "Mohammad Ubaidullah Bokhari",
+    "title": "Unit 2 notes · Scientific Research and Statistical Analysis (Ph.D. coursework PHDCS-101)",
+    "summary": "Unit II of the Ph.D. coursework Research Methodology: scientific research methods, model building and validation, Monte Carlo simulation, stochastic systems, deductive/inductive reasoning and statistical analysis.",
+    "kind": "typed",
+    "credit": "Prof. Mohammad Ubaidullah Bokhari"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1003_Database-Management-System/PYQs-and-Assignments/Z_Assignment-2_2020-21_CSM-2202.pdf",
+   "s": 407767,
+   "h": "f69d839e83f3d9831e404c50c14e271820288042d8f9e62e67ad4dd63dd3bb36",
+   "t": 1797047703,
+   "meta": {
+    "professor": "Mohammad Ubaidullah Bokhari",
+    "title": "Second assignment (CSM-2202 DBMS), 2020-21",
+    "summary": "Second assignment of the old MCA course CSM-2202 Database Management System: normalization/3NF, keys, SQL and DBMS questions (2020-21).",
+    "kind": "typed",
+    "year": "2020-21",
+    "credit": "Prof. Mohammad Ubaidullah Bokhari"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1003_Database-Management-System/PYQs-and-Assignments/Z_Assignment-2_2019-20_CSM-2202.pdf",
+   "s": 125458,
+   "h": "3d76d87a234294e1ec15b7f9e987bbb89abc1b638e5a5cb9eaabe35bcb3b8815",
+   "t": 1797047703,
+   "meta": {
+    "professor": "Mohammad Ubaidullah Bokhari",
+    "title": "Second assignment (CSM-2202 DBMS), 2019-20",
+    "summary": "Second assignment of the old MCA course CSM-2202 Database Management System: functional dependencies, attribute closure and related DBMS questions (2019-20).",
+    "kind": "typed",
+    "year": "2019-20",
+    "credit": "Prof. Mohammad Ubaidullah Bokhari"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1003_Database-Management-System/Unit-1/Lecture-Slides_Enhanced-Entity-Relationship-Model.pdf",
+   "s": 1336170,
+   "h": "7d55a92990fb3a0af47a6659376e09b6d10f455c1acb1d87f7f0c05a16bf3f84",
+   "t": 1797047703,
+   "meta": {
+    "professor": "Faisal Anwer, Mohammad Nadeem",
+    "title": "EER Model slides · Extended Entity-Relationship modelling",
+    "summary": "31-slide deck on the Enhanced ER model: superclass/subclass, specialization, generalization and related EER concepts, citing Elmasri & Navathe.",
+    "kind": "slides",
+    "year": "2024-25",
+    "credit": "Prof. Mohammad Ubaidullah Bokhari"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS3E05_Cyber-Security/Unit-3/Notes_Unit-3_Network-and-Internet-Security.pdf",
+   "s": 603317,
+   "h": "4af199d23d52627b6f9e22588d2fa3f783100f54e991551684b02ffa588b28a2",
+   "t": 1797047703,
+   "meta": {
+    "professor": "Mohammad Ubaidullah Bokhari",
+    "title": "Unit 3 notes · Network and Internet Security",
+    "summary": "29-page typed unit notes on networks, network security attacks and Internet security, from the old CSM-5026 Information Security course.",
+    "kind": "typed",
+    "credit": "Prof. Mohammad Ubaidullah Bokhari"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS3E05_Cyber-Security/Unit-4/Lecture-Slides_Unit-4_Software-and-Web-Threats_CSM-5026.pdf",
+   "s": 1825609,
+   "h": "8253a9a694ed206225e262f2851d47bf8aa95919a858a87802afb7271b508739",
+   "t": 1797047703,
+   "meta": {
+    "professor": "Mohammad Ubaidullah Bokhari",
+    "title": "Unit IV · Software and Web Threats (Information Security, CSM-5026)",
+    "summary": "Slide deck on programs and programming flaws (buffer/integer overflow, TOCTOU, race conditions) and software/web threats, matching the Cyber Security Unit-IV syllabus.",
+    "kind": "slides",
+    "year": "2024-25",
+    "credit": "Prof. Mohammad Ubaidullah Bokhari"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1003_Database-Management-System/Unit-2/Lecture-Slides_SQL-and-Data-Types.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Prof. Mohammad Ubaidullah Bokhari",
+    "aka": [
+     "CSM2202 - DBMS UNIT2.pdf",
+     "MCA II UNIT II PART III.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1003_Database-Management-System/Unit-1/Notes_Unit-1_2024-25.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Prof. Mohammad Ubaidullah Bokhari",
+    "aka": [
+     "DBMS MCA II SEM 2021 Unit 1.pdf",
+     "Database Management System Notes of Unit 1.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem4/CABSMJ4001_Database-Management-System/Unit-3/Lecture-27_Normalization.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Prof. Mohammad Ubaidullah Bokhari",
+    "aka": [
+     "DBMS- Normalization.ppt"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1003_Database-Management-System/Unit-2/Lecture-Slides_SQL-Structured-Query-Language.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Prof. Mohammad Ubaidullah Bokhari",
+    "aka": [
+     "DBMS-SQL MCAII Semester.pdf",
+     "MCA II UNIT II PART I.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1003_Database-Management-System/Unit-4/Lecture-Slides_Oracle-Database-12c-Overview.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Prof. Mohammad Ubaidullah Bokhari",
+    "aka": [
+     "Hand On Notes on Oracle.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1003_Database-Management-System/Unit-1/Lecture-2_Data-Models-1-and-2.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Mohammad Nadeem, Prof. Mohammad Ubaidullah Bokhari",
+    "aka": [
+     "Data Models.pdf",
+     "MCA II UNIT I PART IV.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1003_Database-Management-System/Unit-1/Lecture-10_Relational-Algebra-Part-1-and-2.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Prof. Mohammad Ubaidullah Bokhari",
+    "aka": [
+     "MCA II UNIT I PART VI.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1003_Database-Management-System/Unit-1/Lecture-11_Relational-Calculus.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Mohammad Nadeem, Prof. Mohammad Ubaidullah Bokhari",
+    "aka": [
+     "Relational Calculus.pdf",
+     "MCA II UNIT I PART VII.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1003_Database-Management-System/Unit-2/Lecture-Slides_RDBMS-and-SQL.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Prof. Mohammad Ubaidullah Bokhari",
+    "aka": [
+     "MCA II UNIT II PART II.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1003_Database-Management-System/Unit-3/Lecture-Slides_Unit-3-Relational-Database-Design.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Prof. Mohammad Ubaidullah Bokhari",
+    "aka": [
+     "MCA II UNIT III.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1003_Database-Management-System/Unit-4/Lecture-Slides_Unit-4-Database-Security-and-Authorization.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Prof. Mohammad Ubaidullah Bokhari",
+    "aka": [
+     "MCA II UNIT IV.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1003_Database-Management-System/Unit-1/Lecture-08_Relational-Model.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Mohammad Nadeem, Prof. Mohammad Ubaidullah Bokhari",
+    "aka": [
+     "Relational Model.pdf",
+     "Relational model.pdf"
+    ]
+   }
+  }
+ ]
+}

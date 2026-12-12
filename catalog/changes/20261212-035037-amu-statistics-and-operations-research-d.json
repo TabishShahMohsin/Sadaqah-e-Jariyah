@@ -1,0 +1,142 @@
+{
+ "id": "20261212-035037-amu-statistics-and-operations-research-d",
+ "created": "2026-12-12T03:50:37+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Shakeel Javaid",
+  "note": "Study material that Dr. Shakeel Javaid (Department of Statistics and Operations Research, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/692177694_10075168.pdf, https://api.amu.ac.in/storage/file/study_material/1705258166_10075168.pdf, https://api.amu.ac.in/storage/file/study_material/1356879338_10075168.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Sc. (Hons.) Statistics (programme id bsc-stats, folder Faculty-of-Science/BSc-Statistics, 8 semesters); M.Sc. Operations Research (programme id msc-or, folder Faculty-of-Science/MSc-Operations-Research, 2 semesters); M.Sc. Statistics (programme id msc-stats, folder Faculty-of-Science/MSc-Statistics, 2 semesters); M.Sc. Data Science (programme id msc-ds, folder Faculty-of-Science/MSc-Data-Science, 2 semesters). Only today's schemes are on the site; old-scheme material passes to today's course that teaches the same subject, as departments do when a scheme changes. For old M.A./M.Sc. material: the M.Sc. course that teaches the topic, else the 4th-year (Sem7 or Sem8) B.Sc. (Hons.) course that does, else the B.Sc. (Hons.) course that does (say in the reason that it was old M.A./M.Sc. material). Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Operations-Research/Sem2/ORMSMJ2006_Total-Quality-and-Supply-Chain-Management/PYQs-and-Assignments/Z_Assignment-2_2020-21.pdf",
+   "s": 11508,
+   "h": "88edb5936b79a0c7d75397f5228789967283735efcde938a118dc29395e11494",
+   "t": 1797047437,
+   "meta": {
+    "professor": "Shakeel Javaid",
+    "title": "Assignment II · M.Sc. OR (ORM 4003) 2020-21",
+    "summary": "Eight questions on MRP vs JIT, e-business, supply chain management objectives, decision phases, JIT implementation, supplier management and global supply chain management.",
+    "kind": "typed",
+    "year": "2020-21",
+    "credit": "Dr. Shakeel Javaid"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Statistics/Sem5/STBSMJ5P06_LAB-VI-STBSMJ5002/Records/Experiment-2_LPP-Graphical-Method.pdf",
+   "s": 225156,
+   "h": "9f8cc989bc9b9ef569e3e1070fca3f74d828455c8f7a0b8d03585d761dc8e5e2",
+   "t": 1797047437,
+   "meta": {
+    "professor": "Shakeel Javaid",
+    "title": "Practical 2 · LPP by graphical method",
+    "summary": "Works out the optimum of a two-variable LPP with the graphical method, evaluating the objective at each corner of the feasible region.",
+    "kind": "typed",
+    "credit": "Dr. Shakeel Javaid"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Statistics/Sem5/STBSMJ5P06_LAB-VI-STBSMJ5002/Records/Experiment-3_Diet-Problem.pdf",
+   "s": 116651,
+   "h": "73aaf2a66fec5a6fb8cdcd9d3e4328b4a87f1d1ad5c67fbfd2d652d1dc6b748b",
+   "t": 1797047437,
+   "meta": {
+    "professor": "Shakeel Javaid",
+    "title": "Practical 3 · Diet problem formulation",
+    "summary": "Formulates a two-food diet problem meeting minimum carbohydrate, fat, protein and mineral needs as a linear programming problem.",
+    "kind": "typed",
+    "credit": "Dr. Shakeel Javaid"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Statistics/Sem5/STBSMJ5P06_LAB-VI-STBSMJ5002/Records/Experiment-4_Production-Scheduling-Problem.pdf",
+   "s": 134703,
+   "h": "f0cb1b81f45ab4cf92153d0241f9164f8aa6f7b035827f5410a391e82ded11a9",
+   "t": 1797047437,
+   "meta": {
+    "professor": "Shakeel Javaid",
+    "title": "Practical 4 · Production scheduling problem formulation",
+    "summary": "Formulates a three-product multi-machine production scheduling problem with alternative routes as a linear programming problem.",
+    "kind": "typed",
+    "credit": "Dr. Shakeel Javaid"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Statistics/Sem5/STBSMJ5P06_LAB-VI-STBSMJ5002/Records/Experiment-5_LPP-Big-M-Method.pdf",
+   "s": 610915,
+   "h": "f261fddd343c0f76e1372fd70e772cc98cc8bc6ecff1f2b231f95f99981fe114",
+   "t": 1797047437,
+   "meta": {
+    "author": "Jainab Asim",
+    "professor": "Shakeel Javaid",
+    "title": "Practical 5 · LPP by Big-M method",
+    "summary": "Solves a maximisation LPP with three variables by the simplex/Big-M method, adding slack variables and iterating to the optimum.",
+    "kind": "typed",
+    "credit": "Dr. Shakeel Javaid"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Statistics/Sem5/STBSMJ5P06_LAB-VI-STBSMJ5002/Records/Experiment-7_Dual-of-an-LPP.pdf",
+   "s": 58486,
+   "h": "01d35402a05b73ecffcf181963ce13fcf4d773ba6d83498cff94ac84a32f0012",
+   "t": 1797047437,
+   "meta": {
+    "professor": "Shakeel Javaid",
+    "title": "Practical 7 · Writing the dual of an LPP",
+    "summary": "Forms the dual of a three-variable maximisation LPP with three ≤ constraints and writes its dual objective and constraints.",
+    "kind": "typed",
+    "credit": "Dr. Shakeel Javaid"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Statistics/Sem5/STBSMJ5P06_LAB-VI-STBSMJ5002/Records/Experiment-1_LPP-Formulation.pdf",
+   "s": 120815,
+   "h": "fcaadcbb7aff72c9ad096b2677174ce11280c51204e00ddb516eaf40dbeb18c2",
+   "t": 1797047437,
+   "meta": {
+    "professor": "Shakeel Javaid",
+    "title": "Practical 1 · LPP formulation (profit maximisation)",
+    "summary": "Formulates a two-product machine-time and raw-material problem as an LPP to maximise weekly profit.",
+    "kind": "typed",
+    "credit": "Dr. Shakeel Javaid"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Statistics/Sem5/STBSMJ5P06_LAB-VI-STBSMJ5002/Records/Experiment-6_LPP-Two-Phase-Method.pdf",
+   "s": 544451,
+   "h": "4f438c081b74127a8c80d372cefa8d16c1db07d738cdd2aa8c31566382efee8b",
+   "t": 1797047437,
+   "meta": {
+    "author": "Jainab Asim",
+    "professor": "Shakeel Javaid",
+    "title": "Practical 6 · LPP by two-phase method",
+    "summary": "Solves a three-variable maximisation LPP with the two-phase simplex method, showing phase 1 and phase 2 tableaus.",
+    "kind": "typed",
+    "credit": "Dr. Shakeel Javaid"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Operations-Research/Sem1/ORMSMJ1005_Advanced-Linear-Programming/PYQs-and-Assignments/Z_Assignment-8_Duality_2021-22.pdf",
+   "s": 93373,
+   "h": "787e9835a68ade525bc53297dfbb983aa340b5f81a56194018f9173acd1e8309",
+   "t": 1797047437,
+   "meta": {
+    "title": "Practical No. 8 · Dual of an LPP with a free variable",
+    "summary": "Writes the dual of a minimisation LPP containing a variable unrestricted in sign, splitting it into two non-negative variables first.",
+    "kind": "typed",
+    "year": "2021-22",
+    "credit": "Dr. Shakeel Javaid"
+   }
+  }
+ ]
+}

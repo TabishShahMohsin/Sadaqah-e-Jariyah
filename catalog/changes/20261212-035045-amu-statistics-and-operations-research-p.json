@@ -1,0 +1,324 @@
+{
+ "id": "20261212-035045-amu-statistics-and-operations-research-p",
+ "created": "2026-12-12T03:50:45+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Prof. Haseeb Athar",
+  "note": "Study material that Prof. Haseeb Athar (Department of Statistics and Operations Research, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/2050847542_704.pdf, https://api.amu.ac.in/storage/file/study_material/903010485_704.pdf, https://api.amu.ac.in/storage/file/study_material/1261345321_704.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Sc. (Hons.) Statistics (programme id bsc-stats, folder Faculty-of-Science/BSc-Statistics, 8 semesters); M.Sc. Operations Research (programme id msc-or, folder Faculty-of-Science/MSc-Operations-Research, 2 semesters); M.Sc. Statistics (programme id msc-stats, folder Faculty-of-Science/MSc-Statistics, 2 semesters); M.Sc. Data Science (programme id msc-ds, folder Faculty-of-Science/MSc-Data-Science, 2 semesters). Only today's schemes are on the site; old-scheme material passes to today's course that teaches the same subject, as departments do when a scheme changes. For old M.A./M.Sc. material: the M.Sc. course that teaches the topic, else the 4th-year (Sem7 or Sem8) B.Sc. (Hons.) course that does, else the B.Sc. (Hons.) course that does (say in the reason that it was old M.A./M.Sc. material). Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Statistics/Electives/STMSMJ1E01_Order-Statistics-and-Nonparametric-Inference/Unit-1/Class-Notes_Unit-1B_Two-or-More-Order-Statistics.pdf",
+   "s": 419497,
+   "h": "89beac23742d1fe0395177cd08cb4c33a753c0f39766b62db8ec64426926c72a",
+   "t": 1797047445,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Haseeb Athar",
+    "title": "Unit I (B) notes · Joint distribution of two and more order statistics",
+    "summary": "Typed M.Sc. Statistics notes deriving the joint pdf and distributions of two or more order statistics (Unit I, part B).",
+    "kind": "typed",
+    "year": "2025-26",
+    "credit": "Prof. Haseeb Athar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Statistics/Electives/STMSMJ1E01_Order-Statistics-and-Nonparametric-Inference/Unit-1/Class-Notes_Unit-1C_Distribution-of-Range-and-Gap.pdf",
+   "s": 779484,
+   "h": "da816724a8a1152e38a4d5bc43a8e64cf0398409719dd8bb19310dbcf9b4c2bd",
+   "t": 1797047445,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Haseeb Athar",
+    "title": "Unit I (C) notes · Distribution of range and gap",
+    "summary": "Typed notes on the sampling distribution of the range and of gaps between order statistics, via Jacobian transformations (Unit I, part C).",
+    "kind": "typed",
+    "year": "2025-26",
+    "credit": "Prof. Haseeb Athar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Statistics/Electives/STMSMJ1E01_Order-Statistics-and-Nonparametric-Inference/Unit-1/Class-Notes_Unit-1D_Moments-of-Order-Statistics.pdf",
+   "s": 467338,
+   "h": "6a70ac1ff086c80aa82a12ff096569a91fc52e9c2992f051bd25b460c7b22543",
+   "t": 1797047445,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Haseeb Athar",
+    "title": "Unit I (D) notes · Moments of order statistics",
+    "summary": "Typed notes on single and product moments of order statistics for an absolutely continuous population (Unit I, part D).",
+    "kind": "typed",
+    "year": "2025-26",
+    "credit": "Prof. Haseeb Athar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Statistics/Electives/STMSMJ1E01_Order-Statistics-and-Nonparametric-Inference/Unit-2/Class-Notes_Unit-2_Order-Statistics-in-Discrete-Population.pdf",
+   "s": 416811,
+   "h": "13f647d185b0f530ffa02f52fa45933d1499a9ed7b2bb21c79748296700e1c3d",
+   "t": 1797047445,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Haseeb Athar",
+    "title": "Unit II notes · Order statistics in a discrete population",
+    "summary": "Unit II notes on order statistics from a discrete population: distribution of a single order statistic via the binomial-sum and other methods.",
+    "kind": "typed",
+    "year": "2024-25",
+    "credit": "Prof. Haseeb Athar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Statistics/Electives/STMSMJ1E01_Order-Statistics-and-Nonparametric-Inference/Unit-2/Class-Notes_Unit-2_Confidence-and-Tolerance-Intervals.pdf",
+   "s": 438552,
+   "h": "5bb98a6e8e51c4445b199ec40007ec27f6e099a5cc5621802365770eb292eadd",
+   "t": 1797047445,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Haseeb Athar",
+    "title": "Unit II notes · Confidence and tolerance intervals",
+    "summary": "Unit II notes on quantiles of a distribution and distribution-free confidence and tolerance intervals based on order statistics.",
+    "kind": "typed",
+    "year": "2024-25",
+    "credit": "Prof. Haseeb Athar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Statistics/Electives/STMSMJ1E01_Order-Statistics-and-Nonparametric-Inference/Unit-2/Class-Notes_Unit-2_U-Statistics.pdf",
+   "s": 362018,
+   "h": "7d4e55f4e62b7b23f0f6608b414b788d93278ff17572b0fccb3652c95c766c12",
+   "t": 1797047445,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Haseeb Athar",
+    "title": "Unit II notes · U statistics",
+    "summary": "Unit II notes introducing U statistics: definition, basic concepts and their use in nonparametric estimation and testing.",
+    "kind": "typed",
+    "year": "2024-25",
+    "credit": "Prof. Haseeb Athar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Statistics/Electives/STMSMJ1E01_Order-Statistics-and-Nonparametric-Inference/Unit-3/Class-Notes_Unit-3-Parametric-vs-Nonparametric-and-Location-Tests.pdf",
+   "s": 759473,
+   "h": "96ff406ee074678de8ac0d999131ecad2675d81dd0d9187f85c2a8cae7d2db74",
+   "t": 1797047445,
+   "meta": {
+    "author": "Haseeb Athar",
+    "source": "amu.ac.in faculty profile (Prof. Haseeb Athar)",
+    "professor": "Haseeb Athar",
+    "title": "Unit 3 notes · Parametric versus nonparametric tests and location tests",
+    "summary": "Typed lecture notes for Unit III(A) comparing parametric and nonparametric tests and introducing nonparametric location tests.",
+    "kind": "typed",
+    "credit": "Prof. Haseeb Athar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Statistics/Electives/STMSMJ1E01_Order-Statistics-and-Nonparametric-Inference/Unit-3/Class-Notes_Unit-3-Wilcoxon-Signed-Rank-Test.pdf",
+   "s": 639970,
+   "h": "555a2edbebd1fc3d9d5fee5e9d42e305edbb14945b7cd3e0d4af05e703a400f1",
+   "t": 1797047445,
+   "meta": {
+    "author": "Haseeb Athar",
+    "source": "amu.ac.in faculty profile (Prof. Haseeb Athar)",
+    "professor": "Haseeb Athar",
+    "title": "Unit 3 notes · Wilcoxon signed rank test",
+    "summary": "Typed notes for Unit III(B) on the Wilcoxon signed rank test, its assumptions and use of signs and ranks.",
+    "kind": "typed",
+    "credit": "Prof. Haseeb Athar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Statistics/Electives/STMSMJ1E01_Order-Statistics-and-Nonparametric-Inference/Unit-3/Class-Notes_Unit-3-One-Sample-Kolmogorov-Smirnov-Test.pdf",
+   "s": 580169,
+   "h": "e829aa0e381ace7cedd076ed880a3aae64b37cee7e091f6879b2a20b3d1bd305",
+   "t": 1797047445,
+   "meta": {
+    "author": "Haseeb Athar",
+    "source": "amu.ac.in faculty profile (Prof. Haseeb Athar)",
+    "professor": "Haseeb Athar",
+    "title": "Unit 3 notes · One sample Kolmogorov-Smirnov test",
+    "summary": "Typed notes for Unit III(C) on the one-sample Kolmogorov-Smirnov test and its statistic.",
+    "kind": "typed",
+    "credit": "Prof. Haseeb Athar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Statistics/Electives/STMSMJ1E01_Order-Statistics-and-Nonparametric-Inference/Unit-3/Class-Notes_Unit-3D_Non-Parametric-Inference.pdf",
+   "s": 285908,
+   "h": "c32e583ef0ae212901d20a7ca3a692c2db5ab913e7b821b266e5279694915b80",
+   "t": 1797047445,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Prof. Haseeb Athar)",
+    "professor": "Haseeb Athar",
+    "title": "Unit III(D) notes · Mann-Whitney-Wilcoxon U Test",
+    "summary": "M.Sc. Statistics lecture notes for STMSMJ1E01 Unit III(D): the Mann-Whitney-Wilcoxon U test as a non-parametric two-sample location test, with its procedure.",
+    "kind": "typed",
+    "credit": "Prof. Haseeb Athar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Statistics/Electives/STMSMJ1E01_Order-Statistics-and-Nonparametric-Inference/Unit-3/Class-Notes_Unit-3E_Run-Test.pdf",
+   "s": 289866,
+   "h": "79f7f23ededd3cf22da7d73fd85345b8eadcda1a75f1e085385b38530de53108",
+   "t": 1797047445,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Prof. Haseeb Athar)",
+    "professor": "Haseeb Athar",
+    "title": "Unit III(E) notes · Run Test for Randomness",
+    "summary": "M.Sc. Statistics lecture notes for STMSMJ1E01 Unit III(E): the run test for randomness, definition of runs and the test procedure with examples.",
+    "kind": "typed",
+    "credit": "Prof. Haseeb Athar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Statistics/Electives/STMSMJ1E01_Order-Statistics-and-Nonparametric-Inference/Unit-3/Class-Notes_Unit-3F_Median-Test.pdf",
+   "s": 323937,
+   "h": "6487286e97f9a2940697d71dfa2a36a256653987109a8681084a532c011a6bcb",
+   "t": 1797047445,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Prof. Haseeb Athar)",
+    "professor": "Haseeb Athar",
+    "title": "Unit III(F) notes · Median Test",
+    "summary": "M.Sc. Statistics lecture notes for STMSMJ1E01 Unit III(F): Mood's median test, with the single-sample problem, assumptions and procedure.",
+    "kind": "typed",
+    "credit": "Prof. Haseeb Athar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Statistics/Electives/STMSMJ1E01_Order-Statistics-and-Nonparametric-Inference/Unit-3/Lecture-Slides_Kruskal-Wallis-Test.pdf",
+   "s": 144118,
+   "h": "86dad21c97a289546056329bb0a631525967555aadb729d6c2e19ed77946bced",
+   "t": 1797047445,
+   "meta": {
+    "author": "Haseeb Athar",
+    "professor": "Haseeb Athar",
+    "title": "Unit 3(G) · Kruskal-Wallis Test",
+    "summary": "Typed Unit III(G) notes of Order Statistics and Nonparametric Inference: the Kruskal-Wallis rank-sum test, its assumptions and procedure.",
+    "kind": "typed",
+    "credit": "Prof. Haseeb Athar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Statistics/Electives/STMSMJ1E01_Order-Statistics-and-Nonparametric-Inference/Unit-4/Lecture-Slides_Kendall-Tau-Correlation.pdf",
+   "s": 646265,
+   "h": "494924ce141ca0d6b141c93936e2319297ae24db6f1b265f4b675ade2a712596",
+   "t": 1797047445,
+   "meta": {
+    "author": "Haseeb Athar",
+    "professor": "Haseeb Athar",
+    "title": "Unit 4(A) · Correlation Analyses and Kendall's Tau",
+    "summary": "Typed Unit IV(A) notes: concordant and discordant pairs, Kendall rank correlation test statistic and hypothesis testing, plus scale tests; header's STM1012 label is not used as the file also carries the STMSMJ1E01 name, ",
+    "kind": "typed",
+    "credit": "Prof. Haseeb Athar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Statistics/Electives/STMSMJ1E01_Order-Statistics-and-Nonparametric-Inference/Unit-4/Lecture-Slides_Ansari-Bradley-Test.pdf",
+   "s": 476529,
+   "h": "ca15a2c1f0a15ed20c7a49080196379b40295da61c0eb482b9a8ba9ac228c1d2",
+   "t": 1797047445,
+   "meta": {
+    "author": "Haseeb Athar",
+    "professor": "Haseeb Athar",
+    "title": "Unit 4(B) · Ansari-Bradley Test",
+    "summary": "Typed Unit IV(B) notes on the Ansari-Bradley distribution-free test for equality of dispersion in two samples, with assumptions and test procedure.",
+    "kind": "typed",
+    "credit": "Prof. Haseeb Athar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Statistics/Electives/STMSMJ1E01_Order-Statistics-and-Nonparametric-Inference/Unit-4/Notes_Unit-4_Moods-Two-Sample-Scale-Test.pdf",
+   "s": 545510,
+   "h": "1117c92d6436b1e2b70a47634f1aaa41938f7aad02b6a11b68079085e5f6c5f5",
+   "t": 1797047445,
+   "meta": {
+    "author": "Dr. Haseeb Athar",
+    "professor": "Haseeb Athar",
+    "title": "Unit 4 (C) notes · Mood's two-sample scale test",
+    "summary": "Typed notes on Mood's two-sample scale test for equality of dispersion, with the hypothesis, ranking procedure, test statistic, decision rule, mean and variance.",
+    "kind": "typed",
+    "credit": "Prof. Haseeb Athar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Statistics/Electives/STMSMJ1E01_Order-Statistics-and-Nonparametric-Inference/Unit-1/Notes_Unit-1_Order-Statistics-and-Single-Order-Statistic.pdf",
+   "s": 606476,
+   "h": "6732641a8f0281441644e1d3916885f9dfa769b601ef5229c1cd009578306d31",
+   "t": 1797047445,
+   "meta": {
+    "author": "Dr. Haseeb Athar",
+    "professor": "Haseeb Athar",
+    "title": "Unit 1 (A) notes · Order statistics and the single order statistic",
+    "summary": "Typed Unit I notes introducing order statistics, the joint distribution of order statistics and the distribution of a single order statistic.",
+    "kind": "typed",
+    "credit": "Prof. Haseeb Athar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Statistics/Sem2/STBSMN2003_Probability-and-Probability-Distributions/Complete-Notes/Notes_Complete-Course_Probability-and-Probability-Distributions.pdf",
+   "s": 13045304,
+   "h": "e90ad8418793f411b4a5ee51a636964ba9898a5b53785a703d59d8b8328e3e4d",
+   "t": 1797047445,
+   "meta": {
+    "author": "Dr. Haseeb Athar",
+    "professor": "Haseeb Athar",
+    "title": "All lectures · Probability and Probability Distributions (STBSMN2003)",
+    "summary": "Teacher's complete typed lecture notes for the course from basic concepts of probability through random variables, expectation and moments to the standard discrete and continuous distributions.",
+    "kind": "typed",
+    "credit": "Prof. Haseeb Athar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Statistics/Sem2/STBSMN2003_Probability-and-Probability-Distributions/Complete-Notes/Class-Notes_Probability-and-Probability-Distributions-I.pdf",
+   "s": 3336516,
+   "h": "b5f60fa98df35fe73cc42e2b2c5fd9cd070599235af1db37099fb685b26cd17b",
+   "t": 1797047445,
+   "meta": {
+    "author": "Dr. Haseeb Athar",
+    "source": "AMU website (official)",
+    "professor": "Haseeb Athar",
+    "title": "Probability and Probability Distributions I · complete lecture notes with tutorials, exerc",
+    "summary": "Prof. Haseeb Athar's full typed lecture notes for the B.Sc. (Hons.) Statistics course: basics of probability, conditional probability and Bayes' theorem, random variables, expectation and standard distributions, with tut",
+    "kind": "typed",
+    "credit": "Prof. Haseeb Athar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Statistics/Sem2/STBSMN2003_Probability-and-Probability-Distributions/Complete-Notes/Class-Notes_Probability-and-Probability-Distributions-II.pdf",
+   "s": 1564804,
+   "h": "8de042aa282a1e923f22303ec281666798d64b2cc7f6072d06fc8f4a776d3082",
+   "t": 1797047445,
+   "meta": {
+    "author": "Dr. Haseeb Athar",
+    "source": "AMU website (official)",
+    "professor": "Haseeb Athar",
+    "title": "Probability and Probability Distributions II · complete lecture notes with tutorials, exer",
+    "summary": "Typed lecture notes continuing the same course: two-dimensional random variables, joint probability mass and density functions, and related distributions, with tutorials and exercises.",
+    "kind": "typed",
+    "credit": "Prof. Haseeb Athar"
+   }
+  }
+ ]
+}

@@ -1,0 +1,185 @@
+{
+ "id": "20261212-035426-amu-computer-science-dr-mohammad-luqman",
+ "created": "2026-12-12T03:54:26+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Mohammad Luqman",
+  "note": "Study material that Dr. Mohammad Luqman (Department of Computer Science, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/1675453616_10080360.pdf, https://api.amu.ac.in/storage/file/study_material/1439411903_10080360.pdf, https://api.amu.ac.in/storage/file/study_material/799596136_10080360.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: MCA Master of Computer Applications (programme id mca, folder Faculty-of-Science/MCA, 4 semesters); B.Sc. (Hons.) Computer Science and Applications (programme id bsc-csa, folder Faculty-of-Science/BCA, 8 semesters). Only today's schemes are on the site; old-scheme material passes to today's course that teaches the same subject, as departments do when a scheme changes. For old M.A./M.Sc. material: the M.Sc. course that teaches the topic, else the 4th-year (Sem7 or Sem8) B.Sc. (Hons.) course that does, else the B.Sc. (Hons.) course that does (say in the reason that it was old M.A./M.Sc. material). Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem6/CABSXO6003_Cyber-Security/Unit-2/Lecture-Slides_Unit-2_Cryptographic-Tools-and-Number-Theory_Weeks-1-5.pdf",
+   "s": 851526,
+   "h": "c79202b37ad19880c1ec37a2dd26e30a5de37833fe76ec60219ec1c6218a436f",
+   "t": 1797047666,
+   "meta": {
+    "professor": "Mohammad Luqman",
+    "title": "Unit 2 slides · Cryptographic tools and number theory (weeks 1–5)",
+    "summary": "Introduction to SageMath and number theory for cryptography: primes, GCD, modular exponentiation — the Number Theory part of the Data Security unit.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Luqman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem6/CABSXO6003_Cyber-Security/Unit-2/Lecture-Slides_Unit-2_Hash-Functions_Weeks-7-9.pdf",
+   "s": 1929770,
+   "h": "2378f8f6ded36be04fbcc4b1e55237db560d45ca88707a6369cf261666d4773d",
+   "t": 1797047666,
+   "meta": {
+    "professor": "Mohammad Luqman",
+    "title": "Unit 2 slides · Hash functions (weeks 7–9)",
+    "summary": "Cryptographic hash functions: properties, pre-image and collision resistance, and related algorithms.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Luqman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem6/CABSXO6P04_Lab-VI-E1/Manuals/Lecture-Slides_SageMath-for-Pure-Mathematics.pdf",
+   "s": 3123352,
+   "h": "ff33d8cd0d9a073110ab4472b975a72e1c2a5b614789228ce8bb2993b70431ba",
+   "t": 1797047666,
+   "meta": {
+    "professor": "Mohammad Luqman",
+    "title": "Slides · Bridging programming and pure mathematics with SageMath",
+    "summary": "Second SageMath slide deck: exact rational and symbolic computation in SageMath compared with standard Python.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Luqman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem6/CABSXO6P04_Lab-VI-E1/Manuals/Lecture-Slides_SageMath-Algebraic-Blueprint.pdf",
+   "s": 3248375,
+   "h": "396a0d09c64aa9cee25691a303b10270a25a5a6fadac12fa17a01f5870188005",
+   "t": 1797047666,
+   "meta": {
+    "professor": "Mohammad Luqman",
+    "title": "Slides · The SageMath algebraic blueprint",
+    "summary": "Translating abstract algebra into executable SageMath code and why SageMath suits cryptography and number theory.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Luqman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem6/CABSXO6P04_Lab-VI-E1/Manuals/Lecture-Slides_Cybersecurity-and-Modern-Cyber-Defense.pdf",
+   "s": 2533311,
+   "h": "447ff068bcae371de2953a23891847002064507268dd156d4c009e728787b321",
+   "t": 1797047666,
+   "meta": {
+    "professor": "Mohammad Luqman",
+    "title": "Slides · Cybersecurity and modern cyber defense",
+    "summary": "Anatomy of modern breaches and the cyber-threat landscape: supply chain, IoT, AI-driven and infrastructure attacks.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Luqman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem6/CABSXO6P04_Lab-VI-E1/Manuals/Lecture-Slides_SageMath-Windows-Installation-Steps.pdf",
+   "s": 4340416,
+   "h": "16ef514a96fa039352846bf05a1f4797001f6fa716699c31974e6d7d3c6c757c",
+   "t": 1797047666,
+   "meta": {
+    "professor": "Mohammad Luqman",
+    "title": "Slides · Installing SageMath on Windows",
+    "summary": "Step-by-step guide to installing the SageMath open-source mathematics environment on Windows.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Luqman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem6/CABSXO6P04_Lab-VI-E1/Manuals/Lecture-Slides_Web-Traffic-Manipulation-and-Defense-using-Burp-Suite.pdf",
+   "s": 3400593,
+   "h": "84947dc192e61fde8e7815ff4eb7f9728d2e6e080bed51fa9198db632c6534d8",
+   "t": 1797047666,
+   "meta": {
+    "professor": "Mohammad Luqman",
+    "title": "Slides · Web traffic manipulation and defense with Burp Suite",
+    "summary": "Using the Burp Suite intercepting proxy to intercept, inspect and tamper with HTTP traffic, and cryptographic defence of payloads.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Luqman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem2/CAMS2002_Data-Communication-and-Computer-Networks/Unit-1/Lecture-Slides_Unit-1_2025-26.pdf",
+   "s": 2130315,
+   "h": "1eee72dae2c274c0f06710f8a38170331a2c26a7a1e9e8aa7fa928fee28d5f3c",
+   "t": 1797047666,
+   "meta": {
+    "professor": "Mohammad Luqman",
+    "title": "Unit 1 slides · Data Communication and Computer Networks (2025-26)",
+    "summary": "Introduction to computer networks, connection-oriented networks, X.25, Frame Relay and ATM.",
+    "kind": "slides",
+    "year": "2025-26",
+    "credit": "Dr. Mohammad Luqman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem2/CAMS2002_Data-Communication-and-Computer-Networks/Unit-2/Lecture-Slides_Unit-2_2025-26.pdf",
+   "s": 3567957,
+   "h": "7db7f44e108e4ceb6987a32e4e2929447370e4d9932f46c28fb9b4be4cecebec",
+   "t": 1797047666,
+   "meta": {
+    "professor": "Mohammad Luqman",
+    "title": "Unit 2 slides · Data Communication and Computer Networks (2025-26)",
+    "summary": "Essentials of data communication: transmission media and signals, synchronous/asynchronous transmission, transmission modes and multiplexing.",
+    "kind": "slides",
+    "year": "2025-26",
+    "credit": "Dr. Mohammad Luqman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem2/CAMS2002_Data-Communication-and-Computer-Networks/Unit-3/Lecture-Slides_Unit-3_2025-26.pdf",
+   "s": 8146425,
+   "h": "b4f06a986b3a2289d4c0ea4fd03b579337ccb3d67a3bc6140000eceabeea361e",
+   "t": 1797047666,
+   "meta": {
+    "professor": "Mohammad Luqman",
+    "title": "Unit 3 slides · Data Communication and Computer Networks (2025-26)",
+    "summary": "Network layer: store-and-forward packet switching, virtual circuits vs datagrams, routing and IP.",
+    "kind": "slides",
+    "year": "2025-26",
+    "credit": "Dr. Mohammad Luqman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem2/CAMS2002_Data-Communication-and-Computer-Networks/Unit-4/Lecture-Slides_Unit-4_2025-26.pdf",
+   "s": 2286939,
+   "h": "78dc805b3c2b1fe619d12fc774e4eced144aea2e0b37fee2a7661919514852da",
+   "t": 1797047666,
+   "meta": {
+    "professor": "Mohammad Luqman",
+    "title": "Unit 4 slides · Data Communication and Computer Networks (2025-26)",
+    "summary": "IEEE 802 LAN/MAN standards, data link layer and Mobile IP.",
+    "kind": "slides",
+    "year": "2025-26",
+    "credit": "Dr. Mohammad Luqman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem7/CABSMJ7002_Computer-Networks/Unit-2/Lecture-Slides_Unit-2_Extended.pdf",
+   "s": 2177375,
+   "h": "b28efcb542fd6bcc4ca240acf68112100da49d4deebea6b04b92729c8e7bd2dc",
+   "t": 1797047666,
+   "meta": {
+    "professor": "Mohammad Luqman",
+    "title": "Unit 2 slides · Data Communication and Computer Networks (extended)",
+    "summary": "Longer version of the Unit II deck on data communication, transmission modes and multiplexing (FDM, TDM, SDM, CDMA).",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Luqman"
+   }
+  }
+ ]
+}

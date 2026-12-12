@@ -1,0 +1,58 @@
+{
+ "id": "20261212-035309-amu-physics-prof-shakeb-ahmad",
+ "created": "2026-12-12T03:53:09+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Prof. Shakeb Ahmad",
+  "note": "Study material that Prof. Shakeb Ahmad (Department of Physics, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/487711616_10077755.pdf, https://api.amu.ac.in/storage/file/study_material/1381607619_10077755.pdf, https://api.amu.ac.in/storage/file/study_material/2009976961_10077755.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Sc. (Hons.) Physics (programme id bsc-physics, folder Faculty-of-Science/BSc-Physics, 8 semesters); M.Sc. Physics (one year) (programme id msc-physics, folder Faculty-of-Science/MSc-Physics, 2 semesters). Only today's schemes are on the site; old-scheme material passes to today's course that teaches the same subject, as departments do when a scheme changes. For old M.A./M.Sc. material: the M.Sc. course that teaches the topic, else the 4th-year (Sem7 or Sem8) B.Sc. (Hons.) course that does, else the B.Sc. (Hons.) course that does (say in the reason that it was old M.A./M.Sc. material). Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem2/PHBSMJ2P02_Lab-II-General-Physics/Manuals/Z_Assignment-1_Lab-II-Practical-List-with-Video-Links.pdf",
+   "s": 220561,
+   "h": "4229be17854158ac78eaa8901f7c4ea6155ad00c05e5ce710228919e538cd200",
+   "t": 1797047589,
+   "meta": {
+    "professor": "Shakeb Ahmad",
+    "title": "Physics Practical-II (PHB-2P1) · experiment list with video links",
+    "summary": "Old-scheme B.Sc. (Hons.) II-semester practical list: eight experiments (Poisson ratio, galvanometer sensitivity, potentiometer, RC network, Zener diode, Helmholtz coil) each with a YouTube demonstration link.",
+    "kind": "scan-printed",
+    "year": "2024-25",
+    "credit": "Prof. Shakeb Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem3/PHBSMJ3P03_Lab-III-General-Physics/Manuals/Z_Assignment-1_Lab-III-Practical-List-with-Video-Links.pdf",
+   "s": 209714,
+   "h": "072f1bd5d93df41c77692467662c326e529415dbfbfeebb4b1302c713ba239ce",
+   "t": 1797047589,
+   "meta": {
+    "professor": "Shakeb Ahmad",
+    "title": "Physics Practical-III (PHB-3P1) · experiment list with video links",
+    "summary": "Old-scheme B.Sc. (Hons.) III-semester practical list: eight optics/electronics experiments (nodal slide, Wollaston air film, prism dispersive power, rectifiers, Thevenin, Wein's bridge) with video links.",
+    "kind": "scan-printed",
+    "year": "2024-25",
+    "credit": "Prof. Shakeb Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem4/PHBSMJ4P04_Lab-IV-General-Physics/Manuals/Z_Assignment-1_Lab-IV-Practical-List-with-Video-Links.pdf",
+   "s": 222581,
+   "h": "04b624ebd30a00d545cc61023bfdc1eec91ae2c2126d6b190666963d8ffb5ab7",
+   "t": 1797047589,
+   "meta": {
+    "professor": "Shakeb Ahmad",
+    "title": "Physics Practical-IV (PHB-4P1) · experiment list with video links",
+    "summary": "Old-scheme B.Sc. (Hons.) IV-semester practical list: seven experiments (Lummer-Brodhun photometer, Fresnel biprism, polarimeter, Newton's rings, BJT characteristics, diffraction grating) with video links.",
+    "kind": "scan-printed",
+    "year": "2024-25",
+    "credit": "Prof. Shakeb Ahmad"
+   }
+  }
+ ]
+}

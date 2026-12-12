@@ -1,0 +1,58 @@
+{
+ "id": "20261212-035024-amu-industrial-chemistry-mr-sameer-ahmad",
+ "created": "2026-12-12T03:50:24+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Mr. Sameer Ahmad Khan",
+  "note": "Study material that Mr. Sameer Ahmad Khan (Department of Industrial Chemistry, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/1216997847_10081070.pdf, https://api.amu.ac.in/storage/file/study_material/1587261026_10081070.pdf, https://api.amu.ac.in/storage/file/study_material/995634021_10081070.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Sc. (Hons.) Industrial Chemistry (programme id bsc-indchem, folder Faculty-of-Science/BSc-Industrial-Chemistry, 8 semesters); M.Sc. Industrial Chemistry (programme id msc-indchem, folder Faculty-of-Science/MSc-Industrial-Chemistry, 4 semesters). Only today's schemes are on the site; old-scheme material passes to today's course that teaches the same subject, as departments do when a scheme changes. For old M.A./M.Sc. material: the M.Sc. course that teaches the topic, else the 4th-year (Sem7 or Sem8) B.Sc. (Hons.) course that does, else the B.Sc. (Hons.) course that does (say in the reason that it was old M.A./M.Sc. material). Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Industrial-Chemistry/Sem2/ICBSMN2003_Basics-of-Heat-and-Mass-Transfer-Operations/Unit-1/Lecture-Slides_Heat-Transfer-and-Thermodynamics.pdf",
+   "s": 1977887,
+   "h": "b9252a17bd65a0a6b9d373e7ec885aff8b20bf6625a32833310a2dc47071b37d",
+   "t": 1797047424,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Sameer Ahmad Khan",
+    "title": "Unit 1 slides · Heat Transfer and Thermodynamics",
+    "summary": "Lecture slides on heat transfer fundamentals: conduction (Fourier's law, plane wall, hollow cylinder), convection, radiation and thermodynamics of heat flow, with the course's reference books.",
+    "kind": "slides",
+    "credit": "Mr. Sameer Ahmad Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Industrial-Chemistry/Sem4/ICM4001_Chemical-Reaction-Dynamics-and-Plant-Design/Unit-1/Lecture-Slides_Ideal-and-Non-Ideal-Behaviour.pdf",
+   "s": 3906197,
+   "h": "9c5ed72e9e610e9e87a2830baaa8b4e27f5721459de7eec62a036150ae3c8ab5",
+   "t": 1797047424,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Sameer Ahmad Khan",
+    "title": "Unit 1 slides · Ideal and Non-Ideal Behaviour",
+    "summary": "Slides on ideal mixing and plug flow versus non-ideal reactor behaviour (residence time distribution) for the reaction-engineering part of the course.",
+    "kind": "slides",
+    "credit": "Mr. Sameer Ahmad Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Industrial-Chemistry/Sem6/ICBSMJ6002_Petrochemicals/Unit-4/Lecture-Slides_Quality-Control-of-Petroleum-Products.pdf",
+   "s": 1511921,
+   "h": "3035b61edcdd66e2137f6203bc65f0699a17e34cd296c3d563e59c8a92478c95",
+   "t": 1797047424,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Sameer Ahmad Khan",
+    "title": "Unit 4 slides · Quality Control of Petroleum Products",
+    "summary": "Slides on petroleum product quality-control tests: volatility, combustion, viscosity and consistency, melting point, oxidation and corrosion, with reference book list.",
+    "kind": "slides",
+    "credit": "Mr. Sameer Ahmad Khan"
+   }
+  }
+ ]
+}

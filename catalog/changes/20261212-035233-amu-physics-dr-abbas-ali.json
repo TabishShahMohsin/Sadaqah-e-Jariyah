@@ -1,0 +1,72 @@
+{
+ "id": "20261212-035233-amu-physics-dr-abbas-ali",
+ "created": "2026-12-12T03:52:33+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Abbas Ali",
+  "note": "Study material that Dr. Abbas Ali (Department of Physics, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/100013558.pdf, https://api.amu.ac.in/storage/file/study_material/100013557.pdf, https://api.amu.ac.in/storage/file/study_material/314898200_10059842.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Sc. (Hons.) Physics (programme id bsc-physics, folder Faculty-of-Science/BSc-Physics, 8 semesters); M.Sc. Physics (one year) (programme id msc-physics, folder Faculty-of-Science/MSc-Physics, 2 semesters). Only today's schemes are on the site; old-scheme material passes to today's course that teaches the same subject, as departments do when a scheme changes. For old M.A./M.Sc. material: the M.Sc. course that teaches the topic, else the 4th-year (Sem7 or Sem8) B.Sc. (Hons.) course that does, else the B.Sc. (Hons.) course that does (say in the reason that it was old M.A./M.Sc. material). Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem5/PHBSMJ5002_Mathematical-Physics/Syllabus/PHBSMJ5002_Syllabus_2.pdf",
+   "s": 80784,
+   "h": "b2c0e69cdcea3d9d993db3b65687328e1a84223de98ef04b2cf0279fc68cce92",
+   "t": 1797047553,
+   "meta": {
+    "professor": "Abbas Ali",
+    "title": "Mathematical Physics (PHBSMJ5002) — FYUP B.Sc. V semester syllabus",
+    "summary": "Official FYUP syllabus of Mathematical Physics: tensors, complex analysis, special functions, Fourier series and integral transforms, with objectives, outcomes and books.",
+    "kind": "typed",
+    "credit": "Dr. Abbas Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem5/PHBSMJ5002_Mathematical-Physics/Unit-1/Notes_Tensors_2020-21.pdf",
+   "s": 291006,
+   "h": "073326a12e8c40dc76d8bd420b84fcdbaaecaab0ee09eac30faf79980bad24e6",
+   "t": 1797047553,
+   "meta": {
+    "professor": "Abbas Ali",
+    "title": "Notes · Tensors (Mathematical Physics Unit 1)",
+    "summary": "Brief LaTeX notes on tensor analysis for FYUP B.Sc. Physics V semester: tensor algebra, metric tensor, covariant derivatives and Christoffel symbols.",
+    "kind": "typed",
+    "year": "2020-21",
+    "credit": "Dr. Abbas Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem5/PHBSMJ5002_Mathematical-Physics/Unit-2/Notes_Complex-Analysis_2020-21.pdf",
+   "s": 196712,
+   "h": "7cee1ffa1b7f998787b33c5f01875a8df4e6f6d889a1f95a3f802f87a7d6ad43",
+   "t": 1797047553,
+   "meta": {
+    "professor": "Abbas Ali",
+    "title": "Notes · Complex Analysis (Mathematical Physics Unit 2)",
+    "summary": "Notes on complex analysis for B.Sc. Physics V semester: analytic functions, Cauchy–Riemann conditions, integration, Laurent and Taylor series and residues.",
+    "kind": "typed",
+    "year": "2020-21",
+    "credit": "Dr. Abbas Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem5/PHBSMJ5002_Mathematical-Physics/Unit-1/Z_Tutorial-1_2020-21_Tensor-Analysis-Problems.pdf",
+   "s": 107727,
+   "h": "e9dc422814cf6bde0f58ee448f85db84f0212925596d2b26287e5857002740e3",
+   "t": 1797047553,
+   "meta": {
+    "professor": "Abbas Ali",
+    "title": "Problems on Tensor Analysis (Mathematical Physics, Unit 1)",
+    "summary": "Unsolved problem sheet on tensor algebra: tensor transformation, Kronecker delta, epsilon–delta identity and related exercises.",
+    "kind": "typed",
+    "year": "2020-21",
+    "credit": "Dr. Abbas Ali"
+   }
+  }
+ ]
+}

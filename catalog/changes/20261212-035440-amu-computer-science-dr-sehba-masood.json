@@ -1,0 +1,145 @@
+{
+ "id": "20261212-035440-amu-computer-science-dr-sehba-masood",
+ "created": "2026-12-12T03:54:40+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Sehba Masood",
+  "note": "Study material that Dr. Sehba Masood (Department of Computer Science, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/811213935_305.pdf, https://api.amu.ac.in/storage/file/study_material/1931669413_305.pdf, https://api.amu.ac.in/storage/file/study_material/1039663255_305.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: MCA Master of Computer Applications (programme id mca, folder Faculty-of-Science/MCA, 4 semesters); B.Sc. (Hons.) Computer Science and Applications (programme id bsc-csa, folder Faculty-of-Science/BCA, 8 semesters). Only today's schemes are on the site; old-scheme material passes to today's course that teaches the same subject, as departments do when a scheme changes. For old M.A./M.Sc. material: the M.Sc. course that teaches the topic, else the 4th-year (Sem7 or Sem8) B.Sc. (Hons.) course that does, else the B.Sc. (Hons.) course that does (say in the reason that it was old M.A./M.Sc. material). Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem3/CABSMJ3002_Computer-Architecture/Complete-Notes/Lecture-Slides_ALU-and-8085-Microprocessor.pdf",
+   "s": 397023,
+   "h": "461a65c1af0b7e356d8deed52ddc584373869927439d959cdcbe60c65320d872",
+   "t": 1797047680,
+   "meta": {
+    "professor": "Sehba Masood",
+    "title": "Slides · ALU and the Intel 8085 microprocessor",
+    "summary": "Slides on the arithmetic and logic unit and the Intel 8085 CPU (registers, timing and control) as covered in the Computer Architecture course.",
+    "kind": "slides",
+    "year": "2024-25",
+    "credit": "Dr. Sehba Masood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem3/CABSMJ3002_Computer-Architecture/Unit-3/Lecture-Slides_Instruction-Set-and-Instruction-Cycle.pdf",
+   "s": 509773,
+   "h": "148fe9bda5a4f4f43682e2cdd4ddca8bffc1f0006cd756e27a28b96a08f81181",
+   "t": 1797047680,
+   "meta": {
+    "professor": "Sehba Masood",
+    "title": "Slides · Instruction cycle and instruction set",
+    "summary": "Slides on the instruction cycle and instruction sets, taught in Unit III of Computer Architecture.",
+    "kind": "slides",
+    "year": "2024-25",
+    "credit": "Dr. Sehba Masood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem3/CABSMJ3002_Computer-Architecture/Unit-1/Lecture-Slides_Unit-1_Organization-and-Architecture.pdf",
+   "s": 338965,
+   "h": "1f28ec7c90274ac7200290405bb64927b5c38498d874a322c750ac05b75f9277",
+   "t": 1797047680,
+   "meta": {
+    "professor": "Sehba Masood",
+    "title": "Slides · Unit 1 · Organization and Architecture",
+    "summary": "Slides defining computer architecture and organization, the computer system components, von Neumann architecture and machine-level programming.",
+    "kind": "slides",
+    "credit": "Dr. Sehba Masood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem3/CABSMJ3002_Computer-Architecture/Unit-2/Lecture-Slides_Unit-2_Number-System.pdf",
+   "s": 276912,
+   "h": "30d33ef44cc625d0e154db41378b499398247a00bc23ce1fa082333db903ffec",
+   "t": 1797047680,
+   "meta": {
+    "professor": "Sehba Masood",
+    "title": "Slides · Unit 2 · Number System",
+    "summary": "Slides on number systems, position-dependent weights, binary conversion of integers and fractions.",
+    "kind": "slides",
+    "credit": "Dr. Sehba Masood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1002_Digital-Logic-and-Computer-Architecture/Unit-1/Lecture-Slides_Combinational-Circuits_2.pdf",
+   "s": 257520,
+   "h": "ed4b101487ab64cfe9ad4b3535eec86a86c137634495c5b45de19b4176a27849",
+   "t": 1797047680,
+   "meta": {
+    "professor": "Sehba Masood",
+    "title": "Slides · Combinational Circuits",
+    "summary": "Slides on combinational logic circuits: half and full adders, subtractors, decoders and their truth tables.",
+    "kind": "slides",
+    "credit": "Dr. Sehba Masood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1002_Digital-Logic-and-Computer-Architecture/Unit-2/Lecture-Slides_Unit-2_Sequential-Circuits.pdf",
+   "s": 930835,
+   "h": "9ee7024b8b9491f3ccc4ac04896d62bfa8a79c954b5b315b8a23bfdf121f9bf1",
+   "t": 1797047680,
+   "meta": {
+    "professor": "Sehba Masood",
+    "title": "Slides · Unit 2 · Sequential Circuits",
+    "summary": "Slides on sequential circuits: flip-flops, their stable states, storage of binary data and types of flip-flops.",
+    "kind": "slides",
+    "year": "2024-25",
+    "credit": "Dr. Sehba Masood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1002_Digital-Logic-and-Computer-Architecture/Unit-3/Lecture-Slides_Unit-3_Memory-Organization.pdf",
+   "s": 1119392,
+   "h": "eb3ee040e5b318a6ab79d39e1234e34af28b128b2b289b6f1352b5e109eb1a09",
+   "t": 1797047680,
+   "meta": {
+    "professor": "Sehba Masood",
+    "title": "Slides · Unit 3 · Memory",
+    "summary": "Slides on memory organisation, registers, memory cells and the hierarchy of storage units.",
+    "kind": "slides",
+    "year": "2024-25",
+    "credit": "Dr. Sehba Masood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1002_Digital-Logic-and-Computer-Architecture/Unit-1/Lecture-Slides_Unit-1_Introduction-to-Digital-Computer.pdf",
+   "s": 1077195,
+   "h": "10edf83b1b8de3909554b427683e69627cfd308954d47ddd84363866fafc7724",
+   "t": 1797047680,
+   "meta": {
+    "professor": "Sehba Masood",
+    "title": "Slides · Unit 1 · Introduction to Digital Computer",
+    "summary": "Opening unit slides: what a digital computer is and number systems with base conversions.",
+    "kind": "slides",
+    "year": "2024-25",
+    "credit": "Dr. Sehba Masood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1002_Digital-Logic-and-Computer-Architecture/Unit-4/Lecture-Slides_Unit-4_Input-Output-Interface.pdf",
+   "s": 1907442,
+   "h": "112f7ad50feb1e903da2dc7a2a925db7853348d53cf50d1821ffa16ead8a728b",
+   "t": 1797047680,
+   "meta": {
+    "professor": "Sehba Masood",
+    "title": "Slides · Unit 4 · Input/Output Interface",
+    "summary": "Slides on the input-output interface: addressing of I/O devices, data transfer and synchronisation of transmission.",
+    "kind": "slides",
+    "year": "2024-25",
+    "credit": "Dr. Sehba Masood"
+   }
+  }
+ ]
+}

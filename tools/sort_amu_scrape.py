@@ -57,12 +57,20 @@ def manifest():
     return {os.path.join(os.path.dirname(SCRAPE), f["path"]): f for f in m["files"] if f.get("url")}
 
 
+USEFUL = "Department (Useful Downloads)"
+
+
 def teachers(dept, only=None):
+    """each teacher's folder, and the department's Useful Downloads page as one more"""
     d = os.path.join(SCRAPE, dept)
-    if not os.path.isdir(d):
+    out = [(t, os.path.join(d, t)) for t in sorted(os.listdir(d))
+           if os.path.isdir(os.path.join(d, t)) and (not only or t == only)] if os.path.isdir(d) else []
+    u = os.path.join(os.path.dirname(SCRAPE), "Departments", dept, "Useful Downloads")
+    if os.path.isdir(u) and (not only or only == USEFUL):
+        out.append((USEFUL, u))
+    if not out:
         sys.exit(f"no department folder {d}")
-    return [(t, os.path.join(d, t)) for t in sorted(os.listdir(d))
-            if os.path.isdir(os.path.join(d, t)) and (not only or t == only)]
+    return out
 
 
 def run(*cmd):
@@ -70,15 +78,42 @@ def run(*cmd):
 
 
 # a department's name as the programmes call it (Bio-chemistry (Life Sciences) -> Biochemistry …)
-DEPT_SUBJECT = {"Statistics and Operations Research": "Statistics", "Bio-chemistry (Life Sciences)": "Biochemistry",
-                "Applied Physics": "Materials Science", "Petroleum Studies": "Petroleum", "Computer Science": "Computer"}
+DEPT_SUBJECT = {"Statistics and Operations Research": "Statistics|Operations Research|Data Science",
+                "Bio-chemistry (Life Sciences)": "Biochemistry", "Applied Physics": "Materials Science",
+                "Petroleum Studies": "Petroleum", "Computer Science": "Computer",
+                "Industrial Chemistry": "Industrial Chemistry", "Chemistry": "Chemistry",
+                "Interdisciplinary Biotechnology Unit": "Biotechnology",
+                "Interdisciplinary Department of Remote Sensing and GIS Applications": "Remote Sensing",
+                "Wildlife Sciences": "Wildlife|Biodiversity"}
+
+
+# departments whose programmes are named for them in catalog/programmes.json (else matched by subject name)
+DEPT_PROGS = {"Physics": ["bsc-physics", "msc-physics"], "Chemistry": ["bsc-chem", "msc-chem"],
+              "Industrial Chemistry": ["bsc-indchem", "msc-indchem"], "Computer Science": ["bsc-csa", "mca"],
+              "Statistics and Operations Research": ["bsc-stats", "msc-stats", "msc-or", "msc-ds"],
+              "Bio-chemistry (Life Sciences)": ["bsc-biochem", "msc-biochem"], "Museology": ["msc-museology"],
+              "Wildlife Sciences": ["msc-wildlife", "msc-biodiversity"], "Interdisciplinary Biotechnology Unit": ["msc-biotech"],
+              "Interdisciplinary Department of Remote Sensing and GIS Applications": ["msc-rs"],
+              "Mathematics": ["bsc-maths", "msc-maths"], "Geology": ["bsc-geology", "msc-geology", "msc-hydrogeology"],
+              "Geography": ["bsc-geography", "msc-geography"], "Zoology": ["bsc-zoology", "msc-zoology"],
+              "Botany": ["bsc-botany", "msc-botany"]}
+
+
+def is_own(p, dept):
+    """does programme p belong to this department?"""
+    if dept in DEPT_PROGS:
+        return p["id"] in DEPT_PROGS[dept]
+    name = (p["name"] + " " + p["branch"].replace("-", " ")).lower()
+    subs = [x.lower() for x in DEPT_SUBJECT.get(dept, dept).split("|")]
+    if dept == "Chemistry":                         # not Industrial Chemistry, Biochemistry or Polymer chemistry
+        return "chemistry" in name and not re.search(r"industrial|bio|polymer", name)
+    return any(x in name for x in subs)
 
 
 def dept_context(dept):
     """What the sorter should know about this department: its programmes on the site and how its old material maps."""
     pg = json.load(open(os.path.join(REPO, "catalog", "programmes.json")))
-    subj = DEPT_SUBJECT.get(dept, dept).split()[0].lower()
-    progs = [p for p in pg["programmes"] if p.get("published") and (subj in p["name"].lower() or subj in p["branch"].lower())]
+    progs = [p for p in pg["programmes"] if p.get("published") and is_own(p, dept)]
     lines = "; ".join(f"{p['degree'].rstrip(' ·')} {p['name']} (programme id {p['id']}, folder {p['branch']}, "
                       f"{len(p['semesters'])} semesters)" for p in progs)
     pgs = [p for p in progs if p["degree"].startswith("M")]
@@ -115,11 +150,15 @@ def cmd_plan(a):
         os.makedirs(os.path.join(SORT, name), exist_ok=True)
         json.dump(held, open(os.path.join(SORT, name, "held.json"), "w"), ensure_ascii=False, indent=1)
         if not files:
+            open(os.path.join(SORT, name, "nothing"), "w").close()
             print(f"{name}: nothing to sort ({len(held)} held back)")
             continue
         urls = [man[p]["url"] for p in files if p in man][:3]
-        note = (f"Study material that {teacher} (Department of {a.dept}, AMU) posted on their faculty profile on amu.ac.in"
-                f"{' (e.g. ' + ', '.join(urls) + ')' if urls else ''}. File names are the labels the site shows. "
+        who = f"Department of {a.dept}, AMU" if teacher == USEFUL else teacher
+        note = ((f"Files the Department of {a.dept} posts under 'Useful Downloads' on amu.ac.in (lab manuals, syllabi, "
+                 "notices and forms mixed together; only study material is kept)") if teacher == USEFUL else
+                f"Study material that {teacher} (Department of {a.dept}, AMU) posted on their faculty profile on amu.ac.in")
+        note += (f"{' (e.g. ' + ', '.join(urls) + ')' if urls else ''}. File names are the labels the site shows. "
                 "Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. "
                 "Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. "
                 "The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or "
@@ -129,7 +168,7 @@ def cmd_plan(a):
         note += " " + dept_context(a.dept)
         if a.note:
             note += " " + a.note
-        r = run("tools/sort_inbox.py", "prepare", *files, "--name", name, "--credit", teacher, "--note", note, "--budget", str(a.budget))
+        r = run("tools/sort_inbox.py", "prepare", *files, "--name", name, "--credit", who, "--note", note, "--budget", str(a.budget))
         print((r.stdout + r.stderr).strip().splitlines()[-1] if (r.stdout + r.stderr).strip() else name)
         if "PREPARED" in r.stdout or "prepared" in r.stdout:
             d = run("tools/sort_inbox.py", "decide", name)
@@ -154,9 +193,44 @@ UG_LABEL = re.compile(r"(?i)\b(B\.?\s?Sc|B\.?\s?A\b|B\.?\s?Tech|B\.?\s?Com|BBA|B
 def own_folder(path, dept):
     """Is this path inside one of the department's own programme folders (by subject)?"""
     pgj = json.load(open(os.path.join(REPO, "catalog", "programmes.json")))
-    subj = DEPT_SUBJECT.get(dept, dept).split()[0].lower()
-    own = [p["branch"] + "/" for p in pgj["programmes"] if subj in p["name"].lower() or subj in p["branch"].lower()]
+    own = [p["branch"] + "/" for p in pgj["programmes"] if is_own(p, dept)]
     return not own or path.startswith(tuple(own))
+
+
+def _syllabi():
+    sys.path.insert(0, os.path.join(REPO, "tools"))
+    import sej as _sej
+    from sorter import syllabi as _syl
+    pgj = json.load(open(os.path.join(REPO, "catalog", "programmes.json")))
+    st = _sej.load_state()
+    return _syl.Syllabi(REPO, st, set(pgj["courses"])), pgj
+
+
+def rehome_group(group, dept, S, pgj):
+    """The sorter wanted a course that no longer exists (an old scheme's) for these files: the department's course of
+    today whose syllabus teaches most of their topics (same level first), so a teacher's series stays together.
+    Returns {item index: (course, old code, section)} or {}."""
+    from migrate_course import units, best_unit
+    own = [p for p in pgj["programmes"] if p.get("published") and is_own(p, dept)]
+    lvl = lambda branch: "PG" if re.search(r"/M[A-Z]", branch) else "UG"
+    nc = group[0][1]["new_course"]
+    want = lvl(nc["path"])
+    topic = lambda o: re.sub(r"_(\d{4}-\d{2})$", "", re.sub(r"^(Class-Notes|Notes|Lecture-Slides|Lecture-\d+|Slides)_", "",
+                             os.path.splitext(os.path.basename(o["path"]))[0]))
+    for scope in ([p for p in own if lvl(p["branch"]) == want], own):
+        votes = {}
+        for _, o in group:
+            q = (nc.get("title") or "") + " " + re.sub(r"[_-]+", " ", topic(o))
+            hits = [h for h in S.find(q, limit=60) if any(h["course"].startswith(p["branch"] + "/") for p in scope)][:3]
+            for r, h in enumerate(hits):
+                votes[h["course"]] = votes.get(h["course"], 0) + h["match"] * (1, .5, .25)[r]
+        if votes:
+            course, v = max(votes.items(), key=lambda x: x[1])
+            if v >= 0.4 * len(group):
+                us = units(S.text(course))
+                return {k: (course, (nc.get("codes") or ["?"])[0], (lambda u: f"Unit-{u}" if u else "Complete-Notes")(best_unit(topic(o), us)))
+                        for k, o in group}
+    return {}
 
 
 def guard(name):
@@ -164,15 +238,30 @@ def guard(name):
     undergraduate course, any new course (codes must come from an official curriculum), and low-confidence picks."""
     path = os.path.join(SORT, name, "plan.json")
     plan = json.load(open(path))
-    m = re.match(r"amu-(.+?)-(?:dr|prof|mr|ms|mrs)-", name)
-    dept = next((d for d in os.listdir(SCRAPE) if m and slug(d) == m.group(1)), None)
+    depts = [d for d in os.listdir(SCRAPE) if name.startswith(f"amu-{slug(d)}-")]
+    dept = max(depts, key=len) if depts else None
     n = 0
-    for it in plan["items"]:
+    # placements in a course that no longer exists: carry each old course's files into today's course together
+    groups, moved = {}, {}
+    for k, it in enumerate(plan["items"]):
+        o = it.get("outcome") or {}
+        if o.get("action") == "place" and o.get("new_course") and dept:
+            groups.setdefault(o["new_course"]["path"], []).append((k, o))
+    if groups:
+        S, pgj = _syllabi()
+        for g in groups.values():
+            moved.update(rehome_group(g, dept, S, pgj))
+    for k, it in enumerate(plan["items"]):
         o = it.get("outcome") or {}
         if o.get("action") != "place":
             continue
         tidy(o)
         why = ""
+        if o.get("new_course") and k in moved:
+            new = moved[k]
+            o.pop("new_course", None)
+            o["reason"] = (o.get("reason") or "") + f" [old course {new[1]}: its subject is taught today in {new[0].split('/')[-1]}]"
+            o["path"] = new[0] + "/" + new[2] + "/" + os.path.basename(o["path"])
         if o.get("new_course"):
             why = "a new course: for the AMU scrape, courses come only from official curricula"
         elif PG_LABEL.search(it["name"]) and any(u in o.get("path", "") for u in UG_PROGS) and not FOURTH_YEAR.search(o.get("path", "")) \
@@ -241,8 +330,7 @@ def verify(it, o, course, text, S, dept, pgj):
     from sorter import llm
     pages = " ".join(it.get("page_texts") or [])[:1800]
     topic = os.path.splitext(it["name"])[0] + " " + pages[:200]
-    subj = DEPT_SUBJECT.get(dept, dept).split()[0].lower()
-    own = tuple(p["branch"] + "/" for p in pgj["programmes"] if p.get("published") and (subj in p["name"].lower() or subj in p["branch"].lower()))
+    own = tuple(p["branch"] + "/" for p in pgj["programmes"] if p.get("published") and is_own(p, dept))
     found = [r for r in S.find(re.sub(r"[^A-Za-z ]", " ", topic)[:120], limit=20) if r["course"] != course]
     alts = ([r for r in found if r["course"].startswith(own)] if own else found)[:5]       # the department's own courses
     alt_txt = "\n".join(f"- {r['course']} ({r['unit']}): {S.text(r['course'])[:500]}" for r in alts)

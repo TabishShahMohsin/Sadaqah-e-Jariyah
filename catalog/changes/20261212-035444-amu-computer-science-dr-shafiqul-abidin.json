@@ -1,0 +1,333 @@
+{
+ "id": "20261212-035444-amu-computer-science-dr-shafiqul-abidin",
+ "created": "2026-12-12T03:54:44+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Shafiqul Abidin",
+  "note": "Study material that Dr. Shafiqul Abidin (Department of Computer Science, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/1033719503_10077687.pdf, https://api.amu.ac.in/storage/file/study_material/518027070_10077687.pdf, https://api.amu.ac.in/storage/file/study_material/725890236_10077687.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: MCA Master of Computer Applications (programme id mca, folder Faculty-of-Science/MCA, 4 semesters); B.Sc. (Hons.) Computer Science and Applications (programme id bsc-csa, folder Faculty-of-Science/BCA, 8 semesters). Only today's schemes are on the site; old-scheme material passes to today's course that teaches the same subject, as departments do when a scheme changes. For old M.A./M.Sc. material: the M.Sc. course that teaches the topic, else the 4th-year (Sem7 or Sem8) B.Sc. (Hons.) course that does, else the B.Sc. (Hons.) course that does (say in the reason that it was old M.A./M.Sc. material). Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem1/CABSMJ1002_Introduction-to-CS-and-IT/PYQs-and-Assignments/Z_Assignment-1_2021-22_CCB-152_2.pdf",
+   "s": 238806,
+   "h": "7c9d2cf073a66004849b937deb998054a6b9cec3731cc001397106f1eacc45a7",
+   "t": 1797047684,
+   "meta": {
+    "professor": "Dr. Shafiqul Abidin",
+    "title": "Assignment 1 (CCB 152) · Fundamentals of Information Technology",
+    "summary": "Five-question assignment on computer generations, memory and storage devices, printers, booting and number-system conversions, with a 19/04/2021 deadline.",
+    "kind": "typed",
+    "year": "2021-22",
+    "credit": "Dr. Shafiqul Abidin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem1/CABSMJ1002_Introduction-to-CS-and-IT/PYQs-and-Assignments/Z_Assignment-1_2021-22_CCB-491.pdf",
+   "s": 236100,
+   "h": "10e8ecb7f1d892b66bd5abed4ebcc411e69711bbf29f9e7d8094e982f3cf9af8",
+   "t": 1797047684,
+   "meta": {
+    "professor": "Dr. Shafiqul Abidin",
+    "title": "Assignment 1 (CCB 491) · Introduction to Information Technology (Open Elective)",
+    "summary": "Assignment on RAM/ROM and cache memory, information systems, software types, GUI vs CLI, OS and language translators, with a 20/04/2021 deadline.",
+    "kind": "typed",
+    "year": "2021-22",
+    "credit": "Dr. Shafiqul Abidin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem1/CABSMJ1002_Introduction-to-CS-and-IT/PYQs-and-Assignments/Z_Assignment-2_2021-22_CCB-152_2.pdf",
+   "s": 129705,
+   "h": "a7f7b0e7fe6edb755eac9c216f52050ad464d28b231e287dd73e0d0e3d59bd13",
+   "t": 1797047684,
+   "meta": {
+    "professor": "Dr. Shafiqul Abidin",
+    "title": "Assignment 2 (CCB 152) · Fundamentals of Information Technology",
+    "summary": "Second assignment sheet of Fundamentals of Information Technology (CCB 152) for first-semester B.Sc. (Hons.) Computer Applications, due 23/05/2021.",
+    "kind": "typed",
+    "year": "2021-22",
+    "credit": "Dr. Shafiqul Abidin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem1/CABSMJ1002_Introduction-to-CS-and-IT/PYQs-and-Assignments/Z_Assignment-2_2021-22_CCB-491.pdf",
+   "s": 130529,
+   "h": "c7a7b8ba4d74058d5e5c61239ee7cfed636911cfc39f653cff8f1806df632528",
+   "t": 1797047684,
+   "meta": {
+    "professor": "Dr. Shafiqul Abidin",
+    "title": "Assignment 2 (CCB 491) · Introduction to Information Technology",
+    "summary": "Assignment on system vs application and multimedia software, OS functions, multiprogramming, GUI/CLI, Linux, shells and programming-language levels, due 25/05/2021.",
+    "kind": "typed",
+    "year": "2021-22",
+    "credit": "Dr. Shafiqul Abidin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem1/CABSMJ1002_Introduction-to-CS-and-IT/Unit-1/Class-Notes_Handout-1_Introduction-to-Information-Technology.pdf",
+   "s": 459535,
+   "h": "d6a50e6fa0cdb9543005f36f631ff0562bee5467a765b2be80ba2abb92ec6639",
+   "t": 1797047684,
+   "meta": {
+    "professor": "Dr. Shafiqul Abidin",
+    "title": "Handout 1 · Introduction to Information Technology",
+    "summary": "Handout on the meaning, scope and components of information technology and computer generations/components, for CCB 152.",
+    "kind": "typed",
+    "credit": "Dr. Shafiqul Abidin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem1/CABSMJ1002_Introduction-to-CS-and-IT/Unit-1/Class-Notes_Handout-1_Introduction-to-Information-Technology_2020-21.pdf",
+   "s": 1044256,
+   "h": "4b60382db3a07f170a0c6fcf50aa0613e3e5f0461332d505a0990a1a181547eb",
+   "t": 1797047684,
+   "meta": {
+    "professor": "Dr. Shafiqul Abidin",
+    "title": "Handout 1 (CCB 491) · Introduction to Information Technology",
+    "summary": "Open-elective handout introducing information technology, IT systems and ICT, session 2020-21.",
+    "kind": "typed",
+    "year": "2020-21",
+    "credit": "Dr. Shafiqul Abidin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem1/CABSMJ1001_Problem-Solving-using-C/Complete-Notes/Class-Notes_Handout-1_Algorithm-Flowchart-and-Programming-Language-Basics_2021-22.pdf",
+   "s": 415601,
+   "h": "34f0d5fb5742ed6c7b539eb15b68aaa728b6ed66b6d894264bde7d3dc64901aa",
+   "t": 1797047684,
+   "meta": {
+    "professor": "Dr. Shafiqul Abidin",
+    "title": "Handout 1 · Algorithms, flowcharts and programming language basics",
+    "summary": "Handout defining algorithms and their properties, flowchart symbols and examples, levels of programming languages, assemblers, compilers vs interpreters, and the history of C, with MCQs.",
+    "kind": "typed",
+    "year": "2021-22",
+    "credit": "Dr. Shafiqul Abidin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem1/CABSMJ1002_Introduction-to-CS-and-IT/Unit-1/Class-Notes_Handout-2_Generations-of-Computers.pdf",
+   "s": 674971,
+   "h": "5605f7caad3a7ef3ccb980c979df8fa0ee795c9e5586ca79b8d3d37fddb3a1f9",
+   "t": 1797047684,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Shafiqul Abidin",
+    "title": "Handout 2 · Generations of Computers",
+    "summary": "Typed handout on the five generations of computers and their technologies; old-scheme 1st-semester course CCB-152 (now CABSMJ1002).",
+    "kind": "typed",
+    "credit": "Dr. Shafiqul Abidin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem1/CABSMJ1002_Introduction-to-CS-and-IT/Unit-1/Class-Notes_Handout-2_Information-System_2020-21.pdf",
+   "s": 719756,
+   "h": "5cf77de947c65c378e448e8fd1b57a8b53438da9e9170a3b4bdb777d701dd537",
+   "t": 1797047684,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Shafiqul Abidin",
+    "title": "Handout 2 · Information System",
+    "summary": "Typed handout on information systems, their components and support for operations, management and decision-making; old-scheme CCB-491 open elective.",
+    "kind": "typed",
+    "year": "2020-21",
+    "credit": "Dr. Shafiqul Abidin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem1/CABSMJ1002_Introduction-to-CS-and-IT/Unit-1/Class-Notes_Handout-3_Octal-Numbers.pdf",
+   "s": 492999,
+   "h": "4cb9cb3a19b69e8afd63d0e0e0f60d489101301d87a615d783da32aac0033109",
+   "t": 1797047684,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Shafiqul Abidin",
+    "title": "Handout 3 · Octal Numbers",
+    "summary": "Typed handout on the octal number system with decimal, binary and octal conversions; old-scheme 1st-semester course CCB-152 (now CABSMJ1002).",
+    "kind": "typed",
+    "credit": "Dr. Shafiqul Abidin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem1/CABSMJ1002_Introduction-to-CS-and-IT/Unit-1/Class-Notes_Handout-3_Classification-of-Computers.pdf",
+   "s": 706686,
+   "h": "a5161e1ac6f08d9dbe101f6cc2088821c74f93c236f22bc111014a5e149758aa",
+   "t": 1797047684,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Shafiqul Abidin",
+    "title": "Handout 3 · Classification of Computers",
+    "summary": "Typed handout classifying computers into supercomputers, mainframes, minicomputers and microcomputers by speed, capacity and price; old-scheme CCB-491 elective.",
+    "kind": "typed",
+    "credit": "Dr. Shafiqul Abidin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem1/CABSMJ1002_Introduction-to-CS-and-IT/Unit-1/Class-Notes_Handout-3A_Number-System.pdf",
+   "s": 794356,
+   "h": "66dcffd2153534077a77492a13c534032e312bdc6b9d1afb752cc528b9478c25",
+   "t": 1797047684,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Shafiqul Abidin",
+    "title": "Handout 3A · Number System",
+    "summary": "Typed handout on the binary number system, bits and bytes and number-system conversions; old-scheme CCB-491 open elective.",
+    "kind": "typed",
+    "credit": "Dr. Shafiqul Abidin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem1/CABSMJ1002_Introduction-to-CS-and-IT/Unit-1/Class-Notes_Handout-4_PC-Components-and-Processing-Speed.pdf",
+   "s": 702832,
+   "h": "3230879d29512e691b6443d08b53a72c350bcb7f1d8a87a164316c025082b8c2",
+   "t": 1797047684,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Shafiqul Abidin",
+    "title": "Handout 4 · Factors Affecting Processing Speed and PC Components",
+    "summary": "Typed handout on registers, RAM, bus and cache as factors in processing speed and on the main components of a PC; old-scheme CCB-152.",
+    "kind": "typed",
+    "credit": "Dr. Shafiqul Abidin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem1/CABSMJ1002_Introduction-to-CS-and-IT/Unit-1/Class-Notes_Handout-4_Computer-Memory.pdf",
+   "s": 1001128,
+   "h": "5783e0ad2984d200d68f8e1727208c2dfeeaa136486d8f669c33b11bee064135",
+   "t": 1797047684,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Shafiqul Abidin",
+    "title": "Handout 4 · Computer Memory",
+    "summary": "Typed handout on computer memory: primary memory cells, addresses and memory organisation; old-scheme CCB-491 open elective.",
+    "kind": "typed",
+    "credit": "Dr. Shafiqul Abidin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem1/CABSMJ1002_Introduction-to-CS-and-IT/Unit-1/Class-Notes_Handout-5_Secondary-Storage.pdf",
+   "s": 797728,
+   "h": "da6ae14d58c94779bda4678c6e3240f5db38e17c61e5dbe5b65da0283a15bf7c",
+   "t": 1797047684,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Shafiqul Abidin",
+    "title": "Handout 5 · Secondary Storage and Storage Media",
+    "summary": "Typed handout on secondary storage: storage media and devices, writing and reading stored data; old-scheme 1st-semester course CCB-152.",
+    "kind": "typed",
+    "credit": "Dr. Shafiqul Abidin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem1/CABSMJ1002_Introduction-to-CS-and-IT/Unit-1/Class-Notes_Handout-5_Peripherals-and-IO-Devices.pdf",
+   "s": 790047,
+   "h": "ad3f7dd0a86cf683487c68c7bd5930efa724a982dc795567772f429a5d2987d9",
+   "t": 1797047684,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Dr. Shafiqul Abidin",
+    "title": "Handout 5 · Peripherals of Computers: I/O devices",
+    "summary": "Typed handout on input/output peripheral devices and the classification of impact and non-impact printers.",
+    "kind": "typed",
+    "credit": "Dr. Shafiqul Abidin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem1/CABSMJ1002_Introduction-to-CS-and-IT/Unit-1/Lecture-Slides_Information-Technology-Unit-1.pdf",
+   "s": 983522,
+   "h": "29a995e1b0335ac553b3e26b2a5fa8f80e2f17c4ae9b1017b510d8a9fd9efbc4",
+   "t": 1797047684,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Dr. Shafiqul Abidin",
+    "title": "Unit I slides · Introduction to Information Technology",
+    "summary": "Slide deck introducing information technology: definition, advantages, and basic IT concepts.",
+    "kind": "slides",
+    "credit": "Dr. Shafiqul Abidin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem6/CABSMJ6001_Software-Engineering/Unit-4/Lecture-Notes_Unit-4_Software-Testing-Maintenance-and-Quality-Assurance.pdf",
+   "s": 372398,
+   "h": "f33f859c93e630732e796d164a547854e95f3a63b1b1cb32815b6a72553ca5bf",
+   "t": 1797047684,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Dr. Shafiqul Abidin",
+    "title": "Unit 4 notes · Software Testing, Maintenance and Quality Assurance",
+    "summary": "Typed Unit-IV lecture notes on error, fault and failure, test cases and criteria, black-box and white-box testing and levels of testing.",
+    "kind": "typed",
+    "credit": "Dr. Shafiqul Abidin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem6/CABSMJ6001_Software-Engineering/Unit-1/Lecture-Slides_COCOMO-Numerical-Problems.pdf",
+   "s": 371750,
+   "h": "d1758dab6aff03b2b8084d74614aece369b11888a669bdf9fbcf515922cf404b",
+   "t": 1797047684,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Dr. Shafiqul Abidin",
+    "title": "COCOMO Model — Numerical Problems & Solutions",
+    "summary": "Slides explaining the COCOMO model's effort, duration and staff estimates with worked numerical problems and solutions.",
+    "kind": "slides",
+    "credit": "Dr. Shafiqul Abidin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem1/CABSMJ1001_Problem-Solving-using-C/Complete-Notes/Class-Notes_Problem-Solving-Using-C.pdf",
+   "s": 1272515,
+   "h": "760656d70016b8e851ee063682d90ff82f3a3c7f68c0775fb4c76ba1a669f27d",
+   "t": 1797047684,
+   "meta": {
+    "source": "AMU website (official) — Dr. Shafiqul Abidin's faculty profi",
+    "professor": "Dr. Shafiqul Abidin",
+    "title": "Problem Solving Using C · introductory slides",
+    "summary": "Thirty-five introductory slides on algorithms (step-by-step method, algorithm as PROCESS/I-O/DECISION steps, worked examples) leading into C programming, from the teacher's M.Sc. Cyber Security & Digital Forensics CSC-10",
+    "kind": "slides",
+    "credit": "Dr. Shafiqul Abidin"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1001_Data-Structure-Using-Cpp/Unit-1/Lecture-Slides_Overview-of-Computers-and-Programming-Languages.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Shafiqul Abidin",
+    "aka": [
+     "PPT 1 - DS with C++.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1001_Data-Structure-Using-Cpp/Unit-1/Lecture-Slides_Prerequisite-and-Recap-to-Data-Structures.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Shafiqul Abidin",
+    "aka": [
+     "PPT 2 - DS with C++.pdf"
+    ]
+   }
+  }
+ ]
+}

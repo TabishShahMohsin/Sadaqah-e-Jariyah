@@ -1,0 +1,730 @@
+{
+ "id": "20261212-035302-amu-physics-dr-sudhir-kumar-gupta",
+ "created": "2026-12-12T03:53:02+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Sudhir Kumar Gupta",
+  "note": "Study material that Dr. Sudhir Kumar Gupta (Department of Physics, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/343562447_10060457.pdf, https://api.amu.ac.in/storage/file/study_material/489173226_10060457.pdf, https://api.amu.ac.in/storage/file/study_material/1887137897_10060457.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Sc. (Hons.) Physics (programme id bsc-physics, folder Faculty-of-Science/BSc-Physics, 8 semesters); M.Sc. Physics (one year) (programme id msc-physics, folder Faculty-of-Science/MSc-Physics, 2 semesters). Only today's schemes are on the site; old-scheme material passes to today's course that teaches the same subject, as departments do when a scheme changes. For old M.A./M.Sc. material: the M.Sc. course that teaches the topic, else the 4th-year (Sem7 or Sem8) B.Sc. (Hons.) course that does, else the B.Sc. (Hons.) course that does (say in the reason that it was old M.A./M.Sc. material). Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem8/PHBSMJ8E01_Fundamentals-of-Astrophysics/Unit-1/Lecture-Notes_Astrophysics_Unit-1-Part-1.pdf",
+   "s": 2272082,
+   "h": "3e19a58e1c7f734ca17fd5e8dfa56abdf99aded5b4ed498a1d204e743d8c8f3c",
+   "t": 1797047582,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Sudhir Kumar Gupta",
+    "title": "Astrophysics Unit 1, Part 1 · Introduction",
+    "summary": "Introduction to astrophysics: celestial objects, scale of the Universe, photometric concepts and stellar magnitudes.",
+    "kind": "typed",
+    "credit": "Dr. Sudhir Kumar Gupta"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem8/PHBSMJ8E01_Fundamentals-of-Astrophysics/Unit-1/Lecture-Notes_Astrophysics_Unit-1-Part-2.pdf",
+   "s": 640092,
+   "h": "04b35b769e75341565cd7823c4e5b8a431cc48eb09db97d12cd619e810d87782",
+   "t": 1797047582,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Sudhir Kumar Gupta",
+    "title": "Astrophysics Unit 1, Part 2 · Recapitulation of Radiation Mechanisms",
+    "summary": "Radiation mechanisms recap: emission/absorption, line spectra, emission and absorption coefficients, optical depth and radiative transfer.",
+    "kind": "typed",
+    "credit": "Dr. Sudhir Kumar Gupta"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem8/PHBSMJ8E01_Fundamentals-of-Astrophysics/Unit-2/Lecture-Notes_Astrophysics_Unit-2-Part-1.pdf",
+   "s": 1828447,
+   "h": "fc73a6573056c4e524d8f075d24d2c12c16f2b050c0e1b5219d6cef1ba9f54d9",
+   "t": 1797047582,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Sudhir Kumar Gupta",
+    "title": "Astrophysics Unit 2, Part 1 · Virial Theorem and its Applications",
+    "summary": "Derivation of the virial theorem and its applications to stars, stellar systems and interstellar gas clouds.",
+    "kind": "typed",
+    "credit": "Dr. Sudhir Kumar Gupta"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem8/PHBSMJ8E01_Fundamentals-of-Astrophysics/Unit-2/Lecture-Notes_Astrophysics_Unit-2-Part-2.pdf",
+   "s": 223880,
+   "h": "8264337bd0c2d2655ff9b468dccfaec1f41f0683728d2e48ab9a90501767382b",
+   "t": 1797047582,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Sudhir Kumar Gupta",
+    "title": "Astrophysics Unit 2, Part 2 · Stellar Structure",
+    "summary": "Equations of stellar structure: hydrostatic equilibrium, mass and temperature distribution, energy transport in stellar interiors.",
+    "kind": "typed",
+    "credit": "Dr. Sudhir Kumar Gupta"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem8/PHBSMJ8E01_Fundamentals-of-Astrophysics/Unit-3/Lecture-Notes_Astrophysics_Unit-3-Part-1.pdf",
+   "s": 784171,
+   "h": "8e248da1a1b21c6c69fbc5e168711736030015c18b5f87da73c096baba67dbfa",
+   "t": 1797047582,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Sudhir Kumar Gupta",
+    "title": "Astrophysics Unit 3, Part 1 · Stellar Energy Sources",
+    "summary": "Basic conditions for a stellar energy source, order-of-magnitude estimates and nuclear burning in stars.",
+    "kind": "typed",
+    "credit": "Dr. Sudhir Kumar Gupta"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem8/PHBSMJ8E01_Fundamentals-of-Astrophysics/Unit-3/Lecture-Notes_Astrophysics_Unit-3-Part-2.pdf",
+   "s": 128280,
+   "h": "8dc554cf5529e50aceff61fad341f3a2bed4a5f15282fed205fa583a340abd85",
+   "t": 1797047582,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Sudhir Kumar Gupta",
+    "title": "Astrophysics Unit 3, Part 2 · Internal Structure of the Sun and White Dwarf",
+    "summary": "Internal structure of the Sun and of white dwarfs, electron degeneracy and the equation of state.",
+    "kind": "typed",
+    "credit": "Dr. Sudhir Kumar Gupta"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem8/PHBSMJ8E01_Fundamentals-of-Astrophysics/Unit-4/Lecture-Notes_Astrophysics_Unit-4.pdf",
+   "s": 699965,
+   "h": "5dc3552a3a1051baea83d631d4a2ae6be163abebe8a1b93341afae429efa3991",
+   "t": 1797047582,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Sudhir Kumar Gupta",
+    "title": "Astrophysics Unit 4 · Cosmological Observations",
+    "summary": "Cosmological observations: Hubble's law and constant, redshift, age of the Universe and the cosmic microwave background.",
+    "kind": "typed",
+    "credit": "Dr. Sudhir Kumar Gupta"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem4/PHBSMJ4001_Classical-Mechanics/PYQs-and-Assignments/Z_Assignment-1_2016-17.pdf",
+   "s": 786518,
+   "h": "09c49884360fde5e4e279b6099d2de87f60781f8be52f43ef6e60d158600ca23",
+   "t": 1797047582,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Sudhir Kumar Gupta",
+    "title": "Assignment Set 1 · Classical Mechanics, Unit I",
+    "summary": "Handwritten problem set dated Sept 2016 on obtaining Lagrangians and equations of motion for mechanical systems.",
+    "kind": "scan-handwritten",
+    "year": "2016-17",
+    "credit": "Dr. Sudhir Kumar Gupta"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Physics/Sem2/PHMSMJ2005_Computational-Physics-with-AI-Tools/Complete-Notes/Notes_C-Basics.pdf",
+   "s": 84399,
+   "h": "f16ce3df5819a8d3f60ac690a16427137cba47bde1a69690e2bc592bac4c6748",
+   "t": 1797047582,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Sudhir Kumar Gupta",
+    "title": "C++ Basics",
+    "summary": "Introduction to C++ for scientific computing: program steps, editing, compiling, executing and a first program.",
+    "kind": "typed",
+    "credit": "Dr. Sudhir Kumar Gupta"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Physics/Sem2/PHMSMJ2005_Computational-Physics-with-AI-Tools/PYQs-and-Assignments/Z_Assignment-1_2019-20.pdf",
+   "s": 109769,
+   "h": "75d440bdf938e62db90dd634088d567a7f8d66d9c52577373c62ea6b182871f5",
+   "t": 1797047582,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Sudhir Kumar Gupta",
+    "title": "Problem Set I · Classical Mechanics and Electromagnetic Theory (PHB-6002)",
+    "summary": "Problem set on degrees of freedom and types of constraints in classical systems; due 20 April 2020.",
+    "kind": "typed",
+    "year": "2019-20",
+    "credit": "Dr. Sudhir Kumar Gupta"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Physics/Sem2/PHMSMJ2005_Computational-Physics-with-AI-Tools/PYQs-and-Assignments/Z_Assignment-2_2019-20.pdf",
+   "s": 124894,
+   "h": "0b17c138e368b5c971e7efa5a072ce9478088c6a90547bb69c1c430c11e8c7cd",
+   "t": 1797047582,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Sudhir Kumar Gupta",
+    "title": "Problem Set II · Classical Mechanics and Electromagnetic Theory (PHB-6002)",
+    "summary": "Problem set on Lagrangians/Hamiltonians of simple systems and force laws for central motion; due 27 April 2020.",
+    "kind": "typed",
+    "year": "2019-20",
+    "credit": "Dr. Sudhir Kumar Gupta"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem4/PHBSMJ4001_Classical-Mechanics/Complete-Notes/Discussion-Schedule_Classical-Mechanics_2016-17.pdf",
+   "s": 163453,
+   "h": "997e0ea2d8da96bc24de6e4f14002a31d8b93959204f8e7a0034651a04ad7eb4",
+   "t": 1797047582,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Sudhir Kumar Gupta",
+    "title": "Discussion schedule and book list · Classical Mechanics (2016 class)",
+    "summary": "Course handout for the 2016 B.Sc. V-semester Classical Mechanics class: prerequisites, timings, recommended books and lecture/tutorial schedule.",
+    "kind": "typed",
+    "year": "2016-17",
+    "credit": "Dr. Sudhir Kumar Gupta"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Physics/Sem2/PHMSMJ2005_Computational-Physics-with-AI-Tools/Complete-Notes/Discussion-Schedule_Programming-and-Computational-Physics_2016-17.pdf",
+   "s": 96085,
+   "h": "d17dc7a14b7041c08fa41d17731ee125d58332ea2cf948aea24c0587a76c93ba",
+   "t": 1797047582,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Sudhir Kumar Gupta",
+    "title": "Discussion schedule · Programming and Computational Physics (M.Sc., 2016)",
+    "summary": "Course handout for the 2016 M.Sc. III-semester Programming and Computational Physics class: books, timings and lecture schedule.",
+    "kind": "typed",
+    "year": "2016-17",
+    "credit": "Dr. Sudhir Kumar Gupta"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem2/PHBSMN2003_Electricity-and-Magnetism/Unit-1/Lecture-Notes_Electricity-and-Magnetism_Unit-1-Part-2.pdf",
+   "s": 461920,
+   "h": "c892863207a7691f46bfb085b4a8adf70f40676fafa162dabc9eca0a25d25a08",
+   "t": 1797047582,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Sudhir Kumar Gupta",
+    "title": "Electricity and Magnetism Unit 1, Part 2 · Multipole Expansion",
+    "summary": "Multipole expansion of the electrostatic potential for point and continuous charge distributions.",
+    "kind": "typed",
+    "credit": "Dr. Sudhir Kumar Gupta"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem2/PHBSMN2003_Electricity-and-Magnetism/Unit-1/Lecture-Notes_Electricity-and-Magnetism_Unit-1-Part-1.pdf",
+   "s": 506230,
+   "h": "ae262830f306f65202c75f1a8471a4cacb1e5841bc039e8fb15e4d42728ccf76",
+   "t": 1797047582,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Sudhir Kumar Gupta",
+    "title": "Electricity and Magnetism Unit 1, Part 1 · Introduction",
+    "summary": "Introduction to electricity and magnetism: properties of electric charge, fields, flux and Gauss's law.",
+    "kind": "typed",
+    "credit": "Dr. Sudhir Kumar Gupta"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem2/PHBSMN2003_Electricity-and-Magnetism/Unit-4/Lecture-Notes_Electricity-and-Magnetism_Unit-4-Part-1.pdf",
+   "s": 226199,
+   "h": "cc2ec71a390a13f9a74092a88d78d3c524823f253b0b4f1892cf970922fcc6b7",
+   "t": 1797047582,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Sudhir Kumar Gupta",
+    "title": "Electricity and Magnetism Unit 4, Part 1 · Maxwell's Equations",
+    "summary": "Derivation of Maxwell's equations from the laws of electrostatics and magnetostatics, displacement current.",
+    "kind": "typed",
+    "credit": "Dr. Sudhir Kumar Gupta"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem2/PHBSMN2003_Electricity-and-Magnetism/Unit-4/Lecture-Notes_Electricity-and-Magnetism_Unit-4-Part-2.pdf",
+   "s": 4121386,
+   "h": "e5673f9097b2aefc837b049c08584051d29ad6d5294e03788c5f877b9db57dda",
+   "t": 1797047582,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Sudhir Kumar Gupta",
+    "title": "Electricity and Magnetism Unit 4, Part 2 · AC Circuits",
+    "summary": "AC circuits using complex notation: impedances, phasors and steady-state solutions.",
+    "kind": "typed",
+    "credit": "Dr. Sudhir Kumar Gupta"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem2/PHBSMN2003_Electricity-and-Magnetism/Unit-4/Lecture-Notes_Electricity-and-Magnetism_Unit-4-Part-3.pdf",
+   "s": 3797004,
+   "h": "9b1cca1c7840b2acd1420ad02ac33ffa922bf6a43fee0e292fc735e926999049",
+   "t": 1797047582,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Sudhir Kumar Gupta",
+    "title": "Electricity and Magnetism Unit 4, Part 3 · Circuit Analysis",
+    "summary": "Circuit analysis terminology and network theorems (branch, node, mesh, ideal sources) for complex circuits.",
+    "kind": "typed",
+    "credit": "Dr. Sudhir Kumar Gupta"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Physics/Sem2/PHMSMJ2005_Computational-Physics-with-AI-Tools/Complete-Notes/Lecture-Notes_Classical-Mechanics-and-Electromagnetic-Theory_Unit-1.pdf",
+   "s": 421990,
+   "h": "9cd3241686277d2bce41c468ad8c6419fd9095a04e9c0264eb83133e9ddf016c",
+   "t": 1797047582,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Sudhir Kumar Gupta",
+    "title": "Classical Mechanics and Electromagnetic Theory (PHB-6002) Unit I notes",
+    "summary": "Lecture notes on the Lagrangian (scalar) approach to classical mechanics, generalised coordinates and symmetries.",
+    "kind": "typed",
+    "credit": "Dr. Sudhir Kumar Gupta"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Physics/Sem2/PHMSMJ2005_Computational-Physics-with-AI-Tools/Complete-Notes/Notes_Fortran77.pdf",
+   "s": 382445,
+   "h": "58504d3a882a3d69f5c54a20e8589838443f6319eb0886dde46644b1e1446801",
+   "t": 1797047582,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Sudhir Kumar Gupta",
+    "title": "Lecture notes on FORTRAN77",
+    "summary": "FORTRAN77 basics for numerical computation: program steps, editing, compiling and executing.",
+    "kind": "typed",
+    "credit": "Dr. Sudhir Kumar Gupta"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Physics/Sem2/PHMSMJ2005_Computational-Physics-with-AI-Tools/Complete-Notes/Lecture-Notes_Classical-Mechanics_Rigid-Body-Motion-II.pdf",
+   "s": 729751,
+   "h": "611084bce9378e136f055a1d93ca37c6be727a53b88deeac63abd3e115d67fa4",
+   "t": 1797047582,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Sudhir Kumar Gupta",
+    "title": "Classical Mechanics · Unit 3 Rigid Body Motion II notes",
+    "summary": "Angular momentum, moment of inertia and kinetic energy of a rigid body; Euler equations and applications.",
+    "kind": "typed",
+    "credit": "Dr. Sudhir Kumar Gupta"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Physics/Sem2/PHMSMJ2005_Computational-Physics-with-AI-Tools/Complete-Notes/Lecture-Notes_Classical-Mechanics_Rigid-Body-Motion-I.pdf",
+   "s": 448317,
+   "h": "87d62013846818db461ba90ed37b31932f6252476aef7e706a881ea83554d7be",
+   "t": 1797047582,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Sudhir Kumar Gupta",
+    "title": "Classical Mechanics · Unit 2 Rigid Body Motion I notes",
+    "summary": "Independent coordinates of a rigid body, constraints of rigidity, rotations and elementary rigid-body dynamics.",
+    "kind": "typed",
+    "credit": "Dr. Sudhir Kumar Gupta"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Physics/Sem2/PHMSMJ2005_Computational-Physics-with-AI-Tools/Complete-Notes/Lecture-Notes_Classical-Mechanics_Perturbation-Theory-and-Chaos.pdf",
+   "s": 288452,
+   "h": "556e0eaf9610f16a0aaae0eb41534effb32163db95f220f38ba3b9ab13e761d7",
+   "t": 1797047582,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Sudhir Kumar Gupta",
+    "title": "Classical Mechanics · Unit 4 Perturbation Theory and Chaos notes",
+    "summary": "Time-dependent perturbation theory in classical mechanics and the onset of chaos in dynamical systems.",
+    "kind": "typed",
+    "credit": "Dr. Sudhir Kumar Gupta"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem4/PHBSMJ4001_Classical-Mechanics/Unit-3/Lecture-Notes_Classical-Mechanics_Hamilton-Jacobi-Theory.pdf",
+   "s": 151911,
+   "h": "565615cfe252d901c7f430bf86a05169b397dbf8ae1565d54b787d41787a3cc5",
+   "t": 1797047582,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Sudhir Kumar Gupta",
+    "title": "Classical Mechanics · Hamilton-Jacobi Theory notes",
+    "summary": "Hamilton-Jacobi equation derived from Hamilton's principal function and application to the harmonic oscillator.",
+    "kind": "typed",
+    "credit": "Dr. Sudhir Kumar Gupta"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Physics/Sem2/PHMSMJ2005_Computational-Physics-with-AI-Tools/Complete-Notes/Lecture-Notes_Classical-Mechanics_Small-Oscillations.pdf",
+   "s": 219922,
+   "h": "25655fbb00fabed19ff278e53869e8477c838652e7a3ff242cee84cfb7bd1eb4",
+   "t": 1797047582,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Sudhir Kumar Gupta",
+    "title": "Classical Mechanics · Small Oscillations notes",
+    "summary": "Small oscillations about equilibrium, coupled linear harmonic oscillators and normal modes.",
+    "kind": "typed",
+    "credit": "Dr. Sudhir Kumar Gupta"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem1/PHBSMJ1001_Mechanics/Syllabus/PHBSMJ1001_Schedule_2016-17.pdf",
+   "s": 250759,
+   "h": "98bcfa5f4da85b384df797000d744d196d3f9d43f07b79cd99849c11b634d9fb",
+   "t": 1797047582,
+   "meta": {
+    "professor": "Sudhir Kumar Gupta",
+    "title": "Mechanics (B.Sc. Semester 1) · course schedule and other details",
+    "summary": "Lecture/tutorial schedule, venue, prerequisites and the reference books for the B.Sc. Semester 1 Mechanics class (old B.Sc. Sem I, 2016).",
+    "kind": "typed",
+    "year": "2016-17",
+    "credit": "Dr. Sudhir Kumar Gupta"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem3/PHBSMJ3002_Thermal-Physics/PYQs-and-Assignments/Z_Problem-Set_Unit-1.pdf",
+   "s": 107981,
+   "h": "93c9f993f1d8b1619d2ce2b1534f658d7c1571c5c731449bb308a3c435e786c6",
+   "t": 1797047582,
+   "meta": {
+    "professor": "Sudhir Kumar Gupta",
+    "title": "Unit 1 problem set · Thermal Physics",
+    "summary": "Numbered problems on the first law: adiabatic compression, isothermal/adiabatic compressibility and calorimetry (old B.Sc. Sem IV Thermal Physics).",
+    "kind": "typed",
+    "credit": "Dr. Sudhir Kumar Gupta"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Physics/Sem1/PHMSMJ1006_Statistical-Mechanics/Unit-1/Lecture-01_Introduction-to-Statistical-Physics.pdf",
+   "s": 3596441,
+   "h": "38467195c04f352100a99b792144b26c821000592d0a43cbce24319507da7585",
+   "t": 1797047582,
+   "meta": {
+    "professor": "Sudhir Kumar Gupta",
+    "title": "Lecture 1 · Introduction to Statistical Physics",
+    "summary": "Why statistical methods are needed for macroscopic systems; phase space and statistical description of a many-particle system (old M.Sc. PHM-3002, Unit I, part 1).",
+    "kind": "scan-printed",
+    "credit": "Dr. Sudhir Kumar Gupta"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Physics/Sem1/PHMSMJ1006_Statistical-Mechanics/Unit-1/Lecture-02_Partial-Equilibrium-and-Quantum-Statistics.pdf",
+   "s": 1348479,
+   "h": "3f15b0b66ea1b5eb3a07aa53853e3f75cb4e9bff052d53a7d95b7f60a4beb35c",
+   "t": 1797047582,
+   "meta": {
+    "professor": "Sudhir Kumar Gupta",
+    "title": "Lecture 2 · Partial equilibrium and quantum statistics",
+    "summary": "Partial equilibrium in subsystems and the need to go from classical to quantum statistics (old M.Sc. PHM-3002, Unit I, part 2).",
+    "kind": "scan-printed",
+    "credit": "Dr. Sudhir Kumar Gupta"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Physics/Sem1/PHMSMJ1006_Statistical-Mechanics/Unit-1/Lecture-03_Entropy-and-Probability-Distribution.pdf",
+   "s": 1158525,
+   "h": "a0be1d0d9e949f033fcf0cd8fb19e8026fb416896b546504cc776bf9f6265165",
+   "t": 1797047582,
+   "meta": {
+    "professor": "Sudhir Kumar Gupta",
+    "title": "Lecture 3 · Entropy from the probability distribution",
+    "summary": "Relating the microstate probability distribution to the energy probability distribution and constructing the entropy (old M.Sc. PHM-3002, Unit I, part 3).",
+    "kind": "scan-printed",
+    "credit": "Dr. Sudhir Kumar Gupta"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Physics/Sem1/PHMSMJ1006_Statistical-Mechanics/Unit-1/Lecture-04_Thermodynamics-from-Entropy.pdf",
+   "s": 2663571,
+   "h": "8445bdd90c3739a2aa10c8ad9cc68b106e4b6cae74e085ccb3f59fed4d5cb386",
+   "t": 1797047582,
+   "meta": {
+    "professor": "Sudhir Kumar Gupta",
+    "title": "Lecture 4 · Thermodynamics from entropy",
+    "summary": "Deriving temperature and pressure from the entropy of a closed system, leading to the thermodynamic relations of the ensemble (old M.Sc. PHM-3002, Unit I, part 4).",
+    "kind": "scan-printed",
+    "credit": "Dr. Sudhir Kumar Gupta"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Physics/Sem1/PHMSMJ1006_Statistical-Mechanics/Unit-1/Lecture-05_Ideal-Gas-in-Microcanonical-Ensemble.pdf",
+   "s": 588724,
+   "h": "826630616c24f2a65cb421bb2ebf6fb6562f7c317e7d40e372f4d14c613d6cdd",
+   "t": 1797047582,
+   "meta": {
+    "professor": "Sudhir Kumar Gupta",
+    "title": "Lecture 5 · Non-relativistic ideal gas in the microcanonical ensemble",
+    "summary": "Counting microstates of N identical particles and the equation of state of the ideal gas in the microcanonical ensemble (old M.Sc. PHM-3002, Unit I, part 5).",
+    "kind": "scan-printed",
+    "credit": "Dr. Sudhir Kumar Gupta"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Physics/Sem1/PHMSMJ1006_Statistical-Mechanics/Unit-1/Lecture-06_Gibbs-Distribution.pdf",
+   "s": 1130607,
+   "h": "2dc3bd2f98a0e92c9e30c8ac4534161fa63925be2c2365013c723e9b368881de",
+   "t": 1797047582,
+   "meta": {
+    "professor": "Sudhir Kumar Gupta",
+    "title": "Lecture 6 · The Gibbs distribution",
+    "summary": "Body in a large medium: derivation of the Gibbs canonical distribution and the canonical partition function (old M.Sc. PHM-3002, Unit II, part 1).",
+    "kind": "scan-printed",
+    "credit": "Dr. Sudhir Kumar Gupta"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Physics/Sem1/PHMSMJ1006_Statistical-Mechanics/Unit-1/Lecture-07_Energy-Fluctuations-in-Gibbs-Ensemble.pdf",
+   "s": 1179765,
+   "h": "c99db3162e347f9870ee7ff0ee031efa1c27b6835de9c89eae56c52ad14fe02b",
+   "t": 1797047582,
+   "meta": {
+    "professor": "Sudhir Kumar Gupta",
+    "title": "Lecture 7 · Energy fluctuations in the Gibbs ensemble",
+    "summary": "Average energy and energy fluctuations from the canonical partition function, with their temperature dependence (old M.Sc. PHM-3002, Unit II, part 2).",
+    "kind": "scan-printed",
+    "credit": "Dr. Sudhir Kumar Gupta"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Physics/Sem1/PHMSMJ1006_Statistical-Mechanics/Unit-1/Lecture-08_Maxwells-Distribution.pdf",
+   "s": 659736,
+   "h": "e21943e079277cf2d9a509195e23052463de1144d8db29db48f7c5305de81261",
+   "t": 1797047582,
+   "meta": {
+    "professor": "Sudhir Kumar Gupta",
+    "title": "Lecture 8 · Maxwell's distribution",
+    "summary": "Separating kinetic and potential parts of the Gibbs distribution to obtain the Maxwell-Boltzmann momentum and coordinate distributions (old M.Sc. PHM-3002, Unit II, part 3).",
+    "kind": "scan-printed",
+    "credit": "Dr. Sudhir Kumar Gupta"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Physics/Sem1/PHMSMJ1006_Statistical-Mechanics/Unit-1/Lecture-09_Grand-Canonical-Ensemble.pdf",
+   "s": 1221718,
+   "h": "b87b6e03774e0d83fb171a71d8f59b72654f1f187ce566f777e80196d9c1fe66",
+   "t": 1797047582,
+   "meta": {
+    "professor": "Sudhir Kumar Gupta",
+    "title": "Lecture 9 · Gibbs distribution for variable N (grand canonical ensemble)",
+    "summary": "Grand canonical distribution for a body exchanging particles with a medium; grand partition function and chemical potential (old M.Sc. PHM-3002, Unit II, part 4-1).",
+    "kind": "scan-printed",
+    "credit": "Dr. Sudhir Kumar Gupta"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Physics/Sem1/PHMSMJ1006_Statistical-Mechanics/Unit-1/Lecture-10_Concentration-Fluctuations.pdf",
+   "s": 896459,
+   "h": "b8cff25d1672310e8629b6841ef29ff53cd08ca62156fc142bcbb396241baeb6",
+   "t": 1797047582,
+   "meta": {
+    "professor": "Sudhir Kumar Gupta",
+    "title": "Lecture 10 · Concentration fluctuations in the Gibbs ensemble with variable N",
+    "summary": "Deriving concentration (particle-number) fluctuations from the grand partition function (old M.Sc. PHM-3002, Unit II, part 4-2).",
+    "kind": "scan-printed",
+    "credit": "Dr. Sudhir Kumar Gupta"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Physics/Sem1/PHMSMJ1006_Statistical-Mechanics/Unit-1/Lecture-11_Ideal-Boltzmann-Gas.pdf",
+   "s": 154440,
+   "h": "c864528e28ce081e7b985d3abc84178717078ce456f47463d8f012233fea4ac6",
+   "t": 1797047582,
+   "meta": {
+    "professor": "Sudhir Kumar Gupta",
+    "title": "Lecture 11 · The ideal Boltzmann gas",
+    "summary": "Occupation numbers of a dilute ideal gas, the Boltzmann distribution, free energy and equation of state (old M.Sc. PHM-3002, Unit II, part 5).",
+    "kind": "typed",
+    "credit": "Dr. Sudhir Kumar Gupta"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Physics/Sem1/PHMSMJ1006_Statistical-Mechanics/Unit-2/Lecture-12_Fermi-Dirac-Statistics.pdf",
+   "s": 172082,
+   "h": "ba40b955dde80a3b78a7504f5ca715e8dda56eb80b1b892c4c9b0eb7e2df1b63",
+   "t": 1797047582,
+   "meta": {
+    "professor": "Sudhir Kumar Gupta",
+    "title": "Lecture 12 · The Fermi-Dirac distribution",
+    "summary": "Fermi-Dirac statistics from Pauli's exclusion principle and the Fermi energy of a degenerate gas (old M.Sc. PHM-3002, Unit III, part 1).",
+    "kind": "typed",
+    "credit": "Dr. Sudhir Kumar Gupta"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Physics/Sem1/PHMSMJ1006_Statistical-Mechanics/Unit-2/Lecture-13_Fermi-Dirac-and-Bose-Einstein-Distributions.pdf",
+   "s": 250394,
+   "h": "98b67dda33ba367b2fa13506c9f2320e8dd8bc05e55beb34dd2dceabe064d954",
+   "t": 1797047582,
+   "meta": {
+    "professor": "Sudhir Kumar Gupta",
+    "title": "Lecture 13 · Fermi-Dirac and Bose-Einstein distributions",
+    "summary": "Extended treatment of quantum statistics: FD and BE distributions and the equation of state of ideal FD and BE gases (old M.Sc. PHM-3002, Unit III, part 2).",
+    "kind": "typed",
+    "credit": "Dr. Sudhir Kumar Gupta"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Physics/Sem1/PHMSMJ1006_Statistical-Mechanics/Unit-2/Lecture-14_Magnetism-of-Electron-Gas.pdf",
+   "s": 2245820,
+   "h": "c7c4cd97c08971b90118dd30749d34742a2900bf88abd0be3abebba40a5faf82",
+   "t": 1797047582,
+   "meta": {
+    "professor": "Sudhir Kumar Gupta",
+    "title": "Lecture 14 · Magnetism of the electron gas: Pauli paramagnetism and Landau diamagnetism",
+    "summary": "Weak-field magnetism of a degenerate electron gas: Pauli spin paramagnetism and Landau orbital diamagnetism (old M.Sc. PHM-3002, Unit III, part 3).",
+    "kind": "scan-printed",
+    "credit": "Dr. Sudhir Kumar Gupta"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Physics/Sem1/PHMSMJ1006_Statistical-Mechanics/Unit-2/Lecture-15_Degenerate-Bose-Gas-and-BEC.pdf",
+   "s": 1572700,
+   "h": "002332a88f6b7c8886a7be19e6af314984b19369e973b3ba436a3cf986d492f0",
+   "t": 1797047582,
+   "meta": {
+    "professor": "Sudhir Kumar Gupta",
+    "title": "Lecture 15 · Degenerate Bose gas and Bose-Einstein condensation",
+    "summary": "Chemical potential of a Bose gas, degeneracy temperature, Bose-Einstein condensation and its thermodynamics (old M.Sc. PHM-3002, Unit III, part 4).",
+    "kind": "scan-printed",
+    "credit": "Dr. Sudhir Kumar Gupta"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Physics/Sem1/PHMSMJ1006_Statistical-Mechanics/Unit-4/Lecture-16_Fluctuations-and-Gaussian-Distribution.pdf",
+   "s": 212332,
+   "h": "08a99a47290dd9364ddf0b3e1daf51486a873fdf6277fe7664be233da4f0c3ce",
+   "t": 1797047582,
+   "meta": {
+    "professor": "Sudhir Kumar Gupta",
+    "title": "Lecture 16 · Fluctuations: the Gaussian distribution",
+    "summary": "Probability of fluctuations in closed systems from entropy, and the Gaussian distribution for one and two variables (old M.Sc. PHM-3002, Unit IV, parts 1-2).",
+    "kind": "typed",
+    "credit": "Dr. Sudhir Kumar Gupta"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Physics/Sem1/PHMSMJ1006_Statistical-Mechanics/Unit-3/Lecture-17_Phase-Transitions.pdf",
+   "s": 275371,
+   "h": "6c9604d6ffb84827aa1c5567fd0b4f9f393b0365af0754d32d64fe4d6402159d",
+   "t": 1797047582,
+   "meta": {
+    "professor": "Sudhir Kumar Gupta",
+    "title": "Lecture 17 · Phase transitions",
+    "summary": "Order parameter, first- and second-order phase transitions and their thermodynamic treatment (old M.Sc. PHM-3002, Unit IV, part 3).",
+    "kind": "typed",
+    "credit": "Dr. Sudhir Kumar Gupta"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Physics/Sem1/PHMSMJ1006_Statistical-Mechanics/Unit-4/Lecture-18_Random-Walk-Einsteins-Theory.pdf",
+   "s": 611214,
+   "h": "281a870cbd368bda09cd28fc05cdb3369172c3c77e9ede9320d2b378f2c960a2",
+   "t": 1797047582,
+   "meta": {
+    "professor": "Sudhir Kumar Gupta",
+    "title": "Lecture 18 · The random-walk problem: Einstein's theory",
+    "summary": "One-dimensional random walk treated as a fluctuation problem, leading to the Gaussian distribution of displacement (old M.Sc. PHM-3002, Unit IV, part 4).",
+    "kind": "scan-printed",
+    "credit": "Dr. Sudhir Kumar Gupta"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem4/PHBSMJ4001_Classical-Mechanics/Complete-Notes/Class-Notes_Classical-Mechanics-Units-1-and-2.pdf",
+   "s": 9161536,
+   "h": "b53216b78e3bb38d2ea09e417091914cc87c913268fdbae517104cacd5159724",
+   "t": 1797047582,
+   "meta": {
+    "professor": "Sudhir Kumar Gupta",
+    "title": "Handwritten notes · Classical Mechanics Units 1 and 2",
+    "summary": "Scanned handwritten notes: coordinate systems and frames of reference, Newton's laws, calculus of variations, Hamilton's principle, Lagrangian and Hamiltonian formulation with conservation laws.",
+    "kind": "scan-handwritten",
+    "credit": "Dr. Sudhir Kumar Gupta"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem7/PHBSMJ7001_Electrodynamics/Syllabus/PHBSMJ7001_Syllabus_2026-27.pdf",
+   "s": 80392,
+   "h": "20198ba9e38db17455b36a5e4d16bd0ccbf464408603439b08186b3bd7fcaf65",
+   "t": 1797047582,
+   "meta": {
+    "title": "Syllabus · PHBSMJ7001 Electrodynamics (FYUP, 2026-27)",
+    "summary": "Official FYUP syllabus of B.Sc. VII Electrodynamics PHBSMJ7001: conservation laws, EM waves, bounded media, wave guides and radiation.",
+    "kind": "typed",
+    "credit": "Dr. Sudhir Kumar Gupta"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem7/PHBSMJ7001_Electrodynamics/Syllabus/PHBSMJ7001_Syllabus_2025-26.pdf",
+   "s": 64962,
+   "h": "522f2bb2ae82da12ef17553d4fa71fe5aeba7e582f700e79406a730a9c1a6b45",
+   "t": 1797047582,
+   "meta": {
+    "title": "Syllabus · PHBSMJ7001 Electrodynamics (FYUP, 2025-26)",
+    "summary": "FYUP syllabus (2025-26) of B.Sc. VII Classical Electrodynamics PHBSMJ7101/PHBSMJ7001, covariant formulation and EM wave units.",
+    "kind": "typed",
+    "credit": "Dr. Sudhir Kumar Gupta"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Physics/Electives/PHMSMJ2E33_Quantum-Field-Theory/Syllabus/PHM3034_Syllabus_2025-26.pdf",
+   "s": 103662,
+   "h": "8ddc7c95c6b011765526c1d08e541922fa7edd283f75f1ef536ef9d7e6578229",
+   "t": 1797047582,
+   "meta": {
+    "source": "AMU website (official) — Department of Physics faculty profi",
+    "professor": "Sudhir Kumar Gupta",
+    "title": "PHM3034 Quantum Field Theory — syllabus 2025-26",
+    "summary": "Syllabus of Quantum Field Theory (PHM-3034, M.Sc. Physics III semester, 4 credits): path-integral formulation, path-integral quantization of scalar, Dirac and electromagnetic fields (Faddeev-Popov, Ward identities, LSZ),",
+    "kind": "typed",
+    "year": "2025-26",
+    "credit": "Dr. Sudhir Kumar Gupta"
+   }
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "20261212-040157-amu-mathematics-dr-musavvir-ali-held",
+ "created": "2026-12-12T04:01:56+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Musavvir Ali",
+  "note": "Study material that Dr. Musavvir Ali (Department of Mathematics, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/1128249665_10055793.pdf, https://api.amu.ac.in/storage/file/study_material/1937426465_10055793.pdf, https://api.amu.ac.in/storage/file/study_material/1295112461_10055793.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Sc. (Hons.) Mathematics (programme id bsc-maths, folder Faculty-of-Science/BSc-Mathematics, 8 semesters); M.Sc. Mathematics (M.A./M.Sc.) (programme id msc-maths, folder Faculty-of-Science/MSc-Mathematics, 2 semesters); M.Sc. Mathematics (M.A./M.Sc., two-year CBCS, older scheme) (programme id msc-maths-cbcs, folder Faculty-of-Science/MSc-Mathematics, 4 semesters). Today's M.Sc. Mathematics (M.A./M.Sc.) is one year; for old two-year M.A./M.Sc. material (its semesters I-IV), use the M.Sc. course that teaches the same topic, else the 4th-year (Sem7 or Sem8) B.Sc. (Hons.) course that does (the fourth year took over the old M.Sc. first year), never a Sem1-Sem6 course unless no M.Sc. or 4th-year course teaches the topic: then the B.Sc. (Hons.) course that does, saying in the reason that it was old M.A./M.Sc. material. Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem6/MMBSMJ6002_Complex-Analysis/Complete-Notes/Class-Notes_Complex-Numbers_1.pdf",
+   "s": 2189781,
+   "h": "fd8dd0472b2dae40d0719df81352f2a01715339a7275fab914401f8df8659656",
+   "t": 1797048116,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Musavvir Ali",
+    "title": "Open elective lecture notes 1",
+    "summary": "Handwritten lecture notes (first part) of the teacher's open-elective course in mathematics.",
+    "kind": "scan-handwritten",
+    "credit": "Dr. Musavvir Ali"
+   }
+  }
+ ]
+}

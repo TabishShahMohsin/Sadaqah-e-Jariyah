@@ -1,0 +1,325 @@
+{
+ "id": "20261212-035106-amu-bio-chemistry-life-sciences-dr-moham",
+ "created": "2026-12-12T03:51:06+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Mohammad Furkan",
+  "note": "Study material that Dr. Mohammad Furkan (Department of Bio-chemistry (Life Sciences), AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/1160711483_10078710.pdf, https://api.amu.ac.in/storage/file/study_material/1320763041_10078710.pdf, https://api.amu.ac.in/storage/file/study_material/1785184128_10078710.pptx). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Sc. (Hons.) Biochemistry (programme id bsc-biochem, folder Faculty-of-Life-Sciences/BSc-Biochemistry, 8 semesters); M.Sc. Biochemistry (programme id msc-biochem, folder Faculty-of-Life-Sciences/MSc-Biochemistry, 4 semesters). Only today's schemes are on the site; old-scheme material passes to today's course that teaches the same subject, as departments do when a scheme changes. For old M.A./M.Sc. material: the M.Sc. course that teaches the topic, else the 4th-year (Sem7 or Sem8) B.Sc. (Hons.) course that does, else the B.Sc. (Hons.) course that does (say in the reason that it was old M.A./M.Sc. material). Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biochemistry/Sem2/BCM2003_Advanced-Enzymology/Unit-2/Class-Notes_Unit-2_Enzyme-Kinetics-and-Allosteric-Enzymes.pdf",
+   "s": 9751413,
+   "h": "7528db580e436f84c1a621c4a697a87bb89bd82adc3a7656057b3eceee8c7fdf",
+   "t": 1797047466,
+   "meta": {
+    "author": "Ikran Khan",
+    "professor": "Mohammad Furkan",
+    "title": "Unit 2 notes · Multi-substrate kinetics and allosteric enzymes",
+    "summary": "Handwritten notes on multi-substrate (bi-bi, ping-pong) reaction kinetics and on allosteric and isoenzyme concepts.",
+    "kind": "scan",
+    "credit": "Dr. Mohammad Furkan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Biochemistry/Sem1/BCBLMJ1001_Biomolecules/Complete-Notes/Lecture-Slides_Protein-Structure-and-Function.pdf",
+   "s": 6313394,
+   "h": "3ea8e91c0037e4dee67d43a667c8ea18cc61731d5851a78deddc66e823d8f20a",
+   "t": 1797047466,
+   "meta": {
+    "source": "AMU website (official) — faculty profile",
+    "professor": "Dr. Mohammad Furkan",
+    "title": "Lecture slides · Protein structure and function (amino acids and proteins)",
+    "summary": "111-slide presentation on amino acids and protein structure, function and classification, part of the Biomolecules course.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Furkan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Biochemistry/_Curriculum/BCBLMJ1001_Old-Syllabus_2018-19.pdf",
+   "s": 947071,
+   "h": "e1555a4a204aefa55eaec93b74a6afd38ffad42a38a23e6b5f7550e7e5844faa",
+   "t": 1797047466,
+   "meta": {
+    "source": "AMU website (official) — faculty profile",
+    "title": "B.Sc. (Biochemistry) syllabus 2018-19 (BCB codes)",
+    "summary": "Department of Biochemistry's 2018-19 B.Sc. (Biochemistry) syllabus booklet, all semester courses with the old BCB course codes.",
+    "kind": "typed",
+    "year": "2018-19",
+    "credit": "Dr. Mohammad Furkan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Biochemistry/Sem4/BCBLMJ4002_Clinical-Biochemistry/Unit-3/Class-Notes_Cardiac-Biomarkers.pdf",
+   "s": 96251,
+   "h": "c207e70f20509795e7b25670d5769591a169f1c56fa17cd0e93478b1ee6b6719",
+   "t": 1797047466,
+   "meta": {
+    "source": "AMU website (official) — faculty profile",
+    "professor": "Dr. Mohammad Furkan",
+    "title": "Unit 3 notes · Cardiac biomarkers",
+    "summary": "Notes on cardiac biomarkers — troponins, CK-MB, myoglobin, CK and LDH — used in diagnosing acute myocardial infarction.",
+    "kind": "typed",
+    "credit": "Dr. Mohammad Furkan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biochemistry/Sem2/BCM2003_Advanced-Enzymology/Unit-4/Lecture-Slides_Covalent-Modification-Zymogen-Isozyme-Clotting.pdf",
+   "s": 2000902,
+   "h": "90b04a8712363f9df913f47ccc48d1d635cf267804480c564fee51e6411e93d6",
+   "t": 1797047466,
+   "meta": {
+    "source": "amu.ac.in faculty profile (study material)",
+    "professor": "Mohammad Furkan",
+    "title": "Lecture slides · Covalent modification, zymogen activation, isoenzymes and clotting",
+    "summary": "Slides on allosteric vs Michaelis-Menten enzymes, reversible and irreversible covalent modification, zymogen activation, isoenzymes and blood-clotting cascade.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Furkan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Biochemistry/Sem1/BCBLMJ1002_Structure-and-Function-of-Cell/Unit-3/Lecture-Slides_Microfilaments.pdf",
+   "s": 1266076,
+   "h": "03bba16034c0b53ea06eaa78f9315503742fb7ff5ad283a6e7c1266db880aef5",
+   "t": 1797047466,
+   "meta": {
+    "source": "amu.ac.in faculty profile (study material)",
+    "professor": "Dr. Mohammad Furkan",
+    "title": "Lecture slides · Microfilaments",
+    "summary": "Slides on the structure, assembly and functions of actin microfilaments and their interaction with myosin in cell movement.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Furkan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Biochemistry/Sem1/BCBLMJ1002_Structure-and-Function-of-Cell/Unit-3/Lecture-Slides_Microtubules.pdf",
+   "s": 323357,
+   "h": "79b3156279d56374bb0e62eb3be71c63193480b16f294c8f9921798bd2763caf",
+   "t": 1797047466,
+   "meta": {
+    "source": "amu.ac.in faculty profile (study material)",
+    "professor": "Dr. Mohammad Furkan",
+    "title": "Lecture slides · Cytoskeleton and microtubules",
+    "summary": "Slides introducing the cytoskeleton and covering microtubule assembly and disassembly from tubulin dimers and their cellular roles.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Furkan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Biochemistry/Sem2/BCBLMJ2002_Virology/Unit-4/Lecture-Slides_Dengue-Virus.pdf",
+   "s": 539819,
+   "h": "b6a90415eed976824f8fb8b0328a2c765ecfc11870aca630a9a2fe6e093729e9",
+   "t": 1797047466,
+   "meta": {
+    "source": "amu.ac.in faculty profile (study material)",
+    "professor": "Mohammad Furkan",
+    "title": "Lecture slides · Dengue virus",
+    "summary": "Slides on the dengue virus (Flaviviridae, RNA, icosahedral), its Aedes vectors, transmission and NS1 antigen detection.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Furkan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Biochemistry/Sem3/BCBLMJ3001_Enzymology/Unit-3/Class-Notes_Enzyme-Kinetics_Unit-3.pdf",
+   "s": 27923793,
+   "h": "5af5e70735dedf2bfbc543f7270521572a520e9845b5bcfe9ca5f8af2a970851",
+   "t": 1797047466,
+   "meta": {
+    "title": "Handwritten notes · Kinetics of zero- and first-order reactions",
+    "summary": "Handwritten notes on enzyme kinetics: order of reaction, zero- and first-order rate equations and graphs of velocity against substrate concentration.",
+    "kind": "scan-handwritten",
+    "credit": "Dr. Mohammad Furkan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biochemistry/Sem2/BCM2003_Advanced-Enzymology/Unit-4/Lecture-Slides_Enzyme-Regulation.pdf",
+   "s": 3221452,
+   "h": "3ba9f9d3220b552b0c6b4a0bff9294c602e7bd87680282517fa5acad8df63095",
+   "t": 1797047466,
+   "meta": {
+    "professor": "Mohammad Furkan",
+    "title": "Lecture slides · Regulation of Enzymatic Activity",
+    "summary": "Slide deck on the five ways enzymatic activity is regulated: allosteric control, isozymes, covalent modification, proteolytic activation of zymogens and control of enzyme amount.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Furkan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Biochemistry/Sem2/BCBLMJ2002_Virology/Unit-4/Lecture-Slides_Herpes.pdf",
+   "s": 1212912,
+   "h": "169ae37af97fcebdddaf5b78632772e1d83600868c78bdeee768e3dfe9525130",
+   "t": 1797047466,
+   "meta": {
+    "professor": "Mohammad Furkan",
+    "title": "Lecture slides · Herpesvirus",
+    "summary": "Slides on herpes simplex virus: structure, HSV-1 and HSV-2 infections, herpes encephalitis and keratitis, and herpesvirus-associated diseases (dermatropic viral diseases).",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Furkan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biochemistry/Sem2/BCM2003_Advanced-Enzymology/Unit-4/Z_Resource_Hill-Equation-Interactive-Graph.pdf",
+   "s": 115126,
+   "h": "7299f31ca45d2c03dbff384a79f14285b812f4fbdb0319054dd1753e238dd6fd",
+   "t": 1797047466,
+   "meta": {
+    "professor": "Mohammad Furkan",
+    "title": "Hill equation interactive graph (link sheet)",
+    "summary": "One-page typed note giving the web link to an online Hill equation interactive graph calculator, used for the Hill plot in enzyme regulation.",
+    "kind": "typed",
+    "credit": "Dr. Mohammad Furkan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Biochemistry/Sem2/BCBLMJ2002_Virology/Unit-4/Lecture-Slides_Influenza_2.pdf",
+   "s": 96163,
+   "h": "b050717082ab524294520b326246ff531f06cc11cbe9c7757670fff5394e6d30",
+   "t": 1797047466,
+   "meta": {
+    "professor": "Mohammad Furkan",
+    "title": "Lecture slides · Influenza Virus",
+    "summary": "Three slides on influenza virus: transmission, orthomyxoviridae family, 8 ssRNA segments, hemagglutinin and neuraminidase spikes, and types A, B and C.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Furkan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Biochemistry/Sem3/BCBLMJ3001_Enzymology/Unit-1/Lecture-Slides_Introduction-to-Enzymes_2.pdf",
+   "s": 1117754,
+   "h": "dd3c52b696676d56b1a6a78adfa6a535fe5c31c5b877bd7c0d79e1eddae121b4",
+   "t": 1797047466,
+   "meta": {
+    "professor": "Mohammad Furkan",
+    "title": "Lecture slides · Introduction to Enzymes: definition, nature and interaction with substrat",
+    "summary": "Slides introducing enzymes: definition as biological catalysts, proteinaceous nature, lowering of activation energy, specificity and mode of enzyme action.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Furkan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Biochemistry/Sem4/BCBLMJ4001_Metabolism/Unit-3/Notes_Serum-Lipoproteins-and-Lipid-Profile_2025-26.pdf",
+   "s": 442012,
+   "h": "9e7d4764174ec7c9864356cb118e6717913da00b329fab33dbd127e922c0322e",
+   "t": 1797047466,
+   "meta": {
+    "professor": "Mohammad Furkan",
+    "title": "Unit 3 notes · Serum lipoproteins and lipid profile",
+    "summary": "Cholesterol, lipid profile values, chylomicrons, VLDL, LDL and HDL and their link to coronary heart disease.",
+    "kind": "typed",
+    "year": "2025-26",
+    "credit": "Dr. Mohammad Furkan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Biochemistry/Sem2/BCBLMJ2002_Virology/Unit-3/Lecture-Slides_Detection-of-Viruses.pdf",
+   "s": 921435,
+   "h": "c368ab3e4233fd64111ecb7ebf7ecb1a9bc4470ba0a9fec37cef5d42f12fd506",
+   "t": 1797047466,
+   "meta": {
+    "professor": "Mohammad Furkan",
+    "title": "Lecture slides · Detection of viruses",
+    "summary": "Cultivation and detection of viruses in fertilized hen eggs, tissue culture and cytopathic effects.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Furkan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Biochemistry/Sem2/BCBLMJ2002_Virology/Unit-1/Lecture-Slides_Virus-Definition-and-Structure.pdf",
+   "s": 2440830,
+   "h": "a5bc99aa0d4750d19f39e432ca230f5d4d91c8b42e0408aee51ad1f6df86a622",
+   "t": 1797047466,
+   "meta": {
+    "professor": "Mohammad Furkan",
+    "title": "Lecture 1 · Virus definition, structure and shape",
+    "summary": "What a virus is, its nucleic acid and protein structure, bacteriophage, influenza and corona virus morphology and symmetry.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Furkan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Biochemistry/Sem2/BCBLMJ2002_Virology/Unit-2/Lecture-Slides_Virus-Replication.pdf",
+   "s": 2830005,
+   "h": "9dadb65a187d3c018b14c45f718fb65b7725bcba3d3aa758e82fa61c022deba7",
+   "t": 1797047466,
+   "meta": {
+    "professor": "Mohammad Furkan",
+    "title": "Lecture slides · Replication of viruses",
+    "summary": "Replication of bacteriophages and of DNA and RNA viruses: attachment, entry, replication and release.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Furkan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Biochemistry/Sem2/BCBLMJ2002_Virology/Unit-1/Lecture-Slides_Viroids-and-Virusoids.pdf",
+   "s": 145440,
+   "h": "5f1d0802c3b1cfc04a95de0e22bd3435583e235c04187734104c8d217000504f",
+   "t": 1797047466,
+   "meta": {
+    "professor": "Mohammad Furkan",
+    "title": "Lecture slides · Viroids and virusoids",
+    "summary": "Viroids and virusoids: discovery, RNA structure, replication and the plant diseases they cause.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Furkan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Biochemistry/Sem2/BCBLMJ2002_Virology/Unit-4/Lecture-Slides_Yellow-Fever.pdf",
+   "s": 297035,
+   "h": "167f79c9a2f4fdd5a7b545f5a510484a754623f39034e579bf46bdee25206d07",
+   "t": 1797047466,
+   "meta": {
+    "professor": "Mohammad Furkan",
+    "title": "Lecture slides · Yellow fever virus",
+    "summary": "Yellow fever virus: Flavivirus classification, virion structure, transmission by Aedes aegypti and disease.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Furkan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Biochemistry/Sem1/BCBLMJ1001_Biomolecules/Unit-3/Lecture-Slides_Lipids-and-Fatty-Acids.pdf",
+   "s": 2107359,
+   "h": "860dff196638dfbcd6d28c9664a16a80f13a2834064f7314e5d24bc089defb92",
+   "t": 1797047466,
+   "meta": {
+    "professor": "Dr. Mohammad Furkan",
+    "title": "Lecture slides · Lipids and fatty acids",
+    "summary": "Definition and classes of lipids, fatty acid structure, solubility and melting point, saturated and unsaturated chains.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Furkan"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Life-Sciences/MSc-Biochemistry/_Curriculum/Official/MSc_Biochemistry_Syllabus.pdf",
+   "meta": {
+    "credit": "AMU website (official), Dr. Mohammad Furkan",
+    "aka": [
+     "M.Sc. (Biochemistry) Syllabus.pdf"
+    ]
+   }
+  }
+ ]
+}

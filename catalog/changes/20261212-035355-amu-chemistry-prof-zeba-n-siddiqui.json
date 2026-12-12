@@ -1,0 +1,193 @@
+{
+ "id": "20261212-035355-amu-chemistry-prof-zeba-n-siddiqui",
+ "created": "2026-12-12T03:53:55+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Prof. Zeba N. Siddiqui",
+  "note": "Study material that Prof. Zeba N. Siddiqui (Department of Chemistry, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/99999028.pdf, https://api.amu.ac.in/storage/file/study_material/100007104.pdf, https://api.amu.ac.in/storage/file/study_material/100007109.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Sc. (Hons.) Chemistry (programme id bsc-chem, folder Faculty-of-Science/BSc-Chemistry, 8 semesters); M.Sc. Chemistry (one year) (programme id msc-chem, folder Faculty-of-Science/MSc-Chemistry, 2 semesters). Only today's schemes are on the site; old-scheme material passes to today's course that teaches the same subject, as departments do when a scheme changes. For old M.A./M.Sc. material: the M.Sc. course that teaches the topic, else the 4th-year (Sem7 or Sem8) B.Sc. (Hons.) course that does, else the B.Sc. (Hons.) course that does (say in the reason that it was old M.A./M.Sc. material). Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Chemistry/Sem4/CHBSMJ4001_Heterocycles-Biomolecules-Chemical-Kinetics-and-Equilibria/Unit-2/Class-Notes_Biosynthesis-of-Amino-Acids.pdf",
+   "s": 1047677,
+   "h": "e0c20eaca8b73b4bf5504540827ee28d543918ec0a4285513e8d0638d001fa4f",
+   "t": 1797047635,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Zeba N. Siddiqui",
+    "title": "Biosynthesis of amino acids",
+    "summary": "Notes on amino acid biosynthetic pathways grouped by metabolic precursor (glycolysis, citric acid cycle, pentose phosphate pathway).",
+    "kind": "typed",
+    "credit": "Prof. Zeba N. Siddiqui"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Chemistry/Electives/CHMSMJ2E31_Organic-Synthesis-II/Unit-1/Class-Notes_Unit-1_2020-21.pdf",
+   "s": 18599410,
+   "h": "762c1e3259ee73361e015107faacb4ca4c7ecc562d73dde7f16c7356c087b4a9",
+   "t": 1797047635,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Zeba N. Siddiqui",
+    "title": "Unit 1 notes · Disconnection approach (part 1: regioselective enolate formation)",
+    "summary": "Handwritten notes of 20/4/2020 on regioselective alkylation of unsymmetrical ketones and kinetic vs thermodynamic enolates, with DCC/umpolung reagent work.",
+    "kind": "scan",
+    "credit": "Prof. Zeba N. Siddiqui"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Chemistry/Electives/CHMSMJ2E31_Organic-Synthesis-II/Unit-3/Class-Notes_3-4-Diphenyl-3-hydroxy-butan-2-one_2020-21.pdf",
+   "s": 10788081,
+   "h": "f722c6bff4b303a4be98a3c8fc064fd126ec4f3fe542f54114cbd24a4ccbfc09",
+   "t": 1797047635,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Zeba N. Siddiqui",
+    "title": "Retrosynthetic analysis · 3,4-diphenyl-3-hydroxy-butan-2-one",
+    "summary": "Handwritten notes (22/4/2020) giving the retro-analysis and synthesis of 3,4-diphenyl-3-hydroxy-butan-2-one using acetylene/benzyl phenyl ketone umpolung.",
+    "kind": "scan",
+    "credit": "Prof. Zeba N. Siddiqui"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Chemistry/Electives/CHMSMJ2E31_Organic-Synthesis-II/Unit-3/Class-Notes_Disconnection_2-Chloroethylpiperidine_2020-21.pdf",
+   "s": 6091265,
+   "h": "b7d817e953154df079eadc07163413f90cbdeed0d0e1f2862b514d4dc1c61b11",
+   "t": 1797047635,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Zeba N. Siddiqui",
+    "title": "Retrosynthetic analysis · 2-chloroethylpiperidine",
+    "summary": "Handwritten notes (23/4/2020) on the retro-analysis and synthesis of 2-chloroethylpiperidine via C-N disconnection and ring opening.",
+    "kind": "scan",
+    "credit": "Prof. Zeba N. Siddiqui"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Chemistry/Electives/CHMSMJ2E31_Organic-Synthesis-II/Unit-3/Class-Notes_Citral_2020-21.pdf",
+   "s": 11013744,
+   "h": "55ac7bdbdc00cdbc3f1a0273655fcf274cb31df7b177a28af2c177db289f059e",
+   "t": 1797047635,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Zeba N. Siddiqui",
+    "title": "Retrosynthetic analysis · Citral",
+    "summary": "Handwritten notes (23/4/2020) with retro-analysis of citral and its synthesis from acetone and acetylene.",
+    "kind": "scan",
+    "credit": "Prof. Zeba N. Siddiqui"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Chemistry/Electives/CHMSMJ2E31_Organic-Synthesis-II/Unit-3/Class-Notes_Multistriatin_2020-21.pdf",
+   "s": 13342650,
+   "h": "738af2c9431a6eb5532c7d5bc1091c89fd77653646fb89fc83cea7faa7261120",
+   "t": 1797047635,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Zeba N. Siddiqui",
+    "title": "Retrosynthetic analysis · Multistriatin",
+    "summary": "Handwritten notes (24/4/2020) on the stereochemical retro-analysis of multistriatin, an elm bark beetle pheromone.",
+    "kind": "scan-handwritten",
+    "credit": "Prof. Zeba N. Siddiqui"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Chemistry/Electives/CHMSMJ2E31_Organic-Synthesis-II/Unit-1/Class-Notes_Unit-1_2020-21_Fmoc.pdf",
+   "s": 4920861,
+   "h": "21db494dcb597345b1ac2f2a920cd9376095753c90b99a6845dd3506a93ac4b9",
+   "t": 1797047635,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Zeba N. Siddiqui",
+    "title": "Unit 1 notes · Protection of the amino group",
+    "summary": "Handwritten notes (6/4/2020) on protecting amines, starting with carbamates such as the Fmoc group and its cleavage.",
+    "kind": "scan",
+    "credit": "Prof. Zeba N. Siddiqui"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Chemistry/Sem4/CHBSMJ4001_Heterocycles-Biomolecules-Chemical-Kinetics-and-Equilibria/Unit-2/Class-Notes_Terminal-Analysis-of-Peptides.pdf",
+   "s": 206940,
+   "h": "ce91cd79bacee1fba02133d09fa3dd85ad7ee547592b3516d8a6e1b393446f0e",
+   "t": 1797047635,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Zeba N. Siddiqui",
+    "title": "Unit 2 notes · C-terminal analysis of peptides",
+    "summary": "Handwritten notes (20/4/2020) on C-terminal amino acid identification by carboxypeptidase hydrolysis.",
+    "kind": "scan-handwritten",
+    "credit": "Prof. Zeba N. Siddiqui"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Chemistry/Sem4/CHBSMJ4001_Heterocycles-Biomolecules-Chemical-Kinetics-and-Equilibria/Unit-2/Class-Notes_Unit-2_2020-21_Structure-of-Peptides-and-Proteins.pdf",
+   "s": 11620282,
+   "h": "03740efac797a87b4838754dd288c1adf1d959e026a94d91bab971b0af35d1d3",
+   "t": 1797047635,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Zeba N. Siddiqui",
+    "title": "Unit 2 notes · Structure and nomenclature of peptides and proteins",
+    "summary": "Handwritten notes (14/4/2020) on peptide bond formation, nomenclature and the polymeric structure of peptides and proteins.",
+    "kind": "scan",
+    "credit": "Prof. Zeba N. Siddiqui"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Chemistry/Sem4/CHBSMJ4001_Heterocycles-Biomolecules-Chemical-Kinetics-and-Equilibria/Unit-2/Class-Notes_Unit-2_2020-21_Classification-of-Proteins.pdf",
+   "s": 23632135,
+   "h": "192073bf9e815c6922c4a36687c0a305ac592353916af0c933241d7bc24bb979",
+   "t": 1797047635,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Zeba N. Siddiqui",
+    "title": "Unit 2 notes · Classification of proteins",
+    "summary": "Handwritten notes (16/4/2020) classifying proteins by chemical composition, shape and function (simple vs conjugated proteins).",
+    "kind": "scan",
+    "credit": "Prof. Zeba N. Siddiqui"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Chemistry/Electives/CHMSMJ2E31_Organic-Synthesis-II/Unit-3/Class-Notes_alpha-Terpineol_2020-21.pdf",
+   "s": 154245,
+   "h": "82da946ef5e7bd49eb7142070e8412a7f4b242f89072b4216ff1b0f4d439a6ad",
+   "t": 1797047635,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Zeba N. Siddiqui",
+    "title": "Retrosynthetic analysis · α-terpineol",
+    "summary": "Handwritten notes (25/4/2020) giving the analysis and Grignard-based synthesis of α-terpineol.",
+    "kind": "scan",
+    "credit": "Prof. Zeba N. Siddiqui"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Chemistry/Sem4/CHBSMJ4001_Heterocycles-Biomolecules-Chemical-Kinetics-and-Equilibria/Unit-2/Class-Notes_Unit-2_2020-21_Resolution-of-Amino-Acids.pdf",
+   "s": 5316620,
+   "h": "9cfaf506e993e42dc1125c7da242218aa1c699059b090f09bc1b4ef46ee4dbda",
+   "t": 1797047635,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Zeba N. Siddiqui",
+    "title": "Unit 2 notes · Resolution of amino acids",
+    "summary": "Handwritten notes (4/4/2020) on chemical, enzymatic and chromatographic resolution of racemic amino acids.",
+    "kind": "scan-handwritten",
+    "credit": "Prof. Zeba N. Siddiqui"
+   }
+  }
+ ]
+}

@@ -1,0 +1,129 @@
+{
+ "id": "20261212-035240-amu-physics-dr-haider-hasan-jafri",
+ "created": "2026-12-12T03:52:40+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Haider Hasan Jafri",
+  "note": "Study material that Dr. Haider Hasan Jafri (Department of Physics, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/100009298.pdf, https://api.amu.ac.in/storage/file/study_material/100009299.pdf, https://api.amu.ac.in/storage/file/study_material/99998424.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Sc. (Hons.) Physics (programme id bsc-physics, folder Faculty-of-Science/BSc-Physics, 8 semesters); M.Sc. Physics (one year) (programme id msc-physics, folder Faculty-of-Science/MSc-Physics, 2 semesters). Only today's schemes are on the site; old-scheme material passes to today's course that teaches the same subject, as departments do when a scheme changes. For old M.A./M.Sc. material: the M.Sc. course that teaches the topic, else the 4th-year (Sem7 or Sem8) B.Sc. (Hons.) course that does, else the B.Sc. (Hons.) course that does (say in the reason that it was old M.A./M.Sc. material). Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem4/PHBSMJ4001_Classical-Mechanics/PYQs-and-Assignments/Z_Assignment-1_2019-20_Classical-Dynamics.pdf",
+   "s": 105703,
+   "h": "572e113c854506bf6ca6c96cd4f4b042e2eb81ae9686220ed6d5676f8117e001",
+   "t": 1797047560,
+   "meta": {
+    "professor": "Haider Hasan Jafri",
+    "title": "Assignment 1 · Classical Dynamics",
+    "summary": "Three problems on Hamilton's principle and Lagrange's equations, Poisson brackets of angular momentum, and projectile motion.",
+    "kind": "typed",
+    "year": "2019-20",
+    "credit": "Dr. Haider Hasan Jafri"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem4/PHBSMJ4001_Classical-Mechanics/PYQs-and-Assignments/Z_Assignment-2_2019-20_Classical-Dynamics.pdf",
+   "s": 102946,
+   "h": "09f65a0dac5522861fac9c5f1f09529d2101142e3879182faec580c8efa676f2",
+   "t": 1797047560,
+   "meta": {
+    "professor": "Haider Hasan Jafri",
+    "title": "Assignment 2 · Classical Dynamics",
+    "summary": "Problems on relativistic momentum, time dilation of unstable particles, and Lorentz invariance of the wave operator.",
+    "kind": "typed",
+    "year": "2019-20",
+    "credit": "Dr. Haider Hasan Jafri"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem5/PHBSXO5004_Introduction-to-Relativity/Complete-Notes/Class-Notes_Special-Theory-of-Relativity_2019-20.pdf",
+   "s": 295050,
+   "h": "9a84b2361a19da503e4b7bd436a06c7d3e7def15c173f1e79c1ba2eac8015969",
+   "t": 1797047560,
+   "meta": {
+    "professor": "Haider Hasan Jafri",
+    "title": "Class notes · Special Theory of Relativity",
+    "summary": "Typed lecture notes on events, frames, Lorentz transformations and relativistic kinematics from the Classical Dynamics course.",
+    "kind": "typed",
+    "year": "2019-20",
+    "credit": "Dr. Haider Hasan Jafri"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem4/PHBSMJ4001_Classical-Mechanics/Complete-Notes/Class-Notes_Relativistic-Electrodynamics_2019-20.pdf",
+   "s": 461058,
+   "h": "7036615ef6c995a5cfe316b566ef5546c5900b2db9a4a99958e47fb29751e785",
+   "t": 1797047560,
+   "meta": {
+    "professor": "Haider Hasan Jafri",
+    "title": "Class notes · Relativistic Electrodynamics",
+    "summary": "Typed notes on transformation of electric and magnetic fields, invariance of charge and electromagnetic field tensor.",
+    "kind": "typed",
+    "year": "2019-20",
+    "credit": "Dr. Haider Hasan Jafri"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem5/PHBSMJ5001_Introduction-to-Quantum-Mechanics/Unit-1/Unit-1_Mathematical-Tools-and-Postulates-of-Quantum-Mechanics.pdf",
+   "s": 981123,
+   "h": "2ef2b77c324ce8476ee50dad4cfbc8291fc748f45c0382311687def3b9df4b9a",
+   "t": 1797047560,
+   "meta": {
+    "professor": "Haider Hasan Jafri",
+    "title": "Unit 1 notes · Mathematical tools and postulates of Quantum Mechanics",
+    "summary": "Unit 1 notes: Hilbert space, operators, bra-ket notation, postulates and the Gaussian wave packet.",
+    "kind": "typed",
+    "credit": "Dr. Haider Hasan Jafri"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem6/PHBSXO6003_Quantum-Computation/Complete-Notes/Class-Notes_Quantum-Computation.pdf",
+   "s": 1431709,
+   "h": "e897df47d58578ced351e1988df0597f32a2a769e77099b6360e5dcde68bbcd3",
+   "t": 1797047560,
+   "meta": {
+    "professor": "Haider Hasan Jafri",
+    "title": "Notes · Quantum Computation",
+    "summary": "Full-length notes on vector spaces, qubits and reversible/quantum gates (single-qubit, CNOT, Hadamard).",
+    "kind": "typed",
+    "credit": "Dr. Haider Hasan Jafri"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem5/PHBSMJ5001_Introduction-to-Quantum-Mechanics/Unit-3/Unit-3_Quantum-Theory-of-Hydrogen-Atom.pdf",
+   "s": 290269,
+   "h": "7126ee373a3aa650a299df10d02afdcea5372f34a9713cbe6d6cf205052872d2",
+   "t": 1797047560,
+   "meta": {
+    "professor": "Haider Hasan Jafri",
+    "title": "Unit 3 notes · Quantum theory of the hydrogen atom",
+    "summary": "Angular momentum operators in spherical coordinates, separation of variables and the hydrogen atom spectrum.",
+    "kind": "typed",
+    "credit": "Dr. Haider Hasan Jafri"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem5/PHBSMJ5001_Introduction-to-Quantum-Mechanics/Unit-2/Unit-2_Tunnelling-Finite-Square-Well-and-Harmonic-Oscillator.pdf",
+   "s": 328703,
+   "h": "7842d2d81a74616adbfd59092ab6f98bbb1d3aec428c19f62de6256e5a7e36c8",
+   "t": 1797047560,
+   "meta": {
+    "professor": "Haider Hasan Jafri",
+    "title": "Unit 2 notes · Tunnelling, finite square well and harmonic oscillator",
+    "summary": "Potential step, barrier and tunnelling, infinite and finite square wells, and the harmonic oscillator.",
+    "kind": "typed",
+    "credit": "Dr. Haider Hasan Jafri"
+   }
+  }
+ ]
+}

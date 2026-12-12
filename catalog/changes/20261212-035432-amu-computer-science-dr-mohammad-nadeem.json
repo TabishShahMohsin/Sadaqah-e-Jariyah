@@ -1,0 +1,1400 @@
+{
+ "id": "20261212-035432-amu-computer-science-dr-mohammad-nadeem",
+ "created": "2026-12-12T03:54:32+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Mohammad Nadeem",
+  "note": "Study material that Dr. Mohammad Nadeem (Department of Computer Science, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/4883.pdf, https://api.amu.ac.in/storage/file/study_material/2907.pdf, https://api.amu.ac.in/storage/file/study_material/2868.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: MCA Master of Computer Applications (programme id mca, folder Faculty-of-Science/MCA, 4 semesters); B.Sc. (Hons.) Computer Science and Applications (programme id bsc-csa, folder Faculty-of-Science/BCA, 8 semesters). Only today's schemes are on the site; old-scheme material passes to today's course that teaches the same subject, as departments do when a scheme changes. For old M.A./M.Sc. material: the M.Sc. course that teaches the topic, else the 4th-year (Sem7 or Sem8) B.Sc. (Hons.) course that does, else the B.Sc. (Hons.) course that does (say in the reason that it was old M.A./M.Sc. material). Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1003_Database-Management-System/PYQs-and-Assignments/Z_Test-Answers_2017-18.pdf",
+   "s": 6682,
+   "h": "8fde2adacacdada881a2e040a9dc1e5bbfac0c4042caec861a85b321a0abbc35",
+   "t": 1797047672,
+   "meta": {
+    "professor": "Mohammad Nadeem",
+    "title": "DBMS test (MCA II semester) · answer key",
+    "summary": "Answer key (MCQ choices) for a Database Management Systems class test held on 3 March 2017.",
+    "kind": "typed",
+    "year": "2017-18",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem1/CABSMJ1002_Introduction-to-CS-and-IT/Unit-2/Lecture-Slides_Cellular-Technology.pdf",
+   "s": 72724,
+   "h": "a21e1de8cd18d3f4b9b6ef3e9a98e0973a0ea219a4f3473247819a4623534759",
+   "t": 1797047672,
+   "meta": {
+    "professor": "Mohammad Nadeem",
+    "title": "Cellular Technology",
+    "summary": "Slides on cellular technology: cells, frequency reuse, base stations and mobile networks.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem1/CABSMJ1002_Introduction-to-CS-and-IT/Unit-2/Lecture-Slides_Electronic-Mail.pdf",
+   "s": 52861,
+   "h": "280448bf162f98348f1412b2224efa6604d537c694249980c142a4a7affb6080",
+   "t": 1797047672,
+   "meta": {
+    "professor": "Mohammad Nadeem",
+    "title": "Electronic Mail",
+    "summary": "Slides on email: web-based vs client-based email, store-and-forward model and mail clients.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem1/CABSMJ1002_Introduction-to-CS-and-IT/Syllabus/CCB161_Old-Syllabus.pdf",
+   "s": 29388,
+   "h": "2dbe38cd5f0ac1f2e579e5d27757acec5068889084a9cdeab586857dc57adbde",
+   "t": 1797047672,
+   "meta": {
+    "title": "Fundamentals of Information Technology — old syllabus (CCB-161)",
+    "summary": "Old syllabus of B.Sc.(Hons.) Computer Applications first-semester Fundamentals of Information Technology (CCB-161) with four units.",
+    "kind": "typed",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem1/CABSMJ1002_Introduction-to-CS-and-IT/Unit-2/Lecture-Slides_Information-and-Communication-Technology.pdf",
+   "s": 77234,
+   "h": "9c408e0c731313fbb879139c43ee412072d03afa97acf22ebbd86cdc490f280d",
+   "t": 1797047672,
+   "meta": {
+    "professor": "Mohammad Nadeem",
+    "title": "Information and Communication Technology (ICT)",
+    "summary": "Slides on ICT: forms of technology, computer networks (PAN, LAN, MAN, WAN) and services such as videoconferencing.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem1/CABSMJ1002_Introduction-to-CS-and-IT/Complete-Notes/Lecture-Slides_Multimedia-and-Utility-Software.pdf",
+   "s": 56164,
+   "h": "fe936323bfd2944a61ba007871dbdd392eef9c825d939c1e059709d7e6fba027",
+   "t": 1797047672,
+   "meta": {
+    "professor": "Mohammad Nadeem",
+    "title": "Multimedia and Utility Software",
+    "summary": "Slides on multimedia (images, audio, video) and utility software for handling media and files.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem1/CABSMJ1002_Introduction-to-CS-and-IT/Unit-1/Lecture-Slides_Operating-System.pdf",
+   "s": 101131,
+   "h": "199d156e1c741df4f5d26fdd1c4fd514df1e22d8f84f43a37c281db005ab2ccd",
+   "t": 1797047672,
+   "meta": {
+    "professor": "Mohammad Nadeem",
+    "title": "Operating System",
+    "summary": "Slides on operating systems: definition, functions and services, types and features.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem1/CABSMJ1002_Introduction-to-CS-and-IT/Unit-1/Lecture-Slides_Programming-Languages.pdf",
+   "s": 381604,
+   "h": "b019efc85636cc6cbfe2b66ea74ad57557ec84528e5ee3571b3ddd3aaeb2e1e3",
+   "t": 1797047672,
+   "meta": {
+    "professor": "Mohammad Nadeem",
+    "title": "Programming Language Theory and Concepts",
+    "summary": "Slides introducing programming languages: why they exist, levels and reasons for many languages.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem1/CABSMJ1002_Introduction-to-CS-and-IT/Unit-2/Lecture-Slides_Websites-and-Wikis.pdf",
+   "s": 73477,
+   "h": "d65261dae5dd2aaa0d8482b0ebb182d75f9d42eabd6f20c19ce17be6b32c5d55",
+   "t": 1797047672,
+   "meta": {
+    "professor": "Mohammad Nadeem",
+    "title": "Websites and Wikis",
+    "summary": "Slides on what a website is, types of websites and wikis, from the old BCA I-semester IT course.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem1/CABSMJ1002_Introduction-to-CS-and-IT/Unit-2/Lecture-Slides_Client-Server-and-Distributed-Computing.pdf",
+   "s": 109546,
+   "h": "94ced706d1fc6262cad92f5d26b42f0d082886ca337d067e473cb42eb4079ad7",
+   "t": 1797047672,
+   "meta": {
+    "professor": "Mohammad Nadeem",
+    "title": "Client-Server and Distributed Computing",
+    "summary": "Slides explaining client-server architecture and distributed computing, from the old BCA I-semester IT course.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem3/CABSMJ3001_Object-Oriented-Programming-using-Java/Unit-2/Notes_Java-Collection-Framework.pdf",
+   "s": 100755,
+   "h": "51647e78446f346336621845bc4a7128a37c0e14741b7f0fec49541766f08808",
+   "t": 1797047672,
+   "meta": {
+    "professor": "Mohammad Nadeem",
+    "title": "Java Collection Framework",
+    "summary": "Typed Java programs illustrating ArrayList, its methods and the rest of the collection framework.",
+    "kind": "typed",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem3/CABSMJ3001_Object-Oriented-Programming-using-Java/Unit-4/Notes_Java-GUI-Designing-AWT-and-Swing.pdf",
+   "s": 119896,
+   "h": "ae3da3ae5e108d038c465ca06c4133a2564b0c4f419c7efe278634fc7d9f480c",
+   "t": 1797047672,
+   "meta": {
+    "professor": "Mohammad Nadeem",
+    "title": "GUI designing using AWT and Swing",
+    "summary": "Typed Java programs building GUI components with AWT and Swing, a topic of Unit 4 (GUI designing using Java).",
+    "kind": "typed",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem3/CABSMJ3001_Object-Oriented-Programming-using-Java/PYQs-and-Assignments/Z_Assignment-1_2018-19_Java-Basics.pdf",
+   "s": 6466,
+   "h": "a3aef181c1f3b2a74abea9756b7d150337631bb73fa51f6bed7adb4830b3d7ba",
+   "t": 1797047672,
+   "meta": {
+    "professor": "Mohammad Nadeem",
+    "title": "Java Assignment 1 (due 08/09/2018)",
+    "summary": "Assignment sheet of introductory Java programs on basics, if-statements and loops.",
+    "kind": "typed",
+    "year": "2018-19",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem3/CABSMJ3001_Object-Oriented-Programming-using-Java/Unit-1/Notes_Java-Programs-1.pdf",
+   "s": 77621,
+   "h": "2c94f1e77b287775b12d94a5f9100eaac4d123a3d39c2b503f4c1c805d14a305",
+   "t": 1797047672,
+   "meta": {
+    "professor": "Mohammad Nadeem",
+    "title": "Java programs 1: classes and objects",
+    "summary": "Typed Java example programs on classes, multiple classes and object basics.",
+    "kind": "typed",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem3/CABSMJ3001_Object-Oriented-Programming-using-Java/Unit-2/Notes_Java-Programs-2.pdf",
+   "s": 64203,
+   "h": "becf05c7a143ddc7daae37bb8a5ae3ebdffbe074a5ddb5e61491cf981b7dcdec",
+   "t": 1797047672,
+   "meta": {
+    "professor": "Mohammad Nadeem",
+    "title": "Java programs 2: abstract classes and methods",
+    "summary": "Typed Java example programs on abstract classes and abstract methods.",
+    "kind": "typed",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem3/CABSMJ3001_Object-Oriented-Programming-using-Java/Unit-2/Notes_Java-Programs-3-Wrapper-Classes.pdf",
+   "s": 85828,
+   "h": "a7442ab09c68f5839de08e982b1b94abd7eb5903a0eb82fae206a4816920788a",
+   "t": 1797047672,
+   "meta": {
+    "professor": "Mohammad Nadeem",
+    "title": "Java programs 3: wrapper classes",
+    "summary": "Typed Java programs showing boxing, unboxing and wrapper class conversions, part of Unit 2 (wrapper classes).",
+    "kind": "typed",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem7/CABSMJ7002_Computer-Networks/PYQs-and-Assignments/Z_Assignment_Networking-Exercises_Solution_CCB-6P1.pdf",
+   "s": 143083,
+   "h": "c264920c20070f76b750d570daf9fc47054c50ef0630d240f92e8417798d1553",
+   "t": 1797047672,
+   "meta": {
+    "professor": "Mohammad Nadeem",
+    "title": "Networking exercises with answers (CCB-6P1)",
+    "summary": "Answers to the CCB-6P1 networking exercise sheet: network components, cables, NICs, LAN models and linking to the CCB-653 Computer Networks material.",
+    "kind": "typed",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem3/CABSMJ3001_Object-Oriented-Programming-using-Java/Unit-2/Notes_Java-Programs-4_Upcasting-and-Instanceof.pdf",
+   "s": 53133,
+   "h": "cd29d72aad68072ae2cb29278203b9b4a036208925fd7ad578c014372ed92f60",
+   "t": 1797047672,
+   "meta": {
+    "professor": "Mohammad Nadeem",
+    "title": "Java programs 4 · instanceof, upcasting and inheritance",
+    "summary": "Code listings on the instanceof operator, upcasting/downcasting, inheritance and related Java class examples (old BCA V-sem Java, code CCB-564).",
+    "kind": "typed",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem1/CABSMJ1002_Introduction-to-CS-and-IT/Unit-1/Lecture-Slides_Data-Representation.pdf",
+   "s": 220615,
+   "h": "5e8d21428d6ce2f281e67ab15faed47e6cad187939fda7b0f2098f60f2f21bb0",
+   "t": 1797047672,
+   "meta": {
+    "professor": "Mohammad Nadeem",
+    "title": "Data Representation · number systems and computer codes",
+    "summary": "Slides on decimal, binary, octal and hexadecimal number systems and their conversions, plus BCD, EBCDIC and ASCII computer codes (old BCA I-sem, Unit-I number systems).",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem1/CABSMJ1002_Introduction-to-CS-and-IT/Unit-1/Lecture-Slides_Input-Output-Devices.pdf",
+   "s": 218308,
+   "h": "b83a06cdfc323df1877621cf3b41f662bf0e4845fe7ad659a3031250619008c9",
+   "t": 1797047672,
+   "meta": {
+    "professor": "Mohammad Nadeem",
+    "title": "Input/Output devices · memory and I/O in computers",
+    "summary": "Slides comparing primary and secondary memory and describing computer memory and input/output devices (old BCA I-sem, computer components).",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem1/CABSMJ1002_Introduction-to-CS-and-IT/Unit-1/Lecture-Slides_Information-Technology.pdf",
+   "s": 104567,
+   "h": "10c5b841749ffa8f0d4ed257be00e0549f63573031fcef41ca13a65e94026f40",
+   "t": 1797047672,
+   "meta": {
+    "professor": "Mohammad Nadeem",
+    "title": "Introduction to Information Technology",
+    "summary": "Definition of IT, its advantages and examples, and the technologies it spans.",
+    "kind": "typed",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem1/CABSMJ1002_Introduction-to-CS-and-IT/Unit-1/Class-Notes_Number-System.pdf",
+   "s": 144456,
+   "h": "efb6d77443cc0593c8642efe346a92957cc98cd7e3f8eda5aff9b54b28c5c909",
+   "t": 1797047672,
+   "meta": {
+    "professor": "Mohammad Nadeem",
+    "title": "Number systems",
+    "summary": "Decimal, binary, octal and hexadecimal number systems with conversion examples, bits and byte relations.",
+    "kind": "typed",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem1/CABSMJ1002_Introduction-to-CS-and-IT/Unit-1/Lecture-Slides_System-and-Application-Software.pdf",
+   "s": 188921,
+   "h": "dcc5550b0301ff5f39bd7e7947cca314b80b21758ec76ded6f95586c4e0879c1",
+   "t": 1797047672,
+   "meta": {
+    "professor": "Mohammad Nadeem",
+    "title": "System and application software",
+    "summary": "Types of software: system software and application software, their roles and examples.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem3/CABSMJ3001_Object-Oriented-Programming-using-Java/Unit-4/Notes_Exception-Handling_Programs.pdf",
+   "s": 63636,
+   "h": "eb9c50e3091e9c6956ed7714ec2d62397f2d3618b8f9ec8867a9b31ad61c9c31",
+   "t": 1797047672,
+   "meta": {
+    "professor": "Mohammad Nadeem",
+    "title": "Exception handling · throws and try-catch programs",
+    "summary": "Java code listings showing checked-exception handling with the throws keyword, try-catch blocks and buffered input reading.",
+    "kind": "typed",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem3/CABSMJ3001_Object-Oriented-Programming-using-Java/Unit-4/Notes_File-Handling_FileOutputStream.pdf",
+   "s": 70166,
+   "h": "9a73c558392bcaf5c41f7abe2d2c5ed75732a8da8048eb663e6d941521c9d777",
+   "t": 1797047672,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Dr. Mohammad Nadeem)",
+    "professor": "Mohammad Nadeem",
+    "title": "FileOutputStream · file handling programs",
+    "summary": "Programs using FileOutputStream and related java.io streams to write and read files.",
+    "kind": "typed",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem3/CABSMJ3001_Object-Oriented-Programming-using-Java/Unit-4/Notes_JDBC-Connectivity_MySQl.pdf",
+   "s": 92599,
+   "h": "852daf98d62c39fc2d410113d630102a4f82d9a1390e902619ad191b3a81427d",
+   "t": 1797047672,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Dr. Mohammad Nadeem)",
+    "professor": "Mohammad Nadeem",
+    "title": "JDBC · connecting to and querying a MySQL database",
+    "summary": "Programs establishing a JDBC connection, creating statements and retrieving records from a MySQL table.",
+    "kind": "typed",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem3/CABSMJ3001_Object-Oriented-Programming-using-Java/PYQs-and-Assignments/Z_Assignment-4_2017-18_CCB-521.pdf",
+   "s": 85633,
+   "h": "9820b87f0b865f66a484c3cdf910d4ef3bc3ab1f2ad6e496d2e676955c9bd4d5",
+   "t": 1797047672,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Dr. Mohammad Nadeem)",
+    "professor": "Mohammad Nadeem",
+    "title": "Java Lab Assignment 4 (2017-18)",
+    "summary": "Lab assignment on inheritance, polymorphism, upcasting and downcasting for BCA-V Java.",
+    "kind": "typed",
+    "year": "2017-18",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem3/CABSMJ3001_Object-Oriented-Programming-using-Java/PYQs-and-Assignments/Z_Assignment-5_2017-18_CCB-521.pdf",
+   "s": 144341,
+   "h": "15f78bd77a1f824259482b6e0e657d0f7a3a1d42f19cd89006ef3e9a6f846993",
+   "t": 1797047672,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Dr. Mohammad Nadeem)",
+    "professor": "Mohammad Nadeem",
+    "title": "Java Lab Assignment 5 (2017-18)",
+    "summary": "Lab assignment on exception handling, file handling and JDBC for BCA-V Java.",
+    "kind": "typed",
+    "year": "2017-18",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem3/CABSMJ3001_Object-Oriented-Programming-using-Java/Unit-3/Notes_Interface_Programs.pdf",
+   "s": 56584,
+   "h": "34eadace642fd9179bc89420015b0d18492d0f38afd2ef42dd8b46e6c953c720",
+   "t": 1797047672,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Dr. Mohammad Nadeem)",
+    "professor": "Mohammad Nadeem",
+    "title": "Interface · definition and implementation programs",
+    "summary": "Example programs defining interfaces and implementing them in classes.",
+    "kind": "typed",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem3/CABSMJ3001_Object-Oriented-Programming-using-Java/Unit-3/Notes_Polymorphism-Conversion-and-instanceof_Programs.pdf",
+   "s": 65774,
+   "h": "73884ff73ee2c980e70a9b4e03baeb04e38ff2b290547740f2fe70ac98222a24",
+   "t": 1797047672,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Dr. Mohammad Nadeem)",
+    "professor": "Mohammad Nadeem",
+    "title": "Polymorphism, type conversion and instanceof · programs",
+    "summary": "Programs on method overloading, polymorphism, type conversion and the instanceof operator.",
+    "kind": "typed",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem3/CABSMJ3001_Object-Oriented-Programming-using-Java/Unit-3/Notes_String-Tokenization-Inheritance-and-Aggregation_Programs.pdf",
+   "s": 59869,
+   "h": "ebaa50069ae96173ad53b6d8e220452729fcd579451607586c7519326ec92621",
+   "t": 1797047672,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Dr. Mohammad Nadeem)",
+    "professor": "Mohammad Nadeem",
+    "title": "String tokenization, inheritance and aggregation · programs",
+    "summary": "Programs on StringTokenizer, inheritance hierarchies and aggregation.",
+    "kind": "typed",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem3/CABSMJ3001_Object-Oriented-Programming-using-Java/PYQs-and-Assignments/Z_Assignment-2_2018-19.pdf",
+   "s": 6190,
+   "h": "1ddebb838a1102c81feaae8daaff99b7582e8bfe93ab65fef2ed9919de3c42f1",
+   "t": 1797047672,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Dr. Mohammad Nadeem)",
+    "professor": "Mohammad Nadeem",
+    "title": "Java Assignment 2 (due 24/09/2018)",
+    "summary": "Thirteen programming exercises: number conversion, primes, factorials and array searching/sorting.",
+    "kind": "typed",
+    "year": "2018-19",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem1/CABSMJ1002_Introduction-to-CS-and-IT/Unit-1/Lecture-Slides_Introduction-to-Information-Technology.pdf",
+   "s": 983522,
+   "h": "29a995e1b0335ac553b3e26b2a5fa8f80e2f17c4ae9b1017b510d8a9fd9efbc4",
+   "t": 1797047672,
+   "meta": {
+    "professor": "Mohammad Nadeem",
+    "title": "IT slides · Introduction to Information Technology",
+    "summary": "Slides defining information technology, its uses and advantages, and its role in computing and communication.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1003_Database-Management-System/Unit-3/Lecture-Slides_Concurrency-Control.pdf",
+   "s": 620858,
+   "h": "346f0f5486ef75ee2b9c2149e68d996c6c69555afb7ed69b626b424e3453b289",
+   "t": 1797047672,
+   "meta": {
+    "professor": "Mohammad Nadeem",
+    "title": "Concurrency control",
+    "summary": "Slides on concurrency control in databases: lock-based and timestamp-based protocols and related correctness criteria.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1003_Database-Management-System/Unit-3/Lecture-Slides_Transactions.pdf",
+   "s": 415198,
+   "h": "d74861a0c9912f155a158b6215f366d5f56d0c55e3200bbf836c3c467aac5e23",
+   "t": 1797047672,
+   "meta": {
+    "professor": "Mohammad Nadeem",
+    "title": "Database transactions",
+    "summary": "Slides introducing transactions and the ACID properties, concurrent execution and its consistency problems.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem1/CABSMJ1002_Introduction-to-CS-and-IT/Unit-1/Lecture-Slides_Computer-Fundamentals.pdf",
+   "s": 1831520,
+   "h": "ac2e040d862ca535dd4a8fdf6c253f1bfb84cf486ef75f2a4507acffb9ce257b",
+   "t": 1797047672,
+   "meta": {
+    "professor": "Mohammad Nadeem",
+    "title": "DCP-01 · Computer fundamentals",
+    "summary": "Slides introducing the computer, its basic functions and components, and related fundamentals of computing.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1003_Database-Management-System/Unit-3/Notes_Database-Recovery-Techniques.pdf",
+   "s": 132013,
+   "h": "88834940ff6bbd5debd1e4676b0edd85d5f3c065064a2cd658e31758fc2fee66",
+   "t": 1797047672,
+   "meta": {
+    "source": "AMU website (official), Faculty profile of Dr. Mohammad Nade",
+    "professor": "Mohammad Nadeem",
+    "title": "Unit 3 notes · Database Recovery Techniques",
+    "summary": "Types of failure, the system log, deferred and immediate update recovery, shadow paging and two-phase commit.",
+    "kind": "typed",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1003_Database-Management-System/Unit-4/Lecture-Slides_Database-Security.pdf",
+   "s": 269093,
+   "h": "8285e5febeaa98debd66c0fe5296bc5144d7ceebd142b3cb925efd21fcceaeaf",
+   "t": 1797047672,
+   "meta": {
+    "source": "AMU website (official), Faculty profile of Dr. Mohammad Nade",
+    "professor": "Mohammad Nadeem",
+    "title": "Lecture slides · Database Security",
+    "summary": "Threats to databases (integrity, availability, confidentiality) and control measures: access, inference and flow control and encryption.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1003_Database-Management-System/Unit-1/Lecture-Slides_Enhanced-ER-Model.pdf",
+   "s": 702333,
+   "h": "d0239e0f867c4e95b91c501e54a4fd80fbae849bb13612fa75dde75ed0d7feb0",
+   "t": 1797047672,
+   "meta": {
+    "source": "AMU website (official), Faculty profile of Dr. Mohammad Nade",
+    "professor": "Mohammad Nadeem",
+    "title": "Lecture slides · Enhanced Entity Relationship (EER) Model",
+    "summary": "Superclass/subclass relationships, specialization and generalization, and other EER model enhancements over basic ER modelling.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1003_Database-Management-System/Unit-3/Lecture-Slides_Functional-Dependency-Part-1.pdf",
+   "s": 175930,
+   "h": "950a01c49c1461ec0d5c1fe868be00c645d1298716f95ac1b11a7bba1be11a65",
+   "t": 1797047672,
+   "meta": {
+    "source": "AMU website (official), Faculty profile of Dr. Mohammad Nade",
+    "professor": "Mohammad Nadeem",
+    "title": "Lecture slides · Functional Dependency (Part 1)",
+    "summary": "Introduction to functional dependency: why attribute grouping matters, and an overview of FD theory and normalization.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1003_Database-Management-System/Unit-3/Lecture-Slides_Functional-Dependency-Part-2.pdf",
+   "s": 545481,
+   "h": "ebfe2c3b227de19ee5e31c30807e1ad52f02668d96eeebec05f678f85bdea87a",
+   "t": 1797047672,
+   "meta": {
+    "source": "AMU website (official), Faculty profile of Dr. Mohammad Nade",
+    "professor": "Mohammad Nadeem",
+    "title": "Lecture slides · Functional Dependency (Part 2)",
+    "summary": "Bad database designs and anomalies, and functional dependencies as a tool to remove redundancy (worked E_ID/Ename/CITY examples).",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem4/CABSMJ4001_Database-Management-System/Unit-1/Lecture-Slides_Introduction-to-DBMS.pdf",
+   "s": 457239,
+   "h": "60c44cfc536c8150605ca52be916c3226ed128e42f4f8e0d0b2f6d97f44da104",
+   "t": 1797047672,
+   "meta": {
+    "professor": "Faisal Anwer",
+    "title": "Introduction to Database Management System",
+    "summary": "Opening DBMS slides: basic definitions (data, database, DBMS, database system) and database-system applications, based on Elmasri & Navathe and Silberschatz.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem3/CABSMJ3001_Object-Oriented-Programming-using-Java/PYQs-and-Assignments/Z_Assignment-2_2017-18_Java-Lab_CCB-521.pdf",
+   "s": 91426,
+   "h": "07bc0d3cbfedf2d78ce8f10258ec82f9ce763c6531b9e698f6b2c6d4e5de3214",
+   "t": 1797047672,
+   "meta": {
+    "professor": "Mohammad Nadeem",
+    "title": "Java lab assignment 2 (2017-18)",
+    "summary": "Old BCA-V (CCB-521) Java lab assignment on classes and objects, constructors and the static and this keywords.",
+    "kind": "typed",
+    "year": "2017-18",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem3/CABSMJ3001_Object-Oriented-Programming-using-Java/PYQs-and-Assignments/Z_Assignment-1_2017-18_Java-Lab_CCB-521.pdf",
+   "s": 76871,
+   "h": "b5d8dba5136a07dd0129fe14e0484755fbd4af651a94cd76aecf8885b388f016",
+   "t": 1797047672,
+   "meta": {
+    "professor": "Mohammad Nadeem",
+    "title": "Java lab assignment 1 (2017-18)",
+    "summary": "Old BCA-V (CCB-521) Java lab assignment on the basics: data types, branching and looping constructs.",
+    "kind": "typed",
+    "year": "2017-18",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem3/CABSMJ3001_Object-Oriented-Programming-using-Java/PYQs-and-Assignments/Z_Assignment-3_2017-18_Java-Lab_CCB-521.pdf",
+   "s": 82290,
+   "h": "afde19b1ae94413bb9ad33ed5718af5cbf7e19ebb8ae3c0e32a61b1725ba8444",
+   "t": 1797047672,
+   "meta": {
+    "professor": "Mohammad Nadeem",
+    "title": "Java lab assignment 3 (2017-18)",
+    "summary": "Old BCA-V (CCB-521) Java lab assignment on abstract classes and nested (inner, static nested) classes.",
+    "kind": "typed",
+    "year": "2017-18",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem3/CABSMJ3001_Object-Oriented-Programming-using-Java/Unit-2/Notes_Abstract-Classes_Programs.pdf",
+   "s": 56722,
+   "h": "bdb79816917dc95e2bb98c662a105e6fae9123650c4a2670fc9691e6916012b7",
+   "t": 1797047672,
+   "meta": {
+    "professor": "Mohammad Nadeem",
+    "title": "Java sample programs · Abstract classes",
+    "summary": "Sample Java programs on abstract classes, abstract classes with constructors and abstract methods.",
+    "kind": "typed",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem3/CABSMJ3001_Object-Oriented-Programming-using-Java/Unit-2/Notes_Nested-Classes_Programs.pdf",
+   "s": 57541,
+   "h": "a498243a88282c35c7d679c58a81043a7a8c08b38c53f7117c947b396f3fbe1c",
+   "t": 1797047672,
+   "meta": {
+    "professor": "Mohammad Nadeem",
+    "title": "Java sample programs · Nested classes",
+    "summary": "Sample Java programs illustrating member inner classes and other nested class forms.",
+    "kind": "typed",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem3/CABSMJ3001_Object-Oriented-Programming-using-Java/Syllabus/CSB-521_Old-Syllabus_2017-18.pdf",
+   "s": 108488,
+   "h": "c639ed1e32d4816de6c630ced6bbed52079dec613161e56437375f82bc89457a",
+   "t": 1797047672,
+   "meta": {
+    "title": "Old B.Sc. (Hons.) Computer Application V-Sem syllabus · Programming in Java (CSB-521)",
+    "summary": "Old syllabus of Programming in Java (CSB-521), B.Sc. (Hons.) Computer Application V semester, with objectives and four units.",
+    "kind": "typed",
+    "year": "2017-18",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem3/CABSMJ3001_Object-Oriented-Programming-using-Java/Unit-1/Lecture-Slides_Java-Demo-Program.pdf",
+   "s": 45025,
+   "h": "0b0a8f1fed98388f64c0d10226496afe6dc517f40f8892207a2428fdc4f76739",
+   "t": 1797047672,
+   "meta": {
+    "professor": "Mohammad Nadeem",
+    "title": "Java demo program · Data types, operators and control statements",
+    "summary": "Commented demo Java program showing printing, data types and if-else statements, with other basic constructs.",
+    "kind": "typed",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1003_Database-Management-System/Unit-4/Z_Assignment-3_2016-17_PLSQL_CSM-2004.pdf",
+   "s": 178884,
+   "h": "3085f236ae11506c70fc1e0b6bbc8f099bfcc3f29bbdd76d76293865443598ab",
+   "t": 1797047672,
+   "meta": {
+    "professor": "Mohammad Nadeem",
+    "title": "Lab Assignment 3 · PL/SQL (old MCA-II CSM-2004)",
+    "summary": "PL/SQL lab sheet: create CLIENT/ PRODUCT/ SALESMAN masters, write blocks for multiplication, minimum of three numbers and factorial table population.",
+    "kind": "typed",
+    "year": "2016-17",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1003_Database-Management-System/Unit-4/Z_Assignment-2_2016-17_SQL-Indexes-and-Views_CSM-2004.pdf",
+   "s": 168663,
+   "h": "337f54f87db30cc9900a9f17f04206f6d377b9704c9137bcfdd51e26458cbe92",
+   "t": 1797047672,
+   "meta": {
+    "professor": "Mohammad Nadeem",
+    "title": "Lab Assignment 2 · SQL indexes and views (old MCA-II CSM-2004)",
+    "summary": "SQL lab sheet: build the sales tables, create simple, unique and composite indexes, show rowids, drop indexes and create views.",
+    "kind": "typed",
+    "year": "2016-17",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS3E08_Artificial-Intelligence-and-Soft-Computing/Unit-3/Lecture-Slides_Fuzzy-Logic.pdf",
+   "s": 690366,
+   "h": "3bf9c20e0c9081c571bb65d77b5877e28840990b38b8355d3036fde665dcf059",
+   "t": 1797047672,
+   "meta": {
+    "professor": "Mohammad Nadeem",
+    "title": "Lecture slides · Fuzzy Logic",
+    "summary": "Fuzzy logic deck (based on Prof. Anupam Basu's IIT Kharagpur material): fuzzy sets, membership functions, operations and inference.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS3E08_Artificial-Intelligence-and-Soft-Computing/Complete-Notes/Class-Notes_LISP-Programs.pdf",
+   "s": 60817,
+   "h": "8943287f23e67b8ebae73bf07070c4a41571a54d100fe09487648b37ba5c39f3",
+   "t": 1797047672,
+   "meta": {
+    "professor": "Mohammad Nadeem",
+    "title": "LISP programs · AI lab examples",
+    "summary": "Worked LISP programs: printing, arithmetic, variables, functions, lists and basic AI search/processing routines.",
+    "kind": "typed",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS2E03_Computer-Graphics/Unit-2/Lecture-Slides_2D-Viewing-and-Clipping.pdf",
+   "s": 1289143,
+   "h": "b53dedd842ae490a999175c4b06e0358b605398e9719678b433f00a6ff296fc3",
+   "t": 1797047672,
+   "meta": {
+    "professor": "Mohammad Nadeem",
+    "title": "Lecture slides · 2D viewing and clipping",
+    "summary": "2D viewing pipeline and clipping: point, line and polygon clipping including Cohen–Sutherland and Sutherland–Hodgman, viewing transformations.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS2E03_Computer-Graphics/Unit-2/Lecture-Slides_Curve-and-Circle-Generation.pdf",
+   "s": 1202087,
+   "h": "a667488d552b6f7f704cd1a04e7b89003521b3e39f9e2d7e4da849a316bdab40",
+   "t": 1797047672,
+   "meta": {
+    "professor": "Mohammad Nadeem",
+    "title": "Lecture slides · Curve and circle generation",
+    "summary": "Curve basics and circle/ellipse generation algorithms, from the standard raster equations to midpoint circle drawing.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS2E03_Computer-Graphics/Unit-1/Lecture-Slides_Display-Methods.pdf",
+   "s": 1659298,
+   "h": "b545bb7a4d8384d0e0861412543fea351c6ba255aa4aeed655fa738fbfb2a213",
+   "t": 1797047672,
+   "meta": {
+    "professor": "Mohammad Nadeem",
+    "title": "Lecture slides · Display Methods",
+    "summary": "Display methods: pixel, resolution, aspect ratio, colour depth, and raster-scan versus random-scan displays.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS2E03_Computer-Graphics/Unit-1/Lecture-Slides_Introduction.pdf",
+   "s": 1650853,
+   "h": "d8ce91fc2b4e46c8d6f6fd75cbb6be2bb04dece395f20329a6d7a98de833a12d",
+   "t": 1797047672,
+   "meta": {
+    "professor": "Mohammad Nadeem",
+    "title": "Lecture slides · Introduction",
+    "summary": "Introduction to computer graphics: what graphics and computer graphics are and how images are produced and manipulated.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS2E03_Computer-Graphics/Unit-2/Lecture-Slides_Line-Drawing-Algorithms.pdf",
+   "s": 1099996,
+   "h": "de63a13e24996b6b2484032b35dc3c7a63d4a467121be4f150e131773598a15f",
+   "t": 1797047672,
+   "meta": {
+    "professor": "Mohammad Nadeem",
+    "title": "Lecture slides · Line Drawing Algorithms",
+    "summary": "Pixel and coordinate systems on raster displays, DDA and Bresenham line drawing, and circle generation.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS2E03_Computer-Graphics/Unit-3/Lecture-Slides_2D-Transformations.pdf",
+   "s": 426092,
+   "h": "e00866febccc4fb149a979842b194c81dd660bb858b6d7319404681181f305bc",
+   "t": 1797047672,
+   "meta": {
+    "professor": "Mohammad Nadeem",
+    "title": "Lecture slides · 2D Transformations",
+    "summary": "Two-dimensional transformations: translation, rotation, scaling and matrix formulation.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS2E03_Computer-Graphics/Unit-3/Lecture-Slides_3D-Transformations-and-Projections.pdf",
+   "s": 1049616,
+   "h": "6fd05bb278cae6e44c2983dc857521669d1395f513488e6b249fe962e1e447d6",
+   "t": 1797047672,
+   "meta": {
+    "professor": "Mohammad Nadeem",
+    "title": "Lecture slides · 3D Transformations and Projections",
+    "summary": "Three-dimensional representation and transformations, with perspective and parallel projections.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS2E03_Computer-Graphics/Unit-3/Lecture-Slides_Fractals.pdf",
+   "s": 654031,
+   "h": "691f9663a4216ca951efe2db9fd50724c7a98a546dd04a8ecf89412c056d966f",
+   "t": 1797047672,
+   "meta": {
+    "professor": "Mohammad Nadeem",
+    "title": "Lecture slides · Fractals",
+    "summary": "Fractals: characteristics, self-similarity, classification, dimension and basic fractal images such as the Koch curve.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS2E03_Computer-Graphics/Unit-4/Notes_Unit-4_OpenGL.pdf",
+   "s": 274875,
+   "h": "219392814e19a86396ccbeeec6acb3aa36c660fdd3d535815094eaf42206f0bf",
+   "t": 1797047672,
+   "meta": {
+    "professor": "Mohammad Nadeem",
+    "title": "Unit 4 notes · OpenGL",
+    "summary": "Unit-IV notes on OpenGL: introduction and API, applications, installation, primitives and drawing lines, curves and circles.",
+    "kind": "typed",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS2E03_Computer-Graphics/Unit-2/Lecture-Slides_Polygon-Clipping.pdf",
+   "s": 222229,
+   "h": "6ac12c5f53e4cd022fc0142b99c165e2d7c4ae0928375201c10d140f8bfe8a43",
+   "t": 1797047672,
+   "meta": {
+    "professor": "Mohammad Nadeem",
+    "title": "Lecture slides · Polygon Clipping",
+    "summary": "Polygon clipping with the Sutherland-Hodgman algorithm, its case-by-case clipping against each region.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS3E08_Artificial-Intelligence-and-Soft-Computing/Unit-4/Lecture-Slides_Knowledge-Representation.pdf",
+   "s": 498486,
+   "h": "660eab10d8f830784bd4e8765c9b1b97d4e2062a10da836b571b65801b3d7ef1",
+   "t": 1797047672,
+   "meta": {
+    "professor": "Mohammad Nadeem",
+    "title": "Lecture slides · Knowledge Representation",
+    "summary": "Knowledge representation: relational representation, inheritable knowledge and property inheritance.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1003_Database-Management-System/Unit-3/Lecture-Slides_Normalization.pdf",
+   "s": 829319,
+   "h": "dccdbb9436afa51c0be89d923bc68aa83dd8e8215acc1b23e7c679c43cd676f9",
+   "t": 1797047672,
+   "meta": {
+    "professor": "Mohammad Nadeem",
+    "title": "Lecture slides · Normalization",
+    "summary": "Normalization of relational schemas from functional dependencies: redundancy, anomalies and the normal forms, with decomposition examples.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1003_Database-Management-System/Unit-4/Lecture-Slides_Object-Oriented-Concepts.pdf",
+   "s": 211965,
+   "h": "d7fb29f54e27511cabaec0b0f06cc3ba177a636064f7181b5de4d85eb6fac91e",
+   "t": 1797047672,
+   "meta": {
+    "professor": "Mohammad Nadeem",
+    "title": "Lecture slides · Object Oriented Concepts",
+    "summary": "Limits of the relational model, object-oriented concepts (objects, OIDs, type constructors, inheritance) and Oracle object types; the current syllabus teaches object-oriented/advanced DBMS topics in Unit-4.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem3/CABSMJ3001_Object-Oriented-Programming-using-Java/Unit-1/Notes_PGDCP-I_Unit-4-and-5_Java-Basics.pdf",
+   "s": 179942,
+   "h": "221b71b78ccf2d0b7c1d7f961266e7dd5ef491fb559ecbd702a64aa2a8e0b49f",
+   "t": 1797047672,
+   "meta": {
+    "professor": "Mohammad Nadeem",
+    "title": "Notes · Java basics (variables, data types, operators)",
+    "summary": "Typed notes on Java variables, primitive data types and operators, from the PGDCP-I Unit 4 and 5 notes; placed at the unit of today's Java course that teaches language basics.",
+    "kind": "typed",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1003_Database-Management-System/Unit-2/Lecture-Slides_PLSQL-Basics.pdf",
+   "s": 285968,
+   "h": "f6045a63d8600ab4ecebf7eec7bde69acddde44bfd2762be381af9ccbaca8564",
+   "t": 1797047672,
+   "meta": {
+    "professor": "Mohammad Nadeem",
+    "title": "PL/SQL Basics",
+    "summary": "Slides on PL/SQL: limitations of SQL, PL/SQL block structure, variables and control structures, with examples.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1003_Database-Management-System/Unit-2/Lecture-Slides_PLSQL-Exceptions-and-Cursors.pdf",
+   "s": 297053,
+   "h": "bacfb330e82a2b356f1bf29bcf5ccfe560f07fafa70299eef5d444b76824b2ed",
+   "t": 1797047672,
+   "meta": {
+    "professor": "Mohammad Nadeem",
+    "title": "PL/SQL · Exceptions and Cursors",
+    "summary": "Slides on PL/SQL exception handling (named handlers) and explicit/implicit cursors with examples.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1003_Database-Management-System/Unit-2/Lecture-Slides_PLSQL-Procedure-Function-and-Trigger.pdf",
+   "s": 404184,
+   "h": "ef61f1d3cd65a5100263538c816c4bee9e144cc858985cad4578e8a0359fdd7b",
+   "t": 1797047672,
+   "meta": {
+    "professor": "Mohammad Nadeem",
+    "title": "PL/SQL · Procedures, Functions and Triggers",
+    "summary": "Slides on stored procedures and functions (structure, parameters, examples) and database triggers.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1003_Database-Management-System/Unit-1/Lecture-Slides_Relational-Algebra-Practice.pdf",
+   "s": 530697,
+   "h": "e8830e2c484d7bc951a600c207d10c3c23f9380f8c91550ead4b3ce6e07830f0",
+   "t": 1797047672,
+   "meta": {
+    "professor": "Mohammad Nadeem",
+    "title": "Relational Algebra · practice queries",
+    "summary": "Relational algebra deck with table-based practice queries: select, joins (theta, equi, natural, outer) and division exercises.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1003_Database-Management-System/Unit-1/Lecture-Slides_Relational-Algebra.pdf",
+   "s": 886251,
+   "h": "00307ed362256554b5f894de54f273108b9907bb2503222ddf1304eee5b241bd",
+   "t": 1797047672,
+   "meta": {
+    "professor": "Mohammad Nadeem",
+    "title": "Relational Algebra (full slide deck)",
+    "summary": "Slide deck on relational algebra: select, project, rename, set operations, Cartesian product, division, join variants with worked examples.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1003_Database-Management-System/Unit-2/Lecture-Slides_SQL-Access-Privileges.pdf",
+   "s": 121395,
+   "h": "b102b0f3108eee63b2bd431576acb1c4a8906ecbd659ed6876a43e980001058c",
+   "t": 1797047672,
+   "meta": {
+    "professor": "Mohammad Nadeem",
+    "title": "SQL · access privileges",
+    "summary": "Slides on Oracle access control: CREATE USER, GRANT/REVOKE, common privileges and connecting to the database.",
+    "kind": "slides",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1003_Database-Management-System/Unit-4/Z_Assignment-1_2016-17_SQL-Lab_CSM-2004.pdf",
+   "s": 273921,
+   "h": "f4d1e1bb0b2b8982016186a3db7870a2c72e3606b7a9982e971f41e1252dea01",
+   "t": 1797047672,
+   "meta": {
+    "professor": "Mohammad Nadeem",
+    "title": "SQL Lab Assignment 1 (MCA-II, CSM-2004)",
+    "summary": "Oracle/MySQL lab assignment sheet on creating and querying databases for MCA-II DBMS (session 2016-17).",
+    "kind": "typed",
+    "year": "2016-17",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem3/CABSMJ3001_Object-Oriented-Programming-using-Java/Unit-2/Notes_Java-Array-Class-Programs.pdf",
+   "s": 106194,
+   "h": "6b3e27ef08dc45358b31ff42a77130bc96813c3a09375349d36009240be56d16",
+   "t": 1797047672,
+   "meta": {
+    "professor": "Mohammad Nadeem",
+    "title": "Java program · Arrays class (sort and binarySearch)",
+    "summary": "Sample Java program demonstrating Arrays.sort and Arrays.binarySearch on an int array.",
+    "kind": "typed",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem3/CABSMJ3001_Object-Oriented-Programming-using-Java/Unit-4/Notes_Java-IO-Stream-Programs.pdf",
+   "s": 62096,
+   "h": "6bb00768b124a5282af9ca0b8d3cbfcc0b7f77bd95edbfd93b1083226c5ea55c",
+   "t": 1797047672,
+   "meta": {
+    "professor": "Mohammad Nadeem",
+    "title": "Java programs · InputStreamReader and BufferedReader",
+    "summary": "Sample Java programs reading keyboard input with InputStreamReader and BufferedReader.",
+    "kind": "typed",
+    "credit": "Dr. Mohammad Nadeem"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem7/CABSMJ7002_Computer-Networks/Unit-1/Lecture-Slides_Analog-Transmission.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Mohammad Nadeem",
+    "aka": [
+     "BCA VI - Computer Networks_ Analog Transmission.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem7/CABSMJ7002_Computer-Networks/Unit-1/Lecture-Slides_Data-and-Signals.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Mohammad Nadeem",
+    "aka": [
+     "BCA VI - Computer Networks_ Data and signals.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem7/CABSMJ7002_Computer-Networks/Unit-1/Lecture-Slides_Digital-Transmission.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Mohammad Nadeem",
+    "aka": [
+     "BCA VI - Computer Networks_ Digital Transmission.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem7/CABSMJ7002_Computer-Networks/Unit-2/Lecture-Slides_Error-Detection-and-Correction.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Mohammad Nadeem",
+    "aka": [
+     "BCA VI - Computer Networks_ Error Control.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem7/CABSMJ7002_Computer-Networks/Unit-1/Lecture-Slides_Introduction.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Mohammad Nadeem",
+    "aka": [
+     "BCA VI - Computer Networks_ Introduction.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem7/CABSMJ7002_Computer-Networks/Unit-2/Lecture-Slides_Satellite-Networks.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Mohammad Nadeem",
+    "aka": [
+     "BCA VI - Computer Networks_ Satellites Networks.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem7/CABSMJ7002_Computer-Networks/Unit-2/Lecture-Slides_Switching.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Mohammad Nadeem",
+    "aka": [
+     "BCA VI - Computer Networks_ Switching.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem7/CABSMJ7002_Computer-Networks/Unit-2/Lecture-Slides_Transmission-Media.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Mohammad Nadeem",
+    "aka": [
+     "BCA VI - Computer Networks_ Transmission Media.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem7/CABSMJ7002_Computer-Networks/Unit-1/Lecture-Slides_Fundamentals.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Mohammad Nadeem",
+    "aka": [
+     "BCA VI - Computer Networks_ fundamentals.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem7/CABSMJ7002_Computer-Networks/Unit-1/Lecture-Slides_Network-Models.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Mohammad Nadeem",
+    "aka": [
+     "BCA VI - Computer Networks_ networks models.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem7/CABSMJ7002_Computer-Networks/Unit-3/Lecture-Slides_Network-Layer-Address-Mapping.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Mohammad Nadeem",
+    "aka": [
+     "BCA VI - Computer Networks_ARP etc.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem7/CABSMJ7002_Computer-Networks/Unit-3/Lecture-Slides_Connecting-Devices.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Mohammad Nadeem",
+    "aka": [
+     "BCA VI - Computer Networks_Connecting Devices.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem7/CABSMJ7002_Computer-Networks/Unit-4/Lecture-Slides_Data-Link-Control.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Mohammad Nadeem",
+    "aka": [
+     "BCA VI - Computer Networks_Flow Control.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem7/CABSMJ7002_Computer-Networks/Unit-4/Lecture-Slides_LANs-Establishment-and-Administration.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Mohammad Nadeem",
+    "aka": [
+     "BCA VI - Computer Networks_LAN Management.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem7/CABSMJ7002_Computer-Networks/Unit-3/Lecture-Slides_Multiple-Access.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Mohammad Nadeem",
+    "aka": [
+     "BCA VI - Computer Networks_Multiple Access.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem7/CABSMJ7002_Computer-Networks/Unit-2/Lecture-Slides_Multiplexing.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Mohammad Nadeem",
+    "aka": [
+     "BCA VI - Computer Networks_Multiplexing.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem7/CABSMJ7002_Computer-Networks/Unit-1/Lecture-Slides_Network-Layer-Logical-Addressing.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Mohammad Nadeem",
+    "aka": [
+     "BCA VI - Computer Networks_Network layer_logical addressing.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem7/CABSMJ7002_Computer-Networks/Unit-4/Lecture-Slides_Token-Bus-Token-Ring-and-Wireless-LANs.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Mohammad Nadeem",
+    "aka": [
+     "BCA VI - Computer Networks_Wireless LANs.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1003_Database-Management-System/Unit-1/Lecture-2_Data-Models-1-and-2.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Mohammad Nadeem",
+    "aka": [
+     "Data Models.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1003_Database-Management-System/Unit-1/Lecture-3_Database-System-Concepts-Part-1-2-and-3.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Mohammad Nadeem",
+    "aka": [
+     "Database System Concepts.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1003_Database-Management-System/Unit-1/Lecture-4_ER-Modeling-Part-1-2-3-and-4.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Mohammad Nadeem",
+    "aka": [
+     "ER-Diagram.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS3E08_Artificial-Intelligence-and-Soft-Computing/Unit-2/Lecture-Slides_Decision-Tree.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Mohammad Nadeem",
+    "aka": [
+     "MCA III - AI- Decision Tree.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS3E08_Artificial-Intelligence-and-Soft-Computing/Unit-2/Lecture-Slides_K-Means-Clustering.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Mohammad Nadeem",
+    "aka": [
+     "MCA III - AI- K-Means Clustering.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1003_Database-Management-System/Unit-1/Lecture-11_Relational-Calculus.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Mohammad Nadeem",
+    "aka": [
+     "Relational Calculus.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1003_Database-Management-System/Unit-1/Lecture-08_Relational-Model.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Mohammad Nadeem",
+    "aka": [
+     "Relational Model.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1003_Database-Management-System/Unit-2/Lecture-Slides_SQL-1.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Mohammad Nadeem",
+    "aka": [
+     "SQL commands 1.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1003_Database-Management-System/Unit-2/Lecture-Slides_SQL-2.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Mohammad Nadeem",
+    "aka": [
+     "SQL commands 2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1003_Database-Management-System/Unit-2/Lecture-Slides_SQL-Group-and-Join.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Mohammad Nadeem",
+    "aka": [
+     "SQL- Group and Join.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1003_Database-Management-System/Unit-2/Lecture-Slides_SQL-Computations-on-Data.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Mohammad Nadeem",
+    "aka": [
+     "SQL-Computations on data.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1003_Database-Management-System/Unit-2/Lecture-Slides_SQL-Performance-Tuning-Indexes-and-Views.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Mohammad Nadeem",
+    "aka": [
+     "SQL-Indexes and Views.pdf"
+    ]
+   }
+  }
+ ]
+}

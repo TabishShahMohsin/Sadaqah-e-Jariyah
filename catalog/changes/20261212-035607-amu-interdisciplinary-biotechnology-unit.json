@@ -1,0 +1,212 @@
+{
+ "id": "20261212-035607-amu-interdisciplinary-biotechnology-unit",
+ "created": "2026-12-12T03:56:07+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Prof. Rizwan Hasan Khan",
+  "note": "Study material that Prof. Rizwan Hasan Khan (Department of Interdisciplinary Biotechnology Unit, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/285283661_10058142.pptx, https://api.amu.ac.in/storage/file/study_material/237858303_10058142.ppt, https://api.amu.ac.in/storage/file/study_material/187811710_10058142.pptx). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: M.Sc. Biotechnology (programme id msc-biotech, folder Faculty-of-Life-Sciences/MSc-Biotechnology, 2 semesters). Only today's schemes are on the site; old-scheme material passes to today's course that teaches the same subject, as departments do when a scheme changes. For old M.A./M.Sc. material: the M.Sc. course that teaches the topic, else the 4th-year (Sem7 or Sem8) B.Sc. (Hons.) course that does, else the B.Sc. (Hons.) course that does (say in the reason that it was old M.A./M.Sc. material). Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem1/BYMLMJ1005_Analytical-Techniques-I/Unit-2/Lecture-Slides_Gel-Filtration-Chromatography_2_2.pdf",
+   "s": 656714,
+   "h": "cea6c4ad596c592c2e84a858f982314b56f93ba146478bb638a58ee1f9fdde2f",
+   "t": 1797047767,
+   "meta": {
+    "professor": "Dr. Rizwan A. Khan",
+    "title": "Gel filtration chromatography",
+    "summary": "Slides on size-exclusion/gel filtration chromatography: introduction, principle of separation by molecular size, and applications.",
+    "kind": "slides",
+    "credit": "Prof. Rizwan Hasan Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem1/BYMLMJ1005_Analytical-Techniques-I/Complete-Notes/Lecture-Slides_Infrared-Spectroscopy.pdf",
+   "s": 823360,
+   "h": "bdedd85a22439ca1b7d125ddf74e61c74cbc18af74ed8271ac3c67005db13f86",
+   "t": 1797047767,
+   "meta": {
+    "professor": "Dr. Rizwan A. Khan",
+    "title": "Infrared spectroscopy",
+    "summary": "Slides on IR spectroscopy: history, key terms, principle of vibrational transitions, instrumentation, spectra, applications and limitations.",
+    "kind": "slides",
+    "credit": "Prof. Rizwan Hasan Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem1/BYMLMJ1P05_Lab-Course-I/Manuals/Experiment_Lowrys-Protein-Estimation_Handwritten.pdf",
+   "s": 2009908,
+   "h": "aac2a8f3957e237feb2e0f4260e9ffe5c66dbef9f1647b97ba43eb268f36409e",
+   "t": 1797047767,
+   "meta": {
+    "professor": "Dr. Rizwan A. Khan",
+    "title": "Lowry's method of protein estimation",
+    "summary": "Handwritten lab notes with the principle of the Lowry (Folin-Ciocalteau) protein estimation, reagents, standard BSA curve and procedure.",
+    "kind": "slides",
+    "credit": "Prof. Rizwan Hasan Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem1/BYMLMJ1005_Analytical-Techniques-I/Unit-2/Lecture-Slides_Chromatography_2.pdf",
+   "s": 1209432,
+   "h": "bb19e023935df4603715edf4068cc3267c53e0a5a41c8a68eb53f64ea9974527",
+   "t": 1797047767,
+   "meta": {
+    "professor": "Dr. Rizwan A. Khan",
+    "title": "Chromatography slides · Paper and column chromatography",
+    "summary": "Slides on the principle of chromatography (distribution between mobile and stationary phases) with paper chromatography and other separation techniques.",
+    "kind": "slides",
+    "credit": "Prof. Rizwan Hasan Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem1/BYMLMJ1007_Genetics-and-Genetic-Engineering-I/Unit-1/Lecture-Slides_DNA-Sequencing_3_2.pdf",
+   "s": 629888,
+   "h": "b6dbc64c7cdcbbdbc89368fc7bb91641affc245bcd3a6d9213c5649cb1f80aac",
+   "t": 1797047767,
+   "meta": {
+    "professor": "Dr. Rizwan A. Khan",
+    "title": "DNA Sequencing · Maxam-Gilbert and Sanger methods",
+    "summary": "Slides on DNA sequencing: Maxam-Gilbert chemical degradation, dideoxy chain termination and gel electrophoresis resolution.",
+    "kind": "slides",
+    "credit": "Prof. Rizwan Hasan Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Electives/BYMLMJ2E01_Genomics-and-Proteomics/Unit-2/Lecture-Slides_Protein-Sequencing_2.pdf",
+   "s": 1345585,
+   "h": "fd8af7ce63bcbe899548feb742ab77efa63722af5456039f50031fb37f7ec873",
+   "t": 1797047767,
+   "meta": {
+    "source": "amu.ac.in faculty profile (study material)",
+    "professor": "Dr. Rizwan A. Khan",
+    "title": "Protein sequencing",
+    "summary": "Slides on protein sequencing: why sequences matter, history, strategy, sequencing methods and applications.",
+    "kind": "slides",
+    "credit": "Prof. Rizwan Hasan Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem1/BYMLMJ1007_Genetics-and-Genetic-Engineering-I/Complete-Notes/Complete-Notes_Molecular-Biology-Techniques-A-Primer.pdf",
+   "s": 2139726,
+   "h": "71e54cf1cda11affec230af19023942d1d876eaad6f3b748eda600a66b20fdc7",
+   "t": 1797047767,
+   "meta": {
+    "source": "amu.ac.in faculty profile (study material)",
+    "professor": "Dr. Rizwan A. Khan",
+    "title": "Molecular Biology Techniques – A Primer",
+    "summary": "Eighty-seven slides covering electrophoresis, restriction enzymes, hybridization, DNA cloning and gene expression, PCR, and genome sequence analysis.",
+    "kind": "slides",
+    "credit": "Prof. Rizwan Hasan Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Electives/BYMLMJ1E03_Nanobiotechnology-I/Complete-Notes/Lecture-Slides_Nanomaterials-and-Characterization.pdf",
+   "s": 1699346,
+   "h": "5604b1267bb818b2e404c6b52f70ca5de975c338f6dd1bba9379c903db220204",
+   "t": 1797047767,
+   "meta": {
+    "professor": "Dr. Rizwan A. Khan",
+    "title": "Nanomaterials and characterization · lecture slides",
+    "summary": "Definitions and properties of nanomaterials, types of nanoparticles, medicinal applications, and characterization by UV-Vis, fluorescence, DLS, electron microscopy and AFM.",
+    "kind": "slides",
+    "credit": "Prof. Rizwan Hasan Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Electives/BYMLMJ1E03_Nanobiotechnology-I/Complete-Notes/Lecture-Slides_Nanomaterials-and-Characterization-Extended.pdf",
+   "s": 1952352,
+   "h": "bdce9add47a81a3ea9240ced7e472c504a1f6ffcfdd833b32cb6e6b6b6beb380",
+   "t": 1797047767,
+   "meta": {
+    "professor": "Dr. Rizwan A. Khan",
+    "title": "Nanomaterials and characterization · extended lecture slides",
+    "summary": "Longer version of the nanomaterial slides: definition, properties, nanoparticle types, medicinal applications and characterization techniques including UV-Vis, DLS and electron microscopy.",
+    "kind": "slides",
+    "credit": "Prof. Rizwan Hasan Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem1/BYMLMJ1005_Analytical-Techniques-I/Unit-1/Lecture-Slides_NMR-PMR.pdf",
+   "s": 8015428,
+   "h": "740c1a0f405222dc5f9d21b80e3600877b14e68edca6356bf145f059b83aaac3",
+   "t": 1797047767,
+   "meta": {
+    "professor": "Dr. Rizwan A. Khan",
+    "title": "NMR/PMR · lecture slides",
+    "summary": "Handwritten slides on nuclear/paramagnetic resonance: nuclear spins and magnetic moments, resonance theory, energy levels and chemical shift.",
+    "kind": "slides",
+    "credit": "Prof. Rizwan Hasan Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem1/BYMLMJ1007_Genetics-and-Genetic-Engineering-I/Unit-2/Lecture-Slides_Nucleic-Acid-Hybridization.pdf",
+   "s": 3214673,
+   "h": "7211b37a2516a1328df20d5d4a4007449eac435eb5fa6b6c12c07e61170a68da",
+   "t": 1797047767,
+   "meta": {
+    "professor": "Dr. Rizwan A. Khan",
+    "title": "Nucleic acid hybridization · lecture slides",
+    "summary": "Slides on hybridisation techniques and construction of a human genomic DNA library (restriction digestion, plasmid cloning, transformation).",
+    "kind": "slides",
+    "credit": "Prof. Rizwan Hasan Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem1/BYMLMJ1005_Analytical-Techniques-I/Unit-2/Lecture-Slides_Chromatography.pdf",
+   "s": 567590,
+   "h": "6f067ab31587a84a1cbcd1c9c9e46bea1c562755b7edde501c089aea3c067fc4",
+   "t": 1797047767,
+   "meta": {
+    "professor": "Dr. Rizwan A. Khan",
+    "title": "Chromatography · lecture slides",
+    "summary": "Slides introducing chromatography: distribution coefficient, mobile and stationary phases, and types of chromatographic separation.",
+    "kind": "slides",
+    "credit": "Prof. Rizwan Hasan Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem1/BYMLMJ1007_Genetics-and-Genetic-Engineering-I/Unit-3/Lecture-Slides_Polymerase-Chain-Reaction.pdf",
+   "s": 2116962,
+   "h": "b1f0d15c8835433ce376992e8c96d833e9472f01dc6df73f3deb92d003d1d83f",
+   "t": 1797047767,
+   "meta": {
+    "professor": "Dr. Rizwan A. Khan",
+    "title": "Polymerase Chain Reaction (PCR)",
+    "summary": "Slides on PCR: definition, principle, steps of the reaction, requirements and its invention by Kary Mullis.",
+    "kind": "slides",
+    "credit": "Prof. Rizwan Hasan Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Electives/BYMLMJ2E01_Genomics-and-Proteomics/Unit-2/Lecture-Slides_Protein-Protein-Interactions_3.pdf",
+   "s": 2219290,
+   "h": "9d5eb8e3aa1be12127ad2394142da29e38895ec748979a8fdee312770f363d13",
+   "t": 1797047767,
+   "meta": {
+    "professor": "Dr. Rizwan A. Khan",
+    "title": "Lecture slides · Protein-Protein Interactions",
+    "summary": "Slides on methods for studying protein-protein interactions, chiefly the yeast two-hybrid system (bait and prey constructs, reporter-gene readout).",
+    "kind": "slides",
+    "year": "2024-25",
+    "credit": "Prof. Rizwan Hasan Khan"
+   }
+  }
+ ]
+}

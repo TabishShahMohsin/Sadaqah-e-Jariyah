@@ -1,0 +1,98 @@
+{
+ "id": "20261212-035244-amu-physics-dr-mohammad-rafi-alam",
+ "created": "2026-12-12T03:52:44+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Mohammad Rafi Alam",
+  "note": "Study material that Dr. Mohammad Rafi Alam (Department of Physics, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/1693873515_10055895.pdf, https://api.amu.ac.in/storage/file/study_material/291120936_10055895.pdf, https://api.amu.ac.in/storage/file/study_material/546728265_10055895.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Sc. (Hons.) Physics (programme id bsc-physics, folder Faculty-of-Science/BSc-Physics, 8 semesters); M.Sc. Physics (one year) (programme id msc-physics, folder Faculty-of-Science/MSc-Physics, 2 semesters). Only today's schemes are on the site; old-scheme material passes to today's course that teaches the same subject, as departments do when a scheme changes. For old M.A./M.Sc. material: the M.Sc. course that teaches the topic, else the 4th-year (Sem7 or Sem8) B.Sc. (Hons.) course that does, else the B.Sc. (Hons.) course that does (say in the reason that it was old M.A./M.Sc. material). Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem4/PHBSMJ4001_Classical-Mechanics/Unit-1/Class-Notes_Unit-1.pdf",
+   "s": 3160346,
+   "h": "789c880e43435c23cf6470bc9810ca7d4a65a157b00617598818f58407bcfb83",
+   "t": 1797047564,
+   "meta": {
+    "professor": "Mohammad Rafi Alam",
+    "title": "Classical Mechanics notes · Principle of Virtual Work and D'Alembert's Principle",
+    "summary": "Handwritten classical mechanics notes starting from the principle of virtual work and D'Alembert's principle towards Lagrange's equations.",
+    "kind": "scan-handwritten",
+    "credit": "Dr. Mohammad Rafi Alam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem5/PHBSVO5007_Programming-and-Computational-Skills/Unit-1/Class-Notes_Control-Flow-Statements.pdf",
+   "s": 164972,
+   "h": "7ee0889ace62dcd58a3fd4b3bf7d5a74b0077f018cefe39a236566f341474c87",
+   "t": 1797047564,
+   "meta": {
+    "professor": "Mohammad Rafi Alam",
+    "title": "Control Flow Statements in C++: break, continue, goto and the ternary operator",
+    "summary": "Typed notes with examples on break, continue, goto and the conditional operator as ways to alter program control flow in C++.",
+    "kind": "typed",
+    "credit": "Dr. Mohammad Rafi Alam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem5/PHBSVO5007_Programming-and-Computational-Skills/Unit-2/Lecture_Functions-in-C-plus-plus_2025-26.pdf",
+   "s": 194775,
+   "h": "14642eedfacce2bd4394e9e3a3e87da8ade37145ac7752b6fe5239b8ac647041",
+   "t": 1797047564,
+   "meta": {
+    "professor": "Mohammad Rafi Alam",
+    "title": "Functions in C++ (syntax, overloading, parameter passing)",
+    "summary": "Typed notes on C++ functions: declaration, function overloading, pass by value and by reference, and memory behaviour of parameters.",
+    "kind": "typed",
+    "year": "2025-26",
+    "credit": "Dr. Mohammad Rafi Alam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem7/PHBSMJ7002_Advanced-Quantum-Mechanics/Unit-4/Unit-4_Rigid-Body-Motion-A.pdf",
+   "s": 1445335,
+   "h": "26ff3e015895d5c6566897baba96c11e0dcf7fd7fcf71870d2482b384f5580d3",
+   "t": 1797047564,
+   "meta": {
+    "professor": "Mohammad Rafi Alam",
+    "title": "Rigid Body Motion – A (degrees of freedom, Euler and Chasles theorems, rotating frames)",
+    "summary": "Typed notes on rigid body kinematics: degrees of freedom, orthogonal transformations, Euler's and Chasles' theorems, infinitesimal rotations, centrifugal and Coriolis forces.",
+    "kind": "typed",
+    "credit": "Dr. Mohammad Rafi Alam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem7/PHBSMJ7002_Advanced-Quantum-Mechanics/Unit-4/Unit-4_Rigid-Body-Motion-B.pdf",
+   "s": 1401724,
+   "h": "20a3572f956950f1341eb9e60f5d2dcd159752f3141b19b05fc2bb05c4195e18",
+   "t": 1797047564,
+   "meta": {
+    "professor": "Mohammad Rafi Alam",
+    "title": "Rigid Body Motion – B (inertia tensor, Euler equations, symmetric top)",
+    "summary": "Typed notes on angular momentum and kinetic energy of a rigid body, inertia tensor, principal axes, Euler's equations, torque-free symmetric top and precession.",
+    "kind": "typed",
+    "credit": "Dr. Mohammad Rafi Alam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Physics/Sem7/PHBSMJ7002_Advanced-Quantum-Mechanics/Unit-4/Unit-4_Small-Oscillations.pdf",
+   "s": 303426,
+   "h": "a65f0b138105ebe83fd97f38c973f0060a056e98ff4837aa29403327474e7135",
+   "t": 1797047564,
+   "meta": {
+    "professor": "Mohammad Rafi Alam",
+    "title": "Small Oscillations (normal modes, coupled pendula, linear chain)",
+    "summary": "Typed notes on small oscillations: eigenvalue equation, normal coordinates and modes, coupled pendula, triatomic molecule, linear chain and elastic rod, Lagrangian formalism.",
+    "kind": "typed",
+    "credit": "Dr. Mohammad Rafi Alam"
+   }
+  }
+ ]
+}

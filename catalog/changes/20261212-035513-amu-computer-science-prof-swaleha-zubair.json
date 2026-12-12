@@ -1,0 +1,445 @@
+{
+ "id": "20261212-035513-amu-computer-science-prof-swaleha-zubair",
+ "created": "2026-12-12T03:55:13+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Prof. Swaleha Zubair",
+  "note": "Study material that Prof. Swaleha Zubair (Department of Computer Science, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/99999566.pdf, https://api.amu.ac.in/storage/file/study_material/100004128.pdf, https://api.amu.ac.in/storage/file/study_material/100007897.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: MCA Master of Computer Applications (programme id mca, folder Faculty-of-Science/MCA, 4 semesters); B.Sc. (Hons.) Computer Science and Applications (programme id bsc-csa, folder Faculty-of-Science/BCA, 8 semesters). Only today's schemes are on the site; old-scheme material passes to today's course that teaches the same subject, as departments do when a scheme changes. For old M.A./M.Sc. material: the M.Sc. course that teaches the topic, else the 4th-year (Sem7 or Sem8) B.Sc. (Hons.) course that does, else the B.Sc. (Hons.) course that does (say in the reason that it was old M.A./M.Sc. material). Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1N02_Numerical-and-Statistical-Computing/PYQs-and-Assignments/Z_Assignment-1_2019-20.pdf",
+   "s": 232313,
+   "h": "40c8d2999bafec18b227748d482d8048fecc5db5f837cf9535de1bf84cfafb44",
+   "t": 1797047713,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Swaleha Zubair",
+    "title": "Assignment I · Unit I (floating-point representation)",
+    "summary": "Assignment I of MCA CSM-2204 (Numerical Analysis and Statistical Computing), session 2019-20, on floating-point representation and errors (Unit I).",
+    "kind": "typed",
+    "year": "2019-20",
+    "credit": "Prof. Swaleha Zubair"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1N02_Numerical-and-Statistical-Computing/PYQs-and-Assignments/Z_Assignment-2_2019-20.pdf",
+   "s": 198184,
+   "h": "d4875a97c88dacf49c1219279df764b34ff7b52e1ace565204e9e965ca3efc64",
+   "t": 1797047713,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Swaleha Zubair",
+    "title": "Assignment II · Unit II (numerical solution of equations)",
+    "summary": "Assignment II of MCA CSM-2204, session 2019-20, on Newton-Raphson convergence and solution of equations (Unit II).",
+    "kind": "typed",
+    "year": "2019-20",
+    "credit": "Prof. Swaleha Zubair"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1N02_Numerical-and-Statistical-Computing/PYQs-and-Assignments/Z_Assignment-3_2019-20.pdf",
+   "s": 592240,
+   "h": "294e0ad501ba0c04d0d78488240440d3d82e561b992961b1e334c37c509c1400",
+   "t": 1797047713,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Swaleha Zubair",
+    "title": "Assignment III · Units III & IV (interpolation, statistics)",
+    "summary": "Assignment III of MCA CSM-2204, session 2019-20, covering interpolation/curve fitting and statistical computation (Units III-IV).",
+    "kind": "typed",
+    "year": "2019-20",
+    "credit": "Prof. Swaleha Zubair"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1N02_Numerical-and-Statistical-Computing/PYQs-and-Assignments/Z_Assignment-3_2019-20_CSM-2204.pdf",
+   "s": 199606,
+   "h": "f0f59c13cb1c64c230ec09a128190b01be3e2e093f9b71bca7cd33b1add791e3",
+   "t": 1797047713,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Swaleha Zubair",
+    "title": "Assignment III · Unit 3 (Interpolation and Curve Fitting)",
+    "summary": "MCA assignment on Lagrange interpolation, Newton's divided difference formula and least-squares curve fitting, with submission instructions.",
+    "kind": "typed",
+    "year": "2019-20",
+    "credit": "Prof. Swaleha Zubair"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem3/CABSGE3004_Discrete-Structures/Complete-Notes/Lecture-Slides_Introduction-to-Discrete-Mathematics.pdf",
+   "s": 6148801,
+   "h": "dc492f93111dbb5254b6f0e4f0cb405e7d97a08a79e65c9303fa19d6722fc9fc",
+   "t": 1797047713,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Swaleha Zubair",
+    "title": "Lecture 1 · Introduction to Discrete Mathematics (slides)",
+    "summary": "Slides introducing discrete versus continuous structures, with worked examples such as graph colouring of a map.",
+    "kind": "slides",
+    "credit": "Prof. Swaleha Zubair"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS3E09_Discrete-Mathematics/Unit-2/Lecture-01_Unit-2_Partial-Orders-and-Lattices.pdf",
+   "s": 248760,
+   "h": "0f249d69b1213ab4ed721113e7d9b4b7b506f96c95694db50f335e69b8385aa0",
+   "t": 1797047713,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Swaleha Zubair",
+    "title": "Lecture 1 · Unit 2: Partial Orders and Lattices",
+    "summary": "Slides defining partial order relations and posets, with worked examples and Hasse-diagram style relation sets.",
+    "kind": "slides",
+    "year": "2020-21",
+    "credit": "Prof. Swaleha Zubair"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem5/CABSMJ5001_Operating-System-and-Shell-Programming/Unit-1/Lecture-01-02_Introduction-to-Operating-Systems.pdf",
+   "s": 531447,
+   "h": "3a18ff664df757e2583d4a601e85102a246aafb3a6331dd2701ada56a585477b",
+   "t": 1797047713,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Swaleha Zubair",
+    "title": "Lectures 1–2 · Unit 1: Operating System and System Programming",
+    "summary": "Unit 1 slides introducing what an operating system is, its core components, goals, architectures and computing environments.",
+    "kind": "slides",
+    "credit": "Prof. Swaleha Zubair"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem5/CABSMJ5001_Operating-System-and-Shell-Programming/Unit-4/Lecture-10-11_File-Management.pdf",
+   "s": 1178933,
+   "h": "2f45de257b1094b0846c77937715d6d48de145483f364fb4677e396b0c0a04fb",
+   "t": 1797047713,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Swaleha Zubair",
+    "title": "Lectures 10–11 · File Management",
+    "summary": "Slides on the file-management module of an operating system: file concept, attributes, file access methods and related file operations.",
+    "kind": "slides",
+    "credit": "Prof. Swaleha Zubair"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS3E09_Discrete-Mathematics/Unit-1/Lecture-12_Rules-of-Inference.pdf",
+   "s": 2151542,
+   "h": "e20ae4b7fa578a0a2a1a2b2d932f97b214f60db164e790d8b78b7dbc9f9cbbbb",
+   "t": 1797047713,
+   "meta": {
+    "author": "Marc Pomplun",
+    "source": "AMU website (official)",
+    "professor": "Swaleha Zubair",
+    "title": "Lecture 12 · Rules of inference and inference theory of the propositional calculus",
+    "summary": "Worked problems using rules of inference (modus ponens, contrapositive) to test whether conclusions follow from premises, with symbolic representation.",
+    "kind": "slides",
+    "credit": "Prof. Swaleha Zubair"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem5/CABSMJ5001_Operating-System-and-Shell-Programming/Unit-2/Lecture-13-14_Process-Management.pdf",
+   "s": 3266245,
+   "h": "3c39d4eb45ffc1913725cae0c026c1de0a7cf181c4e286901ea366e4d6ac3c28",
+   "t": 1797047713,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Swaleha Zubair",
+    "title": "Lectures 13–14 · Process management and CPU scheduling",
+    "summary": "Processes concept, multiprogramming and scheduling basics, CPU scheduling and process management in the operating system.",
+    "kind": "slides",
+    "credit": "Prof. Swaleha Zubair"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS3E09_Discrete-Mathematics/Unit-1/Lecture-03_Relations-and-Functions.pdf",
+   "s": 2253954,
+   "h": "ce20f138a7b653621fd075c0011d44513e9a9eb43c0f76122e5049632591c095",
+   "t": 1797047713,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Swaleha Zubair",
+    "title": "Lecture 3 · Relations, equivalence and partial orders",
+    "summary": "Examples of reflexive, irreflexive, symmetric, antisymmetric and equivalence relations, plus partial orders.",
+    "kind": "slides",
+    "year": "2020-21",
+    "credit": "Prof. Swaleha Zubair"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem3/CABSMJ3002_Computer-Architecture/Unit-1/Lecture-Slides_Computer-Components-and-Processor-Registers.pdf",
+   "s": 886849,
+   "h": "b553ffdf2d925912476fd8fe9ccd3cfcae09bd08edc53d08f1df9c06cd9b21fc",
+   "t": 1797047713,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Swaleha Zubair",
+    "title": "Computer components · processor, memory, buses and program execution",
+    "summary": "Slide set on computer components: the processor and its registers, memory organisation, system buses, register organisation, instruction cycle and a hypothetical machine, with cache and secondary memory.",
+    "kind": "slides",
+    "year": "2020-21",
+    "credit": "Prof. Swaleha Zubair"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem4/CABSMJ4002_Discrete-Mathematics/Unit-1/Lecture-Slides_Functions-and-Types-of-Functions.pdf",
+   "s": 1238174,
+   "h": "4c64ac40605ccf2d2c8934d4f9e030224381590dbcc21feb99b6be2c4103867a",
+   "t": 1797047713,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Swaleha Zubair",
+    "title": "Lecture 4 · Functions and types of functions",
+    "summary": "Slides defining functions and their types, with domain, co-domain, range, image and pre-image and worked examples.",
+    "kind": "slides",
+    "credit": "Prof. Swaleha Zubair"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem5/CABSMJ5001_Operating-System-and-Shell-Programming/Unit-1/Lecture-Slides_I-O-Programming-Interrupts-DMA.pdf",
+   "s": 1014552,
+   "h": "9dafd7bfe66010cb1bd81b39cc7d182d9162592c4fba533fbb52f3e851d83aba",
+   "t": 1797047713,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Swaleha Zubair",
+    "title": "Lectures 5–6 · I/O programming, interrupts and DMA",
+    "summary": "Slides on memory-mapped and isolated I/O, programmed I/O, interrupt-driven I/O, interrupts and exceptions, direct memory access, memory hierarchy and cache memory.",
+    "kind": "slides",
+    "year": "2020-21",
+    "credit": "Prof. Swaleha Zubair"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem5/CABSMJ5001_Operating-System-and-Shell-Programming/Unit-2/Lecture-Slides_CPU-Scheduling_2020-21.pdf",
+   "s": 504664,
+   "h": "e0dee808893c0d3e6bf04a903da1cc0d07e0d0fcddff7f56a0bb65dfad049c97",
+   "t": 1797047713,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Swaleha Zubair",
+    "title": "Lecture 5 and 6 · CPU Scheduling (SRT and SPF)",
+    "summary": "Slides on CPU scheduling: shortest-remaining-time preemptive scheduling, shortest-process-first with worked examples, and response-time variance.",
+    "kind": "slides",
+    "year": "2020-21",
+    "credit": "Prof. Swaleha Zubair"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS3E09_Discrete-Mathematics/Unit-1/Lecture-Slides_Unit-1_Groups-Rings-and-Fields_2020-21.pdf",
+   "s": 872140,
+   "h": "f1278e2d6b343d952b89320b0ab63c967a3b438ff6af3626a7b7fa8eaadd7fc8",
+   "t": 1797047713,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Swaleha Zubair",
+    "title": "Lecture 5 · Unit I: Introduction to Groups, Rings and Fields",
+    "summary": "Slides on number systems, binary operations and the introduction of groups, rings and fields, as taught in Unit I of Discrete Mathematics.",
+    "kind": "slides",
+    "year": "2020-21",
+    "credit": "Prof. Swaleha Zubair"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS3E09_Discrete-Mathematics/Unit-1/Lecture-Slides_Unit-1_Propositions-and-Logic_2020-21.pdf",
+   "s": 4260169,
+   "h": "2759bd6306db1c295555665895ae7b0f670aa43970753c743a533dd3dfd0fe95",
+   "t": 1797047713,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Swaleha Zubair",
+    "title": "Lecture 6 · Propositional Logic (old CSM 3306)",
+    "summary": "Slides on propositional logic: propositions and truth values, connectives, precedence of operators, with exercises.",
+    "kind": "slides",
+    "year": "2020-21",
+    "credit": "Prof. Swaleha Zubair"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem3/CABSGE3004_Discrete-Structures/Unit-2/Lecture-Slides_Logical-Equivalences-and-Implications.pdf",
+   "s": 2822634,
+   "h": "88e92db10b809a1c34736d24f2b8194a7b9884536613741ee3f02a2f19702812",
+   "t": 1797047713,
+   "meta": {
+    "title": "Lecture 7 · Equivalent statements and terminology of implication",
+    "summary": "Slides on logically equivalent statements, tautologies and contradictions, and the converse, inverse and contrapositive of an implication.",
+    "kind": "slides",
+    "year": "2020-21",
+    "credit": "Prof. Swaleha Zubair"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem5/CABSMJ5001_Operating-System-and-Shell-Programming/Unit-1/Lecture-Slides_Unit-1_Main-Functions-of-an-OS-and-System-Performance.pdf",
+   "s": 984845,
+   "h": "12feac98fa2c03e79d159729a3397615f67c5c8643b8aed61adba3c4c6cfd190",
+   "t": 1797047713,
+   "meta": {
+    "professor": "Swaleha Zubair",
+    "title": "Lectures 7-8 · Main functions of an OS and measuring system performance",
+    "summary": "Slides on the main functions of an operating system, throughput, turnaround and response time, process management and process states.",
+    "kind": "slides",
+    "year": "2020-21",
+    "credit": "Prof. Swaleha Zubair"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem3/CABSGE3004_Discrete-Structures/Unit-2/Lecture-Slides_Normal-Forms.pdf",
+   "s": 735137,
+   "h": "86024e38eb18b587a6b9463b345cda0bea1e605354d0e2bbee9a0ba5d2f60ae7",
+   "t": 1797047713,
+   "meta": {
+    "title": "Lecture 8 · Normal forms (CNF and DNF)",
+    "summary": "Slides defining disjunctive and conjunctive clauses and converting propositions into conjunctive and disjunctive normal form.",
+    "kind": "slides",
+    "year": "2020-21",
+    "credit": "Prof. Swaleha Zubair"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS3E09_Discrete-Mathematics/Unit-1/Lecture-09_Predicates.pdf",
+   "s": 5843238,
+   "h": "952917913b1a8dafdee9a5ac60c85b6e64f195f4806a68774ec3690717d3b972",
+   "t": 1797047713,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Swaleha Zubair",
+    "title": "Lecture 9 · Predicates and Predicate Calculus",
+    "summary": "Slides on predicate calculus: predicates, universal and existential quantification, free and bound variables, disproof by counterexample.",
+    "kind": "slides",
+    "credit": "Prof. Swaleha Zubair"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem5/CABSMJ5001_Operating-System-and-Shell-Programming/Unit-1/Lecture-09-10_Multiprocessing-and-Time-Sharing.pdf",
+   "s": 867149,
+   "h": "6406a18d6bd60a73c5f473c7dbfae353ed8cd142d7ab2b4b2032480feb5b5811",
+   "t": 1797047713,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Swaleha Zubair",
+    "title": "Lecture 9-10 · Multiprocessing and Time-Sharing",
+    "summary": "Slides on multiprocessing (tightly/loosely coupled), CPU, memory and I/O processors, and time-sharing systems with time slices.",
+    "kind": "slides",
+    "year": "2020-21",
+    "credit": "Prof. Swaleha Zubair"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1N02_Numerical-and-Statistical-Computing/Unit-1/Lecture-Slides_Unit-1_Floating-Point-Arithmetic.pdf",
+   "s": 2041621,
+   "h": "30f4619133e2e6c6e738afb43a9bdfb8939be3e422a52894af453b2162dfe39b",
+   "t": 1797047713,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Swaleha Zubair",
+    "title": "Unit 1 slides · Floating Point Arithmetic, Numerical Differentiation and Integration",
+    "summary": "Slides on number representations (unsigned, 1's/2's complement, fixed and floating point, base-10 and binary arithmetic) and an outline of numerical differentiation, integration and ODE methods.",
+    "kind": "slides",
+    "year": "2025-26",
+    "credit": "Prof. Swaleha Zubair"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1N02_Numerical-and-Statistical-Computing/Unit-2/Lecture-Slides_Unit-2_Numerical-and-Statistical-Computing.pdf",
+   "s": 2156809,
+   "h": "c28cb6a7f977cd57c0222f878a76cdee32c5ca324c61ff8611b2ae217a6c849a",
+   "t": 1797047713,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Swaleha Zubair",
+    "title": "Unit II slides · Solutions of Transcendental and Simultaneous Linear Equations",
+    "summary": "Slides on zeros of a function, graphical interpretation and simple zeros leading to Newton-Raphson, bisection and Gauss-Jacobi/Gauss-Seidel methods.",
+    "kind": "slides",
+    "credit": "Prof. Swaleha Zubair"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1N02_Numerical-and-Statistical-Computing/Unit-3/Lecture-Slides_Unit-3-Part-1_Numerical-Analysis-and-Statistical-Computing.pdf",
+   "s": 903749,
+   "h": "1103136cef2bf3fe1a3e40b3b4a95dac4f26254080fd2414e08cca5cbb527515",
+   "t": 1797047713,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Swaleha Zubair",
+    "title": "Unit III Part I slides · Interpolation with Unequal Intervals",
+    "summary": "Lagrange's method, divided difference table and Newton's divided difference method, inverse interpolation and polynomial fitting.",
+    "kind": "slides",
+    "credit": "Prof. Swaleha Zubair"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1N02_Numerical-and-Statistical-Computing/Unit-3/Lecture-Slides_Unit-3-Part-2_Numerical-and-Statistical-Computing.pdf",
+   "s": 1241160,
+   "h": "31bbd69860e7e45f41c289eb9840a09baa788dbde68a3a61e60fc52ce1af19bb",
+   "t": 1797047713,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Swaleha Zubair",
+    "title": "Unit III Part II slides · Curve Fitting and Correlation",
+    "summary": "Curve fitting by least squares, fitting straight lines, polynomials and exponential curves, partial and multiple correlation.",
+    "kind": "slides",
+    "credit": "Prof. Swaleha Zubair"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1N02_Numerical-and-Statistical-Computing/Unit-4/Lecture-Slides_Unit-4-Part-2_Numerical-and-Statistical-Computing.pdf",
+   "s": 2037667,
+   "h": "f530c95d1b9979ea1cbab32bce621a039a3a3c782b01f4f51d7e1150575b60b1",
+   "t": 1797047713,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Swaleha Zubair",
+    "title": "Unit IV Part II slides · Testing of Hypothesis",
+    "summary": "Data types and variables, test of significance, chi-square test, t-test, ANOVA and F-test.",
+    "kind": "slides",
+    "credit": "Prof. Swaleha Zubair"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1N02_Numerical-and-Statistical-Computing/Unit-4/Lecture-Slides_Unit-4-Part-1_Numerical-and-Statistical-Computing.pdf",
+   "s": 453647,
+   "h": "499afeea9b6aebfc29b4efd818d6e8ebc333598a315096dd29625fcea6637d3f",
+   "t": 1797047713,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Swaleha Zubair",
+    "title": "Unit IV Part I slides · Measures of Central Tendency and Dispersion",
+    "summary": "Mean, median, mode, range, variance and standard deviation for summarising data.",
+    "kind": "slides",
+    "credit": "Prof. Swaleha Zubair"
+   }
+  }
+ ]
+}

@@ -1,0 +1,222 @@
+{
+ "id": "20261212-035022-amu-industrial-chemistry-dr-mohd-shuaib-",
+ "created": "2026-12-12T03:50:22+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Mohd Shuaib Akhtar",
+  "note": "Study material that Dr. Mohd Shuaib Akhtar (Department of Industrial Chemistry, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/936165146_10078980.pdf, https://api.amu.ac.in/storage/file/study_material/1616969582_10078980.pdf, https://api.amu.ac.in/storage/file/study_material/1431815318_10078980.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Sc. (Hons.) Industrial Chemistry (programme id bsc-indchem, folder Faculty-of-Science/BSc-Industrial-Chemistry, 8 semesters); M.Sc. Industrial Chemistry (programme id msc-indchem, folder Faculty-of-Science/MSc-Industrial-Chemistry, 4 semesters). Only today's schemes are on the site; old-scheme material passes to today's course that teaches the same subject, as departments do when a scheme changes. For old M.A./M.Sc. material: the M.Sc. course that teaches the topic, else the 4th-year (Sem7 or Sem8) B.Sc. (Hons.) course that does, else the B.Sc. (Hons.) course that does (say in the reason that it was old M.A./M.Sc. material). Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Industrial-Chemistry/Sem2/ICBSMJ2002_Chemometrics/Unit-2/Class-Notes_ANOVA.pdf",
+   "s": 652397,
+   "h": "c4454f5cc5e58361a6266fc0b163971aee74771c4804f3992ba0c0a4aa5eb9db",
+   "t": 1797047422,
+   "meta": {
+    "professor": "Mohd Shuaib Akhtar",
+    "title": "Unit 2 notes · Analysis of Variance (ANOVA)",
+    "summary": "Notes on one-way analysis of variance, from Fisher's introduction to the test of significance for three or more sample means and its computational layout.",
+    "kind": "scan-printed",
+    "year": "2023-24",
+    "credit": "Dr. Mohd Shuaib Akhtar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Industrial-Chemistry/Sem2/ICBSMJ2002_Chemometrics/Unit-1/Class-Notes_Accuracy-and-Precision.pdf",
+   "s": 3772564,
+   "h": "160648d8069380f57a4da60ab58abd329a3c3df95c1b20dbe2511a7b75a7fb06",
+   "t": 1797047422,
+   "meta": {
+    "professor": "Mohd Shuaib Akhtar",
+    "title": "Unit 1 notes · Accuracy and Precision",
+    "summary": "Important terms in the statistical treatment of analytical measurements: replicates, accuracy and precision, and the spread of a set of results.",
+    "kind": "scan-printed",
+    "year": "2023-24",
+    "credit": "Dr. Mohd Shuaib Akhtar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Industrial-Chemistry/Sem2/ICBSMJ2002_Chemometrics/Unit-1/Class-Notes_Geometric-Mean.pdf",
+   "s": 1117811,
+   "h": "ce9e50515f22ba375582d2e987f4e7e781ab0d809b2f689d7a99752a1475b4ae",
+   "t": 1797047422,
+   "meta": {
+    "professor": "Mohd Shuaib Akhtar",
+    "title": "Unit 1 notes · Geometric Mean",
+    "summary": "Definition, logarithmic computation and frequency-distribution form of the geometric mean, with worked examples, as background to averaging measured data.",
+    "kind": "scan-printed",
+    "year": "2023-24",
+    "credit": "Dr. Mohd Shuaib Akhtar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Industrial-Chemistry/Sem2/ICBSMJ2002_Chemometrics/Unit-1/Class-Notes_Introduction-to-Chemometrics.pdf",
+   "s": 4902569,
+   "h": "84986b2050ed3f289bd3764670e3e7cae199cd529cc8f13bf0e09623610733a9",
+   "t": 1797047422,
+   "meta": {
+    "professor": "Mohd Shuaib Akhtar",
+    "title": "Unit 1 notes · Introduction to Chemometrics",
+    "summary": "Introductory note on chemometrics: extracting information from chemical systems by data-driven means, and its overlap with statistics and computer science.",
+    "kind": "scan-printed",
+    "year": "2023-24",
+    "credit": "Dr. Mohd Shuaib Akhtar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Industrial-Chemistry/Sem2/ICBSMJ2002_Chemometrics/Unit-2/Class-Notes_Large-Sample-Test.pdf",
+   "s": 327109,
+   "h": "7f1f660d719808bb0cfdad4f9cabe00f57b51d550179a2c0a54df30395a4bf52",
+   "t": 1797047422,
+   "meta": {
+    "professor": "Mohd Shuaib Akhtar",
+    "title": "Unit 2 notes · Test of Significance (Large Sample)",
+    "summary": "Test of significance for large samples: statistical hypothesis, testing procedure and critical values for population means and proportions.",
+    "kind": "scan-printed",
+    "year": "2023-24",
+    "credit": "Dr. Mohd Shuaib Akhtar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Industrial-Chemistry/Sem2/ICBSMJ2002_Chemometrics/Unit-1/Class-Notes_Mean.pdf",
+   "s": 2055001,
+   "h": "ad108382ac05c02e675dcdbd474e2f7724a48c6626f2a02fea2a7cdc83297bd3",
+   "t": 1797047422,
+   "meta": {
+    "professor": "Mohd Shuaib Akhtar",
+    "title": "Unit 1 notes · Measures of Central Tendency: Mean",
+    "summary": "Measures of central tendency and the arithmetic mean for raw, discrete and grouped data, with worked examples (page 1 OCR empty; placed by label).",
+    "kind": "scan-printed",
+    "year": "2023-24",
+    "credit": "Dr. Mohd Shuaib Akhtar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Industrial-Chemistry/Sem2/ICBSMJ2002_Chemometrics/Unit-1/Class-Notes_Measure-of-Dispersion.pdf",
+   "s": 3130231,
+   "h": "a2ff1bdb6d8e4825513ad6094fe25c66c80c7084dcd0b7d48dd07f9257f37139",
+   "t": 1797047422,
+   "meta": {
+    "professor": "Mohd Shuaib Akhtar",
+    "title": "Unit 1 notes · Measures of Dispersion",
+    "summary": "Measures of dispersion: range, quartile deviation, mean deviation and standard deviation with their coefficients, supported by solved examples.",
+    "kind": "scan-printed",
+    "year": "2023-24",
+    "credit": "Dr. Mohd Shuaib Akhtar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Industrial-Chemistry/Sem2/ICBSMJ2002_Chemometrics/Unit-1/Class-Notes_Median.pdf",
+   "s": 2120182,
+   "h": "5057a9ab35248c39cd672eb100d155751166b42d6e5d6075ff9a1c216d3ca2ce",
+   "t": 1797047422,
+   "meta": {
+    "professor": "Mohd Shuaib Akhtar",
+    "title": "Unit 1 notes · Median",
+    "summary": "The median: definitions, computation for raw, discrete and grouped series, and its position among positional averages.",
+    "kind": "scan-printed",
+    "year": "2023-24",
+    "credit": "Dr. Mohd Shuaib Akhtar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Industrial-Chemistry/Sem2/ICBSMJ2002_Chemometrics/Unit-1/Class-Notes_Mode.pdf",
+   "s": 1167515,
+   "h": "483f202e9113324e36a8a428cb038b915f8de67ce5041a0c6ff5586c69a3b0ce",
+   "t": 1797047422,
+   "meta": {
+    "professor": "Mohd Shuaib Akhtar",
+    "title": "Unit 1 notes · The Mode",
+    "summary": "The mode as the most frequent value of a distribution: definitions, computation for grouped data and its uses.",
+    "kind": "scan-printed",
+    "year": "2023-24",
+    "credit": "Dr. Mohd Shuaib Akhtar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Industrial-Chemistry/Sem2/ICBSMJ2002_Chemometrics/Unit-3/Class-Notes_Skewness-Contd.pdf",
+   "s": 726458,
+   "h": "959cb204e97793b17b9626e76794eba5ae393774e20e5bbab43f049f31305ac0",
+   "t": 1797047422,
+   "meta": {
+    "professor": "Mohd Shuaib Akhtar",
+    "title": "Unit 3 notes · Skewness (continued)",
+    "summary": "Solved examples computing Karl Pearson's coefficient of skewness from grouped and cumulative frequency data.",
+    "kind": "scan-printed",
+    "year": "2023-24",
+    "credit": "Dr. Mohd Shuaib Akhtar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Industrial-Chemistry/Sem2/ICBSMJ2002_Chemometrics/Unit-3/Class-Notes_Skewness.pdf",
+   "s": 2370839,
+   "h": "cb4f05a4656f9a13293e27fae8185ef980532de1c73e0bc24f1ecd153cd90c2e",
+   "t": 1797047422,
+   "meta": {
+    "professor": "Mohd Shuaib Akhtar",
+    "title": "Unit 3 notes · Skewness",
+    "summary": "Definition and measurement of skewness, its relation to central tendency and dispersion, with methods of computing the coefficient of skewness.",
+    "kind": "scan-printed",
+    "year": "2023-24",
+    "credit": "Dr. Mohd Shuaib Akhtar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Industrial-Chemistry/Sem2/ICBSMJ2002_Chemometrics/Unit-2/Class-Notes_Small-Sample-Test.pdf",
+   "s": 492539,
+   "h": "6a31ffef4d0bdb0c2860876ea87621b981652d8bd60f7c60aff897926b31408b",
+   "t": 1797047422,
+   "meta": {
+    "professor": "Mohd Shuaib Akhtar",
+    "title": "Unit 2 notes · Small Sample Tests",
+    "summary": "Small-sample tests: degrees of freedom, Student's t-test, and the F-test for comparing variances and means of small samples.",
+    "kind": "typed",
+    "year": "2023-24",
+    "credit": "Dr. Mohd Shuaib Akhtar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Industrial-Chemistry/Sem2/ICBSMJ2002_Chemometrics/Unit-2/Statistical-Tables_Chi-Square.pdf",
+   "s": 142646,
+   "h": "884cd30a9192ffe21e76d98b4704be5b494664d1f55ec0299b5ef6104dbfed2b",
+   "t": 1797047422,
+   "meta": {
+    "professor": "Mohd Shuaib Akhtar",
+    "title": "Statistical tables · chi-square distribution",
+    "summary": "Chi-square table giving critical values for selected degrees of freedom and probability levels, for use in tests of significance.",
+    "kind": "scan-printed",
+    "credit": "Dr. Mohd Shuaib Akhtar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Industrial-Chemistry/Sem2/ICBSMJ2002_Chemometrics/Unit-2/Class-Notes_Testing-of-Hypothesis.pdf",
+   "s": 272855,
+   "h": "6bde6fd28d2bb9b64adb46aac94cde4c2f1e13b7dfff6e548e1895126f9e84fc",
+   "t": 1797047422,
+   "meta": {
+    "professor": "Mohd Shuaib Akhtar",
+    "title": "Unit 2 notes · Test of Significance: Testing of Hypothesis",
+    "summary": "Handwritten notes on parameters and statistics, statistical hypotheses, and the Neyman–Pearson theory of testing hypotheses.",
+    "kind": "scan-handwritten",
+    "year": "2023-24",
+    "credit": "Dr. Mohd Shuaib Akhtar"
+   }
+  }
+ ]
+}

@@ -1,0 +1,589 @@
+{
+ "id": "20261212-035030-amu-museology-dr-danish-mahmood",
+ "created": "2026-12-12T03:50:30+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Danish Mahmood",
+  "note": "Study material that Dr. Danish Mahmood (Department of Museology, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/1047505333_10063984.pdf, https://api.amu.ac.in/storage/file/study_material/1155771537_10063984.pdf, https://api.amu.ac.in/storage/file/study_material/337140402_10063984.pptx). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: M.Sc. Museology (programme id msc-museology, folder Faculty-of-Life-Sciences/MSc-Museology, 4 semesters). Only today's schemes are on the site; old-scheme material passes to today's course that teaches the same subject, as departments do when a scheme changes. For old M.A./M.Sc. material: the M.Sc. course that teaches the topic, else the 4th-year (Sem7 or Sem8) B.Sc. (Hons.) course that does, else the B.Sc. (Hons.) course that does (say in the reason that it was old M.A./M.Sc. material). Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Museology/Sem1/MUM1103_Introduction-to-Archeology-and-History/Unit-2/Notes_Ancient-Indian-History.pdf",
+   "s": 244422,
+   "h": "1dda153b0348b8007d22e9c2ccee4434eb3a1da8a5d465749270ee1db0f28853",
+   "t": 1797047430,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Danish Mahmood",
+    "title": "Notes · Ancient Indian History",
+    "summary": "Outline of ancient Indian history from the Indus Valley and Vedic periods through the Mahajanapadas, Mauryas, Guptas up to Harshavardhana, with a section on ancient Indian art.",
+    "kind": "typed",
+    "credit": "Dr. Danish Mahmood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Museology/Sem1/MUM1103_Introduction-to-Archeology-and-History/Unit-4/Notes_Anthropology-and-its-Branches.pdf",
+   "s": 241614,
+   "h": "120eb9358c2c18b6b7b326157f7744d377bcf48e8d69b61d9009936f14e52314",
+   "t": 1797047430,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Danish Mahmood",
+    "title": "Notes · Anthropology and its Branches",
+    "summary": "Handout defining anthropology as a holistic study of humans and listing its questions and branches.",
+    "kind": "typed",
+    "credit": "Dr. Danish Mahmood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Museology/Sem1/MUM1103_Introduction-to-Archeology-and-History/Unit-4/Lecture-Slides_Anthropology-and-Its-Branches.pdf",
+   "s": 343481,
+   "h": "d3ddb765b8eab619142e4da1d429b115b4f5360bef2a2611131c95720764ddaf",
+   "t": 1797047430,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Danish Mahmood",
+    "title": "Lecture Slides · Anthropology and Its Branches",
+    "summary": "Slides introducing anthropology, its scope and its main branches.",
+    "kind": "slides",
+    "credit": "Dr. Danish Mahmood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Museology/Sem1/MUM1103_Introduction-to-Archeology-and-History/Unit-1/Lecture-Slides_Methods-of-Archaeology.pdf",
+   "s": 2152699,
+   "h": "7f37e8f0a3d0d0dda16ec7be20cdbb4fb11ae19432e708cb22469c3643543857",
+   "t": 1797047430,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Danish Mahmood",
+    "title": "Lecture slides · Basics and Methods of Archaeology",
+    "summary": "Slide deck on the nature, goals and types of archaeology and the methods and techniques used in archaeological investigation.",
+    "kind": "slides",
+    "credit": "Dr. Danish Mahmood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Museology/Sem3/MUM3102_Conservation-And-Preservation-Of-Cultural-Properties/Unit-3/Class-Notes_Archival-Material-its-Types-and-Preservation.pdf",
+   "s": 70521,
+   "h": "e84b4a5d9f749c32d2974dd931617d090f010d275709d91ddef4f15923c80af5",
+   "t": 1797047430,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Danish Mahmood",
+    "title": "Archival material: its types and preservation",
+    "summary": "Notes on the nature, types and preservation care of archival materials, documents, books and photographic material.",
+    "kind": "typed",
+    "credit": "Dr. Danish Mahmood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Museology/Sem1/MUM1103_Introduction-to-Archeology-and-History/Unit-1/Class-Notes_Basics-of-Archaeology.pdf",
+   "s": 369304,
+   "h": "8968074e58854a64fbe5f105741e7da137b99f5b2a5c1e0b150567d77b2a5d95",
+   "t": 1797047430,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Danish Mahmood",
+    "title": "Basics of Archaeology",
+    "summary": "Typed notes introducing archaeology: its definition, scope, importance and how archaeologists study material remains.",
+    "kind": "typed",
+    "credit": "Dr. Danish Mahmood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Museology/Sem2/MUM2101_Museum-Exhibition-Display-and-Evaluation/Unit-2/Class-Notes_Colour-Schemes-in-Museum-Display.pdf",
+   "s": 244349,
+   "h": "60a176d8d27795a6049162a94c927b51edf2c66f39fb12d77b552f8693f07d2f",
+   "t": 1797047430,
+   "meta": {
+    "professor": "Danish Mahmood",
+    "title": "Unit 2 notes · Colour schemes in museum display",
+    "summary": "Notes on colour theory: basic colour schemes, harmonies of related and contrasting colours, and the function of colour in museum display and interior decoration.",
+    "kind": "typed",
+    "credit": "Dr. Danish Mahmood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Museology/Sem4/MUM4102_Museum-Marketing-And-Public-Relation/Unit-1/Class-Notes_Concept-of-Market-in-Museums.pdf",
+   "s": 240622,
+   "h": "13fc67a24ab252261715802d86fdd70be1f453b2570330aededdb68db91bae68",
+   "t": 1797047430,
+   "meta": {
+    "professor": "Danish Mahmood",
+    "title": "Unit 1 notes · Concept of market in museums",
+    "summary": "Explains the concept of a 'market' for museums, analysing people–museum relationships and how museums compete by responding to public needs and interests.",
+    "kind": "typed",
+    "credit": "Dr. Danish Mahmood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Museology/Sem3/MUM3103_Museum-Management-And-Administration/Unit-1/Class-Notes_Critical-Path-Analysis.pdf",
+   "s": 185511,
+   "h": "cde76aeb0edab3108d0cebfee21cab1b1f33e2f412e6d9d1016874cc994cea5c",
+   "t": 1797047430,
+   "meta": {
+    "professor": "Danish Mahmood",
+    "title": "Critical Path Analysis (CPA)",
+    "summary": "Notes on the Critical Path Method/Analysis (CPA) and PERT for scheduling and managing project activities in museum management.",
+    "kind": "typed",
+    "credit": "Dr. Danish Mahmood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Museology/Sem1/MUM1171_Preservation-of-Natural-History-Specimens/Manuals/Lecture-Slides_Cleaning-and-Preservation-of-Egg-Shell.pdf",
+   "s": 1451947,
+   "h": "d9ac2137e5c3b3d5e82a6dd19de8b5650c62efc81de26d0e0ea2be56cb9aebd3",
+   "t": 1797047430,
+   "meta": {
+    "professor": "Danish Mahmood",
+    "title": "Cleaning and Preservation of Egg Shell for Natural History Collection",
+    "summary": "Slides on the cleaning and preservation of bird, amphibian and reptile egg shells for natural history collections.",
+    "kind": "slides",
+    "credit": "Dr. Danish Mahmood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Museology/Sem4/MUM4102_Museum-Marketing-And-Public-Relation/Unit-3/Class-Notes_Fundraising-in-Museums.pdf",
+   "s": 123232,
+   "h": "e9f989f205a633022a0b141a245a9108cf1d77ef9020083b1e9beda0117082db",
+   "t": 1797047430,
+   "meta": {
+    "professor": "Danish Mahmood",
+    "title": "Fundraising in Museums",
+    "summary": "Notes on why and how museums raise funds: project types, public and private funding sources, and basic fundraising questions.",
+    "kind": "typed",
+    "credit": "Dr. Danish Mahmood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Museology/Sem1/MUM1102_Preservation-and-Conservation-of-Natural-History-Collections/Unit-4/Lecture-Slides_Freeze-Drying.pdf",
+   "s": 434114,
+   "h": "3becfa7478cdd587d2352daf7cbdd1c570716d30b6b6bebadba0e8e5b8ab3187",
+   "t": 1797047430,
+   "meta": {
+    "professor": "Danish Mahmood",
+    "title": "Freeze drying technique (lyophilisation) of natural history specimens",
+    "summary": "Slides on freeze drying (lyophilisation): principle, freeze dryer, specimen preparation, pretreatment, freezing, primary and secondary drying, precautions, uses and limitations.",
+    "kind": "slides",
+    "credit": "Dr. Danish Mahmood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Museology/Sem1/MUM1102_Preservation-and-Conservation-of-Natural-History-Collections/Unit-3/Lecture-Slides_Herbarium-Techniques-and-Functions.pdf",
+   "s": 1182080,
+   "h": "982ef8e90046dc86a1ee6ae1a55febb57c01d219374af178b050c4d9cf020a56",
+   "t": 1797047430,
+   "meta": {
+    "professor": "Danish Mahmood",
+    "title": "Herbarium · techniques and functions",
+    "summary": "Slides on herbarium definition, techniques of specimen collection, pressing, labelling, mounting and the functions of herbaria in natural history collections.",
+    "kind": "slides",
+    "credit": "Dr. Danish Mahmood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Museology/Sem3/MUM3101_Museum-Communication-Interpretation-and-Education/Unit-2/Notes_Heritage-Interpretation-Centers.pdf",
+   "s": 227502,
+   "h": "7160767f742544dca9ff3c2b94fa6d81c684719338d646a5e1322550808034b8",
+   "t": 1797047430,
+   "meta": {
+    "professor": "Danish Mahmood",
+    "title": "Unit 2 notes · Heritage interpretation centres",
+    "summary": "Typed notes on the origins, principles and practice of heritage interpretation, with examples of heritage interpretation centres.",
+    "kind": "typed",
+    "credit": "Dr. Danish Mahmood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Museology/Sem1/MUM1103_Introduction-to-Archeology-and-History/Unit-2/Notes_Historiography.pdf",
+   "s": 456875,
+   "h": "6868e05e411ca372053c95c879ea95b89b620d9948fc701403a0b3223fc43691",
+   "t": 1797047430,
+   "meta": {
+    "professor": "Danish Mahmood",
+    "title": "Unit 2 notes · Historiography",
+    "summary": "Typed notes on historiography: the writing of history from critically examined sources, and the theory and history of historical writing.",
+    "kind": "typed",
+    "credit": "Dr. Danish Mahmood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Museology/Sem2/MUM2102_Introduction-to-Natural-History-and-History-of-Art/Unit-4/Notes_Introduction-of-Arch-and-Dome-during-Sultanate-Period.pdf",
+   "s": 307744,
+   "h": "7293782567ca5f393b90461f8f156423e223f47ceb7580faeda3e42f671c8d56",
+   "t": 1797047430,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Danish Mahmood",
+    "title": "Introduction of Arch and Dome during Sultanate Period",
+    "summary": "Typed note on the coming of Muslim rulers and the introduction of arches, domes and minarets in Sultanate-period Indian architecture.",
+    "kind": "typed",
+    "credit": "Dr. Danish Mahmood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Museology/Sem4/MUM4102_Museum-Marketing-And-Public-Relation/Unit-2/Notes_Museum-as-a-Product-for-the-Marketing-Mix.pdf",
+   "s": 786867,
+   "h": "c7b467e9a375319bd9c1665336e6c8001c20d0131c65feb567f482e4fb5d7037",
+   "t": 1797047430,
+   "meta": {
+    "author": "Danish Mahmood",
+    "source": "AMU website (official)",
+    "professor": "Danish Mahmood",
+    "title": "Museum as a Product for the Marketing Mix",
+    "summary": "Dr. Danish Mahmood's article-style note explaining museum products (tangible and intangible) within the marketing mix, citing Philip Kotler.",
+    "kind": "scan-printed",
+    "credit": "Dr. Danish Mahmood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Museology/Sem2/MUM2102_Introduction-to-Natural-History-and-History-of-Art/Unit-3/Notes_Mughal-School-of-Paintings.pdf",
+   "s": 706761,
+   "h": "fcfee82fc2d23fc374b1507ec12496c9f5ccb0238a529dd2cd80957b38fcc27b",
+   "t": 1797047430,
+   "meta": {
+    "author": "Danish Mahmood",
+    "source": "AMU website (official)",
+    "professor": "Danish Mahmood",
+    "title": "Mughal School of Paintings",
+    "summary": "Typed notes on the origin, features and themes of the Mughal school of Indian painting.",
+    "kind": "typed",
+    "credit": "Dr. Danish Mahmood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Museology/Sem2/MUM2101_Museum-Exhibition-Display-and-Evaluation/Unit-2/Notes_Museum-Lighting.pdf",
+   "s": 120978,
+   "h": "21de781cb21dc924c9f3aabf730dde00a4c7804bd5d5423fc23e73e5375fdcbc",
+   "t": 1797047430,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Danish Mahmood",
+    "title": "Unit 2 notes · Museum Lighting",
+    "summary": "Notes on museum lighting: daylight, colour temperature and colour rendering, lighting inside showcases, and ease of maintenance of a lighting scheme.",
+    "kind": "typed",
+    "credit": "Dr. Danish Mahmood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Museology/Sem2/MUM2101_Museum-Exhibition-Display-and-Evaluation/Unit-1/Notes_Museum-Display-Cases-and-Showcases.pdf",
+   "s": 537273,
+   "h": "da9b6741a0706211daa84aa660ddce86fedc7015e182af1a8975fc652963a61e",
+   "t": 1797047430,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Danish Mahmood",
+    "title": "Unit 1 notes · Museum Display Cases and Showcases",
+    "summary": "Notes on museum showcases and display cases: their functions, types, materials and use in protecting and presenting objects.",
+    "kind": "typed",
+    "credit": "Dr. Danish Mahmood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Museology/Sem2/MUM2101_Museum-Exhibition-Display-and-Evaluation/Unit-3/Notes_Museum-Text-and-Labels.pdf",
+   "s": 170654,
+   "h": "705640200b18c23e999da793e948c191a365b2a2ca07a29787835ab4bcae0167",
+   "t": 1797047430,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Danish Mahmood",
+    "title": "Unit 3 notes · Museum Text and Labels",
+    "summary": "Notes on writing, designing and positioning museum text and labels: kinds of labels, hierarchy of information and effective labelling.",
+    "kind": "typed",
+    "credit": "Dr. Danish Mahmood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Museology/Sem3/MUM3103_Museum-Management-And-Administration/Unit-1/Notes_Management-Planning-and-Policy-Development.pdf",
+   "s": 145815,
+   "h": "9a2773349f85820770ab3c3edf366ccb7874e922f9e47103f8ef7da01f87e951",
+   "t": 1797047430,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Danish Mahmood",
+    "title": "Unit 1 notes · Management Planning and Policy Development",
+    "summary": "Danish Mahmood's notes on written museum management plans, purpose, programme of action, resource use, monitoring and evaluation.",
+    "kind": "typed",
+    "credit": "Dr. Danish Mahmood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Museology/Sem3/MUM3103_Museum-Management-And-Administration/Unit-1/Notes_Management-by-Objectives.pdf",
+   "s": 412563,
+   "h": "8bb36e91854efe7ed37ad10ecb851fe28dca760c9318698ca9931d09eae4d852",
+   "t": 1797047430,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Danish Mahmood",
+    "title": "Unit 1 notes · Management by Objectives (MBO)",
+    "summary": "Notes on Management by Objectives: its origin with Peter Drucker, defining and sequencing objectives and measuring accomplishment in museum management.",
+    "kind": "typed",
+    "credit": "Dr. Danish Mahmood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Museology/Sem2/MUM2102_Introduction-to-Natural-History-and-History-of-Art/Unit-3/Notes_Mauryan-Sculpture.pdf",
+   "s": 9929561,
+   "h": "e39a29345c4770fbec2fae7de44ec49e791235abbe7162442c8d9d6838650a5f",
+   "t": 1797047430,
+   "meta": {
+    "professor": "Danish Mahmood",
+    "title": "Unit 3 notes · Sculpture in the Mauryan period",
+    "summary": "Chapter on the arts of the Mauryan period: Ashokan pillars, the Sarnath Lion Capital, Yaksha/Yakshi images and rock-cut caves such as Lomus Rishi.",
+    "kind": "typed",
+    "year": "2019-20",
+    "credit": "Dr. Danish Mahmood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Museology/Sem2/MUM2101_Museum-Exhibition-Display-and-Evaluation/Unit-3/Lecture-Slides_Museum-Exhibition-Purpose-and-Types.pdf",
+   "s": 3926043,
+   "h": "d880fad7ca262cfed8dc1107bf99e1a07a95d938d734c14fe3ad690c752fd000",
+   "t": 1797047430,
+   "meta": {
+    "professor": "Danish Mahmood",
+    "title": "Museum Exhibition: purpose and types (slides)",
+    "summary": "Slide deck defining display, exhibit and exhibition and describing the purposes and types of museum exhibitions.",
+    "kind": "slides",
+    "credit": "Dr. Danish Mahmood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Museology/Sem2/MUM2101_Museum-Exhibition-Display-and-Evaluation/Unit-2/Lecture-Slides_Museum-Lighting.pdf",
+   "s": 783500,
+   "h": "97a4df428372de5e50352dd65af1144b7aebc31dc1926cb2990a6662e30a0a69",
+   "t": 1797047430,
+   "meta": {
+    "professor": "Danish Mahmood",
+    "title": "Museum lighting (slides)",
+    "summary": "Slides on museum lighting: lighting techniques for light-sensitive artefacts, fixtures and the advantages of different lighting types.",
+    "kind": "slides",
+    "credit": "Dr. Danish Mahmood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Museology/Sem3/MUM3103_Museum-Management-And-Administration/Unit-3/Lecture-Slides_Introduction-to-Museum-Security.pdf",
+   "s": 1183626,
+   "h": "2cdf64dd0cfdc0a0a8028efa9e02c773cc79a81cf1700d887bfc411c9dc5c582",
+   "t": 1797047430,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Danish Mahmood",
+    "title": "Lecture slides · Introduction to Museum Security",
+    "summary": "Slides on defining museum security, security policy principles, security committees, protection measures and security programmes, with a bibliography.",
+    "kind": "slides",
+    "credit": "Dr. Danish Mahmood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Museology/Sem4/MUM4102_Museum-Marketing-And-Public-Relation/Unit-3/Notes_New-Sources-of-Income-in-Museums.pdf",
+   "s": 141198,
+   "h": "064de7555c02ed3554863a9c99fb6614ab972170e5fd7f34f72930dda84c1921",
+   "t": 1797047430,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Danish Mahmood",
+    "title": "New Sources of Income in Museums",
+    "summary": "Typed notes on generating operational income for museums: admission charges, museum shops and web retail, and other income sources.",
+    "kind": "typed",
+    "credit": "Dr. Danish Mahmood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Museology/Sem1/MUM1103_Introduction-to-Archeology-and-History/Unit-3/Notes_Paleography.pdf",
+   "s": 133789,
+   "h": "3075b1d8878719220ecfeea9492e7fd5d690727a45220f750bb70cefe4de1b3f",
+   "t": 1797047430,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Danish Mahmood",
+    "title": "Paleography",
+    "summary": "Typed notes on paleography: its definition, the writing materials and scripts paleographers study, and its use in dating documents.",
+    "kind": "typed",
+    "credit": "Dr. Danish Mahmood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Museology/Sem1/MUM1102_Preservation-and-Conservation-of-Natural-History-Collections/Complete-Notes/Lecture-Slides_Preservation-of-Biological-Specimens.pdf",
+   "s": 1436663,
+   "h": "c0562503068cf46131fd28933ec7c9e90361a6181c6251082430b134618d99d0",
+   "t": 1797047430,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Danish Mahmood",
+    "title": "Preservation of Biological Specimens",
+    "summary": "Slides on preserving natural-history/biological specimens: deterioration, wet preservation, formalin and alcohol preservatives, alizarin mounts, preventive and curative conservation.",
+    "kind": "slides",
+    "credit": "Dr. Danish Mahmood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Museology/Sem1/MUM1102_Preservation-and-Conservation-of-Natural-History-Collections/Unit-4/Lecture-Slides_Preventive-Conservation-of-Biological-Specimens.pdf",
+   "s": 4411311,
+   "h": "5898a2e973201936362a0267e71768b426ca08bb435ad4b2f4212344869456c5",
+   "t": 1797047430,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Danish Mahmood",
+    "title": "Preventive Conservation of Biological Specimens",
+    "summary": "Slides on preventive and curative conservation of biological specimens: physical measures, disaster planning, remedial conservation.",
+    "kind": "slides",
+    "credit": "Dr. Danish Mahmood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Museology/Sem2/MUM2102_Introduction-to-Natural-History-and-History-of-Art/Unit-3/Class-Notes_Rajasthani-Painting.pdf",
+   "s": 599312,
+   "h": "f80306e6fe465bc3d6084967a0665b64af11e8a19ca9898b242885b18899d311",
+   "t": 1797047430,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Danish Mahmood",
+    "title": "Rajasthani Painting",
+    "summary": "Short typed note on the Rajasthani schools of painting, their centres and religious themes.",
+    "kind": "typed",
+    "credit": "Dr. Danish Mahmood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Museology/Sem1/MUM1103_Introduction-to-Archeology-and-History/Unit-1/Notes_Remote-Sensing_2024-25.pdf",
+   "s": 477396,
+   "h": "e2a809bab749fb3437576d456d4ff88c35853b1380f724b8955dc7e2980beae4",
+   "t": 1797047430,
+   "meta": {
+    "professor": "Danish Mahmood",
+    "title": "Notes · Remote Sensing",
+    "summary": "Typed notes on remote sensing: definition, sensors, information carriers and its use in archaeological exploration and site survey.",
+    "kind": "typed",
+    "credit": "Dr. Danish Mahmood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Museology/Sem2/MUM2101_Museum-Exhibition-Display-and-Evaluation/Unit-4/Notes_Exhibit-Evaluation_2024-25.pdf",
+   "s": 678628,
+   "h": "9794a6710079140b9d3d3cf8a356afb826fbb5d85a2635a4649ac4c815f404d7",
+   "t": 1797047430,
+   "meta": {
+    "professor": "Danish Mahmood",
+    "title": "Notes · Exhibit/Display Evaluation in Museums",
+    "summary": "Typed notes on evaluating museum exhibitions and displays: front-end, formative and summative evaluation and their techniques.",
+    "kind": "typed",
+    "credit": "Dr. Danish Mahmood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Museology/Sem2/MUM2102_Introduction-to-Natural-History-and-History-of-Art/Unit-4/Notes_Stupa_2024-25.pdf",
+   "s": 159886,
+   "h": "fa21f5a6cf6742e7393b0244f0bfc6a138504bc3059e0e23b26864416b917e29",
+   "t": 1797047430,
+   "meta": {
+    "professor": "Danish Mahmood",
+    "title": "Notes · Stupa",
+    "summary": "Typed notes on the Buddhist stupa: origin from burial mounds, relic types enshrined and the structural parts of the stupa.",
+    "kind": "typed",
+    "credit": "Dr. Danish Mahmood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Museology/Sem3/MUM3103_Museum-Management-And-Administration/Unit-1/Class-Notes_SWOT-Analysis.pdf",
+   "s": 169374,
+   "h": "8f1731b41492e75a38ba5409818b60cdef4fd202874efbbad27f67111b569b87",
+   "t": 1797047430,
+   "meta": {
+    "author": "Danish Mahmood",
+    "source": "AMU website (official)",
+    "professor": "Danish Mahmood",
+    "title": "Notes · SWOT Analysis in museum management",
+    "summary": "Typed notes explaining SWOT analysis, its strengths/weaknesses/opportunities/threats framework and its use in museum management planning.",
+    "kind": "typed",
+    "credit": "Dr. Danish Mahmood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Museology/Sem1/MUM1103_Introduction-to-Archeology-and-History/Unit-2/Class-Notes_Sources-of-Ancient-Indian-History.pdf",
+   "s": 135959,
+   "h": "65d7eb103380cc2a601406af13cb77785e2ea47d56c30060b7e3106a6cdabd91",
+   "t": 1797047430,
+   "meta": {
+    "author": "Danish Mahmood",
+    "source": "AMU website (official)",
+    "professor": "Danish Mahmood",
+    "title": "Notes · Sources of Ancient Indian History",
+    "summary": "Typed notes on archaeological and literary sources used to reconstruct ancient Indian history.",
+    "kind": "typed",
+    "credit": "Dr. Danish Mahmood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Museology/Sem1/MUM1103_Introduction-to-Archeology-and-History/Unit-1/Class-Notes_Timeline-of-Civilizations.pdf",
+   "s": 131249,
+   "h": "240c6ffd6a6de29811e637c9ee081dcb324ac0d8b291177eb6154cd2e2ad1429",
+   "t": 1797047430,
+   "meta": {
+    "author": "Danish Mahmood",
+    "source": "AMU website (official)",
+    "professor": "Danish Mahmood",
+    "title": "Notes · Time line of important civilizations of the world",
+    "summary": "Typed notes on the ingredients of civilization and a time line of the major civilizations of the world.",
+    "kind": "typed",
+    "credit": "Dr. Danish Mahmood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Museology/Sem4/MUM4102_Museum-Marketing-And-Public-Relation/Unit-2/Class-Notes_Understanding-Visitors-Comments.pdf",
+   "s": 389003,
+   "h": "1065bf3676231a4c75b7074f821f1a89e2ef93c12d3dd3757202ec9310001a6e",
+   "t": 1797047430,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Danish Mahmood",
+    "title": "Notes · Understanding Visitor Comments",
+    "summary": "Handwritten notes on collecting and interpreting visitors' comments in museums, and why comment books and bulletin boards give unreliable visitor feedback.",
+    "kind": "scan-handwritten",
+    "credit": "Dr. Danish Mahmood"
+   }
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "id": "20261212-035322-amu-chemistry-dr-aminul-islam",
+ "created": "2026-12-12T03:53:22+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Aminul Islam",
+  "note": "Study material that Dr. Aminul Islam (Department of Chemistry, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/100020491.pdf, https://api.amu.ac.in/storage/file/study_material/742333972_201.pdf, https://api.amu.ac.in/storage/file/study_material/1757895849_201.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Sc. (Hons.) Chemistry (programme id bsc-chem, folder Faculty-of-Science/BSc-Chemistry, 8 semesters); M.Sc. Chemistry (one year) (programme id msc-chem, folder Faculty-of-Science/MSc-Chemistry, 2 semesters). Only today's schemes are on the site; old-scheme material passes to today's course that teaches the same subject, as departments do when a scheme changes. For old M.A./M.Sc. material: the M.Sc. course that teaches the topic, else the 4th-year (Sem7 or Sem8) B.Sc. (Hons.) course that does, else the B.Sc. (Hons.) course that does (say in the reason that it was old M.A./M.Sc. material). Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Chemistry/Sem5/CHBSMJ5001_Analytical-Chemistry-I/Complete-Notes/Class-Notes_Analytical-Chemistry_2020-21.pdf",
+   "s": 2824035,
+   "h": "89698e7c353e1bd6681d50b5f723ba65325ccdf8a87b9f93b8a874c6d5b75d1e",
+   "t": 1797047602,
+   "meta": {
+    "professor": "Aminul Islam",
+    "title": "Analytical Chemistry notes · definition of discipline, historical background, errors and t",
+    "summary": "Notes for old B.Sc. V-semester Analytical Chemistry (CHB 554, 2020): analytical methodology, errors (determinate/indeterminate, constant/proportional), reliability and statistical treatment — today's Analytical Chemistry",
+    "kind": "typed",
+    "year": "2020-21",
+    "credit": "Dr. Aminul Islam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Chemistry/Electives/CHMSMJ2E11_Instrumental-Methods-of-Analysis/PYQs-and-Assignments/Z_Sessional-Test-3_2020-21_CHM-1001.pdf",
+   "s": 191356,
+   "h": "3de495a834a20690ddfa0ee08125aae8295dc837db34ca971458f3316dd96580",
+   "t": 1797047602,
+   "meta": {
+    "professor": "Aminul Islam",
+    "title": "Sessional Test III 2020-21 · Analytical Chemistry (CHM 1001)",
+    "summary": "Sessional test paper (max 25 marks, June 2021) on gas chromatography instrumentation, detectors, open tubular vs packed columns, with a question on chromatographic criteria.",
+    "kind": "typed",
+    "year": "2020-21",
+    "credit": "Dr. Aminul Islam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Chemistry/Electives/CHMSMJ2E11_Instrumental-Methods-of-Analysis/Unit-1/Lecture-Slides_Atomic-X-Ray-Spectrometry_2020-21.pdf",
+   "s": 3093781,
+   "h": "5388e027ab58a49f46c3e95f9ba1f32c1fd17e6d3361eaf4dddc0647c8c564a7",
+   "t": 1797047602,
+   "meta": {
+    "professor": "Aminul Islam",
+    "title": "Unit I notes · Atomic X-ray Spectrometry",
+    "summary": "Lecture notes on atomic X-ray spectrometry: generation and spectra of X-rays, X-ray absorption edge method, X-ray fluorescence principle, transducers, wavelength/energy-dispersive instruments, qualitative and quantitativ",
+    "kind": "typed",
+    "year": "2020-21",
+    "credit": "Dr. Aminul Islam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Chemistry/Electives/CHMSMJ1E11_Electroanalytical-Methods/PYQs-and-Assignments/Z_Sessional-Test-3_2020-21_CHM-4042.pdf",
+   "s": 111235,
+   "h": "26b7c889559abdb44052f43d1b3e155f9ecce93af0a0ff2a2edf6d28f85af886",
+   "t": 1797047602,
+   "meta": {
+    "professor": "Aminul Islam",
+    "title": "Sessional Test III 2020-21 · Electroanalytical Methods (CHM-4042)",
+    "summary": "Sessional test paper (max 35 marks, May 2021) on departures of measured cell potential from thermodynamic values, polarization and limits on potential in voltammetry.",
+    "kind": "typed",
+    "year": "2020-21",
+    "credit": "Dr. Aminul Islam"
+   }
+  }
+ ]
+}

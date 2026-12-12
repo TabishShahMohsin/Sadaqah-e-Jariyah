@@ -1,0 +1,55 @@
+{
+ "id": "20261212-035021-amu-industrial-chemistry-dr-mohd-azfar-s",
+ "created": "2026-12-12T03:50:20+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Mohd Azfar Shaida",
+  "note": "Study material that Dr. Mohd Azfar Shaida (Department of Industrial Chemistry, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/1687844777_10079922.pdf, https://api.amu.ac.in/storage/file/study_material/2068802380_10079922.pdf, https://api.amu.ac.in/storage/file/study_material/164671221_10079922.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Sc. (Hons.) Industrial Chemistry (programme id bsc-indchem, folder Faculty-of-Science/BSc-Industrial-Chemistry, 8 semesters); M.Sc. Industrial Chemistry (programme id msc-indchem, folder Faculty-of-Science/MSc-Industrial-Chemistry, 4 semesters). Only today's schemes are on the site; old-scheme material passes to today's course that teaches the same subject, as departments do when a scheme changes. For old M.A./M.Sc. material: the M.Sc. course that teaches the topic, else the 4th-year (Sem7 or Sem8) B.Sc. (Hons.) course that does, else the B.Sc. (Hons.) course that does (say in the reason that it was old M.A./M.Sc. material). Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Industrial-Chemistry/Sem3/ICBSMN3003_Health-and-Safety-in-Industrial-Environments/Complete-Notes/Notes_Fire-Safety.pdf",
+   "s": 1757862,
+   "h": "e793a1f77137f924d62dd8b6ad4088da3bbce1112e685a93d1ad50e266b1f5a1",
+   "t": 1797047420,
+   "meta": {
+    "professor": "Mohd Azfar Shaida",
+    "title": "Fire safety · complete notes",
+    "summary": "Full course-level notes on fire safety: fire chemistry, fire triangle and tetrahedron, fire hazards, prevention and extinguishing measures.",
+    "kind": "typed",
+    "credit": "Dr. Mohd Azfar Shaida"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Industrial-Chemistry/Sem1/ICBSMN1P01_Unit-Operation-Lab-1/Manuals/Lab-Manual_Unit-Operation-Lab-1.pdf",
+   "s": 839663,
+   "h": "5674a0058e466d07240e4e011df38be3d8fa0a35eb39afd493abf44f9115991f",
+   "t": 1797047420,
+   "meta": {
+    "professor": "Mohd Azfar Shaida",
+    "title": "Unit Operations Lab 1 · lab manual",
+    "summary": "Lab manual for Unit Operations Lab 1 (ICBSMN1P01): list of experiments on Soxhlet extraction, steam distillation, drying and distillation.",
+    "kind": "typed",
+    "credit": "Dr. Mohd Azfar Shaida"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Industrial-Chemistry/Sem1/ICBSMN1003_Basic-of-Unit-Operations/Unit-4/Lab-Manual_Heat-and-Mass-Transfer-Lab.pdf",
+   "s": 355744,
+   "h": "ab0eddec9aab3868bfdec0a1a8d3387174a9ec084b32102933b273b4c58d15b7",
+   "t": 1797047420,
+   "meta": {
+    "professor": "Mohd Azfar Shaida",
+    "title": "Heat and Mass Transfer Lab · lab manual",
+    "summary": "Lab manual for the Heat and Mass Transfer Lab (ICBSMN2P02): experiments on shell-and-tube heat exchanger rate and overall heat transfer coefficient, open pan evaporator.",
+    "kind": "typed",
+    "credit": "Dr. Mohd Azfar Shaida"
+   }
+  }
+ ]
+}

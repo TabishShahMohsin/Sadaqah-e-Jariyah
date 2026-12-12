@@ -1,0 +1,246 @@
+{
+ "id": "20261212-035230-amu-interdisciplinary-biotechnology-unit",
+ "created": "2026-12-12T03:52:30+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Prof. Rizwan Hasan Khan",
+  "note": "Study material that Prof. Rizwan Hasan Khan (Department of Interdisciplinary Biotechnology Unit, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/66334795_10058142.ppt, https://api.amu.ac.in/storage/file/study_material/355126464_10058142.pdf, https://api.amu.ac.in/storage/file/study_material/317935058_10058142.pptx). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: M.Sc. Biotechnology (programme id msc-biotech, folder Faculty-of-Life-Sciences/MSc-Biotechnology, 2 semesters). Only today's schemes are on the site; old-scheme material passes to today's course that teaches the same subject, as departments do when a scheme changes. For old M.A./M.Sc. material: the M.Sc. course that teaches the topic, else the 4th-year (Sem7 or Sem8) B.Sc. (Hons.) course that does, else the B.Sc. (Hons.) course that does (say in the reason that it was old M.A./M.Sc. material). Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Electives/BYMLMJ2E01_Genomics-and-Proteomics/Unit-2/Lecture-Slides_Protein-Protein-Interactions_2.pdf",
+   "s": 2946910,
+   "h": "dde4918d4d9d92d1105a5be48151adb011be2930cb421302f9e05b279fafa89e",
+   "t": 1797047550,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Dr. Rizwan A. Khan",
+    "title": "Protein–protein interactions (lecture slides)",
+    "summary": "Slides on protein–protein interactions and the yeast two-hybrid system with bait and prey fusion proteins and a reporter gene.",
+    "kind": "slides",
+    "credit": "Prof. Rizwan Hasan Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Electives/BYMLMJ2E01_Genomics-and-Proteomics/Complete-Notes/Lecture-Slides_Protein-Sequencing.pdf",
+   "s": 1609151,
+   "h": "926b67e9caf5652d2419db1844e0a6ce98b548fd3fe7aeeed129629f5306c2a5",
+   "t": 1797047550,
+   "meta": {
+    "author": "Rameez Sartaj",
+    "source": "AMU website (official)",
+    "title": "Protein sequencing (student seminar slides)",
+    "summary": "Slides covering protein sequencing: introduction, history, strategies, sequencing methods (including N-terminal sequencing) and applications.",
+    "kind": "slides",
+    "credit": "Prof. Rizwan Hasan Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem1/BYMLMJ1P05_Lab-Course-I/Manuals/Lecture-Slides_Protein-Estimation-Lowry-and-Bradford-Assays.pdf",
+   "s": 479430,
+   "h": "559fb30b876e6ffbcc579874a81c6922c2cff619286d167333363c44cff67967",
+   "t": 1797047550,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Dr. Rizwan A. Khan",
+    "title": "Lecture slides · Protein estimation: Lowry and Bradford assays",
+    "summary": "Slides on protein estimation assays, covering the Lowry assay principle and procedure and introducing the Bradford assay.",
+    "kind": "slides",
+    "credit": "Prof. Rizwan Hasan Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Electives/BYMLMJ2E01_Genomics-and-Proteomics/Unit-2/Lecture-Slides_Protein-Sequencing.pdf",
+   "s": 997535,
+   "h": "4d3d3a41ac9e63457f7819f2ed1ce3f88d1eb37c2d10e5cc8c98adda46000b1e",
+   "t": 1797047550,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Dr. Rizwan A. Khan",
+    "title": "Lecture slides · Protein sequencing",
+    "summary": "Slides on protein sequencing: history, strategies and methods, and applications of determining amino-acid sequences.",
+    "kind": "slides",
+    "credit": "Prof. Rizwan Hasan Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Electives/BYMLMJ1E01_Biochemistry-I/Unit-1/Lecture-Slides_Protein-Structure-and-Function.pdf",
+   "s": 5708481,
+   "h": "3d9f8856456e45b26e7427d1652b53ff219332dd70e930357e8f7ae6e1616943",
+   "t": 1797047550,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Dr. Rizwan A. Khan",
+    "title": "Lecture slides · Protein structure and its function",
+    "summary": "Slides on proteins and amino acids: essential/nonessential amino acids, the peptide bond, and the levels of protein structure and their functions.",
+    "kind": "slides",
+    "credit": "Prof. Rizwan Hasan Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Electives/BYMLMJ1E01_Biochemistry-I/Unit-1/Lecture-Slides_Protein-Structure_2.pdf",
+   "s": 5042329,
+   "h": "bd55f55742c47c6083d560f97db1120b42225aea49a86debf0c125da030b4c3a",
+   "t": 1797047550,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Dr. Rizwan A. Khan",
+    "title": "Lecture slides · Protein structure",
+    "summary": "Slides on protein structure: the 20 L-alpha amino acids, peptide bonds and the polypeptide backbone, residues, and the range of protein sizes.",
+    "kind": "slides",
+    "credit": "Prof. Rizwan Hasan Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem1/BYMLMJ1005_Analytical-Techniques-I/Unit-4/Lecture-Slides_Radioisotopes-in-Biology.pdf",
+   "s": 1399008,
+   "h": "cbbb219706a732500238b7b593bb5532c0ea780044e7ecc7e46d2c2c4ae47882",
+   "t": 1797047550,
+   "meta": {
+    "professor": "Dr. Rizwan A. Khan",
+    "title": "Slides · Radioisotopes in biology",
+    "summary": "Slides on radioisotopes in biology: isotopes and radioactive decay, history of radioactivity, applications and scope in biological research, and disadvantages.",
+    "kind": "slides",
+    "credit": "Prof. Rizwan Hasan Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Electives/BYMLMJ1E01_Biochemistry-I/Unit-1/Lecture-Slides_Protein-Structure-Basics.pdf",
+   "s": 1365984,
+   "h": "01e006141dd929e36d2426720a116539fe3d182837d8afc223b399dfd7865aba",
+   "t": 1797047550,
+   "meta": {
+    "professor": "Dr. Rizwan A. Khan",
+    "title": "Slides · Protein basics: structure and conformation",
+    "summary": "Slide deck on protein function and structure: amino acids and peptide linkage, primary to quaternary structure, dihedral angles and Ramachandran plots, sequence variation.",
+    "kind": "slides",
+    "credit": "Prof. Rizwan Hasan Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Electives/BYMLMJ2E01_Genomics-and-Proteomics/Unit-1/Lecture-Slides_RAPD.pdf",
+   "s": 1668090,
+   "h": "ba3499c7e4061d91a1b256902ca6dcb0241d82aad3feb4de586344df6b002985",
+   "t": 1797047550,
+   "meta": {
+    "professor": "Dr. Rizwan A. Khan",
+    "title": "Lecture slides · RAPD (Randomly Amplified Polymorphic DNA)",
+    "summary": "Slides on RAPD: PCR-based marker with a single short 10-nucleotide primer, primer design without prior sequence information and applications.",
+    "kind": "slides",
+    "credit": "Prof. Rizwan Hasan Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem1/BYMLMJ1007_Genetics-and-Genetic-Engineering-I/Complete-Notes/Lecture-Slides_Production-of-Recombinant-Therapeutic-Proteins.pdf",
+   "s": 3490596,
+   "h": "990b2a656a55c7c02ead3e4afbf0bac202586c9c5bfd68535574295c4282e2e6",
+   "t": 1797047550,
+   "meta": {
+    "professor": "Dr. Rizwan A. Khan",
+    "title": "Lecture slides · Production of recombinant therapeutic proteins",
+    "summary": "Slides on producing recombinant therapeutic proteins, beginning with insulin and diabetes mellitus, for the expression/transgenics part of the course.",
+    "kind": "slides",
+    "credit": "Prof. Rizwan Hasan Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem1/BYMLMJ1007_Genetics-and-Genetic-Engineering-I/Unit-2/Lecture-Slides_Recombinant-Therapeutic-Proteins-Insulin.pdf",
+   "s": 4026272,
+   "h": "910557b03e040026e1de9e280fe26c9278ee290e983de2a9322a3981c8e66a02",
+   "t": 1797047550,
+   "meta": {
+    "professor": "Dr. Rizwan A. Khan",
+    "title": "Recombinant therapeutic proteins · insulin",
+    "summary": "Slides on producing recombinant therapeutic protein insulin by expression-vector cloning, for diabetes therapy.",
+    "kind": "slides",
+    "credit": "Prof. Rizwan Hasan Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Electives/BYMLMJ2E01_Genomics-and-Proteomics/Unit-1/Lecture-Slides_Restriction-Fragment-Length-Polymorphism.pdf",
+   "s": 3514738,
+   "h": "a0c15fad464440cfc0b41c94c7d9ab3b134c588146c43b94776b2fcdbf9abcf5",
+   "t": 1797047550,
+   "meta": {
+    "professor": "Dr. Rizwan A. Khan",
+    "title": "Lecture slides · Restriction Fragment Length Polymorphism (RFLP)",
+    "summary": "37-slide deck on RFLP: restriction digestion, probes and hybridization, and use as a co-dominant molecular marker in genome analysis.",
+    "kind": "slides",
+    "credit": "Prof. Rizwan Hasan Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Electives/BYMLMJ1E01_Biochemistry-I/Unit-1/Lecture-Slides_Amyloid-Induction-and-Inhibition-by-Antibiotics.pdf",
+   "s": 6908524,
+   "h": "cb458057d5da47b850d8a398b11e07cb3885422d1a5eaa7d0d0d3973cc308d21",
+   "t": 1797047550,
+   "meta": {
+    "professor": "Dr. Rizwan A. Khan",
+    "title": "Seminar slides · Amyloid induction and its inhibition by antibiotics",
+    "summary": "Seminar deck starting from protein and amino-acid structure and moving to amyloid fibril induction and inhibition by antibiotics.",
+    "kind": "slides",
+    "credit": "Prof. Rizwan Hasan Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Electives/BYMLMJ2E01_Genomics-and-Proteomics/Unit-1/Lecture-Slides_Hybridisation-and-Applications.pdf",
+   "s": 7402511,
+   "h": "bf36b1cf2d161066fe180bb1c5f777907465ffeab96f28ca92e7aafcbe17d8d6",
+   "t": 1797047550,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Prof. Rizwan Hasan Khan)",
+    "professor": "Dr. Rizwan A. Khan",
+    "title": "Hybridisation and applications · Southern, in situ, RFLP, microarray and SNP analysis",
+    "summary": "Slides on nucleic-acid hybridisation and probes, Southern and in situ hybridisation, RFLP, microarray and SNP analysis.",
+    "kind": "slides",
+    "credit": "Prof. Rizwan Hasan Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem1/BYMLMJ1007_Genetics-and-Genetic-Engineering-I/Unit-2/Lecture-Slides_Cloning-Vectors-and-Methodology.pdf",
+   "s": 826317,
+   "h": "e4a1a185d8f5ff17e8e4265e9143bd4d3581420a099105534a19f94575ccbf2e",
+   "t": 1797047550,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Prof. Rizwan Hasan Khan)",
+    "professor": "Dr. Rizwan A. Khan",
+    "title": "Cloning vectors and methodology",
+    "summary": "Slides on what cloning is, how DNA cloning is done, validation and applications, used for the cloning vectors unit.",
+    "kind": "slides",
+    "credit": "Prof. Rizwan Hasan Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem1/BYMLMJ1007_Genetics-and-Genetic-Engineering-I/Unit-2/Class-Notes_Vectors-and-pBR322.pdf",
+   "s": 7553554,
+   "h": "ad616561c28835067db018745b0d5635690664f34552886ff0034cfcbe3837e7",
+   "t": 1797047550,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Prof. Rizwan Hasan Khan)",
+    "professor": "Dr. Rizwan A. Khan",
+    "title": "Handwritten notes · Vectors and pBR322",
+    "summary": "Handwritten notes defining vectors, insert sizes of plasmid, lambda, cosmid and artificial chromosome vectors, and pBR322 naming.",
+    "kind": "slides",
+    "credit": "Prof. Rizwan Hasan Khan"
+   }
+  }
+ ]
+}

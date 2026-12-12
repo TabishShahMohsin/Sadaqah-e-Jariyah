@@ -1,0 +1,251 @@
+{
+ "id": "20261212-040716-open-electives-home",
+ "created": "2026-12-12T04:07:16+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "note": "open electives filed under the department that offers them"
+ },
+ "ops": [
+  {
+   "op": "move",
+   "from": "Faculty-of-Life-Sciences/MSc-Biochemistry/Electives/MUM3091_Preservation-Techniques-in-Bio-Spe/Syllabus/MUM3091_Syllabus.pdf",
+   "to": "Faculty-of-Life-Sciences/MSc-Museology/Electives/MUM3091_Preservation-Techniques-in-Bio-Spe/Syllabus/MUM3091_Syllabus.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Life-Sciences/MSc-Biochemistry/Electives/WLM3091_Wildlife-Conservation-in-India/Syllabus/WLM3091_Syllabus.pdf",
+   "to": "Faculty-of-Life-Sciences/MSc-Wildlife-Science/Electives/WLM3091_Wildlife-Conservation-in-India/Syllabus/WLM3091_Syllabus.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MCA/Electives/STM4091_Applied-Statistics/Complete-Notes/Notes_Applied-Statistics_Complete.pdf",
+   "to": "Faculty-of-Science/MSc-Statistics/Electives/STM4091_Applied-Statistics/Complete-Notes/Notes_Applied-Statistics_Complete.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MCA/Electives/STM4091_Applied-Statistics/Complete-Notes/Notes_Testing-of-Statistical-Hypothesis.pdf",
+   "to": "Faculty-of-Science/MSc-Statistics/Electives/STM4091_Applied-Statistics/Complete-Notes/Notes_Testing-of-Statistical-Hypothesis.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MCA/Electives/STM4091_Applied-Statistics/PYQs-and-Assignments/Sem-End_2017-18_STM4091ORM4091.pdf",
+   "to": "Faculty-of-Science/MSc-Statistics/Electives/STM4091_Applied-Statistics/PYQs-and-Assignments/Sem-End_2017-18_STM4091ORM4091.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MCA/Electives/STM4091_Applied-Statistics/PYQs-and-Assignments/Sem-End_2018-19.pdf",
+   "to": "Faculty-of-Science/MSc-Statistics/Electives/STM4091_Applied-Statistics/PYQs-and-Assignments/Sem-End_2018-19.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MCA/Electives/STM4091_Applied-Statistics/PYQs-and-Assignments/Sem-End_2021-22.pdf",
+   "to": "Faculty-of-Science/MSc-Statistics/Electives/STM4091_Applied-Statistics/PYQs-and-Assignments/Sem-End_2021-22.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MCA/Electives/STM4091_Applied-Statistics/PYQs-and-Assignments/Sem-End_2023-24_STM2091.pdf",
+   "to": "Faculty-of-Science/MSc-Statistics/Electives/STM4091_Applied-Statistics/PYQs-and-Assignments/Sem-End_2023-24_STM2091.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MCA/Electives/STM4091_Applied-Statistics/PYQs-and-Assignments/Sem-End_2024-25_STM-4091.pdf",
+   "to": "Faculty-of-Science/MSc-Statistics/Electives/STM4091_Applied-Statistics/PYQs-and-Assignments/Sem-End_2024-25_STM-4091.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MCA/Electives/STM4091_Applied-Statistics/PYQs-and-Assignments/Z_PYQ-Solutions_Sessional-2021-22_and_Sem-End_2021-2024_STM-4091.pdf",
+   "to": "Faculty-of-Science/MSc-Statistics/Electives/STM4091_Applied-Statistics/PYQs-and-Assignments/Z_PYQ-Solutions_Sessional-2021-22_and_Sem-End_2021-2024_STM-4091.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MCA/Electives/STM4091_Applied-Statistics/PYQs-and-Assignments/Z_Sessional_2021-22.pdf",
+   "to": "Faculty-of-Science/MSc-Statistics/Electives/STM4091_Applied-Statistics/PYQs-and-Assignments/Z_Sessional_2021-22.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MCA/Electives/STM4091_Applied-Statistics/PYQs-and-Assignments/Z_Sessional_2024-25_Set-A.pdf",
+   "to": "Faculty-of-Science/MSc-Statistics/Electives/STM4091_Applied-Statistics/PYQs-and-Assignments/Z_Sessional_2024-25_Set-A.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MCA/Electives/STM4091_Applied-Statistics/PYQs-and-Assignments/Z_Sessional_2024-25_Set-B.pdf",
+   "to": "Faculty-of-Science/MSc-Statistics/Electives/STM4091_Applied-Statistics/PYQs-and-Assignments/Z_Sessional_2024-25_Set-B.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MCA/Electives/STM4091_Applied-Statistics/PYQs-and-Assignments/Z_Sessional_2024-25_Set-C.pdf",
+   "to": "Faculty-of-Science/MSc-Statistics/Electives/STM4091_Applied-Statistics/PYQs-and-Assignments/Z_Sessional_2024-25_Set-C.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MCA/Electives/STM4091_Applied-Statistics/Syllabus/STM4091_Syllabus_2024-25.pdf",
+   "to": "Faculty-of-Science/MSc-Statistics/Electives/STM4091_Applied-Statistics/Syllabus/STM4091_Syllabus_2024-25.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MCA/Electives/STM4091_Applied-Statistics/Unit-1/Class-Notes_Bernoulli-Trial-and-Bernoulli-Distribution_2024-25.pdf",
+   "to": "Faculty-of-Science/MSc-Statistics/Electives/STM4091_Applied-Statistics/Unit-1/Class-Notes_Bernoulli-Trial-and-Bernoulli-Distribution_2024-25.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MCA/Electives/STM4091_Applied-Statistics/Unit-1/Class-Notes_Exponential-Distribution_2024-25.pdf",
+   "to": "Faculty-of-Science/MSc-Statistics/Electives/STM4091_Applied-Statistics/Unit-1/Class-Notes_Exponential-Distribution_2024-25.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MCA/Electives/STM4091_Applied-Statistics/Unit-1/Class-Notes_Geometric-Distribution_2024-25.pdf",
+   "to": "Faculty-of-Science/MSc-Statistics/Electives/STM4091_Applied-Statistics/Unit-1/Class-Notes_Geometric-Distribution_2024-25.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MCA/Electives/STM4091_Applied-Statistics/Unit-1/Class-Notes_Normal-Distribution_2024-25.pdf",
+   "to": "Faculty-of-Science/MSc-Statistics/Electives/STM4091_Applied-Statistics/Unit-1/Class-Notes_Normal-Distribution_2024-25.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MCA/Electives/STM4091_Applied-Statistics/Unit-1/Class-Notes_Poisson-Distribution_2024-25.pdf",
+   "to": "Faculty-of-Science/MSc-Statistics/Electives/STM4091_Applied-Statistics/Unit-1/Class-Notes_Poisson-Distribution_2024-25.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MCA/Electives/STM4091_Applied-Statistics/Unit-1/Class-Notes_Probability-Theory_2024-25.pdf",
+   "to": "Faculty-of-Science/MSc-Statistics/Electives/STM4091_Applied-Statistics/Unit-1/Class-Notes_Probability-Theory_2024-25.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MCA/Electives/STM4091_Applied-Statistics/Unit-1/Class-Notes_Unit-1_2024-25_Measures-of-Central-Tendency-and-Dispersion.pdf",
+   "to": "Faculty-of-Science/MSc-Statistics/Electives/STM4091_Applied-Statistics/Unit-1/Class-Notes_Unit-1_2024-25_Measures-of-Central-Tendency-and-Dispersion.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MCA/Electives/STM4091_Applied-Statistics/Unit-1/Notes_Measures-of-Central-Tendency_2024-25.pdf",
+   "to": "Faculty-of-Science/MSc-Statistics/Electives/STM4091_Applied-Statistics/Unit-1/Notes_Measures-of-Central-Tendency_2024-25.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MCA/Electives/STM4091_Applied-Statistics/Unit-1/Notes_Statistical-Methods-Part-A_Unit-1.pdf",
+   "to": "Faculty-of-Science/MSc-Statistics/Electives/STM4091_Applied-Statistics/Unit-1/Notes_Statistical-Methods-Part-A_Unit-1.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MCA/Electives/STM4091_Applied-Statistics/Unit-1/Notes_Statistical-Methods-Part-B-Theory-of-Attributes_Unit-1.pdf",
+   "to": "Faculty-of-Science/MSc-Statistics/Electives/STM4091_Applied-Statistics/Unit-1/Notes_Statistical-Methods-Part-B-Theory-of-Attributes_Unit-1.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MCA/Electives/STM4091_Applied-Statistics/Unit-1/Z_Assignment-1_2024-25_Solution_Probability.pdf",
+   "to": "Faculty-of-Science/MSc-Statistics/Electives/STM4091_Applied-Statistics/Unit-1/Z_Assignment-1_2024-25_Solution_Probability.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MCA/Electives/STM4091_Applied-Statistics/Unit-2/Class-Notes_Correlation_2024-25.pdf",
+   "to": "Faculty-of-Science/MSc-Statistics/Electives/STM4091_Applied-Statistics/Unit-2/Class-Notes_Correlation_2024-25.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MCA/Electives/STM4091_Applied-Statistics/Unit-2/Class-Notes_Regression-Analysis_2024-25.pdf",
+   "to": "Faculty-of-Science/MSc-Statistics/Electives/STM4091_Applied-Statistics/Unit-2/Class-Notes_Regression-Analysis_2024-25.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MCA/Electives/STM4091_Applied-Statistics/Unit-2/Class-Notes_Sampling-Distribution-and-Testing-of-Hypothesis.pdf",
+   "to": "Faculty-of-Science/MSc-Statistics/Electives/STM4091_Applied-Statistics/Unit-2/Class-Notes_Sampling-Distribution-and-Testing-of-Hypothesis.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MCA/Electives/STM4091_Applied-Statistics/Unit-2/Class-Notes_Test-Based-on-Chi-Square-Distribution_2024-25.pdf",
+   "to": "Faculty-of-Science/MSc-Statistics/Electives/STM4091_Applied-Statistics/Unit-2/Class-Notes_Test-Based-on-Chi-Square-Distribution_2024-25.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MCA/Electives/STM4091_Applied-Statistics/Unit-2/Class-Notes_Test-Based-on-t-Distribution_2024-25.pdf",
+   "to": "Faculty-of-Science/MSc-Statistics/Electives/STM4091_Applied-Statistics/Unit-2/Class-Notes_Test-Based-on-t-Distribution_2024-25.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MCA/Electives/STM4091_Applied-Statistics/Unit-2/Class-Notes_Tests-Based-on-F-Distribution.pdf",
+   "to": "Faculty-of-Science/MSc-Statistics/Electives/STM4091_Applied-Statistics/Unit-2/Class-Notes_Tests-Based-on-F-Distribution.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MCA/Electives/STM4091_Applied-Statistics/Unit-2/Notes_Bivariate-Data-Analysis-Regression-and-Correlation_2024-25.pdf",
+   "to": "Faculty-of-Science/MSc-Statistics/Electives/STM4091_Applied-Statistics/Unit-2/Notes_Bivariate-Data-Analysis-Regression-and-Correlation_2024-25.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MCA/Electives/STM4091_Applied-Statistics/Unit-2/Notes_Correlation_2024-25.pdf",
+   "to": "Faculty-of-Science/MSc-Statistics/Electives/STM4091_Applied-Statistics/Unit-2/Notes_Correlation_2024-25.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MCA/Electives/STM4091_Applied-Statistics/Unit-2/Notes_Measures-of-Central-Tendency_Unit-2.pdf",
+   "to": "Faculty-of-Science/MSc-Statistics/Electives/STM4091_Applied-Statistics/Unit-2/Notes_Measures-of-Central-Tendency_Unit-2.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MCA/Electives/STM4091_Applied-Statistics/Unit-2/Notes_Measures-of-Dispersion_Unit-2.pdf",
+   "to": "Faculty-of-Science/MSc-Statistics/Electives/STM4091_Applied-Statistics/Unit-2/Notes_Measures-of-Dispersion_Unit-2.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MCA/Electives/STM4091_Applied-Statistics/Unit-2/Notes_Moments-Skewness-and-Kurtosis_Unit-2.pdf",
+   "to": "Faculty-of-Science/MSc-Statistics/Electives/STM4091_Applied-Statistics/Unit-2/Notes_Moments-Skewness-and-Kurtosis_Unit-2.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MCA/Electives/STM4091_Applied-Statistics/Unit-3/Class-Notes_ANOVA_2024-25.pdf",
+   "to": "Faculty-of-Science/MSc-Statistics/Electives/STM4091_Applied-Statistics/Unit-3/Class-Notes_ANOVA_2024-25.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MCA/Electives/STM4091_Applied-Statistics/Unit-3/Class-Notes_Unit-3_2024-25.pdf",
+   "to": "Faculty-of-Science/MSc-Statistics/Electives/STM4091_Applied-Statistics/Unit-3/Class-Notes_Unit-3_2024-25.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MCA/Electives/STM4091_Applied-Statistics/Unit-3/Notes_Analysis-of-Variance_2024-25.pdf",
+   "to": "Faculty-of-Science/MSc-Statistics/Electives/STM4091_Applied-Statistics/Unit-3/Notes_Analysis-of-Variance_2024-25.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MCA/Electives/STM4091_Applied-Statistics/Unit-3/Notes_Correlation_Unit-3.pdf",
+   "to": "Faculty-of-Science/MSc-Statistics/Electives/STM4091_Applied-Statistics/Unit-3/Notes_Correlation_Unit-3.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MCA/Electives/STM4091_Applied-Statistics/Unit-3/Notes_Curve-Fitting_Unit-3.pdf",
+   "to": "Faculty-of-Science/MSc-Statistics/Electives/STM4091_Applied-Statistics/Unit-3/Notes_Curve-Fitting_Unit-3.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MCA/Electives/STM4091_Applied-Statistics/Unit-3/Notes_Design-of-Experiment_2024-25.pdf",
+   "to": "Faculty-of-Science/MSc-Statistics/Electives/STM4091_Applied-Statistics/Unit-3/Notes_Design-of-Experiment_2024-25.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MCA/Electives/STM4091_Applied-Statistics/Unit-3/Notes_Regression-Analysis_Unit-3.pdf",
+   "to": "Faculty-of-Science/MSc-Statistics/Electives/STM4091_Applied-Statistics/Unit-3/Notes_Regression-Analysis_Unit-3.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MCA/Electives/STM4091_Applied-Statistics/Unit-3/Notes_Regression_Unit-3_Scan.pdf",
+   "to": "Faculty-of-Science/MSc-Statistics/Electives/STM4091_Applied-Statistics/Unit-3/Notes_Regression_Unit-3_Scan.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MCA/Electives/STM4091_Applied-Statistics/Unit-4/Class-Notes_Sample-Surveys-and-Random-Sampling-Types_2024-25.pdf",
+   "to": "Faculty-of-Science/MSc-Statistics/Electives/STM4091_Applied-Statistics/Unit-4/Class-Notes_Sample-Surveys-and-Random-Sampling-Types_2024-25.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MCA/Electives/STM4091_Applied-Statistics/Unit-4/Notes_Basic-Concepts-of-Sample-Surveys_2024-25.pdf",
+   "to": "Faculty-of-Science/MSc-Statistics/Electives/STM4091_Applied-Statistics/Unit-4/Notes_Basic-Concepts-of-Sample-Surveys_2024-25.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MCA/Electives/STM4091_Applied-Statistics/Unit-4/Notes_Sample-Surveys_Unit-4.pdf",
+   "to": "Faculty-of-Science/MSc-Statistics/Electives/STM4091_Applied-Statistics/Unit-4/Notes_Sample-Surveys_Unit-4.pdf"
+  }
+ ]
+}

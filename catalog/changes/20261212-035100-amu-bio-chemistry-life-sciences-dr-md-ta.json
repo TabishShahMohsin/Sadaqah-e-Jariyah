@@ -1,0 +1,169 @@
+{
+ "id": "20261212-035100-amu-bio-chemistry-life-sciences-dr-md-ta",
+ "created": "2026-12-12T03:51:00+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Md. Tauqir Alam",
+  "note": "Study material that Dr. Md. Tauqir Alam (Department of Bio-chemistry (Life Sciences), AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/100018286.pdf, https://api.amu.ac.in/storage/file/study_material/100018287.pdf, https://api.amu.ac.in/storage/file/study_material/100018284.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Sc. (Hons.) Biochemistry (programme id bsc-biochem, folder Faculty-of-Life-Sciences/BSc-Biochemistry, 8 semesters); M.Sc. Biochemistry (programme id msc-biochem, folder Faculty-of-Life-Sciences/MSc-Biochemistry, 4 semesters). Only today's schemes are on the site; old-scheme material passes to today's course that teaches the same subject, as departments do when a scheme changes. For old M.A./M.Sc. material: the M.Sc. course that teaches the topic, else the 4th-year (Sem7 or Sem8) B.Sc. (Hons.) course that does, else the B.Sc. (Hons.) course that does (say in the reason that it was old M.A./M.Sc. material). Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Biochemistry/Sem3/BCBLMJ3001_Enzymology/Unit-2/Lecture-Slides_Enzyme-Catalysis.pdf",
+   "s": 7609069,
+   "h": "b85497572f1fe10e388ffb2ad5cd8c9638bd75df230c657a59e24402c1e3b9a5",
+   "t": 1797047460,
+   "meta": {
+    "professor": "Md. Tauqir Alam",
+    "title": "Enzymatic catalysis · catalytic mechanisms",
+    "summary": "Slides on enzyme catalytic mechanisms: acid-base and covalent catalysis, metal ion catalysis, proximity/orientation and transition-state stabilization, with keto-enol tautomerization examples.",
+    "kind": "typed",
+    "year": "2019-20",
+    "credit": "Dr. Md. Tauqir Alam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Biochemistry/Sem3/BCBLMJ3001_Enzymology/Unit-1/Enzyme-Classification-and-Nomenclature.pdf",
+   "s": 172093,
+   "h": "41b72b3c6927bf30ec58b7dbdc8f18edfe34369e2e9dbe3b9ece675fc4b44987",
+   "t": 1797047460,
+   "meta": {
+    "professor": "Md. Tauqir Alam",
+    "title": "Enzyme classification and nomenclature (Chapter excerpt)",
+    "summary": "Introductory article by Boyce and Tipton on the IUB classification and nomenclature of enzymes, used as reading for Unit I.",
+    "kind": "typed",
+    "year": "2019-20",
+    "credit": "Dr. Md. Tauqir Alam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Biochemistry/Sem2/BCBLMJ2001_Microbiology/Unit-3/Lecture-Slides_Bacterial-Growth.pdf",
+   "s": 868323,
+   "h": "a01fcbb5282011a4abc3f319725342a4e9ddbf33bb6e302ffc2bec3545e38434",
+   "t": 1797047460,
+   "meta": {
+    "professor": "Md. Tauqir Alam",
+    "title": "Bacterial growth · growth phases and growth curves",
+    "summary": "Slides on bacterial growth by binary fission: growth cycle and its four phases, biphasic, synchronous and in vivo growth curves.",
+    "kind": "slides",
+    "credit": "Dr. Md. Tauqir Alam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Biochemistry/Sem4/BCBLMJ4002_Clinical-Biochemistry/Unit-2/Lecture-Slides_Kidney-and-Renal-Diseases.pdf",
+   "s": 1284697,
+   "h": "a86dd1069b3165e413d6b5c6b59b8d6dbb2dca415030badd018a2d212697ba59",
+   "t": 1797047460,
+   "meta": {
+    "professor": "Md. Tauqir Alam",
+    "title": "Renal diseases · kidney structure and nephron",
+    "summary": "Slides on the gross structure of the kidney and the nephron, the basis of the renal diseases part of Unit II.",
+    "kind": "slides",
+    "credit": "Dr. Md. Tauqir Alam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Biochemistry/Sem2/BCBLMJ2002_Virology/Unit-4/Lecture-Slides_Influenza.pdf",
+   "s": 1675398,
+   "h": "cb4701d654b39c720e9f70b9abbd132c21ec88d7e9eb85dbb9b4a4682b4f6401",
+   "t": 1797047460,
+   "meta": {
+    "professor": "Md. Tauqir Alam",
+    "title": "Influenza · acute viral infection",
+    "summary": "Slides on influenza: the Orthomyxoviridae RNA viruses, symptoms and infection of the respiratory tract.",
+    "kind": "slides",
+    "credit": "Dr. Md. Tauqir Alam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Biochemistry/Sem2/BCBLMJ2002_Virology/Unit-4/Lecture-Slides_Dengue.pdf",
+   "s": 904885,
+   "h": "c18e082cc787892c8b8567b91f516cdc493a95ff446698d3734523ba6af5adb1",
+   "t": 1797047460,
+   "meta": {
+    "professor": "Md. Tauqir Alam",
+    "title": "Dengue · arboviral infection",
+    "summary": "Slides on dengue virus: Flavivirus genome and structure, DEN-1 to DEN-4 serotypes, mosquito transmission and disease.",
+    "kind": "slides",
+    "credit": "Dr. Md. Tauqir Alam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Biochemistry/Sem3/BCBLMJ3001_Enzymology/Unit-1/Lecture-Slides_Introduction-to-Enzymes.pdf",
+   "s": 3501975,
+   "h": "da54aa25b088a6917982e86666dc608deac1b78be6eee85e3ac4a4fbd76d8fbe",
+   "t": 1797047460,
+   "meta": {
+    "professor": "Md. Tauqir Alam",
+    "title": "Introduction to enzymes · nature of enzymes and ribozymes",
+    "summary": "Slides introducing enzymes as biological catalysts: globular protein structure, enzyme rate enhancement and catalytic RNA (ribozymes).",
+    "kind": "slides",
+    "credit": "Dr. Md. Tauqir Alam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Biochemistry/Sem2/BCBLMJ2002_Virology/Unit-4/Lecture-Slides_Hepatitis.pdf",
+   "s": 2737717,
+   "h": "3a119ecf25bb8c71e201bf953323dedd485c3a122563486fc2dbf0255bb8d366",
+   "t": 1797047460,
+   "meta": {
+    "professor": "Md. Tauqir Alam",
+    "title": "Hepatitis · persistent viral infection",
+    "summary": "Slides on hepatitis: acute and chronic liver inflammation, progression to fibrosis and cirrhosis and the hepatocellular carcinoma risk, as taught in the persistent viral infections part of Unit IV.",
+    "kind": "slides",
+    "credit": "Dr. Md. Tauqir Alam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Biochemistry/Sem2/BCBLMJ2001_Microbiology/Unit-1/Lecture-Slides_Criteria-for-Classification-of-Bacteria.pdf",
+   "s": 1732959,
+   "h": "5e25e131f7dbaf8f9f20d8935cfa9f5a09aba08cbe5e098248f79ec307449ce0",
+   "t": 1797047460,
+   "meta": {
+    "professor": "Md. Tauqir Alam",
+    "title": "Criteria for the classification of bacteria · part 1",
+    "summary": "Slides covering the Unit I outline: introduction to microorganisms, criteria used to classify bacteria, numerical taxonomy and Bergey's manual, and the general organisation of bacterial cells.",
+    "kind": "slides",
+    "credit": "Dr. Md. Tauqir Alam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Biochemistry/Sem2/BCBLMJ2001_Microbiology/Unit-3/Lecture-Slides_Bacterial-Growth_2.pdf",
+   "s": 908197,
+   "h": "80edd19a2be357c50e54fede3984f5717e35bdc081e831383fd48b0ce3b215fa",
+   "t": 1797047460,
+   "meta": {
+    "professor": "Md. Tauqir Alam",
+    "title": "Bacterial growth · growth cycle and phases",
+    "summary": "Slides on bacterial growth by binary fission, the five types of growth curves and the lag, log, stationary and decline phases of the growth cycle.",
+    "kind": "slides",
+    "credit": "Dr. Md. Tauqir Alam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Life-Sciences/BSc-Biochemistry/Sem2/BCBLMJ2001_Microbiology/Unit-4/Lecture-Slides_Bacterial-Genetics.pdf",
+   "s": 3035886,
+   "h": "aa096f13888f51757c3f29cf02265d5cfcd09105e7de2af057ff5d806ee05d99",
+   "t": 1797047460,
+   "meta": {
+    "professor": "Md. Tauqir Alam",
+    "title": "Bacterial genetics · mutation and gene transfer",
+    "summary": "Slides on types of mutations and their effects, lateral gene transfer (transformation, transduction, conjugation), transduction types, plasmids and transposable elements.",
+    "kind": "slides",
+    "credit": "Dr. Md. Tauqir Alam"
+   }
+  }
+ ]
+}
