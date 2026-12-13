@@ -1,0 +1,23 @@
+{
+ "id": "20261213-143332-repair-keynote-slides",
+ "created": "2026-12-13T14:33:32+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "note": "repair Keynote export: callouts over answers, misaligned stem-and-leaf slide"
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Commerce/BCom/Sem6/CMBCMJ6001_Business-Statistics/Complete-Notes/Lecture-Slides_Descriptive-Statistics.pdf",
+   "s": 4235214,
+   "h": "6418e30b12fcf016199e299cc8dd65c70701ada96981fda811bd83f0355f9f2c",
+   "t": 1797172412,
+   "meta": {
+    "professor": "Asiya Chaudhary",
+    "credit": "Prof. Asiya Chaudhary",
+    "note": "Repaired from the teacher's Keynote export: two grey callouts that hid answers until a click in class removed (pages 8-9); on page 34 the stem-and-leaf rows re-aligned on their stems, the two lines moved into the gaps and a stray bar through the title removed. Nothing else changed."
+   }
+  }
+ ]
+}
