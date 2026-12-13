@@ -1,0 +1,3309 @@
+{
+ "id": "20261213-095847-dedup",
+ "created": "2026-12-13T09:58:47+00:00",
+ "source": {
+  "kind": "dedup",
+  "by": "maintainer",
+  "note": "194 group(s) of duplicates merged in the admin page"
+ },
+ "ops": [
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BArch/Sem9/ARC5190_Professional-Practice-Valuation-and-Arbitration/PYQs-and-Assignments/Sem-End_2013-14_AR-501.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BArch/Sem9/ARC5190_Professional-Practice-Valuation-and-Arbitration/PYQs-and-Assignments/Sem-End_2013-14_AR-501_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BArch/Sem9/ARC5190_Professional-Practice-Valuation-and-Arbitration/PYQs-and-Assignments/Sem-End_2013-14_AR-501_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BArch/Sem9/ARC5190_Professional-Practice-Valuation-and-Arbitration/PYQs-and-Assignments/Sem-End_2013-14_AR-501.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem3/CHC2032-PKC2152_Fluid-Mechanics/PYQs-and-Assignments/Mid-Sem_2018-19_CHC2030PKC2050.pdf",
+   "meta": {
+    "credit": "Alquama Haider, Umar Iqbal",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem3/CHC2032-PKC2152_Fluid-Mechanics/PYQs-and-Assignments/Mid-Sem_2018-19_CHC2030PKC2050_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem3/CHC2032-PKC2152_Fluid-Mechanics/PYQs-and-Assignments/Mid-Sem_2018-19_CHC2030PKC2050_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem3/CHC2032-PKC2152_Fluid-Mechanics/PYQs-and-Assignments/Mid-Sem_2018-19_CHC2030PKC2050.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem3/CHC2042_Fluid-Particle-Operations/PYQs-and-Assignments/Mid-Sem_2017-18_PKC2090PKC23CHC2040CH214.pdf",
+   "meta": {
+    "credit": "Alquama Haider, Umar Iqbal",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem3/CHC2042_Fluid-Particle-Operations/PYQs-and-Assignments/Mid-Sem_Year-Unknown_PKC2090PKC233CHC2040CH214.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem3/CHC2042_Fluid-Particle-Operations/PYQs-and-Assignments/Mid-Sem_Year-Unknown_PKC2090PKC233CHC2040CH214.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem3/CHC2042_Fluid-Particle-Operations/PYQs-and-Assignments/Mid-Sem_2017-18_PKC2090PKC23CHC2040CH214.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem3/CHC2052_Chemical-Engineering-Thermodynamics/PYQs-and-Assignments/Mid-Sem_2018-19_CHC2050.pdf",
+   "meta": {
+    "year": "2021-22",
+    "title": "4th semester mid-semester papers (Food Technology)",
+    "summary": "Six-page CamScanner bundle of mid-semester question papers from the Food Technology 4th-semester collection.",
+    "source": "AMUPedia",
+    "credit": "Umar Iqbal, AMUPedia",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem3/CHC2052_Chemical-Engineering-Thermodynamics/PYQs-and-Assignments/Mid-Sem_2018-19_CHC2050_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem3/CHC2052_Chemical-Engineering-Thermodynamics/PYQs-and-Assignments/Mid-Sem_2018-19_CHC2050_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem3/CHC2052_Chemical-Engineering-Thermodynamics/PYQs-and-Assignments/Mid-Sem_2018-19_CHC2050.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem3/CHC2072_Numerical-Methods-in-Chemical-Engineering/PYQs-and-Assignments/Mid-Sem_2018-19_CHC2070.pdf",
+   "meta": {
+    "year": "2021-22",
+    "title": "4th semester mid-semester papers (Food Technology)",
+    "summary": "Six-page CamScanner bundle of mid-semester question papers from the Food Technology 4th-semester collection.",
+    "source": "AMUPedia",
+    "credit": "Umar Iqbal, AMUPedia",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem3/CHC2072_Numerical-Methods-in-Chemical-Engineering/PYQs-and-Assignments/Sem-End_2018-19_CHC2070_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem3/CHC2072_Numerical-Methods-in-Chemical-Engineering/PYQs-and-Assignments/Sem-End_2018-19_CHC2070_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem3/CHC2072_Numerical-Methods-in-Chemical-Engineering/PYQs-and-Assignments/Mid-Sem_2018-19_CHC2070.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem3/CHC2072_Numerical-Methods-in-Chemical-Engineering/PYQs-and-Assignments/Sem-End_2015-16_CH477.pdf",
+   "meta": {
+    "note": "split from Sem-End_2015-16_Winter_Sem8.pdf, pages 4-6",
+    "credit": "Engineering College Library, Umar Iqbal",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem3/CHC2072_Numerical-Methods-in-Chemical-Engineering/PYQs-and-Assignments/Sem-End_2014-15_CH477.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem3/CHC2072_Numerical-Methods-in-Chemical-Engineering/PYQs-and-Assignments/Sem-End_2014-15_CH477.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem3/CHC2072_Numerical-Methods-in-Chemical-Engineering/PYQs-and-Assignments/Sem-End_2015-16_CH477.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem4/CHC2022_Chemical-Reaction-Engineering/PYQs-and-Assignments/Sem-End_2016-17_CH314.pdf",
+   "meta": {
+    "note": "split from Sem-End_2016-17_Sem-5.pdf, pages 10-14",
+    "credit": "Engineering College Library, Umar Iqbal",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem4/CHC2022_Chemical-Reaction-Engineering/PYQs-and-Assignments/Sem-End_2016-17_CH314_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem4/CHC2022_Chemical-Reaction-Engineering/PYQs-and-Assignments/Sem-End_2016-17_CH314_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem4/CHC2022_Chemical-Reaction-Engineering/PYQs-and-Assignments/Sem-End_2016-17_CH314.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem4/CHC2092_Equilibrium-Stage-Processes/PYQs-and-Assignments/Sem-End_2015-16_CH322.pdf",
+   "meta": {
+    "note": "Cut from Sem-Papers_2015-16_Sem-5_All-Courses_Unsorted-Pages.pdf (pages 2-4)",
+    "credit": "Engineering College Library, Umar Iqbal",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem4/CHC2092_Equilibrium-Stage-Processes/PYQs-and-Assignments/Sem-End_2015-16_CH322_3.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem4/CHC2092_Equilibrium-Stage-Processes/PYQs-and-Assignments/Sem-End_2015-16_CH322_3.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem4/CHC2092_Equilibrium-Stage-Processes/PYQs-and-Assignments/Sem-End_2015-16_CH322.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem5/CHA3012_Biology-for-Engineers/PYQs-and-Assignments/Mid-Sem_2018-19_CHA2020.pdf",
+   "meta": {
+    "credit": "Alquama Haider, Umar Iqbal",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem5/CHA3012_Biology-for-Engineers/PYQs-and-Assignments/Mid-Sem_2018-19_CHA2020_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem5/CHA3012_Biology-for-Engineers/PYQs-and-Assignments/Mid-Sem_2018-19_CHA2020_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem5/CHA3012_Biology-for-Engineers/PYQs-and-Assignments/Mid-Sem_2018-19_CHA2020.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem5/CHC3122_Process-Equipment-Design/PYQs-and-Assignments/Sem-End_2015-16_CH415.pdf",
+   "meta": {
+    "note": "split from Sem-End_2015-16_Sem-7.pdf, pages 8-11",
+    "credit": "Engineering College Library, Umar Iqbal",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem5/CHC3122_Process-Equipment-Design/PYQs-and-Assignments/Sem-End_2015-16_CHC-4190.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem5/CHC3122_Process-Equipment-Design/PYQs-and-Assignments/Sem-End_2015-16_CHC-4190.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem5/CHC3122_Process-Equipment-Design/PYQs-and-Assignments/Sem-End_2015-16_CH415.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem6/CHC3132_Chemical-Process-Industries/PYQs-and-Assignments/Sem-End_2013-14_CH321.pdf",
+   "meta": {
+    "note": "split from Sem-End_2013-14_Sem-6.pdf, pages 5-6",
+    "credit": "Engineering College Library, Umar Iqbal",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem6/CHC3132_Chemical-Process-Industries/PYQs-and-Assignments/Sem-End_2013-14_CH321_2_CHC-4200.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem6/CHC3132_Chemical-Process-Industries/PYQs-and-Assignments/Sem-End_2013-14_CH321_2_CHC-4200.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem6/CHC3132_Chemical-Process-Industries/PYQs-and-Assignments/Sem-End_2013-14_CH321.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem6/CHC3132_Chemical-Process-Industries/PYQs-and-Assignments/Sem-End_2013-14_CH321_CHC-4200.pdf",
+   "meta": {
+    "note": "split from Sem-End_2013-14_Sem-6.pdf, pages 7-8",
+    "credit": "Engineering College Library, Umar Iqbal",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem6/CHC3132_Chemical-Process-Industries/PYQs-and-Assignments/Sem-End_2013-14_CH321_CH-320.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem6/CHC3132_Chemical-Process-Industries/PYQs-and-Assignments/Sem-End_2013-14_CH321_CH-320.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem6/CHC3132_Chemical-Process-Industries/PYQs-and-Assignments/Sem-End_2013-14_CH321_CHC-4200.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem6/CHC3132_Chemical-Process-Industries/PYQs-and-Assignments/Sem-End_2014-15_CH321.pdf",
+   "meta": {
+    "note": "split from Sem-End_2014-15_Sem-6.pdf, pages 4-5",
+    "credit": "Engineering College Library, Umar Iqbal",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem6/CHC3132_Chemical-Process-Industries/PYQs-and-Assignments/Sem-End_2014-15_CH321_CH-320.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem6/CHC3132_Chemical-Process-Industries/PYQs-and-Assignments/Sem-End_2014-15_CH321_CH-320.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem6/CHC3132_Chemical-Process-Industries/PYQs-and-Assignments/Sem-End_2014-15_CH321.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem6/CHC3182_Transport-Phenomena/PYQs-and-Assignments/Sem-End_2014-15_CH323.pdf",
+   "meta": {
+    "note": "split from Sem-End_2014-15_Sem-6.pdf, pages 6-9",
+    "credit": "Engineering College Library, Umar Iqbal",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem6/CHC3182_Transport-Phenomena/PYQs-and-Assignments/Sem-End_2014-15_CH323_CH-323-PK323.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem6/CHC3182_Transport-Phenomena/PYQs-and-Assignments/Sem-End_2014-15_CH323_CH-323-PK323.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem6/CHC3182_Transport-Phenomena/PYQs-and-Assignments/Sem-End_2014-15_CH323.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem6/CHC3182_Transport-Phenomena/PYQs-and-Assignments/Sem-End_2015-16_CH-323-PK323.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem6/CHC3182_Transport-Phenomena/PYQs-and-Assignments/Sem-End_2015-16_CH323_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem6/CHC3182_Transport-Phenomena/PYQs-and-Assignments/Sem-End_2015-16_CH323_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem6/CHC3182_Transport-Phenomena/PYQs-and-Assignments/Sem-End_2015-16_CH-323-PK323.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem6/CHC3182_Transport-Phenomena/PYQs-and-Assignments/Sem-End_2015-16_CH323.pdf",
+   "meta": {
+    "note": "split from Sem-Papers_2015-16_Sem-5_All-Courses.pdf, pages 22-26",
+    "credit": "Engineering College Library, Umar Iqbal",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem6/CHC3182_Transport-Phenomena/PYQs-and-Assignments/Sem-End_2015-16_CH323_CH-323-PK323.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem6/CHC3182_Transport-Phenomena/PYQs-and-Assignments/Sem-End_2015-16_CH323_CH-323-PK323.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem6/CHC3182_Transport-Phenomena/PYQs-and-Assignments/Sem-End_2015-16_CH323.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem7/CHC4112_Industrial-Pollution-Control-and-Waste/PYQs-and-Assignments/Sem-End_2014-15_CH454.pdf",
+   "meta": {
+    "note": "split from Sem-End_2014-15_Autumn_Sem8.pdf, pages 11-12",
+    "credit": "Engineering College Library, Umar Iqbal",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem7/CHC4112_Industrial-Pollution-Control-and-Waste/PYQs-and-Assignments/Sem-End_2014-15_CH454_CEE-4590-ECEE4590.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem7/CHC4112_Industrial-Pollution-Control-and-Waste/PYQs-and-Assignments/Sem-End_2014-15_CH454_CEE-4590-ECEE4590.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem7/CHC4112_Industrial-Pollution-Control-and-Waste/PYQs-and-Assignments/Sem-End_2014-15_CH454.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem7/CHC4112_Industrial-Pollution-Control-and-Waste/PYQs-and-Assignments/Sem-End_2015-16_CH454.pdf",
+   "meta": {
+    "note": "split from Sem-End_2015-16_Winter_Sem8.pdf, pages 17-18",
+    "credit": "Engineering College Library, Umar Iqbal",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem7/CHC4112_Industrial-Pollution-Control-and-Waste/PYQs-and-Assignments/Sem-End_2015-16_CH454_CEE-4590-ECEE4590.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem7/CHC4112_Industrial-Pollution-Control-and-Waste/PYQs-and-Assignments/Sem-End_2015-16_CH454_CEE-4590-ECEE4590.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem7/CHC4112_Industrial-Pollution-Control-and-Waste/PYQs-and-Assignments/Sem-End_2015-16_CH454.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/_Old-Syllabus-Subjects/AC2120_Material-Science-and-Engineering-Chemistry/PYQs-and-Assignments/Mid-Sem_2018-19.pdf",
+   "meta": {
+    "credit": "AMUPedia, Umar Iqbal",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/_Old-Syllabus-Subjects/AC2120_Material-Science-and-Engineering-Chemistry/PYQs-and-Assignments/Mid-Sem_2018-19_AC2120.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/_Old-Syllabus-Subjects/AC2120_Material-Science-and-Engineering-Chemistry/PYQs-and-Assignments/Mid-Sem_2018-19_AC2120.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/_Old-Syllabus-Subjects/AC2120_Material-Science-and-Engineering-Chemistry/PYQs-and-Assignments/Mid-Sem_2018-19.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Technology/Sem5/PKC3112_Petroleum-Refining-Processes/PYQs-and-Assignments/Sem-End_2015-16_PK-222.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Technology/Sem5/PKC3112_Petroleum-Refining-Processes/PYQs-and-Assignments/Sem-End_2015-16_PK-222_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Technology/Sem5/PKC3112_Petroleum-Refining-Processes/PYQs-and-Assignments/Sem-End_2015-16_PK-222_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Technology/Sem5/PKC3112_Petroleum-Refining-Processes/PYQs-and-Assignments/Sem-End_2015-16_PK-222.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Technology/Sem6/PKC3222_Petrochemical-Technology-I/PYQs-and-Assignments/Sem-End_2012-13_PK-212.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Technology/Sem6/PKC3222_Petrochemical-Technology-I/PYQs-and-Assignments/Sem-End_2012-13_PK-212_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Technology/Sem6/PKC3222_Petrochemical-Technology-I/PYQs-and-Assignments/Sem-End_2012-13_PK-212_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Technology/Sem6/PKC3222_Petrochemical-Technology-I/PYQs-and-Assignments/Sem-End_2012-13_PK-212.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem3/CEA2142_Engineering-Geology/PYQs-and-Assignments/Sem-End_2016-17_CE427.pdf",
+   "meta": {
+    "note": "Cut from Sem-End_Papers-Collection.pdf (pages 4-4)",
+    "credit": "Engineering College Library, Sabahat Ahmad Khan",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem3/CEA2142_Engineering-Geology/PYQs-and-Assignments/Sem-End_2016-17_CE427_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem3/CEA2142_Engineering-Geology/PYQs-and-Assignments/Sem-End_2016-17_CE427_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem3/CEA2142_Engineering-Geology/PYQs-and-Assignments/Sem-End_2016-17_CE427.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem3/CEA2142_Engineering-Geology/PYQs-and-Assignments/Sem-End_2017-18_CE427.pdf",
+   "meta": {
+    "note": "Cut from Sem-End_Papers-Collection.pdf (pages 3-3)",
+    "credit": "Engineering College Library, Sabahat Ahmad Khan",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem3/CEA2142_Engineering-Geology/PYQs-and-Assignments/Sem-End_2017-18_CE427_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem3/CEA2142_Engineering-Geology/PYQs-and-Assignments/Sem-End_2017-18_CE427_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem3/CEA2142_Engineering-Geology/PYQs-and-Assignments/Sem-End_2017-18_CE427.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem3/CEC2122_Soil-Mechanics/PYQs-and-Assignments/Sem-End_2014-15_CE312.pdf",
+   "meta": {
+    "note": "split from Sem-End_2014-15_Sem5-All-Courses.pdf, pages 3-4",
+    "credit": "Engineering College Library, Sabahat Ahmad Khan",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem3/CEC2122_Soil-Mechanics/PYQs-and-Assignments/Sem-End_2014-15_CE-312_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem3/CEC2122_Soil-Mechanics/PYQs-and-Assignments/Sem-End_2014-15_CE-312_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem3/CEC2122_Soil-Mechanics/PYQs-and-Assignments/Sem-End_2014-15_CE312.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem3/CEC2122_Soil-Mechanics/PYQs-and-Assignments/Sem-End_2016-17_CE312.pdf",
+   "meta": {
+    "note": "split from Sem-End_2016-17_Sem5-All-Courses.pdf, pages 3-4",
+    "credit": "Engineering College Library, Sabahat Ahmad Khan",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem3/CEC2122_Soil-Mechanics/PYQs-and-Assignments/Sem-End_2016-17_CE-312_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem3/CEC2122_Soil-Mechanics/PYQs-and-Assignments/Sem-End_2016-17_CE-312_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem3/CEC2122_Soil-Mechanics/PYQs-and-Assignments/Sem-End_2016-17_CE312.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem3/CEC2122_Soil-Mechanics/PYQs-and-Assignments/Sem-End_2017-18_CE312.pdf",
+   "meta": {
+    "note": "split from Sem-End_2017-18_Sem5-All-Courses.pdf, pages 4-5",
+    "credit": "Engineering College Library, Sabahat Ahmad Khan",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem3/CEC2122_Soil-Mechanics/PYQs-and-Assignments/Sem-End_2017-18_CE-312_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem3/CEC2122_Soil-Mechanics/PYQs-and-Assignments/Sem-End_2017-18_CE-312_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem3/CEC2122_Soil-Mechanics/PYQs-and-Assignments/Sem-End_2017-18_CE312.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem5/CEC3112_Design-of-Concrete-Structures-I/PYQs-and-Assignments/Sem-End_2019-20_CEC3110.pdf",
+   "meta": {
+    "note": "split from Sem-End_2019-20_Sem5-All-Courses.pdf, pages 1-2",
+    "credit": "Engineering College Library, Sabahat Ahmad Khan",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem5/CEC3112_Design-of-Concrete-Structures-I/PYQs-and-Assignments/Sem-End_2019-20_CE311.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem5/CEC3112_Design-of-Concrete-Structures-I/PYQs-and-Assignments/Sem-End_2019-20_CE311.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem5/CEC3112_Design-of-Concrete-Structures-I/PYQs-and-Assignments/Sem-End_2019-20_CEC3110.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem5/CEC3152_Structural-Analysis-I/PYQs-and-Assignments/Sem-End_2016-17_CE315.pdf",
+   "meta": {
+    "note": "split from Sem-End_2016-17_Sem5-All-Courses.pdf, pages 7-9",
+    "credit": "Engineering College Library, Sabahat Ahmad Khan",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem5/CEC3152_Structural-Analysis-I/PYQs-and-Assignments/Sem-End_2016-17_CE315_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem5/CEC3152_Structural-Analysis-I/PYQs-and-Assignments/Sem-End_2016-17_CE315_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem5/CEC3152_Structural-Analysis-I/PYQs-and-Assignments/Sem-End_2016-17_CE315.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem5/CEC3152_Structural-Analysis-I/PYQs-and-Assignments/Sem-End_2019-20_CEC3150.pdf",
+   "meta": {
+    "note": "split from Sem-End_2019-20_Sem5-All-Courses.pdf, pages 8-10",
+    "credit": "Engineering College Library, Sabahat Ahmad Khan",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem5/CEC3152_Structural-Analysis-I/PYQs-and-Assignments/Sem-End_2019-20_CE315.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem5/CEC3152_Structural-Analysis-I/PYQs-and-Assignments/Sem-End_2019-20_CE315.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem5/CEC3152_Structural-Analysis-I/PYQs-and-Assignments/Sem-End_2019-20_CEC3150.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem7/CEH4112_Construction-Planning-and-Management/PYQs-and-Assignments/Sem-End_2014-15_CE410.pdf",
+   "meta": {
+    "credit": "Sabahat Ahmad Khan, Engineering College Library",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem7/CEH4112_Construction-Planning-and-Management/PYQs-and-Assignments/Sem-End_2014-15_CE410_CE-410-ECE410.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem7/CEH4112_Construction-Planning-and-Management/PYQs-and-Assignments/Sem-End_2014-15_CE410_CE-410-ECE410.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem7/CEH4112_Construction-Planning-and-Management/PYQs-and-Assignments/Sem-End_2014-15_CE410.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/_Old-Syllabus-Subjects/CEE4570-ECEE4570_Rock-Engineering/PYQs-and-Assignments/Sem-End_2022-23.pdf",
+   "meta": {
+    "note": "Cut from Sem-End_Papers-Collection.pdf (pages 1-2)",
+    "credit": "Engineering College Library, Sabahat Ahmad Khan",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/_Old-Syllabus-Subjects/CEE4570-ECEE4570_Rock-Engineering/PYQs-and-Assignments/Sem-End_2022-23_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/_Old-Syllabus-Subjects/CEE4570-ECEE4570_Rock-Engineering/PYQs-and-Assignments/Sem-End_2022-23_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/_Old-Syllabus-Subjects/CEE4570-ECEE4570_Rock-Engineering/PYQs-and-Assignments/Sem-End_2022-23.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/AMS2612_Higher-Mathematics/PYQs-and-Assignments/Sem-End_2015-16_Set-2.pdf",
+   "meta": {
+    "credit": "Engineering College Library",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/AMS2612_Higher-Mathematics/PYQs-and-Assignments/Sem-End_2015-16_AM-261.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/AMS2612_Higher-Mathematics/PYQs-and-Assignments/Sem-End_2015-16_AM-261.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/AMS2612_Higher-Mathematics/PYQs-and-Assignments/Sem-End_2015-16_Set-2.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/AMS2612_Higher-Mathematics/PYQs-and-Assignments/Sem-End_2017-18_AM-261.pdf",
+   "meta": {
+    "credit": "Engineering College Library, AMUPedia",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/AMS2612_Higher-Mathematics/PYQs-and-Assignments/Sem-End_2017-18.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/AMS2612_Higher-Mathematics/PYQs-and-Assignments/Sem-End_2017-18.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/AMS2612_Higher-Mathematics/PYQs-and-Assignments/Sem-End_2017-18_AM-261.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/AMS2612_Higher-Mathematics/PYQs-and-Assignments/Sem-End_2018-19_AM261.pdf",
+   "meta": {
+    "credit": "Engineering College Library",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/AMS2612_Higher-Mathematics/PYQs-and-Assignments/Sem-End_2018-19_AM-261.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/AMS2612_Higher-Mathematics/PYQs-and-Assignments/Sem-End_2018-19_AM-261.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/AMS2612_Higher-Mathematics/PYQs-and-Assignments/Sem-End_2018-19_AM261.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/AMS2612_Higher-Mathematics/PYQs-and-Assignments/Sem-End_2018-19_Set-3.pdf",
+   "meta": {
+    "credit": "Engineering College Library",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/AMS2612_Higher-Mathematics/PYQs-and-Assignments/Sem-End_2018-19_AM261_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/AMS2612_Higher-Mathematics/PYQs-and-Assignments/Sem-End_2018-19_AM261_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/AMS2612_Higher-Mathematics/PYQs-and-Assignments/Sem-End_2018-19_Set-3.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/AMS2612_Higher-Mathematics/PYQs-and-Assignments/Sem-End_2019-20_AM-261.pdf",
+   "meta": {
+    "credit": "Engineering College Library, AMUPedia",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/AMS2612_Higher-Mathematics/PYQs-and-Assignments/Sem-End_2019-20_AM261.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/AMS2612_Higher-Mathematics/PYQs-and-Assignments/Sem-End_2019-20_AM261.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/AMS2612_Higher-Mathematics/PYQs-and-Assignments/Sem-End_2019-20_AM-261.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/COC2062-AIC2062_Data-Structure-and-Algorithm/PYQs-and-Assignments/Sem-End_2012-13_CO201_CO-206.pdf",
+   "meta": {
+    "credit": "Engineering College Library, AMUPedia",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/COC2062-AIC2062_Data-Structure-and-Algorithm/PYQs-and-Assignments/Sem-End_2012-13.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/COC2062-AIC2062_Data-Structure-and-Algorithm/PYQs-and-Assignments/Sem-End_2012-13.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/COC2062-AIC2062_Data-Structure-and-Algorithm/PYQs-and-Assignments/Sem-End_2012-13_CO201_CO-206.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/COC2062-AIC2062_Data-Structure-and-Algorithm/PYQs-and-Assignments/Sem-End_2014-15_CO-206.pdf",
+   "meta": {
+    "credit": "Engineering College Library, AMUPedia",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/COC2062-AIC2062_Data-Structure-and-Algorithm/PYQs-and-Assignments/Sem-End_2014-15.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/COC2062-AIC2062_Data-Structure-and-Algorithm/PYQs-and-Assignments/Sem-End_2014-15.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/COC2062-AIC2062_Data-Structure-and-Algorithm/PYQs-and-Assignments/Sem-End_2014-15_CO-206.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/COC2062-AIC2062_Data-Structure-and-Algorithm/PYQs-and-Assignments/Sem-End_2016-17_CO-206.pdf",
+   "meta": {
+    "credit": "Engineering College Library, AMUPedia",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/COC2062-AIC2062_Data-Structure-and-Algorithm/PYQs-and-Assignments/Sem-End_2016-17.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/COC2062-AIC2062_Data-Structure-and-Algorithm/PYQs-and-Assignments/Sem-End_2016-17.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/COC2062-AIC2062_Data-Structure-and-Algorithm/PYQs-and-Assignments/Sem-End_2016-17_CO-206.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/COC2062-AIC2062_Data-Structure-and-Algorithm/PYQs-and-Assignments/Sem-End_2017-18_CO-206.pdf",
+   "meta": {
+    "credit": "Engineering College Library, AMUPedia",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/COC2062-AIC2062_Data-Structure-and-Algorithm/PYQs-and-Assignments/Sem-End_2017-18.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/COC2062-AIC2062_Data-Structure-and-Algorithm/PYQs-and-Assignments/Sem-End_2017-18.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/COC2062-AIC2062_Data-Structure-and-Algorithm/PYQs-and-Assignments/Sem-End_2017-18_CO-206.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/COC2072-AIC2072_Digital-Logic-and-System-Design/PYQs-and-Assignments/Sem-End_2012-13.pdf",
+   "meta": {
+    "credit": "Engineering College Library, AMUPedia",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/COC2072-AIC2072_Digital-Logic-and-System-Design/PYQs-and-Assignments/Sem-End_2012-13_CO202_CO-207.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/COC2072-AIC2072_Digital-Logic-and-System-Design/PYQs-and-Assignments/Sem-End_2012-13_CO202_CO-207.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/COC2072-AIC2072_Digital-Logic-and-System-Design/PYQs-and-Assignments/Sem-End_2012-13.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/COC2072-AIC2072_Digital-Logic-and-System-Design/PYQs-and-Assignments/Sem-End_2013-14.pdf",
+   "meta": {
+    "credit": "Engineering College Library, AMUPedia",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/COC2072-AIC2072_Digital-Logic-and-System-Design/PYQs-and-Assignments/Sem-End_2013-14_CO202_CO-207.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/COC2072-AIC2072_Digital-Logic-and-System-Design/PYQs-and-Assignments/Sem-End_2013-14_CO202_CO-207.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/COC2072-AIC2072_Digital-Logic-and-System-Design/PYQs-and-Assignments/Sem-End_2013-14.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/COC2072-AIC2072_Digital-Logic-and-System-Design/PYQs-and-Assignments/Sem-End_2014-15.pdf",
+   "meta": {
+    "credit": "Engineering College Library, AMUPedia",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/COC2072-AIC2072_Digital-Logic-and-System-Design/PYQs-and-Assignments/Sem-End_2014-15_CO-207.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/COC2072-AIC2072_Digital-Logic-and-System-Design/PYQs-and-Assignments/Sem-End_2014-15_CO-207.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/COC2072-AIC2072_Digital-Logic-and-System-Design/PYQs-and-Assignments/Sem-End_2014-15.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/COC2072-AIC2072_Digital-Logic-and-System-Design/PYQs-and-Assignments/Sem-End_2017-18.pdf",
+   "meta": {
+    "credit": "Engineering College Library, AMUPedia",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/COC2072-AIC2072_Digital-Logic-and-System-Design/PYQs-and-Assignments/Sem-End_2017-18_CO-207.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/COC2072-AIC2072_Digital-Logic-and-System-Design/PYQs-and-Assignments/Sem-End_2017-18_CO-207.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/COC2072-AIC2072_Digital-Logic-and-System-Design/PYQs-and-Assignments/Sem-End_2017-18.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2632_Discrete-Structures/PYQs-and-Assignments/Sem-End_2012-13.pdf",
+   "meta": {
+    "credit": "Engineering College Library",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2632_Discrete-Structures/PYQs-and-Assignments/Sem-End_2012-13_AM263.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2632_Discrete-Structures/PYQs-and-Assignments/Sem-End_2012-13_AM263.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2632_Discrete-Structures/PYQs-and-Assignments/Sem-End_2012-13.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem6/COC3152_Computer-Graphics/PYQs-and-Assignments/Sem-End_2016-17.pdf",
+   "meta": {
+    "credit": "Engineering College Library",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem6/COC3152_Computer-Graphics/PYQs-and-Assignments/Sem-End_2016-17_CO-315.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem6/COC3152_Computer-Graphics/PYQs-and-Assignments/Sem-End_2016-17_CO-315.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem6/COC3152_Computer-Graphics/PYQs-and-Assignments/Sem-End_2016-17.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem6/COC3152_Computer-Graphics/PYQs-and-Assignments/Sem-End_2017-18.pdf",
+   "meta": {
+    "credit": "Engineering College Library",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem6/COC3152_Computer-Graphics/PYQs-and-Assignments/Sem-End_2017-18_CO-315.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem6/COC3152_Computer-Graphics/PYQs-and-Assignments/Sem-End_2017-18_CO-315.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem6/COC3152_Computer-Graphics/PYQs-and-Assignments/Sem-End_2017-18.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Electives/EEE4322_Power-Quality/PYQs-and-Assignments/Sem-End_2025-26_EEE6360.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Electives/EEE4322_Power-Quality/PYQs-and-Assignments/Sem-End_2025-26_EEE6360_4.pdf",
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Electives/EEE4322_Power-Quality/PYQs-and-Assignments/Sem-End_2025-26_EEE6360_3.pdf",
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Electives/EEE4322_Power-Quality/PYQs-and-Assignments/Sem-End_2025-26_EEE6360_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Electives/EEE4322_Power-Quality/PYQs-and-Assignments/Sem-End_2025-26_EEE6360_4.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Electives/EEE4322_Power-Quality/PYQs-and-Assignments/Sem-End_2025-26_EEE6360.pdf"
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Electives/EEE4322_Power-Quality/PYQs-and-Assignments/Sem-End_2025-26_EEE6360_3.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Electives/EEE4322_Power-Quality/PYQs-and-Assignments/Sem-End_2025-26_EEE6360.pdf"
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Electives/EEE4322_Power-Quality/PYQs-and-Assignments/Sem-End_2025-26_EEE6360_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Electives/EEE4322_Power-Quality/PYQs-and-Assignments/Sem-End_2025-26_EEE6360.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem3/EEC2112_Electrical-Machines-I/PYQs-and-Assignments/Sem-End_2019-20_EE211.pdf",
+   "meta": {
+    "note": "split from Sem-End_Sem3-Papers-Collection.pdf, pages 7-8",
+    "credit": "Engineering College Library, gk7093",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem3/EEC2112_Electrical-Machines-I/PYQs-and-Assignments/Sem-End_2019-20_EE211_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem3/EEC2112_Electrical-Machines-I/PYQs-and-Assignments/Sem-End_2019-20_EE211_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem3/EEC2112_Electrical-Machines-I/PYQs-and-Assignments/Sem-End_2019-20_EE211.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem4/ELA2012_Logic-and-Digital-Circuit/PYQs-and-Assignments/Sem-End_2019-20_EL203.pdf",
+   "meta": {
+    "note": "split from Sem-End_Sem3-Papers-Collection.pdf, pages 42-42",
+    "credit": "Engineering College Library, gk7093",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem4/ELA2012_Logic-and-Digital-Circuit/PYQs-and-Assignments/Sem-End_2019-20_EL203_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem4/ELA2012_Logic-and-Digital-Circuit/PYQs-and-Assignments/Sem-End_2019-20_EL203_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem4/ELA2012_Logic-and-Digital-Circuit/PYQs-and-Assignments/Sem-End_2019-20_EL203.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3312_Power-System-Analysis/PYQs-and-Assignments/Sem-End_2023-24_2_EEE-6230.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3312_Power-System-Analysis/PYQs-and-Assignments/Sem-End_2023-24_EEE-6230.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3312_Power-System-Analysis/PYQs-and-Assignments/Sem-End_2023-24_EEE-6230.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3312_Power-System-Analysis/PYQs-and-Assignments/Sem-End_2023-24_2_EEE-6230.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3312_Power-System-Analysis/PYQs-and-Assignments/Sem-End_2025-26_EEE6230.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3312_Power-System-Analysis/PYQs-and-Assignments/Sem-End_2025-26_EEE6230_2.pdf",
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3312_Power-System-Analysis/PYQs-and-Assignments/Sem-End_2025-26_EEE6230_3.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3312_Power-System-Analysis/PYQs-and-Assignments/Sem-End_2025-26_EEE6230_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3312_Power-System-Analysis/PYQs-and-Assignments/Sem-End_2025-26_EEE6230.pdf"
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3312_Power-System-Analysis/PYQs-and-Assignments/Sem-End_2025-26_EEE6230_3.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3312_Power-System-Analysis/PYQs-and-Assignments/Sem-End_2025-26_EEE6230.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/_Old-Syllabus-Subjects/EEA2030_Electrical-Engineering-Depatment/PYQs-and-Assignments/Mid-Sem_2018-19.pdf",
+   "meta": {
+    "credit": "Alquama Haider, Umar Iqbal",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/_Old-Syllabus-Subjects/EEA2030_Electrical-Engineering-Depatment/PYQs-and-Assignments/Mid-Sem_2018-19_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/_Old-Syllabus-Subjects/EEA2030_Electrical-Engineering-Depatment/PYQs-and-Assignments/Mid-Sem_2018-19_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/_Old-Syllabus-Subjects/EEA2030_Electrical-Engineering-Depatment/PYQs-and-Assignments/Mid-Sem_2018-19.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/ACS1112_Applied-Chemistry/PYQs-and-Assignments/Mid-Sem-1_2023-24.pdf",
+   "meta": {
+    "note": "Cut from Mid-Sem_2023-24_First-Year_Part-B_Unsorted-Pages.pdf (pages 3-3)",
+    "credit": "Farhan Baig, AMU Cloud",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/ACS1112_Applied-Chemistry/PYQs-and-Assignments/Mid-Sem_2023-24_ACS1110.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/ACS1112_Applied-Chemistry/PYQs-and-Assignments/Mid-Sem_2023-24_ACS1110.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/ACS1112_Applied-Chemistry/PYQs-and-Assignments/Mid-Sem-1_2023-24.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/ACS1112_Applied-Chemistry/PYQs-and-Assignments/Sem-End_2012-13_Winter_AC-102.pdf",
+   "meta": {
+    "note": "split from Sem-End_2012-13_Sem2-All-Papers.pdf, pages 1-1",
+    "credit": "Umar Iqbal",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/ACS1112_Applied-Chemistry/PYQs-and-Assignments/Sem-End_2012-13_AC102_AC-101-AC102.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/ACS1112_Applied-Chemistry/PYQs-and-Assignments/Sem-End_2012-13_AC102_AC-101-AC102.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/ACS1112_Applied-Chemistry/PYQs-and-Assignments/Sem-End_2012-13_Winter_AC-102.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/ACS1112_Applied-Chemistry/PYQs-and-Assignments/Sem-End_2013-14_AC101_AC-101-AC102.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/ACS1112_Applied-Chemistry/PYQs-and-Assignments/Sem-End_2013-14_Autumn_AC-101.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/ACS1112_Applied-Chemistry/PYQs-and-Assignments/Sem-End_2013-14_Autumn_AC-101.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/ACS1112_Applied-Chemistry/PYQs-and-Assignments/Sem-End_2013-14_AC101_AC-101-AC102.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/ACS1112_Applied-Chemistry/PYQs-and-Assignments/Sem-End_2013-14_Winter_AC-102.pdf",
+   "meta": {
+    "note": "split from Sem-End_2013-14_Sem2-All-Papers.pdf, pages 1-1",
+    "credit": "Umar Iqbal",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/ACS1112_Applied-Chemistry/PYQs-and-Assignments/Sem-End_2013-14_AC102.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/ACS1112_Applied-Chemistry/PYQs-and-Assignments/Sem-End_2013-14_AC102.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/ACS1112_Applied-Chemistry/PYQs-and-Assignments/Sem-End_2013-14_Winter_AC-102.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/ACS1112_Applied-Chemistry/PYQs-and-Assignments/Sem-End_2014-15_AC102.pdf",
+   "meta": {
+    "note": "split from Sem-Papers_2014-15_Sem-2_All-Courses.pdf, pages 1-2",
+    "credit": "Engineering College Library, Umar Iqbal",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/ACS1112_Applied-Chemistry/PYQs-and-Assignments/Sem-End_2014-15_Winter_AC-102.pdf",
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/ACS1112_Applied-Chemistry/PYQs-and-Assignments/Sem-End_2014-15_AC102_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/ACS1112_Applied-Chemistry/PYQs-and-Assignments/Sem-End_2014-15_Winter_AC-102.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/ACS1112_Applied-Chemistry/PYQs-and-Assignments/Sem-End_2014-15_AC102.pdf"
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/ACS1112_Applied-Chemistry/PYQs-and-Assignments/Sem-End_2014-15_AC102_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/ACS1112_Applied-Chemistry/PYQs-and-Assignments/Sem-End_2014-15_AC102.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/ACS1112_Applied-Chemistry/PYQs-and-Assignments/Sem-End_AC101_AC-101-AC102.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/ACS1112_Applied-Chemistry/PYQs-and-Assignments/Sem-End_2012-13_Autumn_AC-101.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/ACS1112_Applied-Chemistry/PYQs-and-Assignments/Sem-End_2012-13_Autumn_AC-101.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/ACS1112_Applied-Chemistry/PYQs-and-Assignments/Sem-End_AC101_AC-101-AC102.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/AMS1122_Higher-Mathematics-II/PYQs-and-Assignments/Sem-End_2012-13_AM-112-EAM112.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/AMS1122_Higher-Mathematics-II/PYQs-and-Assignments/Sem-End_2012-13.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/AMS1122_Higher-Mathematics-II/PYQs-and-Assignments/Sem-End_2012-13.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/AMS1122_Higher-Mathematics-II/PYQs-and-Assignments/Sem-End_2012-13_AM-112-EAM112.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/AMS1122_Higher-Mathematics-II/PYQs-and-Assignments/Sem-End_2013-14_AM112_AM-112-EAM112.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/AMS1122_Higher-Mathematics-II/PYQs-and-Assignments/Sem-End_2013-14_Autumn.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/AMS1122_Higher-Mathematics-II/PYQs-and-Assignments/Sem-End_2013-14_Autumn.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/AMS1122_Higher-Mathematics-II/PYQs-and-Assignments/Sem-End_2013-14_AM112_AM-112-EAM112.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/AMS1122_Higher-Mathematics-II/PYQs-and-Assignments/Sem-End_2013-14_Winter.pdf",
+   "meta": {
+    "note": "split from Sem-End_2013-14_Sem2-All-Papers.pdf, pages 6-7",
+    "credit": "Umar Iqbal",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/AMS1122_Higher-Mathematics-II/PYQs-and-Assignments/Sem-End_2013-14_AM112_2_AM-112-EAM112.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/AMS1122_Higher-Mathematics-II/PYQs-and-Assignments/Sem-End_2013-14_AM112_2_AM-112-EAM112.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/AMS1122_Higher-Mathematics-II/PYQs-and-Assignments/Sem-End_2013-14_Winter.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/AMS1122_Higher-Mathematics-II/PYQs-and-Assignments/Sem-End_2014-15_AM-112.pdf",
+   "meta": {
+    "note": "split from Sem-Papers_2014-15_Sem-2_All-Courses.pdf, pages 9-10",
+    "credit": "Umar Iqbal",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/AMS1122_Higher-Mathematics-II/PYQs-and-Assignments/Sem-End_2014-15_AM112_AM-112-EAM112.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/AMS1122_Higher-Mathematics-II/PYQs-and-Assignments/Sem-End_2014-15_AM112_AM-112-EAM112.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/AMS1122_Higher-Mathematics-II/PYQs-and-Assignments/Sem-End_2014-15_AM-112.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/AMS1122_Higher-Mathematics-II/PYQs-and-Assignments/Sem-End_2015-16.pdf",
+   "meta": {
+    "note": "split from Sem-Papers_2015-16_Sem-2_All-Courses.pdf, pages 3-4",
+    "credit": "Umar Iqbal",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/AMS1122_Higher-Mathematics-II/PYQs-and-Assignments/Sem-End_2015-16_AM112_AM-112-EAM112.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/AMS1122_Higher-Mathematics-II/PYQs-and-Assignments/Sem-End_2015-16_AM112_AM-112-EAM112.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/AMS1122_Higher-Mathematics-II/PYQs-and-Assignments/Sem-End_2015-16.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/AMS1122_Higher-Mathematics-II/PYQs-and-Assignments/Sem-End_2017-18_AM-112-EAM112.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/AMS1122_Higher-Mathematics-II/PYQs-and-Assignments/Sem-End_2017-18_AM-112.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/AMS1122_Higher-Mathematics-II/PYQs-and-Assignments/Sem-End_2017-18_AM-112.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/AMS1122_Higher-Mathematics-II/PYQs-and-Assignments/Sem-End_2017-18_AM-112-EAM112.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/AMS1122_Higher-Mathematics-II/PYQs-and-Assignments/Sem-End_2018-19_2_AM-112-EAM112.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/AMS1122_Higher-Mathematics-II/PYQs-and-Assignments/Sem-End_2018-19_AM-112.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/AMS1122_Higher-Mathematics-II/PYQs-and-Assignments/Sem-End_2018-19_AM-112.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/AMS1122_Higher-Mathematics-II/PYQs-and-Assignments/Sem-End_2018-19_2_AM-112-EAM112.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/EEA1112_Principles-of-Electrical-Engg/PYQs-and-Assignments/Sem-End_2012-13_EE101.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/EEA1112_Principles-of-Electrical-Engg/PYQs-and-Assignments/Sem-End_2012-13.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/EEA1112_Principles-of-Electrical-Engg/PYQs-and-Assignments/Sem-End_2012-13.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/EEA1112_Principles-of-Electrical-Engg/PYQs-and-Assignments/Sem-End_2012-13_EE101.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/EEA1112_Principles-of-Electrical-Engg/PYQs-and-Assignments/Sem-End_2013-14_EE-101.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/EEA1112_Principles-of-Electrical-Engg/PYQs-and-Assignments/Sem-End_2013-14.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/EEA1112_Principles-of-Electrical-Engg/PYQs-and-Assignments/Sem-End_2013-14.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/EEA1112_Principles-of-Electrical-Engg/PYQs-and-Assignments/Sem-End_2013-14_EE-101.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/EEA1112_Principles-of-Electrical-Engg/PYQs-and-Assignments/Sem-End_2014-15_EE101.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/EEA1112_Principles-of-Electrical-Engg/PYQs-and-Assignments/Sem-End_2014-15.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/EEA1112_Principles-of-Electrical-Engg/PYQs-and-Assignments/Sem-End_2014-15.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/EEA1112_Principles-of-Electrical-Engg/PYQs-and-Assignments/Sem-End_2014-15_EE101.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/MEA1112_Thermal-Sciences/PYQs-and-Assignments/Sem-End_2012-13_ME101.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/MEA1112_Thermal-Sciences/PYQs-and-Assignments/Sem-End_2012-13_Autumn.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/MEA1112_Thermal-Sciences/PYQs-and-Assignments/Sem-End_2012-13_Autumn.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/MEA1112_Thermal-Sciences/PYQs-and-Assignments/Sem-End_2012-13_ME101.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/MEA1112_Thermal-Sciences/PYQs-and-Assignments/Sem-End_2013-14_Winter.pdf",
+   "meta": {
+    "note": "split from Sem-End_2013-14_Sem2-All-Papers.pdf, pages 30-32",
+    "credit": "Umar Iqbal",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/MEA1112_Thermal-Sciences/PYQs-and-Assignments/Sem-End_2013-14_ME101.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/MEA1112_Thermal-Sciences/PYQs-and-Assignments/Sem-End_2013-14_ME101.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/MEA1112_Thermal-Sciences/PYQs-and-Assignments/Sem-End_2013-14_Winter.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/MEA1112_Thermal-Sciences/PYQs-and-Assignments/Sem-End_2015-16_Winter.pdf",
+   "meta": {
+    "note": "split from Sem-Papers_2015-16_Sem-2_All-Courses.pdf, pages 20-21",
+    "credit": "Umar Iqbal",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/MEA1112_Thermal-Sciences/PYQs-and-Assignments/Sem-End_2015-16_ME101.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/MEA1112_Thermal-Sciences/PYQs-and-Assignments/Sem-End_2015-16_ME101.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/MEA1112_Thermal-Sciences/PYQs-and-Assignments/Sem-End_2015-16_Winter.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/AMS1112_Applied-Mathematics-I/PYQs-and-Assignments/Mid-Sem-1_2023-24.pdf",
+   "meta": {
+    "note": "split from Mid-Sem_2023-24_First-Year_Part-B.pdf, pages 2-2",
+    "credit": "Farhan Baig, AMU Cloud",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/AMS1112_Applied-Mathematics-I/PYQs-and-Assignments/Mid-Sem_AM-101.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/AMS1112_Applied-Mathematics-I/PYQs-and-Assignments/Mid-Sem_AM-101.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/AMS1112_Applied-Mathematics-I/PYQs-and-Assignments/Mid-Sem-1_2023-24.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/AMS1112_Applied-Mathematics-I/PYQs-and-Assignments/Sem-End_2012-13_AM-111-EAM111.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/AMS1112_Applied-Mathematics-I/PYQs-and-Assignments/Sem-End_2012-13_AM-111.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/AMS1112_Applied-Mathematics-I/PYQs-and-Assignments/Sem-End_2012-13_AM-111.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/AMS1112_Applied-Mathematics-I/PYQs-and-Assignments/Sem-End_2012-13_AM-111-EAM111.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/AMS1112_Applied-Mathematics-I/PYQs-and-Assignments/Sem-End_2013-14_Winter_AM-101.pdf",
+   "meta": {
+    "note": "split from Sem-End_2013-14_Sem2-All-Papers.pdf, pages 4-5",
+    "credit": "Umar Iqbal",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/AMS1112_Applied-Mathematics-I/PYQs-and-Assignments/Sem-End_2013-14_AM101.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/AMS1112_Applied-Mathematics-I/PYQs-and-Assignments/Sem-End_2013-14_AM101.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/AMS1112_Applied-Mathematics-I/PYQs-and-Assignments/Sem-End_2013-14_Winter_AM-101.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/AMS1112_Applied-Mathematics-I/PYQs-and-Assignments/Sem-End_2017-18.pdf",
+   "meta": {
+    "note": "split from Sem-Papers_2017-18_Sem-2_All-Courses.pdf, pages 3-4",
+    "credit": "Umar Iqbal",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/AMS1112_Applied-Mathematics-I/PYQs-and-Assignments/Sem-End_2017-18_AM-111-EAM111.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/AMS1112_Applied-Mathematics-I/PYQs-and-Assignments/Sem-End_2017-18_AM-111-EAM111.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/AMS1112_Applied-Mathematics-I/PYQs-and-Assignments/Sem-End_2017-18.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/AMS1112_Applied-Mathematics-I/PYQs-and-Assignments/Sem-End_2018-19_Winter_AM-111.pdf",
+   "meta": {
+    "credit": "Engineering College Library",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/AMS1112_Applied-Mathematics-I/PYQs-and-Assignments/Sem-End_2018-19_AM-111-EAM111.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/AMS1112_Applied-Mathematics-I/PYQs-and-Assignments/Sem-End_2018-19_AM-111-EAM111.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/AMS1112_Applied-Mathematics-I/PYQs-and-Assignments/Sem-End_2018-19_Winter_AM-111.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/AMS1112_Applied-Mathematics-I/PYQs-and-Assignments/Sem-End_AM101.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/AMS1112_Applied-Mathematics-I/PYQs-and-Assignments/Sem-End_2012-13_AM-101.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/AMS1112_Applied-Mathematics-I/PYQs-and-Assignments/Sem-End_2012-13_AM-101.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/AMS1112_Applied-Mathematics-I/PYQs-and-Assignments/Sem-End_AM101.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/APS1112_Applied-Physics/PYQs-and-Assignments/Sem-End_2012-13_AP-101.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/APS1112_Applied-Physics/PYQs-and-Assignments/Sem-End_2012-13_Autumn_AP-101.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/APS1112_Applied-Physics/PYQs-and-Assignments/Sem-End_2012-13_Autumn_AP-101.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/APS1112_Applied-Physics/PYQs-and-Assignments/Sem-End_2012-13_AP-101.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/APS1112_Applied-Physics/PYQs-and-Assignments/Sem-End_2012-13_AP-102.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/APS1112_Applied-Physics/PYQs-and-Assignments/Sem-End_2012-13_Winter_AP-102.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/APS1112_Applied-Physics/PYQs-and-Assignments/Sem-End_2012-13_Winter_AP-102.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/APS1112_Applied-Physics/PYQs-and-Assignments/Sem-End_2012-13_AP-102.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/APS1112_Applied-Physics/PYQs-and-Assignments/Sem-End_2012-13_AP111.pdf",
+   "meta": {
+    "note": "split from Sem-End_2012-13_Sem1-All-Papers.pdf, pages 9-10",
+    "credit": "Engineering College Library, Umar Iqbal",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/APS1112_Applied-Physics/PYQs-and-Assignments/Sem-End_AP111.pdf",
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/APS1112_Applied-Physics/PYQs-and-Assignments/Sem-End_2012-13_Autumn_AP-111.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/APS1112_Applied-Physics/PYQs-and-Assignments/Sem-End_AP111.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/APS1112_Applied-Physics/PYQs-and-Assignments/Sem-End_2012-13_AP111.pdf"
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/APS1112_Applied-Physics/PYQs-and-Assignments/Sem-End_2012-13_Autumn_AP-111.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/APS1112_Applied-Physics/PYQs-and-Assignments/Sem-End_2012-13_AP111.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/APS1112_Applied-Physics/PYQs-and-Assignments/Sem-End_2012-13_Winter_AP-111.pdf",
+   "meta": {
+    "note": "split from Sem-End_2012-13_Sem2-All-Papers.pdf, pages 9-10",
+    "credit": "Engineering College Library, Umar Iqbal",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/APS1112_Applied-Physics/PYQs-and-Assignments/Sem-End_2012-13_AP111_2.pdf",
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/APS1112_Applied-Physics/PYQs-and-Assignments/Sem-End_2012-13_AP111_3.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/APS1112_Applied-Physics/PYQs-and-Assignments/Sem-End_2012-13_AP111_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/APS1112_Applied-Physics/PYQs-and-Assignments/Sem-End_2012-13_Winter_AP-111.pdf"
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/APS1112_Applied-Physics/PYQs-and-Assignments/Sem-End_2012-13_AP111_3.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/APS1112_Applied-Physics/PYQs-and-Assignments/Sem-End_2012-13_Winter_AP-111.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/APS1112_Applied-Physics/PYQs-and-Assignments/Sem-End_2013-14_AP111.pdf",
+   "meta": {
+    "note": "split from Sem-End_2013-14_Sem1-All-Papers.pdf, pages 15-16",
+    "credit": "Engineering College Library, Umar Iqbal",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/APS1112_Applied-Physics/PYQs-and-Assignments/Sem-End_2013-14_AP-111_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/APS1112_Applied-Physics/PYQs-and-Assignments/Sem-End_2013-14_AP-111_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/APS1112_Applied-Physics/PYQs-and-Assignments/Sem-End_2013-14_AP111.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/APS1112_Applied-Physics/PYQs-and-Assignments/Sem-End_2013-14_Winter_AP-102.pdf",
+   "meta": {
+    "note": "split from Sem-End_2013-14_Sem2-All-Papers.pdf, pages 8-9",
+    "credit": "Umar Iqbal",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/APS1112_Applied-Physics/PYQs-and-Assignments/Sem-End_2013-14_AP102.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/APS1112_Applied-Physics/PYQs-and-Assignments/Sem-End_2013-14_AP102.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/APS1112_Applied-Physics/PYQs-and-Assignments/Sem-End_2013-14_Winter_AP-102.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/APS1112_Applied-Physics/PYQs-and-Assignments/Sem-End_2013-14_Winter_AP-111.pdf",
+   "meta": {
+    "note": "split from Sem-End_2013-14_Sem2-All-Papers.pdf, pages 10-11",
+    "credit": "Umar Iqbal",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/APS1112_Applied-Physics/PYQs-and-Assignments/Sem-End_2013-14_AP111_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/APS1112_Applied-Physics/PYQs-and-Assignments/Sem-End_2013-14_AP111_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/APS1112_Applied-Physics/PYQs-and-Assignments/Sem-End_2013-14_Winter_AP-111.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/APS1112_Applied-Physics/PYQs-and-Assignments/Sem-End_2014-15_AP-102.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/APS1112_Applied-Physics/PYQs-and-Assignments/Sem-End_2014-15_Winter_AP-102.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/APS1112_Applied-Physics/PYQs-and-Assignments/Sem-End_2014-15_Winter_AP-102.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/APS1112_Applied-Physics/PYQs-and-Assignments/Sem-End_2014-15_AP-102.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/APS1112_Applied-Physics/PYQs-and-Assignments/Sem-End_2014-15_AP111.pdf",
+   "meta": {
+    "note": "split from Sem-End_2014-15_Sem1-All-Papers.pdf, pages 7-8",
+    "credit": "Engineering College Library, Umar Iqbal",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/APS1112_Applied-Physics/PYQs-and-Assignments/Sem-End_2014-15_AP-111_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/APS1112_Applied-Physics/PYQs-and-Assignments/Sem-End_2014-15_AP-111_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/APS1112_Applied-Physics/PYQs-and-Assignments/Sem-End_2014-15_AP111.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/APS1112_Applied-Physics/PYQs-and-Assignments/Sem-End_2015-16.pdf",
+   "meta": {
+    "note": "split from Sem-Papers_2015-16_Sem-2_All-Courses.pdf, pages 5-6",
+    "credit": "Umar Iqbal",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/APS1112_Applied-Physics/PYQs-and-Assignments/Sem-End_2015-16_AP111.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/APS1112_Applied-Physics/PYQs-and-Assignments/Sem-End_2015-16_AP111.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/APS1112_Applied-Physics/PYQs-and-Assignments/Sem-End_2015-16.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/APS1112_Applied-Physics/PYQs-and-Assignments/Sem-End_2015-16_AP-101_2.pdf",
+   "meta": {
+    "note": "split from Sem-End_2015-16_Sem1-All-Papers.pdf, pages 9-10",
+    "credit": "Engineering College Library, Umar Iqbal",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/APS1112_Applied-Physics/PYQs-and-Assignments/Sem-End_2015-16_AP-101_3.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/APS1112_Applied-Physics/PYQs-and-Assignments/Sem-End_2015-16_AP-101_3.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/APS1112_Applied-Physics/PYQs-and-Assignments/Sem-End_2015-16_AP-101_2.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/APS1112_Applied-Physics/PYQs-and-Assignments/Sem-End_2015-16_AP-111_2.pdf",
+   "meta": {
+    "note": "split from Sem-End_2015-16_Sem1-All-Papers.pdf, pages 11-12",
+    "credit": "Engineering College Library, Umar Iqbal",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/APS1112_Applied-Physics/PYQs-and-Assignments/Sem-End_2015-16_AP-111_3.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/APS1112_Applied-Physics/PYQs-and-Assignments/Sem-End_2015-16_AP-111_3.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/APS1112_Applied-Physics/PYQs-and-Assignments/Sem-End_2015-16_AP-111_2.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/APS1112_Applied-Physics/PYQs-and-Assignments/Sem-End_2016-17_AP111.pdf",
+   "meta": {
+    "note": "split from Sem-End_2016-17_Sem1-All-Papers.pdf, pages 5-6",
+    "credit": "Engineering College Library, Umar Iqbal",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/APS1112_Applied-Physics/PYQs-and-Assignments/Sem-End_2016-17_AP-111.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/APS1112_Applied-Physics/PYQs-and-Assignments/Sem-End_2016-17_AP-111.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/APS1112_Applied-Physics/PYQs-and-Assignments/Sem-End_2016-17_AP111.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/ELA1112_Principles-of-Electronics-Engg/PYQs-and-Assignments/Mid-Sem_2022-23_Makeup.pdf",
+   "meta": {
+    "note": "Cut from Mid-Sem_First-Year_Papers-Collection_Unsorted-Pages.pdf (pages 9-10)",
+    "credit": "Farhan Baig, AMU Cloud",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/ELA1112_Principles-of-Electronics-Engg/PYQs-and-Assignments/Mid-Sem_2022-23_ELA110.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/ELA1112_Principles-of-Electronics-Engg/PYQs-and-Assignments/Mid-Sem_2022-23_ELA110.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/ELA1112_Principles-of-Electronics-Engg/PYQs-and-Assignments/Mid-Sem_2022-23_Makeup.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/ELA1112_Principles-of-Electronics-Engg/PYQs-and-Assignments/Sem-End_2012-13.pdf",
+   "meta": {
+    "credit": "Engineering College Library",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/ELA1112_Principles-of-Electronics-Engg/PYQs-and-Assignments/Sem-End_2012-13_EL-101.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/ELA1112_Principles-of-Electronics-Engg/PYQs-and-Assignments/Sem-End_2012-13_EL-101.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/ELA1112_Principles-of-Electronics-Engg/PYQs-and-Assignments/Sem-End_2012-13.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/ELA1112_Principles-of-Electronics-Engg/PYQs-and-Assignments/Sem-End_2013-14.pdf",
+   "meta": {
+    "note": "split from Sem-End_2013-14_Sem2-All-Papers.pdf, pages 25-26",
+    "credit": "Umar Iqbal",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/ELA1112_Principles-of-Electronics-Engg/PYQs-and-Assignments/Sem-End_2013-14_EL101.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/ELA1112_Principles-of-Electronics-Engg/PYQs-and-Assignments/Sem-End_2013-14_EL101.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/ELA1112_Principles-of-Electronics-Engg/PYQs-and-Assignments/Sem-End_2013-14.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/ELA1112_Principles-of-Electronics-Engg/PYQs-and-Assignments/Sem-End_2022-23.pdf",
+   "meta": {
+    "note": "Cut from Mid-Sem_First-Year_Papers-Collection_Unsorted-Pages.pdf (pages 15-17)",
+    "credit": "Farhan Baig, AMU Cloud",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/ELA1112_Principles-of-Electronics-Engg/PYQs-and-Assignments/Sem-End_2022-23_ELA1110_3.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/ELA1112_Principles-of-Electronics-Engg/PYQs-and-Assignments/Sem-End_2022-23_ELA1110_3.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/ELA1112_Principles-of-Electronics-Engg/PYQs-and-Assignments/Sem-End_2022-23.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/EZH1112_English/PYQs-and-Assignments/Mid-Sem_2022-23.pdf",
+   "meta": {
+    "note": "Cut from Mid-Sem_First-Year_Papers-Collection_Unsorted-Pages.pdf (pages 2-3)",
+    "credit": "Farhan Baig, AMU Cloud",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/EZH1112_English/PYQs-and-Assignments/Mid-Sem_2022-23_EZH1110.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/EZH1112_English/PYQs-and-Assignments/Mid-Sem_2022-23_EZH1110.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/EZH1112_English/PYQs-and-Assignments/Mid-Sem_2022-23.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/MEA1122_Engineering-Mechanics/PYQs-and-Assignments/Mid-Sem_2022-23.pdf",
+   "meta": {
+    "note": "Cut from Mid-Sem_First-Year_Papers-Collection_Unsorted-Pages.pdf (pages 21-22)",
+    "credit": "Farhan Baig, AMU Cloud",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/MEA1122_Engineering-Mechanics/PYQs-and-Assignments/Mid-Sem_2022-23_MEA1120.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/MEA1122_Engineering-Mechanics/PYQs-and-Assignments/Mid-Sem_2022-23_MEA1120.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/MEA1122_Engineering-Mechanics/PYQs-and-Assignments/Mid-Sem_2022-23.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/MEA1122_Engineering-Mechanics/PYQs-and-Assignments/Sem-End_2022-23.pdf",
+   "meta": {
+    "note": "Cut from Mid-Sem_First-Year_Papers-Collection_Unsorted-Pages.pdf (pages 11-14)",
+    "credit": "Farhan Baig, AMU Cloud",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/MEA1122_Engineering-Mechanics/PYQs-and-Assignments/Sem-End_2022-23_MEA1120.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/MEA1122_Engineering-Mechanics/PYQs-and-Assignments/Sem-End_2022-23_MEA1120.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/MEA1122_Engineering-Mechanics/PYQs-and-Assignments/Sem-End_2022-23.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_Old-Syllabus-Subjects/CEA1120_Strength-of-Materials/Mid-Sem_2022-23.pdf",
+   "meta": {
+    "note": "Cut from Mid-Sem_First-Year_Papers-Collection_Unsorted-Pages.pdf (pages 1-1)",
+    "credit": "Farhan Baig, AMU Cloud",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_Old-Syllabus-Subjects/CEA1120_Strength-of-Materials/PYQs-and-Assignments/Mid-Sem_2022-23.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_Old-Syllabus-Subjects/CEA1120_Strength-of-Materials/PYQs-and-Assignments/Mid-Sem_2022-23.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_Old-Syllabus-Subjects/CEA1120_Strength-of-Materials/Mid-Sem_2022-23.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_Old-Syllabus-Subjects/CEA1120_Strength-of-Materials/Sem-End_2022-23.pdf",
+   "meta": {
+    "note": "Cut from Mid-Sem_First-Year_Papers-Collection_Unsorted-Pages.pdf (pages 4-6)",
+    "credit": "Farhan Baig, AMU Cloud",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_Old-Syllabus-Subjects/CEA1120_Strength-of-Materials/PYQs-and-Assignments/Sem-End_2022-23.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_Old-Syllabus-Subjects/CEA1120_Strength-of-Materials/PYQs-and-Assignments/Sem-End_2022-23.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_Old-Syllabus-Subjects/CEA1120_Strength-of-Materials/Sem-End_2022-23.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Complete-Notes/Lecture-Slides_Management-Process.pdf",
+   "meta": {
+    "note": "converted from the original slides",
+    "credit": "Md Yousuf, Hasan, Afzal Malik",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Unit-2/Lecture-Slides_The-Management-Process.pdf",
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Unit-2/Saman-Mam_2024-25_3. Management Process.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Unit-2/Lecture-Slides_The-Management-Process.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Complete-Notes/Lecture-Slides_Management-Process.pdf"
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Unit-2/Saman-Mam_2024-25_3. Management Process.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Complete-Notes/Lecture-Slides_Management-Process.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/PYQs-and-Assignments/Sem-End_2014-15_ME-340.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/PYQs-and-Assignments/Sem-End_2014-15_ME-340_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/PYQs-and-Assignments/Sem-End_2014-15_ME-340_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/PYQs-and-Assignments/Sem-End_2014-15_ME-340.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Unit-2/Lecture-Slides_Control.pdf",
+   "meta": {
+    "note": "converted from the original slides",
+    "credit": "Hasan, Md Yousuf",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Unit-2/Saman-Mam_2024-25_9. Control.pdf",
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Complete-Notes/Lecture-Slides_Control.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Unit-2/Saman-Mam_2024-25_9. Control.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Unit-2/Lecture-Slides_Control.pdf"
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Complete-Notes/Lecture-Slides_Control.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Unit-2/Lecture-Slides_Control.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Unit-2/Lecture-Slides_Ethics.pdf",
+   "meta": {
+    "note": "converted from the original slides",
+    "credit": "Hasan, Afzal Malik, Md Yousuf",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Unit-2/Saman-Mam_2024-25_2. Ethics.pdf",
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Complete-Notes/Lecture-Slides_Ethics_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Unit-2/Saman-Mam_2024-25_2. Ethics.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Unit-2/Lecture-Slides_Ethics.pdf"
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Complete-Notes/Lecture-Slides_Ethics_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Unit-2/Lecture-Slides_Ethics.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Unit-2/Lecture-Slides_International-Business.pdf",
+   "meta": {
+    "note": "converted from the original slides",
+    "credit": "Hasan, Md Yousuf, Sayyed Arib Hussain",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Unit-4/Lecture-Slides_International-Business.pdf",
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Unit-2/Saman-Mam_2024-25_11. International Business (slides).pdf",
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Complete-Notes/Lecture-Slides_International-Business.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Unit-4/Lecture-Slides_International-Business.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Unit-2/Lecture-Slides_International-Business.pdf"
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Unit-2/Saman-Mam_2024-25_11. International Business (slides).pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Unit-2/Lecture-Slides_International-Business.pdf"
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Complete-Notes/Lecture-Slides_International-Business.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Unit-2/Lecture-Slides_International-Business.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Unit-2/Lecture-Slides_Leadership.pdf",
+   "meta": {
+    "note": "converted from the original slides",
+    "credit": "Hasan, Md Yousuf",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Unit-2/Saman-Mam_2024-25_7. Leadership (slides).pdf",
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Complete-Notes/Lecture-Slides_Leadership.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Unit-2/Saman-Mam_2024-25_7. Leadership (slides).pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Unit-2/Lecture-Slides_Leadership.pdf"
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Complete-Notes/Lecture-Slides_Leadership.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Unit-2/Lecture-Slides_Leadership.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Unit-2/Lecture-Slides_Motivation.pdf",
+   "meta": {
+    "note": "converted from the original slides",
+    "credit": "Hasan, Md Yousuf",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Unit-2/Saman-Mam_2024-25_8. Motivation (slides).pdf",
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Complete-Notes/Lecture-Slides_Motivation.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Unit-2/Saman-Mam_2024-25_8. Motivation (slides).pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Unit-2/Lecture-Slides_Motivation.pdf"
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Complete-Notes/Lecture-Slides_Motivation.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Unit-2/Lecture-Slides_Motivation.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Unit-2/Lecture-Slides_Planning.pdf",
+   "meta": {
+    "note": "converted from the original slides",
+    "credit": "Hasan, Afzal Malik, Md Yousuf",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Unit-2/Saman-Mam_2024-25_4. Planning (slides).pdf",
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Complete-Notes/Lecture-Slides_Planning_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Unit-2/Saman-Mam_2024-25_4. Planning (slides).pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Unit-2/Lecture-Slides_Planning.pdf"
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Complete-Notes/Lecture-Slides_Planning_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Unit-2/Lecture-Slides_Planning.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/MArch/Electives/ARE7030_Construction-Project-Management/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/MArch/Electives/ARE7030_Construction-Project-Management/PYQs-and-Assignments/Sem-End_2023-24_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/MArch/Electives/ARE7030_Construction-Project-Management/PYQs-and-Assignments/Sem-End_2023-24_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/MArch/Electives/ARE7030_Construction-Project-Management/PYQs-and-Assignments/Sem-End_2023-24.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/MArch/Sem1/ARC6030_Ecology-and-Sustainable-Development/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/MArch/Sem1/ARC6030_Ecology-and-Sustainable-Development/PYQs-and-Assignments/Sem-End_2023-24_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/MArch/Sem1/ARC6030_Ecology-and-Sustainable-Development/PYQs-and-Assignments/Sem-End_2023-24_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/MArch/Sem1/ARC6030_Ecology-and-Sustainable-Development/PYQs-and-Assignments/Sem-End_2023-24.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/MArch/Sem1/ARC6030_Ecology-and-Sustainable-Development/PYQs-and-Assignments/Sem-End_2024-25.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/MArch/Sem1/ARC6030_Ecology-and-Sustainable-Development/PYQs-and-Assignments/Sem-End_2024-25_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/MArch/Sem1/ARC6030_Ecology-and-Sustainable-Development/PYQs-and-Assignments/Sem-End_2024-25_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/MArch/Sem1/ARC6030_Ecology-and-Sustainable-Development/PYQs-and-Assignments/Sem-End_2024-25.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/MArch/Sem2/ARC6060_Research-Methodology/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/MArch/Sem2/ARC6060_Research-Methodology/PYQs-and-Assignments/Sem-End_2023-24_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/MArch/Sem2/ARC6060_Research-Methodology/PYQs-and-Assignments/Sem-End_2023-24_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/MArch/Sem2/ARC6060_Research-Methodology/PYQs-and-Assignments/Sem-End_2023-24.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Biomedical-Engineering/_Old-Syllabus-Subjects/AMS6211_Optimization-Techniques-For-Electrical-Engineers/PYQs-and-Assignments/Sem-End_2025-26.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/MTech/Biomedical-Engineering/_Old-Syllabus-Subjects/AMS6211_Optimization-Techniques-For-Electrical-Engineers/PYQs-and-Assignments/Sem-End_2025-26_3.pdf",
+     "Faculty-of-Engineering-and-Technology/MTech/Biomedical-Engineering/_Old-Syllabus-Subjects/AMS6211_Optimization-Techniques-For-Electrical-Engineers/PYQs-and-Assignments/Sem-End_2025-26_2.pdf",
+     "Faculty-of-Engineering-and-Technology/MTech/Biomedical-Engineering/_Old-Syllabus-Subjects/AMS6211_Optimization-Techniques-For-Electrical-Engineers/PYQs-and-Assignments/Sem-End_2025-26_4.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Biomedical-Engineering/_Old-Syllabus-Subjects/AMS6211_Optimization-Techniques-For-Electrical-Engineers/PYQs-and-Assignments/Sem-End_2025-26_3.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/MTech/Biomedical-Engineering/_Old-Syllabus-Subjects/AMS6211_Optimization-Techniques-For-Electrical-Engineers/PYQs-and-Assignments/Sem-End_2025-26.pdf"
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Biomedical-Engineering/_Old-Syllabus-Subjects/AMS6211_Optimization-Techniques-For-Electrical-Engineers/PYQs-and-Assignments/Sem-End_2025-26_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/MTech/Biomedical-Engineering/_Old-Syllabus-Subjects/AMS6211_Optimization-Techniques-For-Electrical-Engineers/PYQs-and-Assignments/Sem-End_2025-26.pdf"
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Biomedical-Engineering/_Old-Syllabus-Subjects/AMS6211_Optimization-Techniques-For-Electrical-Engineers/PYQs-and-Assignments/Sem-End_2025-26_4.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/MTech/Biomedical-Engineering/_Old-Syllabus-Subjects/AMS6211_Optimization-Techniques-For-Electrical-Engineers/PYQs-and-Assignments/Sem-End_2025-26.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Biomedical-Engineering/_Old-Syllabus-Subjects/EEC6260_Advanced-Power-Electronics/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/MTech/Biomedical-Engineering/_Old-Syllabus-Subjects/EEC6260_Advanced-Power-Electronics/PYQs-and-Assignments/Sem-End_2023-24_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Biomedical-Engineering/_Old-Syllabus-Subjects/EEC6260_Advanced-Power-Electronics/PYQs-and-Assignments/Sem-End_2023-24_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/MTech/Biomedical-Engineering/_Old-Syllabus-Subjects/EEC6260_Advanced-Power-Electronics/PYQs-and-Assignments/Sem-End_2023-24.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Biomedical-Engineering/_Old-Syllabus-Subjects/EEE6360_Power-Quality/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/MTech/Biomedical-Engineering/_Old-Syllabus-Subjects/EEE6360_Power-Quality/PYQs-and-Assignments/Sem-End_2023-24_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Biomedical-Engineering/_Old-Syllabus-Subjects/EEE6360_Power-Quality/PYQs-and-Assignments/Sem-End_2023-24_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/MTech/Biomedical-Engineering/_Old-Syllabus-Subjects/EEE6360_Power-Quality/PYQs-and-Assignments/Sem-End_2023-24.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Chemical-Technology/Electives/PKE6140_Process-Dynamics-and-Control/PYQs-and-Assignments/Sem-End_2012-13_PK-604.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/MTech/Chemical-Technology/Electives/PKE6140_Process-Dynamics-and-Control/PYQs-and-Assignments/Sem-End_2012-13_PK-604_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Chemical-Technology/Electives/PKE6140_Process-Dynamics-and-Control/PYQs-and-Assignments/Sem-End_2012-13_PK-604_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/MTech/Chemical-Technology/Electives/PKE6140_Process-Dynamics-and-Control/PYQs-and-Assignments/Sem-End_2012-13_PK-604.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Chemical-Technology/Electives/PKE6190_Process-Modeling-and-Simulation/PYQs-and-Assignments/Sem-End_2010-11_PK611.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/MTech/Chemical-Technology/Electives/PKE6190_Process-Modeling-and-Simulation/PYQs-and-Assignments/Sem-End_2010-11_PK-611.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Chemical-Technology/Electives/PKE6190_Process-Modeling-and-Simulation/PYQs-and-Assignments/Sem-End_2010-11_PK-611.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/MTech/Chemical-Technology/Electives/PKE6190_Process-Modeling-and-Simulation/PYQs-and-Assignments/Sem-End_2010-11_PK611.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Chemical-Technology/Sem1/AMS6410_Advanced-Mathematics/PYQs-and-Assignments/Sem-End_2010-11_AM641.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/MTech/Chemical-Technology/Sem1/AMS6410_Advanced-Mathematics/PYQs-and-Assignments/Sem-End_2010-11_AM-641.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Chemical-Technology/Sem1/AMS6410_Advanced-Mathematics/PYQs-and-Assignments/Sem-End_2010-11_AM-641.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/MTech/Chemical-Technology/Sem1/AMS6410_Advanced-Mathematics/PYQs-and-Assignments/Sem-End_2010-11_AM641.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Chemical-Technology/Sem1/PKC6020_Petroleum-Processing-I/PYQs-and-Assignments/Sem-End_2010-11_PK-602.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/MTech/Chemical-Technology/Sem1/PKC6020_Petroleum-Processing-I/PYQs-and-Assignments/Sem-End_2010-11_PK-602_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Chemical-Technology/Sem1/PKC6020_Petroleum-Processing-I/PYQs-and-Assignments/Sem-End_2010-11_PK-602_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/MTech/Chemical-Technology/Sem1/PKC6020_Petroleum-Processing-I/PYQs-and-Assignments/Sem-End_2010-11_PK-602.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Electives/CEE6320_Earth-and-Rock-Fill-Dams/PYQs-and-Assignments/Sem-End_2025-26.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Electives/CEE6320_Earth-and-Rock-Fill-Dams/PYQs-and-Assignments/Sem-End_2025-26_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Electives/CEE6320_Earth-and-Rock-Fill-Dams/PYQs-and-Assignments/Sem-End_2025-26_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Electives/CEE6320_Earth-and-Rock-Fill-Dams/PYQs-and-Assignments/Sem-End_2025-26.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Electives/CEE6590_Geotechnical-Earthquake-Engineering/PYQs-and-Assignments/Sem-End_2025-26.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Electives/CEE6590_Geotechnical-Earthquake-Engineering/PYQs-and-Assignments/Sem-End_2025-26_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Electives/CEE6590_Geotechnical-Earthquake-Engineering/PYQs-and-Assignments/Sem-End_2025-26_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Electives/CEE6590_Geotechnical-Earthquake-Engineering/PYQs-and-Assignments/Sem-End_2025-26.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Electives/CEE6640_Seismic-Evaluation-and-Retrofitting-of-Structures/PYQs-and-Assignments/Sem-End_2025-26.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Electives/CEE6640_Seismic-Evaluation-and-Retrofitting-of-Structures/PYQs-and-Assignments/Sem-End_2025-26_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Electives/CEE6640_Seismic-Evaluation-and-Retrofitting-of-Structures/PYQs-and-Assignments/Sem-End_2025-26_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Electives/CEE6640_Seismic-Evaluation-and-Retrofitting-of-Structures/PYQs-and-Assignments/Sem-End_2025-26.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Electives/CEE6740_Climate-Change-and-Sustainable-Development/PYQs-and-Assignments/Sem-End_2025-26.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Electives/CEE6740_Climate-Change-and-Sustainable-Development/PYQs-and-Assignments/Sem-End_2025-26_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Electives/CEE6740_Climate-Change-and-Sustainable-Development/PYQs-and-Assignments/Sem-End_2025-26_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Electives/CEE6740_Climate-Change-and-Sustainable-Development/PYQs-and-Assignments/Sem-End_2025-26.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Sem1/AMS6110_Applied-Engineering-Mathematics/PYQs-and-Assignments/Sem-End_2025-26_3.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Sem1/AMS6110_Applied-Engineering-Mathematics/PYQs-and-Assignments/Sem-End_2025-26_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Sem1/AMS6110_Applied-Engineering-Mathematics/PYQs-and-Assignments/Sem-End_2025-26_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Sem1/AMS6110_Applied-Engineering-Mathematics/PYQs-and-Assignments/Sem-End_2025-26_3.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Electrical-Engineering/Sem1/EEC6131_ADVANCED-POWER-ENGINEERING/PYQs-and-Assignments/Sem-End_2025-26.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/MTech/Electrical-Engineering/Sem1/EEC6131_ADVANCED-POWER-ENGINEERING/PYQs-and-Assignments/Sem-End_2025-26_2.pdf",
+     "Faculty-of-Engineering-and-Technology/MTech/Electrical-Engineering/Sem1/EEC6131_ADVANCED-POWER-ENGINEERING/PYQs-and-Assignments/Sem-End_2025-26_3.pdf",
+     "Faculty-of-Engineering-and-Technology/MTech/Electrical-Engineering/Sem1/EEC6131_ADVANCED-POWER-ENGINEERING/PYQs-and-Assignments/Sem-End_2025-26_4.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Electrical-Engineering/Sem1/EEC6131_ADVANCED-POWER-ENGINEERING/PYQs-and-Assignments/Sem-End_2025-26_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/MTech/Electrical-Engineering/Sem1/EEC6131_ADVANCED-POWER-ENGINEERING/PYQs-and-Assignments/Sem-End_2025-26.pdf"
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Electrical-Engineering/Sem1/EEC6131_ADVANCED-POWER-ENGINEERING/PYQs-and-Assignments/Sem-End_2025-26_3.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/MTech/Electrical-Engineering/Sem1/EEC6131_ADVANCED-POWER-ENGINEERING/PYQs-and-Assignments/Sem-End_2025-26.pdf"
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Electrical-Engineering/Sem1/EEC6131_ADVANCED-POWER-ENGINEERING/PYQs-and-Assignments/Sem-End_2025-26_4.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/MTech/Electrical-Engineering/Sem1/EEC6131_ADVANCED-POWER-ENGINEERING/PYQs-and-Assignments/Sem-End_2025-26.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Electrical-Engineering/Sem1/EES6111_RESEARCH-METHODOLOGY-IN-ELECTRICAL-ENGINEERING/PYQs-and-Assignments/Sem-End_2025-26.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/MTech/Electrical-Engineering/Sem1/EES6111_RESEARCH-METHODOLOGY-IN-ELECTRICAL-ENGINEERING/PYQs-and-Assignments/Sem-End_2025-26_2.pdf",
+     "Faculty-of-Engineering-and-Technology/MTech/Electrical-Engineering/Sem1/EES6111_RESEARCH-METHODOLOGY-IN-ELECTRICAL-ENGINEERING/PYQs-and-Assignments/Sem-End_2025-26_3.pdf",
+     "Faculty-of-Engineering-and-Technology/MTech/Electrical-Engineering/Sem1/EES6111_RESEARCH-METHODOLOGY-IN-ELECTRICAL-ENGINEERING/PYQs-and-Assignments/Sem-End_2025-26_4.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Electrical-Engineering/Sem1/EES6111_RESEARCH-METHODOLOGY-IN-ELECTRICAL-ENGINEERING/PYQs-and-Assignments/Sem-End_2025-26_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/MTech/Electrical-Engineering/Sem1/EES6111_RESEARCH-METHODOLOGY-IN-ELECTRICAL-ENGINEERING/PYQs-and-Assignments/Sem-End_2025-26.pdf"
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Electrical-Engineering/Sem1/EES6111_RESEARCH-METHODOLOGY-IN-ELECTRICAL-ENGINEERING/PYQs-and-Assignments/Sem-End_2025-26_3.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/MTech/Electrical-Engineering/Sem1/EES6111_RESEARCH-METHODOLOGY-IN-ELECTRICAL-ENGINEERING/PYQs-and-Assignments/Sem-End_2025-26.pdf"
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Electrical-Engineering/Sem1/EES6111_RESEARCH-METHODOLOGY-IN-ELECTRICAL-ENGINEERING/PYQs-and-Assignments/Sem-End_2025-26_4.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/MTech/Electrical-Engineering/Sem1/EES6111_RESEARCH-METHODOLOGY-IN-ELECTRICAL-ENGINEERING/PYQs-and-Assignments/Sem-End_2025-26.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Electrical-Engineering/_Old-Syllabus-Subjects/EEC6730_Instrumentation-For-Solar-Energy-System/PYQs-and-Assignments/Sem-End_2025-26.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/MTech/Electrical-Engineering/_Old-Syllabus-Subjects/EEC6730_Instrumentation-For-Solar-Energy-System/PYQs-and-Assignments/Sem-End_2025-26_2.pdf",
+     "Faculty-of-Engineering-and-Technology/MTech/Electrical-Engineering/_Old-Syllabus-Subjects/EEC6730_Instrumentation-For-Solar-Energy-System/PYQs-and-Assignments/Sem-End_2025-26_3.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Electrical-Engineering/_Old-Syllabus-Subjects/EEC6730_Instrumentation-For-Solar-Energy-System/PYQs-and-Assignments/Sem-End_2025-26_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/MTech/Electrical-Engineering/_Old-Syllabus-Subjects/EEC6730_Instrumentation-For-Solar-Energy-System/PYQs-and-Assignments/Sem-End_2025-26.pdf"
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Electrical-Engineering/_Old-Syllabus-Subjects/EEC6730_Instrumentation-For-Solar-Energy-System/PYQs-and-Assignments/Sem-End_2025-26_3.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/MTech/Electrical-Engineering/_Old-Syllabus-Subjects/EEC6730_Instrumentation-For-Solar-Energy-System/PYQs-and-Assignments/Sem-End_2025-26.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Electrical-Engineering/_Old-Syllabus-Subjects/EEE6380_Facts-Devices/PYQs-and-Assignments/Sem-End_2025-26.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/MTech/Electrical-Engineering/_Old-Syllabus-Subjects/EEE6380_Facts-Devices/PYQs-and-Assignments/Sem-End_2025-26_3.pdf",
+     "Faculty-of-Engineering-and-Technology/MTech/Electrical-Engineering/_Old-Syllabus-Subjects/EEE6380_Facts-Devices/PYQs-and-Assignments/Sem-End_2025-26_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Electrical-Engineering/_Old-Syllabus-Subjects/EEE6380_Facts-Devices/PYQs-and-Assignments/Sem-End_2025-26_3.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/MTech/Electrical-Engineering/_Old-Syllabus-Subjects/EEE6380_Facts-Devices/PYQs-and-Assignments/Sem-End_2025-26.pdf"
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Electrical-Engineering/_Old-Syllabus-Subjects/EEE6380_Facts-Devices/PYQs-and-Assignments/Sem-End_2025-26_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/MTech/Electrical-Engineering/_Old-Syllabus-Subjects/EEE6380_Facts-Devices/PYQs-and-Assignments/Sem-End_2025-26.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Electronics-Engineering/Electives/ELE6310_Embedded-Systems/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/MTech/Electronics-Engineering/Electives/ELE6310_Embedded-Systems/PYQs-and-Assignments/Sem-End_2023-24_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Electronics-Engineering/Electives/ELE6310_Embedded-Systems/PYQs-and-Assignments/Sem-End_2023-24_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/MTech/Electronics-Engineering/Electives/ELE6310_Embedded-Systems/PYQs-and-Assignments/Sem-End_2023-24.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Electronics-Engineering/Electives/ELE6550_Secure-Communication/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/MTech/Electronics-Engineering/Electives/ELE6550_Secure-Communication/PYQs-and-Assignments/Sem-End_2023-24_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Electronics-Engineering/Electives/ELE6550_Secure-Communication/PYQs-and-Assignments/Sem-End_2023-24_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/MTech/Electronics-Engineering/Electives/ELE6550_Secure-Communication/PYQs-and-Assignments/Sem-End_2023-24.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Electronics-Engineering/Electives/ELE6620_High-Speed-Communication-Networks/PYQs-and-Assignments/Sem-End_2025-26.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/MTech/Electronics-Engineering/Electives/ELE6620_High-Speed-Communication-Networks/PYQs-and-Assignments/Sem-End_2025-26_4.pdf",
+     "Faculty-of-Engineering-and-Technology/MTech/Electronics-Engineering/Electives/ELE6620_High-Speed-Communication-Networks/PYQs-and-Assignments/Sem-End_2025-26_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Electronics-Engineering/Electives/ELE6620_High-Speed-Communication-Networks/PYQs-and-Assignments/Sem-End_2025-26_4.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/MTech/Electronics-Engineering/Electives/ELE6620_High-Speed-Communication-Networks/PYQs-and-Assignments/Sem-End_2025-26.pdf"
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Electronics-Engineering/Electives/ELE6620_High-Speed-Communication-Networks/PYQs-and-Assignments/Sem-End_2025-26_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/MTech/Electronics-Engineering/Electives/ELE6620_High-Speed-Communication-Networks/PYQs-and-Assignments/Sem-End_2025-26.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Electronics-Engineering/Electives/ELE6670_Data-Science/PYQs-and-Assignments/Sem-End_2025-26.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/MTech/Electronics-Engineering/Electives/ELE6670_Data-Science/PYQs-and-Assignments/Sem-End_2025-26_3.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Electronics-Engineering/Electives/ELE6670_Data-Science/PYQs-and-Assignments/Sem-End_2025-26_3.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/MTech/Electronics-Engineering/Electives/ELE6670_Data-Science/PYQs-and-Assignments/Sem-End_2025-26.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Electronics-Engineering/Sem1/AMS6510_Advanced-Mathematics/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/MTech/Electronics-Engineering/Sem1/AMS6510_Advanced-Mathematics/PYQs-and-Assignments/Sem-End_2023-24_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Electronics-Engineering/Sem1/AMS6510_Advanced-Mathematics/PYQs-and-Assignments/Sem-End_2023-24_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/MTech/Electronics-Engineering/Sem1/AMS6510_Advanced-Mathematics/PYQs-and-Assignments/Sem-End_2023-24.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Electronics-Engineering/Sem1/ELC6100_Nano-Electronic-Devices/PYQs-and-Assignments/Sem-End_2025-26.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/MTech/Electronics-Engineering/Sem1/ELC6100_Nano-Electronic-Devices/PYQs-and-Assignments/Sem-End_2025-26_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Electronics-Engineering/Sem1/ELC6100_Nano-Electronic-Devices/PYQs-and-Assignments/Sem-End_2025-26_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/MTech/Electronics-Engineering/Sem1/ELC6100_Nano-Electronic-Devices/PYQs-and-Assignments/Sem-End_2025-26.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Electronics-Engineering/Sem1/ELC6310_Embedded-Systems/PYQs-and-Assignments/Sem-End_2025-26.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/MTech/Electronics-Engineering/Sem1/ELC6310_Embedded-Systems/PYQs-and-Assignments/Sem-End_2025-26_3.pdf",
+     "Faculty-of-Engineering-and-Technology/MTech/Electronics-Engineering/Sem1/ELC6310_Embedded-Systems/PYQs-and-Assignments/Sem-End_2025-26_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Electronics-Engineering/Sem1/ELC6310_Embedded-Systems/PYQs-and-Assignments/Sem-End_2025-26_3.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/MTech/Electronics-Engineering/Sem1/ELC6310_Embedded-Systems/PYQs-and-Assignments/Sem-End_2025-26.pdf"
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Electronics-Engineering/Sem1/ELC6310_Embedded-Systems/PYQs-and-Assignments/Sem-End_2025-26_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/MTech/Electronics-Engineering/Sem1/ELC6310_Embedded-Systems/PYQs-and-Assignments/Sem-End_2025-26.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE6590_Industrial-Automation/PYQs-and-Assignments/Sem-End_2025-26.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE6590_Industrial-Automation/PYQs-and-Assignments/Sem-End_2025-26_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE6590_Industrial-Automation/PYQs-and-Assignments/Sem-End_2025-26_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE6590_Industrial-Automation/PYQs-and-Assignments/Sem-End_2025-26.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Law/BA-LLB/Sem3/BLB302_Criminal-Law-I/Syllabus/BLB302_Syllabus_Criminal-Law-I.pdf",
+   "meta": {
+    "credit": "Department of Law - Malappuram, AMU, Department of Law",
+    "aka": [
+     "Faculty-of-Law/BA-LLB/Sem3/BLB302_Criminal-Law-I/Syllabus/BLB302_Syllabus_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Law/BA-LLB/Sem3/BLB302_Criminal-Law-I/Syllabus/BLB302_Syllabus_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Law/BA-LLB/Sem3/BLB302_Criminal-Law-I/Syllabus/BLB302_Syllabus_Criminal-Law-I.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Law/BA-LLB/Sem5/BLB503_Law-of-Evidence-I/Syllabus/BLB503_Syllabus_2024-25.pdf",
+   "meta": {
+    "credit": "Department of Law, AMU, Department of Law - Malappuram",
+    "aka": [
+     "Faculty-of-Law/BA-LLB/Sem5/BLB503_Law-of-Evidence-I/Syllabus/BLB503_Syllabus_2024-25_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Law/BA-LLB/Sem5/BLB503_Law-of-Evidence-I/Syllabus/BLB503_Syllabus_2024-25_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Law/BA-LLB/Sem5/BLB503_Law-of-Evidence-I/Syllabus/BLB503_Syllabus_2024-25.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Law/BA-LLB/Sem5/BLB503_Law-of-Evidence-I/Unit-1/Notes_Unit-1_Introduction-and-General-Concepts-in-Law-of-Evidence.pdf",
+   "meta": {
+    "credit": "Prof. Javaid Talib, Prof. Mohammad Ashraf",
+    "aka": [
+     "Faculty-of-Law/BA-LLB/Sem5/BLB503_Law-of-Evidence-I/Unit-1/Notes_Unit-1_Introduction-and-General-Concepts-in-Law-of-Evidence_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Law/BA-LLB/Sem5/BLB503_Law-of-Evidence-I/Unit-1/Notes_Unit-1_Introduction-and-General-Concepts-in-Law-of-Evidence_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Law/BA-LLB/Sem5/BLB503_Law-of-Evidence-I/Unit-1/Notes_Unit-1_Introduction-and-General-Concepts-in-Law-of-Evidence.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Law/BA-LLB/Sem5/BLB503_Law-of-Evidence-I/Unit-2/Notes_Unit-2_Relevancy-of-Facts.pdf",
+   "meta": {
+    "credit": "Prof. Javaid Talib, Prof. Mohammad Ashraf",
+    "aka": [
+     "Faculty-of-Law/BA-LLB/Sem5/BLB503_Law-of-Evidence-I/Unit-2/Notes_Unit-2_Relevancy-of-Facts_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Law/BA-LLB/Sem5/BLB503_Law-of-Evidence-I/Unit-2/Notes_Unit-2_Relevancy-of-Facts_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Law/BA-LLB/Sem5/BLB503_Law-of-Evidence-I/Unit-2/Notes_Unit-2_Relevancy-of-Facts.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Law/BA-LLB/Sem5/BLB503_Law-of-Evidence-I/Unit-3/Notes_Unit-3_Admission-and-Confession.pdf",
+   "meta": {
+    "credit": "Prof. Javaid Talib, Prof. Mohammad Ashraf",
+    "aka": [
+     "Faculty-of-Law/BA-LLB/Sem5/BLB503_Law-of-Evidence-I/Unit-3/Notes_Unit-3_Admission-and-Confession_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Law/BA-LLB/Sem5/BLB503_Law-of-Evidence-I/Unit-3/Notes_Unit-3_Admission-and-Confession_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Law/BA-LLB/Sem5/BLB503_Law-of-Evidence-I/Unit-3/Notes_Unit-3_Admission-and-Confession.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Law/BA-LLB/Sem5/BLB503_Law-of-Evidence-I/Unit-4/Notes_Unit-4_Dying-Declaration.pdf",
+   "meta": {
+    "credit": "Prof. Javaid Talib, Prof. Mohammad Ashraf",
+    "aka": [
+     "Faculty-of-Law/BA-LLB/Sem5/BLB503_Law-of-Evidence-I/Unit-4/Notes_Unit-4_Dying-Declaration-and-Section-32.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Law/BA-LLB/Sem5/BLB503_Law-of-Evidence-I/Unit-4/Notes_Unit-4_Dying-Declaration-and-Section-32.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Law/BA-LLB/Sem5/BLB503_Law-of-Evidence-I/Unit-4/Notes_Unit-4_Dying-Declaration.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Law/BA-LLB/Sem5/BLB503_Law-of-Evidence-I/Unit-5/Notes_Unit-5_Expert-Testimony-and-Character-Evidence.pdf",
+   "meta": {
+    "credit": "Prof. Javaid Talib, Prof. Mohammad Ashraf",
+    "aka": [
+     "Faculty-of-Law/BA-LLB/Sem5/BLB503_Law-of-Evidence-I/Unit-5/Notes_Unit-5_Expert-Testimony-and-Character-Evidence_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Law/BA-LLB/Sem5/BLB503_Law-of-Evidence-I/Unit-5/Notes_Unit-5_Expert-Testimony-and-Character-Evidence_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Law/BA-LLB/Sem5/BLB503_Law-of-Evidence-I/Unit-5/Notes_Unit-5_Expert-Testimony-and-Character-Evidence.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Law/BA-LLB/Sem6/LLB602_Hindu-Law-II/Unit-1/Notes_Case-Laws-on-Joint-Family-Property.pdf",
+   "meta": {
+    "credit": "Dr. SHAHAB SHABBIR, Dr. Md Waquar Siddiqui",
+    "aka": [
+     "Faculty-of-Law/BA-LLB/Sem6/LLB602_Hindu-Law-II/Unit-1/Notes_Case-Law-on-Joint-Family-Property-Succession.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Law/BA-LLB/Sem6/LLB602_Hindu-Law-II/Unit-1/Notes_Case-Law-on-Joint-Family-Property-Succession.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Law/BA-LLB/Sem6/LLB602_Hindu-Law-II/Unit-1/Notes_Case-Laws-on-Joint-Family-Property.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Law/BA-LLB/Sem6/LLB602_Hindu-Law-II/Unit-2/Notes_Partition.pdf",
+   "meta": {
+    "credit": "Dr. SHAHAB SHABBIR, Dr. Md Waquar Siddiqui",
+    "aka": [
+     "Faculty-of-Law/BA-LLB/Sem6/LLB602_Hindu-Law-II/Unit-2/Notes_Partition-and-Wills-of-HUF.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Law/BA-LLB/Sem6/LLB602_Hindu-Law-II/Unit-2/Notes_Partition-and-Wills-of-HUF.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Law/BA-LLB/Sem6/LLB602_Hindu-Law-II/Unit-2/Notes_Partition.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Law/BA-LLB/Sem6/LLB602_Hindu-Law-II/Unit-2/Workshop-Notes_Partition-concept-and-Sec-6.pdf",
+   "meta": {
+    "source": "AMU website (official)",
+    "credit": "Dr. Md Waquar Siddiqui, Dr. SHAHAB SHABBIR",
+    "aka": [
+     "Faculty-of-Law/BA-LLB/Sem6/LLB602_Hindu-Law-II/Unit-2/Notes_Partition_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Law/BA-LLB/Sem6/LLB602_Hindu-Law-II/Unit-2/Notes_Partition_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Law/BA-LLB/Sem6/LLB602_Hindu-Law-II/Unit-2/Workshop-Notes_Partition-concept-and-Sec-6.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Law/BA-LLB/Sem6/LLB602_Hindu-Law-II/Unit-3/Notes_Stridhan-and-Womens-Estate.pdf",
+   "meta": {
+    "credit": "Dr. SHAHAB SHABBIR, Dr. Md Waquar Siddiqui",
+    "aka": [
+     "Faculty-of-Law/BA-LLB/Sem6/LLB602_Hindu-Law-II/Unit-3/Notes_Stridhan-and-Womans-Estate-Sec-14.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Law/BA-LLB/Sem6/LLB602_Hindu-Law-II/Unit-3/Notes_Stridhan-and-Womans-Estate-Sec-14.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Law/BA-LLB/Sem6/LLB602_Hindu-Law-II/Unit-3/Notes_Stridhan-and-Womens-Estate.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Law/BA-LLB/Sem6/LLB603_Law-of-Evidence-II/Syllabus/LLB603_Syllabus_2024-25.pdf",
+   "meta": {
+    "credit": "Department of Law, AMU, Department of Law - Malappuram",
+    "aka": [
+     "Faculty-of-Law/BA-LLB/Sem6/LLB603_Law-of-Evidence-II/Syllabus/LLB603_Syllabus_2024-25_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Law/BA-LLB/Sem6/LLB603_Law-of-Evidence-II/Syllabus/LLB603_Syllabus_2024-25_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Law/BA-LLB/Sem6/LLB603_Law-of-Evidence-II/Syllabus/LLB603_Syllabus_2024-25.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Law/BA-LLB/Sem6/LLB603_Law-of-Evidence-II/Unit-1/Notes_Burden-of-Proof-General-Rules.pdf",
+   "meta": {
+    "credit": "Prof. Javaid Talib, Prof. Mohammad Ashraf",
+    "aka": [
+     "Faculty-of-Law/BA-LLB/Sem6/LLB603_Law-of-Evidence-II/Unit-1/Notes_Unit-1_Burden-of-Proof-General-Rules.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Law/BA-LLB/Sem6/LLB603_Law-of-Evidence-II/Unit-1/Notes_Unit-1_Burden-of-Proof-General-Rules.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Law/BA-LLB/Sem6/LLB603_Law-of-Evidence-II/Unit-1/Notes_Burden-of-Proof-General-Rules.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Law/BA-LLB/Sem6/LLB603_Law-of-Evidence-II/Unit-2/Notes_Unit-2_Burden-of-Proof.pdf",
+   "meta": {
+    "credit": "Prof. Javaid Talib, Prof. Mohammad Ashraf",
+    "aka": [
+     "Faculty-of-Law/BA-LLB/Sem6/LLB603_Law-of-Evidence-II/Unit-2/Notes_Unit-2_Burden-of-Proof-and-Presumptions.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Law/BA-LLB/Sem6/LLB603_Law-of-Evidence-II/Unit-2/Notes_Unit-2_Burden-of-Proof-and-Presumptions.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Law/BA-LLB/Sem6/LLB603_Law-of-Evidence-II/Unit-2/Notes_Unit-2_Burden-of-Proof.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Law/BA-LLB/Sem6/LLB603_Law-of-Evidence-II/Unit-3/Notes_Unit-3_Estoppel.pdf",
+   "meta": {
+    "credit": "Prof. Javaid Talib, Prof. Mohammad Ashraf",
+    "aka": [
+     "Faculty-of-Law/BA-LLB/Sem6/LLB603_Law-of-Evidence-II/Unit-3/Notes_Unit-3_Estoppel_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Law/BA-LLB/Sem6/LLB603_Law-of-Evidence-II/Unit-3/Notes_Unit-3_Estoppel_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Law/BA-LLB/Sem6/LLB603_Law-of-Evidence-II/Unit-3/Notes_Unit-3_Estoppel.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Law/BA-LLB/Sem6/LLB603_Law-of-Evidence-II/Unit-4/Notes_Unit-4_Privileged-Communications.pdf",
+   "meta": {
+    "credit": "Prof. Javaid Talib, Prof. Mohammad Ashraf",
+    "aka": [
+     "Faculty-of-Law/BA-LLB/Sem6/LLB603_Law-of-Evidence-II/Unit-4/Notes_Unit-4_Privileged-Communications_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Law/BA-LLB/Sem6/LLB603_Law-of-Evidence-II/Unit-4/Notes_Unit-4_Privileged-Communications_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Law/BA-LLB/Sem6/LLB603_Law-of-Evidence-II/Unit-4/Notes_Unit-4_Privileged-Communications.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Law/BA-LLB/Sem6/LLB603_Law-of-Evidence-II/Unit-5/Notes_Examination-of-Witnesses-Leading-Questions.pdf",
+   "meta": {
+    "credit": "Prof. Javaid Talib, Prof. Mohammad Ashraf",
+    "aka": [
+     "Faculty-of-Law/BA-LLB/Sem6/LLB603_Law-of-Evidence-II/Unit-5/Notes_Unit-5_Examination-of-Witnesses-Leading-Questions.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Law/BA-LLB/Sem6/LLB603_Law-of-Evidence-II/Unit-5/Notes_Unit-5_Examination-of-Witnesses-Leading-Questions.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Law/BA-LLB/Sem6/LLB603_Law-of-Evidence-II/Unit-5/Notes_Examination-of-Witnesses-Leading-Questions.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Law/BA-LLB/Sem8/LLB801_Criminal-Procedure-Code-I/Syllabus/BLB801_Syllabus_Criminal-Procedure-Code-I.pdf",
+   "meta": {
+    "credit": "Department of Law - Malappuram, AMU, Department of Law",
+    "aka": [
+     "Faculty-of-Law/BA-LLB/Sem8/LLB801_Criminal-Procedure-Code-I/Syllabus/LLB801_Syllabus_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Law/BA-LLB/Sem8/LLB801_Criminal-Procedure-Code-I/Syllabus/LLB801_Syllabus_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Law/BA-LLB/Sem8/LLB801_Criminal-Procedure-Code-I/Syllabus/BLB801_Syllabus_Criminal-Procedure-Code-I.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Law/BA-LLB/Sem9/BLB901_Criminal-Procedure-Code-II/Syllabus/BLB901_Syllabus_Criminal-Procedure-Code-II.pdf",
+   "meta": {
+    "credit": "Department of Law - Malappuram, AMU, Department of Law",
+    "aka": [
+     "Faculty-of-Law/BA-LLB/Sem9/BLB901_Criminal-Procedure-Code-II/Syllabus/BLB901_Syllabus_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Law/BA-LLB/Sem9/BLB901_Criminal-Procedure-Code-II/Syllabus/BLB901_Syllabus_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Law/BA-LLB/Sem9/BLB901_Criminal-Procedure-Code-II/Syllabus/BLB901_Syllabus_Criminal-Procedure-Code-II.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Law/BA-LLB/Sem9/BLB902_Human-Rights/Syllabus/BLB902_Syllabus_2023-24.pdf",
+   "meta": {
+    "professor": "Saim Farooqui",
+    "credit": "Department of Law, AMU, Department of Law - Malappuram",
+    "aka": [
+     "Faculty-of-Law/BA-LLB/Sem9/BLB902_Human-Rights/Syllabus/BLB902_Syllabus_2023-24_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Law/BA-LLB/Sem9/BLB902_Human-Rights/Syllabus/BLB902_Syllabus_2023-24_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Law/BA-LLB/Sem9/BLB902_Human-Rights/Syllabus/BLB902_Syllabus_2023-24.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem4/BTBLMJ4007_Biology-of-Cryptogams-and-Gymnosperm/Unit-3/Lecture-Slides_Funaria.pdf",
+   "meta": {
+    "credit": "Dr. Mu. Naeem, Dr. Tariq Aftab",
+    "aka": [
+     "Faculty-of-Life-Sciences/BSc-Botany/Sem4/BTBLMJ4007_Biology-of-Cryptogams-and-Gymnosperm/Unit-3/Lecture-Slides_Funaria_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Life-Sciences/BSc-Botany/Sem4/BTBLMJ4007_Biology-of-Cryptogams-and-Gymnosperm/Unit-3/Lecture-Slides_Funaria_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Life-Sciences/BSc-Botany/Sem4/BTBLMJ4007_Biology-of-Cryptogams-and-Gymnosperm/Unit-3/Lecture-Slides_Funaria.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Life-Sciences/BSc-Zoology/Sem4/ZYBLMJ4001_Developmental-Biology/Unit-3/Class-Notes_Implantation-and-Cell-Lineage_2020-21.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Life-Sciences/BSc-Zoology/Sem4/ZYBLMJ4001_Developmental-Biology/Unit-3/Lecture-Slides_Implantation.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Life-Sciences/BSc-Zoology/Sem4/ZYBLMJ4001_Developmental-Biology/Unit-3/Lecture-Slides_Implantation.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Life-Sciences/BSc-Zoology/Sem4/ZYBLMJ4001_Developmental-Biology/Unit-3/Class-Notes_Implantation-and-Cell-Lineage_2020-21.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Electives/BYMLMJ2E01_Genomics-and-Proteomics/Unit-1/Lecture-Slides_RFLP-and-RAPD.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Life-Sciences/MSc-Biotechnology/Electives/BYMLMJ2E01_Genomics-and-Proteomics/Unit-1/Lecture-Slides_Restriction-Fragment-Length-Polymorphism.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Electives/BYMLMJ2E01_Genomics-and-Proteomics/Unit-1/Lecture-Slides_Restriction-Fragment-Length-Polymorphism.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Life-Sciences/MSc-Biotechnology/Electives/BYMLMJ2E01_Genomics-and-Proteomics/Unit-1/Lecture-Slides_RFLP-and-RAPD.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Electives/BYMLMJ2E01_Genomics-and-Proteomics/Unit-2/Lecture-Slides_Protein-Protein-Interactions.pdf",
+   "meta": {
+    "source": "AMU website (official)",
+    "aka": [
+     "Faculty-of-Life-Sciences/MSc-Biotechnology/Electives/BYMLMJ2E01_Genomics-and-Proteomics/Unit-2/Lecture-Slides_Protein-Protein-Interactions_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Electives/BYMLMJ2E01_Genomics-and-Proteomics/Unit-2/Lecture-Slides_Protein-Protein-Interactions_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Life-Sciences/MSc-Biotechnology/Electives/BYMLMJ2E01_Genomics-and-Proteomics/Unit-2/Lecture-Slides_Protein-Protein-Interactions.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem1/BYMLMJ1007_Genetics-and-Genetic-Engineering-I/Unit-1/Lecture-Slides_Recombinant-DNA-Technology.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem1/BYMLMJ1007_Genetics-and-Genetic-Engineering-I/Unit-1/Lecture-Slides_Enzymes-in-Recombinant-DNA-Technology.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem1/BYMLMJ1007_Genetics-and-Genetic-Engineering-I/Unit-1/Lecture-Slides_Enzymes-in-Recombinant-DNA-Technology.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Life-Sciences/MSc-Biotechnology/Sem1/BYMLMJ1007_Genetics-and-Genetic-Engineering-I/Unit-1/Lecture-Slides_Recombinant-DNA-Technology.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem1/CABSMJ1P01_Lab-I/Manuals/CCB-1P1_Lab-Manual_2017-18.pdf",
+   "meta": {
+    "credit": "Prof. Aasim Zafar, Department of Computer Science, AMU",
+    "aka": [
+     "Faculty-of-Science/BCA/Sem1/CABSMJ1P01_Lab-I/Manuals/Lab-Manual_CCB1P1_2017-18.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Science/BCA/Sem1/CABSMJ1P01_Lab-I/Manuals/Lab-Manual_CCB1P1_2017-18.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Science/BCA/Sem1/CABSMJ1P01_Lab-I/Manuals/CCB-1P1_Lab-Manual_2017-18.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem2/CABSMJ2P02_Lab-II/Manuals/CCB-2P1_Lab-Manual_2019-20.pdf",
+   "meta": {
+    "credit": "Prof. Aasim Zafar, Department of Computer Science, AMU",
+    "aka": [
+     "Faculty-of-Science/BCA/Sem2/CABSMJ2P02_Lab-II/Manuals/Lab-Manual_CCB2P1_2019-20.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Science/BCA/Sem2/CABSMJ2P02_Lab-II/Manuals/Lab-Manual_CCB2P1_2019-20.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Science/BCA/Sem2/CABSMJ2P02_Lab-II/Manuals/CCB-2P1_Lab-Manual_2019-20.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem3/CABSMJ3P03_Lab-III/Manuals/CCB-3P1_Lab-Manual_2017-18.pdf",
+   "meta": {
+    "credit": "Prof. Aasim Zafar, Department of Computer Science, AMU",
+    "aka": [
+     "Faculty-of-Science/BCA/Sem3/CABSMJ3P03_Lab-III/Manuals/Lab-Manual_CCB3P1_2017-18.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Science/BCA/Sem3/CABSMJ3P03_Lab-III/Manuals/Lab-Manual_CCB3P1_2017-18.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Science/BCA/Sem3/CABSMJ3P03_Lab-III/Manuals/CCB-3P1_Lab-Manual_2017-18.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem4/CABSMJ4P04_Lab-IV/Manuals/CCB-4P1_Lab-Manual_2019-20.pdf",
+   "meta": {
+    "credit": "Prof. Aasim Zafar, Department of Computer Science, AMU",
+    "aka": [
+     "Faculty-of-Science/BCA/Sem4/CABSMJ4P04_Lab-IV/Manuals/Lab-Manual_CCB4P1_2019-20.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Science/BCA/Sem4/CABSMJ4P04_Lab-IV/Manuals/Lab-Manual_CCB4P1_2019-20.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Science/BCA/Sem4/CABSMJ4P04_Lab-IV/Manuals/CCB-4P1_Lab-Manual_2019-20.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Manuals/CCB-5P1_Lab-Manual_2017-18.pdf",
+   "meta": {
+    "source": "Department of Computer Science, AMU",
+    "credit": "Prof. Aasim Zafar, Department of Computer Science, AMU",
+    "aka": [
+     "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Manuals/Lab-Manual_CCB-5P1_Mini-Project.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Manuals/Lab-Manual_CCB-5P1_Mini-Project.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Manuals/CCB-5P1_Lab-Manual_2017-18.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Manuals/CCB-5P2_Lab-Manual_2017-18.pdf",
+   "meta": {
+    "source": "Department of Computer Science, AMU",
+    "credit": "Prof. Aasim Zafar, Department of Computer Science, AMU",
+    "aka": [
+     "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Manuals/Lab-Manual_CCB-5P2_Seminar-Presentation.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Manuals/Lab-Manual_CCB-5P2_Seminar-Presentation.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Manuals/CCB-5P2_Lab-Manual_2017-18.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BSc-Geography/Sem1/GGBSGE1004_Basics-of-Geography/Unit-1/Notes_Unit-1_Basics-of-Geography.pdf",
+   "meta": {
+    "credit": "Dr. Ahmad Mujtaba Siddiqui, Dr. Syed Kausar Shamim",
+    "aka": [
+     "Faculty-of-Science/BSc-Geography/Sem1/GGBSGE1004_Basics-of-Geography/Unit-1/Class-Notes_Unit-1_Basics-of-Geography.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Science/BSc-Geography/Sem1/GGBSGE1004_Basics-of-Geography/Unit-1/Class-Notes_Unit-1_Basics-of-Geography.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Science/BSc-Geography/Sem1/GGBSGE1004_Basics-of-Geography/Unit-1/Notes_Unit-1_Basics-of-Geography.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BSc-Geography/Sem1/GGBSMJ1002_Climatology/Unit-1/Notes_Structure-and-Composition-of-Atmosphere.pdf",
+   "meta": {
+    "credit": "Dr. Ahmad Mujtaba Siddiqui, Dr. Tariq Mahmood Usmani",
+    "aka": [
+     "Faculty-of-Science/BSc-Geography/Sem1/GGBSMJ1002_Climatology/Unit-1/Notes_Structure-and-Composition-of-Atmosphere_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Science/BSc-Geography/Sem1/GGBSMJ1002_Climatology/Unit-1/Notes_Structure-and-Composition-of-Atmosphere_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Science/BSc-Geography/Sem1/GGBSMJ1002_Climatology/Unit-1/Notes_Structure-and-Composition-of-Atmosphere.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BSc-Geography/Sem1/GGBSMJ1002_Climatology/Unit-3/Notes_Types-of-Wind.pdf",
+   "meta": {
+    "source": "amu.ac.in faculty profile (Dr. Tariq Mahmood Usmani)",
+    "credit": "Dr. Ahmad Mujtaba Siddiqui, Dr. Tariq Mahmood Usmani",
+    "aka": [
+     "Faculty-of-Science/BSc-Geography/Sem1/GGBSMJ1002_Climatology/Unit-3/Notes_Types-of-Winds.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Science/BSc-Geography/Sem1/GGBSMJ1002_Climatology/Unit-3/Notes_Types-of-Winds.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Science/BSc-Geography/Sem1/GGBSMJ1002_Climatology/Unit-3/Notes_Types-of-Wind.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BSc-Geography/Sem4/GGBSMJ4001_Economic-Geography/Unit-1/Notes_Introduction-to-Economic-Geography_2019-20.pdf",
+   "meta": {
+    "credit": "Dr. Syed Kausar Shamim, Dr. Ahmad Mujtaba Siddiqui",
+    "aka": [
+     "Faculty-of-Science/BSc-Geography/Sem4/GGBSMJ4001_Economic-Geography/Unit-1/Notes_Unit-1_Economic-Geography-Introduction.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Science/BSc-Geography/Sem4/GGBSMJ4001_Economic-Geography/Unit-1/Notes_Unit-1_Economic-Geography-Introduction.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Science/BSc-Geography/Sem4/GGBSMJ4001_Economic-Geography/Unit-1/Notes_Introduction-to-Economic-Geography_2019-20.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BSc-Geography/Sem4/GGBSMJ4001_Economic-Geography/Unit-2/Notes_Unit-2_Factors-Affecting-Location-of-Economic-Activities.pdf",
+   "meta": {
+    "credit": "Dr. Ahmad Mujtaba Siddiqui, Dr. Syed Kausar Shamim",
+    "aka": [
+     "Faculty-of-Science/BSc-Geography/Sem4/GGBSMJ4001_Economic-Geography/Unit-2/Class-Notes_Unit-2_Economic-Geography_2019-20.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Science/BSc-Geography/Sem4/GGBSMJ4001_Economic-Geography/Unit-2/Class-Notes_Unit-2_Economic-Geography_2019-20.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Science/BSc-Geography/Sem4/GGBSMJ4001_Economic-Geography/Unit-2/Notes_Unit-2_Factors-Affecting-Location-of-Economic-Activities.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BSc-Geography/Sem4/GGBSMJ4001_Economic-Geography/Unit-3/Notes_Iron-and-Steel-Industry_2019-20.pdf",
+   "meta": {
+    "credit": "Dr. Syed Kausar Shamim, Dr. Ahmad Mujtaba Siddiqui",
+    "aka": [
+     "Faculty-of-Science/BSc-Geography/Sem4/GGBSMJ4001_Economic-Geography/Unit-3/Notes_Iron-and-Steel-Industry.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Science/BSc-Geography/Sem4/GGBSMJ4001_Economic-Geography/Unit-3/Notes_Iron-and-Steel-Industry.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Science/BSc-Geography/Sem4/GGBSMJ4001_Economic-Geography/Unit-3/Notes_Iron-and-Steel-Industry_2019-20.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BSc-Geography/Sem4/GGBSMJ4001_Economic-Geography/Unit-3/Notes_Special-Economic-Zones_2019-20.pdf",
+   "meta": {
+    "credit": "Dr. Syed Kausar Shamim, Dr. Ahmad Mujtaba Siddiqui",
+    "aka": [
+     "Faculty-of-Science/BSc-Geography/Sem4/GGBSMJ4001_Economic-Geography/Unit-3/Notes_Special-Economic-Zones.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Science/BSc-Geography/Sem4/GGBSMJ4001_Economic-Geography/Unit-3/Notes_Special-Economic-Zones.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Science/BSc-Geography/Sem4/GGBSMJ4001_Economic-Geography/Unit-3/Notes_Special-Economic-Zones_2019-20.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BSc-Geography/Sem4/GGBSMJ4001_Economic-Geography/Unit-3/Notes_Technology-Parks_2019-20.pdf",
+   "meta": {
+    "credit": "Dr. Syed Kausar Shamim, Dr. Ahmad Mujtaba Siddiqui",
+    "aka": [
+     "Faculty-of-Science/BSc-Geography/Sem4/GGBSMJ4001_Economic-Geography/Unit-3/Notes_Technology-Parks.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Science/BSc-Geography/Sem4/GGBSMJ4001_Economic-Geography/Unit-3/Notes_Technology-Parks.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Science/BSc-Geography/Sem4/GGBSMJ4001_Economic-Geography/Unit-3/Notes_Technology-Parks_2019-20.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BSc-Geography/Sem8/GGBSMJ8002_Regional-Planning-and-Development/Unit-2/Lecture-Slides_Region-and-its-Types.pdf",
+   "meta": {
+    "credit": "Dr. Ahmad Mujtaba Siddiqui, Dr. Tariq Mahmood Usmani",
+    "aka": [
+     "Faculty-of-Science/BSc-Geography/Sem8/GGBSMJ8002_Regional-Planning-and-Development/Unit-2/Lecture-Slides_Region-and-its-Types_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Science/BSc-Geography/Sem8/GGBSMJ8002_Regional-Planning-and-Development/Unit-2/Lecture-Slides_Region-and-its-Types_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Science/BSc-Geography/Sem8/GGBSMJ8002_Regional-Planning-and-Development/Unit-2/Lecture-Slides_Region-and-its-Types.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem2/MMBSMJ2001_Advanced-Calculus/Syllabus/MMB-451_Old-Syllabus_2019-20.pdf",
+   "meta": {
+    "credit": "Dr. Akhlad Iqbal, Dr. Ghulam Mohammad",
+    "aka": [
+     "Faculty-of-Science/BSc-Mathematics/Sem2/MMBSMJ2001_Advanced-Calculus/Syllabus/MMB-451_Old-Syllabus_2019-20_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem2/MMBSMJ2001_Advanced-Calculus/Syllabus/MMB-451_Old-Syllabus_2019-20_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Science/BSc-Mathematics/Sem2/MMBSMJ2001_Advanced-Calculus/Syllabus/MMB-451_Old-Syllabus_2019-20.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem2/MMBSMJ2003_Numerical-Methods/Unit-3/Class-Notes_Unit-3-Part-2_Numerical-Analysis.pdf",
+   "meta": {
+    "author": "Qamrul Haq Khan",
+    "source": "AMU website (official)",
+    "credit": "Dr. Ghulam Mohammad, Dr. Qamrul Haq Khan",
+    "aka": [
+     "Faculty-of-Science/BSc-Mathematics/Sem2/MMBSMJ2003_Numerical-Methods/Unit-3/Notes_Unit-3-Part-B_Numerical-Analysis.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem2/MMBSMJ2003_Numerical-Methods/Unit-3/Notes_Unit-3-Part-B_Numerical-Analysis.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Science/BSc-Mathematics/Sem2/MMBSMJ2003_Numerical-Methods/Unit-3/Class-Notes_Unit-3-Part-2_Numerical-Analysis.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem2/MMBSMJ2003_Numerical-Methods/Unit-4/Notes_Unit-4-Part-A_Numerical-Analysis.pdf",
+   "meta": {
+    "professor": "Wajih Ashraf",
+    "credit": "Dr. Qamrul Haq Khan, Dr. Wajih Ashraf",
+    "aka": [
+     "Faculty-of-Science/BSc-Mathematics/Sem2/MMBSMJ2003_Numerical-Methods/Complete-Notes/Class-Notes_Numerical-Analysis-Part-6.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem2/MMBSMJ2003_Numerical-Methods/Complete-Notes/Class-Notes_Numerical-Analysis-Part-6.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Science/BSc-Mathematics/Sem2/MMBSMJ2003_Numerical-Methods/Unit-4/Notes_Unit-4-Part-A_Numerical-Analysis.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem2/MMBSMJ2003_Numerical-Methods/Unit-4/Notes_Unit-4-Part-B_Numerical-Analysis.pdf",
+   "meta": {
+    "professor": "Wajih Ashraf",
+    "credit": "Dr. Qamrul Haq Khan, Dr. Wajih Ashraf",
+    "aka": [
+     "Faculty-of-Science/BSc-Mathematics/Sem2/MMBSMJ2003_Numerical-Methods/Complete-Notes/Class-Notes_Numerical-Analysis-Part-5.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem2/MMBSMJ2003_Numerical-Methods/Complete-Notes/Class-Notes_Numerical-Analysis-Part-5.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Science/BSc-Mathematics/Sem2/MMBSMJ2003_Numerical-Methods/Unit-4/Notes_Unit-4-Part-B_Numerical-Analysis.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem4/MMBSMJ4002_Partial-Differential-Equations/Complete-Notes/Lecture-Notes_PDE-Unit-2_MMB-402.pdf",
+   "meta": {
+    "professor": "Vakeel Ahmad Khan",
+    "credit": "Dr. Qamrul Haq Khan, Prof. Vakeel Ahmad Khan",
+    "aka": [
+     "Faculty-of-Science/BSc-Mathematics/Sem4/MMBSMJ4002_Partial-Differential-Equations/Unit-2/Class-Notes_Unit-2_Integral-Surfaces.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem4/MMBSMJ4002_Partial-Differential-Equations/Unit-2/Class-Notes_Unit-2_Integral-Surfaces.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Science/BSc-Mathematics/Sem4/MMBSMJ4002_Partial-Differential-Equations/Complete-Notes/Lecture-Notes_PDE-Unit-2_MMB-402.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem4/MMBSMJ4002_Partial-Differential-Equations/Complete-Notes/Lecture-Notes_PDE-Unit-3_MMB-402.pdf",
+   "meta": {
+    "professor": "Vakeel Ahmad Khan",
+    "credit": "Dr. Qamrul Haq Khan, Prof. Vakeel Ahmad Khan",
+    "aka": [
+     "Faculty-of-Science/BSc-Mathematics/Sem4/MMBSMJ4002_Partial-Differential-Equations/Unit-4/Class-Notes_Unit-4_Higher-Order-Linear-PDEs.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem4/MMBSMJ4002_Partial-Differential-Equations/Unit-4/Class-Notes_Unit-4_Higher-Order-Linear-PDEs.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Science/BSc-Mathematics/Sem4/MMBSMJ4002_Partial-Differential-Equations/Complete-Notes/Lecture-Notes_PDE-Unit-3_MMB-402.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem6/MMBSMJ6002_Complex-Analysis/Complete-Notes/Class-Notes_Unit-3-and-Unit-4.pdf",
+   "meta": {
+    "author": "Qamrul Haq Khan",
+    "source": "AMU website (official)",
+    "credit": "Dr. Akhlad Iqbal, Dr. Qamrul Haq Khan",
+    "aka": [
+     "Faculty-of-Science/BSc-Mathematics/Sem6/MMBSMJ6002_Complex-Analysis/Complete-Notes/Notes_Units-3-4_Complex-Analysis.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Science/BSc-Mathematics/Sem6/MMBSMJ6002_Complex-Analysis/Complete-Notes/Notes_Units-3-4_Complex-Analysis.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Science/BSc-Mathematics/Sem6/MMBSMJ6002_Complex-Analysis/Complete-Notes/Class-Notes_Unit-3-and-Unit-4.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BSc-Physics/Sem3/PHBSMJ3002_Thermal-Physics/PYQs-and-Assignments/Z_Problem-Sheet_Thermal-Physics_Unit-1.pdf",
+   "meta": {
+    "credit": "Dr. Shikha Chauhan, Prof. Syed Sikandar Zulqarnyn Ashraf",
+    "aka": [
+     "Faculty-of-Science/BSc-Physics/Sem3/PHBSMJ3002_Thermal-Physics/PYQs-and-Assignments/Z_Problem-Sheet_Unit-1.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Science/BSc-Physics/Sem3/PHBSMJ3002_Thermal-Physics/PYQs-and-Assignments/Z_Problem-Sheet_Unit-1.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Science/BSc-Physics/Sem3/PHBSMJ3002_Thermal-Physics/PYQs-and-Assignments/Z_Problem-Sheet_Thermal-Physics_Unit-1.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BSc-Physics/Sem3/PHBSMJ3002_Thermal-Physics/Unit-3/Class-Notes_Unit-3_2023-24.pdf",
+   "meta": {
+    "source": "amu.ac.in (study material, Dr. Arham Shareef Ahmed)",
+    "credit": "Prof. Syed Sikandar Zulqarnyn Ashraf, Dr. Arham Shareef Ahmed",
+    "aka": [
+     "Faculty-of-Science/BSc-Physics/Sem3/PHBSMJ3002_Thermal-Physics/Unit-3/Class-Notes_Unit-3-Kinetic-Theory-of-Gases_2019-20.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Science/BSc-Physics/Sem3/PHBSMJ3002_Thermal-Physics/Unit-3/Class-Notes_Unit-3-Kinetic-Theory-of-Gases_2019-20.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Science/BSc-Physics/Sem3/PHBSMJ3002_Thermal-Physics/Unit-3/Class-Notes_Unit-3_2023-24.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1P01_Laboratory-Course-I/Manuals/CSM-11P1_Lab-Manual_2017-18.pdf",
+   "meta": {
+    "credit": "Prof. Aasim Zafar, Department of Computer Science, AMU",
+    "aka": [
+     "Faculty-of-Science/MCA/Sem1/CAMS1P01_Laboratory-Course-I/Manuals/Lab-Manual_CSM-11P1_2017-18.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1P01_Laboratory-Course-I/Manuals/Lab-Manual_CSM-11P1_2017-18.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Science/MCA/Sem1/CAMS1P01_Laboratory-Course-I/Manuals/CSM-11P1_Lab-Manual_2017-18.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/MSc-Mathematics/Sem2/MMMSMJ2006_Module-Theory-and-Homological-Algebra/Syllabus/MMM-3021_Old-Syllabus_2021-22.pdf",
+   "meta": {
+    "credit": "Prof. Mohammad Aslam Siddeeque, Prof. Shakir Ali",
+    "aka": [
+     "Faculty-of-Science/MSc-Mathematics/Sem2/MMMSMJ2006_Module-Theory-and-Homological-Algebra/Syllabus/MMM-3021_Old-Syllabus_2020-21.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Science/MSc-Mathematics/Sem2/MMMSMJ2006_Module-Theory-and-Homological-Algebra/Syllabus/MMM-3021_Old-Syllabus_2020-21.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Science/MSc-Mathematics/Sem2/MMMSMJ2006_Module-Theory-and-Homological-Algebra/Syllabus/MMM-3021_Old-Syllabus_2021-22.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Social-Sciences/BA-Economics/Sem6/ECBOMJ6002_Public-Economics/Unit-2/Class-Notes_Public-Budget_2020-21.pdf",
+   "meta": {
+    "credit": "Prof. Md. Firdos Ahmad, Prof. Mohd Azam Khan",
+    "aka": [
+     "Faculty-of-Social-Sciences/BA-Economics/Sem6/ECBOMJ6002_Public-Economics/Unit-2/Notes_Public-Budget-Unit-2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Social-Sciences/BA-Economics/Sem6/ECBOMJ6002_Public-Economics/Unit-2/Notes_Public-Budget-Unit-2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Social-Sciences/BA-Economics/Sem6/ECBOMJ6002_Public-Economics/Unit-2/Class-Notes_Public-Budget_2020-21.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Social-Sciences/BA-History/Sem8/HSBOMJ8003_The-Age-of-Guptas-Down-to-Harsha/Unit-3/Lecture-Slides_Development-of-Literature-and-Science.pdf",
+   "meta": {
+    "source": "AMU website (official)",
+    "aka": [
+     "Faculty-of-Social-Sciences/BA-History/Sem8/HSBOMJ8003_The-Age-of-Guptas-Down-to-Harsha/Unit-3/Lecture-Slides_Development-of-Literature-and-Science_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Social-Sciences/BA-History/Sem8/HSBOMJ8003_The-Age-of-Guptas-Down-to-Harsha/Unit-3/Lecture-Slides_Development-of-Literature-and-Science_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Social-Sciences/BA-History/Sem8/HSBOMJ8003_The-Age-of-Guptas-Down-to-Harsha/Unit-3/Lecture-Slides_Development-of-Literature-and-Science.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/Sem2/PLBOMJ2001_Contemporary-Models-of-Government-Uk-Us-France-and-Switzerland/Unit-2/Notes_The-Congress-Senate-and-House-of-Representatives.pdf",
+   "meta": {
+    "credit": "Dr. Aisha Imtiyaz, Dr. Ghazala Parveen",
+    "aka": [
+     "Faculty-of-Social-Sciences/BA-Political-Science/Sem2/PLBOMJ2001_Contemporary-Models-of-Government-Uk-Us-France-and-Switzerland/Unit-2/Notes_US-Congress-Senate-and-House-of-Representatives.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/Sem2/PLBOMJ2001_Contemporary-Models-of-Government-Uk-Us-France-and-Switzerland/Unit-2/Notes_US-Congress-Senate-and-House-of-Representatives.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Social-Sciences/BA-Political-Science/Sem2/PLBOMJ2001_Contemporary-Models-of-Government-Uk-Us-France-and-Switzerland/Unit-2/Notes_The-Congress-Senate-and-House-of-Representatives.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/Sem7/PLBOMJ7V01_Research-Methodology-of-Political-Science/Unit-3/Lecture-Slides_Writing-a-Research-Report.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Social-Sciences/BA-Political-Science/Sem7/PLBOMJ7V01_Research-Methodology-of-Political-Science/Complete-Notes/Lecture-Slides_Writing-A-Research-Report.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/Sem7/PLBOMJ7V01_Research-Methodology-of-Political-Science/Complete-Notes/Lecture-Slides_Writing-A-Research-Report.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Social-Sciences/BA-Political-Science/Sem7/PLBOMJ7V01_Research-Methodology-of-Political-Science/Unit-3/Lecture-Slides_Writing-a-Research-Report.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Social-Sciences/BA-Psychology/Electives/PSBOXO5005_Human-Development/Syllabus/PSB-656_Old-Syllabus_2019-20.pdf",
+   "meta": {
+    "credit": "Dr. Asif Hasan, Dr. (Mrs.) S. Reshma Jamal",
+    "aka": [
+     "Faculty-of-Social-Sciences/BA-Psychology/Electives/PSBOXO5005_Human-Development/Syllabus/PSB656_Old-Syllabus_2020-21.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Social-Sciences/BA-Psychology/Electives/PSBOXO5005_Human-Development/Syllabus/PSB656_Old-Syllabus_2020-21.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Social-Sciences/BA-Psychology/Electives/PSBOXO5005_Human-Development/Syllabus/PSB-656_Old-Syllabus_2019-20.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Social-Sciences/BA-Psychology/Sem4/PSBOMJ4001_Introduction-to-Personality/Unit-2/Notes_Unit-4_Humanistic-Theories-of-Personality.pdf",
+   "meta": {
+    "credit": "Dr. Mahvish Fatima, Dr. Sarah Javed",
+    "aka": [
+     "Faculty-of-Social-Sciences/BA-Psychology/Sem4/PSBOMJ4001_Introduction-to-Personality/Unit-2/Notes_Humanistic-Approach.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Social-Sciences/BA-Psychology/Sem4/PSBOMJ4001_Introduction-to-Personality/Unit-2/Notes_Humanistic-Approach.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Social-Sciences/BA-Psychology/Sem4/PSBOMJ4001_Introduction-to-Personality/Unit-2/Notes_Unit-4_Humanistic-Theories-of-Personality.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Social-Sciences/BA-Psychology/Sem6/PSBOMJ6002_Biopsychology/Unit-2/Class-Notes_Structure-and-Function-of-the-Brain.pdf",
+   "meta": {
+    "credit": "Dr. Asif Hasan, Prof. Asma Parveen",
+    "aka": [
+     "Faculty-of-Social-Sciences/BA-Psychology/Sem6/PSBOMJ6002_Biopsychology/Unit-2/Notes_The-Brain.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Social-Sciences/BA-Psychology/Sem6/PSBOMJ6002_Biopsychology/Unit-2/Notes_The-Brain.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Social-Sciences/BA-Psychology/Sem6/PSBOMJ6002_Biopsychology/Unit-2/Class-Notes_Structure-and-Function-of-the-Brain.pdf"
+  }
+ ]
+}
