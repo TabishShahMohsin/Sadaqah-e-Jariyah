@@ -1,0 +1,17 @@
+{
+ "about": "File pairs (by sha256) a maintainer marked 'not duplicates'; tools/dupes.py leaves them apart.",
+ "pairs": [
+  [
+   "0415ae0b679fe6d52ae7714e9ba63b63e87659283c387a934126f875ab868ff6",
+   "c076d216b467199cacaf20e36542c04f4f76730c4ce83ac2e9e6b2486e3f4c81"
+  ],
+  [
+   "0415ae0b679fe6d52ae7714e9ba63b63e87659283c387a934126f875ab868ff6",
+   "da2d12b25b8ef50085092e3271c4a3c3b3a4be62ce5b34184a56aa9229e4abf1"
+  ],
+  [
+   "c076d216b467199cacaf20e36542c04f4f76730c4ce83ac2e9e6b2486e3f4c81",
+   "da2d12b25b8ef50085092e3271c4a3c3b3a4be62ce5b34184a56aa9229e4abf1"
+  ]
+ ]
+}

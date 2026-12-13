@@ -1,0 +1,30 @@
+{
+ "id": "20261213-095344-dedup",
+ "created": "2026-12-13T09:53:44+00:00",
+ "source": {
+  "kind": "dedup",
+  "by": "maintainer",
+  "note": "1 group(s) of duplicates merged in the admin page"
+ },
+ "ops": [
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/_Old-Syllabus-Subjects/CHO4260_Matlab-for-Scientists-and-Engineers/PYQs-and-Assignments/Sem-End_2019-20_CH426.pdf",
+   "meta": {
+    "year": "2019-20",
+    "title": "Sem-End 2019-20",
+    "summary": "CH-426 MATLAB for Scientists and Engineers autumn-semester paper: MATLAB files, functions, keywords, matrix commands and plotting.",
+    "credit": "Engineering College Library, Afzal Malik",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/_Old-Syllabus-Subjects/CHO4260_Matlab-for-Scientists-and-Engineers/PYQs-and-Assignments/Sem-End_2019-20_CH-426.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/_Old-Syllabus-Subjects/CHO4260_Matlab-for-Scientists-and-Engineers/PYQs-and-Assignments/Sem-End_2019-20_CH-426.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/_Old-Syllabus-Subjects/CHO4260_Matlab-for-Scientists-and-Engineers/PYQs-and-Assignments/Sem-End_2019-20_CH426.pdf"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "20261213-095331-dedup",
+ "created": "2026-12-13T09:53:31+00:00",
+ "source": {
+  "kind": "dedup",
+  "by": "maintainer",
+  "note": "1 group(s) of duplicates merged in the admin page"
+ },
+ "ops": [
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Electives/EEE4322_Power-Quality/Unit-3/Notes_Part-1_2024-25.pdf",
+   "meta": {
+    "professor": "Mohd Zaid",
+    "title": "Slides · Harmonics",
+    "summary": "Slides on harmonics: harmonic signatures, adjustable speed drives and harmonic distortion data.",
+    "credit": "gk7093, Ali Imam",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Electives/EEE4322_Power-Quality/Unit-3/Lecture-Slides_Harmonics.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Electives/EEE4322_Power-Quality/Unit-3/Lecture-Slides_Harmonics.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Electives/EEE4322_Power-Quality/Unit-3/Notes_Part-1_2024-25.pdf"
+  }
+ ]
+}
