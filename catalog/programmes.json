@@ -1101,6 +1101,10 @@
      {
       "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3962_Fluid-Mechanics-and-Machinery-Lab",
       "c": "MEC3962"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/EZH3062_Industrial-Automation",
+      "c": "EZH3062"
      }
     ],
     "7": [
@@ -80135,6 +80139,20 @@
    "progs": {
     "ballb": [
      5
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/EZH3062_Industrial-Automation": {
+   "title": "Industrial Automation",
+   "codes": [
+    "EZH3062"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "btech-me": [
+     6
     ]
    },
    "kind": "core"
