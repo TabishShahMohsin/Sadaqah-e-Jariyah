@@ -1296,6 +1296,9 @@ const DEG_WORDS = { bsc: 'bachelor of science', msc: 'master of science', btech:
   itep: 'integrated teacher education', llb: 'bachelor of laws', llm: 'master of laws', mba: 'master of business administration', mcom: 'master of commerce' };
 let searchItems = null, results = [], active = 0;
 function buildSearch() {
+  // only from a fully loaded index: an early build (search opened while index.json was still on its way)
+  // would cache an empty list, and every later search would come back blank until a reload
+  if (!S.ready) return false;
   // programmes first-class: "bsc geo", "mtech vlsi", "mca", "bachelor of commerce" find the degree's page
   const progs = (S.pg?.programmes || []).filter(p => p.published && S.nodes.has(p.branch)).map(p => {
     const node = S.nodes.get(p.branch);
@@ -1311,6 +1314,7 @@ function buildSearch() {
     ...S.courses.map(c => { const m = S.pg?.courses?.[c.p]; const alt = m ? [...m.codes, ...m.be, ...m.old].join(' ') : ''; return { type: 'course', node: c, hay: norm(c.p + ' ' + alt + ' ' + label(c.n) + ' ' + ancestors(c).map(a => label(a.n)).join(' ')), name: norm(c.n + ' ' + alt) }; }),
     ...S.all.map(f => { const aka = (f.meta?.aka || []).map(a => a.split('/').pop()).join(' '); return { type: 'file', f, hay: norm(f.p + ' ' + aka + ' ' + ancestors(f.parent).map(a => label(a.n)).join(' ')), name: norm(f.n + ' ' + aka) }; }),
   ];
+  return true;
 }
 // words students type vs. the words used in folder names
 const ALIAS = { maths: ['math'], dbms: ['database management'], dsa: ['data structure'], os: ['operating system'], cn: ['computer network'],
@@ -1346,6 +1350,12 @@ function highlight(text, q) {
 function renderResults() {
   const q = $('#q').value.trim();
   const box = $('#results');
+  if (!S.ready || (!searchItems && !buildSearch())) {
+    // the index hasn't arrived yet (or failed): say so, and keep what was typed; boot() re-runs this when it lands
+    results = []; active = 0;
+    box.innerHTML = `<div class="pal-empty">${S.loadError ? `Couldn’t load the archive (${esc(S.loadError)}). <a href="" onclick="location.reload();return false">Reload</a> and try again.` : 'Loading the archive… your results will appear in a moment.'}</div>`;
+    return;
+  }
   if (!q) {
     // the reader's bookmarks first (so they're one search-press away on every page), then recently updated courses
     const marks = bmList().map(bmResolve).filter(Boolean).slice(0, 6)
@@ -2094,7 +2104,12 @@ async function boot() {
     S.sources = idx.sources || [];
     if (S.pg) Object.assign(NAMES, S.pg.labels || {}, { 'BTech-and-BE': 'B.Tech & B.E.' }, S.pg.umbrellas || {});
     prep(S.root, '', null);
+    S.ready = true;
+    searchItems = null;  // anything built before now was built from nothing
+    if (!$('#palette').hidden) renderResults();  // search opened while loading: fill in the results for what's typed
   } catch (e) {
+    S.loadError = e.message;
+    if (!$('#palette').hidden) renderResults();
     const local = /^(localhost|127\.|\[::1\]|)$/.test(location.hostname);
     $('#view').innerHTML = `<div class="loading">Couldn’t load the archive index (${esc(e.message)}).<br><br>${local ? 'Start the site with <code>python3 serve.py</code> from the repository folder.' : 'Please check your connection and <a href="" onclick="location.reload();return false">reload</a>.'}</div>`;
     return;
