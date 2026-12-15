@@ -249,6 +249,7 @@ function render(node) {
   seo(SITE_URL + href(node.p), false);
   window.scrollTo(0, 0);
   bindView(v);
+  if (node === S.root) paintTip();
 }
 
 // the address search engines should list for this page; 'noindex' on pages that don't exist
@@ -405,6 +406,7 @@ function homeView() {
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
       <span>Search ${fmtNum(r.count)} files</span><kbd>${isMac ? '⌘' : 'Ctrl'} K</kbd>
     </button>
+    <div id="tipSlot"></div>
   </section>
   <section class="stats">
     <div class="stat"><div class="num">${fmtNum(r.count)}</div><div class="cap">Files</div></div>
@@ -412,6 +414,7 @@ function homeView() {
     <div class="stat"><div class="num">${fmtNum(pyqs)}</div><div class="cap">PYQs & Assignments</div></div>
     <div class="stat"><div class="num">${(r.size / 1e9).toFixed(1)}<small>GB</small></div><div class="cap">${fmtNum(videos)} lecture videos</div></div>
   </section>
+  <div id="bmSlot">${bmHomeHtml()}</div>
   <h2 class="label">Faculties <b>${facs.length}</b></h2>
   <div class="cards fcards">${facs.map(([u, st], i) => facultyCard(u, i, st)).join('')}</div>
   ${rest.length ? `<p class="others">Also: ${rest.map(d => `<a href="${href(d.p)}">${esc(label(d.n))}</a>`).join(' · ')}</p>` : ''}
@@ -488,6 +491,7 @@ function dirView(node) {
     <div class="eyebrow">${esc(parent)}</div>
     <h1>${esc(label(node.n))}</h1>
     <div class="meta"><span><b>${fmtNum(node.count)}</b> file${node.count === 1 ? '' : 's'}</span><span>${fmtSize(node.size)}</span>${terms ? `<span><b>${terms}</b> semesters</span>` : ''}</div>
+    ${bmBtn(node.p)}
   </header>
   ${folders.length ? (node.parent === S.root && /^Faculty-of-/.test(node.n)
     ? `<h2 class="label">Programmes</h2><div class="cards">${folders.map((d, j) => card(d, j, 'Programme')).join('')}</div>`
@@ -529,6 +533,7 @@ function branchView(node, progs) {
     <div class="eyebrow">${esc(node.parent && node.parent !== S.root ? label(node.parent.n) : 'B.Tech')}</div>
     <h1>${esc(label(node.n))}</h1>
     <div class="meta"><span><b>${fmtNum(nFiles)}</b> file${nFiles === 1 ? '' : 's'}</span><span>${fmtSize(nSize)}</span><span><b>${nCourses}</b> courses</span></div>
+    ${bmBtn(node.p)}
   </header>
   <nav class="progs" aria-label="Programme">${progs.map(x => `<button type="button" class="prog${x === p ? ' on' : ''}" data-prog="${esc(x.id)}" aria-pressed="${x === p}"><b>${esc(x.degree)}</b> ${esc(x.name)}</button>`).join('')}</nav>
   <div id="progPanel">${progPanel(node, p)}</div>
@@ -583,6 +588,7 @@ function courseView(node) {
       const taught = Object.entries(meta.progs || {}).map(([id, sems]) => { const p = P.find(x => x.id === id); return p ? `${p.short.startsWith(p.degree) ? p.short : p.degree + ' ' + p.short}${sems.length ? ' · Sem ' + sems.join(', ') : ''}` : ''; }).filter(Boolean);
       return (taught.length ? `<p class="taught">Taught in ${esc(taught.join('  ·  '))}</p>` : '') + (meta.old?.length ? `<p class="taught">Older codes: ${esc(meta.old.join(', '))}</p>` : '');
     })()}
+    ${bmBtn(node.p)}
   </header>
   <nav class="secnav">${blocks.map(b => `<a class="chip${b.count || b.hint ? '' : ' empty'}" href="#" data-jump="${esc(b.id)}">${esc(b.name)} <em>${b.hint ? '↗' : b.count}</em></a>`).join('')}</nav>
   ${blocks.map((b, i) => `<section class="sec" id="${esc(b.id)}"><div class="sec-head"><span class="si">${pad(i + 1)}</span><h2>${esc(b.name)}</h2><span class="sc">${b.hint ? 'in the official documents' : plural(b.count, 'file')}</span></div>${b.html}</section>`).join('')}`;
@@ -899,6 +905,7 @@ function bindView(v) {
     const wrap = b.closest('.more');
     wrap.previousElementSibling.outerHTML = fileRows(node.f);
     wrap.remove();
+    bmPaint();
   }));
   $$('[data-prog]', v).forEach(b => b.addEventListener('click', () => {
     const node = S.rendered, p = progsOf(node).find(x => x.id === b.dataset.prog);
@@ -959,6 +966,7 @@ function bindView(v) {
     spy();
   }
   markCurrent();
+  bmPaint();
 }
 
 /* ── preview drawer ─────────────────────────────────── */
@@ -994,6 +1002,8 @@ function openPreview(f) {
   $('#dlBtn').href = /^https?:/.test(url) ? url + '?download=true' : url;
   $('#dlBtn').setAttribute('download', f.n);
   $('#openBtn').hidden = $('#dlBtn').hidden = S.base === null;
+  $('#bmBtn').dataset.bm = f.p;
+  bmPaint();
   $('#drawer').classList.add('on');
   $('#drawer').inert = false;
   $('#drawer').setAttribute('aria-hidden', 'false');
@@ -1337,10 +1347,14 @@ function renderResults() {
   const q = $('#q').value.trim();
   const box = $('#results');
   if (!q) {
+    // the reader's bookmarks first (so they're one search-press away on every page), then recently updated courses
+    const marks = bmList().map(bmResolve).filter(Boolean).slice(0, 6)
+      .map(p => S.files.has(p) ? { type: 'file', f: S.files.get(p) } : { type: 'course', node: S.nodes.get(p) });
     const picks = S.courses.filter(c => c.count).sort((a, b) => b.latest - a.latest).slice(0, 6);
-    results = picks.map(node => ({ type: 'course', node }));
+    results = [...marks, ...picks.map(node => ({ type: 'course', node }))];
     active = 0;
-    box.innerHTML = `<div class="pal-group">Recently updated courses</div>` + results.map((r, i) => resRow(r, i, '')).join('');
+    box.innerHTML = (marks.length ? `<div class="pal-group">Your bookmarks</div>` + marks.map((r, i) => resRow(r, i, '')).join('') : '')
+      + `<div class="pal-group">Recently updated courses</div>` + results.slice(marks.length).map((r, i) => resRow(r, marks.length + i, '')).join('');
     return;
   }
   results = search(q);
@@ -1860,7 +1874,10 @@ function wire() {
     nav(S.preview.parent.p, true);
   });
   document.addEventListener('click', onLinkClick);
+  document.addEventListener('click', onBookmarkClick);
+  addEventListener('storage', e => { if (e.key === BM_KEY) bmPaint(); });
   if (EMBED) {
+    $('#bmBtn').hidden = true;  // bookmarks need the site's own storage; the single-file copy goes without them
     $$('a[href^="/"]').forEach(a => a.setAttribute('href', '#' + a.getAttribute('href').replace(/\/$/, '')));  // the page's own links
     $('#backBtn')?.addEventListener('click', goBack);
   }
@@ -1891,14 +1908,152 @@ function wire() {
   if (!EMBED) { window.addEventListener('popstate', route); window.addEventListener('hashchange', route); }
 }
 
+/* ── bookmarks ──────────────────────────────────────── */
+// A reader keeps courses, folders (a branch, a semester) and files with the star button on their page or in the file
+// viewer. They live on this device only (localStorage, no account), newest first, and show on the home page (under the numbers)
+// and first in an empty search. Each keeps its name, so one the archive no longer has can still be named and removed;
+// one that moved (a renamed folder, a merged duplicate) follows its new address.
+const BM_KEY = 'sej-bm', BM_MAX = 200, BM_HOME = 12;
+const STAR = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.2l2.7 5.5 6 .9-4.35 4.25 1 6L12 17l-5.35 2.85 1-6L3.3 9.6l6-.9z"/></svg>';
+function bmList() {
+  try { const a = JSON.parse(localStorage.getItem(BM_KEY) || '[]'); return Array.isArray(a) ? a.filter(x => x && typeof x.p === 'string') : []; } catch { return []; }
+}
+function bmSave(list) { try { localStorage.setItem(BM_KEY, JSON.stringify(list.slice(0, BM_MAX))); return true; } catch { return false; } }
+function bmResolve(x) {
+  if (S.files.has(x.p) || S.nodes.has(x.p)) return x.p;
+  const to = moved(x.p) || S.gone?.[x.p];
+  return to && (S.files.has(to) || S.nodes.has(to)) ? to : null;
+}
+function bmTitle(p) {
+  const f = S.files.get(p);
+  if (f) return f.meta?.title || prettyFile(f.n);
+  const n = S.nodes.get(p);
+  return n ? label(n.n) : p.split('/').pop();
+}
+// once the index is in: bookmarks of moved items take their new address (and a duplicate address is dropped)
+function bmMigrate() {
+  const list = bmList(), seen = new Set();
+  let changed = false;
+  const out = list.map(x => { const to = bmResolve(x); if (to && to !== x.p) { changed = true; return { ...x, p: to, t: bmTitle(to) }; } return x; })
+    .filter(x => { if (seen.has(x.p)) { changed = true; return false; } seen.add(x.p); return true; });
+  if (changed) bmSave(out);
+}
+const bmBtn = p => EMBED ? '' : `<button class="bm-btn" type="button" data-bm="${esc(p)}" aria-pressed="false">${STAR}<span class="bm-t">Bookmark</span></button>`;
+function bmToggle(p) {
+  const list = bmList(), i = list.findIndex(x => x.p === p);
+  if (i >= 0) { const [gone] = list.splice(i, 1); bmSave(list); bmPaint(); toast('Bookmark removed', 'Undo', () => bmRestore(gone, i)); return; }
+  list.unshift({ p, t: bmTitle(p), k: S.files.has(p) ? 'file' : 'dir', at: Date.now() });
+  if (!bmSave(list)) { toast('Your browser isn’t letting this site save bookmarks (private mode?).'); return; }
+  bmPaint();
+  toast(list.length === 1 ? 'Bookmarked. Your bookmarks are on the home page.' : 'Bookmarked', list.length === 1 ? '' : 'See all', () => nav(''));
+}
+function bmRestore(x, i) { const list = bmList().filter(y => y.p !== x.p); list.splice(Math.min(i, list.length), 0, x); bmSave(list); bmPaint(); }
+function onBookmarkClick(e) {
+  if (e.target.closest('[data-bmall]')) { $('#bmSlot').dataset.all = '1'; bmPaint(); return; }
+  const b = e.target.closest('[data-bm], [data-bmx]');
+  if (!b) return;
+  e.preventDefault();
+  bmToggle(b.dataset.bm || b.dataset.bmx);
+}
+// every star on screen, the file rows' marks and the home page's list, from what is saved now (also after another tab changed it)
+function bmPaint() {
+  const set = new Set(bmList().map(x => x.p));
+  $$('[data-bm]').forEach(b => {
+    const on = set.has(b.dataset.bm);
+    b.setAttribute('aria-pressed', on);
+    const t = $('.bm-t', b); if (t) t.textContent = on ? 'Bookmarked' : 'Bookmark';
+    b.title = on ? 'Bookmarked: press to remove it' : 'Bookmark: keep it on the home page';
+    if (!t) b.setAttribute('aria-label', b.title);
+  });
+  $$('.file[data-p]').forEach(el => el.classList.toggle('bmk', set.has(el.dataset.p)));
+  const slot = $('#bmSlot');
+  if (slot && S.rendered === S.root) slot.innerHTML = bmHomeHtml(slot.dataset.all === '1');
+}
+function bmRow(x) {
+  const p = bmResolve(x), f = p && S.files.get(p), n = p && !f && S.nodes.get(p);
+  const rm = `<button class="bm-x" type="button" data-bmx="${esc(x.p)}" aria-label="Remove bookmark: ${esc(x.t || '')}" title="Remove bookmark">✕</button>`;
+  if (!p) return `<div class="bm gone"><span class="bm-go"><span class="ext">—</span><span class="bm-n">${esc(x.t || x.p.split('/').pop())}<small>No longer in the archive</small></span></span>${rm}</div>`;
+  if (f) {
+    const url = linkUrl(f);
+    return `<div class="bm"><a class="bm-go" href="${url ? esc(url) : href(f.p)}"${url ? ' target="_blank" rel="noopener nofollow"' : ''}>${extBadge(f)}<span class="bm-n">${esc(f.meta?.title || prettyFile(f.n))}<small>${esc(context(f))}</small></span></a>${rm}</div>`;
+  }
+  const c = n.course ? courseCodes(n.p) : [];
+  const where = ancestors(n).slice(0, -1).map(a => label(a.n)).slice(-2).join(' › ');
+  return `<div class="bm"><a class="bm-go" href="${href(n.p)}"><span class="ext k-dir" aria-label="${n.course ? 'Course' : 'Folder'}"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></span>
+    <span class="bm-n">${esc(label(n.n))}<small>${esc([c.join(' / '), where].filter(Boolean).join(' · '))}</small></span></a>${rm}</div>`;
+}
+function bmHomeHtml(all = false) {
+  const list = bmList();
+  if (!list.length || EMBED) return '';
+  const shown = all ? list : list.slice(0, BM_HOME);
+  return `<section class="bms" aria-label="Your bookmarks"><h2 class="label">Your bookmarks</h2>
+    <div class="bm-list">${shown.map(bmRow).join('')}</div>
+    ${list.length > shown.length ? `<div class="more">${fmtNum(list.length - shown.length)} more · <button type="button" data-bmall>show all</button></div>` : ''}</section>`;
+}
+
+/* ── a short message at the bottom of the screen, with one optional action ── */
+let toastTimer = 0;
+function toast(msg, act = '', fn = null) {
+  let el = $('#toast');
+  if (!el) { document.body.insertAdjacentHTML('beforeend', '<div class="toast" id="toast" role="status" aria-live="polite"></div>'); el = $('#toast'); }
+  el.innerHTML = `<span>${esc(msg)}</span>${act ? `<button type="button">${esc(act)}</button>` : ''}`;
+  if (act && fn) $('button', el).addEventListener('click', () => { el.classList.remove('on'); fn(); });
+  requestAnimationFrame(() => el.classList.add('on'));
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => el.classList.remove('on'), act ? 5000 : 3500);
+}
+
+/* ── tips ───────────────────────────────────────────── */
+// One line under the search box on the home page, showing the next tip this reader hasn't seen; "Next tip" pages
+// through the rest. Each tip is shown once per device, so the line stops coming once they've all been seen. The tip
+// stays for the rest of the visit (sessionStorage holds the one on show, or 'x' once closed), and a notice in the
+// corner takes its place for that visit. Give a new tip a new id and everyone sees it once. text: words, or a function
+// that returns them; link: a path on this site or an https address; link2: a path on this site.
+const TIPS = [
+  { id: 'contribute-exams-2026-12', cta: 'Contribute', link: '/contribute/',
+    text: () => `Exam season: have this semester’s mid-sem or sem-end papers, a Drive link going round on WhatsApp, or a folder of PDFs? ${S.uploads ? 'Add them' : 'Share the Drive link'} on the Contribute page and the next batch won’t have to hunt for them.` },
+  { id: 'bookmarks', text: 'Bookmark a course or a file with the star button on its page. Your bookmarks wait on the home page and in search, so you never have to find them again.' },
+  { id: 'downloads', text: 'Want it offline? Tick a whole course, semester or branch on the Download page and get it as one zip.', cta: 'Download', link: '/data/' },
+  { id: 'dark-pages', text: 'Reading at night? In dark mode, open a PDF and press the half-shaded page button next to Open: the pages turn dark too.' },
+  { id: 'amu-saathi', text: 'The AMU Saathi Android app shows these notes and papers inside the app, built on our free, open API.', cta: 'Get AMU Saathi', link: 'https://amu-saathi.vercel.app/', cta2: 'Build with the API', link2: '/data/#built' },
+];
+const tipMem = { seen: new Set(), now: undefined };  // the same, for when storage is off
+function tipsSeen() { try { const a = JSON.parse(localStorage.getItem('sej-tips-seen') || '[]'); return Array.isArray(a) ? a : []; } catch { return [...tipMem.seen]; } }
+function tipSeen(id) { tipMem.seen.add(id); try { const a = tipsSeen(); if (!a.includes(id)) localStorage.setItem('sej-tips-seen', JSON.stringify([...a, id])); } catch { /* storage off */ } }
+function tipNow(v) {
+  if (v !== undefined) { tipMem.now = v; try { sessionStorage.setItem('sej-tip', v); } catch { /* storage off */ } return v; }
+  try { const x = sessionStorage.getItem('sej-tip'); if (x) return x; } catch { /* storage off */ }
+  return tipMem.now;
+}
+function paintTip() {
+  const slot = $('#tipSlot');
+  if (!slot || EMBED || S.annOn) return;
+  const left = () => { const seen = tipsSeen(); return TIPS.filter(t => !seen.includes(t.id)); };
+  const cur = tipNow();
+  const first = cur === undefined;
+  const t = first ? left()[0] : TIPS.find(x => x.id === cur);
+  if (!t) return;
+  if (first) tipNow(t.id);
+  const put = (t, fade) => {
+    tipSeen(t.id);
+    const out = /^https:\/\//.test(t.link || '');
+    const go = (t.link && (out || /^\/[\w/#-]*$/.test(t.link)) ? ` <a class="tip-go" href="${esc(t.link)}"${out ? ' target="_blank" rel="noopener"' : ''}>${esc(t.cta || 'Open')}&nbsp;<span aria-hidden="true">${out ? '↗' : '→'}</span></a>` : '')
+      + (/^\/[\w/#-]*$/.test(t.link2 || '') ? ` <a class="tip-go" href="${esc(t.link2)}">${esc(t.cta2 || 'More')}&nbsp;<span aria-hidden="true">→</span></a>` : '');
+    slot.innerHTML = `<div class="tipline${fade ? ' fade' : ''}" role="status" aria-label="Tip"><span class="ann-tag">Tip</span><p>${esc(typeof t.text === 'function' ? t.text() : t.text)}${go}</p><span class="tip-acts">${left().length ? '<button class="tip-next" type="button">Next tip</button>' : ''}<button class="tip-x" type="button" aria-label="Close tips" title="Close tips">✕</button></span></div>`;
+    $('.tip-next', slot)?.addEventListener('click', () => { const n = left()[0]; if (n) { tipNow(n.id); put(n); } });
+    $('.tip-x', slot).addEventListener('click', () => { tipNow('x'); slot.innerHTML = ''; });
+  };
+  put(t, first);
+}
+
 // A temporary notice (catalog/site-config.json "announce"): a small card in the corner, shown once a reader has
 // been on the site a moment, until its date or until they close it (remembered per notice id).
 function showAnnouncement() {
   const a = S.announce;
-  if (!a || EMBED || $('#annCard')) return;
+  if (!a || EMBED || $('#annCard')) return false;
   const key = 'sej-ann:' + a.id;
-  try { if (localStorage.getItem(key)) return; } catch { /* storage off: show it */ }
-  if (a.until && new Date().toISOString().slice(0, 10) > a.until) return;
+  try { if (localStorage.getItem(key)) return false; } catch { /* storage off: show it */ }
+  if (a.until && new Date().toISOString().slice(0, 10) > a.until) return false;
   const safe = /^https:\/\//.test(a.link || '') ? a.link : '';
   document.body.insertAdjacentHTML('beforeend', `<aside class="ann" id="annCard" role="status">
     <span class="ann-tag">${esc(a.label || 'New')}</span>
@@ -1910,6 +2065,7 @@ function showAnnouncement() {
   $('.ann-x', el).addEventListener('click', close);
   $$('.ann-go', el).forEach(g => g.addEventListener('click', close));
   setTimeout(() => el.classList.add('on'), 1200);
+  return true;
 }
 
 async function boot() {
@@ -1948,7 +2104,8 @@ async function boot() {
   $('#footStatus').textContent = `${fmtNum(nFiles)} files · ${fmtNum(nLinks)} links`;
   $('#footIndexed').textContent = `Updated ${new Date(S.generated).toLocaleString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit' })}`;
   showVisitors();
-  showAnnouncement();
+  bmMigrate();
+  S.annOn = showAnnouncement();
   route();
 }
 boot();
