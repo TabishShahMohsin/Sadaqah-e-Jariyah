@@ -1505,6 +1505,11 @@ huggingface-cli download ${repo} --repo-type dataset --local-dir sej-files \\
       <p class="lede-sm">Read-only JSON, no key needed, open to any website or app (CORS enabled). It updates whenever the archive does.</p>
       <table class="api-tbl"><tbody>${[
         ['api/v1/files.json', 'Every file: path, name, size, modified, url, branch, semester, course (codes, title), section and credits (author, professor, year, shared by). Every link (videos, playlists, project pages) the same way.'],
+        ['api/v1/courses.json', 'Every course with files: codes, title, branch, semester, file count, when it last got new files, and its feed.'],
+        ['api/v1/updates.json', 'What was added lately, newest first: one entry per course per addition, with its files. For apps that want only what’s new.'],
+        ['api/v1/files/Faculty-of-Science.json', 'files.json for one faculty (any faculty’s folder name), much smaller to download. <code>updates/&lt;faculty&gt;.json</code> does the same for additions.'],
+        ['api/v1/feeds/all.xml', 'New uploads as an RSS feed. Also per faculty (<code>feeds/faculty/&lt;faculty&gt;.xml</code>) and per course (<code>feeds/course/&lt;course path&gt;.xml</code>), and as Atom (<code>.atom</code>) or JSON Feed (<code>.json</code>).'],
+        ['api/v1/index.json', 'The list of all of these, so an app can find everything from one address.'],
         ['api/v1/programmes.json', 'Degrees, branches and their semester-wise course lists (the site’s menus).'],
         ['api/v1/sources.json', 'The collections the archive was gathered from, with credits.'],
         ['index.json', 'The folder tree exactly as this site loads it.'],
@@ -1516,6 +1521,7 @@ const { files } = await r.json();
 const papers = files.filter(f => f.section === 'PYQs-and-Assignments' && f.course?.codes.includes('COC3092'));
 // each file downloads from f.url`)}
       <p class="lede-sm">File URLs point at the latest version. To pin a fixed version, replace <code>/resolve/main/</code> with <code>/resolve/&lt;release&gt;/</code>, using a release tag from the dataset${dataset ? ` (<a href="${esc(dataset)}/tree/main" target="_blank" rel="noopener">browse versions ↗</a>)` : ''}.</p>
+      <p class="lede-sm">Every response has an ETag: send it back as <code>If-None-Match</code> and you get <code>304 Not Modified</code> with no body until the data changes, so checking for news costs almost nothing. Version 1 only ever adds files and fields (<code>apiVersion</code> says which); anything that would break an app will come as <code>/api/v2/</code>, with v1 kept.</p>
       <p class="lede-sm">Please fetch <code>files.json</code> once and cache it rather than on every page view, and mention <b>Sadaqah-e-Jariyah</b> and each file's own credit (its <code>meta</code>) where you show the material. Hugging Face limits heavy anonymous use, so a high-traffic app should use a Hugging Face token.</p>
     </section>
     <section class="api-sec" id="connector">

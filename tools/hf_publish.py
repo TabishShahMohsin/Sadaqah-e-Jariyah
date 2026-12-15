@@ -620,11 +620,146 @@ def write_api(out, idx, pub, repo_id):
     head = {"name": "Sadaqah-e-Jariyah", "generated": idx["generated"], "dataset": f"https://huggingface.co/datasets/{repo_id}",
             "fileBase": idx["fileBase"], "release": latest_release(repo_id), "count": len(files),
             "bytes": sum(f["size"] or 0 for f in files)}
+    head["apiVersion"] = API_VERSION
     for name, body in (("files.json", {**head, "files": files, "links": links}),
                        ("sources.json", {**head, "sources": idx["sources"]}),
                        ("programmes.json", {**head, "programmes": idx["programmes"]})):
-        with open(os.path.join(api, name), "w", encoding="utf-8") as fh:
-            json.dump(body, fh, ensure_ascii=False, separators=(",", ":"))
+        dump_json(os.path.join(api, name), body)
+    write_api_extras(api, idx, pub, state, files, links, head)
+
+
+# Version of the API's shape. 1.x only ever adds files and fields; anything that would break an app gets /api/v2/.
+API_VERSION = "1.1"
+FEED_ALL = 200        # update groups in updates.json and in the site-wide feed's data
+FEED_FACULTY = 5000   # update groups kept per faculty (what faculty and course feeds are made from)
+GROUP_FILES = 25      # files listed in one update group (n always gives the full count)
+FEED_GROUP_FILES = 10  # files named in one feed item
+FEED_ITEMS = 60       # items in a faculty feed
+
+
+def feed_shard(path):
+    """Which feed-data/course/ slice a course's additions are in: its first three folders (as in [[path]].js)."""
+    parts = path.split("/")
+    return "/".join(parts[:max(1, min(3, len(parts) - 1))])
+
+
+def dump_json(path, body):
+    """Write whole or not at all, so a reader (or a half-finished build) never sees a cut-off file."""
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path + ".tmp", "w", encoding="utf-8") as fh:
+        json.dump(body, fh, ensure_ascii=False, separators=(",", ":"))
+    os.replace(path + ".tmp", path)
+
+
+def faculty_of(path):
+    top = path.split("/", 1)[0]
+    return top if top.startswith("Faculty-of-") else "Other"
+
+
+def write_api_extras(api, idx, pub, state, files, links, head):
+    """What API v1.1 adds, all static files beside files.json (see api/v1/index.json for the list):
+    updates.json and updates/<Faculty>.json  what was added, when, grouped by change and course (newest first);
+                                             feeds (RSS, Atom, JSON Feed) are made from these by functions/api/v1
+    courses.json                             every course with files: codes, title, counts, last addition, feed
+    files/<Faculty>.json                     files.json split by faculty, for apps that need only one
+    index.json                               the list of endpoints, so an app can find everything from one address"""
+    site = "https://staging.sej.org.in" if idx.get("env") == "staging" else "https://sej.org.in"
+    changes = {}
+    for name in sej.change_files():
+        try:
+            ch = load_json(os.path.join(sej.CHANGES, name), {})
+        except Exception:  # noqa: BLE001 — one unreadable change file shouldn't stop the API
+            continue
+        src = ch.get("source") if isinstance(ch.get("source"), dict) else {}
+        # only a contributor's own chosen credit is shown; whoever filed a change is never named
+        by = (src.get("credit") or "Anonymous") if src.get("kind") == "contribution" else None
+        changes[ch.get("id", name[:-5])] = {"date": ch.get("created") or "", "by": by}
+
+    # every published file and link with the change that added it (files from before the change log have none)
+    rows = [(f, pub[f["path"]]["e"].get("change")) for f in files]
+    rows += [(dict(l, name=l["path"].rsplit("/", 1)[-1], link=True), (state.get(l["path"]) or {}).get("change")) for l in links]
+    groups = {}
+    for f, cid in rows:
+        if not cid or cid not in changes or not changes[cid]["date"]:
+            continue
+        c = f.get("course")
+        where = c["path"] if c else f["path"].rsplit("/", 1)[0]
+        g = groups.get((cid, where))
+        if g is None:
+            g = groups[(cid, where)] = {"id": f"{cid}:{where}", "date": changes[cid]["date"], "faculty": faculty_of(where),
+                                        **({"course": c} if c else {"folder": where}),
+                                        **{k: f[k] for k in ("branch", "semester", "professional", "group") if k in f},
+                                        **({"by": changes[cid]["by"]} if changes[cid]["by"] else {}), "n": 0, "files": []}
+        g["n"] += 1
+        if len(g["files"]) < GROUP_FILES:
+            g["files"].append({k: f[k] for k in ("name", "path", "url", "size", "section", "link") if f.get(k) is not None})
+    ordered = sorted(groups.values(), key=lambda g: (g["date"], g["id"]), reverse=True)
+    for g in ordered:
+        g["page"] = site + "/" + quote(g["course"]["path"] if "course" in g else g["folder"]) + "/"
+
+    faculties = sorted({faculty_of(f["path"]) for f in files} | {faculty_of(l["path"]) for l in links})
+    # small slices the feeds are made from (functions/api/v1/[[path]].js reads one per request, so each stays small)
+    def compact(g):
+        return {**{k: v for k, v in g.items() if k != "files"},
+                "files": [{k: v for k, v in x.items() if k != "url"} for x in g["files"][:FEED_GROUP_FILES]]}
+    fd_head = {"generated": head["generated"], "fileBase": head["fileBase"], "site": site}
+    for fac in faculties:
+        dump_json(os.path.join(api, "feed-data", "faculty", fac + ".json"),
+                  {**fd_head, "faculty": fac, "groups": [compact(g) for g in ordered if g["faculty"] == fac][:FEED_ITEMS]})
+    shards = {}
+    for g in ordered:
+        shards.setdefault(feed_shard((g.get("course") or {}).get("path") or g["folder"]), []).append(compact(g))
+    for key, gs in shards.items():
+        dump_json(os.path.join(api, "feed-data", "course", key + ".json"), {**fd_head, "groups": gs})
+    dump_json(os.path.join(api, "updates.json"), {**head, "site": site, "groups": ordered[:FEED_ALL]})
+    for fac in faculties:
+        mine = [g for g in ordered if g["faculty"] == fac][:FEED_FACULTY]
+        dump_json(os.path.join(api, "updates", fac + ".json"), {**head, "site": site, "faculty": fac, "groups": mine})
+        dump_json(os.path.join(api, "files", fac + ".json"),
+                  {**head, "faculty": fac, "files": [f for f in files if faculty_of(f["path"]) == fac],
+                   "links": [l for l in links if faculty_of(l["path"]) == fac]})
+
+    courses = {}
+    for f in files:
+        c = f.get("course")
+        if not c:
+            continue
+        e = courses.setdefault(c["path"], {**c, "faculty": faculty_of(c["path"]),
+                                           **{k: f[k] for k in ("branch", "semester", "professional", "group") if k in f},
+                                           "files": 0, "bytes": 0, "updated": None,
+                                           "page": site + "/" + quote(c["path"]) + "/",
+                                           "feed": f"{site}/api/v1/feeds/course/{quote(c['path'])}.xml"})
+        e["files"] += 1
+        e["bytes"] += f.get("size") or 0
+    for g in ordered:  # newest first: the first group a course meets is its last addition
+        c = courses.get((g.get("course") or {}).get("path"))
+        if c and not c["updated"]:
+            c["updated"] = g["date"]
+    dump_json(os.path.join(api, "courses.json"), {**head, "courses": sorted(courses.values(), key=lambda c: c["path"])})
+
+    base = site + "/api/v1/"
+    dump_json(os.path.join(api, "index.json"), {
+        **head, "site": site, "docs": site + "/data/#api",
+        "versioning": "v1 only ever adds files and fields; a change that would break an app gets /api/v2/ and v1 stays.",
+        "caching": "Every response has an ETag: send If-None-Match and you get 304 Not Modified (no body) until the data changes.",
+        "endpoints": {
+            "files": {"url": base + "files.json", "about": "every file and link, with download URL, course, section and credits"},
+            "filesByFaculty": {"url": base + "files/{faculty}.json", "about": "files.json for one faculty", "faculties": faculties},
+            "courses": {"url": base + "courses.json", "about": "every course with files: codes, title, counts, last addition, feed"},
+            "updates": {"url": base + "updates.json", "about": f"the newest {FEED_ALL} additions, grouped by change and course"},
+            "updatesByFaculty": {"url": base + "updates/{faculty}.json", "about": "every addition in one faculty, newest first"},
+            "programmes": {"url": base + "programmes.json", "about": "degrees, branches and semester-wise course lists"},
+            "sources": {"url": base + "sources.json", "about": "the collections the archive was gathered from"},
+            "stats": {"url": base + "stats.json", "about": "how much the API is used"},
+        },
+        "feeds": {
+            "about": "New uploads as RSS 2.0 (.xml), Atom (.atom) or JSON Feed 1.1 (.json); one item per course per addition.",
+            "all": base + "feeds/all.xml",
+            "faculty": base + "feeds/faculty/{faculty}.xml",
+            "course": base + "feeds/course/{course path}.xml",
+            "example": base + "feeds/course/" + (quote(next(iter(sorted(courses))) ) if courses else "") + ".xml",
+        },
+    })
 
 
 def cmd_site(a, root=REPO):
