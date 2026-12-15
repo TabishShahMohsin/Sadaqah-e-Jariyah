@@ -2024,7 +2024,7 @@ const TIPS = [
     text: () => `Exam season: have this semester’s mid-sem or sem-end papers, a Drive link going round on WhatsApp, or a folder of PDFs? ${S.uploads ? 'Add them' : 'Share the Drive link'} on the Contribute page and the next batch won’t have to hunt for them.` },
   { id: 'bookmarks', text: 'Bookmark a course or a file with the star button on its page. Your bookmarks wait on the home page and in search, so you never have to find them again.' },
   { id: 'downloads', text: 'Want it offline? Tick a whole course, semester or branch on the Download page and get it as one zip.', cta: 'Download', link: '/data/' },
-  { id: 'dark-pages', text: 'Reading at night? In dark mode, open a PDF and press the half-shaded page button next to Open: the pages turn dark too.' },
+  { id: 'dark-pages', text: 'Reading at night? In dark mode, open a PDF and press the half-shaded page button in its toolbar: the pages turn dark too.' },
   { id: 'amu-saathi', text: 'The AMU Saathi Android app shows these notes and papers inside the app, built on our free, open API.', cta: 'Get AMU Saathi', link: 'https://amu-saathi.vercel.app/', cta2: 'Build with the API', link2: '/data/#built' },
 ];
 const tipMem = { seen: new Set(), now: undefined };  // the same, for when storage is off

@@ -690,3 +690,22 @@ body:has(.pk-bar:not([hidden])) .ann, body:has(.drawer.on) .ann { display: none;
   .tip-next { grid-column: 1; grid-row: 3; justify-self: start; padding: 2px 0; }
 }
 @media (prefers-reduced-motion: reduce) { .tipline.fade { animation: none; } }
+
+/* viewer toolbar on narrow phones: round buttons keep their shape, "Open ↗" becomes a round ↗ button,
+   so ←, the page count, →, dark pages, ↗, Download and ✕ fit on one row down to 320px */
+.dr-actions .icon-btn { flex: none; }
+@media (max-width: 420px) {
+  .dr-head { padding-left: 14px; padding-right: 14px; gap: 12px; }
+  .dr-title { gap: 10px; }
+  .dr-actions { gap: 5px; }
+  .dr-pos { min-width: 38px; font-size: 12px; }
+  .dr-actions .pill-btn { padding: 0 13px; }
+  .dr-actions #openBtn { width: 34px; padding: 0; justify-content: center; font-size: 0; flex: none; }
+  .dr-actions #openBtn::after { content: "↗"; font-size: 15px; }
+}
+@media (max-width: 340px) {
+  .dr-actions { gap: 4px; }
+  .dr-actions .icon-btn, .dr-actions #openBtn { width: 30px; height: 30px; }
+  .dr-actions .pill-btn { height: 30px; padding: 0 11px; font-size: 13px; }
+  .dr-pos { min-width: 32px; }
+}
