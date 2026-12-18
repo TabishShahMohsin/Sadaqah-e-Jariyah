@@ -477,6 +477,23 @@ def recent_contributions(pub, limit=12):
     """Change sets from the site's Contribute page (source kind 'contribution'), newest first, with their live files:
     who (the credit they chose), when, what they sent (from the note) and the courses it went to."""
     live = {item["src"]: dest for dest, item in pub.items()}
+    import dupes
+    moved = dupes.gone()              # files merged into another copy since they were sent
+    step = {}                         # and files moved since (the B.Sc. restructure, course renames …)
+    for f in sej.change_files():
+        try:
+            for o in load_json(os.path.join(sej.CHANGES, f), {}).get("ops", []):
+                if o.get("op") == "move":
+                    step[o["from"]] = o["to"]
+        except Exception:
+            continue
+
+    def cur(p):
+        seen = set()
+        while p not in live and p not in seen and (p in step or p in moved):
+            seen.add(p)
+            p = step.get(p) or moved[p]
+        return p
     out = []
     for f in sej.change_files():
         try:
@@ -486,8 +503,8 @@ def recent_contributions(pub, limit=12):
         src = ch.get("source") or {}
         if not isinstance(src, dict) or src.get("kind") != "contribution":
             continue
-        paths = [live[o["p"]] if o["p"] in live else o["p"] for o in ch.get("ops", [])
-                 if o.get("op") in ("add", "link") and (o["p"] in live or o.get("op") == "link")]
+        paths = [live[cur(o["p"])] if cur(o["p"]) in live else cur(o["p"]) for o in ch.get("ops", [])
+                 if o.get("op") in ("add", "link") and (cur(o["p"]) in live or o.get("op") == "link")]
         if not paths:
             continue
         note = src.get("note", "")
@@ -501,7 +518,16 @@ def recent_contributions(pub, limit=12):
         out.append({"by": src.get("credit") or "Anonymous", "date": (ch.get("created") or "")[:10],
                     "what": what, "n": len(paths), "courses": courses[:8]})
     out.sort(key=lambda x: x["date"], reverse=True)
-    return out[:limit]
+    merged = []                       # one card per contributor per day, however many times they pressed Send
+    for c in out:
+        same = next((m for m in merged if m["by"] == c["by"] and m["date"] == c["date"]), None)
+        if not same:
+            merged.append(c); continue
+        same["n"] += c["n"]
+        same["courses"] = (same["courses"] + [x for x in c["courses"] if x not in same["courses"]])[:8]
+        if c["what"] and c["what"] not in same["what"]:
+            same["what"] = (same["what"] + "; " + c["what"]).strip("; ")[:300]
+    return merged[:limit]
 
 
 def live_programmes(pg, view):
