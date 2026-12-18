@@ -1,0 +1,242 @@
+{
+ "id": "20261218-140702-amu-electronics-engineering-dr-rehan-muz",
+ "created": "2026-12-18T14:07:02+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Rehan Muzammil",
+  "note": "Study material that Dr. Rehan Muzammil (Department of Electronics Engineering, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/100006271.pdf, https://api.amu.ac.in/storage/file/study_material/2626.pdf, https://api.amu.ac.in/storage/file/study_material/2267.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Tech Electronics & Communication Engineering (programme id btech-ece, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering, 6 semesters); B.Tech VLSI Design & Technology (programme id btech-vlsi, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering, 6 semesters); M.Tech Electronic Circuits and Systems Design (programme id mtech-ecsd, folder Faculty-of-Engineering-and-Technology/MTech/Electronics-Engineering, 4 semesters); M.Tech VLSI and Embedded Systems (programme id mtech-vlsi, folder Faculty-of-Engineering-and-Technology/MTech/Electronics-Engineering, 4 semesters); M.Tech Wireless Networks (programme id mtech-wn, folder Faculty-of-Engineering-and-Technology/MTech/Electronics-Engineering, 4 semesters); M.Tech Communication and Signal Processing (programme id mtech-csp, folder Faculty-of-Engineering-and-Technology/MTech/Electronics-Engineering, 4 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/ELA1112_Principles-of-Electronics-Engg/PYQs-and-Assignments/Z_Assignment-1_ELA1110_2.pdf",
+   "s": 511477,
+   "h": "81d5ed37c388235870267bb0d9ffb80b80a466534bdbeee51cc7a4a2d9ca98be",
+   "t": 1797602822,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Rehan Muzammil",
+    "credit": "Dr. Rehan Muzammil"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/ELA1112_Principles-of-Electronics-Engg/Syllabus/ELA1110_Syllabus_2018-19.pdf",
+   "s": 286667,
+   "h": "159d44a070f440ab01c6f380892f9a37d364e429e7518b93f0f53368b74dcd59",
+   "t": 1797602822,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Rehan Muzammil",
+    "year": "2018-19",
+    "credit": "Dr. Rehan Muzammil"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/ELA1112_Principles-of-Electronics-Engg/PYQs-and-Assignments/Z_Assignment_1_2017-18.pdf",
+   "s": 175039,
+   "h": "d5ebb4d11b60cdb4f9b5bcecd9d41efd9fadc704cfe627693cf2fd7a099e1118",
+   "t": 1797602822,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Rehan Muzammil",
+    "year": "2017-18",
+    "credit": "Dr. Rehan Muzammil"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/ELA1112_Principles-of-Electronics-Engg/Unit-1/Lecture-Slides_Diode-Unit-1.pdf",
+   "s": 1539223,
+   "h": "234705ad10241d66f233578e58e8a7ab7703828dc1116f2b8e209f8db5e35895",
+   "t": 1797602822,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Rehan Muzammil",
+    "credit": "Dr. Rehan Muzammil"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/ELA1112_Principles-of-Electronics-Engg/Unit-3/Lecture-Slides_Operational-Amplifiers-Unit-3.pdf",
+   "s": 1278346,
+   "h": "f034715be1bab384ac6ac84121a4c996ec7e48dfbb30e4f5e25e490337d6cf71",
+   "t": 1797602822,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Rehan Muzammil",
+    "credit": "Dr. Rehan Muzammil"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/ELA2112_Electronic-Devices-and-Circuits/PYQs-and-Assignments/Z_Assignment_2017-18.pdf",
+   "s": 280716,
+   "h": "e495504e0afa0a67341ac1be0788d25803174c7f32672ced202f9c9f94b72be0",
+   "t": 1797602822,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Rehan Muzammil",
+    "year": "2017-18",
+    "credit": "Dr. Rehan Muzammil"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/ELA2112_Electronic-Devices-and-Circuits/Complete-Notes/Lecture-Slides_Unit-1_Diode-Capacitance-and-Review.pdf",
+   "s": 638787,
+   "h": "369fb1c7f438bafaacd4ee01d2b1445b6453e99014bfe043471975ab5b895040",
+   "t": 1797602822,
+   "meta": {
+    "professor": "Rehan Muzammil",
+    "credit": "Dr. Rehan Muzammil"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/ELA2112_Electronic-Devices-and-Circuits/Unit-2/Lecture-Slides_Unit-3_Biasing-and-Stabilization.pdf",
+   "s": 2251057,
+   "h": "a1e3b6971431538d8281819ee4ad6c00801a57f80308a3af7181577b9026af9d",
+   "t": 1797602822,
+   "meta": {
+    "professor": "Rehan Muzammil",
+    "credit": "Dr. Rehan Muzammil"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/ELA2112_Electronic-Devices-and-Circuits/Unit-5/Lecture-Slides_Unit-4_Feedback-Amplifiers.pdf",
+   "s": 1005651,
+   "h": "662fb3ada21d132eedc171d594a0fb2b4774d8a2b1d5f0e9d3969062c85e619f",
+   "t": 1797602822,
+   "meta": {
+    "professor": "Rehan Muzammil",
+    "credit": "Dr. Rehan Muzammil"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/ELA2112_Electronic-Devices-and-Circuits/Complete-Notes/Lecture-Slides_Unit-5_Emitter-Coupled-Differential-Pair.pdf",
+   "s": 1351384,
+   "h": "a9ec5faf2e89d209cf7c0f831fcfbd4f95abde568727a34bcd59d062693b82f1",
+   "t": 1797602822,
+   "meta": {
+    "professor": "Rehan Muzammil",
+    "credit": "Dr. Rehan Muzammil"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/ELA1112_Principles-of-Electronics-Engg/PYQs-and-Assignments/Z_Assignment_ELA1110_Diode-MOSFET-Circuits.pdf",
+   "s": 371156,
+   "h": "926cbf9fbe902c708cc8d00e2aa6c634165edbae9d65b34801d4a11b12ed294f",
+   "t": 1797602822,
+   "meta": {
+    "professor": "Rehan Muzammil",
+    "credit": "Dr. Rehan Muzammil"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/ELA1112_Principles-of-Electronics-Engg/Unit-1/Lecture-Slides_Unit-1_Diodes-Rectifiers-and-Zener.pdf",
+   "s": 8263475,
+   "h": "91a30ab30bc61e9f4acdc4f40388a8bb4893ccc21fcbbf32cc4f0da0e70b1587",
+   "t": 1797602822,
+   "meta": {
+    "professor": "Rehan Muzammil",
+    "credit": "Dr. Rehan Muzammil"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/ELA1112_Principles-of-Electronics-Engg/Unit-1/Lecture-Slides_Diode-Models-and-Rectifiers.pdf",
+   "s": 2382891,
+   "h": "fc0eaafb2110c19856550fc60a78e8329c6ef219ae615f470a04cda7d93a9d63",
+   "t": 1797602822,
+   "meta": {
+    "professor": "Rehan Muzammil",
+    "credit": "Dr. Rehan Muzammil"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/ELA1112_Principles-of-Electronics-Engg/Unit-3/Lecture-Slides_Operational-Amplifier.pdf",
+   "s": 8917052,
+   "h": "1d037e58e3c7cd36eaa92866940375a63241414359a6aeb3f994bd2feb3a4d8e",
+   "t": 1797602822,
+   "meta": {
+    "professor": "Rehan Muzammil",
+    "credit": "Dr. Rehan Muzammil"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/ELA2112_Electronic-Devices-and-Circuits/Unit-4/Lecture-Slides_Frequency-Response-of-BJT-Amplifiers.pdf",
+   "s": 1889637,
+   "h": "dd9b7ffd68681be1ebc73948b1cc8883ddbe334e98517095f7ae36c56d2eae13",
+   "t": 1797602822,
+   "meta": {
+    "professor": "Rehan Muzammil",
+    "credit": "Dr. Rehan Muzammil"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/ELA2112_Electronic-Devices-and-Circuits/Unit-5/Lecture-Slides_Feedback-Amplifiers.pdf",
+   "s": 2549129,
+   "h": "3e2394ff0f61e815d4e6cafbc685ffe90e86082db36ca4dc5840237421282389",
+   "t": 1797602822,
+   "meta": {
+    "professor": "Rehan Muzammil",
+    "credit": "Dr. Rehan Muzammil"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/ELA1112_Principles-of-Electronics-Engg/PYQs-and-Assignments/Z_Assignment-2_ELA1110.pdf",
+   "s": 605167,
+   "h": "f5eb027f917ba8b3da34c746ae60fa2d3ea237cfe1e45530adfd416f25f24e62",
+   "t": 1797602822,
+   "meta": {
+    "professor": "Rehan Muzammil",
+    "credit": "Dr. Rehan Muzammil"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/ELA3022_Fundamentals-of-Communication-Engineering/Syllabus/ELA3020_Syllabus.pdf",
+   "s": 612860,
+   "h": "fa22873d89cc0a8ab2bea00ce3d2802509733aa1f26998c8a2eaaca5e9bb383a",
+   "t": 1797602822,
+   "meta": {
+    "professor": "Rehan Muzammil",
+    "credit": "Dr. Rehan Muzammil"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/ELA3022_Fundamentals-of-Communication-Engineering/Unit-3/Lecture-Slides_Information-Theory-and-Coding.pdf",
+   "s": 5273057,
+   "h": "3fd0ca9c437e88cd85bad4582358183c6dac2596f9c204c749e4e2dd3d55dbb5",
+   "t": 1797602822,
+   "meta": {
+    "professor": "Rehan Muzammil",
+    "credit": "Dr. Rehan Muzammil"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/ELA3022_Fundamentals-of-Communication-Engineering/Unit-4/Lecture-Slides_Fiber-Optic-Telecommunication.pdf",
+   "s": 10760212,
+   "h": "084b9c44cf167e0ecc62de18b00ab156c9c161f1a82d0154353d189950c2da0c",
+   "t": 1797602822,
+   "meta": {
+    "professor": "Rehan Muzammil",
+    "credit": "Dr. Rehan Muzammil"
+   }
+  }
+ ]
+}

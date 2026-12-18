@@ -1,0 +1,67 @@
+{
+ "id": "20261218-135608-amu-electronics-engg-section-women-s-pol",
+ "created": "2026-12-18T13:56:08+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Ms. Iffat Rehman Ansari",
+  "note": "Study material that Ms. Iffat Rehman Ansari (Department of Electronics Engg Section Women’s Polytechnic, AMU) posted on their faculty profile on amu.ac.in. File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS SECTION'S PROGRAMMES ON THE SITE: Diploma Electronics Engineering (Women's Polytechnic) (programme id wdip-el, folder Faculty-of-Engineering-and-Technology/Diploma/Womens-Electronics-Engineering, 6 semesters); Diploma Communication Engineering (Women's Polytechnic) (programme id wdip-cm, folder Faculty-of-Engineering-and-Technology/Diploma/Womens-Communication-Engineering, 4 semesters). This is a section of AMU's University Polytechnic (or Women's Polytechnic): it teaches the three-year Diploma in Engineering, whose courses are under Faculty-of-Engineering-and-Technology/Diploma/<Branch>/Sem<n>/ (shared science and humanities courses in Diploma/Shared-Courses or Diploma/Womens-Shared-Courses). Current course codes start with P (University Polytechnic, e.g. PME601C) or W (Women's Polytechnic, e.g. WEL603C); the first digit is the semester. Older diploma codes (BME-605, BCE-403, BLC-501, WLE-205, WIT-102 ...) are the previous scheme: place such material in today's diploma course that teaches the same topic. Many of these teachers also teach B.E. (Evening) or B.Tech courses (codes like MEH3450, MEC6270, ELA2110): those files go to the B.Tech/B.E. course, not the diploma. Architecture and Interior Design diploma courses are not on the site yet: decide review for them. If no current course covers the topic, decide review. Published papers, theses and the teacher's own research are rejected; marks, attendance, seating plans, timetables and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Womens-Communication-Engineering/Sem5/WEL501C_Mobile-Communication/Syllabus/WLE-301_Old-Syllabus_2019-20.pdf",
+   "s": 839969,
+   "h": "2c0432de942684ec6f8326bb29dd64dde18f62836c44291d17daf35acf59e5a9",
+   "t": 1797602168,
+   "meta": {
+    "year": "2019-20",
+    "credit": "Ms. Iffat Rehman Ansari"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Womens-Communication-Engineering/Sem3/WEL301C_Electronics-Devices-and-Circuits-II/Complete-Notes/Notes_Phase-Inverter-Phase-Splitter-Circuit.pdf",
+   "s": 267725,
+   "h": "0c40c8c8ec512c35b12940f53063dbc2aece3e7f1678c11caebcc2e91b05ac9c",
+   "t": 1797602168,
+   "meta": {
+    "professor": "Iffat Rehman Ansari",
+    "credit": "Ms. Iffat Rehman Ansari"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Womens-Communication-Engineering/Sem3/WEL301C_Electronics-Devices-and-Circuits-II/Complete-Notes/Lecture-Slides_Class-B-Push-Pull-Amplifier.pdf",
+   "s": 424809,
+   "h": "1d2d96537ea7e9e53753d168e27756aa9aea8037f729c22ab12dd0c3c4133f3c",
+   "t": 1797602168,
+   "meta": {
+    "professor": "Iffat Rehman Ansari",
+    "credit": "Ms. Iffat Rehman Ansari"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Womens-Electronics-Engineering/Sem3/WEL304C_Circuit-Theory/Complete-Notes/Notes_Complementary-Symmetry-Class-B-Push-Pull-Amplifier.pdf",
+   "s": 221264,
+   "h": "2d659e79e75e66d75436a491aeff191d434b888bc13c2d710d4ef169f3dae609",
+   "t": 1797602168,
+   "meta": {
+    "professor": "Iffat Rehman Ansari",
+    "credit": "Ms. Iffat Rehman Ansari"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/ELA3022_Fundamentals-of-Communication-Engineering/Complete-Notes/Notes_Mobile-Comm-Foc_2023-24.pdf",
+   "meta": {
+    "credit": "gk7093, Ms. Iffat Rehman Ansari",
+    "aka": [
+     "Mobile Communication-I.pdf"
+    ]
+   }
+  }
+ ]
+}

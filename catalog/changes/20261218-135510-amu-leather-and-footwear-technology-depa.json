@@ -1,0 +1,34 @@
+{
+ "id": "20261218-135510-amu-leather-and-footwear-technology-depa",
+ "created": "2026-12-18T13:55:10+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Department of Leather and Footwear Technology, AMU",
+  "note": "Files the Department of Leather and Footwear Technology posts under 'Useful Downloads' on amu.ac.in (lab manuals, syllabi, notices and forms mixed together; only study material is kept). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS SECTION'S PROGRAMMES ON THE SITE: Diploma Leather Goods & Footwear Technology (programme id dip-lft, folder Faculty-of-Engineering-and-Technology/Diploma/Leather-Footwear-Technology, 6 semesters). This is a section of AMU's University Polytechnic (or Women's Polytechnic): it teaches the three-year Diploma in Engineering, whose courses are under Faculty-of-Engineering-and-Technology/Diploma/<Branch>/Sem<n>/ (shared science and humanities courses in Diploma/Shared-Courses or Diploma/Womens-Shared-Courses). Current course codes start with P (University Polytechnic, e.g. PME601C) or W (Women's Polytechnic, e.g. WEL603C); the first digit is the semester. Older diploma codes (BME-605, BCE-403, BLC-501, WLE-205, WIT-102 ...) are the previous scheme: place such material in today's diploma course that teaches the same topic. Many of these teachers also teach B.E. (Evening) or B.Tech courses (codes like MEH3450, MEC6270, ELA2110): those files go to the B.Tech/B.E. course, not the diploma. Architecture and Interior Design diploma courses are not on the site yet: decide review for them. If no current course covers the topic, decide review. Published papers, theses and the teacher's own research are rejected; marks, attendance, seating plans, timetables and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Leather-Footwear-Technology/_Curriculum/PLF_Diploma-Leather-Footwear-Technology_Old-Syllabus_Syllabus_2013-14.pdf",
+   "s": 1208527,
+   "h": "f2dbf5c6a78ae8604881e419b025ef543aeffd701d7494e8f7c1cd3cdbebcffa",
+   "t": 1797602110,
+   "meta": {
+    "source": "Department of Leather and Footwear Technology, AMU",
+    "credit": "Department of Leather and Footwear Technology, AMU"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Leather-Footwear-Technology/_Curriculum/Official/Diploma_Leather-Footwear-Technology_Syllabus.pdf",
+   "meta": {
+    "credit": "Department of Leather and Footwear Technology, AMU",
+    "aka": [
+     "TPO_38_LFT_Course Structure & Detailed Syllabus of the Program.pdf"
+    ]
+   }
+  }
+ ]
+}

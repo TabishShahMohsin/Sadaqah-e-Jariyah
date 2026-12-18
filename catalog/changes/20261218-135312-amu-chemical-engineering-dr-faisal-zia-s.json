@@ -1,0 +1,61 @@
+{
+ "id": "20261218-135312-amu-chemical-engineering-dr-faisal-zia-s",
+ "created": "2026-12-18T13:53:12+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Faisal Zia Siddiqui",
+  "note": "Study material that Dr. Faisal Zia Siddiqui (Department of Chemical Engineering, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/294294409_10057598.pdf, https://api.amu.ac.in/storage/file/study_material/1262876806_10057598.pdf, https://api.amu.ac.in/storage/file/study_material/1499965547_10057598.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Tech Chemical Engineering (programme id btech-che, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering, 6 semesters); M.Tech Chemical Engineering (programme id mtech-chem, folder Faculty-of-Engineering-and-Technology/MTech/Chemical-Engineering, 4 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem7/CHC4112_Industrial-Pollution-Control-and-Waste/Unit-4/CHC3980_Lab-Instructions_2023-24.pdf",
+   "s": 419201,
+   "h": "69ff4878eccc6576a2682e691bacf17a7613f1381e82c207d9ee52cf9835584b",
+   "t": 1797601992,
+   "meta": {
+    "professor": "Faisal Zia Siddiqui",
+    "year": "2023-24",
+    "credit": "Dr. Faisal Zia Siddiqui"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem7/CHC4112_Industrial-Pollution-Control-and-Waste/Unit-4/CHC3980_Lab-Instructions_2022-23.pdf",
+   "s": 310135,
+   "h": "df973f51ab782a870b536bfee7782edd3263a56a80e5b0b6810507d68e5f4724",
+   "t": 1797601992,
+   "meta": {
+    "professor": "Faisal Zia Siddiqui",
+    "year": "2022-23",
+    "credit": "Dr. Faisal Zia Siddiqui"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Chemical-Engineering/Electives/CHO7030_Waste-to-Energy/Syllabus/CHO7030_Syllabus_2020-21.pdf",
+   "s": 161496,
+   "h": "8180c0ff79304537157f99a2a1475453f4edc291e4e663f539234e9c641d16c3",
+   "t": 1797601992,
+   "meta": {
+    "professor": "Faisal Zia Siddiqui",
+    "year": "2020-21",
+    "credit": "Dr. Faisal Zia Siddiqui"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Chemical-Engineering/Electives/CHE6700_Cleaner-Production/Complete-Notes/Lecture-Slides_Cleaner-Production-Course-Introduction_2019-20.pdf",
+   "s": 180503,
+   "h": "88442dfd1f8e4a4ceb4530a3c70159ccd0cf3f2e646c014f3650e02d45026959",
+   "t": 1797601992,
+   "meta": {
+    "professor": "Faisal Zia Siddiqui",
+    "year": "2019-20",
+    "credit": "Dr. Faisal Zia Siddiqui"
+   }
+  }
+ ]
+}

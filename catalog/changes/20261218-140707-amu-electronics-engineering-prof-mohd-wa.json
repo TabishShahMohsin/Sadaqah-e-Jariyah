@@ -1,0 +1,147 @@
+{
+ "id": "20261218-140707-amu-electronics-engineering-prof-mohd-wa",
+ "created": "2026-12-18T14:07:07+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Prof. Mohd Wajid",
+  "note": "Study material that Prof. Mohd Wajid (Department of Electronics Engineering, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/3678.pdf, https://api.amu.ac.in/storage/file/study_material/3681.pdf, https://api.amu.ac.in/storage/file/study_material/3679.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Tech Electronics & Communication Engineering (programme id btech-ece, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering, 6 semesters); B.Tech VLSI Design & Technology (programme id btech-vlsi, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering, 6 semesters); M.Tech Electronic Circuits and Systems Design (programme id mtech-ecsd, folder Faculty-of-Engineering-and-Technology/MTech/Electronics-Engineering, 4 semesters); M.Tech VLSI and Embedded Systems (programme id mtech-vlsi, folder Faculty-of-Engineering-and-Technology/MTech/Electronics-Engineering, 4 semesters); M.Tech Wireless Networks (programme id mtech-wn, folder Faculty-of-Engineering-and-Technology/MTech/Electronics-Engineering, 4 semesters); M.Tech Communication and Signal Processing (programme id mtech-csp, folder Faculty-of-Engineering-and-Technology/MTech/Electronics-Engineering, 4 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/ELA1112_Principles-of-Electronics-Engg/PYQs-and-Assignments/Z_Tutorial_BJT_ELA1110.pdf",
+   "s": 291378,
+   "h": "da95a9e3f6b1c0689d7dfc72f342e1ac2728b714628a572f7484af6b608e158c",
+   "t": 1797602827,
+   "meta": {
+    "professor": "Mohd Wajid",
+    "credit": "Prof. Mohd Wajid"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/ELA1112_Principles-of-Electronics-Engg/PYQs-and-Assignments/Z_Tutorial_Junction-Diode_ELA1110.pdf",
+   "s": 258143,
+   "h": "d25e1aa34cd3ea3b41d85df843e0382be5577d248c564189bbdef95c9535dec3",
+   "t": 1797602827,
+   "meta": {
+    "professor": "Mohd Wajid",
+    "credit": "Prof. Mohd Wajid"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/ELA1112_Principles-of-Electronics-Engg/PYQs-and-Assignments/Z_Tutorial_Zener-Diode_ELA1110.pdf",
+   "s": 122180,
+   "h": "42ddd88a3c73705e39d484c8dc8ad33e4638429bd880903b36339b9c8ce3a04f",
+   "t": 1797602827,
+   "meta": {
+    "professor": "Mohd Wajid",
+    "credit": "Prof. Mohd Wajid"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/ELA1112_Principles-of-Electronics-Engg/PYQs-and-Assignments/Z_Tutorial_Diode-Circuits.pdf",
+   "s": 419711,
+   "h": "379c51020bc06e3385a2545ef195b341f11def167115e2eebd0fa12ad5faa7be",
+   "t": 1797602827,
+   "meta": {
+    "professor": "Mohd Wajid",
+    "credit": "Prof. Mohd Wajid"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/ELA1112_Principles-of-Electronics-Engg/Unit-4/Lecture-Slides_Number-Systems_2.pdf",
+   "s": 3407132,
+   "h": "1425ca349d0820cdba3d8a3c6ff445bdd12a98fd777c90a94a4d7612da273ba1",
+   "t": 1797602827,
+   "meta": {
+    "professor": "Mohd Wajid",
+    "credit": "Prof. Mohd Wajid"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/ELA1112_Principles-of-Electronics-Engg/PYQs-and-Assignments/Z_Tutorial_Number-Systems.pdf",
+   "s": 87589,
+   "h": "98ab1118d594456340e6af5f15f9c0450c2d2f12d9e84296b806d0efac8fb92f",
+   "t": 1797602827,
+   "meta": {
+    "professor": "Mohd Wajid",
+    "credit": "Prof. Mohd Wajid"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/ELA1112_Principles-of-Electronics-Engg/Syllabus/ELA1110_Old-Syllabus.pdf",
+   "s": 125677,
+   "h": "e910791d9717d477cedab3a518805b03ad4fa45303cfb90acc3b0fae2b60664f",
+   "t": 1797602827,
+   "meta": {
+    "source": "AMU website (official) — Prof. Mohd Wajid faculty profile",
+    "credit": "Prof. Mohd Wajid"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/ELA1112_Principles-of-Electronics-Engg/Unit-1/Lecture-Slides_PN-Junction-Diode.pdf",
+   "s": 372575,
+   "h": "2d2f3652f8ea1f013e1454e47949cd5415a4f09b7efd6ab11fbaf6be4c48ae1c",
+   "t": 1797602827,
+   "meta": {
+    "source": "AMU website (official) — Prof. Mohd Wajid faculty profile",
+    "credit": "Prof. Mohd Wajid"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/ELA1112_Principles-of-Electronics-Engg/Unit-2/Lecture-Slides_BJT-as-Amplifier-and-Switch.pdf",
+   "s": 515544,
+   "h": "a680dfbc6bbb74a9cee34429dc855fef3ab8fd922e9cf0c8d063a22f1de23b16",
+   "t": 1797602827,
+   "meta": {
+    "source": "AMU website (official) — Prof. Mohd Wajid faculty profile",
+    "credit": "Prof. Mohd Wajid"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/ELA1112_Principles-of-Electronics-Engg/Unit-2/Lecture-Slides_MOSFET-as-Amplifier-and-Switch.pdf",
+   "s": 614114,
+   "h": "5be2961a21fba01cd09a5f75d3beff5c5c782f64e57f80189ea468380066c26f",
+   "t": 1797602827,
+   "meta": {
+    "source": "AMU website (official) — Prof. Mohd Wajid faculty profile",
+    "credit": "Prof. Mohd Wajid"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/ELA1112_Principles-of-Electronics-Engg/Unit-1/Lecture-Slides_Zener-Diode_2.pdf",
+   "s": 1792945,
+   "h": "a7e02144cb616ba60e929ff1dbcb3557f08c4340efad86eb5be1dc1c06a33d99",
+   "t": 1797602827,
+   "meta": {
+    "source": "AMU website (official) — Prof. Mohd Wajid faculty profile",
+    "credit": "Prof. Mohd Wajid"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/ELA2112_Electronic-Devices-and-Circuits/PYQs-and-Assignments/Z_Assignment_EEL201_2019-20.pdf",
+   "s": 237081,
+   "h": "ab00024ab947d806ea42c78949ec3edcf7e89722762f9c9fed82231f4b6b3e6c",
+   "t": 1797602827,
+   "meta": {
+    "source": "AMU website (official) — Prof. Mohd Wajid faculty profile",
+    "professor": "Mohd Wajid",
+    "year": "2019-20",
+    "credit": "Prof. Mohd Wajid"
+   }
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "id": "20261218-140718-amu-electrical-engineering-dr-nidal-rafi",
+ "created": "2026-12-18T14:07:18+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Nidal Rafiuddin",
+  "note": "Study material that Dr. Nidal Rafiuddin (Department of Electrical Engineering, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/1862.pdf, https://api.amu.ac.in/storage/file/study_material/100013351.pdf, https://api.amu.ac.in/storage/file/study_material/100013354.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Tech Electrical Engineering (programme id btech-ee, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering, 6 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/_Old-Syllabus-Subjects/EEA2030_Department-of-Chemical-Engineering/Manuals/Experiment-0_EE296-Lab-Manual.pdf",
+   "s": 1281394,
+   "h": "5fc00b1d730c5384fb97d536189910b7c5e99f0ba16a05c8de15144663f99903",
+   "t": 1797602838,
+   "meta": {
+    "professor": "Nidal Rafiuddin",
+    "credit": "Dr. Nidal Rafiuddin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/EEA2022_Electrical-Technology-and-Control/Unit-4/Lecture-06_Power-Factor-Improvement.pdf",
+   "s": 268218,
+   "h": "9bc2def7b34c148aa8121ef3304bc1de150caf428c191ce14225d9d215de4252",
+   "t": 1797602838,
+   "meta": {
+    "professor": "Nidal Rafiuddin",
+    "credit": "Dr. Nidal Rafiuddin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/EEA2022_Electrical-Technology-and-Control/Unit-4/Lecture-07_Welding-Transformer.pdf",
+   "s": 184434,
+   "h": "dbd9b2137eb6f8255001a4e8b53c2c37d9b0b6e31a61b38d70372a8803eb9dd2",
+   "t": 1797602838,
+   "meta": {
+    "professor": "Nidal Rafiuddin",
+    "credit": "Dr. Nidal Rafiuddin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/EEA2022_Electrical-Technology-and-Control/Unit-4/Lecture-05_Auto-Transformer.pdf",
+   "s": 622000,
+   "h": "318c9b85e22b0f17f765f5421b16779ea47b2ecdab813b4dc66b95df702fdef8",
+   "t": 1797602838,
+   "meta": {
+    "professor": "Nidal Rafiuddin",
+    "credit": "Dr. Nidal Rafiuddin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/EEA2022_Electrical-Technology-and-Control/Syllabus/EEA2020_Old-Syllabus_Course-Outline_2.pdf",
+   "s": 54754,
+   "h": "56c203fb832dd5efde47d1a86cf63d91d2d249fd8ce47e8ebefa1088857b3077",
+   "t": 1797602838,
+   "meta": {
+    "author": "Mohd Anees",
+    "credit": "Dr. Nidal Rafiuddin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Biomedical-Engineering/_Old-Syllabus-Subjects/EEC6020_Digital-Instrumentation/Syllabus/EEA6020_Syllabus_2026-27.pdf",
+   "s": 463037,
+   "h": "63acd38d8afb6e8a67d2c39e6a40f0892ab74edccd13232a502a57f08764b9d8",
+   "t": 1797602838,
+   "meta": {
+    "professor": "Nidal Rafiuddin",
+    "year": "2026-27",
+    "credit": "Dr. Nidal Rafiuddin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Biomedical-Engineering/_Old-Syllabus-Subjects/EEC6020_Digital-Instrumentation/Unit-4/Lecture-Slides_Display-Devices.pdf",
+   "s": 897896,
+   "h": "8fc6f885786fd5d9290f5cc3555aadb849250e60ed5cd17c69c337907388e232",
+   "t": 1797602838,
+   "meta": {
+    "professor": "Nidal Rafiuddin",
+    "credit": "Dr. Nidal Rafiuddin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/EEA1112_Principles-of-Electrical-Engg/Unit-2/Lecture-Slides_Unit-2_Magnetic-Circuits.pdf",
+   "s": 5091305,
+   "h": "ad569c354b27bc7dfd1ae0fb641b5e73350b7e42279591c648553ea8a3e40f9a",
+   "t": 1797602838,
+   "meta": {
+    "professor": "Nidal Rafiuddin",
+    "credit": "Dr. Nidal Rafiuddin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3122-AEC3122_Machinery-Dynamics/Unit-2/Class-Notes_James-Watt-Flyball-Governor.pdf",
+   "s": 178099,
+   "h": "857c1735794dc0ea406afcca7189c25505d49eaf78bbfe7caf920e1efd8a0eb5",
+   "t": 1797602838,
+   "meta": {
+    "credit": "Dr. Nidal Rafiuddin"
+   }
+  }
+ ]
+}

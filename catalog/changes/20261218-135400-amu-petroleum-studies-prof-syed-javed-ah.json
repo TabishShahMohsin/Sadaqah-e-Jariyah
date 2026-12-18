@@ -1,0 +1,108 @@
+{
+ "id": "20261218-135400-amu-petroleum-studies-prof-syed-javed-ah",
+ "created": "2026-12-18T13:54:00+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Prof. Syed Javed Ahmad Rizvi",
+  "note": "Study material that Prof. Syed Javed Ahmad Rizvi (Department of Petroleum Studies, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/99991446.pdf, https://api.amu.ac.in/storage/file/study_material/96795807_3307.pdf, https://api.amu.ac.in/storage/file/study_material/1568700488_3307.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Tech Chemical Technology (Refining & Petrochemicals) (programme id btech-pk, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Technology, 6 semesters); M.Tech Petroleum Processing & Petrochemical Engineering (programme id mtech-petro, folder Faculty-of-Engineering-and-Technology/MTech/Chemical-Technology, 4 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Technology/Sem7/PKC4952_Polymer-Lab/Manuals/Lab-Manual_Polymers-and-Composite-Materials.pdf",
+   "s": 1802854,
+   "h": "ad4af3a04a4ac265c288607ed085e755bb0368cd3f0ef4059cc967bf30414f46",
+   "t": 1797602040,
+   "meta": {
+    "professor": "Syed Javed Rizvi",
+    "credit": "Prof. Syed Javed Ahmad Rizvi"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Technology/Sem6/PKC3242_Polymer-Science-and-Technology/Unit-1/Class-Notes_Unit-1_PKC4070.pdf",
+   "s": 69526679,
+   "h": "c2966ee9ec5fedcb58213e6c74e812f37ca8a9bb07e086d5904a92ba15ac2f6d",
+   "t": 1797602040,
+   "meta": {
+    "credit": "Prof. Syed Javed Ahmad Rizvi"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Technology/Sem6/PKC3242_Polymer-Science-and-Technology/Unit-2/Class-Notes_Unit-2_PKC4070.pdf",
+   "s": 5523689,
+   "h": "6ebbd102fea4b98ebcb45c4167ebbe1c6775f75b2c9b0ea9eda04d1d0b9cb92e",
+   "t": 1797602040,
+   "meta": {
+    "credit": "Prof. Syed Javed Ahmad Rizvi"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Technology/Sem6/PKC3242_Polymer-Science-and-Technology/Unit-3/Class-Notes_Unit-3_PKC4070.pdf",
+   "s": 7253833,
+   "h": "caacf788fa58fa7e79e4fa91affcf5ce6dc3c9a00f0616e1f4ad3b32040e34e8",
+   "t": 1797602040,
+   "meta": {
+    "credit": "Prof. Syed Javed Ahmad Rizvi"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Technology/Sem6/PKC3242_Polymer-Science-and-Technology/Unit-4/Class-Notes_Unit-4_PKC4070.pdf",
+   "s": 12313741,
+   "h": "a754070cb4c3e49fc80c6ddb13b32579c5b00e03cb6280cf8ee4dc6b8890c263",
+   "t": 1797602040,
+   "meta": {
+    "credit": "Prof. Syed Javed Ahmad Rizvi"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Chemical-Technology/Electives/PKE6170_Polymers-and-Composites/Unit-1/Lecture-Slides_Unit-1_Basic-Concepts-of-Polymers.pdf",
+   "s": 2504021,
+   "h": "5a59f4fc1413e8a951870a6b2da547a18a50f5a30aea5d06acdf91bc5982b8ee",
+   "t": 1797602040,
+   "meta": {
+    "professor": "Syed Javed Rizvi",
+    "credit": "Prof. Syed Javed Ahmad Rizvi"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Chemical-Technology/Electives/PKE6170_Polymers-and-Composites/Unit-2/Class-Notes_Unit-2_Mechanical-Properties.pdf",
+   "s": 31879963,
+   "h": "ee96a8d2990e07dd8fcea81ed71deaaafe9b9f9b56cfc654ca6082270baff116",
+   "t": 1797602040,
+   "meta": {
+    "professor": "Syed Javed Rizvi",
+    "credit": "Prof. Syed Javed Ahmad Rizvi"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Chemical-Technology/Electives/PKE6170_Polymers-and-Composites/Unit-3/Class-Notes_Unit-3_Micromechanical-Behaviour-of-Lamina.pdf",
+   "s": 13943698,
+   "h": "bfeb54fb3bcab9a86ecf5c3b92f22a42711ede6b955b726ed613826dc159ef53",
+   "t": 1797602040,
+   "meta": {
+    "professor": "Syed Javed Rizvi",
+    "credit": "Prof. Syed Javed Ahmad Rizvi"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Chemical-Technology/Electives/PKE6170_Polymers-and-Composites/Unit-4/Class-Notes_Unit-4_Macromechanical-Behaviour-of-Lamina.pdf",
+   "s": 23367463,
+   "h": "e59156fde257769641f3bd0f9e9a7ba02bcca6f4b17187d298b390aee63d5c60",
+   "t": 1797602040,
+   "meta": {
+    "professor": "Syed Javed Rizvi",
+    "credit": "Prof. Syed Javed Ahmad Rizvi"
+   }
+  }
+ ]
+}

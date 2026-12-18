@@ -1,0 +1,68 @@
+{
+ "id": "20261218-140717-amu-electrical-engineering-dr-mohd-anas-",
+ "created": "2026-12-18T14:07:17+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Mohd Anas Anees",
+  "note": "Study material that Dr. Mohd Anas Anees (Department of Electrical Engineering, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/6702.pdf, https://api.amu.ac.in/storage/file/study_material/1369.pdf, https://api.amu.ac.in/storage/file/study_material/6390.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Tech Electrical Engineering (programme id btech-ee, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering, 6 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/EEA1112_Principles-of-Electrical-Engg/Unit-3/Lecture-Slides_Induction-Motors_2.pdf",
+   "s": 3634628,
+   "h": "6d759763ceae2c118da67a03265377a44d85f4adc42a33bb1b82c86eae4afbdd",
+   "t": 1797602837,
+   "meta": {
+    "professor": "Mohd Anas Anees",
+    "credit": "Dr. Mohd Anas Anees"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/EEA1112_Principles-of-Electrical-Engg/Unit-3/Lecture-Slides_Synchronous-and-Special-Machines.pdf",
+   "s": 2122934,
+   "h": "17378bbdfcf8dfb7cd8a1a28fd5bc4f3ecab04e5dfdbe311f652a3073f9370bf",
+   "t": 1797602837,
+   "meta": {
+    "professor": "Mohd Anas Anees",
+    "credit": "Dr. Mohd Anas Anees"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem4/EEC2312_Power-System-Engineering/Unit-4/Lecture-Slides_Transmission-Lines-and-Cables.pdf",
+   "s": 1752048,
+   "h": "d813305adb328e583607b71bfb5c5e7eb65705ed69ca91fbd1991433febbcfe3",
+   "t": 1797602837,
+   "meta": {
+    "professor": "Mohd Anas Anees",
+    "credit": "Dr. Mohd Anas Anees"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem6/EEC3322_Electrical-Power-Generation-and-Utilization/Unit-4/Lecture-Slides_Unit-5_Distribution-and-Utilization.pdf",
+   "s": 859475,
+   "h": "c8bf1c698749bb93b80dcb1fc39a990ec1a54afa8d689aa0fde1b66f3386c3b8",
+   "t": 1797602837,
+   "meta": {
+    "professor": "Mohd Anas Anees",
+    "credit": "Dr. Mohd Anas Anees"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem7/EEC4412_Control-Systems/Unit-1/Z_Tutorial-1_2015-16.pdf",
+   "s": 86243,
+   "h": "c6b144e5884fbc6ef7a6ac3b6dc635ce0ffb29a781a7e79d2243da14d0d0578d",
+   "t": 1797602837,
+   "meta": {
+    "professor": "Mohd Anas Anees",
+    "credit": "Dr. Mohd Anas Anees"
+   }
+  }
+ ]
+}

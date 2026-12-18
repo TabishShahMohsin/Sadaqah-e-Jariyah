@@ -1,0 +1,42 @@
+{
+ "id": "20261218-141204-dedup",
+ "created": "2026-12-18T14:12:04+00:00",
+ "source": {
+  "kind": "dedup",
+  "by": "maintainer",
+  "note": "duplicates within a course after the Engineering faculty scrape, merged with tools/dupes.py"
+ },
+ "ops": [
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Civil-Engineering/Sem6/PCE690C_Geotechnical-Engineering-Lab/Manuals/Experiment-1_Sieve-Analysis.pdf",
+   "meta": {
+    "credit": "Mr. Mazhar Ali, Mr. Mohammad Israil",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/Diploma/Civil-Engineering/Sem6/PCE690C_Geotechnical-Engineering-Lab/Manuals/Experiment-1_Sieve-Analysis_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Civil-Engineering/Sem6/PCE690C_Geotechnical-Engineering-Lab/Manuals/Experiment-1_Sieve-Analysis_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/Diploma/Civil-Engineering/Sem6/PCE690C_Geotechnical-Engineering-Lab/Manuals/Experiment-1_Sieve-Analysis.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/Sem6/PEE604C_Electrical-Power-System/Unit-3/Notes_Insulator-String-Voltage-Distribution_Problems.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/Sem6/PEE604C_Electrical-Power-System/Unit-3/Class-Notes_Improving-Voltage-Distribution.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/Sem6/PEE604C_Electrical-Power-System/Unit-3/Class-Notes_Improving-Voltage-Distribution.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/Sem6/PEE604C_Electrical-Power-System/Unit-3/Notes_Insulator-String-Voltage-Distribution_Problems.pdf"
+  }
+ ]
+}

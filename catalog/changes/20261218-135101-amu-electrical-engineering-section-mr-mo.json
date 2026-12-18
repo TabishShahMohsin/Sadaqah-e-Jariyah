@@ -1,0 +1,269 @@
+{
+ "id": "20261218-135101-amu-electrical-engineering-section-mr-mo",
+ "created": "2026-12-18T13:51:01+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Mr. Mohd. Umar Rehman",
+  "note": "Study material that Mr. Mohd. Umar Rehman (Department of Electrical Engineering Section, AMU) posted on their faculty profile on amu.ac.in. File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS SECTION'S PROGRAMMES ON THE SITE: Diploma Electrical Engineering (programme id dip-ee, folder Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering, 6 semesters); Diploma Electrical & Instrumentation Engineering (programme id dip-ei, folder Faculty-of-Engineering-and-Technology/Diploma/Electrical-Instrumentation-Engineering, 6 semesters); Diploma Electronics & Communication Engineering (programme id dip-ec, folder Faculty-of-Engineering-and-Technology/Diploma/Electronics-Communication-Engineering, 6 semesters); Diploma Computer Science & Engineering (programme id dip-cs, folder Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering, 6 semesters). This is a section of AMU's University Polytechnic (or Women's Polytechnic): it teaches the three-year Diploma in Engineering, whose courses are under Faculty-of-Engineering-and-Technology/Diploma/<Branch>/Sem<n>/ (shared science and humanities courses in Diploma/Shared-Courses or Diploma/Womens-Shared-Courses). Current course codes start with P (University Polytechnic, e.g. PME601C) or W (Women's Polytechnic, e.g. WEL603C); the first digit is the semester. Older diploma codes (BME-605, BCE-403, BLC-501, WLE-205, WIT-102 ...) are the previous scheme: place such material in today's diploma course that teaches the same topic. Many of these teachers also teach B.E. (Evening) or B.Tech courses (codes like MEH3450, MEC6270, ELA2110): those files go to the B.Tech/B.E. course, not the diploma. Architecture and Interior Design diploma courses are not on the site yet: decide review for them. If no current course covers the topic, decide review. Published papers, theses and the teacher's own research are rejected; marks, attendance, seating plans, timetables and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem6/EEC3922_Power-System-and-High-Voltage-Lab/Manuals/Lab-Manual_Power-System-and-High-Voltage-Lab_2022-23.pdf",
+   "s": 1877904,
+   "h": "cb16d99b359b69882342d18bc6602cc72602a155cf9330792307f94afacca7e8",
+   "t": 1797601861,
+   "meta": {
+    "author": "Aslam, Umar",
+    "year": "2022-23",
+    "credit": "Mr. Mohd. Umar Rehman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3932_Instrumentation-Lab/Manuals/Lab-Manual_Measurement-Lab_2022-23.pdf",
+   "s": 1107902,
+   "h": "3bdc1dacdf7cb3bfe85deef1239b15d9c64895563342b5c5702da03cb26500e5",
+   "t": 1797601861,
+   "meta": {
+    "author": "Aslam, Sagir Ahmad, Mohd. Umar Rehman",
+    "year": "2022-23",
+    "credit": "Mr. Mohd. Umar Rehman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem6/EEC3922_Power-System-and-High-Voltage-Lab/Records/Z_Template_EEEC3920-Lab-Cover-Pages_2022-23.pdf",
+   "s": 186641,
+   "h": "145b06036d96fdbdb1a6df02a07bae618a7981b743fe6bfc8484afe0ee345ae4",
+   "t": 1797601861,
+   "meta": {
+    "year": "2022-23",
+    "credit": "Mr. Mohd. Umar Rehman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/Sem1/PEE101C_Electrical-Engineering/Syllabus/PEE101C_Syllabus_2022-23.pdf",
+   "s": 88345,
+   "h": "9b93e28a8b95844735484c894e24cd247b0a23b13159fe10d835efb0c8761319",
+   "t": 1797601861,
+   "meta": {
+    "professor": "Mohd. Umar Rehman",
+    "year": "2022-23",
+    "credit": "Mr. Mohd. Umar Rehman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/Sem1/PEE101C_Electrical-Engineering/Unit-1/Class-Notes_Unit-1_DC-Fundamentals-and-Circuits.pdf",
+   "s": 822263,
+   "h": "2b409ad5f4862c881fd62cf8df8707982c452520c8ff378877f508a2471f7a48",
+   "t": 1797601861,
+   "meta": {
+    "professor": "Mohd. Umar Rehman",
+    "credit": "Mr. Mohd. Umar Rehman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/Sem1/PEE101C_Electrical-Engineering/Unit-2/Class-Notes_Unit-2_Magnetism-EMI-and-Magnetic-Circuits.pdf",
+   "s": 1063970,
+   "h": "fb7413377c936f1c23ef3f6c32f13c928fff1b0cefdc89e1fc04fced5307c81c",
+   "t": 1797601861,
+   "meta": {
+    "professor": "Mohd. Umar Rehman",
+    "credit": "Mr. Mohd. Umar Rehman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/Sem1/PEE101C_Electrical-Engineering/Unit-3/Class-Notes_Unit-3_Alternating-Current-Fundamentals.pdf",
+   "s": 1124833,
+   "h": "59307c8b5b8267d553f98a50122899effe7c35abceb0c70824bbc72fbd7ddf86",
+   "t": 1797601861,
+   "meta": {
+    "professor": "Mohd. Umar Rehman",
+    "credit": "Mr. Mohd. Umar Rehman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/Sem1/PEE101C_Electrical-Engineering/Unit-4/Class-Notes_Unit-4_Single-Phase-and-Three-Phase-AC-Circuits.pdf",
+   "s": 928793,
+   "h": "c735c58d8698dcc91c28b23147fdacc9291273324096edf92027853e54aa6a49",
+   "t": 1797601861,
+   "meta": {
+    "professor": "Mohd. Umar Rehman",
+    "credit": "Mr. Mohd. Umar Rehman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Shared-Courses/PEE102A_Fundamental-of-Electrical-Engineering/Syllabus/PEE102A_Syllabus.pdf",
+   "s": 72264,
+   "h": "dec88a6f6dc246cd25c45a82667f6c0756fb7478b0f9683207e8832dd292157f",
+   "t": 1797601861,
+   "meta": {
+    "professor": "Mohd. Umar Rehman",
+    "credit": "Mr. Mohd. Umar Rehman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Shared-Courses/PEE102A_Fundamental-of-Electrical-Engineering/Unit-1/Class-Notes_Unit-1_Electricity-and-Magnetism.pdf",
+   "s": 822907,
+   "h": "5e363036b665e38d32b8fca177fb0c144f7bd29f043187805271576a37593f8c",
+   "t": 1797601861,
+   "meta": {
+    "professor": "Mohd. Umar Rehman",
+    "credit": "Mr. Mohd. Umar Rehman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Shared-Courses/PEE102A_Fundamental-of-Electrical-Engineering/Unit-2/Class-Notes_Unit-2_Electromagnetic-Induction-and-Alternating-Current.pdf",
+   "s": 844822,
+   "h": "d1840b7fde423ef79428ced1411420e47aa8ee6aff9d1084805c0be896933a52",
+   "t": 1797601861,
+   "meta": {
+    "professor": "Mohd. Umar Rehman",
+    "credit": "Mr. Mohd. Umar Rehman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Shared-Courses/PEE102A_Fundamental-of-Electrical-Engineering/Unit-3/Notes_Unit-3_Electrical-Machines.pdf",
+   "s": 5171524,
+   "h": "b331ebea9944ac50b4f6549f0877e40750f1c23ad6453637e4a70766cc79f872",
+   "t": 1797601861,
+   "meta": {
+    "professor": "Mohd. Umar Rehman",
+    "credit": "Mr. Mohd. Umar Rehman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Shared-Courses/PEE102A_Fundamental-of-Electrical-Engineering/Unit-4/Notes_Unit-4_Electrical-Measurements-and-Instruments.pdf",
+   "s": 557172,
+   "h": "4d348cd23e7cc987ba7d7e2f35e6d4fa230845dc4302a5b41f9e878d79e83564",
+   "t": 1797601861,
+   "meta": {
+    "professor": "Mohd. Umar Rehman",
+    "credit": "Mr. Mohd. Umar Rehman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/Sem1/PEE191C_Electrical-Engineering-Lab-I/Manuals/Records_Cover-Pages_Lab-I.pdf",
+   "s": 272109,
+   "h": "994002ba17fa05c16f69c71b0e4492e193c1d55cd54c741da797f0ce5cdbff5a",
+   "t": 1797601861,
+   "meta": {
+    "professor": "Mohd. Umar Rehman",
+    "credit": "Mr. Mohd. Umar Rehman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/Sem4/PEE402C_Renewable-Energy-Systems/Unit-1/Notes_Unit-1_Introduction.pdf",
+   "s": 1475646,
+   "h": "ff60bc3cf199dabbd4f587880fc3ad50079488921fd043a000c4def1525ab6c3",
+   "t": 1797601861,
+   "meta": {
+    "professor": "Mohd. Umar Rehman",
+    "credit": "Mr. Mohd. Umar Rehman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Shared-Courses/PEE495A_Electronics-and-Control-Lab/Manuals/Lab-Manual_Electronics-and-Control-Lab.pdf",
+   "s": 2939373,
+   "h": "7c8dcf91b2f48b34846c0c1189a7a3199499068f3769e13ca1a98640e152276b",
+   "t": 1797601861,
+   "meta": {
+    "professor": "Mohd. Umar Rehman",
+    "credit": "Mr. Mohd. Umar Rehman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Instrumentation-Engineering/Sem6/PEI601C_Advanced-Electronic-Instrumentation/Unit-1/Lecture-Slides_Unit-1.pdf",
+   "s": 2725701,
+   "h": "883de99de8c119bc5bf3b6eec513f4b1fde9b8b505ec7ac83bf136c94712e7be",
+   "t": 1797601861,
+   "meta": {
+    "professor": "Mohd. Umar Rehman",
+    "credit": "Mr. Mohd. Umar Rehman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Instrumentation-Engineering/Sem6/PEI601C_Advanced-Electronic-Instrumentation/Unit-2/Lecture-14_Display-Devices-and-Recorders.pdf",
+   "s": 1717866,
+   "h": "b297d7804b1dd0bb8e34a722d529b2b3340b11033c9c0d4a933a7bf00ed92459",
+   "t": 1797601861,
+   "meta": {
+    "professor": "Mohd. Umar Rehman",
+    "credit": "Mr. Mohd. Umar Rehman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Instrumentation-Engineering/Sem6/PEI601C_Advanced-Electronic-Instrumentation/Unit-3/Lecture-19_Miscellaneous-Instruments.pdf",
+   "s": 1068863,
+   "h": "696c748500aeb0114f6340350a85d3e47f72da72f2c83b6e13879ba3cacdcb47",
+   "t": 1797601861,
+   "meta": {
+    "professor": "Mohd. Umar Rehman",
+    "credit": "Mr. Mohd. Umar Rehman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Instrumentation-Engineering/Sem6/PEI601C_Advanced-Electronic-Instrumentation/Unit-4/Lecture-23_Recent-Developments-in-Instrumentation.pdf",
+   "s": 1832069,
+   "h": "cf962d177d1aa066ca6f9b0648de18f67174e36841e42d426710cea5d26d150f",
+   "t": 1797601861,
+   "meta": {
+    "professor": "Mohd. Umar Rehman",
+    "credit": "Mr. Mohd. Umar Rehman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/Sem1/PEE101C_Electrical-Engineering/PYQs-and-Assignments/Z_Tutorial-1_2025-26_Tutorial-Problems.pdf",
+   "s": 1022249,
+   "h": "f47c5c4689938dca6606661df7a3a5b4c7be429b3d9be756801442bf3e0f4f55",
+   "t": 1797601861,
+   "meta": {
+    "professor": "Mohd. Umar Rehman",
+    "credit": "Mr. Mohd. Umar Rehman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/Sem1/PEE101C_Electrical-Engineering/Books-and-Resources/Links_Online-Learning-Resources_2025-26.pdf",
+   "s": 97789,
+   "h": "9106119642ccf8aef1eb0acda7524c47a0df5c6914b93b3d901371fe5e55bb25",
+   "t": 1797601861,
+   "meta": {
+    "professor": "Mohd. Umar Rehman",
+    "credit": "Mr. Mohd. Umar Rehman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Shared-Courses/PEE102A_Fundamental-of-Electrical-Engineering/PYQs-and-Assignments/Mid-Sem-1_2026-27_Solution.pdf",
+   "s": 94431,
+   "h": "87ffc7d914c3e036b37e45dcd9cf2558a6ce0ae94aa6e453e30ba3e59f7d57c0",
+   "t": 1797601861,
+   "meta": {
+    "professor": "Mohd. Umar Rehman",
+    "credit": "Mr. Mohd. Umar Rehman"
+   }
+  }
+ ]
+}

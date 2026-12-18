@@ -1,0 +1,265 @@
+{
+ "id": "20261218-135047-amu-electrical-engineering-section-dr-sa",
+ "created": "2026-12-18T13:50:47+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Salim Istyaq",
+  "note": "Study material that Dr. Salim Istyaq (Department of Electrical Engineering Section, AMU) posted on their faculty profile on amu.ac.in. File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS SECTION'S PROGRAMMES ON THE SITE: Diploma Electrical Engineering (programme id dip-ee, folder Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering, 6 semesters); Diploma Electrical & Instrumentation Engineering (programme id dip-ei, folder Faculty-of-Engineering-and-Technology/Diploma/Electrical-Instrumentation-Engineering, 6 semesters); Diploma Electronics & Communication Engineering (programme id dip-ec, folder Faculty-of-Engineering-and-Technology/Diploma/Electronics-Communication-Engineering, 6 semesters); Diploma Computer Science & Engineering (programme id dip-cs, folder Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering, 6 semesters). This is a section of AMU's University Polytechnic (or Women's Polytechnic): it teaches the three-year Diploma in Engineering, whose courses are under Faculty-of-Engineering-and-Technology/Diploma/<Branch>/Sem<n>/ (shared science and humanities courses in Diploma/Shared-Courses or Diploma/Womens-Shared-Courses). Current course codes start with P (University Polytechnic, e.g. PME601C) or W (Women's Polytechnic, e.g. WEL603C); the first digit is the semester. Older diploma codes (BME-605, BCE-403, BLC-501, WLE-205, WIT-102 ...) are the previous scheme: place such material in today's diploma course that teaches the same topic. Many of these teachers also teach B.E. (Evening) or B.Tech courses (codes like MEH3450, MEC6270, ELA2110): those files go to the B.Tech/B.E. course, not the diploma. Architecture and Interior Design diploma courses are not on the site yet: decide review for them. If no current course covers the topic, decide review. Published papers, theses and the teacher's own research are rejected; marks, attendance, seating plans, timetables and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem6/PCO604C_Operating-System/PYQs-and-Assignments/Z_Assignment_2019-20_BLC-604.pdf",
+   "s": 86953,
+   "h": "a5d15188d276a8c2bf22059be430f4ac599aa18426d43ed3896f5dcf84cc809d",
+   "t": 1797601847,
+   "meta": {
+    "professor": "Salim Istyaq",
+    "year": "2019-20",
+    "credit": "Dr. Salim Istyaq"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem6/PCO602C_Software-Engineering/PYQs-and-Assignments/Z_Assignment_2019-20_BLC-602.pdf",
+   "s": 110383,
+   "h": "9595959e58ff573817f31c11c6b4490dacfcfd768269fdc1a078ad5c4dc6b641",
+   "t": 1797601847,
+   "meta": {
+    "professor": "Salim Istyaq",
+    "year": "2019-20",
+    "credit": "Dr. Salim Istyaq"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem5/PCO501C_Computer-Graphics/Unit-1/Lecture-Slides_Unit-1-Computer-Graphics.pdf",
+   "s": 1760963,
+   "h": "ec2b64a488ad5460279617539d1728cc3a2c241c17194228ef2a582e4f0e74ee",
+   "t": 1797601847,
+   "meta": {
+    "professor": "Salim Istyaq",
+    "credit": "Dr. Salim Istyaq"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem5/PCO501C_Computer-Graphics/Unit-4/Lecture-Slides_Unit-4-Windowing-and-Clipping.pdf",
+   "s": 922422,
+   "h": "0d7aa5d8e13dfe5d08135eb3825a0254748599aad29bdfdd7dbb9344f9586a67",
+   "t": 1797601847,
+   "meta": {
+    "professor": "Salim Istyaq",
+    "credit": "Dr. Salim Istyaq"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem5/PCO501C_Computer-Graphics/Unit-2/Class-Notes_Unit-2_2020-21.pdf",
+   "s": 238742,
+   "h": "c6227f563aff6d49827001d1ee1adbf2ee2e51d14cc3a0ad16ab0984eb31ad2e",
+   "t": 1797601847,
+   "meta": {
+    "professor": "Salim Istyaq",
+    "year": "2020-21",
+    "credit": "Dr. Salim Istyaq"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem5/PCO501C_Computer-Graphics/Unit-3/Class-Notes_Unit-3_2020-21.pdf",
+   "s": 268047,
+   "h": "2d1d1c3195665afb9b11a0f8d2133f1abbd69cbe4f994acb2bc8b53d92d7a5e3",
+   "t": 1797601847,
+   "meta": {
+    "year": "2020-21",
+    "credit": "Dr. Salim Istyaq"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem5/PCO501C_Computer-Graphics/Unit-1/Lecture-01_Introduction-and-Classification-of-Computer-Graphics.pdf",
+   "s": 2685815,
+   "h": "9d0904bc3d18c6e7c76ed7910f8de6c1b0ebbdabbaef80df288a3bff1eb1d158",
+   "t": 1797601847,
+   "meta": {
+    "professor": "Salim Istyaq",
+    "year": "2020-21",
+    "credit": "Dr. Salim Istyaq"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem5/PCO501C_Computer-Graphics/Unit-1/Lecture-02_Applications-of-Computer-Graphics.pdf",
+   "s": 1465880,
+   "h": "b4d789f29102f9826b5c13632904ac5fb4c9c74920d86532bda11fe86bb17cc3",
+   "t": 1797601847,
+   "meta": {
+    "professor": "Salim Istyaq",
+    "year": "2020-21",
+    "credit": "Dr. Salim Istyaq"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem5/PCO502C_Compiler-Design/Unit-1/Lecture-01_Introduction-to-Compilers-and-Lexical-Analysis.pdf",
+   "s": 140810,
+   "h": "cca5959d517ddb76ca25fd6fcb5bfaf84540cb2904afb3b6da9f0f790d447dda",
+   "t": 1797601847,
+   "meta": {
+    "professor": "Salim Istyaq",
+    "year": "2020-21",
+    "credit": "Dr. Salim Istyaq"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem5/PCO502C_Compiler-Design/Unit-2/Class-Notes_Unit-2_Lexical-Analyzer_2020-21.pdf",
+   "s": 67826,
+   "h": "843e5e4be296bcb6a3a59966888be435a43a4339fdd5d41c283940ad186a6032",
+   "t": 1797601847,
+   "meta": {
+    "year": "2020-21",
+    "credit": "Dr. Salim Istyaq"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem5/PCO502C_Compiler-Design/Unit-1/Lecture-02_The-Scanner-and-The-Parser.pdf",
+   "s": 238962,
+   "h": "bce9be1b8128b80ec32c72357a36752017478e2269dccb400da0d57e9aff350b",
+   "t": 1797601847,
+   "meta": {
+    "professor": "Salim Istyaq",
+    "year": "2020-21",
+    "credit": "Dr. Salim Istyaq"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem5/PCO501C_Computer-Graphics/Unit-1/Class-Notes_Unit-1_2020-21.pdf",
+   "s": 155172,
+   "h": "ee16120d9d04f0dda31ea941bfea0ac768ec8926179b94b63f2688f4d98c20ec",
+   "t": 1797601847,
+   "meta": {
+    "professor": "Salim Istyaq",
+    "year": "2020-21",
+    "credit": "Dr. Salim Istyaq"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem6/PCO602C_Software-Engineering/Unit-2/Notes_Unit-2_System-Requirement-Analysis.pdf",
+   "s": 498181,
+   "h": "5454aa95b933b621142a7e6f2f03b40319eca4d36744d7ef23f346cf2f59a0e7",
+   "t": 1797601847,
+   "meta": {
+    "professor": "Salim Istyaq",
+    "credit": "Dr. Salim Istyaq"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem5/PCO501C_Computer-Graphics/Complete-Notes/Notes_Computer-Graphics_BLC-501.pdf",
+   "s": 540953,
+   "h": "88cc08b8f8bb5ef2babafd35ad2499dbde5837dcd10f313289bb55d82e558b97",
+   "t": 1797601847,
+   "meta": {
+    "professor": "Salim Istyaq",
+    "credit": "Dr. Salim Istyaq"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem5/PCO502C_Compiler-Design/Complete-Notes/Notes_Compiler-Design_BLC-502.pdf",
+   "s": 412128,
+   "h": "c1354b029bc5d4d174aead03530b01ccd979257a476b979279299d56dde4db22",
+   "t": 1797601847,
+   "meta": {
+    "professor": "Salim Istyaq",
+    "credit": "Dr. Salim Istyaq"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem5/PCO502C_Compiler-Design/Unit-1/Notes_Unit-1_2020-21.pdf",
+   "s": 99411,
+   "h": "e2216d8c492f0cc71db87f6696662bdfa1fec75acbb08461f63e725ec8775c85",
+   "t": 1797601847,
+   "meta": {
+    "professor": "Salim Istyaq",
+    "year": "2020-21",
+    "credit": "Dr. Salim Istyaq"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem6/PCO602C_Software-Engineering/Unit-2/Lecture-Slides_Software-Cost-Estimation_2019-20.pdf",
+   "s": 566385,
+   "h": "7182384d623f56fc0f1a9ab2602564af9d5cba8807616f39fb0bef489f5a8850",
+   "t": 1797601847,
+   "meta": {
+    "professor": "Salim Istyaq",
+    "year": "2019-20",
+    "credit": "Dr. Salim Istyaq"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem6/PCO602C_Software-Engineering/Unit-3/Lecture-Slides_Software-Design_2019-20.pdf",
+   "s": 646244,
+   "h": "dbf48bbfe72b6945d3c76d4ef31b59eb721ebabf2b296ae514e186facef34939",
+   "t": 1797601847,
+   "meta": {
+    "professor": "Salim Istyaq",
+    "year": "2019-20",
+    "credit": "Dr. Salim Istyaq"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem5/PCO501C_Computer-Graphics/Syllabus/BLC-501_Old-Syllabus.pdf",
+   "s": 17064,
+   "h": "e71dc84054115ce92f35b8bde452200fa40c5ea99cd12c90981e3c0fb28f4dc3",
+   "t": 1797601847,
+   "meta": {
+    "credit": "Dr. Salim Istyaq"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem5/PCO502C_Compiler-Design/Syllabus/BLC-502_Old-Syllabus.pdf",
+   "s": 10013,
+   "h": "9a4a7f51f5d289cf08d67866feabfa31f5b5e2679a58cc4c54522f9646aa6d60",
+   "t": 1797601847,
+   "meta": {
+    "professor": "Salim Istyaq",
+    "credit": "Dr. Salim Istyaq"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem6/PCO602C_Software-Engineering/Syllabus/BLC-602_Old-Syllabus.pdf",
+   "s": 10630,
+   "h": "56b20fe42d1ad18d028481a7bd5909c588145e97d529636243d4f78e642e2b1f",
+   "t": 1797601847,
+   "meta": {
+    "professor": "Salim Istyaq",
+    "credit": "Dr. Salim Istyaq"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem6/PCO604C_Operating-System/Syllabus/BLC-604_Old-Syllabus.pdf",
+   "s": 16363,
+   "h": "589b429967e2698f59e3b8e04d1b85c2c94df9b81b45f2131be673fb8577e9d4",
+   "t": 1797601847,
+   "meta": {
+    "professor": "Salim Istyaq",
+    "credit": "Dr. Salim Istyaq"
+   }
+  }
+ ]
+}

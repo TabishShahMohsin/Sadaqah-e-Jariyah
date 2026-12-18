@@ -1,0 +1,120 @@
+{
+ "id": "20261218-140714-amu-electrical-engineering-dr-m-saad-bin",
+ "created": "2026-12-18T14:07:14+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. M Saad Bin Arif",
+  "note": "Study material that Dr. M Saad Bin Arif (Department of Electrical Engineering, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/100009433.pdf, https://api.amu.ac.in/storage/file/study_material/2476.Tech. Mech.pdf, https://api.amu.ac.in/storage/file/study_material/100007210.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Tech Electrical Engineering (programme id btech-ee, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering, 6 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/EEA1112_Principles-of-Electrical-Engg/Unit-3/Notes_Green-Energy-Solar-Photovoltaic-Energy-System.pdf",
+   "s": 452043,
+   "h": "702a8464e3a208b36df25eb952fd7fb0c1db27aaf6c3446873d785b21ad33aad",
+   "t": 1797602834,
+   "meta": {
+    "professor": "M Saad Bin Arif",
+    "credit": "Dr. M Saad Bin Arif"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/EEA2022_Electrical-Technology-and-Control/PYQs-and-Assignments/Z_Tutorial-1_EE204_DC-Motors.pdf",
+   "s": 272348,
+   "h": "f18bae4e82ef103f122c44ecca33c0bf060872bd90f8bdefa4fb3e3a21df600e",
+   "t": 1797602834,
+   "meta": {
+    "credit": "Dr. M Saad Bin Arif"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/EEA1112_Principles-of-Electrical-Engg/Unit-2/Lecture-Slides_Unit-2-Magnetic-Circuits-Basic-Definitions-and-Magnetization.pdf",
+   "s": 822604,
+   "h": "8f101f46eabfe0d46edfec77a6fc08b9a190d6c40fe4b15de118f35ef0984f1e",
+   "t": 1797602834,
+   "meta": {
+    "professor": "M Saad Bin Arif",
+    "credit": "Dr. M Saad Bin Arif"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/EEA1112_Principles-of-Electrical-Engg/Unit-1/Z_Tutorial-1_Unit-1_Network-Theorems.pdf",
+   "s": 843549,
+   "h": "455f1215b8871d3ad68b1f0726626285b7231778f6c3b1bec137fb8fef79b450",
+   "t": 1797602834,
+   "meta": {
+    "credit": "Dr. M Saad Bin Arif"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/EEA2022_Electrical-Technology-and-Control/Unit-2/Class-Notes_Unit-2_DC-Motors_2019-20.pdf",
+   "s": 43791,
+   "h": "4c246326b562b23611a1e6b3927c6dac7bafd90203204a3eb161c99cc212049f",
+   "t": 1797602834,
+   "meta": {
+    "professor": "M Saad Bin Arif",
+    "year": "2019-20",
+    "credit": "Dr. M Saad Bin Arif"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/EEA2022_Electrical-Technology-and-Control/Unit-2/Lecture-Slides_Unit-2_DC-Motors-Part-B.pdf",
+   "s": 1670417,
+   "h": "cb18ae923e024067cf4d9ca40d20bcac2136e08df323353abb22e1c1d9a55987",
+   "t": 1797602834,
+   "meta": {
+    "professor": "M Saad Bin Arif",
+    "credit": "Dr. M Saad Bin Arif"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/EEA2022_Electrical-Technology-and-Control/Unit-3/Lecture-Slides_Three-Phase-Induction-Motor-Introduction-and-Working-Principle.pdf",
+   "s": 657737,
+   "h": "294f7e6c992009e481ddaba1fa5679816b5e43a6a3d6073d51bf9c44e7cef49d",
+   "t": 1797602834,
+   "meta": {
+    "professor": "M Saad Bin Arif",
+    "credit": "Dr. M Saad Bin Arif"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/EEA2022_Electrical-Technology-and-Control/Syllabus/EEA2022_Syllabus.pdf",
+   "s": 811792,
+   "h": "9227125498f4a9409a74556bc029909d010d247e03f1241c03dbf6eb19662ea3",
+   "t": 1797602834,
+   "meta": {
+    "credit": "Dr. M Saad Bin Arif"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem3/EEC2112_Electrical-Machines-I/PYQs-and-Assignments/Z_Tutorial_DC-Motor.pdf",
+   "meta": {
+    "credit": "Dr. Nidal Rafiuddin, Dr. M Saad Bin Arif",
+    "aka": [
+     "EEA2020 - Assignment Unit 02 - Material Uploaded on Google Classroom portal during First week of April.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/EEA1112_Principles-of-Electrical-Engg/PYQs-and-Assignments/Z_Tutorial-2_Unit-2-Magnetic-Circuits-and-Transformers.pdf",
+   "meta": {
+    "credit": "Farhan Baig, Dr. Afroz Alam, Dr. M Saad Bin Arif",
+    "aka": [
+     "Tutorial 2 (EEA1110).pdf",
+     "Tutorial Sheet -02- EEA1110.pdf"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "id": "20261218-135443-amu-applied-chemistry-prof-mohammad-mobi",
+ "created": "2026-12-18T13:54:43+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Prof. Mohammad Mobin",
+  "note": "Study material that Prof. Mohammad Mobin (Department of Applied Chemistry, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/99998780.pdf, https://api.amu.ac.in/storage/file/study_material/99999465.pdf, https://api.amu.ac.in/storage/file/study_material/99998451.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: M.Sc. Polymer Science and Technology (programme id msc-polymer, folder Faculty-of-Engineering-and-Technology/MSc-Polymer-Science, 4 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. This is a service department: it teaches its courses (codes like AMS/APS/ACS, older AM/AP/AC) to every engineering branch, so those courses sit inside each branch's folder, in First-Year-Common or in Shared-Courses. Place a file in the course its code or label names, in the branch it names; when the same paper is taught to several branches under one code, use that code's course. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/_Old-Syllabus-Subjects/ACA2120_Material-Science-and-Engineering-Materials/Complete-Notes/Notes_Unit-2_Characterization-of-Engineering-Materials-SEM.pdf",
+   "s": 155057,
+   "h": "87a357f60cdefc8007d5c71390f6a742c05f334143d7c76a155a899f3ed5ac87",
+   "t": 1797602083,
+   "meta": {
+    "professor": "Mohammad Mobin",
+    "credit": "Prof. Mohammad Mobin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/_Old-Syllabus-Subjects/ACA2120_Material-Science-and-Engineering-Materials/PYQs-and-Assignments/Z_Assignment_Home-AC2120.pdf",
+   "s": 6058,
+   "h": "9f32ad460d224074097131ea799ce458a926038215c5d58f05cedd874968f2d9",
+   "t": 1797602083,
+   "meta": {
+    "professor": "Mohammad Mobin",
+    "credit": "Prof. Mohammad Mobin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/_Old-Syllabus-Subjects/ACA2120_Material-Science-and-Engineering-Materials/Complete-Notes/Notes_Unit-2_Characterization-of-Engineering-Materials-TGA.pdf",
+   "s": 305790,
+   "h": "2bfc2152c539fd74f896c829d9ed785b3abf1f95dc7bae9772d717952dfcf61a",
+   "t": 1797602083,
+   "meta": {
+    "professor": "Mohammad Mobin",
+    "credit": "Prof. Mohammad Mobin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/_Old-Syllabus-Subjects/ACA2120_Material-Science-and-Engineering-Materials/Complete-Notes/Notes_Unit-2_Characterization-of-Engineering-Materials-TEM.pdf",
+   "s": 306706,
+   "h": "b1f5997191c37555b1c200360042fb654dbc0bcdea39f0eada1af06f5cc43913",
+   "t": 1797602083,
+   "meta": {
+    "professor": "Mohammad Mobin",
+    "credit": "Prof. Mohammad Mobin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/_Old-Syllabus-Subjects/ACA2120_Material-Science-and-Engineering-Materials/Complete-Notes/Notes_Unit-3_Cooling-Curve-of-Iron.pdf",
+   "s": 173313,
+   "h": "0f1ec1801ec50dd836d38e2db5a7873d75df60153cab44667472a2985173ec22",
+   "t": 1797602083,
+   "meta": {
+    "professor": "Mohammad Mobin",
+    "credit": "Prof. Mohammad Mobin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/_Old-Syllabus-Subjects/ACA2120_Material-Science-and-Engineering-Materials/Complete-Notes/Notes_Unit-3_Fe-Fe3C-Phase-Diagram.pdf",
+   "s": 271232,
+   "h": "a1ac99546c5f6e64247719edad8e02910abc21c7c3f063623c542c212c046782",
+   "t": 1797602083,
+   "meta": {
+    "professor": "Mohammad Mobin",
+    "credit": "Prof. Mohammad Mobin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/ACA3112_Engineering-Materials/Unit-3/Notes_Pb-Sn-Phase-Diagram.pdf",
+   "s": 149427,
+   "h": "b95f7eb87f45eb68924868af5139f67892a7861a05a2af5761d4e60da6eafc26",
+   "t": 1797602083,
+   "meta": {
+    "professor": "Mohammad Mobin",
+    "credit": "Prof. Mohammad Mobin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/ACA3112_Engineering-Materials/Unit-3/Notes_Phase-Rule-and-Phase-Equilibria.pdf",
+   "s": 59268,
+   "h": "b81fd76f380422d67042dcbe01a45443d85326a0c021f8b22af849c36041189f",
+   "t": 1797602083,
+   "meta": {
+    "professor": "Mohammad Mobin",
+    "credit": "Prof. Mohammad Mobin"
+   }
+  }
+ ]
+}

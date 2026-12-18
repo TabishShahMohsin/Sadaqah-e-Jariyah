@@ -1,0 +1,56 @@
+{
+ "id": "20261218-135309-amu-chemical-engineering-department-usef",
+ "created": "2026-12-18T13:53:09+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Department of Chemical Engineering, AMU",
+  "note": "Files the Department of Chemical Engineering posts under 'Useful Downloads' on amu.ac.in (lab manuals, syllabi, notices and forms mixed together; only study material is kept). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Tech Chemical Engineering (programme id btech-che, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering, 6 semesters); M.Tech Chemical Engineering (programme id mtech-chem, folder Faculty-of-Engineering-and-Technology/MTech/Chemical-Engineering, 4 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem3/CHC2052_Chemical-Engineering-Thermodynamics/Syllabus/BTech-Ordinance_2017-18-amended-2024_2.pdf",
+   "s": 854976,
+   "h": "2466a178fb64a27fc23a0f3468b2932eabcaae15ff17775fe62ef683da2f09e9",
+   "t": 1797601989,
+   "meta": {
+    "year": "2017-18",
+    "credit": "Department of Chemical Engineering, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem3/CHC2052_Chemical-Engineering-Thermodynamics/Syllabus/BTech-Ordinance_2023-24_2.pdf",
+   "s": 844593,
+   "h": "4fde106d21faa3b7cba2e1f5c3a1767b09ed7922caef2920b07338e24c0fb21d",
+   "t": 1797601989,
+   "meta": {
+    "year": "2023-24",
+    "credit": "Department of Chemical Engineering, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem3/CHC2052_Chemical-Engineering-Thermodynamics/Syllabus/BTech-Curriculum-Summary_2023-24_2.pdf",
+   "s": 670315,
+   "h": "91fa4fb9b30ba3ba7cb27fd9372e60028148a5b3d95efb01c274b3247d2ac4d4",
+   "t": 1797601989,
+   "meta": {
+    "year": "2023-24",
+    "credit": "Department of Chemical Engineering, AMU"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/_Curriculum/Chemical-Engineering_Syllabus_Sem3-4.pdf",
+   "meta": {
+    "credit": "Alquama Haider, Department of Chemical Engineering, AMU",
+    "aka": [
+     "B.Tech_syllabus_3rd_and_4th_sem_Effective from 2023-2024 onwards.pdf"
+    ]
+   }
+  }
+ ]
+}

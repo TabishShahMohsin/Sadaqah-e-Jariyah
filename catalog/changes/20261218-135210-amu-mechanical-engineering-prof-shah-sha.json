@@ -1,0 +1,207 @@
+{
+ "id": "20261218-135210-amu-mechanical-engineering-prof-shah-sha",
+ "created": "2026-12-18T13:52:10+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Prof. Shah Shahood Alam",
+  "note": "Study material that Prof. Shah Shahood Alam (Department of Mechanical Engineering, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/100007192.pdf, https://api.amu.ac.in/storage/file/study_material/100007215.pdf, https://api.amu.ac.in/storage/file/study_material/1441044020_3423.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Tech Mechanical Engineering (programme id btech-me, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); B.Tech Automobile Engineering (Electric & Hybrid Vehicles) (programme id btech-auto, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); B.E. Mechanical Engineering (Evening) (programme id be-me, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); M.Tech Machine Design (programme id mtech-md, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Robotics & Automation (programme id mtech-robo, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Thermal Engineering (programme id mtech-thermal, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Industrial & Production Engineering (programme id mtech-ipe, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3232_Energy-Conversion-Systems/Unit-1/Lecture-Slides_Hydrogen-as-Alternative-Fuel_2018-19.pdf",
+   "s": 1057905,
+   "h": "bdbd966fe7902946ce3652b7e8b8fd5fb96b9a72b5ac8ad7c23c07666d1966a7",
+   "t": 1797601930,
+   "meta": {
+    "professor": "Praveen Pandey",
+    "year": "2018-19",
+    "credit": "Prof. Shah Shahood Alam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3232_Energy-Conversion-Systems/Unit-1/Class-Notes_Unit-1_Vapour-Power-Cycles_2020-21.pdf",
+   "s": 7233069,
+   "h": "c90c80c7cd901eda708a21b3e2881a225d786f96d2dfa506feac6df0bd618f9b",
+   "t": 1797601930,
+   "meta": {
+    "professor": "Shah Shahood Alam",
+    "credit": "Prof. Shah Shahood Alam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3232_Energy-Conversion-Systems/PYQs-and-Assignments/Z_Assignment-3_2020-21_Tut-Sheet.pdf",
+   "s": 8595,
+   "h": "ad280e5b62e494c41acb7e6f3484cdc4c39750d1a8eb611c8894020882763d67",
+   "t": 1797601930,
+   "meta": {
+    "professor": "Shah Shahood Alam",
+    "credit": "Prof. Shah Shahood Alam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3232_Energy-Conversion-Systems/Unit-2/Class-Notes_Unit-2_Nozzles_MEC3230.pdf",
+   "s": 16507366,
+   "h": "73141a2ab72b3b03b3e29fcb6c4cabcfaf9052b8b78d3a2143802bce5f0c69d7",
+   "t": 1797601930,
+   "meta": {
+    "professor": "Shah Shahood Alam",
+    "credit": "Prof. Shah Shahood Alam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3232_Energy-Conversion-Systems/Unit-3/Class-Notes_Unit-3_Steam-Turbines-and-Condensers_MEC3230.pdf",
+   "s": 8030315,
+   "h": "95107eb5749723f84973f24d1baf9350e4b015153d2bbbddac47634baf56e8cf",
+   "t": 1797601930,
+   "meta": {
+    "professor": "Shah Shahood Alam",
+    "credit": "Prof. Shah Shahood Alam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3232_Energy-Conversion-Systems/Unit-3/Notes_Steam-Turbines.pdf",
+   "s": 1433089,
+   "h": "0aa2c01b7413050b446fad2c22803e4271797c986aadc9af522d3999d2fb3eba",
+   "t": 1797601930,
+   "meta": {
+    "professor": "Shah Shahood Alam",
+    "credit": "Prof. Shah Shahood Alam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3232_Energy-Conversion-Systems/Unit-1/Notes_Combined-Cycle-Power-Plants.pdf",
+   "s": 965867,
+   "h": "fcf0a43b37b8f420b17e8b58760aee7cc80057c15ffc8485c55f59aaedc336e9",
+   "t": 1797601930,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Shah Shahood Alam",
+    "credit": "Prof. Shah Shahood Alam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3232_Energy-Conversion-Systems/Unit-1/Class-Notes_Rankine-and-Carnot-Cycle-Specific-Steam-Consumption_Scan-1.pdf",
+   "s": 276570,
+   "h": "f93aefa6c0df5a12c70eecbacc50e7c28ea108e45d8b8fe71eb12e4594ed2fd9",
+   "t": 1797601930,
+   "meta": {
+    "professor": "Shah Shahood Alam",
+    "credit": "Prof. Shah Shahood Alam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3232_Energy-Conversion-Systems/Unit-1/Class-Notes_Rankine-and-Carnot-Cycle-Specific-Steam-Consumption_Scan-2.pdf",
+   "s": 267131,
+   "h": "40323bc1e30f7ca565119fefb9cac58c994d87c82b9cf18dccd3c8470b317293",
+   "t": 1797601930,
+   "meta": {
+    "professor": "Shah Shahood Alam",
+    "credit": "Prof. Shah Shahood Alam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3232_Energy-Conversion-Systems/Unit-1/Class-Notes_Rankine-and-Carnot-Cycle-Specific-Steam-Consumption_Scan-3.pdf",
+   "s": 293105,
+   "h": "0fc0e0e58c578aee9f24b664164f6a07da71b81798b825ab9791ec0773353487",
+   "t": 1797601930,
+   "meta": {
+    "professor": "Shah Shahood Alam",
+    "credit": "Prof. Shah Shahood Alam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3232_Energy-Conversion-Systems/Unit-1/Class-Notes_Rankine-and-Carnot-Cycle-Specific-Steam-Consumption_Scan-4.pdf",
+   "s": 257287,
+   "h": "dc2bc34d12c2fdc93942d9c645fc7dc83b2acb08187e1ade5cf1b3c59aef2c64",
+   "t": 1797601930,
+   "meta": {
+    "professor": "Shah Shahood Alam",
+    "credit": "Prof. Shah Shahood Alam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3232_Energy-Conversion-Systems/Unit-4/Notes_Natural-Gas-Combustion-Emissions.pdf",
+   "s": 63401,
+   "h": "c212146f7b4951739251edf24eee323eaf6e271dea53a2cd32fc89c23d2e0bbd",
+   "t": 1797601930,
+   "meta": {
+    "professor": "Shah Shahood Alam",
+    "credit": "Prof. Shah Shahood Alam"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/_Old-Syllabus-Subjects/EMEE4260_Alternative-Fuels-For-Transportation/Unit-2/Class-Notes_GHG-Emissions-Transportation.pdf",
+   "meta": {
+    "credit": "Dr. Abdullah Yousuf Usmani, Prof. Shah Shahood Alam",
+    "aka": [
+     "ALTERNATIVE FUELS FOR TRANSPORTATION (Unit 4)- GHG Emissions.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/_Old-Syllabus-Subjects/EMEE4260_Alternative-Fuels-For-Transportation/Unit-4/Notes_Unit-4_Estimation-of-Fuel-Properties.pdf",
+   "meta": {
+    "credit": "Dr. Abdullah Yousuf Usmani, Prof. Shah Shahood Alam",
+    "aka": [
+     "Alternative Fuels for Transportation (Unit 4)- Estimation Techniques for Evaluating Thermal Properties of Alte.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3232_Energy-Conversion-Systems/Unit-4/Lecture-Slides_Exergy-Analysis.pdf",
+   "meta": {
+    "credit": "Dr. Abdullah Yousuf Usmani, Prof. Shah Shahood Alam",
+    "aka": [
+     "Energy Conversion Systems MEC 3230 (Unit 4)- Exergy definition and application to a Thermal Power Plant.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3232_Energy-Conversion-Systems/Unit-4/Notes_Environmental-Impacts-of-Power-Plants.pdf",
+   "meta": {
+    "credit": "Dr. Abdullah Yousuf Usmani, Prof. Shah Shahood Alam",
+    "aka": [
+     "Energy Conversion Systems MEC3230 (Unit 4)- Environmental Aspects of Power Plants.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3232_Energy-Conversion-Systems/Unit-1/Class-Notes_Vapour-Power-Cycles_2020-21.pdf",
+   "meta": {
+    "credit": "Dr. Abdullah Yousuf Usmani, Prof. Shah Shahood Alam",
+    "aka": [
+     "Study material 19.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3232_Energy-Conversion-Systems/Syllabus/MEC3230_Syllabus_2020-21.pdf",
+   "meta": {
+    "credit": "Dr. Abdullah Yousuf Usmani, Prof. Shah Shahood Alam",
+    "aka": [
+     "Syllabus of Energy Conversion Systems (MEC 3230).pdf"
+    ]
+   }
+  }
+ ]
+}

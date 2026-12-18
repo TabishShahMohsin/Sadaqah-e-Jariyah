@@ -1,0 +1,168 @@
+{
+ "id": "20261218-135212-amu-mechanical-engineering-prof-syed-fah",
+ "created": "2026-12-18T13:52:12+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Prof. Syed Fahad Anwer",
+  "note": "Study material that Prof. Syed Fahad Anwer (Department of Mechanical Engineering, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/3028.pdf, https://api.amu.ac.in/storage/file/study_material/2957.pdf, https://api.amu.ac.in/storage/file/study_material/2958.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Tech Mechanical Engineering (programme id btech-me, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); B.Tech Automobile Engineering (Electric & Hybrid Vehicles) (programme id btech-auto, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); B.E. Mechanical Engineering (Evening) (programme id be-me, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); M.Tech Machine Design (programme id mtech-md, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Robotics & Automation (programme id mtech-robo, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Thermal Engineering (programme id mtech-thermal, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Industrial & Production Engineering (programme id mtech-ipe, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem3/MEC2312_Fluid-Mechanics-I/PYQs-and-Assignments/Z_Home-Assignment_2017-18_ME332.pdf",
+   "s": 274164,
+   "h": "3cf5711e6758312553764171cd942be0cf06b9fe863e00802906e1513e796b21",
+   "t": 1797601932,
+   "meta": {
+    "professor": "Dr. Syed Fahad Anwer",
+    "year": "2017-18",
+    "credit": "Prof. Syed Fahad Anwer"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem3/MEC2312_Fluid-Mechanics-I/Books-and-Resources/Mathematical-Aid_ME332_EME331.pdf",
+   "s": 317659,
+   "h": "c10f06e299b5db54215496ec081a7aa8deb6822a346a25279606f8c3475a9ecd",
+   "t": 1797601932,
+   "meta": {
+    "professor": "Dr. Syed Fahad Anwer",
+    "year": "2017-18",
+    "credit": "Prof. Syed Fahad Anwer"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Sem1/MES6400_Advanced-Numerical-Methods/Complete-Notes/Lecture-Slides_Introduction-to-MATLAB.pdf",
+   "s": 251395,
+   "h": "09db5701ff3ccce1a773751421d062d3e14d3ef5d7094edb5bc5acb02cd43f46",
+   "t": 1797601932,
+   "meta": {
+    "professor": "Dr. Syed Fahad Anwer",
+    "credit": "Prof. Syed Fahad Anwer"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Sem1/MES6400_Advanced-Numerical-Methods/Syllabus/ME-640_Syllabus.pdf",
+   "s": 151388,
+   "h": "ac950c7180535ddb0185d9daaf7b3bf423565cea602c192b057318d383d7be38",
+   "t": 1797601932,
+   "meta": {
+    "professor": "Dr. Syed Fahad Anwer",
+    "credit": "Prof. Syed Fahad Anwer"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem5/MEC3312_Fluid-Mechanics-II/Syllabus/MEC3310_Syllabus_ME332.pdf",
+   "s": 176196,
+   "h": "0099dc6107be733b523ccba53d380fdb42c61b9eb4aaabd029f1ad0d27b2c0cd",
+   "t": 1797601932,
+   "meta": {
+    "professor": "Dr. Syed Fahad Anwer",
+    "credit": "Prof. Syed Fahad Anwer"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem5/MEC3312_Fluid-Mechanics-II/PYQs-and-Assignments/Mid-Sem_2017-18_ME332_Solution.pdf",
+   "s": 1073822,
+   "h": "4d70f5c2c529aaf46b96307d1b2b05aec10ebd84ea63fffdad1ffddfa7d1b211",
+   "t": 1797601932,
+   "meta": {
+    "professor": "Dr. Syed Fahad Anwer",
+    "credit": "Prof. Syed Fahad Anwer"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem5/MEC3312_Fluid-Mechanics-II/PYQs-and-Assignments/Z_Model-Question-Paper_MEC3310.pdf",
+   "s": 431283,
+   "h": "744e62543129df0d85789bac979945f19d0c71fef69f0318ee8dff8765b8a20d",
+   "t": 1797601932,
+   "meta": {
+    "professor": "Dr. Syed Fahad Anwer",
+    "credit": "Prof. Syed Fahad Anwer"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem5/MEC3312_Fluid-Mechanics-II/Unit-1/Class-Notes_Calculus-Identities-and-Theorems_2017-18.pdf",
+   "s": 148725,
+   "h": "7397b73e690d5d561a319c1c971138e5556b807b54fe42a77a65210a396198f6",
+   "t": 1797601932,
+   "meta": {
+    "professor": "Dr. Syed Fahad Anwer",
+    "year": "2017-18",
+    "credit": "Prof. Syed Fahad Anwer"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Sem1/MES6400_Advanced-Numerical-Methods/PYQs-and-Assignments/Z_Assignment_Computer-Exercises_2017-18.pdf",
+   "s": 253738,
+   "h": "9391a6f2033694252a7d2c27bbac0b099903775e9e9a099e295c4293e37fd1b4",
+   "t": 1797601932,
+   "meta": {
+    "professor": "Dr. Syed Fahad Anwer",
+    "year": "2017-18",
+    "credit": "Prof. Syed Fahad Anwer"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem5/MEC3312_Fluid-Mechanics-II/Syllabus/ME332_Old-Syllabus.pdf",
+   "s": 55920,
+   "h": "639eb767d426f81fff821727301918e5526da6e7ae7084fde5738ca1441e0276",
+   "t": 1797601932,
+   "meta": {
+    "credit": "Prof. Syed Fahad Anwer"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem5/MEC3312_Fluid-Mechanics-II/PYQs-and-Assignments/Z_Tutorial-4_2017-18_ME332_Boundary-Layers.pdf",
+   "meta": {
+    "credit": "Prof. Nadeem Hasan, Prof. Syed Fahad Anwer",
+    "aka": [
+     "Tutorial Sheet on Boundary Layer Theory in ME332-EME331.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem5/MEC3312_Fluid-Mechanics-II/PYQs-and-Assignments/Z_Tutorial-3_ME332.pdf",
+   "meta": {
+    "credit": "Farhan Baig, Prof. Nadeem Hasan, Prof. Syed Fahad Anwer",
+    "aka": [
+     "Problem_sheet_3.pdf",
+     "Tutorial Sheet on Exact Solution in ME332-EME331.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem5/MEC3312_Fluid-Mechanics-II/PYQs-and-Assignments/Z_Tutorial-2_ME332.pdf",
+   "meta": {
+    "credit": "Farhan Baig, Prof. Nadeem Hasan, Prof. Syed Fahad Anwer",
+    "aka": [
+     "Problem_sheet_2.pdf",
+     "Tutorial Sheet on Governing Equations in ME332-EME331.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem5/MEC3312_Fluid-Mechanics-II/PYQs-and-Assignments/Z_Tutorial_1.pdf",
+   "meta": {
+    "credit": "Farhan Baig, Prof. Syed Fahad Anwer",
+    "aka": [
+     "tutorial Sheet on Flow Kinematics in ME332-EME331.pdf"
+    ]
+   }
+  }
+ ]
+}

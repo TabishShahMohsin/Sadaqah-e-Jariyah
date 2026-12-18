@@ -1,0 +1,125 @@
+{
+ "id": "20261218-140721-amu-electrical-engineering-dr-zeeshan-sa",
+ "created": "2026-12-18T14:07:21+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Zeeshan Sarwer",
+  "note": "Study material that Dr. Zeeshan Sarwer (Department of Electrical Engineering, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/99992677.pdf, https://api.amu.ac.in/storage/file/study_material/99998743.pdf, https://api.amu.ac.in/storage/file/study_material/99994218.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Tech Electrical Engineering (programme id btech-ee, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering, 6 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/COC3092-AIC3092_Microprocessor-Theory-and-Applications/Unit-4/Lecture-59_8259A-Programmable-Interrupt-Controller.pdf",
+   "s": 345180,
+   "h": "92a9442bec78c2b73d471b4f450450bbf6bcbb131a5fe090de057fa81f7ab546",
+   "t": 1797602841,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Zeeshan Sarwer",
+    "credit": "Dr. Zeeshan Sarwer"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/EEA1112_Principles-of-Electrical-Engg/Unit-1/Z_Tutorial-1_Transient-Analysis-Problems.pdf",
+   "s": 314196,
+   "h": "7c1f16520a0bd221aaa39c69e84f0b3f4f22b1ac21148dd630d1285d53356a89",
+   "t": 1797602841,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Zeeshan Sarwer",
+    "credit": "Dr. Zeeshan Sarwer"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/EEA1112_Principles-of-Electrical-Engg/Unit-1/Lecture-Slides_Transients-in-Electric-Circuits.pdf",
+   "s": 369915,
+   "h": "7c7cd167f67faa71efe6b6ba32cf8b86e9b04640ccc7c05188ae596ca38ce130",
+   "t": 1797602841,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Zeeshan Sarwer",
+    "credit": "Dr. Zeeshan Sarwer"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/EEA1112_Principles-of-Electrical-Engg/Unit-2/Lecture-Slides_Unit-2_Magnetic-Circuits-and-Transformers.pdf",
+   "s": 579368,
+   "h": "ff31d93e94b11b60a8e4e88c2eca2b9314fbe26f69dff2051289f35f9c030c38",
+   "t": 1797602841,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Zeeshan Sarwer",
+    "credit": "Dr. Zeeshan Sarwer"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/EEA1112_Principles-of-Electrical-Engg/Unit-2/Lecture-Slides_Unit-2_Magnetic-Losses.pdf",
+   "s": 405877,
+   "h": "a2c686743191898d381adfd21150666921b0ee7cf63ecb314e6b18e39ac5fd9b",
+   "t": 1797602841,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Zeeshan Sarwer",
+    "credit": "Dr. Zeeshan Sarwer"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/EEA1112_Principles-of-Electrical-Engg/Syllabus/EEA1112_Syllabus.pdf",
+   "s": 1587947,
+   "h": "dbc6a6d06643de67666f699ba3259f2cde3d7facf79cb8ad2cd2ee3152046aa9",
+   "t": 1797602841,
+   "meta": {
+    "source": "AMU website (official)",
+    "credit": "Dr. Zeeshan Sarwer"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem4/EEC2312_Power-System-Engineering/Complete-Notes/EEA2010_Syllabus.pdf",
+   "s": 493696,
+   "h": "51124042999a2744240cb01cc85da8896072e0768ad8aab5e595d7da84d69dab",
+   "t": 1797602841,
+   "meta": {
+    "credit": "Dr. Zeeshan Sarwer"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/EEA1112_Principles-of-Electrical-Engg/PYQs-and-Assignments/Z_Assignment-2_2019-20.pdf",
+   "s": 254769,
+   "h": "a566fed3e1428d5e4223be156512e8cb78b88a2f8603c73825b8815b30c32a46",
+   "t": 1797602841,
+   "meta": {
+    "professor": "Zeeshan Sarwer",
+    "credit": "Dr. Zeeshan Sarwer"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/EEA1112_Principles-of-Electrical-Engg/PYQs-and-Assignments/Z_Tutorial-1_Network-Theorems_2.pdf",
+   "s": 339461,
+   "h": "1f1fbd4b11ac5c96fe8fb289ca04286398c09ae91d55e4f4d877134e3cf6f142",
+   "t": 1797602841,
+   "meta": {
+    "credit": "Dr. Zeeshan Sarwer"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/EEA1112_Principles-of-Electrical-Engg/PYQs-and-Assignments/Z_Tutorial-1_DC-Transients-and-Network-Theorems.pdf",
+   "s": 797872,
+   "h": "73a6f66e442aa5ee42be97ca54d0efa374de5edb809e4e1cf433ba4b7335793b",
+   "t": 1797602841,
+   "meta": {
+    "credit": "Dr. Zeeshan Sarwer"
+   }
+  }
+ ]
+}

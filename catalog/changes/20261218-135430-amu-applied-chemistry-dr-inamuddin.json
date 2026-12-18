@@ -1,0 +1,34 @@
+{
+ "id": "20261218-135430-amu-applied-chemistry-dr-inamuddin",
+ "created": "2026-12-18T13:54:30+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Inamuddin",
+  "note": "Study material that Dr. Inamuddin (Department of Applied Chemistry, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/682590709_2405.pdf, https://api.amu.ac.in/storage/file/study_material/514557729_2405.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: M.Sc. Polymer Science and Technology (programme id msc-polymer, folder Faculty-of-Engineering-and-Technology/MSc-Polymer-Science, 4 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. This is a service department: it teaches its courses (codes like AMS/APS/ACS, older AM/AP/AC) to every engineering branch, so those courses sit inside each branch's folder, in First-Year-Common or in Shared-Courses. Place a file in the course its code or label names, in the branch it names; when the same paper is taught to several branches under one code, use that code's course. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/ACS1112_Applied-Chemistry/Unit-2/Notes_Fuels_Unit-2.pdf",
+   "s": 351860,
+   "h": "80806c0a54cef376403e21bf618fbe32e6dabf539fc3407567b6afb683e09f85",
+   "t": 1797602070,
+   "meta": {
+    "professor": "Dr. Inamuddin",
+    "credit": "Dr. Inamuddin"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/ACS1112_Applied-Chemistry/Unit-1/Lecture-Slides_Unit-1_Water-Treatment.pdf",
+   "meta": {
+    "credit": "Farhan Baig, Dr. Inamuddin",
+    "aka": [
+     "ACS1110.pdf"
+    ]
+   }
+  }
+ ]
+}

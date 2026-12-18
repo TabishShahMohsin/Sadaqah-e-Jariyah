@@ -1,0 +1,28 @@
+{
+ "id": "20261218-140847-dedup",
+ "created": "2026-12-18T14:08:47+00:00",
+ "source": {
+  "kind": "dedup",
+  "by": "maintainer",
+  "note": "duplicates within a course after the Engineering faculty scrape, merged with tools/dupes.py"
+ },
+ "ops": [
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/_Old-Syllabus-Subjects/EEA2030_Department-of-Chemical-Engineering/Manuals/Lab-Manual_Electrical-Engineering-Lab.pdf",
+   "meta": {
+    "professor": "Nidal Rafiuddin",
+    "credit": "Umar Iqbal, AMUPedia, Dr. Nidal Rafiuddin",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/_Old-Syllabus-Subjects/EEA2030_Department-of-Chemical-Engineering/Manuals/Experiment-0_EE296-Lab-Manual.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/_Old-Syllabus-Subjects/EEA2030_Department-of-Chemical-Engineering/Manuals/Experiment-0_EE296-Lab-Manual.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/_Old-Syllabus-Subjects/EEA2030_Department-of-Chemical-Engineering/Manuals/Lab-Manual_Electrical-Engineering-Lab.pdf"
+  }
+ ]
+}

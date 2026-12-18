@@ -1,0 +1,100 @@
+{
+ "id": "20261218-135414-amu-applied-physics-dr-mohammad-hashim",
+ "created": "2026-12-18T13:54:14+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Mohammad Hashim",
+  "note": "Study material that Dr. Mohammad Hashim (Department of Applied Physics, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/99998049.pdf, https://api.amu.ac.in/storage/file/study_material/100003187.pdf, https://api.amu.ac.in/storage/file/study_material/99999556.Tech.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: M.Tech Materials Science & Technology (programme id mtech-mst, folder Faculty-of-Engineering-and-Technology/MTech/Applied-Physics, 4 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. This is a service department: it teaches its courses (codes like AMS/APS/ACS, older AM/AP/AC) to every engineering branch, so those courses sit inside each branch's folder, in First-Year-Common or in Shared-Courses. Place a file in the course its code or label names, in the branch it names; when the same paper is taught to several branches under one code, use that code's course. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/APS1112_Applied-Physics/PYQs-and-Assignments/Z_Assignment_Home-Assignment-X-Rays-and-Quantum-Mechanics.pdf",
+   "s": 294273,
+   "h": "9332b117e707c0dc4592c147e2392786f0064b9b43d46d8dc6faf3b4f4f59ef1",
+   "t": 1797602054,
+   "meta": {
+    "professor": "Mohammad Hashim",
+    "credit": "Dr. Mohammad Hashim"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Applied-Physics/Sem2/APC6160_Nanostructured-Materials/PYQs-and-Assignments/Z_Assignment_Nanomaterials-Synthesis.pdf",
+   "s": 8105,
+   "h": "fed9a97971387ea342444a71ceb405622c380af5e1232d9fc9c021070a248e6e",
+   "t": 1797602054,
+   "meta": {
+    "professor": "Mohammad Hashim",
+    "credit": "Dr. Mohammad Hashim"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Applied-Physics/Sem1/APS6120_Quantum-Mechanics/Unit-4/Lecture-Slides_Single-Particle-Conduction.pdf",
+   "s": 1297891,
+   "h": "ad83ba4b58ff1610387e8ce14ddee9b0b03bb1acfbb8de3b9a52a5c09fb0cbd9",
+   "t": 1797602054,
+   "meta": {
+    "professor": "Dr. Mohd Hashim",
+    "credit": "Dr. Mohammad Hashim"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/APS1112_Applied-Physics/Unit-4/Lecture-Slides_Molecular-Energies-in-an-Ideal-Gas.pdf",
+   "s": 2016132,
+   "h": "7681d467e0542f37d07043e52fcc018d55d39606e92ce4192880394e94696af2",
+   "t": 1797602054,
+   "meta": {
+    "professor": "Mairaj Azam",
+    "credit": "Dr. Mohammad Hashim"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/APS1112_Applied-Physics/Unit-3/Lecture-Slides_Heisenberg-Uncertainty-Principle_2.pdf",
+   "s": 423425,
+   "h": "12b63a77d8d139bafa190e1613a9628c24e4aa1def843d692e8200cbcb6ca64e",
+   "t": 1797602054,
+   "meta": {
+    "professor": "Mairaj Azam",
+    "credit": "Dr. Mohammad Hashim"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/APS1112_Applied-Physics/Unit-3/Lecture-Slides_Particle-in-a-Box.pdf",
+   "s": 621718,
+   "h": "83ff2c15c94257733d12c02ce93d82d1584062e9507a653b8837f9d0a9ff3eae",
+   "t": 1797602054,
+   "meta": {
+    "professor": "Mairaj Azam",
+    "credit": "Dr. Mohammad Hashim"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/APS1112_Applied-Physics/Unit-3/Lecture-Slides_Schrodinger-Time-Dependent-Wave-Equation.pdf",
+   "s": 393480,
+   "h": "6671775d2b9c8ba12bb36500a0f5069e7547766d714c46b06454d17e2c3f71ef",
+   "t": 1797602054,
+   "meta": {
+    "professor": "Mairaj Azam",
+    "credit": "Dr. Mohammad Hashim"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/APS1112_Applied-Physics/Unit-4/Statistical Mechanics new.pdf",
+   "meta": {
+    "credit": "Dr. Mohammad Hashim",
+    "aka": [
+     "Study material 7.pptx"
+    ]
+   }
+  }
+ ]
+}

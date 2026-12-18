@@ -1,0 +1,43 @@
+{
+ "id": "20261218-140732-amu-civil-engineering-dr-mohammad-kamil-",
+ "created": "2026-12-18T14:07:32+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Mohammad Kamil Khan",
+  "note": "Study material that Dr. Mohammad Kamil Khan (Department of Civil Engineering, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/597331200_10079332.pdf, https://api.amu.ac.in/storage/file/study_material/2043194942_10079332.pdf, https://api.amu.ac.in/storage/file/study_material/1749538911_10079332.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Tech Civil Engineering (programme id btech-ce, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering, 6 semesters); M.Tech Structural Engineering (programme id mtech-struct, folder Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering, 4 semesters); M.Tech Environmental Engineering (programme id mtech-env, folder Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering, 4 semesters); M.Tech Hydraulic Structures (programme id mtech-hyd, folder Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering, 4 semesters); M.Tech Sustainable Engineering (programme id mtech-sustain, folder Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering, 4 semesters); M.Tech Earthquake Engineering & Disaster Management (programme id mtech-quake, folder Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering, 4 semesters); M.Tech Geotechnical Engineering (programme id mtech-geotech, folder Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering, 4 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_Old-Syllabus-Subjects/CEA1120_Strength-of-Materials/Unit-1/Z_Quiz-1_CEA1120_Multiple-Choice-Questions.pdf",
+   "s": 720124,
+   "h": "98674c56ef0dfd6de7ffb360169c51fb740c488bda7c29a2b5c44602e2b532c4",
+   "t": 1797602852,
+   "meta": {
+    "credit": "Dr. Mohammad Kamil Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_Old-Syllabus-Subjects/CEA1120_Strength-of-Materials/PYQs-and-Assignments/Z_Tutorial-1_CEA1120_Analysis-of-Stress-and-Strain.pdf",
+   "s": 4325768,
+   "h": "75b0e6f303161b7d6f85ab16cb57e413fe1e2cafd2a21117ecadfc9ca64377fc",
+   "t": 1797602852,
+   "meta": {
+    "credit": "Dr. Mohammad Kamil Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_Old-Syllabus-Subjects/CEA1120_Strength-of-Materials/PYQs-and-Assignments/Z_Tutorial-Sheet-1_CEA1120_Forces-Moments-and-FBD.pdf",
+   "s": 4536215,
+   "h": "ec993c85360582428c625d3e05c89dc4ee8d1ea0b32c9d3b7a77e950b2956532",
+   "t": 1797602852,
+   "meta": {
+    "credit": "Dr. Mohammad Kamil Khan"
+   }
+  }
+ ]
+}

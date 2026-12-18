@@ -1,0 +1,75 @@
+{
+ "id": "20261218-140832-dedup",
+ "created": "2026-12-18T14:08:32+00:00",
+ "source": {
+  "kind": "dedup",
+  "by": "maintainer",
+  "note": "duplicates within a course after the Engineering faculty scrape, merged with tools/dupes.py"
+ },
+ "ops": [
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Civil-Engineering/Sem6/PCE690C_Geotechnical-Engineering-Lab/Manuals/Experiment-2_Field-Density-by-Core-Cutter-Method.pdf",
+   "meta": {
+    "credit": "Mr. Mazhar Ali, Mr. Mohammad Israil",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/Diploma/Civil-Engineering/Sem6/PCE690C_Geotechnical-Engineering-Lab/Manuals/Experiment-2_Field-Density-by-Core-Cutter.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Civil-Engineering/Sem6/PCE690C_Geotechnical-Engineering-Lab/Manuals/Experiment-2_Field-Density-by-Core-Cutter.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/Diploma/Civil-Engineering/Sem6/PCE690C_Geotechnical-Engineering-Lab/Manuals/Experiment-2_Field-Density-by-Core-Cutter-Method.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Civil-Engineering/Sem6/PCE690C_Geotechnical-Engineering-Lab/Manuals/Experiment-3_Specific-Gravity-by-Pycnometer.pdf",
+   "meta": {
+    "credit": "Mr. Mazhar Ali, Mr. Mohammad Israil",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/Diploma/Civil-Engineering/Sem6/PCE690C_Geotechnical-Engineering-Lab/Manuals/Experiment-3_Specific-Gravity-by-Pycnometer_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Civil-Engineering/Sem6/PCE690C_Geotechnical-Engineering-Lab/Manuals/Experiment-3_Specific-Gravity-by-Pycnometer_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/Diploma/Civil-Engineering/Sem6/PCE690C_Geotechnical-Engineering-Lab/Manuals/Experiment-3_Specific-Gravity-by-Pycnometer.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Civil-Engineering/Sem6/PCE690C_Geotechnical-Engineering-Lab/Manuals/Experiment-5_Liquid-Limit.pdf",
+   "meta": {
+    "credit": "Mr. Mazhar Ali, Mr. Mohammad Israil",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/Diploma/Civil-Engineering/Sem6/PCE690C_Geotechnical-Engineering-Lab/Manuals/Experiment-5_Liquid-Limit_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Civil-Engineering/Sem6/PCE690C_Geotechnical-Engineering-Lab/Manuals/Experiment-5_Liquid-Limit_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/Diploma/Civil-Engineering/Sem6/PCE690C_Geotechnical-Engineering-Lab/Manuals/Experiment-5_Liquid-Limit.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Shared-Courses/PAC201S_Applied-Chemistry/Unit-2/Class-Notes_Corrosion.pdf",
+   "meta": {
+    "credit": "Dr. Mohammad Mujahid Ali Khan, Dr. Sharique Ahmad",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/Diploma/Shared-Courses/PAC201S_Applied-Chemistry/Complete-Notes/Notes_Corrosion_BCH-201.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Shared-Courses/PAC201S_Applied-Chemistry/Complete-Notes/Notes_Corrosion_BCH-201.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/Diploma/Shared-Courses/PAC201S_Applied-Chemistry/Unit-2/Class-Notes_Corrosion.pdf"
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "id": "20261218-135120-amu-civil-engineering-section-department",
+ "created": "2026-12-18T13:51:20+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Department of Civil Engineering Section, AMU",
+  "note": "Files the Department of Civil Engineering Section posts under 'Useful Downloads' on amu.ac.in (lab manuals, syllabi, notices and forms mixed together; only study material is kept). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS SECTION'S PROGRAMMES ON THE SITE: Diploma Civil Engineering (programme id dip-ce, folder Faculty-of-Engineering-and-Technology/Diploma/Civil-Engineering, 6 semesters); Diploma Food Technology (Advance Diploma) (programme id adft, folder Faculty-of-Engineering-and-Technology/Diploma/Food-Technology, 4 semesters). This is a section of AMU's University Polytechnic (or Women's Polytechnic): it teaches the three-year Diploma in Engineering, whose courses are under Faculty-of-Engineering-and-Technology/Diploma/<Branch>/Sem<n>/ (shared science and humanities courses in Diploma/Shared-Courses or Diploma/Womens-Shared-Courses). Current course codes start with P (University Polytechnic, e.g. PME601C) or W (Women's Polytechnic, e.g. WEL603C); the first digit is the semester. Older diploma codes (BME-605, BCE-403, BLC-501, WLE-205, WIT-102 ...) are the previous scheme: place such material in today's diploma course that teaches the same topic. Many of these teachers also teach B.E. (Evening) or B.Tech courses (codes like MEH3450, MEC6270, ELA2110): those files go to the B.Tech/B.E. course, not the diploma. Architecture and Interior Design diploma courses are not on the site yet: decide review for them. If no current course covers the topic, decide review. Published papers, theses and the teacher's own research are rejected; marks, attendance, seating plans, timetables and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Civil-Engineering/_Curriculum/Diploma-Civil-Engineering-and-ADFT_Curriculum-and-Syllabi_2020-21.pdf",
+   "s": 4707265,
+   "h": "44bb63784a9a43d908c79b705c2c2a7767d90afb9f2e1c0c56466a6a4c238875",
+   "t": 1797601880,
+   "meta": {
+    "year": "2020-21",
+    "credit": "Department of Civil Engineering Section, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Civil-Engineering/_Curriculum/Diploma-Civil-Engineering_Syllabi-Other-Branches_2020-21.pdf",
+   "s": 174326,
+   "h": "d0482a399edde598b83fa65ede9782ad10c415211d5a8ebb820928a050d5dbb2",
+   "t": 1797601880,
+   "meta": {
+    "credit": "Department of Civil Engineering Section, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Civil-Engineering/_Curriculum/Diploma-Civil-Engineering_Syllabi-Grading-System_2020-21.pdf",
+   "s": 2767600,
+   "h": "e282cfc17a60158317fb9b042012b848cd03a76e4014000276ccb9d3073dafd4",
+   "t": 1797601880,
+   "meta": {
+    "credit": "Department of Civil Engineering Section, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Shared-Courses/_Curriculum/Diploma-Applied-Science-Humanities_Syllabi_2020-21.pdf",
+   "s": 180181,
+   "h": "69f9c4d5de7f4d6da36611502de07870eceef255ae42e0244c25d37d5636bdb7",
+   "t": 1797601880,
+   "meta": {
+    "credit": "Department of Civil Engineering Section, AMU"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Food-Technology/_Curriculum/Official/ADFT_Curriculum_2020-21.pdf",
+   "meta": {
+    "credit": "Department of Civil Engineering Section, AMU",
+    "aka": [
+     "Curriculum_ADFT_Grading System_wef-2020-21.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Civil-Engineering/_Curriculum/Official/Diploma_Civil-Engineering_Curriculum_2020-21.pdf",
+   "meta": {
+    "credit": "Department of Civil Engineering Section, AMU",
+    "aka": [
+     "Curriculum_Civil_Grading System_wef-2020-21.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Food-Technology/_Curriculum/Official/ADFT_Syllabus_2020-21.pdf",
+   "meta": {
+    "credit": "Department of Civil Engineering Section, AMU",
+    "aka": [
+     "Syllabi_ADFT_Grading System_wef-2020-21.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Civil-Engineering/_Curriculum/Official/Diploma_Civil-Engineering_Syllabus_2020-21.pdf",
+   "meta": {
+    "credit": "Department of Civil Engineering Section, AMU",
+    "aka": [
+     "Syllabi__Civil_Grading System_wef-2020-21.pdf"
+    ]
+   }
+  }
+ ]
+}

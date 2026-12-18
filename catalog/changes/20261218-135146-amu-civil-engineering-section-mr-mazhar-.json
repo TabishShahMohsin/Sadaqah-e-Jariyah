@@ -1,0 +1,93 @@
+{
+ "id": "20261218-135146-amu-civil-engineering-section-mr-mazhar-",
+ "created": "2026-12-18T13:51:46+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Mr. Mazhar Ali",
+  "note": "Study material that Mr. Mazhar Ali (Department of Civil Engineering Section, AMU) posted on their faculty profile on amu.ac.in. File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS SECTION'S PROGRAMMES ON THE SITE: Diploma Civil Engineering (programme id dip-ce, folder Faculty-of-Engineering-and-Technology/Diploma/Civil-Engineering, 6 semesters); Diploma Food Technology (Advance Diploma) (programme id adft, folder Faculty-of-Engineering-and-Technology/Diploma/Food-Technology, 4 semesters). This is a section of AMU's University Polytechnic (or Women's Polytechnic): it teaches the three-year Diploma in Engineering, whose courses are under Faculty-of-Engineering-and-Technology/Diploma/<Branch>/Sem<n>/ (shared science and humanities courses in Diploma/Shared-Courses or Diploma/Womens-Shared-Courses). Current course codes start with P (University Polytechnic, e.g. PME601C) or W (Women's Polytechnic, e.g. WEL603C); the first digit is the semester. Older diploma codes (BME-605, BCE-403, BLC-501, WLE-205, WIT-102 ...) are the previous scheme: place such material in today's diploma course that teaches the same topic. Many of these teachers also teach B.E. (Evening) or B.Tech courses (codes like MEH3450, MEC6270, ELA2110): those files go to the B.Tech/B.E. course, not the diploma. Architecture and Interior Design diploma courses are not on the site yet: decide review for them. If no current course covers the topic, decide review. Published papers, theses and the teacher's own research are rejected; marks, attendance, seating plans, timetables and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Civil-Engineering/Sem6/PCE601C_Geotechnical-Engineering/Unit-1/Class-Notes_Unit-1_Soil.pdf",
+   "s": 1545313,
+   "h": "b58cf5209abdaf1d48c8405cdc2280ee48cf27d27cb194eae6cbe307f670172e",
+   "t": 1797601906,
+   "meta": {
+    "professor": "Mazhar Ali",
+    "credit": "Mr. Mazhar Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Civil-Engineering/Sem6/PCE601C_Geotechnical-Engineering/Unit-2/Class-Notes_Unit-2_Soil.pdf",
+   "s": 1354700,
+   "h": "fd341eee02045e72950e211b8fbe9a5cc6420c12502388f77e9b0c0f6de3aa28",
+   "t": 1797601906,
+   "meta": {
+    "professor": "Mazhar Ali",
+    "credit": "Mr. Mazhar Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Civil-Engineering/Sem6/PCE601C_Geotechnical-Engineering/Unit-3/Class-Notes_Unit-3_Soil-Water.pdf",
+   "s": 1111622,
+   "h": "6b33bc77993e2d8d0173d191f60d971fc898b9db5ce32e76658655f0b3cdf82b",
+   "t": 1797601906,
+   "meta": {
+    "professor": "Mazhar Ali",
+    "credit": "Mr. Mazhar Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Civil-Engineering/Sem6/PCE690C_Geotechnical-Engineering-Lab/Manuals/Experiment-1_Sieve-Analysis.pdf",
+   "s": 687525,
+   "h": "6f65e5147140d4c6970aa80ee17934475de4914323ccf0e96861c770c52581e5",
+   "t": 1797601906,
+   "meta": {
+    "author": "Mohammad Israil, Mazhar Ali, Syed Abu Rehan",
+    "professor": "Mazhar Ali",
+    "credit": "Mr. Mazhar Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Civil-Engineering/Sem6/PCE690C_Geotechnical-Engineering-Lab/Manuals/Experiment-3_Specific-Gravity-by-Pycnometer.pdf",
+   "s": 377513,
+   "h": "5ddf9cfd4436d6ed93727f22dd1be4d182434dc28f31a3fd306076cad6bce2e1",
+   "t": 1797601906,
+   "meta": {
+    "author": "Mohammad Israil, Mazhar Ali, Syed Abu Rehan",
+    "professor": "Mazhar Ali",
+    "credit": "Mr. Mazhar Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Civil-Engineering/Sem6/PCE690C_Geotechnical-Engineering-Lab/Manuals/Experiment-5_Liquid-Limit.pdf",
+   "s": 415273,
+   "h": "3727f5e2d8bc287a77af30ca1978fdafac7c73461345bd55cdfc90d01257c539",
+   "t": 1797601906,
+   "meta": {
+    "author": "Mohammad Israil, Mazhar Ali, Syed Abu Rehan",
+    "professor": "Mazhar Ali",
+    "credit": "Mr. Mazhar Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Civil-Engineering/Sem6/PCE690C_Geotechnical-Engineering-Lab/Manuals/Experiment-2_Field-Density-by-Core-Cutter-Method.pdf",
+   "s": 395401,
+   "h": "4fb4e2c2bccd98cefa9a36d1c7c6a8fa5c5a667b56b0e1bb709ced9e7789e52b",
+   "t": 1797601906,
+   "meta": {
+    "professor": "Mazhar Ali",
+    "credit": "Mr. Mazhar Ali"
+   }
+  }
+ ]
+}

@@ -1,0 +1,145 @@
+{
+ "id": "20261218-135554-amu-electronics-engg-section-women-s-pol",
+ "created": "2026-12-18T13:55:54+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Shahnawaz Uddin",
+  "note": "Study material that Dr. Shahnawaz Uddin (Department of Electronics Engg Section Women’s Polytechnic, AMU) posted on their faculty profile on amu.ac.in. File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS SECTION'S PROGRAMMES ON THE SITE: Diploma Electronics Engineering (Women's Polytechnic) (programme id wdip-el, folder Faculty-of-Engineering-and-Technology/Diploma/Womens-Electronics-Engineering, 6 semesters); Diploma Communication Engineering (Women's Polytechnic) (programme id wdip-cm, folder Faculty-of-Engineering-and-Technology/Diploma/Womens-Communication-Engineering, 4 semesters). This is a section of AMU's University Polytechnic (or Women's Polytechnic): it teaches the three-year Diploma in Engineering, whose courses are under Faculty-of-Engineering-and-Technology/Diploma/<Branch>/Sem<n>/ (shared science and humanities courses in Diploma/Shared-Courses or Diploma/Womens-Shared-Courses). Current course codes start with P (University Polytechnic, e.g. PME601C) or W (Women's Polytechnic, e.g. WEL603C); the first digit is the semester. Older diploma codes (BME-605, BCE-403, BLC-501, WLE-205, WIT-102 ...) are the previous scheme: place such material in today's diploma course that teaches the same topic. Many of these teachers also teach B.E. (Evening) or B.Tech courses (codes like MEH3450, MEC6270, ELA2110): those files go to the B.Tech/B.E. course, not the diploma. Architecture and Interior Design diploma courses are not on the site yet: decide review for them. If no current course covers the topic, decide review. Published papers, theses and the teacher's own research are rejected; marks, attendance, seating plans, timetables and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Womens-Communication-Engineering/Sem3/WEL392C_Electronics-Circuit-Simulation-Lab/Manuals/Lecture-Slides_Introduction-to-MATLAB.pdf",
+   "s": 1597352,
+   "h": "1b7bf6085bd0fb06bc9c4be294e1330cefeec48a44da3e0288447bedbed4997b",
+   "t": 1797602154,
+   "meta": {
+    "professor": "Shahnawaz Uddin",
+    "credit": "Dr. Shahnawaz Uddin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Womens-Communication-Engineering/Sem3/WEL301C_Electronics-Devices-and-Circuits-II/Unit-2/Lecture-Slides_Transistor-Biasing.pdf",
+   "s": 6745617,
+   "h": "a0853e2605636e2db0a893c800f742a1bef378c3238086d2e9a65eae0830483e",
+   "t": 1797602154,
+   "meta": {
+    "professor": "Shahnawaz Uddin",
+    "credit": "Dr. Shahnawaz Uddin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Womens-Communication-Engineering/Sem3/WEL301C_Electronics-Devices-and-Circuits-II/Unit-3/Lecture-Slides_Field-Effect-Transistor.pdf",
+   "s": 8818249,
+   "h": "ef5ee65b34ce16baf91f27996a5d40ed58b7642b09eb37868b7366e8207b6605",
+   "t": 1797602154,
+   "meta": {
+    "professor": "Shahnawaz Uddin",
+    "credit": "Dr. Shahnawaz Uddin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Womens-Communication-Engineering/Sem3/WEL301C_Electronics-Devices-and-Circuits-II/Unit-4/Lecture-Slides_Operational-Amplifier.pdf",
+   "s": 5857056,
+   "h": "d99b93857bac115efc6569f500f25effa62712b53d7d40a2f97f49b4ecda8ba6",
+   "t": 1797602154,
+   "meta": {
+    "professor": "Shahnawaz Uddin",
+    "credit": "Dr. Shahnawaz Uddin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Womens-Communication-Engineering/Sem3/WEL301C_Electronics-Devices-and-Circuits-II/Unit-1/Lecture-Slides_Bipolar-Junction-Transistor.pdf",
+   "s": 5958229,
+   "h": "e4a1938bc7136bca8a302bf57f813963a42db2cdd02c5871acb88d45e697f443",
+   "t": 1797602154,
+   "meta": {
+    "professor": "Shahnawaz Uddin",
+    "credit": "Dr. Shahnawaz Uddin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Electronics-Communication-Engineering/Sem6/PEL603E_Digital-Image-Processing/Unit-3/Lecture-Slides_Unit-3_Basics-of-Image-Compression.pdf",
+   "s": 4102647,
+   "h": "bd17e8fb22dda5be685c0e3a0aaa85051a525d37fb82b569dd13f7695ecfeac1",
+   "t": 1797602154,
+   "meta": {
+    "professor": "Shahnawaz Uddin",
+    "credit": "Dr. Shahnawaz Uddin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Womens-Electronics-Engineering/Sem5/WEL502C_Electronics-Instrumentation/Unit-3/Lecture-Slides_Unit-3_Transducers-and-Instrumentation-Amplifier.pdf",
+   "s": 2995037,
+   "h": "5f919cf4aca2632a653f94024f36ebdccace8802bce89d12bb939bf09ece26ce",
+   "t": 1797602154,
+   "meta": {
+    "professor": "Shahnawaz Uddin",
+    "credit": "Dr. Shahnawaz Uddin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Electronics-Communication-Engineering/Sem6/PEL603E_Digital-Image-Processing/Unit-4/Lecture-Slides_Unit-4_Image-Compression-Algorithms.pdf",
+   "s": 3179271,
+   "h": "d1eac4424c554f0af0b9cdb8eaa63d9400f85fc5555c29eb6dc090a5b0e1c495",
+   "t": 1797602154,
+   "meta": {
+    "professor": "Shahnawaz Uddin",
+    "credit": "Dr. Shahnawaz Uddin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Womens-Electronics-Engineering/Sem5/WEL502C_Electronics-Instrumentation/Unit-4/Lecture-Slides_Unit-4_Miscellaneous-Instruments_2.pdf",
+   "s": 3695661,
+   "h": "511e69585fe0db9d896b4410bebdceb3da93264e8282ae4dab0483564e62036c",
+   "t": 1797602154,
+   "meta": {
+    "professor": "Shahnawaz Uddin",
+    "credit": "Dr. Shahnawaz Uddin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Womens-Electronics-Engineering/Sem5/WEL502C_Electronics-Instrumentation/Unit-5/Lecture-Slides_Unit-5_Automatic-Control-Systems.pdf",
+   "s": 4424850,
+   "h": "bcdb22a44d0277a61b978eb933f7595a99d3fff06f33848ec690e767dfc4c2ae",
+   "t": 1797602154,
+   "meta": {
+    "professor": "Shahnawaz Uddin",
+    "credit": "Dr. Shahnawaz Uddin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Electronics-Communication-Engineering/Sem4/PEL403C_Principle-of-Communication/Unit-2/Lecture-Slides_Modulation-and-Multiplexing-Techniques.pdf",
+   "s": 4236262,
+   "h": "ddabcff4c611d716f9997b6bfa4359189d780f91ab5093b984b6125d2f2864f6",
+   "t": 1797602154,
+   "meta": {
+    "professor": "Shahnawaz Uddin",
+    "credit": "Dr. Shahnawaz Uddin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Electronics-Communication-Engineering/Sem4/PEL403C_Principle-of-Communication/Unit-4/Lecture-Slides_Transmission-Channels.pdf",
+   "s": 2295789,
+   "h": "faab373f9f4900330d71547cde220ce04b2679f8c28847cd8b11a60f5fcdf057",
+   "t": 1797602154,
+   "meta": {
+    "professor": "Shahnawaz Uddin",
+    "credit": "Dr. Shahnawaz Uddin"
+   }
+  }
+ ]
+}

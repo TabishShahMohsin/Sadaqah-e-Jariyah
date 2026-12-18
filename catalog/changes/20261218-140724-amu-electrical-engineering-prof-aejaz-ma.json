@@ -1,0 +1,270 @@
+{
+ "id": "20261218-140724-amu-electrical-engineering-prof-aejaz-ma",
+ "created": "2026-12-18T14:07:24+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Prof. Aejaz Masood",
+  "note": "Study material that Prof. Aejaz Masood (Department of Electrical Engineering, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/351974714_3112.pdf, https://api.amu.ac.in/storage/file/study_material/800903600_3112.pdf, https://api.amu.ac.in/storage/file/study_material/8173.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Tech Electrical Engineering (programme id btech-ee, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering, 6 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/_Old-Syllabus-Subjects/EEE6600_Partial-Discharges-in-Power-Apparatus/PYQs-and-Assignments/Z_Assignment-2_Partial-Discharges-in-Power-Apparatus.pdf",
+   "s": 290799,
+   "h": "10755f518d6d2086f40e1e15934cd2c1beba9bd98469f20e37923297d6b5cf91",
+   "t": 1797602844,
+   "meta": {
+    "professor": "Aejaz Masood",
+    "credit": "Prof. Aejaz Masood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/_Old-Syllabus-Subjects/EEE6600_Partial-Discharges-in-Power-Apparatus/PYQs-and-Assignments/Z_Assignment-1_Partial-Discharges-in-Power-Apparatus.pdf",
+   "s": 114937,
+   "h": "a4d54650352d61f13ab5ea2c8e0207656c64591224f8b59040031a90a5d89695",
+   "t": 1797602844,
+   "meta": {
+    "professor": "Aejaz Masood",
+    "credit": "Prof. Aejaz Masood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem6/EEC3922_Power-System-and-High-Voltage-Lab/Manuals/Experiment-1_Flashover-Voltage-of-Polluted-Disc-Insulators_EEC-6932.pdf",
+   "s": 51128,
+   "h": "a956f1b981fe95af7e6c5dbfd52217b3588d7f2b10bd37f229323935a00214ed",
+   "t": 1797602844,
+   "meta": {
+    "professor": "Aejaz Masood",
+    "credit": "Prof. Aejaz Masood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/Unit-1/Notes_Unit-3_Behavior-of-Dielectrics-under-Liquid-Nitrogen.pdf",
+   "s": 55939,
+   "h": "efd8c0b215519bec515bfcd5db91a2a7f2221331cf36692690ffcdf563f99e74",
+   "t": 1797602844,
+   "meta": {
+    "professor": "Aejaz Masood",
+    "credit": "Prof. Aejaz Masood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/Unit-1/Lecture-Slides_High-Temperature-Superconductor-Insulation.pdf",
+   "s": 1149596,
+   "h": "d87bca77eb9212e93325c5f1c7ea34eb4ea9c3917d6de692db717e7fc55e90f7",
+   "t": 1797602844,
+   "meta": {
+    "professor": "Aejaz Masood",
+    "credit": "Prof. Aejaz Masood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/Unit-1/Book-Page_Electric-Strength-of-Insulating-Materials_P1.pdf",
+   "s": 122811,
+   "h": "8f2ce6469473d3faca5e9744f0533b51630fe559abfe641c8f2ffee087139427",
+   "t": 1797602844,
+   "meta": {
+    "professor": "Aejaz Masood",
+    "credit": "Prof. Aejaz Masood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/Unit-1/Notes_Experimental-Techniques-Dielectric-Constant-Part-1.pdf",
+   "s": 97925,
+   "h": "879593c6c56777c69b6d26c4cf9b5d011a4b7beb9f0a166a14fb37200407182f",
+   "t": 1797602844,
+   "meta": {
+    "professor": "Aejaz Masood",
+    "credit": "Prof. Aejaz Masood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/Unit-1/Notes_Experimental-Techniques-Dielectric-Constant-Part-2.pdf",
+   "s": 84178,
+   "h": "efa26ad9fdf8908a6a7df1b5c35b446e33cc48e50e6a032f19486630fdd43f19",
+   "t": 1797602844,
+   "meta": {
+    "professor": "Aejaz Masood",
+    "credit": "Prof. Aejaz Masood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/Unit-1/Notes_Experimental-Techniques-Three-Electrode-System.pdf",
+   "s": 73399,
+   "h": "89f8bb88eda84f3fe22ae903db5ad1f3184a7dbe6375d28d9cf2fb4d85f9f5ff",
+   "t": 1797602844,
+   "meta": {
+    "professor": "Aejaz Masood",
+    "credit": "Prof. Aejaz Masood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/Unit-1/Notes_Experimental-Techniques-LCR-Databridge.pdf",
+   "s": 65715,
+   "h": "5060ac6760d7760f6ce79acdc53d91ec301a6205ced1ac62266bfa627918bc8e",
+   "t": 1797602844,
+   "meta": {
+    "professor": "Aejaz Masood",
+    "credit": "Prof. Aejaz Masood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/Unit-1/Notes_Experimental-Techniques-LCR-Databridge-Specifications.pdf",
+   "s": 60901,
+   "h": "f58b84060bde15206cb60ebb546af50a778647b7e675b55f8876d8117afca609",
+   "t": 1797602844,
+   "meta": {
+    "professor": "Aejaz Masood",
+    "credit": "Prof. Aejaz Masood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/Unit-1/Notes_Experimental-Techniques-Specimen-Preparation.pdf",
+   "s": 96976,
+   "h": "6781fe9d2ded52bf308fa50c1e15fdf8b7171c7b3c570756ac23be61932fbcb7",
+   "t": 1797602844,
+   "meta": {
+    "professor": "Aejaz Masood",
+    "credit": "Prof. Aejaz Masood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem3/APS2052_Electrical-Engineering-Materials/Complete-Notes/EEE6570_Syllabus.pdf",
+   "s": 67750,
+   "h": "bb21d7de02ca0e3869524a88ff75dec703706b0f4fdc393959a3086be72790cd",
+   "t": 1797602844,
+   "meta": {
+    "professor": "Aejaz Masood",
+    "credit": "Prof. Aejaz Masood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem3/APS2052_Electrical-Engineering-Materials/Complete-Notes/Z_Reading-List_Week-2_Superconductivity-in-Power-Systems.pdf",
+   "s": 78141,
+   "h": "6a8c653c383ba43773a7f7a1bb2da6e40451e5b03b9578409601f3e593b5d0f6",
+   "t": 1797602844,
+   "meta": {
+    "professor": "Aejaz Masood",
+    "credit": "Prof. Aejaz Masood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/Complete-Notes/Notes_Insulating-Materials-at-Cryogenic-Temperatures-Week-3.pdf",
+   "s": 80729,
+   "h": "876af6aa08f68c27db33ea91473e81c23f9e6a9ce70308f312495c15733c7283",
+   "t": 1797602844,
+   "meta": {
+    "professor": "Aejaz Masood",
+    "credit": "Prof. Aejaz Masood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/Complete-Notes/Lecture-Slides_High-Temperature-Superconductor-Insulation_Cryogenic-Liquid-Dielectrics.pdf",
+   "s": 1443017,
+   "h": "05a53d6d1e3c58fa308975f4922c46a280cbb7a91e3fba2773e37c33e5d5b382",
+   "t": 1797602844,
+   "meta": {
+    "professor": "Aejaz Masood",
+    "credit": "Prof. Aejaz Masood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/Complete-Notes/Lecture-Slides_High-Temperature-Superconductor-Liquid-Insulation.pdf",
+   "s": 314862,
+   "h": "e3e812f79c28caf3b5fa64fc33828bb7cc112fad2caeeef7cdd8e03078726859",
+   "t": 1797602844,
+   "meta": {
+    "professor": "Aejaz Masood",
+    "credit": "Prof. Aejaz Masood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem3/APS2052_Electrical-Engineering-Materials/Unit-1/Book-Page_Meissner-Effect_Unit-1.pdf",
+   "s": 87224,
+   "h": "41dd7cf6f1b2191188e5c4839c9a9622d1e8f8b541e357e69efd7b8b3d0535d2",
+   "t": 1797602844,
+   "meta": {
+    "credit": "Prof. Aejaz Masood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem3/APS2052_Electrical-Engineering-Materials/Complete-Notes/Class-Notes_Unit-1_Penetration-of-Applied-Magnetic-Field-into-Superconductor.pdf",
+   "s": 85759,
+   "h": "1ba08bae1be93e4003c1eae56efbb5fd997771ad506a89fff4c48be3ed2d1d46",
+   "t": 1797602844,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Aejaz Masood",
+    "credit": "Prof. Aejaz Masood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem3/APS2052_Electrical-Engineering-Materials/Unit-1/Class-Notes_Unit-1_Types-of-Superconductors.pdf",
+   "s": 127439,
+   "h": "630a1115637911164a42ee20e34acd40334ddced6ae0ea40c3ea8a0ad648e733",
+   "t": 1797602844,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Aejaz Masood",
+    "credit": "Prof. Aejaz Masood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem3/APS2052_Electrical-Engineering-Materials/Complete-Notes/Class-Notes_Unit-1_Introduction.pdf",
+   "s": 87238,
+   "h": "10c383e5a97ba2b8ed19b4e52155f1c5abe47c36de7d9210bb1cde4a1a414d16",
+   "t": 1797602844,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Aejaz Masood",
+    "credit": "Prof. Aejaz Masood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem3/APS2052_Electrical-Engineering-Materials/Complete-Notes/Class-Notes_Unit-1_Transition-Temperature-and-Critical-Magnetic-Field.pdf",
+   "s": 109140,
+   "h": "629f7c6d9433c3f08d578fd91417d56dba26b237a16b26f798c512410f5a1ff1",
+   "t": 1797602844,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Aejaz Masood",
+    "credit": "Prof. Aejaz Masood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem3/APS2052_Electrical-Engineering-Materials/Unit-1/Class-Notes_Unit-1_Zero-Resistivity.pdf",
+   "s": 124780,
+   "h": "3cb7b073af0f3c812d5b9d59e28c6bfbd5198c99ed37e18643632a60d19a4ed1",
+   "t": 1797602844,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Aejaz Masood",
+    "credit": "Prof. Aejaz Masood"
+   }
+  }
+ ]
+}

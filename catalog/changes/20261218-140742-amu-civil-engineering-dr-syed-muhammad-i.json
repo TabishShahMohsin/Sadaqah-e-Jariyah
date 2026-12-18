@@ -1,0 +1,296 @@
+{
+ "id": "20261218-140742-amu-civil-engineering-dr-syed-muhammad-i",
+ "created": "2026-12-18T14:07:42+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Syed Muhammad Ibrahim",
+  "note": "Study material that Dr. Syed Muhammad Ibrahim (Department of Civil Engineering, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/99991374.pdf, https://api.amu.ac.in/storage/file/study_material/99991375.pdf, https://api.amu.ac.in/storage/file/study_material/2954.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Tech Civil Engineering (programme id btech-ce, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering, 6 semesters); M.Tech Structural Engineering (programme id mtech-struct, folder Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering, 4 semesters); M.Tech Environmental Engineering (programme id mtech-env, folder Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering, 4 semesters); M.Tech Hydraulic Structures (programme id mtech-hyd, folder Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering, 4 semesters); M.Tech Sustainable Engineering (programme id mtech-sustain, folder Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering, 4 semesters); M.Tech Earthquake Engineering & Disaster Management (programme id mtech-quake, folder Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering, 4 semesters); M.Tech Geotechnical Engineering (programme id mtech-geotech, folder Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering, 4 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_Old-Syllabus-Subjects/CEA1120_Strength-of-Materials/Unit-1/Z_MCQ-and-SAQ_Unit-1_CEA1120.pdf",
+   "s": 720124,
+   "h": "98674c56ef0dfd6de7ffb360169c51fb740c488bda7c29a2b5c44602e2b532c4",
+   "t": 1797602862,
+   "meta": {
+    "professor": "Syed Muhammad Ibrahim",
+    "year": "2019-20",
+    "credit": "Dr. Syed Muhammad Ibrahim"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_Old-Syllabus-Subjects/CEA1120_Strength-of-Materials/PYQs-and-Assignments/Z_Tutorial-Sheets_All_CEA1120.pdf",
+   "s": 4062934,
+   "h": "bad8a83c5bd21a9fbfcd3e02458d478cc056717ee62d0f06c5222844ea439af5",
+   "t": 1797602862,
+   "meta": {
+    "professor": "Syed Muhammad Ibrahim",
+    "credit": "Dr. Syed Muhammad Ibrahim"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_Old-Syllabus-Subjects/CEA1120_Strength-of-Materials/Unit-2/Lecture-Slides_Shear-Stress-in-a-Straight-Member.pdf",
+   "s": 10936506,
+   "h": "1e708f9849c808fb9b21a6d79d5bdd4993d1821a8d94e1b9f8ed64b4431cfaa8",
+   "t": 1797602862,
+   "meta": {
+    "professor": "Syed Muhammad Ibrahim",
+    "credit": "Dr. Syed Muhammad Ibrahim"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_Old-Syllabus-Subjects/CEA1120_Strength-of-Materials/Books-and-Resources/Link_Complete-Notes_CEA1120.pdf",
+   "s": 90198,
+   "h": "f29dbf3b0ecdf559b4df1e4c5bfac20c8ce29be556817ad3388f2c47ccf55229",
+   "t": 1797602862,
+   "meta": {
+    "credit": "Dr. Syed Muhammad Ibrahim"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_Old-Syllabus-Subjects/CEA1120_Strength-of-Materials/PYQs-and-Assignments/Z_Assignment-1_CEA1120_3.pdf",
+   "s": 168471,
+   "h": "a461f7c31d10e61bd7fa20883a30381db0c22672e25efe37948a6cc3578c8198",
+   "t": 1797602862,
+   "meta": {
+    "professor": "Syed Muhammad Ibrahim",
+    "credit": "Dr. Syed Muhammad Ibrahim"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_Old-Syllabus-Subjects/CEA1120_Strength-of-Materials/Unit-3/Lecture-Slides_Stress-Transformation_2.pdf",
+   "s": 2126291,
+   "h": "e0292195647ca47a96142dd2bfadf2e8590af413fd4b66aef9cbaa937bc6bae3",
+   "t": 1797602862,
+   "meta": {
+    "professor": "Syed Muhammad Ibrahim",
+    "year": "2019-20",
+    "credit": "Dr. Syed Muhammad Ibrahim"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem4/CEC2202_Structural-Mechanics/Complete-Notes/Lecture-Slides_Three-Hinged-Arch.pdf",
+   "s": 480076,
+   "h": "4b760bc21702021a7663cf20bbd61c4d72c08ef6b4212db93ba4354fbbad0f7f",
+   "t": 1797602862,
+   "meta": {
+    "professor": "Syed Muhammad Ibrahim",
+    "credit": "Dr. Syed Muhammad Ibrahim"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem4/CEC2202_Structural-Mechanics/Unit-2/Class-Notes_Unit-2_Shear-Force-and-Bending-Moment-Diagrams.pdf",
+   "s": 643304,
+   "h": "1d4ec96ca36f9e22bb167accc91d46e7d3e3cc13e9ad9926c5495c067b17afb0",
+   "t": 1797602862,
+   "meta": {
+    "professor": "Syed Muhammad Ibrahim",
+    "credit": "Dr. Syed Muhammad Ibrahim"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem4/CEC2202_Structural-Mechanics/Unit-2/Class-Notes_Unit-2_Bending-Moment-and-Shear-Force-Problems.pdf",
+   "s": 807634,
+   "h": "1acd7d9dcb3ab49e6fdb5e29afed689f570faf22300ca04ef7d27fcede76e45c",
+   "t": 1797602862,
+   "meta": {
+    "professor": "Syed Muhammad Ibrahim",
+    "credit": "Dr. Syed Muhammad Ibrahim"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem4/CEC2202_Structural-Mechanics/Unit-2/Lecture-Slides_Torsional-Deformation-of-Circular-Shaft-and-Angle-of-Twist.pdf",
+   "s": 1210836,
+   "h": "5444e7077123df2d64a57bcb844d190880a811c61873a6b9fd44d4762bea76ff",
+   "t": 1797602862,
+   "meta": {
+    "professor": "Syed Muhammad Ibrahim",
+    "credit": "Dr. Syed Muhammad Ibrahim"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem4/CEC2202_Structural-Mechanics/Unit-2/Lecture-Slides_Bending-Stresses.pdf",
+   "s": 1708873,
+   "h": "2b3626f602293cdd85c575a6c95b26e036464e86f84e504ae45a09b39ab1742d",
+   "t": 1797602862,
+   "meta": {
+    "professor": "Syed Muhammad Ibrahim",
+    "credit": "Dr. Syed Muhammad Ibrahim"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem4/CEC2202_Structural-Mechanics/Unit-2/Lecture-Slides_Shear-Stresses.pdf",
+   "s": 296667,
+   "h": "b5e62c474c1728cb11f529b1f50eb62af3356f1ad72887f050628a0cc063e356",
+   "t": 1797602862,
+   "meta": {
+    "professor": "Syed Muhammad Ibrahim",
+    "credit": "Dr. Syed Muhammad Ibrahim"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_Old-Syllabus-Subjects/CEA1120_Strength-of-Materials/Unit-1/Lecture-Slides_Trusses-Introduction-Types-Stability-Determinacy.pdf",
+   "s": 1240796,
+   "h": "03468cbd7578fa37ba1550e7a926028de0daae1d90021bf46e4f4f9b90b410db",
+   "t": 1797602862,
+   "meta": {
+    "professor": "Syed Muhammad Ibrahim",
+    "credit": "Dr. Syed Muhammad Ibrahim"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_Old-Syllabus-Subjects/CEA1120_Strength-of-Materials/Unit-1/Lecture-Slides_Trusses-Types-and-Stability.pdf",
+   "s": 844504,
+   "h": "b93dc062479973df106a63364936751c0ced05e414ca81cdd19e31c1e527fab0",
+   "t": 1797602862,
+   "meta": {
+    "professor": "Syed Muhammad Ibrahim",
+    "credit": "Dr. Syed Muhammad Ibrahim"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_Old-Syllabus-Subjects/CEA1120_Strength-of-Materials/Unit-1/Lecture-Slides_Trusses-Method-of-Joints.pdf",
+   "s": 656011,
+   "h": "2be8f20234a7884baf5bf8e742a6fbd6719d09de57be2035608230b640468597",
+   "t": 1797602862,
+   "meta": {
+    "professor": "Syed Muhammad Ibrahim",
+    "credit": "Dr. Syed Muhammad Ibrahim"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_Old-Syllabus-Subjects/CEA1120_Strength-of-Materials/Unit-1/Lecture-Slides_Trusses-Method-of-Sections.pdf",
+   "s": 175536,
+   "h": "62b1400ec4a6e3aa14b21fa255e11249f7b0d622420a2a03c48d73ec151d6990",
+   "t": 1797602862,
+   "meta": {
+    "professor": "Syed Muhammad Ibrahim",
+    "credit": "Dr. Syed Muhammad Ibrahim"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem5/CEC3152_Structural-Analysis-I/Unit-4/Notes_Analysis-of-Three-Hinged-Arch.pdf",
+   "s": 1544442,
+   "h": "f2a5026b67f98da28b2915ba614a9740007ea832adc1ead6b2997efaf206981f",
+   "t": 1797602862,
+   "meta": {
+    "professor": "Ibrahim",
+    "credit": "Dr. Syed Muhammad Ibrahim"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_Old-Syllabus-Subjects/CEA1120_Strength-of-Materials/PYQs-and-Assignments/Z_Assignment-1_2019-20.pdf",
+   "s": 137129,
+   "h": "de8a948784b9d644872f754583a2c7fee4b51ced6545506594a97f013161a1dc",
+   "t": 1797602862,
+   "meta": {
+    "professor": "Syed Muhammad Ibrahim",
+    "credit": "Dr. Syed Muhammad Ibrahim"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_Old-Syllabus-Subjects/CEA1120_Strength-of-Materials/PYQs-and-Assignments/Z_Tutorial-10_Trusses.pdf",
+   "s": 428555,
+   "h": "fe52d6f880eaac61e535436f5d30b273edb061ecb74d7561e4bda81c0d7c355c",
+   "t": 1797602862,
+   "meta": {
+    "professor": "Zaid Mohammad",
+    "credit": "Dr. Syed Muhammad Ibrahim"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_Old-Syllabus-Subjects/CEA1120_Strength-of-Materials/PYQs-and-Assignments/Z_Assignment_2019-20.pdf",
+   "s": 115110,
+   "h": "bdc8c925d8d6a640cab6d6934cfca7ec3f3321d4b88e4e437a2af7692b6c8506",
+   "t": 1797602862,
+   "meta": {
+    "credit": "Dr. Syed Muhammad Ibrahim"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_Old-Syllabus-Subjects/CEA1120_Strength-of-Materials/Unit-3/Lecture-Slides_Stress-Transformation.pdf",
+   "s": 2126400,
+   "h": "c6a1ab9eb57601833915bf2106bb53c36013fe614bdbe78b87257a4c5e563772",
+   "t": 1797602862,
+   "meta": {
+    "credit": "Dr. Syed Muhammad Ibrahim"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_Old-Syllabus-Subjects/CEA1120_Strength-of-Materials/PYQs-and-Assignments/Z_Tutorial-Sheets-1-5_2018-19_Selected-Answers.pdf",
+   "s": 124167,
+   "h": "5c0e7de4c39637df0408bfc0b4fe52b1a423131a3a6c2185291e6943de037fec",
+   "t": 1797602862,
+   "meta": {
+    "year": "2018-19",
+    "credit": "Dr. Syed Muhammad Ibrahim"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_Old-Syllabus-Subjects/CEA1120_Strength-of-Materials/Unit-2/Lecture-Slides_Torsion.pdf",
+   "s": 14637486,
+   "h": "aeb200b13667b1a2c242f735b2dcc9c89f55c6f864722ed3d86322cf22b2a6ef",
+   "t": 1797602862,
+   "meta": {
+    "credit": "Dr. Syed Muhammad Ibrahim"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_Old-Syllabus-Subjects/CEA1120_Strength-of-Materials/PYQs-and-Assignments/Z_Tutorial-5_Stress-Transformation-and-Mohr-Circle.pdf",
+   "s": 371193,
+   "h": "8383dd5f51897dcf0cd9dbb616e16d9cba5f53427c91cbc4abbcdce817a2064a",
+   "t": 1797602862,
+   "meta": {
+    "professor": "Zaid Mohammad",
+    "credit": "Dr. Syed Muhammad Ibrahim"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_Old-Syllabus-Subjects/CEA1120_Strength-of-Materials/Unit-2/Class-Notes_Shear-Stress-in-Straight-Member.pdf",
+   "s": 280610,
+   "h": "3cd2c7455475a7959c02fd44bdc19c09f41ce6f87fb74228e2f29921c50e34f8",
+   "t": 1797602862,
+   "meta": {
+    "professor": "Syed Muhammad Ibrahim",
+    "credit": "Dr. Syed Muhammad Ibrahim"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/_Old-Syllabus-Subjects/CEA1120_Strength-of-Materials/Unit-3/Class-Notes_Torsion-of-Shaft.pdf",
+   "meta": {
+    "credit": "Sabahat Ahmad Khan, Dr. Syed Muhammad Ibrahim",
+    "aka": [
+     "Students-CEA 1120-Torsional deformation of circular shaft-Angle of Twist.pdf"
+    ]
+   }
+  }
+ ]
+}

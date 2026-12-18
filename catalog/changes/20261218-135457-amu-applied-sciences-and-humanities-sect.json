@@ -1,0 +1,68 @@
+{
+ "id": "20261218-135457-amu-applied-sciences-and-humanities-sect",
+ "created": "2026-12-18T13:54:57+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Shafiqullah",
+  "note": "Study material that Dr. Shafiqullah (Department of Applied Sciences and Humanities Section, AMU) posted on their faculty profile on amu.ac.in. File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS SECTION'S PROGRAMMES ON THE SITE: Diploma Civil Engineering (programme id dip-ce, folder Faculty-of-Engineering-and-Technology/Diploma/Civil-Engineering, 6 semesters); Diploma Mechanical Engineering (programme id dip-me, folder Faculty-of-Engineering-and-Technology/Diploma/Mechanical-Engineering, 6 semesters); Diploma Electrical Engineering (programme id dip-ee, folder Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering, 6 semesters); Diploma Electrical & Instrumentation Engineering (programme id dip-ei, folder Faculty-of-Engineering-and-Technology/Diploma/Electrical-Instrumentation-Engineering, 6 semesters); Diploma Electronics & Communication Engineering (programme id dip-ec, folder Faculty-of-Engineering-and-Technology/Diploma/Electronics-Communication-Engineering, 6 semesters); Diploma Computer Science & Engineering (programme id dip-cs, folder Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering, 6 semesters); Diploma Leather Goods & Footwear Technology (programme id dip-lft, folder Faculty-of-Engineering-and-Technology/Diploma/Leather-Footwear-Technology, 6 semesters). This is a section of AMU's University Polytechnic (or Women's Polytechnic): it teaches the three-year Diploma in Engineering, whose courses are under Faculty-of-Engineering-and-Technology/Diploma/<Branch>/Sem<n>/ (shared science and humanities courses in Diploma/Shared-Courses or Diploma/Womens-Shared-Courses). Current course codes start with P (University Polytechnic, e.g. PME601C) or W (Women's Polytechnic, e.g. WEL603C); the first digit is the semester. Older diploma codes (BME-605, BCE-403, BLC-501, WLE-205, WIT-102 ...) are the previous scheme: place such material in today's diploma course that teaches the same topic. Many of these teachers also teach B.E. (Evening) or B.Tech courses (codes like MEH3450, MEC6270, ELA2110): those files go to the B.Tech/B.E. course, not the diploma. Architecture and Interior Design diploma courses are not on the site yet: decide review for them. If no current course covers the topic, decide review. Published papers, theses and the teacher's own research are rejected; marks, attendance, seating plans, timetables and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/APS1112_Applied-Physics/PYQs-and-Assignments/Z_Assignment_2020-21_BE-Electrical-Engineering-II.pdf",
+   "s": 746633,
+   "h": "3984c36ae5c7662188a2777862aef6d2a10ba40573a9c649d293586005b4b1cf",
+   "t": 1797602097,
+   "meta": {
+    "professor": "Dr. Shafiqullah",
+    "credit": "Dr. Shafiqullah"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/APS1112_Applied-Physics/PYQs-and-Assignments/Z_Assignment-Unit-3_BPH-201_Applied-Physics.pdf",
+   "s": 3073,
+   "h": "0c58d3f679a65f15c723ca815cac89aa9b80f7a65a12d046e41deb9a182cced6",
+   "t": 1797602097,
+   "meta": {
+    "professor": "Dr. Shafiqullah",
+    "credit": "Dr. Shafiqullah"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/APS1112_Applied-Physics/Unit-3/Class-Notes_Unit-3_Rutherford-Atomic-Model_Applied-Physics-II.pdf",
+   "s": 6131139,
+   "h": "bd2b31704098e9d9f6cb9b3b8371fe0b62cc7eaa92179c584755b6da09c3b1d2",
+   "t": 1797602097,
+   "meta": {
+    "professor": "Dr. Shafiqullah",
+    "credit": "Dr. Shafiqullah"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/APS1112_Applied-Physics/Complete-Notes/Class-Notes_Unit-1_Electrostatics-BPH-201.pdf",
+   "s": 4675661,
+   "h": "7d5ad883c0b0b5f33e47a5819ea158204bbb7933b1329f779f107ca0e21b3ecf",
+   "t": 1797602097,
+   "meta": {
+    "professor": "Dr. Shafiqullah",
+    "credit": "Dr. Shafiqullah"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/APS1112_Applied-Physics/PYQs-and-Assignments/Z_Assignment-Unit-1_Numericals-BPH-201_Applied-Physics.pdf",
+   "s": 1652577,
+   "h": "d32f9c6cc8571e6fe4e6b2e20e90536113574a62af44a4c5be5a1a1a1845d4a3",
+   "t": 1797602097,
+   "meta": {
+    "professor": "Dr. Shafiqullah",
+    "credit": "Dr. Shafiqullah"
+   }
+  }
+ ]
+}

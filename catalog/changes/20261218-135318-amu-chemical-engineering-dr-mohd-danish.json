@@ -1,0 +1,236 @@
+{
+ "id": "20261218-135318-amu-chemical-engineering-dr-mohd-danish",
+ "created": "2026-12-18T13:53:18+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Mohd Danish",
+  "note": "Study material that Dr. Mohd Danish (Department of Chemical Engineering, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/9038.pdf, https://api.amu.ac.in/storage/file/study_material/9008.pdf, https://api.amu.ac.in/storage/file/study_material/7929.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Tech Chemical Engineering (programme id btech-che, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering, 6 semesters); M.Tech Chemical Engineering (programme id mtech-chem, folder Faculty-of-Engineering-and-Technology/MTech/Chemical-Engineering, 4 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Chemical-Engineering/Sem2/CHC6060_Chemical-Reactor-Analysis-and-Design/Syllabus/CHC6060_Syllabus_2.pdf",
+   "s": 309623,
+   "h": "a6dda12a2950d65dc057b5d00e4f90cb79f3ad7b4a9d74958f43e760251f533e",
+   "t": 1797601998,
+   "meta": {
+    "source": "AMU website (official)",
+    "credit": "Dr. Mohd Danish"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Chemical-Engineering/Sem1/CHC6020_Process-Modeling-and-Simulation/Complete-Notes/Class-Notes_Process-Modelling-and-Simulation-I.pdf",
+   "s": 272041,
+   "h": "9790ad395ae33bdfe061752dcefd39be10e4e39f4881b269e35ff53be9ee98ee",
+   "t": 1797601998,
+   "meta": {
+    "source": "AMU website (official)",
+    "credit": "Dr. Mohd Danish"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Technology/Sem4/CHA2922_Unit-Operations-Lab-I/Manuals/Lab-Manual_Unit-Operations-Lab-I_Flow-Through-Straight-Circular-Tube.pdf",
+   "s": 821936,
+   "h": "7e15f90d6ed4be833b7b0e24bb6195e703f0ab21051a1cb5b5bd1e585bf3f42a",
+   "t": 1797601998,
+   "meta": {
+    "source": "AMU website (official)",
+    "credit": "Dr. Mohd Danish"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem5/CHC3952_Reaction-Engineering-and-Thermodynamics-Lab/Manuals/Lab-Manual_Reaction-Engineering-and-Thermodynamics-Lab_CH-394.pdf",
+   "s": 2279598,
+   "h": "ed22f0f92a597b32d86ffa8d18513c0c98b3172505923fb1587371c795a000b5",
+   "t": 1797601998,
+   "meta": {
+    "source": "AMU website (official)",
+    "credit": "Dr. Mohd Danish"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem4/CHC2922_Fluid-Mechanics-Lab/Manuals/Lab-Manual_Fluid-Mechanics-Lab_CHC-2920.pdf",
+   "s": 5048678,
+   "h": "1a555e47e085fcc6219a6a6870026aa33280d0a7258ba24da47e7d23ef989bea",
+   "t": 1797601998,
+   "meta": {
+    "source": "AMU website (official)",
+    "credit": "Dr. Mohd Danish"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem4/CHC2922_Fluid-Mechanics-Lab/Manuals/Lab-Manual_Fluid-Mechanics-Lab_CHC-2922_Experiments.pdf",
+   "s": 16319681,
+   "h": "93287a68c17aad502f582c86ea6c234cd46e88b53e7296848d91e5ce9eadce2b",
+   "t": 1797601998,
+   "meta": {
+    "source": "AMU website (official)",
+    "credit": "Dr. Mohd Danish"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Chemical-Engineering/Sem2/CHC6060_Chemical-Reactor-Analysis-and-Design/Complete-Notes/Notes_External-Mass-Transfer-in-Heterogeneous-Reactions_2019-20.pdf",
+   "s": 376113,
+   "h": "5a19d5d864668f678be017678f62ef9772d5ce17c23f84a6b834e549ae1286e8",
+   "t": 1797601998,
+   "meta": {
+    "professor": "Mohd Danish",
+    "year": "2019-20",
+    "credit": "Dr. Mohd Danish"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem4/CHC2932_Mechanical-Operations-Lab/Manuals/Lab-Report-Format_CH292_Unit-Operations-Lab-I.pdf",
+   "s": 494791,
+   "h": "c2cde13a385f62132ccae57c668238d31affabfa9c723ff5719ea8df75e62ef0",
+   "t": 1797601998,
+   "meta": {
+    "credit": "Dr. Mohd Danish"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem4/CHC2932_Mechanical-Operations-Lab/Manuals/Safety-Guidelines_Chemical-Engineering-Laboratory.pdf",
+   "s": 12257,
+   "h": "0fe39b265c06a641a5e040d39ad574e159b69b0f599115cf45f5fc63ad0addda",
+   "t": 1797601998,
+   "meta": {
+    "credit": "Dr. Mohd Danish"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem4/CHC2942_Heat-Transfer-Lab/Manuals/Safety-Guidelines_High-Temperature-Furnace.pdf",
+   "s": 8388,
+   "h": "3c86f49fee3e90275e2d36d71cf16513ebfa712222d812c30a315018b4b15b0c",
+   "t": 1797601998,
+   "meta": {
+    "credit": "Dr. Mohd Danish"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/_Old-Syllabus-Subjects/CIE421_Process-Plant-Design/PYQs-and-Assignments/Sem-End_2013-14_CH-421N.pdf",
+   "s": 290072,
+   "h": "ce344350d51657df0ed2a33399c22f9be5ed6c5e0d076c2fc4f6afc30af9cfa8",
+   "t": 1797601998,
+   "meta": {
+    "professor": "Mohd Danish",
+    "year": "2013-14",
+    "credit": "Dr. Mohd Danish"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Chemical-Engineering/Sem2/CHC6060_Chemical-Reactor-Analysis-and-Design/PYQs-and-Assignments/Mid-Sem-1_2014-15_CH-613.pdf",
+   "s": 438241,
+   "h": "26bd84174c8c09a7e7d6657e831b6a71a8804c75e772ac53d4db179e04a12b0e",
+   "t": 1797601998,
+   "meta": {
+    "year": "2014-15",
+    "credit": "Dr. Mohd Danish"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Chemical-Engineering/Sem1/CHC6020_Process-Modeling-and-Simulation/PYQs-and-Assignments/Mid-Sem-1_2014-15_CH-615.pdf",
+   "s": 454606,
+   "h": "6f905065c2a1f31887f067d39cc234bdd6f1dec2c1e49f00ca53d31b49d42891",
+   "t": 1797601998,
+   "meta": {
+    "year": "2014-15",
+    "credit": "Dr. Mohd Danish"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem6/CHC3192_Plant-Design-and-Economics/PYQs-and-Assignments/Mid-Sem-1_2013-14_CH-421N.pdf",
+   "s": 171700,
+   "h": "9b80ba13a8d3b0113c2ebdf853bd43e278dc777797ae66283306c20965b9ed9b",
+   "t": 1797601998,
+   "meta": {
+    "year": "2013-14",
+    "credit": "Dr. Mohd Danish"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem5/CHC3912_Computer-Programming-Lab/PYQs-and-Assignments/Z_Assignment-1-2_2019-20_Numerical-Integration-and-Interpolation.pdf",
+   "meta": {
+    "credit": "Umar Iqbal, AMUPedia, Dr. Mohd Danish",
+    "aka": [
+     "CHC2910 Home Assignments.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem5/CHC3912_Computer-Programming-Lab/PYQs-and-Assignments/Z_Assignment_2019-20_Study-Material-and-Home-Assignments.pdf",
+   "meta": {
+    "credit": "Umar Iqbal, AMUPedia, Dr. Mohd Danish",
+    "aka": [
+     "CHC2910_Study_Materials-II.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem5/CHC3952_Reaction-Engineering-and-Thermodynamics-Lab/Manuals/Lab-Manual_Reaction-Engineering-and-Thermodynamics-Lab.pdf",
+   "meta": {
+    "credit": "Umar Iqbal, Dr. Mohd Danish",
+    "aka": [
+     "CHC3950 Lab Manual Reaction Engineering & Thermodynamics Lab.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem4/CHC2022_Chemical-Reaction-Engineering/Unit-4/Class-Notes_Solid-Fluid-Reactions.pdf",
+   "meta": {
+    "credit": "Umar Iqbal, Dr. Mohd Danish",
+    "aka": [
+     "CRE_Notes_Fluid_Particle_Reaction_&_Reactor_Design.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Chemical-Engineering/Sem2/CHC6060_Chemical-Reactor-Analysis-and-Design/PYQs-and-Assignments/Sem-End_2014-15_CH-613.pdf",
+   "meta": {
+    "credit": "Engineering College Library, Dr. Mohd Danish",
+    "aka": [
+     "Sample End term paper CH613.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Chemical-Engineering/Sem1/CHC6020_Process-Modeling-and-Simulation/PYQs-and-Assignments/Sem-End_2014-15_CH-615.pdf",
+   "meta": {
+    "credit": "Engineering College Library, Dr. Mohd Danish",
+    "aka": [
+     "Sample End term paper CH615-PK616.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem4/CHC2022_Chemical-Reaction-Engineering/Unit-4/Class-Notes_Heterogeneous-Catalysis.pdf",
+   "meta": {
+    "credit": "Umar Iqbal, Dr. Mohd Danish",
+    "aka": [
+     "Study material 25.pdf"
+    ]
+   }
+  }
+ ]
+}

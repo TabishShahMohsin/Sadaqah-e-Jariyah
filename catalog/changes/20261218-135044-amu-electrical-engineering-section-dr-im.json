@@ -1,0 +1,110 @@
+{
+ "id": "20261218-135044-amu-electrical-engineering-section-dr-im",
+ "created": "2026-12-18T13:50:44+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Imdadullah",
+  "note": "Study material that Dr. Imdadullah (Department of Electrical Engineering Section, AMU) posted on their faculty profile on amu.ac.in. File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS SECTION'S PROGRAMMES ON THE SITE: Diploma Electrical Engineering (programme id dip-ee, folder Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering, 6 semesters); Diploma Electrical & Instrumentation Engineering (programme id dip-ei, folder Faculty-of-Engineering-and-Technology/Diploma/Electrical-Instrumentation-Engineering, 6 semesters); Diploma Electronics & Communication Engineering (programme id dip-ec, folder Faculty-of-Engineering-and-Technology/Diploma/Electronics-Communication-Engineering, 6 semesters); Diploma Computer Science & Engineering (programme id dip-cs, folder Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering, 6 semesters). This is a section of AMU's University Polytechnic (or Women's Polytechnic): it teaches the three-year Diploma in Engineering, whose courses are under Faculty-of-Engineering-and-Technology/Diploma/<Branch>/Sem<n>/ (shared science and humanities courses in Diploma/Shared-Courses or Diploma/Womens-Shared-Courses). Current course codes start with P (University Polytechnic, e.g. PME601C) or W (Women's Polytechnic, e.g. WEL603C); the first digit is the semester. Older diploma codes (BME-605, BCE-403, BLC-501, WLE-205, WIT-102 ...) are the previous scheme: place such material in today's diploma course that teaches the same topic. Many of these teachers also teach B.E. (Evening) or B.Tech courses (codes like MEH3450, MEC6270, ELA2110): those files go to the B.Tech/B.E. course, not the diploma. Architecture and Interior Design diploma courses are not on the site yet: decide review for them. If no current course covers the topic, decide review. Published papers, theses and the teacher's own research are rejected; marks, attendance, seating plans, timetables and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/Sem2/PEE201C_Electronics-Engineering/PYQs-and-Assignments/Z_Assignment-2_BEE-201.pdf",
+   "s": 6162,
+   "h": "3e19df33f5adb70b545f8fd5a3f92251b8ac54db6c073a882306601850cc7034",
+   "t": 1797601844,
+   "meta": {
+    "professor": "Imdadullah",
+    "credit": "Dr. Imdadullah"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/Sem2/PEE201C_Electronics-Engineering/Syllabus/BEE-201_Old-Syllabus.pdf",
+   "s": 469682,
+   "h": "b72de164015b465aeb5fe0596aad9002671a7e5589394926e5002c735d76f3f0",
+   "t": 1797601844,
+   "meta": {
+    "credit": "Dr. Imdadullah"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/Sem2/PEE201C_Electronics-Engineering/Unit-2/Notes_Rectifier-Efficiency_Unit-2.pdf",
+   "s": 663411,
+   "h": "67ddd5e319313f24758e227619c3d0dc581420a3c7eea7d15d277e7516423e5b",
+   "t": 1797601844,
+   "meta": {
+    "credit": "Dr. Imdadullah"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/Sem2/PEE201C_Electronics-Engineering/Unit-3/Lecture-Slides_Capacitors.pdf",
+   "s": 2063726,
+   "h": "af9d252c8c67c94e357ebaf72db700c60d0a4c781fe5e5a0c7805f7ca77131a8",
+   "t": 1797601844,
+   "meta": {
+    "professor": "Imdadullah",
+    "credit": "Dr. Imdadullah"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/Sem2/PEE201C_Electronics-Engineering/Unit-3/Lecture-Slides_Electronic-Components.pdf",
+   "s": 750194,
+   "h": "067a388f53cc59c90b945a1f97a60040fbe2d7e40329b0d237940ea62083b66b",
+   "t": 1797601844,
+   "meta": {
+    "professor": "Imdadullah",
+    "credit": "Dr. Imdadullah"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/Sem2/PEE201C_Electronics-Engineering/Unit-3/Notes_Resistor-Colour-Code_Unit-3.pdf",
+   "s": 343420,
+   "h": "74a5b5bc3682f1756453b02206d4645c7376c276076364e9b0db95e0f99241a3",
+   "t": 1797601844,
+   "meta": {
+    "professor": "Imdadullah",
+    "credit": "Dr. Imdadullah"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/Sem2/PEE201C_Electronics-Engineering/Unit-1/Class-Notes_LED_Unit-1.pdf",
+   "s": 746613,
+   "h": "1424d8b412ef912ee05a01155ce9a0ce00949646684209613cac7708c32a0f05",
+   "t": 1797601844,
+   "meta": {
+    "professor": "Imdadullah",
+    "credit": "Dr. Imdadullah"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/Sem2/PEE201C_Electronics-Engineering/Unit-2/Class-Notes_Rectifier_Unit-2.pdf",
+   "s": 670857,
+   "h": "9ee7dd34aa30902897642e66e1f52493d088c35c779a1a88329a2bf520697d8e",
+   "t": 1797601844,
+   "meta": {
+    "professor": "Imdadullah",
+    "credit": "Dr. Imdadullah"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/Sem3/PEE302C_Electronics-Devices-and-Circuits/Complete-Notes/Class-Notes_Voltage-Divider-Biasing.pdf",
+   "s": 855824,
+   "h": "4e7716c3cda02fe9b3b2765614b2f582841cf79f41013d2930e015b80349a244",
+   "t": 1797601844,
+   "meta": {
+    "professor": "Imdadullah",
+    "credit": "Dr. Imdadullah"
+   }
+  }
+ ]
+}

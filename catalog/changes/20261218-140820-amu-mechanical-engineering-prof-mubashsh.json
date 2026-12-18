@@ -1,0 +1,165 @@
+{
+ "id": "20261218-140820-amu-mechanical-engineering-prof-mubashsh",
+ "created": "2026-12-18T14:08:20+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Prof. Mubashshir Ahmad Ansari",
+  "note": "Study material that Prof. Mubashshir Ahmad Ansari (Department of Mechanical Engineering, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/100003259.pdf, https://api.amu.ac.in/storage/file/study_material/100011980.pdf, https://api.amu.ac.in/storage/file/study_material/2575.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Tech Mechanical Engineering (programme id btech-me, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); B.Tech Automobile Engineering (Electric & Hybrid Vehicles) (programme id btech-auto, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); B.E. Mechanical Engineering (Evening) (programme id be-me, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); M.Tech Machine Design (programme id mtech-md, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Robotics & Automation (programme id mtech-robo, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Thermal Engineering (programme id mtech-thermal, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Industrial & Production Engineering (programme id mtech-ipe, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/MEA1122_Engineering-Mechanics/Unit-3/Lecture-Slides_Systems-of-Particles.pdf",
+   "s": 1334008,
+   "h": "d3e66d1e0ac2b81a252df33c156e9a1d0f53b8c808a1fc6073aeee1d42f41714",
+   "t": 1797602900,
+   "meta": {
+    "professor": "Mubashshir Ahmad Ansari",
+    "credit": "Prof. Mubashshir Ahmad Ansari"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/MEA1122_Engineering-Mechanics/Unit-3/Lecture-Slides_Plane-Motion-Rigid-Bodies-Forces-and-Accelerations.pdf",
+   "s": 2129113,
+   "h": "0c850e7d0c0d5df8f8320bb932d1fc287aa920d6a6ea4aefc9763321e82fbb6d",
+   "t": 1797602900,
+   "meta": {
+    "professor": "Mubashshir Ahmad Ansari",
+    "credit": "Prof. Mubashshir Ahmad Ansari"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/MEA1122_Engineering-Mechanics/Complete-Notes/Class-Notes_Unit-1-and-Unit-3_Statics-and-Moments.pdf",
+   "s": 6241743,
+   "h": "32550573d8d27c4975aa602f78e26d826f2b3218c84655cfb52d19f1a5f96fca",
+   "t": 1797602900,
+   "meta": {
+    "professor": "Mubashshir Ahmad Ansari",
+    "credit": "Prof. Mubashshir Ahmad Ansari"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/MEA1112_Thermal-Sciences/Unit-2/Class-Notes_Unit-2_Pure-Substance-and-Dryness-Fraction.pdf",
+   "s": 16660499,
+   "h": "4c8003a2670a58b5c50a7355a753fe8a76c337a8dabfd21c83c74d27d3d5c57f",
+   "t": 1797602900,
+   "meta": {
+    "professor": "Mubashshir Ahmad Ansari",
+    "credit": "Prof. Mubashshir Ahmad Ansari"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/MEA1112_Thermal-Sciences/PYQs-and-Assignments/Z_Assignment-1_2024-25_Units-3-4_Steam.pdf",
+   "s": 13125,
+   "h": "d179b7cfd3adf54cf691bd926fea2b92a75e3dfcfdaa53be6d87fcdb1672bf4a",
+   "t": 1797602900,
+   "meta": {
+    "professor": "Mubashshir Ahmad Ansari",
+    "credit": "Prof. Mubashshir Ahmad Ansari"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/MEA1122_Engineering-Mechanics/Unit-4/Lecture-Slides_Dynamics-Work-Energy-and-Impulse-Momentum.pdf",
+   "s": 3159254,
+   "h": "6216a648d1b86d057d306ff376e969de7f8cdf1a132564f451ddecb7d3e9f469",
+   "t": 1797602900,
+   "meta": {
+    "professor": "Mubashshir Ahmad Ansari",
+    "credit": "Prof. Mubashshir Ahmad Ansari"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/MEA1112_Thermal-Sciences/Unit-3/Lecture-Slides_Unit-3_Second-Law-of-Thermodynamics.pdf",
+   "s": 855836,
+   "h": "bb3ca15ef05bad2fd1568165e7135ff759352003441649acdb117bf2dec33bd4",
+   "t": 1797602900,
+   "meta": {
+    "professor": "Mubashshir Ahmad Ansari",
+    "credit": "Prof. Mubashshir Ahmad Ansari"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/MEA1122_Engineering-Mechanics/Unit-2/Lecture-Slides_Rigid-Body-Kinematics-Chapter-15.pdf",
+   "s": 2319800,
+   "h": "9618b810f9d1d035bce4ac73befe6b417ad20fe90bd3b30a90cf936e96d38d5b",
+   "t": 1797602900,
+   "meta": {
+    "professor": "Mubashshir Ahmad Ansari",
+    "credit": "Prof. Mubashshir Ahmad Ansari"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/MEA1112_Thermal-Sciences/PYQs-and-Assignments/Z_Tutorial-1_Unit-1_Thermal-Sciences.pdf",
+   "s": 388056,
+   "h": "6372d045b5e0263d3accb15218c8778c546cac200705aac2ab97b7774c1bfebf",
+   "t": 1797602900,
+   "meta": {
+    "professor": "Mubashshir Ahmad Ansari",
+    "credit": "Prof. Mubashshir Ahmad Ansari"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/MEA1122_Engineering-Mechanics/PYQs-and-Assignments/Z_Problem-Sheet_Chapter-11_Kinematics.pdf",
+   "s": 153961,
+   "h": "737e69c9a1f65150e3d42d86efe1e8dfde2a4afba1c763f02526e413b2d35a53",
+   "t": 1797602900,
+   "meta": {
+    "professor": "Mubashshir Ahmad Ansari",
+    "credit": "Prof. Mubashshir Ahmad Ansari"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/MEA1122_Engineering-Mechanics/PYQs-and-Assignments/Z_Problem-Sheet_Chapter-10_Virtual-Work.pdf",
+   "s": 297925,
+   "h": "fa771db9100c997971168f1c4f5649e9d4fcc731609b590f7a9353fa5b60421b",
+   "t": 1797602900,
+   "meta": {
+    "credit": "Prof. Mubashshir Ahmad Ansari"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/MEA1122_Engineering-Mechanics/PYQs-and-Assignments/Z_Problem-Sheet_Dynamics-Unit-2.pdf",
+   "s": 1116629,
+   "h": "caec1ee11e97b48025e481a43318c0031a28a8d6401dd48011f127870f64bb2f",
+   "t": 1797602900,
+   "meta": {
+    "credit": "Prof. Mubashshir Ahmad Ansari"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/MEA1122_Engineering-Mechanics/PYQs-and-Assignments/Z_Problem-Sheet_Chapter-13_Mechanics.pdf",
+   "s": 185601,
+   "h": "08745ff809b01daa486382e94c5401fa28b24b392d63c2511797bc17ef597884",
+   "t": 1797602900,
+   "meta": {
+    "professor": "Mubashshir Ahmad Ansari",
+    "credit": "Prof. Mubashshir Ahmad Ansari"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/MEA1122_Engineering-Mechanics/PYQs-and-Assignments/Z_Practice-Problems_Statics-Chapters-2-4.pdf",
+   "s": 849683,
+   "h": "85cba998208d0ee6c74d1959e0fedec136000beb788a26623291950f708f60ba",
+   "t": 1797602900,
+   "meta": {
+    "author": "Sanan H Khan",
+    "credit": "Prof. Mubashshir Ahmad Ansari"
+   }
+  }
+ ]
+}

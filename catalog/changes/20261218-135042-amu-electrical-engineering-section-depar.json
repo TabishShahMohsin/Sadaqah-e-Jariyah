@@ -1,0 +1,63 @@
+{
+ "id": "20261218-135042-amu-electrical-engineering-section-depar",
+ "created": "2026-12-18T13:50:42+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Department of Electrical Engineering Section, AMU",
+  "note": "Files the Department of Electrical Engineering Section posts under 'Useful Downloads' on amu.ac.in (lab manuals, syllabi, notices and forms mixed together; only study material is kept). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS SECTION'S PROGRAMMES ON THE SITE: Diploma Electrical Engineering (programme id dip-ee, folder Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering, 6 semesters); Diploma Electrical & Instrumentation Engineering (programme id dip-ei, folder Faculty-of-Engineering-and-Technology/Diploma/Electrical-Instrumentation-Engineering, 6 semesters); Diploma Electronics & Communication Engineering (programme id dip-ec, folder Faculty-of-Engineering-and-Technology/Diploma/Electronics-Communication-Engineering, 6 semesters); Diploma Computer Science & Engineering (programme id dip-cs, folder Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering, 6 semesters). This is a section of AMU's University Polytechnic (or Women's Polytechnic): it teaches the three-year Diploma in Engineering, whose courses are under Faculty-of-Engineering-and-Technology/Diploma/<Branch>/Sem<n>/ (shared science and humanities courses in Diploma/Shared-Courses or Diploma/Womens-Shared-Courses). Current course codes start with P (University Polytechnic, e.g. PME601C) or W (Women's Polytechnic, e.g. WEL603C); the first digit is the semester. Older diploma codes (BME-605, BCE-403, BLC-501, WLE-205, WIT-102 ...) are the previous scheme: place such material in today's diploma course that teaches the same topic. Many of these teachers also teach B.E. (Evening) or B.Tech courses (codes like MEH3450, MEC6270, ELA2110): those files go to the B.Tech/B.E. course, not the diploma. Architecture and Interior Design diploma courses are not on the site yet: decide review for them. If no current course covers the topic, decide review. Published papers, theses and the teacher's own research are rejected; marks, attendance, seating plans, timetables and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/_Curriculum/Diploma-Computer-Engineering_Old-Syllabus_2013-14.pdf",
+   "s": 2024254,
+   "h": "2e62bad7fe572dea43492655b9094541b758ff9181077ab2b16e52ed3b8aa5c2",
+   "t": 1797601842,
+   "meta": {
+    "credit": "Department of Electrical Engineering Section, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Instrumentation-Engineering/_Curriculum/Diploma-Electrical-Instrumentation-Engineering_Old-Syllabus_2013-14.pdf",
+   "s": 2014919,
+   "h": "19fb4b38ab761640cd6b0d2427d84aa6b14b2d049e9e779c510dbd0eb14fb003",
+   "t": 1797601842,
+   "meta": {
+    "credit": "Department of Electrical Engineering Section, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/_Curriculum/Diploma-Electrical-Engineering_Old-Syllabus_2013-14.pdf",
+   "s": 1992980,
+   "h": "4ad2534ba9cab6f95392662db4411a429fa77b9debd318e5b7e54223e6d2cbc6",
+   "t": 1797601842,
+   "meta": {
+    "credit": "Department of Electrical Engineering Section, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Electronics-Communication-Engineering/_Curriculum/Diploma-Electronics-Engineering_Old-Syllabus_2013-14.pdf",
+   "s": 2210410,
+   "h": "b8d5aa2c5ded172e98e49bb13b5b023b7a2a5e53f57c948601c39b172bf8d951",
+   "t": 1797601842,
+   "meta": {
+    "credit": "Department of Electrical Engineering Section, AMU"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/_Curriculum/Official/Diploma_EE-EI-EC-CS_Syllabus.pdf",
+   "meta": {
+    "credit": "Department of Electrical Engineering Section, AMU",
+    "aka": [
+     "Updated Syllabus (EE, EI, EC, CS).pdf"
+    ]
+   }
+  }
+ ]
+}

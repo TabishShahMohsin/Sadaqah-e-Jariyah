@@ -1,0 +1,406 @@
+{
+ "id": "20261218-135205-amu-mechanical-engineering-prof-rashid-a",
+ "created": "2026-12-18T13:52:05+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Prof. Rashid Ali",
+  "note": "Study material that Prof. Rashid Ali (Department of Mechanical Engineering, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/1269662869_10059185.pdf, https://api.amu.ac.in/storage/file/study_material/1467269986_10059185.pptx, https://api.amu.ac.in/storage/file/study_material/1354352128_10059185.pptx). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Tech Mechanical Engineering (programme id btech-me, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); B.Tech Automobile Engineering (Electric & Hybrid Vehicles) (programme id btech-auto, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); B.E. Mechanical Engineering (Evening) (programme id be-me, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); M.Tech Machine Design (programme id mtech-md, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Robotics & Automation (programme id mtech-robo, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Thermal Engineering (programme id mtech-thermal, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Industrial & Production Engineering (programme id mtech-ipe, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3322_Fluid-Machinery/Unit-4/Notes_Air-Vessels_Unit-4.pdf",
+   "s": 511248,
+   "h": "0f07b7b31070c53ef26e1a33f33eeba0282185d9039d1ce73c0de9b402dc4016",
+   "t": 1797601925,
+   "meta": {
+    "professor": "Rashid Ali",
+    "credit": "Prof. Rashid Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/_Old-Syllabus-Subjects/ME455_Applied-Computational-Fluid-Dynamics/Complete-Notes/Class-Notes_Boundary-Conditions.pdf",
+   "s": 4631127,
+   "h": "ce535a0ccfe05a0a74c439fd6d3fcab5c8228d9c0e8ec395db592c4aca1b4b24",
+   "t": 1797601925,
+   "meta": {
+    "professor": "Rashid Ali",
+    "credit": "Prof. Rashid Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/_Old-Syllabus-Subjects/ME455_Applied-Computational-Fluid-Dynamics/Complete-Notes/Class-Notes_Governing-Equations.pdf",
+   "s": 1357867,
+   "h": "8410d691d3d391f0f0b18636cb2fe40b1b6aee70cfe9b4b0129f2bf726e1c91a",
+   "t": 1797601925,
+   "meta": {
+    "professor": "Rashid Ali",
+    "credit": "Prof. Rashid Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/_Old-Syllabus-Subjects/ME455_Applied-Computational-Fluid-Dynamics/Complete-Notes/Class-Notes_Definition-of-Fluid-and-Kinematics.pdf",
+   "s": 1845288,
+   "h": "c4201bb36f428b01df43ec8770d07ee31deda47682faea9096825af35b23ed26",
+   "t": 1797601925,
+   "meta": {
+    "professor": "Rashid Ali",
+    "credit": "Prof. Rashid Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/_Old-Syllabus-Subjects/ME455_Applied-Computational-Fluid-Dynamics/Complete-Notes/Class-Notes_Energy-Equation.pdf",
+   "s": 654863,
+   "h": "5db2c8a83085075558a9f70793cd70344798ae7240e43db631e8963ac4f2d7fa",
+   "t": 1797601925,
+   "meta": {
+    "professor": "Rashid Ali",
+    "credit": "Prof. Rashid Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/_Old-Syllabus-Subjects/ME455_Applied-Computational-Fluid-Dynamics/Complete-Notes/Class-Notes_Discretization-Methods.pdf",
+   "s": 808776,
+   "h": "c5f8f1676cf2579360edf7f2ffac4618c46db0073207fbdbb6587b70bb4cd47a",
+   "t": 1797601925,
+   "meta": {
+    "professor": "Rashid Ali",
+    "credit": "Prof. Rashid Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/_Old-Syllabus-Subjects/ME455_Applied-Computational-Fluid-Dynamics/Unit-1/Lecture-Slides_Mesh-Terminology-and-Types.pdf",
+   "s": 804343,
+   "h": "4a69c806dcd86bf31f7d3c70a6bd297a6623f01d538a4628721b20d15b09bb8f",
+   "t": 1797601925,
+   "meta": {
+    "professor": "Rashid Ali",
+    "credit": "Prof. Rashid Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem5/AEC3112_Design-of-Vehicle-Components/Unit-1/Lecture-Slides_Braking-Systems.pdf",
+   "s": 360103,
+   "h": "0fbe2ecea74ac204483be0b025a52c48205ee2329a84e17587ce01abb45290d8",
+   "t": 1797601925,
+   "meta": {
+    "professor": "Rashid Ali",
+    "credit": "Prof. Rashid Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3222-AEC3222_I-C-Engines/Complete-Notes/Lecture-Slides_Engine-Cooling-System.pdf",
+   "s": 1513037,
+   "h": "62c997444317977362a9eb70d3b9b18852767cde0680b4fe5c691177a97ed9ff",
+   "t": 1797601925,
+   "meta": {
+    "author": "Ujjwal K Saha",
+    "credit": "Prof. Rashid Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3322_Fluid-Machinery/PYQs-and-Assignments/Z_Assignment_Reciprocating-Pumps.pdf",
+   "s": 560916,
+   "h": "a766a74e1898da43da6715b3ea652dbe3657a4115cd3eb5345ddbcbbe3b26e81",
+   "t": 1797601925,
+   "meta": {
+    "professor": "Rashid Ali",
+    "credit": "Prof. Rashid Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/MEA1122_Engineering-Mechanics/PYQs-and-Assignments/Z_Assignment-1_2019-20.pdf",
+   "s": 140777,
+   "h": "0951d18c6ab26ddfa79337cd8019cbf137135933eb1fcf4d2dfc1bd6df22be90",
+   "t": 1797601925,
+   "meta": {
+    "professor": "Rashid Ali",
+    "credit": "Prof. Rashid Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3322_Fluid-Machinery/Unit-4/Lecture-Slides_Hydraulic-Accumulator.pdf",
+   "s": 1171487,
+   "h": "a7cd0089c60d501e85c821cf28eec3924edf1cca7530fde276abe84bd9eb101e",
+   "t": 1797601925,
+   "meta": {
+    "professor": "Rashid Ali",
+    "credit": "Prof. Rashid Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3322_Fluid-Machinery/Unit-4/Class-Notes_Hydraulic-Press.pdf",
+   "s": 510677,
+   "h": "4b9886fd1efbdbf909f0c626f6a67de05eb3d33d4fbc7cd1bd017fa8369585f2",
+   "t": 1797601925,
+   "meta": {
+    "professor": "Rashid Ali",
+    "credit": "Prof. Rashid Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem5/AEC3962_Modeling-and-Simulation-of-Thermofluid-System/Books-and-Resources/Slides_Introduction-to-CFD.pdf",
+   "s": 1852388,
+   "h": "f426667c3f091650bd0b183d123c5b4712f6ab39e589cb43a3665cf8cb556557",
+   "t": 1797601925,
+   "meta": {
+    "author": "Tao Xing and Fred Stern",
+    "credit": "Prof. Rashid Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3322_Fluid-Machinery/Unit-4/Class-Notes_Positive-Displacement-Pumps.pdf",
+   "s": 224887,
+   "h": "7ab424d6f1dcde765d5b8b87f8c3b3887146ab41bf6628f273030a30ecf1f6ff",
+   "t": 1797601925,
+   "meta": {
+    "credit": "Prof. Rashid Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3322_Fluid-Machinery/Unit-4/Lecture-11_Indicator-Diagram-and-its-Variation.pdf",
+   "s": 234907,
+   "h": "6a3b04f09dd973c931aa89eef2fab015dff955ec2f43ee0ad33051a5833f9bc7",
+   "t": 1797601925,
+   "meta": {
+    "credit": "Prof. Rashid Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/MEA1122_Engineering-Mechanics/Unit-1/Z_Assignment_Equilibrium-of-Linkages.pdf",
+   "s": 297925,
+   "h": "fa771db9100c997971168f1c4f5649e9d4fcc731609b590f7a9353fa5b60421b",
+   "t": 1797601925,
+   "meta": {
+    "credit": "Prof. Rashid Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem3/MEC2312_Fluid-Mechanics-I/Unit-1/Class-Notes_Unit-1_Pages-1-16.pdf",
+   "s": 4213262,
+   "h": "0a5a17452eb6de5e9caf505dfb4471130ef585e2434d788346a916c7d8da5f8c",
+   "t": 1797601925,
+   "meta": {
+    "year": "2024-25",
+    "credit": "Prof. Rashid Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem3/MEC2312_Fluid-Mechanics-I/Unit-1/Class-Notes_Unit-1_Pages-17-21.pdf",
+   "s": 2399111,
+   "h": "2c6075a8d46b20a367c8a10580ecd068de2bad71384f524df9667f50b8bdb7c0",
+   "t": 1797601925,
+   "meta": {
+    "credit": "Prof. Rashid Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem3/MEC2312_Fluid-Mechanics-I/Unit-1/Class-Notes_Unit-1_Pages-22-25.pdf",
+   "s": 1697866,
+   "h": "d69d65029a1f8e4bca620a8b1f37d003791def94277d8f152ecba282484ffa69",
+   "t": 1797601925,
+   "meta": {
+    "credit": "Prof. Rashid Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE7620_Wind-Energy-Technology/Unit-1/Lecture-Slides_Wind-Power-Fundamentals.pdf",
+   "s": 3538210,
+   "h": "c9c02ed4f11fbd808455e9c61c768809ee52c7a7966122c99504f8db7a3f4a7c",
+   "t": 1797601925,
+   "meta": {
+    "author": "Alex Kalmikov, Katherine Dykes",
+    "credit": "Prof. Rashid Ali"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/MEA1122_Engineering-Mechanics/Unit-3/Tutorial-Sheet_Ch15.pdf",
+   "meta": {
+    "credit": "Farhan Baig, AMU Cloud, Dr. Yasser Rafat, Prof. Mubashshir Ahmad Ansari, Prof. Rashid Ali",
+    "aka": [
+     "Applied Mechanics Tutorial Ch15.pdf",
+     "Study material 30.pdf",
+     "ME111 Tutorial sheet 10.pdf",
+     "Study material 27.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/MEA1122_Engineering-Mechanics/Unit-1/Tutorial-Sheet_Ch8.pdf",
+   "meta": {
+    "credit": "Farhan Baig, Dr. Mohammad Asif, Dr. Yasser Rafat, Prof. Mubashshir Ahmad Ansari, Prof. Rashid Ali",
+    "aka": [
+     "Tute-1.3_Ch.8_MEA1120.pdf",
+     "Applied Mechanics Tutorial Ch8.pdf",
+     "HA2 ME111 backlog B Tech.pdf",
+     "Unit8. MEA1120.pdf",
+     "ME111 Tutorial sheet 4.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/MEA1122_Engineering-Mechanics/Unit-2/Tutorial-Sheet_Ch11.pdf",
+   "meta": {
+    "credit": "Farhan Baig, Dr. Yasser Rafat, Prof. Rashid Ali",
+    "aka": [
+     "Applied Mechanics Tutorial Ch11.pdf",
+     "ME111 Tutorial sheet 6.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/MEA1122_Engineering-Mechanics/Unit-2/Tutorial-Sheet_Ch12.pdf",
+   "meta": {
+    "credit": "Farhan Baig, AMU Cloud, Dr. Yasser Rafat, Prof. Mubashshir Ahmad Ansari, Prof. Rashid Ali",
+    "aka": [
+     "Applied Mechanics Tutorial Ch12.pdf",
+     "MEA1120 Ch12. Problem Sheet.pdf",
+     "ME111 Tutorial sheet 7.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/MEA1122_Engineering-Mechanics/Unit-2/Tutorial-Sheet_Ch13.pdf",
+   "meta": {
+    "credit": "Farhan Baig, AMU Cloud, Dr. Yasser Rafat, Prof. Mubashshir Ahmad Ansari, Prof. Rashid Ali",
+    "aka": [
+     "Applied Mechanics Tutorial Ch13.pdf",
+     "MEA1120 Ch13. Problem Sheet.pdf",
+     "ME111 Tutorial sheet 8.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/MEA1122_Engineering-Mechanics/PYQs-and-Assignments/Z_Tutorial-14_Impulse-Momentum-and-Impact.pdf",
+   "meta": {
+    "credit": "Yash Varshney, Farhan Baig, Dr. Yasser Rafat, Prof. Mubashshir Ahmad Ansari, Prof. Rashid Ali",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/MEA1122_Engineering-Mechanics/Unit-2/Tutorial-Sheet_Ch14.pdf",
+     "Applied Mechanics Tutorial Ch14.pdf",
+     "MEA1120 Ch14. Problem Sheet.pdf",
+     "ME111 Tutorial sheet 9.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/MEA1122_Engineering-Mechanics/Unit-1/Tutorial-Sheet_Ch2.pdf",
+   "meta": {
+    "credit": "Farhan Baig, Dr. Abdullah Yousuf Usmani, Dr. Mohammad Rashid Zafar, Dr. Yasser Rafat, Prof. Rashid Ali",
+    "aka": [
+     "Mechanics Tutorial Sheet Ch2.pdf",
+     "MEA1120 Tutorial-Ch2.pdf",
+     "Applied Mechanics Tutorial Ch2.pdf",
+     "Tutorial sheet 1, for Applied Mechanics course, uploaded.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/MEA1122_Engineering-Mechanics/Unit-1/Tutorial-Sheet_Ch3.pdf",
+   "meta": {
+    "credit": "Farhan Baig, Dr. Abdullah Yousuf Usmani, Dr. Mohammad Asif, Dr. Mohammad Rashid Zafar, Dr. Yasser Rafat, Prof. Mubashshir Ahmad Ansari, Prof. Rashid Ali",
+    "aka": [
+     "Tutorial Sheet- Ch 3.pdf",
+     "Tute-1.1_Ch.3_MEA1120.pdf",
+     "MEA1120 Tutorial-Ch3.pdf",
+     "Applied Mechanics Tutorial Ch3.pdf",
+     "MEA1120 TUTORIAL 1_3 MEA1120.pdf",
+     "Tutorial sheet 2, for Applied Mechanics course, uploaded.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/MEA1122_Engineering-Mechanics/Unit-1/Tutorial-Sheet_Ch4.pdf",
+   "meta": {
+    "credit": "Farhan Baig, Dr. Abdullah Yousuf Usmani, Dr. Mohammad Asif, Dr. Yasser Rafat, Prof. Mubashshir Ahmad Ansari, Prof. Rashid Ali",
+    "aka": [
+     "Tutorial Sheet- Ch 4.pdf",
+     "Tute-1.2_Ch.4_MEA1120.pdf",
+     "Applied Mechanics Tutorial Ch4.pdf",
+     "HA1 ME111 backlog B Tech.pdf",
+     "Tutorial sheet 3, for Applied Mechanics course, uploaded.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem3/MEC2312_Fluid-Mechanics-I/Unit-1/Class-Notes_Unit-1-As-A-Continuum.pdf",
+   "meta": {
+    "credit": "Farhan Baig, Prof. Rashid Ali",
+    "aka": [
+     "Unit1.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem3/AEC2322_Fluid-Mechanics/Complete-Notes/Notes_Fluid-Mechanics.pdf",
+   "meta": {
+    "credit": "Hasan, Prof. Rashid Ali",
+    "aka": [
+     "Unit2A.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem3/MEC2312_Fluid-Mechanics-I/Unit-2/Class-Notes_Unit-2-B.pdf",
+   "meta": {
+    "credit": "Farhan Baig, Prof. Rashid Ali",
+    "aka": [
+     "Unit2B.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem3/MEC2312_Fluid-Mechanics-I/Unit-3/Class-Notes_Unit-3.pdf",
+   "meta": {
+    "credit": "Farhan Baig, Hasan, Prof. Rashid Ali",
+    "aka": [
+     "Unit3.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem3/MEC2312_Fluid-Mechanics-I/Unit-4/Class-Notes_Unit-4.pdf",
+   "meta": {
+    "credit": "Farhan Baig, Prof. Rashid Ali",
+    "aka": [
+     "Unit4.pdf"
+    ]
+   }
+  }
+ ]
+}

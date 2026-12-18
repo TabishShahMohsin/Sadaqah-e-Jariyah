@@ -1,0 +1,43 @@
+{
+ "id": "20261218-140859-dedup",
+ "created": "2026-12-18T14:08:59+00:00",
+ "source": {
+  "kind": "dedup",
+  "by": "maintainer",
+  "note": "duplicates within a course after the Engineering faculty scrape, merged with tools/dupes.py"
+ },
+ "ops": [
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/PYQs-and-Assignments/Z_Tutorial-Sheet_Unit-1_Break-Even-Analysis-and-Demand-Forecasting.pdf",
+   "meta": {
+    "credit": "Dr. Syed Imran Shafiq, Dr. Saman Ahmad",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/PYQs-and-Assignments/Z_Tutorial-1_Unit-1_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/PYQs-and-Assignments/Z_Tutorial-1_Unit-1_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/PYQs-and-Assignments/Z_Tutorial-Sheet_Unit-1_Break-Even-Analysis-and-Demand-Forecasting.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Unit-2/Lecture-Slides_Management-Process.pdf",
+   "meta": {
+    "credit": "Dr. Syed Imran Shafiq, Dr. Saman Ahmad",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Unit-2/Lecture-Slides_Unit-2-Management-Process_Part-1.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Unit-2/Lecture-Slides_Unit-2-Management-Process_Part-1.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Unit-2/Lecture-Slides_Management-Process.pdf"
+  }
+ ]
+}

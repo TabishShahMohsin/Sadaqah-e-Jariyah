@@ -1,0 +1,55 @@
+{
+ "id": "20261218-135438-amu-applied-chemistry-dr-rais-ahmad",
+ "created": "2026-12-18T13:54:38+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Rais Ahmad",
+  "note": "Study material that Dr. Rais Ahmad (Department of Applied Chemistry, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/309722160_2401.pdf, https://api.amu.ac.in/storage/file/study_material/1817638407_2401.pdf, https://api.amu.ac.in/storage/file/study_material/99995255.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: M.Sc. Polymer Science and Technology (programme id msc-polymer, folder Faculty-of-Engineering-and-Technology/MSc-Polymer-Science, 4 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. This is a service department: it teaches its courses (codes like AMS/APS/ACS, older AM/AP/AC) to every engineering branch, so those courses sit inside each branch's folder, in First-Year-Common or in Shared-Courses. Place a file in the course its code or label names, in the branch it names; when the same paper is taught to several branches under one code, use that code's course. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/OE-1_Atmospheric-Chemistry-Open-Elective-1/Unit-1/Notes_Unit-1_Atmospheric-Structure-and-Photochemical-Reactions.pdf",
+   "s": 1086688,
+   "h": "f19cf0ad32e6025dbf1afd49e12c743b46b50bc1c8d9d994c3b66f8dea35a800",
+   "t": 1797602078,
+   "meta": {
+    "professor": "Rais Ahmad",
+    "credit": "Dr. Rais Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/ACS1112_Applied-Chemistry/Complete-Notes/Class-Notes_Polymers.pdf",
+   "s": 1360531,
+   "h": "28b794c1471db9ff60bdde4b42f282e09577fbe05b68b27d5b4c01b18b5b36d8",
+   "t": 1797602078,
+   "meta": {
+    "professor": "Rais Ahmad",
+    "credit": "Dr. Rais Ahmad"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/_Old-Syllabus-Subjects/ACO3082-EACO3080_Atmospheric-Chemistry/Unit-4/Lecture-Slides_Unit-4.pdf",
+   "meta": {
+    "credit": "Sabahat Ahmad Khan, Dr. Rais Ahmad",
+    "aka": [
+     "Unit IV- Global Warming and Environmental Policies.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/ACS1112_Applied-Chemistry/Complete-Notes/Class-Notes_Water-Treatment_2021-22.pdf",
+   "meta": {
+    "credit": "gk7093, Dr. Rais Ahmad",
+    "aka": [
+     "Unit-1 Water Treatment.pdf"
+    ]
+   }
+  }
+ ]
+}

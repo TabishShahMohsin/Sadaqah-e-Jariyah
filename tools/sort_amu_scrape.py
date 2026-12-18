@@ -75,6 +75,11 @@ def teachers(dept, only=None):
     u = os.path.join(os.path.dirname(SCRAPE), "Departments", dept, "Useful Downloads")
     if os.path.isdir(u) and (not only or only == USEFUL):
         out.append((USEFUL, u))
+    for poly in ("University Polytechnic (Boys)", "University Women's Polytechnic"):
+        for page, label in (("Useful Downloads", USEFUL), ("Laboratories", "Section Laboratories")):
+            u = os.path.join(os.path.dirname(SCRAPE), "Polytechnics", poly, dept, page)
+            if os.path.isdir(u) and (not only or only == label):
+                out.append((label, u))
     if not out:
         sys.exit(f"no department folder {d}")
     return out
@@ -123,7 +128,26 @@ DEPT_PROGS = {"Physics": ["bsc-physics", "msc-physics"], "Chemistry": ["bsc-chem
               "Civil Engineering": ["btech-ce", "be-ce", "mtech-struct", "mtech-env", "mtech-hyd", "mtech-sustain",
                                     "mtech-quake", "mtech-geotech"],
               "Chemical Engineering": ["btech-che", "mtech-chem"], "Petroleum Studies": ["btech-pk", "mtech-petro"],
-              "Applied Physics": ["mtech-mst"], "Applied Chemistry": ["msc-polymer"], "Applied Mathematics": []}
+              "Applied Physics": ["mtech-mst"], "Applied Chemistry": ["msc-polymer"], "Applied Mathematics": [],
+              # University Polytechnic (Boys) and Women's Polytechnic: sections teach the diploma programmes
+              "Civil Engineering Section": ["dip-ce", "adft"], "Mechanical Engineering Section": ["dip-me"],
+              "Electrical Engineering Section": ["dip-ee", "dip-ei", "dip-ec", "dip-cs"],
+              "Leather and Footwear Technology": ["dip-lft"], "Architecture Section": [],
+              "Applied Sciences and Humanities Section": ["dip-ce", "dip-me", "dip-ee", "dip-ei", "dip-ec", "dip-cs", "dip-lft"],
+              "Computer Engg. Section - Women's Polytechnic": ["wdip-co", "wdip-it"],
+              "Electronics Engg Section Women\u2019s Polytechnic": ["wdip-el", "wdip-cm"],
+              "Applied Science and Humanities Section Women's Polytechnic": ["wdip-co", "wdip-it", "wdip-el", "wdip-cm", "wdip-sp", "wdip-cdgt", "wdip-id"],
+              "Costume Design and Dress Making Section": ["wdip-cdgt", "wdip-id"],
+              "Secretarial Practice Section Women's Polytechnic": ["wdip-sp"]}
+POLYTECHNIC = {d for d in DEPT_PROGS if "Section" in d or d == "Leather and Footwear Technology"}
+POLY_NOTE = ("This is a section of AMU's University Polytechnic (or Women's Polytechnic): it teaches the three-year Diploma in "
+             "Engineering, whose courses are under Faculty-of-Engineering-and-Technology/Diploma/<Branch>/Sem<n>/ (shared science and "
+             "humanities courses in Diploma/Shared-Courses or Diploma/Womens-Shared-Courses). Current course codes start with P "
+             "(University Polytechnic, e.g. PME601C) or W (Women's Polytechnic, e.g. WEL603C); the first digit is the semester. Older "
+             "diploma codes (BME-605, BCE-403, BLC-501, WLE-205, WIT-102 ...) are the previous scheme: place such material in today's "
+             "diploma course that teaches the same topic. Many of these teachers also teach B.E. (Evening) or B.Tech courses (codes "
+             "like MEH3450, MEC6270, ELA2110): those files go to the B.Tech/B.E. course, not the diploma. Architecture and Interior "
+             "Design diploma courses are not on the site yet: decide review for them. ")
 ENGINEERING = {"Computer Engineering", "Electronics Engineering", "Electrical Engineering", "Mechanical Engineering",
                "Civil Engineering", "Chemical Engineering", "Petroleum Studies", "Applied Physics", "Applied Chemistry",
                "Applied Mathematics"}
@@ -193,6 +217,10 @@ def dept_context(dept):
         old_pg = "Only today's schemes are on the site. " + SS_OLD + " "
     if dept.startswith("Law"):
         old_pg = "Only today's schemes are on the site. " + LAW_OLD + " "
+    if dept in POLYTECHNIC:
+        return ("THIS SECTION'S PROGRAMMES ON THE SITE: " + (lines or "none") + ". " + POLY_NOTE +
+                "If no current course covers the topic, decide review. Published papers, theses and the teacher's own research are "
+                "rejected; marks, attendance, seating plans, timetables and lists of students are rejected.")
     if dept in ENGINEERING:
         old_pg = ENG_OLD + (SERVICE_NOTE if dept in SERVICE else "")
         return ("THIS DEPARTMENT'S PROGRAMMES ON THE SITE: " + (lines or "none of its own (see below)") + ". " + old_pg +
@@ -292,6 +320,8 @@ UG_LABEL = re.compile(r"(?i)\b(LL\.?\s?B|B\.?\s?Sc|B\.?\s?A\b|B\.?\s?Ed\b|B\.?\s
 
 def own_folder(path, dept):
     """Is this path inside one of the department's own programme folders (by subject)?"""
+    if dept in ENGINEERING or dept in POLYTECHNIC:    # engineering teachers also teach first-year, shared, B.E. and diploma courses
+        return path.startswith("Faculty-of-Engineering-and-Technology/")
     pgj = json.load(open(os.path.join(REPO, "catalog", "programmes.json")))
     own = [p["branch"] + "/" for p in pgj["programmes"] if is_own(p, dept)]
     return not own or path.startswith(tuple(own))
@@ -392,6 +422,9 @@ def guard(name):
             moved.update(rehome_group(g, dept, S, pgj))
     for it in plan["items"]:      # a hold for a postgraduate label is looked at again (a postgraduate course may exist now)
         o = it.get("outcome") or {}
+        if o.get("action") == "review" and o.get("was") and "placed outside this department" in (o.get("reason") or "") \
+                and dept and own_folder(o["was"].get("path", ""), dept):
+            it["outcome"] = o = o["was"]      # the rule that held it has since been widened
         if o.get("action") == "review" and o.get("was") and not o.get("pg_checked") and \
                 "(a postgraduate course) but placed in an undergraduate" in (o.get("reason") or ""):
             it["outcome"] = o["was"]

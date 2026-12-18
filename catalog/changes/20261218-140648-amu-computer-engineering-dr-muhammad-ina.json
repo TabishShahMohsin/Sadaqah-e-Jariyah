@@ -1,0 +1,49 @@
+{
+ "id": "20261218-140648-amu-computer-engineering-dr-muhammad-ina",
+ "created": "2026-12-18T14:06:48+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Muhammad Inamullah",
+  "note": "Study material that Dr. Muhammad Inamullah (Department of Computer Engineering, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/9722.pdf, https://api.amu.ac.in/storage/file/study_material/9577.pdf, https://api.amu.ac.in/storage/file/study_material/9031.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Tech Computer Engineering (programme id btech-coe, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering, 6 semesters); B.Tech Artificial Intelligence (programme id btech-ai, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering, 6 semesters); M.Tech Computer Science & Engineering (programme id mtech-cse, folder Faculty-of-Engineering-and-Technology/MTech/Computer-Engineering, 4 semesters); M.Tech Artificial Intelligence (programme id mtech-ai, folder Faculty-of-Engineering-and-Technology/MTech/Computer-Engineering, 4 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Biomedical-Engineering/_Old-Syllabus-Subjects/CO602_Selected-Topics-in-Computer-Systems/Unit-1/Lecture-Slides_Selected-Topics-in-Computer-Systems_2014-15.pdf",
+   "s": 1127851,
+   "h": "06ce7cbc3bcf4d3196af9d8a5d0ae4a4a10bea5b014e8bd981bfc94473b85510",
+   "t": 1797602808,
+   "meta": {
+    "professor": "M. Inamullah",
+    "year": "2014-15",
+    "credit": "Dr. Muhammad Inamullah"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Biomedical-Engineering/_Old-Syllabus-Subjects/CO602_Selected-Topics-in-Computer-Systems/Books-and-Resources/Z_Assignment-1_2014-15_Paper-Review-Format.pdf",
+   "s": 101791,
+   "h": "50077be99b696e0697d281044f045fdaedd3baee5bf3d3608a94fcb1716b7e7d",
+   "t": 1797602808,
+   "meta": {
+    "professor": "M. Inamullah",
+    "year": "2014-15",
+    "credit": "Dr. Muhammad Inamullah"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Biomedical-Engineering/_Old-Syllabus-Subjects/CO602_Selected-Topics-in-Computer-Systems/Syllabus/CO602_Old-Syllabus_2014-15.pdf",
+   "s": 127485,
+   "h": "5bbae812b39ac43b0a1441f4584d98370a43ff53184587a0280310cff3f89731",
+   "t": 1797602808,
+   "meta": {
+    "professor": "M. Inamullah",
+    "year": "2014-15",
+    "credit": "Dr. Muhammad Inamullah"
+   }
+  }
+ ]
+}

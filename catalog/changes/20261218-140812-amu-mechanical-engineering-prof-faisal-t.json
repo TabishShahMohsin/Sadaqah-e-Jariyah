@@ -1,0 +1,120 @@
+{
+ "id": "20261218-140812-amu-mechanical-engineering-prof-faisal-t",
+ "created": "2026-12-18T14:08:12+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Prof. Faisal Talib",
+  "note": "Study material that Prof. Faisal Talib (Department of Mechanical Engineering, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/373149674_10061772.pdf, https://api.amu.ac.in/storage/file/study_material/1144027528_10061772.pdf, https://api.amu.ac.in/storage/file/study_material/1241432722_10061772.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Tech Mechanical Engineering (programme id btech-me, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); B.Tech Automobile Engineering (Electric & Hybrid Vehicles) (programme id btech-auto, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); B.E. Mechanical Engineering (Evening) (programme id be-me, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); M.Tech Machine Design (programme id mtech-md, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Robotics & Automation (programme id mtech-robo, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Thermal Engineering (programme id mtech-thermal, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Industrial & Production Engineering (programme id mtech-ipe, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Sem2/MEC6270_Quality-Reliability-and-Maintenance/Complete-Notes/Lecture-Slides_Control-Charts_Unit-2-Part-A_2026-27.pdf",
+   "s": 2376559,
+   "h": "9cf9169f18824612327e7cb96e9e86b4ff0a611f9cf025b642d42aeb6ad5c7b9",
+   "t": 1797602892,
+   "meta": {
+    "professor": "Dr. Faisal Talib",
+    "year": "2026-27",
+    "credit": "Prof. Faisal Talib"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Sem2/MEC6270_Quality-Reliability-and-Maintenance/Complete-Notes/MEO4422_Syllabus_2026-27.pdf",
+   "s": 125257,
+   "h": "93373dcaee682d891c5ff4187768eb1068c8ffdae71ad63e6e7ad5c0856a06e4",
+   "t": 1797602892,
+   "meta": {
+    "professor": "Dr. Faisal Talib",
+    "year": "2026-27",
+    "credit": "Prof. Faisal Talib"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Sem2/MEC6270_Quality-Reliability-and-Maintenance/Complete-Notes/Tables-and-Charts_Control-Chart-Factors.pdf",
+   "s": 688998,
+   "h": "7eff4aaf9bb282c91d93a4a11eb2bd7436d2fa264b0ad41be81f444e395904d8",
+   "t": 1797602892,
+   "meta": {
+    "professor": "Dr. Faisal Talib",
+    "credit": "Prof. Faisal Talib"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Sem2/MEC6270_Quality-Reliability-and-Maintenance/Complete-Notes/Lecture-Slides_Introduction-to-Quality-and-TQM_Unit-1-Part-A_2026-27.pdf",
+   "s": 1120527,
+   "h": "9822087cfdb33add59ab2c05434a0c98edc3a4bfacb3b76af654ed432475ccbc",
+   "t": 1797602892,
+   "meta": {
+    "professor": "Dr. Faisal Talib",
+    "year": "2026-27",
+    "credit": "Prof. Faisal Talib"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Sem2/MEC6270_Quality-Reliability-and-Maintenance/Complete-Notes/Lecture-Slides_Process-Capability-and-Six-Sigma_Unit-2-Part-B_2026-27.pdf",
+   "s": 2538626,
+   "h": "f5ddceabcb1eccc8d30423c38e6fac29a4d20c3280975b8f392d143325809d90",
+   "t": 1797602892,
+   "meta": {
+    "professor": "Dr. Faisal Talib",
+    "year": "2026-27",
+    "credit": "Prof. Faisal Talib"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Sem2/MEC6270_Quality-Reliability-and-Maintenance/Complete-Notes/Lecture-Slides_Acceptance-Sampling-and-Sampling-Plans_Unit-3-Part-A_2026-27.pdf",
+   "s": 1014622,
+   "h": "1dfab849e71b8102cf3cd9bb734606d941215a91d712d0f8c81a787f5ca4e14d",
+   "t": 1797602892,
+   "meta": {
+    "professor": "Dr. Faisal Talib",
+    "year": "2026-27",
+    "credit": "Prof. Faisal Talib"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/_Old-Syllabus-Subjects/MEO4420_Total-Quality-Management/Unit-3/Lecture-Slides_OC-Curve-and-QFD.pdf",
+   "s": 2537556,
+   "h": "cac65af122d426b783b332979248739bccd684a4a95d4a3a7a5c240a6a652748",
+   "t": 1797602892,
+   "meta": {
+    "professor": "Dr. Faisal Talib",
+    "year": "2026-27",
+    "credit": "Prof. Faisal Talib"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/_Old-Syllabus-Subjects/MEO4420_Total-Quality-Management/PYQs-and-Assignments/Z_Tutorial-1_2026-27.pdf",
+   "s": 153860,
+   "h": "a15da14851534220a247ae9f8014b5469b7df766f89dcc9c779e09d81a93aba4",
+   "t": 1797602892,
+   "meta": {
+    "professor": "Dr. Faisal Talib",
+    "year": "2026-27",
+    "credit": "Prof. Faisal Talib"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/_Old-Syllabus-Subjects/MEO4420_Total-Quality-Management/Unit-1/Lecture-Slides_Seven-Basic-Quality-Tools.pdf",
+   "s": 4501653,
+   "h": "aa137408324bf823dd98e4b61985373939f97ad9ee383d20e2b8dd73cd0accf5",
+   "t": 1797602892,
+   "meta": {
+    "professor": "Dr. Faisal Talib",
+    "year": "2026-27",
+    "credit": "Prof. Faisal Talib"
+   }
+  }
+ ]
+}

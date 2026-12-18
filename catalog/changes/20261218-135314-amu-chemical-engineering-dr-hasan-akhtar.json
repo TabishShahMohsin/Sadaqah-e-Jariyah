@@ -1,0 +1,35 @@
+{
+ "id": "20261218-135314-amu-chemical-engineering-dr-hasan-akhtar",
+ "created": "2026-12-18T13:53:14+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Hasan Akhtar Zaidi",
+  "note": "Study material that Dr. Hasan Akhtar Zaidi (Department of Chemical Engineering, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/218280896_10060071.pdf, https://api.amu.ac.in/storage/file/study_material/129846064_10060071.pdf, https://api.amu.ac.in/storage/file/study_material/1443968947_10060071.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Tech Chemical Engineering (programme id btech-che, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering, 6 semesters); M.Tech Chemical Engineering (programme id mtech-chem, folder Faculty-of-Engineering-and-Technology/MTech/Chemical-Engineering, 4 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Chemical-Engineering/Sem1/CHC6020_Process-Modeling-and-Simulation/PYQs-and-Assignments/Z_Assignment-1_2021-22.pdf",
+   "s": 396010,
+   "h": "d9ee8408ac9c97bc01db81013691981f99542a5bc85e3d55e2c250220b2fd169",
+   "t": 1797601994,
+   "meta": {
+    "professor": "Hasan Akhtar Zaidi",
+    "year": "2021-22",
+    "credit": "Dr. Hasan Akhtar Zaidi"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem7/CHC4232_Process-Safety-and-Risk-Analysis/PYQs-and-Assignments/Z_Assignment_2020-21_Process-Safety-Guidelines.pdf",
+   "meta": {
+    "credit": "Umar Iqbal, Dr. Hasan Akhtar Zaidi",
+    "aka": [
+     "Home Assignment CHC4230.pdf"
+    ]
+   }
+  }
+ ]
+}

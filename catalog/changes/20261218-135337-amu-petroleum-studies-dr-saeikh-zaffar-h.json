@@ -1,0 +1,412 @@
+{
+ "id": "20261218-135337-amu-petroleum-studies-dr-saeikh-zaffar-h",
+ "created": "2026-12-18T13:53:37+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Saeikh Zaffar Hassan",
+  "note": "Study material that Dr. Saeikh Zaffar Hassan (Department of Petroleum Studies, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/5996.pdf, https://api.amu.ac.in/storage/file/study_material/5995.pdf, https://api.amu.ac.in/storage/file/study_material/6007.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Tech Chemical Technology (Refining & Petrochemicals) (programme id btech-pk, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Technology, 6 semesters); M.Tech Petroleum Processing & Petrochemical Engineering (programme id mtech-petro, folder Faculty-of-Engineering-and-Technology/MTech/Chemical-Technology, 4 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Technology/Sem3/PKC2192_Fluid-Particle-Operations/Unit-1/Lecture-Slides_Sieve-Analysis-Problem.pdf",
+   "s": 216265,
+   "h": "acfa91dae44eabf8a6636ab8833b695a41f497a60e1ea4398e9d48d7008935c6",
+   "t": 1797602017,
+   "meta": {
+    "professor": "Saeikh Zaffar Hassan",
+    "credit": "Dr. Saeikh Zaffar Hassan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Technology/Sem3/PKC2192_Fluid-Particle-Operations/Unit-2/Lecture-Slides_Size-Reduction-Comminution-Introduction.pdf",
+   "s": 58389,
+   "h": "6ca01c206d0d61afa3df8bbcede2046528e68688b96e8675bfefdbdd22704255",
+   "t": 1797602017,
+   "meta": {
+    "professor": "Saeikh Zaffar Hassan",
+    "credit": "Dr. Saeikh Zaffar Hassan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Technology/Sem5/PKC3172_Heterogeneous-Reaction-Engineering/Unit-1/Lecture-Slides_Catalyst-Characterization.pdf",
+   "s": 1423972,
+   "h": "b43c9b2118594c7b52b9365cfc2cae1fad3e348968bf08b821ed20136775b7a4",
+   "t": 1797602017,
+   "meta": {
+    "professor": "Saeikh Zaffar Hassan",
+    "credit": "Dr. Saeikh Zaffar Hassan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Technology/Sem5/PKC3172_Heterogeneous-Reaction-Engineering/Unit-1/Class-Notes_Unit-1_Heterogeneous-Catalyst.pdf",
+   "s": 605198,
+   "h": "efe09ec4b67914f614c537f486d1980717b29dfd2e85b5b927fef5c5d948f66e",
+   "t": 1797602017,
+   "meta": {
+    "professor": "Saeikh Zaffar Hassan",
+    "credit": "Dr. Saeikh Zaffar Hassan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Technology/Sem5/PKC3172_Heterogeneous-Reaction-Engineering/Unit-1/Lecture-Slides_Preparation-and-Development-of-Catalysts.pdf",
+   "s": 323719,
+   "h": "d5f080eb0dcd7bc7e75116acfbd810c2b238083c3cbda09e1f3a9555e3def00c",
+   "t": 1797602017,
+   "meta": {
+    "professor": "Saeikh Zaffar Hassan",
+    "credit": "Dr. Saeikh Zaffar Hassan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Technology/Sem5/PKC3172_Heterogeneous-Reaction-Engineering/Unit-1/Lecture-Slides_Supported-Catalyst-Preparation-Part-2.pdf",
+   "s": 780234,
+   "h": "05d8ac0b119291b627e7ed8ee8885166a126903c9c9bde46a877d87a0b65319f",
+   "t": 1797602017,
+   "meta": {
+    "professor": "Saeikh Zaffar Hassan",
+    "credit": "Dr. Saeikh Zaffar Hassan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Technology/Sem5/PKC3172_Heterogeneous-Reaction-Engineering/Unit-1/Class-Notes_Unit-1_Selection-of-Catalyst_Part-1.pdf",
+   "s": 1363788,
+   "h": "991d49f3beea4f93fae72986efbd740a0dcc19549d6b34bd52b364aa5a53a085",
+   "t": 1797602017,
+   "meta": {
+    "professor": "Saeikh Zaffar Hassan",
+    "credit": "Dr. Saeikh Zaffar Hassan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Technology/Sem5/PKC3172_Heterogeneous-Reaction-Engineering/Unit-1/Class-Notes_Unit-1_Selection-of-Catalyst_Part-2.pdf",
+   "s": 5712754,
+   "h": "5b9b3e33a52fd70c7cad84a8c103ac3718b842f65259796edf8ca7e124045227",
+   "t": 1797602017,
+   "meta": {
+    "professor": "Saeikh Zaffar Hassan",
+    "credit": "Dr. Saeikh Zaffar Hassan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Technology/Sem5/PKC3172_Heterogeneous-Reaction-Engineering/Unit-1/Class-Notes_Unit-1_Types-of-Reactions-and-Kinetics.pdf",
+   "s": 1754732,
+   "h": "deea6995a4a15bfa2bff92104e881fefca24c2e8a317c97f33db2a0ee1242793",
+   "t": 1797602017,
+   "meta": {
+    "professor": "Saeikh Zaffar Hassan",
+    "credit": "Dr. Saeikh Zaffar Hassan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Technology/Sem4/PKH2202_Health-Safety-and-Environment-Management/Complete-Notes/Lecture-Slides_Fuel-Oil-Classification-and-Properties.pdf",
+   "s": 137318,
+   "h": "4b093aa551ef66e7e0d079b20d4c342f6d47118d6c2edc5210c33e71ae122bf4",
+   "t": 1797602017,
+   "meta": {
+    "professor": "Saeikh Zaffar Hassan",
+    "credit": "Dr. Saeikh Zaffar Hassan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Technology/Sem4/PKH2202_Health-Safety-and-Environment-Management/Complete-Notes/Lecture-Slides_Fuel-Oil-Combustion-and-Burner-Types.pdf",
+   "s": 203078,
+   "h": "f2965824b9168a6c87d42306ac493b615fe12d9c1a757ac7e20a67a145966657",
+   "t": 1797602017,
+   "meta": {
+    "professor": "Saeikh Zaffar Hassan",
+    "credit": "Dr. Saeikh Zaffar Hassan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Technology/_Old-Syllabus-Subjects/PKC4020_Process-Utilities-and-Energy-Management/Unit-1/Lecture-Slides_Theoretical-Air-Requirement_2016-17.pdf",
+   "s": 128251,
+   "h": "0ef091d6b988835f3821cfb8b6c8c3029320066e74aa75ec31438a50b6e37b88",
+   "t": 1797602017,
+   "meta": {
+    "professor": "Saeikh Zaffar Hassan",
+    "year": "2016-17",
+    "credit": "Dr. Saeikh Zaffar Hassan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Technology/_Old-Syllabus-Subjects/PKC4020_Process-Utilities-and-Energy-Management/Unit-1/Lecture-Slides_Designation-of-Refrigerants_2016-17.pdf",
+   "s": 219220,
+   "h": "bb0ef36238ee5afb95345c10bd84bd837f30a2fe0c77bd10ad754081b610c0f3",
+   "t": 1797602017,
+   "meta": {
+    "professor": "Saeikh Zaffar Hassan",
+    "year": "2016-17",
+    "credit": "Dr. Saeikh Zaffar Hassan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Technology/_Old-Syllabus-Subjects/PKC4020_Process-Utilities-and-Energy-Management/Unit-1/Class-Notes_Unit-1_Common-Utilities_2016-17.pdf",
+   "s": 146159,
+   "h": "5fed728b1254802b01c509dc9f34541855110fecd41b1936bed035bf0ede1247",
+   "t": 1797602017,
+   "meta": {
+    "professor": "Saeikh Zaffar Hassan",
+    "year": "2016-17",
+    "credit": "Dr. Saeikh Zaffar Hassan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Technology/_Old-Syllabus-Subjects/PKC4020_Process-Utilities-and-Energy-Management/Unit-1/Class-Notes_Unit-1_Properties-and-Selection-of-Refrigerants_2016-17.pdf",
+   "s": 300943,
+   "h": "bfd58bb6a858df6f37b539090c69733ed7acd77f71697f6a14a828e1ca4683a6",
+   "t": 1797602017,
+   "meta": {
+    "professor": "Saeikh Zaffar Hassan",
+    "year": "2016-17",
+    "credit": "Dr. Saeikh Zaffar Hassan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Technology/_Old-Syllabus-Subjects/PKC4020_Process-Utilities-and-Energy-Management/Unit-1/Class-Notes_Unit-1_Refrigerants-Introduction-and-Classification_2016-17.pdf",
+   "s": 9955923,
+   "h": "20b2cbe9d4a19a27c4f94ceedd0c95f67e7ba4d9681fb0f7670f451301251045",
+   "t": 1797602017,
+   "meta": {
+    "professor": "Saeikh Zaffar Hassan",
+    "year": "2016-17",
+    "credit": "Dr. Saeikh Zaffar Hassan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Technology/_Old-Syllabus-Subjects/PKC4020_Process-Utilities-and-Energy-Management/Unit-1/Lecture-Slides_Refrigeration-Cycles_2016-17.pdf",
+   "s": 377471,
+   "h": "a512fc7ede71d6fefad399bb7dc2422ca2b4915be822dd6a73d8269019fd631a",
+   "t": 1797602017,
+   "meta": {
+    "professor": "Saeikh Zaffar Hassan",
+    "year": "2016-17",
+    "credit": "Dr. Saeikh Zaffar Hassan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Technology/_Old-Syllabus-Subjects/PKC4020_Process-Utilities-and-Energy-Management/Unit-2/Lecture-Slides_Refinery-Wastewater-Sources-and-Treatment.pdf",
+   "s": 574768,
+   "h": "2f8b8304504caeeb2bd01a6b6661b9196ebdd2a3d9c50ebb52fd5148d533775b",
+   "t": 1797602017,
+   "meta": {
+    "professor": "Saeikh Zaffar Hassan",
+    "credit": "Dr. Saeikh Zaffar Hassan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Technology/_Old-Syllabus-Subjects/PKC4020_Process-Utilities-and-Energy-Management/Unit-2/Class-Notes_Refinery-Water-System.pdf",
+   "s": 882430,
+   "h": "68c744583b3267d968e62c1ee9ed2cecff8dc147478f361ae9157eb3deb28e97",
+   "t": 1797602017,
+   "meta": {
+    "professor": "Saeikh Zaffar Hassan",
+    "credit": "Dr. Saeikh Zaffar Hassan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Technology/_Old-Syllabus-Subjects/PKC4020_Process-Utilities-and-Energy-Management/Unit-2/Lecture-Slides_Steam-Efficient-Generation.pdf",
+   "s": 210249,
+   "h": "5bd3a9e9ee93f2c988e859407b18d204356490f64a9cec2cc189aca45f7445c7",
+   "t": 1797602017,
+   "meta": {
+    "professor": "Saeikh Zaffar Hassan",
+    "credit": "Dr. Saeikh Zaffar Hassan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Technology/_Old-Syllabus-Subjects/PKC4020_Process-Utilities-and-Energy-Management/Unit-3/Lecture-Slides_Energy-Management-Program-I.pdf",
+   "s": 277182,
+   "h": "c5665b9eaa003094ab1ac079d6f379743fea0828e12750e32cc0d8766019bdcb",
+   "t": 1797602017,
+   "meta": {
+    "professor": "Saeikh Zaffar Hassan",
+    "credit": "Dr. Saeikh Zaffar Hassan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Chemical-Engineering/Electives/CHO7040_Design-of-Experiments/Unit-3/Class-Notes_Unit-3_Response-Surface-Methodology.pdf",
+   "s": 1612627,
+   "h": "d68eaa7457a7ccdfc6a7d3dd06b523a52bfd4f2ec1dae0d9a158c8327fac93b8",
+   "t": 1797602017,
+   "meta": {
+    "professor": "Saeikh Zaffar Hassan",
+    "credit": "Dr. Saeikh Zaffar Hassan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Chemical-Engineering/Electives/CHO7040_Design-of-Experiments/Unit-1/Z_F-Values-Table_F-Test.pdf",
+   "s": 581618,
+   "h": "f7ef4c1243675184e8d0f91d5c01cc81e825ceb881e00571f2879afccf6236b1",
+   "t": 1797602017,
+   "meta": {
+    "professor": "Saeikh Zaffar Hassan",
+    "credit": "Dr. Saeikh Zaffar Hassan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Chemical-Engineering/Electives/CHO7040_Design-of-Experiments/Unit-4/Class-Notes_Unit-4_Taguchi-Method.pdf",
+   "s": 2550562,
+   "h": "4c20eafa6f7ce31c7b913b506de8777b52c67b3cee66e9825f5e34db9b9f6970",
+   "t": 1797602017,
+   "meta": {
+    "professor": "Saeikh Zaffar Hassan",
+    "credit": "Dr. Saeikh Zaffar Hassan"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem3/CHC2042_Fluid-Particle-Operations/Unit-1/Lecture-Slides_Screen-Effectiveness.pdf",
+   "meta": {
+    "credit": "Alquama Haider, AMUPedia, Umar Iqbal, Dr. Saeikh Zaffar Hassan",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem3/CHC2042_Fluid-Particle-Operations/Unit-1/Lecture-Slides_Screen-Effectiveness_2.pdf",
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem3/CHC2042_Fluid-Particle-Operations/Unit-1/Lecture-Slides_Screen-Effectiveness_3.pdf",
+     "PK233 - Unit 1 (Efficiency of Screen).pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem3/CHC2042_Fluid-Particle-Operations/Unit-1/Lecture-Slides_Screen-Efficiency-Solution.pdf",
+   "meta": {
+    "credit": "Alquama Haider, AMUPedia, Umar Iqbal, Dr. Saeikh Zaffar Hassan",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem3/CHC2042_Fluid-Particle-Operations/Unit-1/Lecture-Slides_Screen-Efficiency-Problem.pdf",
+     "PK233 - Unit 1 (Problem 1 & 2- Efficiency of Screen).pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem3/CHC2042_Fluid-Particle-Operations/Unit-1/Class-Notes_Screen-Analysis.pdf",
+   "meta": {
+    "credit": "Umar Iqbal, AMUPedia, Dr. Saeikh Zaffar Hassan",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem3/CHC2042_Fluid-Particle-Operations/Unit-1/Class-Notes_Screen-Analysis-Scan.pdf",
+     "PK233 - Unit 1 (Sieve Analysis).pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem3/CHC2042_Fluid-Particle-Operations/Unit-1/Lecture-Slides_Storage-of-Solid-Mass.pdf",
+   "meta": {
+    "credit": "Umar Iqbal, AMUPedia, Dr. Saeikh Zaffar Hassan",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem3/CHC2042_Fluid-Particle-Operations/Unit-1/Lecture-Slides_Properties-and-Storage-of-Solid-Mass.pdf",
+     "PK233 - Unit 1 (Storage of solid masses).pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem3/CHC2042_Fluid-Particle-Operations/PYQs-and-Assignments/Z_Tutorial-1_2016-17_Sieve-Analysis.pdf",
+   "meta": {
+    "credit": "Alquama Haider, Umar Iqbal, AMUPedia, Dr. Saeikh Zaffar Hassan",
+    "aka": [
+     "PK233 - Unit 1 (Tutorial - Sieve Analysis).pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem3/CHC2042_Fluid-Particle-Operations/Unit-2/Lecture-Slides_Comminution-Laws-Problems.pdf",
+   "meta": {
+    "credit": "Umar Iqbal, AMUPedia, Dr. Saeikh Zaffar Hassan",
+    "aka": [
+     "PK233 - Unit 2 (Problems - Crushing Efficiency).pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem3/CHC2042_Fluid-Particle-Operations/Unit-2/Lecture-Slides_Size-Reduction-Equipment_3.pdf",
+   "meta": {
+    "credit": "AMUPedia, Umar Iqbal, Dr. Saeikh Zaffar Hassan",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem3/CHC2042_Fluid-Particle-Operations/Unit-2/Lecture-Slides_Size-Reduction-Equipments_2.pdf",
+     "PK233 - Unit 2 (Size reduction equipments).pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem3/CHC2042_Fluid-Particle-Operations/Unit-2/Lecture-Slides_Size-Reduction-Operations_2.pdf",
+   "meta": {
+    "credit": "Umar Iqbal, AMUPedia, Dr. Saeikh Zaffar Hassan",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem3/CHC2042_Fluid-Particle-Operations/Unit-2/Lecture-Slides_Size-Reduction-Operations_3.pdf",
+     "PK233 - Unit 2(Size Reduction Operations).pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem3/CHC2042_Fluid-Particle-Operations/Unit-1/Lecture-Slides_Classification-Equipments.pdf",
+   "meta": {
+    "credit": "Umar Iqbal, AMUPedia, Dr. Saeikh Zaffar Hassan",
+    "aka": [
+     "PK233-CH214 - Unit 3 (Classifiers).pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem3/CHC2042_Fluid-Particle-Operations/Unit-3/Lecture-Slides_Sedimentation-Problem.pdf",
+   "meta": {
+    "credit": "Alquama Haider, Umar Iqbal, AMUPedia, Dr. Saeikh Zaffar Hassan",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem3/CHC2042_Fluid-Particle-Operations/Unit-3/Lecture-Slides_Sedimentation-Problem_2.pdf",
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem3/CHC2042_Fluid-Particle-Operations/Unit-3/Lecture-Slides_Sedimentation-Problem_3.pdf",
+     "PK233-CH214 - Unit 3 (Continuous Sedimentation Problem & Solution).pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem3/CHC2042_Fluid-Particle-Operations/Unit-3/Lecture-Slides_Sedimentation.pdf",
+   "meta": {
+    "credit": "Umar Iqbal, AMUPedia, Dr. Saeikh Zaffar Hassan",
+    "aka": [
+     "PK233-CH214 - Unit 3 (Sedimentation).pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem3/CHC2042_Fluid-Particle-Operations/Unit-4/Class-Notes_Fluidization.pdf",
+   "meta": {
+    "credit": "Umar Iqbal, AMUPedia, Dr. Saeikh Zaffar Hassan",
+    "aka": [
+     "PK233-CH214 - Unit 4 (Fluidization).pdf"
+    ]
+   }
+  }
+ ]
+}

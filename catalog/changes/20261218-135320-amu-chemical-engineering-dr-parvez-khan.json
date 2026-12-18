@@ -1,0 +1,426 @@
+{
+ "id": "20261218-135320-amu-chemical-engineering-dr-parvez-khan",
+ "created": "2026-12-18T13:53:20+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Parvez Khan",
+  "note": "Study material that Dr. Parvez Khan (Department of Chemical Engineering, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/1557613600_10074701.pdf, https://api.amu.ac.in/storage/file/study_material/99999090.pdf, https://api.amu.ac.in/storage/file/study_material/100002114.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Tech Chemical Engineering (programme id btech-che, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering, 6 semesters); M.Tech Chemical Engineering (programme id mtech-chem, folder Faculty-of-Engineering-and-Technology/MTech/Chemical-Engineering, 4 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem4/CHC2922_Fluid-Mechanics-Lab/Manuals/Lab-Record_Cover-Page_Template.pdf",
+   "s": 136355,
+   "h": "a137831c2f3610961795129aff6da2e261196eb05bfd3036aaf06d501c3b7805",
+   "t": 1797602000,
+   "meta": {
+    "credit": "Dr. Parvez Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem4/CHC2932_Mechanical-Operations-Lab/Manuals/Lab-Manual_Fluid-Particle-Operations-Lab_Report-Format.pdf",
+   "s": 184163,
+   "h": "544bd9bd562993438af8af2c20ccb8216f369c83564bcd8d7cb476a0702cd30b",
+   "t": 1797602000,
+   "meta": {
+    "credit": "Dr. Parvez Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem4/CHC2932_Mechanical-Operations-Lab/Manuals/Experiment-Leaf-Filter_Fluid-Particle-Operations-Lab.pdf",
+   "s": 522322,
+   "h": "be17b8ca24142531a82c9eb7065e80d852308d1d4695ea5102db8ee3e8dadfc5",
+   "t": 1797602000,
+   "meta": {
+    "author": "Medhavi Singh",
+    "credit": "Dr. Parvez Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem7/CHC4122_Process-Dynamics-and-Control/Unit-3/Class-Notes_PD-Control_2019-20.pdf",
+   "s": 606607,
+   "h": "6e560a7cfb0183203efcd95b4aca885b00fa205595e6fe2e43f9a3b6124068fc",
+   "t": 1797602000,
+   "meta": {
+    "year": "2019-20",
+    "credit": "Dr. Parvez Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem7/CHC4122_Process-Dynamics-and-Control/Unit-3/Class-Notes_PID-Control_2019-20.pdf",
+   "s": 698684,
+   "h": "46d4c736a6f68a9ed9f44215a468b70ead0681d3dfb0c2b268a2a60ee091fb20",
+   "t": 1797602000,
+   "meta": {
+    "year": "2019-20",
+    "credit": "Dr. Parvez Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem7/CHC4122_Process-Dynamics-and-Control/Unit-1/Z_Assignment-2_Solution.pdf",
+   "s": 500759,
+   "h": "72420d0d3ff8b3c8f04ada98addfc00184c0bb852df93e75e70dbaa4fdf5b299",
+   "t": 1797602000,
+   "meta": {
+    "professor": "Parvez Khan",
+    "credit": "Dr. Parvez Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem7/CHC4122_Process-Dynamics-and-Control/Unit-4/Notes_Unit-4_Cascade-Control.pdf",
+   "s": 530528,
+   "h": "d6acb3797da518b7b334df653900b2c0c0130f033f53516690155cab86b25e21",
+   "t": 1797602000,
+   "meta": {
+    "professor": "Parvez Khan",
+    "year": "2019-20",
+    "credit": "Dr. Parvez Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem7/CHC4122_Process-Dynamics-and-Control/Unit-4/Notes_Unit-4_Feed-Forward-Control.pdf",
+   "s": 64330,
+   "h": "46ee44c06e665bf155096952ce8da069e6c1af2d607ee417214a6975a8c828b7",
+   "t": 1797602000,
+   "meta": {
+    "professor": "Parvez Khan",
+    "year": "2019-20",
+    "credit": "Dr. Parvez Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/_Old-Syllabus-Subjects/CHO4260_Matlab-for-Scientists-and-Engineers/PYQs-and-Assignments/Z_Assignment-2_2018-19.pdf",
+   "s": 231322,
+   "h": "6733d2250c77758a304884fb0f265f403dfa82739a4a45b45b574db1227304aa",
+   "t": 1797602000,
+   "meta": {
+    "professor": "Parvez Khan",
+    "year": "2018-19",
+    "credit": "Dr. Parvez Khan"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem5/CHC3912_Computer-Programming-Lab/PYQs-and-Assignments/Z_Assignment-1-2_2019-20_Numerical-Integration-and-Interpolation.pdf",
+   "meta": {
+    "credit": "Umar Iqbal, AMUPedia, Dr. Mohd Danish, Dr. Parvez Khan",
+    "aka": [
+     "CHC2910 Home Assignments.pdf",
+     "CHC2910 Study Material and Home Assignments.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem5/CHC3912_Computer-Programming-Lab/PYQs-and-Assignments/Z_Assignment_2019-20_Study-Material-and-Home-Assignments.pdf",
+   "meta": {
+    "credit": "Umar Iqbal, AMUPedia, Dr. Mohd Danish, Dr. Parvez Khan",
+    "aka": [
+     "CHC2910_Study_Materials-II.pdf",
+     "CHC2910 Study material for ODEs solution.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem7/CHC4122_Process-Dynamics-and-Control/PYQs-and-Assignments/Z_Assignment-1_2017-18.pdf",
+   "meta": {
+    "credit": "Umar Iqbal, Dr. Parvez Khan",
+    "aka": [
+     "CHC3150 Assignment #1.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem7/CHC4122_Process-Dynamics-and-Control/PYQs-and-Assignments/Z_Assignment-2_2019-20.pdf",
+   "meta": {
+    "credit": "Umar Iqbal, Dr. Parvez Khan",
+    "aka": [
+     "CHC3150 Assignment #2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem7/CHC4122_Process-Dynamics-and-Control/PYQs-and-Assignments/Z_Assignment-3_2019-20.pdf",
+   "meta": {
+    "credit": "Umar Iqbal, Dr. Parvez Khan",
+    "aka": [
+     "CHC3150 Assignment #3.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem7/CHC4122_Process-Dynamics-and-Control/PYQs-and-Assignments/Z_Assignment-4_2019-20.pdf",
+   "meta": {
+    "credit": "Umar Iqbal, Dr. Parvez Khan",
+    "aka": [
+     "CHC3150 Assignment #4.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem7/CHC4122_Process-Dynamics-and-Control/PYQs-and-Assignments/Z_Assignment-5_2019-20.pdf",
+   "meta": {
+    "credit": "Umar Iqbal, Dr. Parvez Khan",
+    "aka": [
+     "CHC3150 Assignment #5.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem7/CHC4122_Process-Dynamics-and-Control/PYQs-and-Assignments/Z_Assignment-6_2019-20.pdf",
+   "meta": {
+    "credit": "Umar Iqbal, Dr. Parvez Khan",
+    "aka": [
+     "CHC3150 Assignment #6.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem7/CHC4122_Process-Dynamics-and-Control/PYQs-and-Assignments/Z_Assignment-7_2019-20.pdf",
+   "meta": {
+    "credit": "Umar Iqbal, Dr. Parvez Khan",
+    "aka": [
+     "CHC3150 Assignment #7.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem7/CHC4122_Process-Dynamics-and-Control/Unit-2/Class-Notes_Controllers_2019-20.pdf",
+   "meta": {
+    "credit": "Umar Iqbal, Dr. Parvez Khan",
+    "aka": [
+     "CHC3150 Controller- proportional controller.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem7/CHC4122_Process-Dynamics-and-Control/Complete-Notes/Lecture-Slides_Frequency-Response-Analysis.pdf",
+   "meta": {
+    "credit": "Umar Iqbal, Dr. Parvez Khan",
+    "aka": [
+     "CHC3150 Frequency response Analysis.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem7/CHC4122_Process-Dynamics-and-Control/Unit-1/Class-Notes_Introduction-to-Control-Systems_2019-20.pdf",
+   "meta": {
+    "credit": "Umar Iqbal, Dr. Parvez Khan",
+    "aka": [
+     "CHC3150 Introduction of control system.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem7/CHC4122_Process-Dynamics-and-Control/Unit-2/Notes_Controller-and-Control-Valve-Links_2019-20.pdf",
+   "meta": {
+    "credit": "Umar Iqbal, Dr. Parvez Khan",
+    "aka": [
+     "CHC3150 Mechanism of Controller and Control Valve.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem7/CHC4122_Process-Dynamics-and-Control/Unit-2/Class-Notes_On-Off-Control_2019-20.pdf",
+   "meta": {
+    "credit": "Umar Iqbal, Dr. Parvez Khan",
+    "aka": [
+     "CHC3150 On-Off Controller.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem7/CHC4122_Process-Dynamics-and-Control/Complete-Notes/Class-Notes_Closed-Loop-Transfer-Functions_2019-20.pdf",
+   "meta": {
+    "credit": "Umar Iqbal, Dr. Parvez Khan",
+    "aka": [
+     "CHC3150 Overall Closed loop Transfer Function.pdf",
+     "CHC3150 Overall closed loop transfer function of control system.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem7/CHC4122_Process-Dynamics-and-Control/Unit-1/Class-Notes_Solved-Problems-Tank-Level-Dynamics_2019-20.pdf",
+   "meta": {
+    "credit": "Umar Iqbal, Dr. Parvez Khan",
+    "aka": [
+     "CHC3150 PDC Solution of problems of chapter 6- part 1.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem7/CHC4122_Process-Dynamics-and-Control/Unit-2/Class-Notes_PI-Control_2019-20.pdf",
+   "meta": {
+    "credit": "Umar Iqbal, Dr. Parvez Khan",
+    "aka": [
+     "CHC3150 Proportional-Integral Controller.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem7/CHC4122_Process-Dynamics-and-Control/Unit-2/Class-Notes_Second-Order-Systems_2019-20.pdf",
+   "meta": {
+    "credit": "Umar Iqbal, Dr. Parvez Khan",
+    "aka": [
+     "CHC3150 Response of Second order system for step input part1.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem7/CHC4122_Process-Dynamics-and-Control/Unit-1/Class-Notes_Solved-Problems-Process-Modelling_2019-20.pdf",
+   "meta": {
+    "credit": "Umar Iqbal, Dr. Parvez Khan",
+    "aka": [
+     "CHC3150 Solution of Chapter 6 Part 2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem7/CHC4122_Process-Dynamics-and-Control/Complete-Notes/Class-Notes_Transient-Response_2019-20.pdf",
+   "meta": {
+    "credit": "Umar Iqbal, Dr. Parvez Khan",
+    "aka": [
+     "CHC3150 Transient Response of Simple Control Systems.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem7/CHC4122_Process-Dynamics-and-Control/Complete-Notes/Notes_Stability-of-Control-Systems.pdf",
+   "meta": {
+    "credit": "Umar Iqbal, Dr. Parvez Khan",
+    "aka": [
+     "CHC3150 Unit 3 Stability of Control System.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem7/CHC4122_Process-Dynamics-and-Control/Unit-4/Lecture-01_Introduction-to-Digital-Control.pdf",
+   "meta": {
+    "credit": "Umar Iqbal, Dr. Parvez Khan",
+    "aka": [
+     "CHC3150 Unit 4- Digital Control.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem7/CHC4122_Process-Dynamics-and-Control/Books-and-Resources/Paper_Dead-Time-Compensation-Using-Smith-Predictor.pdf",
+   "meta": {
+    "credit": "Umar Iqbal, Dr. Parvez Khan",
+    "aka": [
+     "CHC3150 Unit 4- Example of Dead time Compensation.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem7/CHC4122_Process-Dynamics-and-Control/Complete-Notes/Notes_Feedforward-Control.pdf",
+   "meta": {
+    "credit": "Umar Iqbal, Dr. Parvez Khan",
+    "aka": [
+     "CHC3150 Unit 4- Feed Forward Control 2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem7/CHC4122_Process-Dynamics-and-Control/Unit-4/Notes_Inverse-Response.pdf",
+   "meta": {
+    "credit": "Umar Iqbal, Dr. Parvez Khan",
+    "aka": [
+     "CHC3150 Unit 4- Inverse Response.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem7/CHC4122_Process-Dynamics-and-Control/Unit-4/Lecture-Slides_Feedforward-and-Ratio-Control.pdf",
+   "meta": {
+    "credit": "Umar Iqbal, Dr. Parvez Khan",
+    "aka": [
+     "CHC3150 Unit 4- Ratio Control and Feed Forward Control.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem7/CHC4122_Process-Dynamics-and-Control/PYQs-and-Assignments/Z_Quiz-2_2019-20_Solution.pdf",
+   "meta": {
+    "credit": "Umar Iqbal, Dr. Parvez Khan",
+    "aka": [
+     "CHC3150 solution of quiz 2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem7/CHC4122_Process-Dynamics-and-Control/Complete-Notes/Class-Notes_Higher-Order-Systems_2019-20.pdf",
+   "meta": {
+    "credit": "Umar Iqbal, Dr. Parvez Khan",
+    "aka": [
+     "CHC3150- Higher Order Systems-Dynamics and Transfer Function of Second Order Systems.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem7/CHC4122_Process-Dynamics-and-Control/PYQs-and-Assignments/Z_Quiz-2_2019-20.pdf",
+   "meta": {
+    "credit": "Umar Iqbal, Dr. Parvez Khan",
+    "aka": [
+     "Chc 3150 quiz.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/COC2942-AIC2912_Data-Structure-Lab/Records/P5_Merge-Sort-and-Tabbing-with-Binary-Search/Tabbing with Binary Search Output.JPG",
+   "meta": {
+    "credit": "Dr. Parvez Khan",
+    "aka": [
+     "DOC1.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/_Old-Syllabus-Subjects/CHO4260_Matlab-for-Scientists-and-Engineers/Syllabus/CHO4260_Syllabus.pdf",
+   "meta": {
+    "credit": "Umar Iqbal, Dr. Parvez Khan",
+    "aka": [
+     "Study material 2.pdf"
+    ]
+   }
+  }
+ ]
+}

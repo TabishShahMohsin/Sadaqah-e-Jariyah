@@ -1,0 +1,59 @@
+{
+ "id": "20261218-140713-amu-electrical-engineering-dr-afroz-alam",
+ "created": "2026-12-18T14:07:13+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Afroz Alam",
+  "note": "Study material that Dr. Afroz Alam (Department of Electrical Engineering, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/4372.pdf, https://api.amu.ac.in/storage/file/study_material/5297.pdf, https://api.amu.ac.in/storage/file/study_material/4943.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Tech Electrical Engineering (programme id btech-ee, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering, 6 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/EEA2022_Electrical-Technology-and-Control/Unit-1/Class-Notes_Unit-1-Part-2_EE-204.pdf",
+   "s": 27895339,
+   "h": "5db408ecbfef57426a6245dfea2982736e3715ec7d6288ac51e8e87fd4afb132",
+   "t": 1797602833,
+   "meta": {
+    "year": "2025-26",
+    "credit": "Dr. Afroz Alam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/EEA2972_Electrical-Technology-Lab/Manuals/EE-297_Lab-Manual_Electrical-Technology-Lab.pdf",
+   "s": 997555,
+   "h": "8de4e1216f48d911ce9e2bd0abc767a9741813d3df0acf846b11591edad50f7e",
+   "t": 1797602833,
+   "meta": {
+    "source": "AMU website (official)",
+    "credit": "Dr. Afroz Alam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/EEA2022_Electrical-Technology-and-Control/Unit-2/Lecture-Slides_DC-Motors_EE-204.pdf",
+   "s": 1482116,
+   "h": "5822e7f7bd85e6ffa376ff9ee5993209f120bd2a891f817ce363647b7036f815",
+   "t": 1797602833,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Afroz Alam",
+    "credit": "Dr. Afroz Alam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/EEA2022_Electrical-Technology-and-Control/Unit-4/Lecture-Slides_Industrial-Power-Supply_EE-204.pdf",
+   "s": 967180,
+   "h": "b422cd8a74935268101d9f8a5d9ef0f0a65597337be128ded49aecb1362b7fef",
+   "t": 1797602833,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Afroz Alam",
+    "credit": "Dr. Afroz Alam"
+   }
+  }
+ ]
+}

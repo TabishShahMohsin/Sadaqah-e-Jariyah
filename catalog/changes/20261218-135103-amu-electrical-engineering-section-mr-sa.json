@@ -1,0 +1,57 @@
+{
+ "id": "20261218-135103-amu-electrical-engineering-section-mr-sa",
+ "created": "2026-12-18T13:51:03+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Mr. Sayyad Mohd Zakariya",
+  "note": "Study material that Mr. Sayyad Mohd Zakariya (Department of Electrical Engineering Section, AMU) posted on their faculty profile on amu.ac.in. File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS SECTION'S PROGRAMMES ON THE SITE: Diploma Electrical Engineering (programme id dip-ee, folder Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering, 6 semesters); Diploma Electrical & Instrumentation Engineering (programme id dip-ei, folder Faculty-of-Engineering-and-Technology/Diploma/Electrical-Instrumentation-Engineering, 6 semesters); Diploma Electronics & Communication Engineering (programme id dip-ec, folder Faculty-of-Engineering-and-Technology/Diploma/Electronics-Communication-Engineering, 6 semesters); Diploma Computer Science & Engineering (programme id dip-cs, folder Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering, 6 semesters). This is a section of AMU's University Polytechnic (or Women's Polytechnic): it teaches the three-year Diploma in Engineering, whose courses are under Faculty-of-Engineering-and-Technology/Diploma/<Branch>/Sem<n>/ (shared science and humanities courses in Diploma/Shared-Courses or Diploma/Womens-Shared-Courses). Current course codes start with P (University Polytechnic, e.g. PME601C) or W (Women's Polytechnic, e.g. WEL603C); the first digit is the semester. Older diploma codes (BME-605, BCE-403, BLC-501, WLE-205, WIT-102 ...) are the previous scheme: place such material in today's diploma course that teaches the same topic. Many of these teachers also teach B.E. (Evening) or B.Tech courses (codes like MEH3450, MEC6270, ELA2110): those files go to the B.Tech/B.E. course, not the diploma. Architecture and Interior Design diploma courses are not on the site yet: decide review for them. If no current course covers the topic, decide review. Published papers, theses and the teacher's own research are rejected; marks, attendance, seating plans, timetables and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/Sem5/PEE502C_Microprocessor-and-Application/Unit-1/Notes_Unit-1_Microprocessor-Architecture.pdf",
+   "s": 1396142,
+   "h": "f9e794570936580c9c03b2ccd21018981abf1355ff68890bcfa5913017c70b24",
+   "t": 1797601863,
+   "meta": {
+    "professor": "Sayyad Mohd Zakariya",
+    "credit": "Mr. Sayyad Mohd Zakariya"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/Sem5/PEE502C_Microprocessor-and-Application/Unit-2/Notes_Unit-2_Instruction-Set-and-Programs-for-Intel-8085.pdf",
+   "s": 462483,
+   "h": "f821ea69b04bb3070bfa79534201e9c01fac93cfa7d04bf4e30487d688e4b4c9",
+   "t": 1797601863,
+   "meta": {
+    "professor": "Sayyad Mohd Zakariya",
+    "credit": "Mr. Sayyad Mohd Zakariya"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/Sem5/PEE502C_Microprocessor-and-Application/Unit-3/Notes_Unit-3_Interfacing-of-Memory-and-I-O-Devices.pdf",
+   "s": 1611515,
+   "h": "2be9e9db68655de6690c11192b8f9400d7512096cf8e2fa20760353218d041a9",
+   "t": 1797601863,
+   "meta": {
+    "professor": "Sayyad Mohd Zakariya",
+    "credit": "Mr. Sayyad Mohd Zakariya"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/Sem5/PEE502C_Microprocessor-and-Application/Unit-4/Notes_Unit-4_Application-of-Microprocessor-and-Intel-8086.pdf",
+   "s": 1655911,
+   "h": "a2f14f2570703546043f8d4858ff00cea2bb6103aeb1bd75f92e3873cb38559d",
+   "t": 1797601863,
+   "meta": {
+    "professor": "Sayyad Mohd Zakariya",
+    "credit": "Mr. Sayyad Mohd Zakariya"
+   }
+  }
+ ]
+}

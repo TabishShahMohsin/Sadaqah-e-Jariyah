@@ -1,0 +1,57 @@
+{
+ "id": "20261218-135322-amu-chemical-engineering-dr-raunaq-hasib",
+ "created": "2026-12-18T13:53:22+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Raunaq Hasib",
+  "note": "Study material that Dr. Raunaq Hasib (Department of Chemical Engineering, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/8413.pdf, https://api.amu.ac.in/storage/file/study_material/9239.pdf, https://api.amu.ac.in/storage/file/study_material/7991.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Tech Chemical Engineering (programme id btech-che, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering, 6 semesters); M.Tech Chemical Engineering (programme id mtech-chem, folder Faculty-of-Engineering-and-Technology/MTech/Chemical-Engineering, 4 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem5/CHC3122_Process-Equipment-Design/Syllabus/CH324_Syllabus.pdf",
+   "s": 493898,
+   "h": "66862a7b954399fa4c9c21773e25c75fc08908fd51e49bea58624769d9a71db9",
+   "t": 1797602002,
+   "meta": {
+    "professor": "Dr. Raunaq Hasib",
+    "credit": "Dr. Raunaq Hasib"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem3/CHC2032-PKC2152_Fluid-Mechanics/Syllabus/CH213-PK232_Syllabus.pdf",
+   "s": 1128154,
+   "h": "a3d9ae4b9da6255bdd7321721273b07da90362b94f7817fc4842344aa301698d",
+   "t": 1797602002,
+   "meta": {
+    "professor": "Dr. Raunaq Hasib",
+    "credit": "Dr. Raunaq Hasib"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem3/CHC2042_Fluid-Particle-Operations/PYQs-and-Assignments/Z_Lab-Manual_Fluid-Particle-Operations_2.pdf",
+   "s": 695328,
+   "h": "6237fd1bf50c242ce4770bce1b7cf7e291d81872f7a8b5b34678eeb2fa732997",
+   "t": 1797602002,
+   "meta": {
+    "professor": "Dr. Raunaq Hasib",
+    "credit": "Dr. Raunaq Hasib"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem4/CHC2932_Mechanical-Operations-Lab/Manuals/Lab-Manual_Unit-Operations-Lab-I.pdf",
+   "s": 629036,
+   "h": "891c14f9a01db4f23ccbc387a26e2e580d91be69046258fd8514d9243b8af1f8",
+   "t": 1797602002,
+   "meta": {
+    "professor": "Dr. Raunaq Hasib",
+    "credit": "Dr. Raunaq Hasib"
+   }
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "id": "20261218-140748-amu-mechanical-engineering-dr-abdullah-y",
+ "created": "2026-12-18T14:07:48+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Abdullah Yousuf Usmani",
+  "note": "Study material that Dr. Abdullah Yousuf Usmani (Department of Mechanical Engineering, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/261428267_10068753.ppt, https://api.amu.ac.in/storage/file/study_material/1534856124_10068753.ppt, https://api.amu.ac.in/storage/file/study_material/242816790_10068753.ppt). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Tech Mechanical Engineering (programme id btech-me, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); B.Tech Automobile Engineering (Electric & Hybrid Vehicles) (programme id btech-auto, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); B.E. Mechanical Engineering (Evening) (programme id be-me, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); M.Tech Machine Design (programme id mtech-md, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Robotics & Automation (programme id mtech-robo, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Thermal Engineering (programme id mtech-thermal, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Industrial & Production Engineering (programme id mtech-ipe, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/MEA1122_Engineering-Mechanics/Unit-1/Lecture-Slides_Equivalent-Systems-of-Forces.pdf",
+   "s": 1432513,
+   "h": "84ef156dd1ebc621aa5b391ef0a658277fb845813e0069b1dc1947a2601ffa63",
+   "t": 1797602868,
+   "meta": {
+    "professor": "Abdullah Y Usmani",
+    "year": "2023-24",
+    "credit": "Dr. Abdullah Yousuf Usmani"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/MEA1122_Engineering-Mechanics/Unit-1/Lecture-Slides_Equivalent-Systems-of-Forces_2.pdf",
+   "s": 892317,
+   "h": "dcf1e8092ea1f7c108d229f89f557c47e0a9ea12a281a5c6bcdcb69b0a2bcbaa",
+   "t": 1797602868,
+   "meta": {
+    "professor": "Abdullah Y Usmani",
+    "year": "2023-24",
+    "credit": "Dr. Abdullah Yousuf Usmani"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/MEA1122_Engineering-Mechanics/Unit-1/Lecture-Slides_Equilibrium-of-Rigid-Bodies.pdf",
+   "s": 1338516,
+   "h": "1f1d42d3bf483077ecbfb944ac79a81c12efe8bd8f65e73139d02fc9bc673633",
+   "t": 1797602868,
+   "meta": {
+    "year": "2023-24",
+    "credit": "Dr. Abdullah Yousuf Usmani"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/_Old-Syllabus-Subjects/EMEE4260_Alternative-Fuels-For-Transportation/Complete-Notes/Class-Notes_Units-1-3_Alternative-Fuels-and-Transport.pdf",
+   "s": 18604647,
+   "h": "22b9082f7e18940f98627c9b1900c2a8a3299c426668932b3101fc97b82ac8e8",
+   "t": 1797602868,
+   "meta": {
+    "professor": "Abdullah Y Usmani",
+    "credit": "Dr. Abdullah Yousuf Usmani"
+   }
+  }
+ ]
+}
