@@ -1,0 +1,204 @@
+{
+ "id": "20261218-074806-os-lab-github",
+ "created": "2026-12-18T07:48:06+00:00",
+ "source": {
+  "kind": "github",
+  "by": "maintainer",
+  "credit": "Devansh Kant Kashyap",
+  "note": "Programs from github.com/devanshkant/Algorithms-OS-Lab"
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/COC3932_Algorithms-and-OS-Lab/Records/Code/Bankers-Algorithm.cpp",
+   "s": 3962,
+   "h": "c5117816dd3b2c4ea15656ed5f087cebb6e5078eaf0a88514b628f5c74959ef4",
+   "t": 1797580086,
+   "meta": {
+    "credit": "Devansh Kant Kashyap",
+    "title": "Lab program · Bankers Algorithm",
+    "source": "GitHub",
+    "url": "https://github.com/devanshkant/Algorithms-OS-Lab",
+    "aka": [
+     "banker-algorithm/banker.cpp"
+    ]
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/COC3932_Algorithms-and-OS-Lab/Records/Code/CPU-Scheduling_FCFS.cpp",
+   "s": 2825,
+   "h": "94990f4a56d3e454feeeb101188a9d450daf68d6b8045528da0868aa98c3efbd",
+   "t": 1797580086,
+   "meta": {
+    "credit": "Devansh Kant Kashyap",
+    "title": "Lab program · CPU Scheduling · FCFS",
+    "source": "GitHub",
+    "url": "https://github.com/devanshkant/Algorithms-OS-Lab",
+    "aka": [
+     "cpu-scheduling/fcfs.cpp"
+    ]
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/COC3932_Algorithms-and-OS-Lab/Records/Code/CPU-Scheduling_Priority.cpp",
+   "s": 3650,
+   "h": "1dc0f4ac2217e42fc14da329a45d0c09fa801afaeaa9e0654394ff7851c355fe",
+   "t": 1797580086,
+   "meta": {
+    "credit": "Devansh Kant Kashyap",
+    "title": "Lab program · CPU Scheduling · Priority",
+    "source": "GitHub",
+    "url": "https://github.com/devanshkant/Algorithms-OS-Lab",
+    "aka": [
+     "cpu-scheduling/priority.cpp"
+    ]
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/COC3932_Algorithms-and-OS-Lab/Records/Code/CPU-Scheduling_Round-Robin.cpp",
+   "s": 3385,
+   "h": "be8807eeaceb4b979af5c5a01e5cacb190df2193c418bbd5521b445cba8f1ac5",
+   "t": 1797580086,
+   "meta": {
+    "credit": "Devansh Kant Kashyap",
+    "title": "Lab program · CPU Scheduling · Round Robin",
+    "source": "GitHub",
+    "url": "https://github.com/devanshkant/Algorithms-OS-Lab",
+    "aka": [
+     "cpu-scheduling/round-robin.cpp"
+    ]
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/COC3932_Algorithms-and-OS-Lab/Records/Code/CPU-Scheduling_SJF.cpp",
+   "s": 3538,
+   "h": "b2c31631e5d4e4af2ed67e8529b728de36d27b967ff58a2f5d5acd7c7fb76708",
+   "t": 1797580086,
+   "meta": {
+    "credit": "Devansh Kant Kashyap",
+    "title": "Lab program · CPU Scheduling · SJF",
+    "source": "GitHub",
+    "url": "https://github.com/devanshkant/Algorithms-OS-Lab",
+    "aka": [
+     "cpu-scheduling/sjf.cpp"
+    ]
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/COC3932_Algorithms-and-OS-Lab/Records/Code/Page-Replacement_Clock.cpp",
+   "s": 2416,
+   "h": "98524f6cdac866880be83bc31809b982c5fe76a136648f64e94df943be0f28fe",
+   "t": 1797580086,
+   "meta": {
+    "credit": "Devansh Kant Kashyap",
+    "title": "Lab program · Page Replacement · Clock",
+    "source": "GitHub",
+    "url": "https://github.com/devanshkant/Algorithms-OS-Lab",
+    "aka": [
+     "page-replacement/clock_algo.cpp"
+    ]
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/COC3932_Algorithms-and-OS-Lab/Records/Code/Page-Replacement_FIFO.cpp",
+   "s": 1311,
+   "h": "d4e982a24661f602e55d20bb858b185176db72d0ff97ceacbe981be4f4479fdf",
+   "t": 1797580086,
+   "meta": {
+    "credit": "Devansh Kant Kashyap",
+    "title": "Lab program · Page Replacement · FIFO",
+    "source": "GitHub",
+    "url": "https://github.com/devanshkant/Algorithms-OS-Lab",
+    "aka": [
+     "page-replacement/fifo.cpp"
+    ]
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/COC3932_Algorithms-and-OS-Lab/Records/Code/Page-Replacement_LFU.cpp",
+   "s": 3194,
+   "h": "9382f6a448012558b1134d45ae034ad99152cf72f4ecac8c1fbadd7e4a62bb6a",
+   "t": 1797580086,
+   "meta": {
+    "credit": "Devansh Kant Kashyap",
+    "title": "Lab program · Page Replacement · LFU",
+    "source": "GitHub",
+    "url": "https://github.com/devanshkant/Algorithms-OS-Lab",
+    "aka": [
+     "page-replacement/lfu.cpp"
+    ]
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/COC3932_Algorithms-and-OS-Lab/Records/Code/Page-Replacement_LRU.cpp",
+   "s": 2119,
+   "h": "fd7a4c7d612178d9f11048a19c7e27dc7ce9f95775fdfb2f6e952e49c49230c5",
+   "t": 1797580086,
+   "meta": {
+    "credit": "Devansh Kant Kashyap",
+    "title": "Lab program · Page Replacement · LRU",
+    "source": "GitHub",
+    "url": "https://github.com/devanshkant/Algorithms-OS-Lab",
+    "aka": [
+     "page-replacement/lru.cpp"
+    ]
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/COC3932_Algorithms-and-OS-Lab/Records/Code/Page-Replacement_Optimal.cpp",
+   "s": 3761,
+   "h": "93c0e60453b09f2596bebb4115257cc3ef0bc885621dd2d8078103b018d55016",
+   "t": 1797580086,
+   "meta": {
+    "credit": "Devansh Kant Kashyap",
+    "title": "Lab program · Page Replacement · Optimal",
+    "source": "GitHub",
+    "url": "https://github.com/devanshkant/Algorithms-OS-Lab",
+    "aka": [
+     "page-replacement/opr.cpp"
+    ]
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/COC3932_Algorithms-and-OS-Lab/Records/Code/Shortest-Path_Dijkstra.cpp",
+   "s": 2204,
+   "h": "eac1dda5213278f3e93c2a5e200298168ce7bdf3fe0a49910d7aef41a872a5ad",
+   "t": 1797580086,
+   "meta": {
+    "credit": "Devansh Kant Kashyap",
+    "title": "Lab program · Shortest Path · Dijkstra",
+    "source": "GitHub",
+    "url": "https://github.com/devanshkant/Algorithms-OS-Lab",
+    "aka": [
+     "shortest-path/dijkstra.cpp"
+    ]
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/COC3932_Algorithms-and-OS-Lab/Records/Code/Merge-Sort.cpp",
+   "s": 1113,
+   "h": "986f347718e597ceb9ef57324a1423e48c94f3ef6eea5bf0dca96ced1cb6e5c8",
+   "t": 1797580086,
+   "meta": {
+    "credit": "Devansh Kant Kashyap",
+    "title": "Lab program · Merge Sort",
+    "source": "GitHub",
+    "url": "https://github.com/devanshkant/Algorithms-OS-Lab",
+    "aka": [
+     "sorting/merge.cpp"
+    ]
+   }
+  }
+ ]
+}

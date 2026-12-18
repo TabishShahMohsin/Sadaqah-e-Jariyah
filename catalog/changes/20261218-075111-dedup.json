@@ -1,0 +1,352 @@
+{
+ "id": "20261218-075111-dedup",
+ "created": "2026-12-18T07:51:11+00:00",
+ "source": {
+  "kind": "dedup",
+  "by": "maintainer",
+  "note": "duplicates within a course after Jibraan's contribution, merged with tools/dupes.py"
+ },
+ "ops": [
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/AIC3072_AI-System-Design/PYQs-and-Assignments/Sem-End_2024-25.pdf",
+   "meta": {
+    "note": "Cut from Collection_Mid-Sem-Papers_2024-25.pdf (pages 10-11)",
+    "credit": "Jibraan",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/AIC3072_AI-System-Design/PYQs-and-Assignments/Sem-End_2024-25_AIC3070_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/AIC3072_AI-System-Design/PYQs-and-Assignments/Sem-End_2024-25_AIC3070_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/AIC3072_AI-System-Design/PYQs-and-Assignments/Sem-End_2024-25.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/AIC3072_AI-System-Design/PYQs-and-Assignments/Z_Sessional_2024-25_AIC3070.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/AIC3072_AI-System-Design/PYQs-and-Assignments/Mid-Sem-1_2024-25.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/AIC3072_AI-System-Design/PYQs-and-Assignments/Mid-Sem-1_2024-25.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/AIC3072_AI-System-Design/PYQs-and-Assignments/Z_Sessional_2024-25_AIC3070.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/COC3092-AIC3092_Microprocessor-Theory-and-Applications/PYQs-and-Assignments/Mid-Sem_2024-25_COCAIC3090.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/COC3092-AIC3092_Microprocessor-Theory-and-Applications/PYQs-and-Assignments/Mid-Sem-2_2024-25.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/COC3092-AIC3092_Microprocessor-Theory-and-Applications/PYQs-and-Assignments/Mid-Sem-2_2024-25.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/COC3092-AIC3092_Microprocessor-Theory-and-Applications/PYQs-and-Assignments/Mid-Sem_2024-25_COCAIC3090.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/COC3102-AIC3102_Operating-Systems/PYQs-and-Assignments/Sem-End_2024-25_COC3100AIC3100.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/COC3102-AIC3102_Operating-Systems/PYQs-and-Assignments/Mid-Sem-2_2024-25.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/COC3102-AIC3102_Operating-Systems/PYQs-and-Assignments/Mid-Sem-2_2024-25.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/COC3102-AIC3102_Operating-Systems/PYQs-and-Assignments/Sem-End_2024-25_COC3100AIC3100.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/COC3102-AIC3102_Operating-Systems/PYQs-and-Assignments/Z_Sessional_2024-25.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/COC3102-AIC3102_Operating-Systems/PYQs-and-Assignments/Mid-Sem-1_2024-25.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/COC3102-AIC3102_Operating-Systems/PYQs-and-Assignments/Mid-Sem-1_2024-25.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/COC3102-AIC3102_Operating-Systems/PYQs-and-Assignments/Z_Sessional_2024-25.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/ELA3402_Communication-Systems/PYQs-and-Assignments/Mid-Sem-1_2026-27_ELA3400.pdf",
+   "meta": {
+    "note": "Cut from Collection_Papers_ELA3400_All.pdf (pages 12-12)",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/ELA3402_Communication-Systems/PYQs-and-Assignments/Z_Sessional_2026-27_ELA3402ELA3400.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/ELA3402_Communication-Systems/PYQs-and-Assignments/Z_Sessional_2026-27_ELA3402ELA3400.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/ELA3402_Communication-Systems/PYQs-and-Assignments/Mid-Sem-1_2026-27_ELA3400.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/ELA3402_Communication-Systems/PYQs-and-Assignments/Mid-Sem_2022-23.pdf",
+   "meta": {
+    "note": "Cut from Collection_Papers_2022-23.pdf (pages 1-1)",
+    "credit": "Sayyed Arib Hussain, Jibraan",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/ELA3402_Communication-Systems/PYQs-and-Assignments/Mid-Sem_2022-23_ELA3400.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/ELA3402_Communication-Systems/PYQs-and-Assignments/Mid-Sem_2022-23_ELA3400.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/ELA3402_Communication-Systems/PYQs-and-Assignments/Mid-Sem_2022-23.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/ELA3402_Communication-Systems/PYQs-and-Assignments/Mid-Sem_2022-23_Makeup.pdf",
+   "meta": {
+    "note": "Cut from Collection_Papers_2022-23.pdf (pages 2-2)",
+    "aka": [
+     "Contrib-nqq585mkgck9/Electronics/Communicaton_Electronics/Mid-Sem_2022-23_Makeup.pdf",
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/ELA3402_Communication-Systems/PYQs-and-Assignments/Mid-Sem_2022-23_ELA3400_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/ELA3402_Communication-Systems/PYQs-and-Assignments/Mid-Sem_2022-23_ELA3400_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/ELA3402_Communication-Systems/PYQs-and-Assignments/Mid-Sem_2022-23_Makeup.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/ELA3402_Communication-Systems/PYQs-and-Assignments/Sem-End_2012-13.pdf",
+   "meta": {
+    "note": "Cut from Collection_Papers_ELA3400_All.pdf (pages 13-14)",
+    "credit": "Sayyed Arib Hussain, Jibraan",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/ELA3402_Communication-Systems/PYQs-and-Assignments/Sem-End_2012-13_EL340.pdf",
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/ELA3402_Communication-Systems/PYQs-and-Assignments/Sem-End_2012-13_EL340_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/ELA3402_Communication-Systems/PYQs-and-Assignments/Sem-End_2012-13_EL340.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/ELA3402_Communication-Systems/PYQs-and-Assignments/Sem-End_2012-13.pdf"
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/ELA3402_Communication-Systems/PYQs-and-Assignments/Sem-End_2012-13_EL340_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/ELA3402_Communication-Systems/PYQs-and-Assignments/Sem-End_2012-13.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/ELA3402_Communication-Systems/PYQs-and-Assignments/Sem-End_2013-14.pdf",
+   "meta": {
+    "note": "Cut from Collection_Papers_ELA3400_All.pdf (pages 15-16)",
+    "credit": "Sayyed Arib Hussain, Jibraan",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/ELA3402_Communication-Systems/PYQs-and-Assignments/Sem-End_2013-14_EL340.pdf",
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/ELA3402_Communication-Systems/PYQs-and-Assignments/Sem-End_2013-14_EL340_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/ELA3402_Communication-Systems/PYQs-and-Assignments/Sem-End_2013-14_EL340.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/ELA3402_Communication-Systems/PYQs-and-Assignments/Sem-End_2013-14.pdf"
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/ELA3402_Communication-Systems/PYQs-and-Assignments/Sem-End_2013-14_EL340_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/ELA3402_Communication-Systems/PYQs-and-Assignments/Sem-End_2013-14.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/ELA3402_Communication-Systems/PYQs-and-Assignments/Sem-End_2014-15.pdf",
+   "meta": {
+    "note": "Cut from Collection_Papers_ELA3400_All.pdf (pages 17-18)",
+    "credit": "Sayyed Arib Hussain, Jibraan",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/ELA3402_Communication-Systems/PYQs-and-Assignments/Sem-End_2014-15_EL340_2.pdf",
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/ELA3402_Communication-Systems/PYQs-and-Assignments/Sem-End_2014-15_EL340_3.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/ELA3402_Communication-Systems/PYQs-and-Assignments/Sem-End_2014-15_EL340_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/ELA3402_Communication-Systems/PYQs-and-Assignments/Sem-End_2014-15.pdf"
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/ELA3402_Communication-Systems/PYQs-and-Assignments/Sem-End_2014-15_EL340_3.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/ELA3402_Communication-Systems/PYQs-and-Assignments/Sem-End_2014-15.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/ELA3402_Communication-Systems/PYQs-and-Assignments/Sem-End_2015-16_ET-340.pdf",
+   "meta": {
+    "note": "Cut from Collection_Papers_ELA3400_Merged.pdf (pages 7-8)",
+    "credit": "Sayyed Arib Hussain, Jibraan",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/ELA3402_Communication-Systems/PYQs-and-Assignments/Sem-End_2015-16.pdf",
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/ELA3402_Communication-Systems/PYQs-and-Assignments/Sem-End_2015-16_EI340_2.pdf",
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/ELA3402_Communication-Systems/PYQs-and-Assignments/Sem-End_2015-16_EI340.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/ELA3402_Communication-Systems/PYQs-and-Assignments/Sem-End_2015-16_EI340_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/ELA3402_Communication-Systems/PYQs-and-Assignments/Sem-End_2015-16_ET-340.pdf"
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/ELA3402_Communication-Systems/PYQs-and-Assignments/Sem-End_2015-16_EI340.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/ELA3402_Communication-Systems/PYQs-and-Assignments/Sem-End_2015-16_ET-340.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/ELA3402_Communication-Systems/PYQs-and-Assignments/Sem-End_2016-17.pdf",
+   "meta": {
+    "note": "Cut from Collection_Papers_ELA3400_All.pdf (pages 21-22)",
+    "credit": "Sayyed Arib Hussain, Jibraan",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/ELA3402_Communication-Systems/PYQs-and-Assignments/Sem-End_2016-17_EL340_2.pdf",
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/ELA3402_Communication-Systems/PYQs-and-Assignments/Sem-End_2016-17_EL340_3.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/ELA3402_Communication-Systems/PYQs-and-Assignments/Sem-End_2016-17_EL340_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/ELA3402_Communication-Systems/PYQs-and-Assignments/Sem-End_2016-17.pdf"
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/ELA3402_Communication-Systems/PYQs-and-Assignments/Sem-End_2016-17_EL340_3.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/ELA3402_Communication-Systems/PYQs-and-Assignments/Sem-End_2016-17.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/ELA3402_Communication-Systems/PYQs-and-Assignments/Sem-End_2017-18.pdf",
+   "meta": {
+    "note": "Cut from Collection_Papers_ELA3400_All.pdf (pages 23-24)",
+    "credit": "Sayyed Arib Hussain, Jibraan",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/ELA3402_Communication-Systems/PYQs-and-Assignments/Sem-End_2017-18_EL340_2.pdf",
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/ELA3402_Communication-Systems/PYQs-and-Assignments/Sem-End_2017-18_EL340_3.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/ELA3402_Communication-Systems/PYQs-and-Assignments/Sem-End_2017-18_EL340_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/ELA3402_Communication-Systems/PYQs-and-Assignments/Sem-End_2017-18.pdf"
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/ELA3402_Communication-Systems/PYQs-and-Assignments/Sem-End_2017-18_EL340_3.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/ELA3402_Communication-Systems/PYQs-and-Assignments/Sem-End_2017-18.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/ELA3402_Communication-Systems/PYQs-and-Assignments/Sem-End_2018-19.pdf",
+   "meta": {
+    "note": "Cut from Collection_Papers_ELA3400_All.pdf (pages 25-27)",
+    "credit": "Sayyed Arib Hussain, Jibraan",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/ELA3402_Communication-Systems/PYQs-and-Assignments/Sem-End_2018-19_EL340_2.pdf",
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/ELA3402_Communication-Systems/PYQs-and-Assignments/Sem-End_2018-19_EL340_3.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/ELA3402_Communication-Systems/PYQs-and-Assignments/Sem-End_2018-19_EL340_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/ELA3402_Communication-Systems/PYQs-and-Assignments/Sem-End_2018-19.pdf"
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/ELA3402_Communication-Systems/PYQs-and-Assignments/Sem-End_2018-19_EL340_3.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/ELA3402_Communication-Systems/PYQs-and-Assignments/Sem-End_2018-19.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/ELA3402_Communication-Systems/PYQs-and-Assignments/Sem-End_2023-24_ELA3400_2.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/ELA3402_Communication-Systems/PYQs-and-Assignments/Sem-End_2023-24_ELA3400_3.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/ELA3402_Communication-Systems/PYQs-and-Assignments/Sem-End_2023-24_ELA3400_3.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/ELA3402_Communication-Systems/PYQs-and-Assignments/Sem-End_2023-24_ELA3400_2.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/PYQs-and-Assignments/Sem-End_2015-16_Set-2.pdf",
+   "meta": {
+    "credit": "Engineering College Library",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/PYQs-and-Assignments/Sem-End_2015-16_ME-340.pdf",
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/PYQs-and-Assignments/Sem-End_2015-16_ME-340_3.pdf",
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/PYQs-and-Assignments/Sem-End_2015-16_ME-340_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/PYQs-and-Assignments/Sem-End_2015-16_ME-340.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/PYQs-and-Assignments/Sem-End_2015-16_Set-2.pdf"
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/PYQs-and-Assignments/Sem-End_2015-16_ME-340_3.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/PYQs-and-Assignments/Sem-End_2015-16_Set-2.pdf"
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/PYQs-and-Assignments/Sem-End_2015-16_ME-340_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/PYQs-and-Assignments/Sem-End_2015-16_Set-2.pdf"
+  }
+ ]
+}
