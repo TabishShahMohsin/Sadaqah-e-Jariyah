@@ -1,0 +1,159 @@
+{
+ "id": "20261218-095242-amu-electrical-engineering-prof-salman-h",
+ "created": "2026-12-18T09:52:42+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Prof. Salman Hameed",
+  "note": "Study material that Prof. Salman Hameed (Department of Electrical Engineering, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/799685990_3110.pdf, https://api.amu.ac.in/storage/file/study_material/1249642804_3110.pdf, https://api.amu.ac.in/storage/file/study_material/979163910_3110.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Tech Electrical Engineering (programme id btech-ee, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering, 6 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3312_Power-System-Analysis/Unit-1/Lecture-01_Incidence-and-Network-Matrices.pdf",
+   "s": 461380,
+   "h": "e6ba7ccf3f42b1f106aa041abd96b79f6a55f1813c0b3b254c919cb721cda5d3",
+   "t": 1797587562,
+   "meta": {
+    "professor": "Salman Hameed",
+    "credit": "Prof. Salman Hameed"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3312_Power-System-Analysis/Unit-1/Lecture-02_Incidence-Matrices.pdf",
+   "s": 753627,
+   "h": "5a27c5ad67eeb0f173358217de65279fad3ec63841fc448a812ab9d10a9b2cb1",
+   "t": 1797587562,
+   "meta": {
+    "professor": "Salman Hameed",
+    "credit": "Prof. Salman Hameed"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3312_Power-System-Analysis/Unit-1/Lecture-03_Primitive-Network-and-Bus-Impedance-Admittance-Matrices.pdf",
+   "s": 640201,
+   "h": "fd7f900ef85913b7be8ac10a3f3aaf69d1187e982793f83a42d4cc0f7be16441",
+   "t": 1797587562,
+   "meta": {
+    "professor": "Salman Hameed",
+    "credit": "Prof. Salman Hameed"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3312_Power-System-Analysis/Unit-1/Lecture-04_Numerical-on-Impedance-and-Admittance-Matrix.pdf",
+   "s": 48545,
+   "h": "fd85b98d6e079821a2273100d41788b9204d7f0d245d51c7aca54e99e26b13b8",
+   "t": 1797587562,
+   "meta": {
+    "professor": "Salman Hameed",
+    "credit": "Prof. Salman Hameed"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Electrical-Engineering/_Old-Syllabus-Subjects/EEE6380_Facts-Devices/PYQs-and-Assignments/Z_Assignment-1_2019-20.pdf",
+   "s": 400609,
+   "h": "62bd6fd95ea34ee8ff16bf2193c15212ce3495ea7fffecedef13ea9b8019e9cc",
+   "t": 1797587562,
+   "meta": {
+    "professor": "Salman Hameed",
+    "year": "2019-20",
+    "credit": "Prof. Salman Hameed"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Electrical-Engineering/_Old-Syllabus-Subjects/EEE6380_Facts-Devices/PYQs-and-Assignments/Z_Assignment-2_2019-20.pdf",
+   "s": 404412,
+   "h": "ab74dee5c6e5b0c58a538c61a7af10b2fffa0331c8047bcb38ceaf4bcdf0a99c",
+   "t": 1797587562,
+   "meta": {
+    "professor": "Salman Hameed",
+    "year": "2019-20",
+    "credit": "Prof. Salman Hameed"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Electrical-Engineering/_Old-Syllabus-Subjects/EEE6380_Facts-Devices/PYQs-and-Assignments/Z_Assignment-3_2019-20.pdf",
+   "s": 390812,
+   "h": "aa5a5fc77c277afce70efa9d02c87b2f10d0dd80ad6de6ffadcaac31f8c042fb",
+   "t": 1797587562,
+   "meta": {
+    "professor": "Salman Hameed",
+    "year": "2019-20",
+    "credit": "Prof. Salman Hameed"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Electrical-Engineering/_Old-Syllabus-Subjects/EEE6380_Facts-Devices/Complete-Notes/Lecture-Slides_DSTATCOM.pdf",
+   "s": 1011946,
+   "h": "f3c23094bd1a5bd2d6ace81036fdaa2dd37e1a10803382c374900528a293e6d5",
+   "t": 1797587562,
+   "meta": {
+    "professor": "Salman Hameed",
+    "credit": "Prof. Salman Hameed"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Electrical-Engineering/_Old-Syllabus-Subjects/EEE6380_Facts-Devices/Complete-Notes/Lecture-Slides_SSSC.pdf",
+   "s": 905045,
+   "h": "a76a2f64f399efa60ef3fb48235589cfb60e8e5c5e90887ad6ea9969508f0a8e",
+   "t": 1797587562,
+   "meta": {
+    "professor": "Salman Hameed",
+    "credit": "Prof. Salman Hameed"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Electrical-Engineering/_Old-Syllabus-Subjects/EEE6380_Facts-Devices/Complete-Notes/Lecture-Slides_STATCOM.pdf",
+   "s": 444576,
+   "h": "b18e205c644ec288ff26c1c4753fae7f47d099442a3696af05ac1b060cac67d5",
+   "t": 1797587562,
+   "meta": {
+    "professor": "Salman Hameed",
+    "credit": "Prof. Salman Hameed"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Electrical-Engineering/_Old-Syllabus-Subjects/EEE6380_Facts-Devices/Complete-Notes/Lecture-Slides_TCSC.pdf",
+   "s": 1104200,
+   "h": "421756a814ae83faeb0e4855711b8d29cd67ea6c6330203e34508f35d2d4301a",
+   "t": 1797587562,
+   "meta": {
+    "professor": "Salman Hameed",
+    "credit": "Prof. Salman Hameed"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Electrical-Engineering/_Old-Syllabus-Subjects/EEE6380_Facts-Devices/Complete-Notes/Lecture-Slides_UPQC-and-DVR.pdf",
+   "s": 1262935,
+   "h": "945998b3810581475b9ad65b07bb9c310c496a6d9233f60f0387ec50eacd0bf2",
+   "t": 1797587562,
+   "meta": {
+    "professor": "Salman Hameed",
+    "credit": "Prof. Salman Hameed"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Electrical-Engineering/_Old-Syllabus-Subjects/EEE6380_Facts-Devices/Complete-Notes/Lecture-Slides_UPFC.pdf",
+   "s": 1115346,
+   "h": "c5e7760e1376b2409ca88a65b5381e2d1484459ee2edef92b253860c7d9736da",
+   "t": 1797587562,
+   "meta": {
+    "professor": "Salman Hameed",
+    "credit": "Prof. Salman Hameed"
+   }
+  }
+ ]
+}

@@ -1,0 +1,274 @@
+{
+ "id": "20261218-095736-amu-mechanical-engineering-dr-sanaur-reh",
+ "created": "2026-12-18T09:57:36+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Sanaur Rehman",
+  "note": "Study material that Dr. Sanaur Rehman (Department of Mechanical Engineering, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/7319.pdf, https://api.amu.ac.in/storage/file/study_material/99999304.pdf, https://api.amu.ac.in/storage/file/study_material/97420963_10060412.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Tech Mechanical Engineering (programme id btech-me, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); B.Tech Automobile Engineering (Electric & Hybrid Vehicles) (programme id btech-auto, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); B.E. Mechanical Engineering (Evening) (programme id be-me, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); M.Tech Machine Design (programme id mtech-md, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Robotics & Automation (programme id mtech-robo, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Thermal Engineering (programme id mtech-thermal, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Industrial & Production Engineering (programme id mtech-ipe, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3232_Energy-Conversion-Systems/Unit-1/Notes_Deviation-of-Actual-Cycle-from-Ideal-Cycle.pdf",
+   "s": 67061,
+   "h": "ef8824d98a6a5454b524c31491c9b444db0da83d1048e425260215166ad436f2",
+   "t": 1797587856,
+   "meta": {
+    "credit": "Dr. Sanaur Rehman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE7640_Engine-Emission-Control/Complete-Notes/Class-Notes_After-Treatment-Technologies-for-Emission-Control.pdf",
+   "s": 4241329,
+   "h": "df7bf6786e72e716a00c9a3002d3eec099f8c4151870322c32092b2bd63d9482",
+   "t": 1797587856,
+   "meta": {
+    "year": "2020-21",
+    "credit": "Dr. Sanaur Rehman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE6690_Advanced-I-C-Engines/Unit-3/Class-Notes_Unit-3_Analysis-of-Cylinder-Pressure-Data.pdf",
+   "s": 1668071,
+   "h": "9b7f66857ea3d3c3e09115ef7dbbe826cdf6035b3dfa199b77645b4d53c9a7cb",
+   "t": 1797587856,
+   "meta": {
+    "year": "2021-22",
+    "credit": "Dr. Sanaur Rehman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE6690_Advanced-I-C-Engines/Unit-3/Lecture-Slides_CI-Engine-Combustion-Modeling_2021-22.pdf",
+   "s": 694598,
+   "h": "daa16434afa789aa337425f7a01d08a46e6eb3ac4f3430084ff4c2d221923f84",
+   "t": 1797587856,
+   "meta": {
+    "year": "2021-22",
+    "credit": "Dr. Sanaur Rehman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3222-AEC3222_I-C-Engines/Unit-3/Lecture-Slides_Combustion-in-CI-Engines_2.pdf",
+   "s": 1623450,
+   "h": "e3997a9374cd989d41ed0a985bd2ae0487abe9fac42eb56e417132e2a8602b6e",
+   "t": 1797587856,
+   "meta": {
+    "credit": "Dr. Sanaur Rehman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3232_Energy-Conversion-Systems/Unit-1/Notes_Closed-Feed-Water-Heater.pdf",
+   "s": 57870,
+   "h": "1ef6958681df310bffc2d30d57178ee51cb8673aa78657899b4f20da88e3996c",
+   "t": 1797587856,
+   "meta": {
+    "credit": "Dr. Sanaur Rehman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3222-AEC3222_I-C-Engines/Unit-1/Notes_Comparison-of-Otto-Diesel-and-Dual-Cycles.pdf",
+   "s": 225999,
+   "h": "36e2e7649fc08ec1e1c3139fec6c13a091c6bef1b0f388e374cc4e57f512eaf0",
+   "t": 1797587856,
+   "meta": {
+    "credit": "Dr. Sanaur Rehman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE6690_Advanced-I-C-Engines/Unit-3/Notes_Flow-Visualization-and-Diagnostics-in-CI-Engines.pdf",
+   "s": 2017596,
+   "h": "75ce41b38bceaa15be524d6d293a78a84d07c69bf5bc02b847c2d92b4f4be7f0",
+   "t": 1797587856,
+   "meta": {
+    "credit": "Dr. Sanaur Rehman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE6690_Advanced-I-C-Engines/Unit-2/Lecture-Slides_Combustion-in-SI-Engines.pdf",
+   "s": 1285671,
+   "h": "752ca1cd77f5d33f0758073a56cb84a4cec00b2cac4095eb1d08fc102a019e8d",
+   "t": 1797587856,
+   "meta": {
+    "credit": "Dr. Sanaur Rehman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE6690_Advanced-I-C-Engines/Syllabus/ME669_Old-Syllabus_Course-Outcomes.pdf",
+   "s": 38740,
+   "h": "5a08ca303cc843b098cebe977d3397a8ab7c0598c2b9a6b972b0e8130ccdbc17",
+   "t": 1797587856,
+   "meta": {
+    "credit": "Dr. Sanaur Rehman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE6690_Advanced-I-C-Engines/Unit-3/Lecture-Slides_Diesel-Injection-System.pdf",
+   "s": 1612412,
+   "h": "3cf84fa1f3136c2a608d90c623931a24cd42799cb6134a059224dbd7ae30d6e6",
+   "t": 1797587856,
+   "meta": {
+    "credit": "Dr. Sanaur Rehman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE6690_Advanced-I-C-Engines/Unit-3/Class-Notes_EGR-System.pdf",
+   "s": 1542338,
+   "h": "65fd8bf60c3cd9d4fd3e5e80db6876c662758c3928abef13df8adf8df11fcb80",
+   "t": 1797587856,
+   "meta": {
+    "credit": "Dr. Sanaur Rehman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE6690_Advanced-I-C-Engines/Unit-3/Notes_Electronic-Fuel-Injection-and-CRDI_2020-21.pdf",
+   "s": 5087509,
+   "h": "c2c0b61c25ecfa2f09d464a5111737b6eefcde83ae0065f0b082d02bfe98ec0c",
+   "t": 1797587856,
+   "meta": {
+    "professor": "Sanaur Rehman",
+    "year": "2020-21",
+    "credit": "Dr. Sanaur Rehman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE6690_Advanced-I-C-Engines/Unit-3/Lecture-Slides_Essential-Features-of-CI-Engine-Combustion.pdf",
+   "s": 277242,
+   "h": "274e9b10e09207804824cb0e545819ec10ab37084af04e897a62189d456cbd6e",
+   "t": 1797587856,
+   "meta": {
+    "professor": "Sanaur Rehman",
+    "credit": "Dr. Sanaur Rehman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/AEC3972_Fuel-Testing-Lab/Manuals/AEC3972_Lab-Manual_Fuel-Testing-Laboratory.pdf",
+   "s": 1465185,
+   "h": "492bc06d352092d02c26aeb5a71dceb3c8f73a35550dfd31c7b7b0dfb1f251f2",
+   "t": 1797587856,
+   "meta": {
+    "professor": "Sanaur Rehman",
+    "credit": "Dr. Sanaur Rehman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE6690_Advanced-I-C-Engines/Unit-3/Class-Notes_HCCI-Engine.pdf",
+   "s": 1848207,
+   "h": "01bf9ea051bd9c2049d16698fd5b32c866de585f26f344a882bc641a5e959ac5",
+   "t": 1797587856,
+   "meta": {
+    "credit": "Dr. Sanaur Rehman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Sem2/MEC6942_Thermo-fluid-Lab/Manuals/Experiment-1_High-Pressure-Constant-Volume-System.pdf",
+   "s": 350743,
+   "h": "e1658571a5b43cdcf256e25cad730ac4e6c386eac8904fd82b7bfea658177270",
+   "t": 1797587856,
+   "meta": {
+    "credit": "Dr. Sanaur Rehman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE6690_Advanced-I-C-Engines/PYQs-and-Assignments/Z_Assignment-1_2020-21.pdf",
+   "s": 191834,
+   "h": "bb1b5e3e17a13a47dcfd65d1ea8f05173e8d3ef018b003629598cd6732d9003e",
+   "t": 1797587856,
+   "meta": {
+    "credit": "Dr. Sanaur Rehman"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Sem2/MEC6942_Thermo-fluid-Lab/Manuals/Experiment-3_Ignition-Delay-HSDI-Diesel-Engine.pdf",
+   "s": 642295,
+   "h": "9a80f418754e7a0b097a5aab99c5d5ffacec6566581b009efa571782728e3369",
+   "t": 1797587856,
+   "meta": {
+    "professor": "Sanaur Rehman",
+    "credit": "Dr. Sanaur Rehman"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/MEC2212_Applied-Thermodynamics/Books-and-Resources/Brayton-Cycle_Lecture-Notes_External.pdf",
+   "meta": {
+    "credit": "AMUPedia, Dr. Sanaur Rehman",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/MEC2212_Applied-Thermodynamics/Unit-3/Lecture-Slides_Brayton-Cycle.pdf",
+     "BRAYTON CYCLE.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/MEC2212_Applied-Thermodynamics/Books-and-Resources/Carnot-Cycle_Lecture-Notes_External.pdf",
+   "meta": {
+    "credit": "AMUPedia, Dr. Sanaur Rehman",
+    "aka": [
+     "CARNOT CYCLE.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Unit-2/Saman-Mam_2024-25_9. Controlling.pdf",
+   "meta": {
+    "credit": "Umar Iqbal, Dr. Mohammad Asif, Dr. Sanaur Rehman",
+    "aka": [
+     "Unit 4.5 economics.pdf",
+     "Controlling MEH2450.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/MEC2212_Applied-Thermodynamics/Books-and-Resources/Diesel-Cycle_Lecture-Notes_External.pdf",
+   "meta": {
+    "credit": "AMUPedia, Dr. Sanaur Rehman",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/MEC2212_Applied-Thermodynamics/Unit-3/Lecture-Slides_Diesel-Cycle.pdf",
+     "DIESEL CYCLE.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/MEC2212_Applied-Thermodynamics/Unit-3/Lecture-Slides_Ericsson-Cycle.pdf",
+   "meta": {
+    "credit": "AMUPedia, Dr. Sanaur Rehman",
+    "aka": [
+     "ERICSSON CYCLE.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/MEC2212_Applied-Thermodynamics/Unit-3/Lecture-Slides_Gas-Power-Cycles-Introduction.pdf",
+   "meta": {
+    "credit": "AMUPedia, Dr. Sanaur Rehman",
+    "aka": [
+     "INTRODUCTION TO GAS POWER CYCLES.pdf"
+    ]
+   }
+  }
+ ]
+}

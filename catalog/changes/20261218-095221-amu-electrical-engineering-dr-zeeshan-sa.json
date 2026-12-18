@@ -1,0 +1,181 @@
+{
+ "id": "20261218-095221-amu-electrical-engineering-dr-zeeshan-sa",
+ "created": "2026-12-18T09:52:21+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Zeeshan Sarwer",
+  "note": "Study material that Dr. Zeeshan Sarwer (Department of Electrical Engineering, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/99992677.pdf, https://api.amu.ac.in/storage/file/study_material/99992678.pdf, https://api.amu.ac.in/storage/file/study_material/100000943.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Tech Electrical Engineering (programme id btech-ee, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering, 6 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem4/EEC2512_Electrical-Measurement/Syllabus/EEC2510_Course-Description-Form.pdf",
+   "s": 512302,
+   "h": "8168dbd6d57e40c83bf861df94c275855278c9076882472b8232c446e07ec0d5",
+   "t": 1797587541,
+   "meta": {
+    "credit": "Dr. Zeeshan Sarwer"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem4/EEC2512_Electrical-Measurement/Syllabus/EEC2512_Course-Description-Form.pdf",
+   "s": 420906,
+   "h": "1336844316044370a22663d62753527abab411b5aecbfd74f3c2bb28e0b514b7",
+   "t": 1797587541,
+   "meta": {
+    "credit": "Dr. Zeeshan Sarwer"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem3/EEC2732_Signals-and-Systems/Complete-Notes/Lecture-Slides_Signals-and-Systems-Introduction.pdf",
+   "s": 8135722,
+   "h": "8e3d1838b4d5bafea79974dfaa23df5d90d6c9a156ed49a6594a6dc66cd30d40",
+   "t": 1797587541,
+   "meta": {
+    "credit": "Dr. Zeeshan Sarwer"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem3/EEC2732_Signals-and-Systems/PYQs-and-Assignments/Z_Tutorial-1_Signals-and-Systems.pdf",
+   "s": 320408,
+   "h": "09648ec3f777060447897a258f4029c52dabad68a5b7ceb5c15f87252455b114",
+   "t": 1797587541,
+   "meta": {
+    "professor": "Zeeshan Sarwer",
+    "credit": "Dr. Zeeshan Sarwer"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Electives/EEE4232_Solar-Photovoltaic-Systems/Syllabus/EEE4230_Syllabus.pdf",
+   "s": 455782,
+   "h": "033425519e5de8ac7998b91ec4c71a6d62f80d294fbf1742affc98bb085cf824",
+   "t": 1797587541,
+   "meta": {
+    "credit": "Dr. Zeeshan Sarwer"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Electives/EEE4312_Power-Station-Practice/PYQs-and-Assignments/Z_Tutorial-1_EEE4310.pdf",
+   "s": 204379,
+   "h": "c1eb9192a108b82be290349c007a748035e74a88afe64ccc9d326d52bb49e716",
+   "t": 1797587541,
+   "meta": {
+    "professor": "Zeeshan Sarwer",
+    "credit": "Dr. Zeeshan Sarwer"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Electives/EEE4312_Power-Station-Practice/PYQs-and-Assignments/Z_Tutorial-2_EEE4310.pdf",
+   "s": 218099,
+   "h": "f44ab14abf5f14bfd72c8a92a6650b5c4530d71ee920847edf499cee21d13f40",
+   "t": 1797587541,
+   "meta": {
+    "professor": "Zeeshan Sarwer",
+    "credit": "Dr. Zeeshan Sarwer"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem6/EEC3412_Dynamic-System-Analysis/PYQs-and-Assignments/Z_Assignment-2_2019-20_EEEC3410.pdf",
+   "s": 206166,
+   "h": "ce44cce4724e68099bf5741eea3cdd00cb8ca58d133311a0e18ddf474ddd29c8",
+   "t": 1797587541,
+   "meta": {
+    "professor": "Zeeshan Sarwer",
+    "year": "2019-20",
+    "credit": "Dr. Zeeshan Sarwer"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/_Old-Syllabus-Subjects/EE473-EEE473_Microprocessor-Systems-and-Applications/Syllabus/EE-473_Syllabus.pdf",
+   "s": 331163,
+   "h": "45cf541014f67a6dc756eb947abd254253a105cfd9f01fc400acef7d980b62f6",
+   "t": 1797587541,
+   "meta": {
+    "credit": "Dr. Zeeshan Sarwer"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Electives/EEE4312_Power-Station-Practice/Syllabus/EEE4310_Syllabus.pdf",
+   "s": 120748,
+   "h": "bd8632735c8af883e78005698edc571254d92b4d4f0420a7207b64144af5e397",
+   "t": 1797587541,
+   "meta": {
+    "credit": "Dr. Zeeshan Sarwer"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem3/EEC2732_Signals-and-Systems/Syllabus/EEC2730_Syllabus.pdf",
+   "s": 127391,
+   "h": "379fcdffe26c849ca557ca4dab64eb220322eccd577e2e41eca12071f5b12066",
+   "t": 1797587541,
+   "meta": {
+    "credit": "Dr. Zeeshan Sarwer"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem3/EEC2732_Signals-and-Systems/Syllabus/EEC2730_Syllabus_2.pdf",
+   "s": 101797,
+   "h": "16432381442dd032dbdd8aee1f530ba28af3132f7abfcb0187a26a377c0561b5",
+   "t": 1797587541,
+   "meta": {
+    "credit": "Dr. Zeeshan Sarwer"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/_Old-Syllabus-Subjects/EE473-EEE473_Microprocessor-Systems-and-Applications/PYQs-and-Assignments/Z_Tutorial-1_EE-473.pdf",
+   "s": 19971,
+   "h": "d86718009ca2493f736f051db60bb454d7a40a28b0d701c3eb336cb1259af30e",
+   "t": 1797587541,
+   "meta": {
+    "credit": "Dr. Zeeshan Sarwer"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem3/EEC2732_Signals-and-Systems/PYQs-and-Assignments/Z_Tutorial-2_EEC-2730.pdf",
+   "s": 429336,
+   "h": "d3e433efbdc5611aaf8aaa78ab8bd0d0a16e66979f4e7b18f724ef77d7893256",
+   "t": 1797587541,
+   "meta": {
+    "professor": "Zeeshan Sarwer",
+    "credit": "Dr. Zeeshan Sarwer"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/EEA1112_Principles-of-Electrical-Engg/PYQs-and-Assignments/Z_Assignment-1_2021-22_Solution.pdf",
+   "meta": {
+    "credit": "gk7093, Sabahat Ahmad Khan, Mohammad Suhail, Dr. M Saad Bin Arif, Dr. Zeeshan Sarwer",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/EEA1112_Principles-of-Electrical-Engg/PYQs-and-Assignments/Z_Assignment-1_Home-Assignment.pdf",
+     "EEA1110 - Assignment 01 - Material Uploaded on Google Classroom Portal during April.pdf",
+     "EEA1110_Home Assignment-I. Last date for submission - 20-04-2020.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering/Sem6/ELC3962_Embedded-System-Lab/Books-and-Resources/Lecture-Slides_Instruction-Set-of-8085.pdf",
+   "meta": {
+    "credit": "Afzal Malik, Dr. Zeeshan Sarwer",
+    "aka": [
+     "Instruction Set of 8085 Microprocessor.pdf"
+    ]
+   }
+  }
+ ]
+}

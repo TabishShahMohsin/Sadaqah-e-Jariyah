@@ -1,0 +1,107 @@
+{
+ "id": "20261218-095756-amu-mechanical-engineering-dr-sidra-khan",
+ "created": "2026-12-18T09:57:56+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Sidra Khanam",
+  "note": "Study material that Dr. Sidra Khanam (Department of Mechanical Engineering, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/863693237_10061768.pdf, https://api.amu.ac.in/storage/file/study_material/76429142_10061768.pdf, https://api.amu.ac.in/storage/file/study_material/99992336.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Tech Mechanical Engineering (programme id btech-me, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); B.Tech Automobile Engineering (Electric & Hybrid Vehicles) (programme id btech-auto, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); B.E. Mechanical Engineering (Evening) (programme id be-me, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); M.Tech Machine Design (programme id mtech-md, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Robotics & Automation (programme id mtech-robo, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Thermal Engineering (programme id mtech-thermal, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Industrial & Production Engineering (programme id mtech-ipe, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE6720_Tribology/Complete-Notes/Notes_Fluid-Film-Lubrication-and-Generalized-Reynolds-Equation.pdf",
+   "s": 758035,
+   "h": "3bb3b322405bca0c24fc987df65388159a1ab664d3aba5ae597e496e6b1e45d6",
+   "t": 1797587876,
+   "meta": {
+    "professor": "Dr. Sidra Khanam",
+    "year": "2025-26",
+    "credit": "Dr. Sidra Khanam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem3/MEC2912-AEC2912_Machine-Drawing-Lab/Records/Z_Sheets_Conventional-Representation-of-Materials-and-Nut-Bolt-Assembly.pdf",
+   "s": 6052607,
+   "h": "a49d19185cd46caec3111dc6b28f20dc530dd3894963586d392ef1b02fbf18bb",
+   "t": 1797587876,
+   "meta": {
+    "professor": "Dr. Sidra Khanam",
+    "year": "2025-26",
+    "credit": "Dr. Sidra Khanam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE6720_Tribology/Unit-1/Lecture-Slides_Introduction-to-Tribology.pdf",
+   "s": 1484693,
+   "h": "255ec818d54c4068fa21cc72b500e4c6df53110398d818f52ccf2e761ab72053",
+   "t": 1797587876,
+   "meta": {
+    "professor": "Dr. Sidra Khanam",
+    "year": "2025-26",
+    "credit": "Dr. Sidra Khanam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE6720_Tribology/Unit-2/Notes_Application-of-Reynolds-Equation_2025-26.pdf",
+   "s": 602780,
+   "h": "87f29cf1272b03b3f9ccbeefa5a73f0cb92c6f945db964c8bc8e079218bb6995",
+   "t": 1797587876,
+   "meta": {
+    "professor": "Dr. Sidra Khanam",
+    "year": "2025-26",
+    "credit": "Dr. Sidra Khanam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE6720_Tribology/Unit-1/Lecture-Slides_Friction.pdf",
+   "s": 2575806,
+   "h": "ab08146856f56d419cb2e7c6c5f8d7e78814db326569e80973b9d091aedb6095",
+   "t": 1797587876,
+   "meta": {
+    "professor": "Dr. Sidra Khanam",
+    "year": "2025-26",
+    "credit": "Dr. Sidra Khanam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE6720_Tribology/Complete-Notes/Lecture-Slides_Lubrication.pdf",
+   "s": 544099,
+   "h": "23ebef955ccdfb579db19f1f0a1101a03688cf88a8d41413fb3a3a6283d2aad2",
+   "t": 1797587876,
+   "meta": {
+    "professor": "Dr. Sidra Khanam",
+    "credit": "Dr. Sidra Khanam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE6720_Tribology/Complete-Notes/Lecture-Slides_Wear.pdf",
+   "s": 1978872,
+   "h": "1130c1c779fefa11a74f18c6776b738b65783d0e2f3b13e01ec7a7a213798841",
+   "t": 1797587876,
+   "meta": {
+    "professor": "Dr. Sidra Khanam",
+    "credit": "Dr. Sidra Khanam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/_Old-Syllabus-Subjects/MEE4150-EMEE4152_Computer-Aided-Design/Unit-1/Lecture-Slides_Unit-1_Introduction-to-CAD_2.pdf",
+   "s": 1719723,
+   "h": "b380b1518f535de8c37104b818123b1d7af4c81f495ca08e778fea4043766379",
+   "t": 1797587876,
+   "meta": {
+    "professor": "Dr. Sidra Khanam",
+    "year": "2022-23",
+    "credit": "Dr. Sidra Khanam"
+   }
+  }
+ ]
+}

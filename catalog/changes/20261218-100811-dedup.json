@@ -1,0 +1,27 @@
+{
+ "id": "20261218-100811-dedup",
+ "created": "2026-12-18T10:08:11+00:00",
+ "source": {
+  "kind": "dedup",
+  "by": "maintainer",
+  "note": "duplicates within a course after the Engineering faculty scrape, merged with tools/dupes.py"
+ },
+ "ops": [
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/_Old-Syllabus-Subjects/AP308_Engineering-Materials-and-Material-Science/Sem-End_2012-13.pdf",
+   "meta": {
+    "credit": "Engineering College Library",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/_Old-Syllabus-Subjects/AP308_Engineering-Materials-and-Material-Science/PYQs-and-Assignments/Sem-End_2012-13.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/_Old-Syllabus-Subjects/AP308_Engineering-Materials-and-Material-Science/PYQs-and-Assignments/Sem-End_2012-13.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/_Old-Syllabus-Subjects/AP308_Engineering-Materials-and-Material-Science/Sem-End_2012-13.pdf"
+  }
+ ]
+}

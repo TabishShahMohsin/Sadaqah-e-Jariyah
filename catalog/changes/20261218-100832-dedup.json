@@ -1,0 +1,27 @@
+{
+ "id": "20261218-100832-dedup",
+ "created": "2026-12-18T10:08:32+00:00",
+ "source": {
+  "kind": "dedup",
+  "by": "maintainer",
+  "note": "duplicates within a course after the Engineering faculty scrape, merged with tools/dupes.py"
+ },
+ "ops": [
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering/Sem3/AMS2512_Higher-Mathematics/PYQs-and-Assignments/Z_Assignment_AM-252.pdf",
+   "meta": {
+    "credit": "Dr. Mohammad Salahuddin Khan, Dr. Sabiha Tabassum",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering/Sem3/AMS2512_Higher-Mathematics/PYQs-and-Assignments/Z_Assignment_AM-252_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering/Sem3/AMS2512_Higher-Mathematics/PYQs-and-Assignments/Z_Assignment_AM-252_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering/Sem3/AMS2512_Higher-Mathematics/PYQs-and-Assignments/Z_Assignment_AM-252.pdf"
+  }
+ ]
+}

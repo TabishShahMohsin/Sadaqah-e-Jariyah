@@ -1,0 +1,168 @@
+{
+ "id": "20261218-095938-amu-mechanical-engineering-prof-mubashsh",
+ "created": "2026-12-18T09:59:38+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Prof. Mubashshir Ahmad Ansari",
+  "note": "Study material that Prof. Mubashshir Ahmad Ansari (Department of Mechanical Engineering, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/100003259.pdf, https://api.amu.ac.in/storage/file/study_material/100011980.pdf, https://api.amu.ac.in/storage/file/study_material/2575.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Tech Mechanical Engineering (programme id btech-me, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); B.Tech Automobile Engineering (Electric & Hybrid Vehicles) (programme id btech-auto, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); B.E. Mechanical Engineering (Evening) (programme id be-me, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); M.Tech Machine Design (programme id mtech-md, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Robotics & Automation (programme id mtech-robo, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Thermal Engineering (programme id mtech-thermal, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Industrial & Production Engineering (programme id mtech-ipe, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/MEC2212_Applied-Thermodynamics/PYQs-and-Assignments/Z_Tutorial-2_2017-18_Work-and-Compressor-Cycle_MEA-1110.pdf",
+   "s": 827969,
+   "h": "85f7c8de6ff0c98d1838166ced018bf1e54969e20e16959f7ccfea4f482aaef6",
+   "t": 1797587978,
+   "meta": {
+    "professor": "Mubashshir Ahmad Ansari",
+    "year": "2017-18",
+    "credit": "Prof. Mubashshir Ahmad Ansari"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/MEA1122_Engineering-Mechanics/Unit-1/Tutorial-Sheet_Ch4.pdf",
+   "meta": {
+    "credit": "Farhan Baig, Dr. Abdullah Yousuf Usmani, Dr. Mohammad Asif, Dr. Yasser Rafat, Prof. Mubashshir Ahmad Ansari",
+    "aka": [
+     "Tutorial Sheet- Ch 4.pdf",
+     "Tute-1.2_Ch.4_MEA1120.pdf",
+     "Applied Mechanics Tutorial Ch4.pdf",
+     "HA1 ME111 backlog B Tech.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/MEA1122_Engineering-Mechanics/Unit-1/Tutorial-Sheet_Ch8.pdf",
+   "meta": {
+    "credit": "Farhan Baig, Dr. Mohammad Asif, Dr. Yasser Rafat, Prof. Mubashshir Ahmad Ansari",
+    "aka": [
+     "Tute-1.3_Ch.8_MEA1120.pdf",
+     "Applied Mechanics Tutorial Ch8.pdf",
+     "HA2 ME111 backlog B Tech.pdf",
+     "Unit8. MEA1120.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/MEA1112_Thermal-Sciences/PYQs-and-Assignments/Z_Tutorial-1_2015-16.pdf",
+   "meta": {
+    "credit": "Umar Iqbal, Mr. Adnan Hafiz, Prof. Mubashshir Ahmad Ansari",
+    "aka": [
+     "ME101, Tutorial Sheet 2015-2016.pdf",
+     "ME 101, Tutorial sheet 2015-2016.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/MEA1112_Thermal-Sciences/PYQs-and-Assignments/Z_Tutorial-1_2018-19.pdf",
+   "meta": {
+    "credit": "Farhan Baig, Dr. Mohammad Asif, Mr. Adnan Hafiz, Prof. Mubashshir Ahmad Ansari",
+    "aka": [
+     "Tute-1_MEA1110.pdf",
+     "Tutorial-Sheet-1(2019).pdf",
+     "MEA-1110 Unit1 TUTORIALS.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/MEA1112_Thermal-Sciences/Complete-Notes/Class-Notes_Thermal-Sciences.pdf",
+   "meta": {
+    "credit": "Umar Iqbal, Prof. Mubashshir Ahmad Ansari",
+    "aka": [
+     "MEA-1110- Thermal Sciences Unit1 Lecture Notes.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/MEA1122_Engineering-Mechanics/Unit-2/Tutorial-Sheet_Ch12.pdf",
+   "meta": {
+    "credit": "Farhan Baig, AMU Cloud, Dr. Yasser Rafat, Prof. Mubashshir Ahmad Ansari",
+    "aka": [
+     "Applied Mechanics Tutorial Ch12.pdf",
+     "MEA1120 Ch12. Problem Sheet.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/MEA1122_Engineering-Mechanics/Unit-2/Tutorial-Sheet_Ch13.pdf",
+   "meta": {
+    "credit": "Farhan Baig, AMU Cloud, Dr. Yasser Rafat, Prof. Mubashshir Ahmad Ansari",
+    "aka": [
+     "Applied Mechanics Tutorial Ch13.pdf",
+     "MEA1120 Ch13. Problem Sheet.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/MEA1122_Engineering-Mechanics/PYQs-and-Assignments/Z_Tutorial-14_Impulse-Momentum-and-Impact.pdf",
+   "meta": {
+    "credit": "Yash Varshney, Farhan Baig, Dr. Yasser Rafat, Prof. Mubashshir Ahmad Ansari",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/MEA1122_Engineering-Mechanics/Unit-2/Tutorial-Sheet_Ch14.pdf",
+     "Applied Mechanics Tutorial Ch14.pdf",
+     "MEA1120 Ch14. Problem Sheet.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/MEA1122_Engineering-Mechanics/Unit-3/Z_Tutorial_Ch16-17.pdf",
+   "meta": {
+    "credit": "Farhan Baig, AMU Cloud, Dr. Yasser Rafat, Prof. Mubashshir Ahmad Ansari",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/MEA1122_Engineering-Mechanics/Unit-3/Tutorial-Sheet_Ch16-17.pdf",
+     "Applied Mechanics Tutorial Ch16 and 17.pdf",
+     "MEA1120 Ch16 and 17. Problem Sheet.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/MEA1122_Engineering-Mechanics/Unit-1/Tutorial-Sheet_Ch3.pdf",
+   "meta": {
+    "credit": "Farhan Baig, Dr. Abdullah Yousuf Usmani, Dr. Mohammad Asif, Dr. Mohammad Rashid Zafar, Dr. Yasser Rafat, Prof. Mubashshir Ahmad Ansari",
+    "aka": [
+     "Tutorial Sheet- Ch 3.pdf",
+     "Tute-1.1_Ch.3_MEA1120.pdf",
+     "MEA1120 Tutorial-Ch3.pdf",
+     "Applied Mechanics Tutorial Ch3.pdf",
+     "MEA1120 TUTORIAL 1_3 MEA1120.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/MEA1122_Engineering-Mechanics/Unit-3/Tutorial-Sheet_Ch15.pdf",
+   "meta": {
+    "credit": "Farhan Baig, AMU Cloud, Dr. Yasser Rafat, Prof. Mubashshir Ahmad Ansari",
+    "aka": [
+     "Applied Mechanics Tutorial Ch15.pdf",
+     "Study material 30.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/MEA1112_Thermal-Sciences/PYQs-and-Assignments/Z_Tutorial-2_2018-19.pdf",
+   "meta": {
+    "credit": "Farhan Baig, Dr. Mohammad Asif, Mr. Adnan Hafiz, Prof. Mubashshir Ahmad Ansari",
+    "aka": [
+     "MEA1110_tute 2.pdf",
+     "Thermodynamics Tutorial Sheet-2.pdf",
+     "Tutorial Sheet-Thermodynamics-Unit 2.pdf",
+     "TUTORIAL THERMAL SCIENCES-2.pdf"
+    ]
+   }
+  }
+ ]
+}

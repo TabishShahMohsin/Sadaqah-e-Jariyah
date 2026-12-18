@@ -1,0 +1,111 @@
+{
+ "id": "20261218-095039-amu-computer-engineering-dr-abdus-samad",
+ "created": "2026-12-18T09:50:39+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Abdus Samad",
+  "note": "Study material that Dr. Abdus Samad (Department of Computer Engineering, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/99999796.ppt, https://api.amu.ac.in/storage/file/study_material/100012837.pdf, https://api.amu.ac.in/storage/file/study_material/100012197.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Tech Computer Engineering (programme id btech-coe, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering, 6 semesters); B.Tech Artificial Intelligence (programme id btech-ai, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering, 6 semesters); M.Tech Computer Science & Engineering (programme id mtech-cse, folder Faculty-of-Engineering-and-Technology/MTech/Computer-Engineering, 4 semesters); M.Tech Artificial Intelligence (programme id mtech-ai, folder Faculty-of-Engineering-and-Technology/MTech/Computer-Engineering, 4 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/COC2082_Computer-Architecture/Unit-2/Notes_Unit-2_Computer-Organization-Cache-Mapping.pdf",
+   "s": 263185,
+   "h": "3366cc11d85d7702d22f80c60cce52e035aa5ee7c52169fd9380d77c37774f85",
+   "t": 1797587439,
+   "meta": {
+    "professor": "Abdus Samad",
+    "credit": "Dr. Abdus Samad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/COC2082_Computer-Architecture/Unit-4/Notes_Unit-4_Computer-System-Design.pdf",
+   "s": 301287,
+   "h": "60d49b45e424a55c3be8a3322c63c78385cffba810e42935255f72c0c72894bf",
+   "t": 1797587439,
+   "meta": {
+    "professor": "Abdus Samad",
+    "credit": "Dr. Abdus Samad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/COC2082_Computer-Architecture/Unit-4/Notes_Unit-4-ii_Computer-System-Design.pdf",
+   "s": 263581,
+   "h": "26f500438cb441501bb4115dc407d3dc58198188f5c47f5dd4fdef1505be59fa",
+   "t": 1797587439,
+   "meta": {
+    "professor": "Abdus Samad",
+    "credit": "Dr. Abdus Samad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/COC2082_Computer-Architecture/Complete-Notes/Lecture-Slides_Unit-4_Computer-System-Design-Instruction-Format.pdf",
+   "s": 293056,
+   "h": "7cb718470a2c0442157fa7e80324e0ff103e085fc24438a7f8087d316be35e1b",
+   "t": 1797587439,
+   "meta": {
+    "professor": "Abdus Samad",
+    "credit": "Dr. Abdus Samad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/COC2082_Computer-Architecture/Unit-3/Lecture-Slides_Unit-4_Instruction-Execution-and-Microoperations.pdf",
+   "s": 208987,
+   "h": "6f9a4e124c8aab1d7b2f2b40c09668342d459ff304348ede887ead33d2f32989",
+   "t": 1797587439,
+   "meta": {
+    "professor": "Abdus Samad",
+    "credit": "Dr. Abdus Samad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/COC2082_Computer-Architecture/Unit-3/Class-Notes_Unit-3_Control-Logic-Design_2024-25.pdf",
+   "s": 1058739,
+   "h": "8504eb645497459de88a1ae72ffd0cc1f236cd153ba81da4f28ba342ee4475dd",
+   "t": 1797587439,
+   "meta": {
+    "author": "Amrah",
+    "credit": "Dr. Abdus Samad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/COC2082_Computer-Architecture/Complete-Notes/Class-Notes_Unit-1_Computer-Architecture_2024-25.pdf",
+   "s": 6261946,
+   "h": "ef6b92c0f2fc11050e5df517480eaeb84bcbe74e25826f4e0f5ddb4fa1be8b0e",
+   "t": 1797587439,
+   "meta": {
+    "author": "Amrah",
+    "credit": "Dr. Abdus Samad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/COC2082_Computer-Architecture/Unit-3/Notes_Control-Unit-Organization.pdf",
+   "s": 623167,
+   "h": "0caa21f22699f0dc6ff5c1dbd57d13824369fddbf2f0d15f9ceeb8db6d4adcf1",
+   "t": 1797587439,
+   "meta": {
+    "credit": "Dr. Abdus Samad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/COC2082_Computer-Architecture/Complete-Notes/Lecture-Slides_Unit-4_Computer-System-Design-Pentium-Processor.pdf",
+   "s": 286061,
+   "h": "f40a009985dfb4d3706c6cbf5ddcc89c00fec8035dd68577f51ec55db9b33c8e",
+   "t": 1797587439,
+   "meta": {
+    "professor": "Abdus Samad",
+    "credit": "Dr. Abdus Samad"
+   }
+  }
+ ]
+}

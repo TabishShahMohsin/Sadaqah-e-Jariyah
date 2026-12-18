@@ -1,0 +1,100 @@
+{
+ "id": "20261218-095139-amu-electronics-engineering-prof-syed-ja",
+ "created": "2026-12-18T09:51:39+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Prof. SYED JAVED ARIF",
+  "note": "Study material that Prof. SYED JAVED ARIF (Department of Electronics Engineering, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/1173386669_3216.pdf, https://api.amu.ac.in/storage/file/study_material/438342216_3216.pdf, https://api.amu.ac.in/storage/file/study_material/1153972833_3216.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Tech Electronics & Communication Engineering (programme id btech-ece, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering, 6 semesters); B.Tech VLSI Design & Technology (programme id btech-vlsi, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering, 6 semesters); M.Tech Electronic Circuits and Systems Design (programme id mtech-ecsd, folder Faculty-of-Engineering-and-Technology/MTech/Electronics-Engineering, 4 semesters); M.Tech VLSI and Embedded Systems (programme id mtech-vlsi, folder Faculty-of-Engineering-and-Technology/MTech/Electronics-Engineering, 4 semesters); M.Tech Wireless Networks (programme id mtech-wn, folder Faculty-of-Engineering-and-Technology/MTech/Electronics-Engineering, 4 semesters); M.Tech Communication and Signal Processing (programme id mtech-csp, folder Faculty-of-Engineering-and-Technology/MTech/Electronics-Engineering, 4 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Electronics-Engineering/Sem2/ELC6220_Advanced-Digital-System-Design/Unit-1/Lecture-Slides_Verilog-HDL-Modelling.pdf",
+   "s": 9169977,
+   "h": "47acea0bee9bc7e9b5bcfa8362ec8759a28317e1139cecc7485afbc4ad18b5cf",
+   "t": 1797587499,
+   "meta": {
+    "professor": "Syed Javed Arif",
+    "credit": "Prof. SYED JAVED ARIF"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Electronics-Engineering/Sem2/ELC6220_Advanced-Digital-System-Design/Unit-2/Lecture-Slides_Behavioral-Modelling.pdf",
+   "s": 7457531,
+   "h": "53a7d7bc515ba725a4a6bf3085605fef342c6e03f87676a5f56eee65e4ed751a",
+   "t": 1797587499,
+   "meta": {
+    "professor": "Syed Javed Arif",
+    "credit": "Prof. SYED JAVED ARIF"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Electronics-Engineering/Sem2/ELC6220_Advanced-Digital-System-Design/Unit-3/Lecture-Slides_Synthesis-of-Combinational-and-Sequential-Logic.pdf",
+   "s": 9537247,
+   "h": "72f545ba67792515f69416ff50b6724f875816737b525b4bf591e18275f2c9b0",
+   "t": 1797587499,
+   "meta": {
+    "professor": "Syed Javed Arif",
+    "credit": "Prof. SYED JAVED ARIF"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Electronics-Engineering/Sem2/ELC6220_Advanced-Digital-System-Design/Unit-4/Lecture-Slides_Datapaths-and-Control.pdf",
+   "s": 3915274,
+   "h": "575908c5f66d8849ba8a615f19371c077aba79012c9f6c59b5b9628316c69592",
+   "t": 1797587499,
+   "meta": {
+    "professor": "Syed Javed Arif",
+    "credit": "Prof. SYED JAVED ARIF"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering/Sem3/ELC2312_Logic-Circuits/Unit-1/Lecture-Slides_Boolean-Logic.pdf",
+   "meta": {
+    "credit": "AMU Cloud, Prof. SYED JAVED ARIF",
+    "aka": [
+     "B. Tech Course Materiel Unit 1 for CO1.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering/Sem3/ELC2312_Logic-Circuits/Unit-2/Lecture-Slides_Combinational-Logic.pdf",
+   "meta": {
+    "credit": "AMU Cloud, AMUPedia, Prof. SYED JAVED ARIF",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering/Sem3/ELC2312_Logic-Circuits/Unit-2/Lecture-Slides_Unit-2-Combinational-Logic.pdf",
+     "B.Tech Course Material Unit 2 for CO2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering/Sem3/ELC2312_Logic-Circuits/Unit-3/Lecture-Slides_Sequential-Logic.pdf",
+   "meta": {
+    "credit": "AMU Cloud, AMUPedia, Prof. SYED JAVED ARIF",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering/Sem3/ELC2312_Logic-Circuits/Unit-3/Lecture-Slides_Sequential-Logic_2.pdf",
+     "B.Tech Course Material of ELC2310 Unit 3 for CO3.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering/Sem3/ELC2312_Logic-Circuits/Unit-4/Lecture-Slides_Arithmetic-Logic-Circuit.pdf",
+   "meta": {
+    "credit": "AMU Cloud, AMUPedia, Prof. SYED JAVED ARIF",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering/Sem3/ELC2312_Logic-Circuits/Unit-4/Lecture-Slides_Unit-4-Arithmetic-Logic-Circuit.pdf",
+     "BTech Course Material of ELC2310 Unit 4 for CO4.pdf"
+    ]
+   }
+  }
+ ]
+}

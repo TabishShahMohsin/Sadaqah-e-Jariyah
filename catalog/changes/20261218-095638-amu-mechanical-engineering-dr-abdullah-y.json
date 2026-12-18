@@ -1,0 +1,202 @@
+{
+ "id": "20261218-095638-amu-mechanical-engineering-dr-abdullah-y",
+ "created": "2026-12-18T09:56:38+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Abdullah Yousuf Usmani",
+  "note": "Study material that Dr. Abdullah Yousuf Usmani (Department of Mechanical Engineering, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/100006841.pdf, https://api.amu.ac.in/storage/file/study_material/261428267_10068753.ppt, https://api.amu.ac.in/storage/file/study_material/1534856124_10068753.ppt). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Tech Mechanical Engineering (programme id btech-me, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); B.Tech Automobile Engineering (Electric & Hybrid Vehicles) (programme id btech-auto, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); B.E. Mechanical Engineering (Evening) (programme id be-me, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); M.Tech Machine Design (programme id mtech-md, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Robotics & Automation (programme id mtech-robo, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Thermal Engineering (programme id mtech-thermal, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Industrial & Production Engineering (programme id mtech-ipe, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3232_Energy-Conversion-Systems/Unit-1/Class-Notes_Vapour-Power-Cycles_2020-21.pdf",
+   "s": 5566774,
+   "h": "ac2329ed164499a1688e3426129f5d934cbd32a75826fb6eacea96f6bfe3055e",
+   "t": 1797587798,
+   "meta": {
+    "professor": "Abdullah Y Usmani",
+    "year": "2020-21",
+    "credit": "Dr. Abdullah Yousuf Usmani"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3232_Energy-Conversion-Systems/Syllabus/MEC3230_Syllabus_2020-21.pdf",
+   "s": 662050,
+   "h": "e215a960348901c5857acb1a24b52a134a7c9c3d4e7c58d4e1777d48e1f1df1a",
+   "t": 1797587798,
+   "meta": {
+    "credit": "Dr. Abdullah Yousuf Usmani"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3232_Energy-Conversion-Systems/Unit-4/Notes_Environmental-Impacts-of-Power-Plants.pdf",
+   "s": 310393,
+   "h": "49e8b51823bff71521324de4c75a6b941f61e62e25250f75d82f7eb85195c4a1",
+   "t": 1797587798,
+   "meta": {
+    "year": "2024-25",
+    "credit": "Dr. Abdullah Yousuf Usmani"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/_Old-Syllabus-Subjects/EMEE4260_Alternative-Fuels-For-Transportation/PYQs-and-Assignments/Z_Tutorial-1_Alternative-Fuels-For-Transportation.pdf",
+   "s": 135388,
+   "h": "bfcb7113105ba25fc2b2e65bd3cac09e4afd6e07b2e363ea0cbd8cc6a1977454",
+   "t": 1797587798,
+   "meta": {
+    "professor": "Abdullah Y Usmani",
+    "credit": "Dr. Abdullah Yousuf Usmani"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/_Old-Syllabus-Subjects/EMEE4260_Alternative-Fuels-For-Transportation/Unit-2/Class-Notes_GHG-Emissions-Transportation.pdf",
+   "s": 4292764,
+   "h": "c417d669b22c736e40feff81a6b010d770ad47f37a63a14c882b4bce81f5f07f",
+   "t": 1797587798,
+   "meta": {
+    "credit": "Dr. Abdullah Yousuf Usmani"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/_Old-Syllabus-Subjects/EMEE4260_Alternative-Fuels-For-Transportation/PYQs-and-Assignments/Z_Tutorial-1_Solution.pdf",
+   "s": 1998176,
+   "h": "87383c8e506261e6430a01cb9563708449e15647a360d9f83d97fd72ace3bad8",
+   "t": 1797587798,
+   "meta": {
+    "credit": "Dr. Abdullah Yousuf Usmani"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/_Old-Syllabus-Subjects/EMEE4260_Alternative-Fuels-For-Transportation/Unit-4/Notes_Unit-4_Estimation-of-Fuel-Properties.pdf",
+   "s": 157998,
+   "h": "fd5036399fe954b1c77e80ca7a6ec7a45c84390013c497ec197998c6e0d8ecca",
+   "t": 1797587798,
+   "meta": {
+    "credit": "Dr. Abdullah Yousuf Usmani"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3232_Energy-Conversion-Systems/Unit-4/Lecture-Slides_Exergy-Analysis.pdf",
+   "s": 480618,
+   "h": "2ab19f0ca8242c44fe0eab19c5941cf54f966dd6460b98de732dcd213bc63aa2",
+   "t": 1797587798,
+   "meta": {
+    "professor": "Abdullah Y Usmani",
+    "credit": "Dr. Abdullah Yousuf Usmani"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3232_Energy-Conversion-Systems/Unit-1/Complete-Notes_Unit-1_Vapour-Power-Cycles-and-Solved-Numericals.pdf",
+   "s": 5683336,
+   "h": "bd709f6d036b5e812c10e82f115fd70c7f9e2cec2e88d019220cca6db1b63525",
+   "t": 1797587798,
+   "meta": {
+    "professor": "Abdullah Y Usmani",
+    "credit": "Dr. Abdullah Yousuf Usmani"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3232_Energy-Conversion-Systems/Unit-2/Notes_Nozzles_Reference-Book-Rayner-Joel.pdf",
+   "s": 366021,
+   "h": "3bb461a84f9e1e26e62f95909f8732de5fee2bd65b3f0a6a7910a3794602536d",
+   "t": 1797587798,
+   "meta": {
+    "professor": "Abdullah Y Usmani",
+    "credit": "Dr. Abdullah Yousuf Usmani"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3232_Energy-Conversion-Systems/Unit-2/Complete-Notes_Unit-2_Nozzles-Solved-Numericals.pdf",
+   "s": 1710368,
+   "h": "96c2dc90fc8bf63f8383a83865b9dc1f9be05b4d3dcd3b2544be494129078bdf",
+   "t": 1797587798,
+   "meta": {
+    "professor": "Abdullah Y Usmani",
+    "credit": "Dr. Abdullah Yousuf Usmani"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3232_Energy-Conversion-Systems/Unit-2/Class-Notes_Unit-2_Nozzles.pdf",
+   "s": 11443085,
+   "h": "494b41954ca0eace54b9b0d0cbf8feb66c512e48f155209bc85aed65de588db2",
+   "t": 1797587798,
+   "meta": {
+    "professor": "Abdullah Y Usmani",
+    "credit": "Dr. Abdullah Yousuf Usmani"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3232_Energy-Conversion-Systems/Unit-3/Class-Notes_Unit-3_Steam-Turbines.pdf",
+   "s": 6441141,
+   "h": "468fae1d005430b7aba70ffb874cf49906cb387bdd532700020a6b560ddafa83",
+   "t": 1797587798,
+   "meta": {
+    "credit": "Dr. Abdullah Yousuf Usmani"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3232_Energy-Conversion-Systems/Unit-3/Notes_Steam-Turbines-and-Condensers_2.pdf",
+   "s": 609838,
+   "h": "2f38116a17bc354c035601939e3823b35fd0aad8d1c8cb335818326cac4c95c6",
+   "t": 1797587798,
+   "meta": {
+    "credit": "Dr. Abdullah Yousuf Usmani"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/MEC2212_Applied-Thermodynamics/PYQs-and-Assignments/Z_Tutorial_Unit-1_Applied-Thermodynamics.pdf",
+   "s": 366640,
+   "h": "0e37e841432d8f53facf2b8180be2a2c179c4ca2645db0a99da2defd4766f629",
+   "t": 1797587798,
+   "meta": {
+    "credit": "Dr. Abdullah Yousuf Usmani"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/MEA1122_Engineering-Mechanics/Unit-1/Tutorial-Sheet_Ch2.pdf",
+   "meta": {
+    "credit": "Farhan Baig, Dr. Abdullah Yousuf Usmani",
+    "aka": [
+     "Mechanics Tutorial Sheet Ch2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/MEA1122_Engineering-Mechanics/Unit-1/Tutorial-Sheet_Ch3.pdf",
+   "meta": {
+    "credit": "Farhan Baig, Dr. Abdullah Yousuf Usmani",
+    "aka": [
+     "Tutorial Sheet- Ch 3.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/MEA1122_Engineering-Mechanics/Unit-1/Tutorial-Sheet_Ch4.pdf",
+   "meta": {
+    "credit": "Farhan Baig, Dr. Abdullah Yousuf Usmani",
+    "aka": [
+     "Tutorial Sheet- Ch 4.pdf"
+    ]
+   }
+  }
+ ]
+}

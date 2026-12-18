@@ -1,0 +1,189 @@
+{
+ "id": "20261218-095547-amu-civil-engineering-prof-mohd-shariq",
+ "created": "2026-12-18T09:55:47+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Prof. Mohd Shariq",
+  "note": "Study material that Prof. Mohd Shariq (Department of Civil Engineering, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/99996693.pdf, https://api.amu.ac.in/storage/file/study_material/1458921167_10308.pdf, https://api.amu.ac.in/storage/file/study_material/317471088_10308.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Tech Civil Engineering (programme id btech-ce, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering, 6 semesters); M.Tech Structural Engineering (programme id mtech-struct, folder Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering, 4 semesters); M.Tech Environmental Engineering (programme id mtech-env, folder Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering, 4 semesters); M.Tech Hydraulic Structures (programme id mtech-hyd, folder Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering, 4 semesters); M.Tech Sustainable Engineering (programme id mtech-sustain, folder Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering, 4 semesters); M.Tech Earthquake Engineering & Disaster Management (programme id mtech-quake, folder Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering, 4 semesters); M.Tech Geotechnical Engineering (programme id mtech-geotech, folder Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering, 4 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Electives/CEE6280_Earthquake-Resistant-Design-of-Structures/Unit-3/Lecture-Slides_Flexural-Bond-Strength-of-Masonry.pdf",
+   "s": 1298623,
+   "h": "1b383b3b9c5e661aa97da6a4b01ad909a4d073658d5e0705b7e1254a034a006a",
+   "t": 1797587747,
+   "meta": {
+    "professor": "Mohd Shariq",
+    "credit": "Prof. Mohd Shariq"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Electives/CEE6280_Earthquake-Resistant-Design-of-Structures/Unit-1/Lecture-Slides_Introduction-to-Earthquakes.pdf",
+   "s": 3196152,
+   "h": "a0f66d4cf455dd61ae7ac62490d2f5d2f47376bd025b637497d7783688286946",
+   "t": 1797587747,
+   "meta": {
+    "professor": "Mohd Shariq",
+    "credit": "Prof. Mohd Shariq"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Electives/CEE6280_Earthquake-Resistant-Design-of-Structures/Unit-3/Lecture-Slides_Masonry-Buildings.pdf",
+   "s": 1512613,
+   "h": "4e32a48ffcfe7efd5b8000851d8d39a81d320e25609c7a163682caa97e3ba4de",
+   "t": 1797587747,
+   "meta": {
+    "professor": "Mohd Shariq",
+    "credit": "Prof. Mohd Shariq"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Electives/CEE6280_Earthquake-Resistant-Design-of-Structures/Unit-3/Lecture-Slides_Elastic-Properties-of-Structural-Masonry.pdf",
+   "s": 661905,
+   "h": "d944da5ee9492bd67647b1e3aa09190c9ab5b760ee5d918d26513211d01b2c66",
+   "t": 1797587747,
+   "meta": {
+    "professor": "Mohd Shariq",
+    "credit": "Prof. Mohd Shariq"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Electives/CEE6280_Earthquake-Resistant-Design-of-Structures/Unit-3/Lecture-Slides_Lateral-Load-Analysis-of-Masonry-Building_1.pdf",
+   "s": 6606513,
+   "h": "d82671dcfd10615bd2e83d90ed22257a6e336029c234af36d71b79f93c8335e0",
+   "t": 1797587747,
+   "meta": {
+    "professor": "Mohd Shariq",
+    "credit": "Prof. Mohd Shariq"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Electives/CEE6280_Earthquake-Resistant-Design-of-Structures/Unit-3/Lecture-Slides_Lateral-Load-Analysis-of-Masonry-Building_2.pdf",
+   "s": 4685486,
+   "h": "f6ca1dd0d8c857d136879b83727f92ecfa9f796204cad45c1ec3cf950b8d5af9",
+   "t": 1797587747,
+   "meta": {
+    "professor": "Mohd Shariq",
+    "credit": "Prof. Mohd Shariq"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Sem1/CEC6280_Earthquake-Resistant-Design-of-Structures/Unit-3/Lecture-03_Elastic-Properties-of-Structural-Masonry.pdf",
+   "s": 840927,
+   "h": "531b25433452f1f6237bc08cc98d4a27b864ac84464d00d812163710c00d6872",
+   "t": 1797587747,
+   "meta": {
+    "professor": "Mohd Shariq",
+    "credit": "Prof. Mohd Shariq"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Electives/CEE6710_Structure-Health-Monitoring/Unit-1/Lecture-Slides_SHM-Introduction-and-Unit-1.pdf",
+   "s": 4039012,
+   "h": "182504740af22f0e0deb14f4fdd8bf64a904e83c4eba41888c15ec55819fe1e4",
+   "t": 1797587747,
+   "meta": {
+    "professor": "Mohd Shariq",
+    "credit": "Prof. Mohd Shariq"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Electives/CEE6710_Structure-Health-Monitoring/Unit-2/Lecture-Slides_Structural-Safety-in-Alteration.pdf",
+   "s": 302043,
+   "h": "dd13eb799687a3ad646c24da58a9cb0b83d1e42891289c04e411315b2fb28ab9",
+   "t": 1797587747,
+   "meta": {
+    "professor": "Mohd Shariq",
+    "credit": "Prof. Mohd Shariq"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Electives/CEE6710_Structure-Health-Monitoring/Unit-2/Lecture-Slides_Health-Assessment-of-Structures.pdf",
+   "s": 3534140,
+   "h": "79a489e67c5185b7060034920e6345657dfebf16dd0590a763296d2d5308605a",
+   "t": 1797587747,
+   "meta": {
+    "professor": "Mohd Shariq",
+    "credit": "Prof. Mohd Shariq"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Electives/CEE6710_Structure-Health-Monitoring/Unit-2/Lecture-Slides_Structural-Damages.pdf",
+   "s": 565651,
+   "h": "5db55bd93df197363c413043934e7055cb311f9ba0b19326ffd99fe50e31f5e7",
+   "t": 1797587747,
+   "meta": {
+    "professor": "Mohd Shariq",
+    "credit": "Prof. Mohd Shariq"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Electives/CEE6710_Structure-Health-Monitoring/Unit-3/Lecture-Slides_SHM-Testing-Categories.pdf",
+   "s": 876489,
+   "h": "db5b3a95ce1005517eec38e4cfd14fd373e41f36f13493e55f18d7ac6ae8006e",
+   "t": 1797587747,
+   "meta": {
+    "professor": "Mohd Shariq",
+    "credit": "Prof. Mohd Shariq"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Electives/CEE6710_Structure-Health-Monitoring/Unit-3/Lecture-Slides_Sensor-System-and-Hardware-Requirements.pdf",
+   "s": 1166648,
+   "h": "c8109e450f154b40c1ac0a22941e6c40a067883b63f6da5fd9860c00166704f8",
+   "t": 1797587747,
+   "meta": {
+    "professor": "Mohd Shariq",
+    "credit": "Prof. Mohd Shariq"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Electives/CEE6710_Structure-Health-Monitoring/Unit-3/Lecture-Slides_Sensor-System-and-Hardware-Requirements_Stonecutters-Bridge.pdf",
+   "s": 803941,
+   "h": "0bf485419e66ffdf81256c7764eb206550cc6aa626ac629fe612123f8ffa7ed1",
+   "t": 1797587747,
+   "meta": {
+    "professor": "Mohd Shariq",
+    "credit": "Prof. Mohd Shariq"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Electives/CEE6710_Structure-Health-Monitoring/Unit-3/Lecture-Slides_Static-Response-Measurement.pdf",
+   "s": 278191,
+   "h": "74f095fd137f6919eff0b308ddbd30acb3c722db231051d7ded7e060cd4f4127",
+   "t": 1797587747,
+   "meta": {
+    "professor": "Mohd Shariq",
+    "credit": "Prof. Mohd Shariq"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Sem1/CEC6280_Earthquake-Resistant-Design-of-Structures/Unit-3/Class-Notes_Flexural-Tensile-Strength-and-Modulus-of-Elasticity-of-Masonry.pdf",
+   "s": 931715,
+   "h": "b81faf861a088e8977b693fc0b9e217efbc869a95b08190263977868cbc1debf",
+   "t": 1797587747,
+   "meta": {
+    "professor": "Mohd Shariq",
+    "credit": "Prof. Mohd Shariq"
+   }
+  }
+ ]
+}

@@ -1,0 +1,338 @@
+{
+ "id": "20261218-095016-amu-applied-mathematics-dr-sabiha-tabass",
+ "created": "2026-12-18T09:50:16+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Sabiha Tabassum",
+  "note": "Study material that Dr. Sabiha Tabassum (Department of Applied Mathematics, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/99993414.pdf, https://api.amu.ac.in/storage/file/study_material/99993415.pdf, https://api.amu.ac.in/storage/file/study_material/2921.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: none of its own (see below). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. This is a service department: it teaches its courses (codes like AMS/APS/ACS, older AM/AP/AC) to every engineering branch, so those courses sit inside each branch's folder, in First-Year-Common or in Shared-Courses. Place a file in the course its code or label names, in the branch it names; when the same paper is taught to several branches under one code, use that code's course. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem3/AMS2232_Higher-Mathematics/PYQs-and-Assignments/Z_Assignment_2017-18_AM-223_2.pdf",
+   "s": 58167,
+   "h": "27ad2c2b3ce7c08c574e0248bed55612e6428ac416f795d93ac317f35508fa41",
+   "t": 1797587416,
+   "meta": {
+    "year": "2017-18",
+    "credit": "Dr. Sabiha Tabassum"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering/Sem3/AMS2512_Higher-Mathematics/PYQs-and-Assignments/Z_Assignment_AM-252_2.pdf",
+   "s": 109123,
+   "h": "a6c63b64e3060c2a48a50c13e49abb2011c090ef5d3cb30f9d6598fce76dce9f",
+   "t": 1797587416,
+   "meta": {
+    "credit": "Dr. Sabiha Tabassum"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/AMS1112_Applied-Mathematics-I/PYQs-and-Assignments/Z_Assignment_2017-18_AMS1110-EAMS1110.pdf",
+   "s": 63215,
+   "h": "6b0650ef9978a19c9c3cfaf15dcf58ff924cccde0b1fdf4f714dc26b7c1f77fa",
+   "t": 1797587416,
+   "meta": {
+    "year": "2017-18",
+    "credit": "Dr. Sabiha Tabassum"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/AMS1112_Applied-Mathematics-I/PYQs-and-Assignments/Z_Tutorial_AM-111.pdf",
+   "s": 124685,
+   "h": "a2c0099c51bd353af523c24942f3beabae3e04767c2ea533a25e3b2790c80db2",
+   "t": 1797587416,
+   "meta": {
+    "credit": "Dr. Sabiha Tabassum"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/AMS1122_Higher-Mathematics-II/PYQs-and-Assignments/Z_Assignment_AMS1120.pdf",
+   "s": 633127,
+   "h": "5430e4da5b00eb4ea84d0d1f2493e4f8194d52cb9fcd13693e7e35189701957e",
+   "t": 1797587416,
+   "meta": {
+    "professor": "Dr. Sabiha Tabassum",
+    "credit": "Dr. Sabiha Tabassum"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/AMS1122_Higher-Mathematics-II/PYQs-and-Assignments/Z_Tutorial_AM-112.pdf",
+   "s": 106308,
+   "h": "4898362d7b6cf7c059fc56deb64931550e95be0c89a42b73bbf46e35b5e977e4",
+   "t": 1797587416,
+   "meta": {
+    "professor": "Dr. Sabiha Tabassum",
+    "credit": "Dr. Sabiha Tabassum"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2632_Discrete-Structures/PYQs-and-Assignments/Z_Assignment-1_2019-20_AMS-2630.pdf",
+   "s": 712872,
+   "h": "92a6a9e0467b9351cf47cc67c628368bcdd737d72520c416f073eef0348bbf67",
+   "t": 1797587416,
+   "meta": {
+    "professor": "Dr. Sabiha Tabassum",
+    "credit": "Dr. Sabiha Tabassum"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem3/AMS2112_Applied-Mathematics-III/PYQs-and-Assignments/Z_Assignment_2014-15_AM-211_2.pdf",
+   "s": 91608,
+   "h": "ca51525e4a98c51872204442940bef36c952181350e6387b2ca70f7e3a97ed79",
+   "t": 1797587416,
+   "meta": {
+    "professor": "Dr. Sabiha Tabassum",
+    "credit": "Dr. Sabiha Tabassum"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2632_Discrete-Structures/PYQs-and-Assignments/Z_Assignment_2017-18_AM263.pdf",
+   "s": 140832,
+   "h": "1a188dc93977bb7464d66c09d4bc7519848c95ca3da848e6e881bf706ec27868",
+   "t": 1797587416,
+   "meta": {
+    "professor": "Dr. Sabiha Tabassum",
+    "credit": "Dr. Sabiha Tabassum"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem3/AMS2232_Higher-Mathematics/PYQs-and-Assignments/Z_Assignment_2018-19_AM-223.pdf",
+   "s": 699643,
+   "h": "95b1de2d27c87b6931e058709f6719f263797caeab43496876a050212670abb6",
+   "t": 1797587416,
+   "meta": {
+    "professor": "Dr. Sabiha Tabassum",
+    "credit": "Dr. Sabiha Tabassum"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Computer-Engineering/Sem1/AMS6610_Numerical-and-Statistical-Techniques/PYQs-and-Assignments/Z_Assignment-1_2018-19_AM-661.pdf",
+   "s": 447201,
+   "h": "cb52ea0b57455bc1ae4dbcadaa8873ef62acd8650b6e93670fe93485c8f6cbbf",
+   "t": 1797587416,
+   "meta": {
+    "source": "AMU faculty profile (study material)",
+    "professor": "Dr. Sabiha Tabassum",
+    "year": "2018-19",
+    "credit": "Dr. Sabiha Tabassum"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/AMS1122_Higher-Mathematics-II/PYQs-and-Assignments/Z_Assignment-1_2016-17_AM-112.pdf",
+   "s": 65533,
+   "h": "7c9a4a2ffea16200c24563bb70d9c81c4425e7e93fe43c48f0b7dea6feab8056",
+   "t": 1797587416,
+   "meta": {
+    "source": "AMU faculty profile (study material)",
+    "professor": "Dr. Sabiha Tabassum",
+    "year": "2016-17",
+    "credit": "Dr. Sabiha Tabassum"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Sem1/AMS6320_Advanced-Engineering-Mathematics/PYQs-and-Assignments/Z_Assignment-1_2014-15_AM-632.pdf",
+   "s": 37517,
+   "h": "323647c1962ebba68f615189586155be21df11f93e83bf412c8fc98b54f8fdeb",
+   "t": 1797587416,
+   "meta": {
+    "source": "AMU faculty profile (study material)",
+    "professor": "Dr. Sabiha Tabassum",
+    "year": "2014-15",
+    "credit": "Dr. Sabiha Tabassum"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/AMS1112_Applied-Mathematics-I/PYQs-and-Assignments/Z_Assignment-1_2018-19_AMS1110.pdf",
+   "s": 256025,
+   "h": "03af9a9adbc50e825c9cb15c5939ddcc7d6495bca42674a9d337000a3442267a",
+   "t": 1797587416,
+   "meta": {
+    "source": "AMU faculty profile (study material)",
+    "professor": "Dr. Sabiha Tabassum",
+    "year": "2018-19",
+    "credit": "Dr. Sabiha Tabassum"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/AMS1112_Applied-Mathematics-I/PYQs-and-Assignments/Z_Assignment-1_2019-20_AMS1110-AM111.pdf",
+   "s": 467657,
+   "h": "db9614569d4e5166f185ea7590ffeee4efe0c41c222b3cad017fc22dc5efe3b5",
+   "t": 1797587416,
+   "meta": {
+    "source": "AMU faculty profile (study material)",
+    "professor": "Dr. Sabiha Tabassum",
+    "year": "2019-20",
+    "credit": "Dr. Sabiha Tabassum"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem3/AMS2232_Higher-Mathematics/PYQs-and-Assignments/Z_Assignment-1_2019-20_AM-223.pdf",
+   "s": 702319,
+   "h": "8d819f8f6a45f56bda93b95a33983431e1c12c68eb3fd073258d50d00c86b5dc",
+   "t": 1797587416,
+   "meta": {
+    "source": "AMU faculty profile (study material)",
+    "professor": "Dr. Sabiha Tabassum",
+    "year": "2019-20",
+    "credit": "Dr. Sabiha Tabassum"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2632_Discrete-Structures/PYQs-and-Assignments/Z_Assignment-1_2018-19_AM263.pdf",
+   "s": 889948,
+   "h": "93307a1492dd4373adf296c672a61f28a2439fc1bb4068cd51a932969356dedf",
+   "t": 1797587416,
+   "meta": {
+    "professor": "Dr. Sabiha Tabassum",
+    "year": "2018-19",
+    "credit": "Dr. Sabiha Tabassum"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/AMS1112_Applied-Mathematics-I/PYQs-and-Assignments/Z_Assignment-1_2016-17_AM-111.pdf",
+   "s": 62322,
+   "h": "181773fa718287d4dbc95079a9e956f7774285f8b9dcdd42d7176e7f9f6ab4d6",
+   "t": 1797587416,
+   "meta": {
+    "year": "2016-17",
+    "credit": "Dr. Sabiha Tabassum"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2632_Discrete-Structures/PYQs-and-Assignments/Z_Assignment-1_2018-19_Solution-Dijkstra.pdf",
+   "s": 2684055,
+   "h": "9d4498606db2a07b60b184d758e7b019751c501d99b49891e388a6112cf29286",
+   "t": 1797587416,
+   "meta": {
+    "author": "Sabiha Tabassum",
+    "year": "2018-19",
+    "credit": "Dr. Sabiha Tabassum"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/AMS1122_Higher-Mathematics-II/Unit-4/Class-Notes_Fourier-Series_2024-25.pdf",
+   "s": 3477473,
+   "h": "e1f2949dff8399d1682cd25a3429a08d9939476bfb3765e2eb2db577f2c2495d",
+   "t": 1797587416,
+   "meta": {
+    "year": "2024-25",
+    "credit": "Dr. Sabiha Tabassum"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/AMS1122_Higher-Mathematics-II/Unit-1/Lecture-Plan_Unit-1-Partial-Differentiation_AMS1120.pdf",
+   "s": 41015,
+   "h": "15c635e523a005071e3280f7f7f7df97d7f25d38472a58c950627829f9652f94",
+   "t": 1797587416,
+   "meta": {
+    "professor": "Dr. Sabiha Tabassum",
+    "credit": "Dr. Sabiha Tabassum"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/AMS1122_Higher-Mathematics-II/Unit-1/Lecture-Plan_Unit-1-Partial-Differentiation_AMS1120_2.pdf",
+   "s": 444083,
+   "h": "4bb56ad0314af4e0333d77e88740c97263d70b8c2f521f21a399c004a1061d3d",
+   "t": 1797587416,
+   "meta": {
+    "professor": "Dr. Sabiha Tabassum",
+    "credit": "Dr. Sabiha Tabassum"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/AMS1122_Higher-Mathematics-II/Unit-3/Lecture-Plan_Unit-3-Laplace-Transform_AMS1120.pdf",
+   "s": 265054,
+   "h": "8c8a26c2fa8a16e67fc993bcb916646927ca7e96ed00eaed2ce957ccc7d6ef63",
+   "t": 1797587416,
+   "meta": {
+    "professor": "Dr. Sabiha Tabassum",
+    "credit": "Dr. Sabiha Tabassum"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/AMS1112_Applied-Mathematics-I/Unit-1/Lecture-Plan_Unit-1-Linear-Algebra_AMS1110.pdf",
+   "s": 37436,
+   "h": "9c2dc285f09b2c34755c41d2c96719a1488993253bbfb1f61c1c44729250234e",
+   "t": 1797587416,
+   "meta": {
+    "professor": "Dr. Sabiha Tabassum",
+    "credit": "Dr. Sabiha Tabassum"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem3/AMS2232_Higher-Mathematics/Unit-1/Lecture-Plan_Unit-1_AMS2230.pdf",
+   "s": 555068,
+   "h": "48f90395d7d3de783d56dbc11619166b8b79d6c4922994129e5959df105f7c7f",
+   "t": 1797587416,
+   "meta": {
+    "professor": "Dr. Sabiha Tabassum",
+    "credit": "Dr. Sabiha Tabassum"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/AMS1122_Higher-Mathematics-II/PYQs-and-Assignments/Z_Assignment_2017-18.pdf",
+   "meta": {
+    "credit": "Umar Iqbal, Dr. Ghazala Yasmin, Dr. Mohammad Salahuddin Khan, Dr. Sabiha Tabassum",
+    "aka": [
+     "Assignment Sheet of AMS-1120.pdf",
+     "Assignment sheet of AMS1120,2017-18.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/AMS1122_Higher-Mathematics-II/Unit-3/Lecture-Plan_Laplace.pdf",
+   "meta": {
+    "credit": "AMU Cloud, Jibraan, Dr. Ghazala Yasmin, Dr. Sabiha Tabassum",
+    "aka": [
+     "Contrib-nqq585mkgck9/maths 2/laplace lecture plan.pdf",
+     "Lecture Plan -Unit III.pdf",
+     "LECTURE PLAN FOR UNIT-3-AMS1120.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/AMS1122_Higher-Mathematics-II/Unit-4/Lecture-Plan_Fourier.pdf",
+   "meta": {
+    "credit": "Umar Iqbal, AMU Cloud, Dr. Ghazala Yasmin, Dr. Kamran Khan, Dr. Mohammad Salahuddin Khan, Dr. Sabiha Tabassum",
+    "aka": [
+     "Lecture Plan -Unit IV.pdf",
+     "AMS1120 Lecture plan (Unit 4).pdf",
+     "Lecture plan unit 4 (AMS1120).pdf",
+     "Lecture Plan of Unit-IV (AMS-1120).pdf",
+     "Lecture Plan of Unit-IV (AMS1120-EAMS1120).pdf",
+     "Lecture plan for Unit 4, AMS1120, 2017-18.pdf"
+    ]
+   }
+  }
+ ]
+}

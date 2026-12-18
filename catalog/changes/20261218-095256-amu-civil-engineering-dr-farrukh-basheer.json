@@ -1,0 +1,79 @@
+{
+ "id": "20261218-095256-amu-civil-engineering-dr-farrukh-basheer",
+ "created": "2026-12-18T09:52:56+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Farrukh Basheer",
+  "note": "Study material that Dr. Farrukh Basheer (Department of Civil Engineering, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/100009755.pdf, https://api.amu.ac.in/storage/file/study_material/100003874.pdf, https://api.amu.ac.in/storage/file/study_material/100000474.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Tech Civil Engineering (programme id btech-ce, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering, 6 semesters); M.Tech Structural Engineering (programme id mtech-struct, folder Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering, 4 semesters); M.Tech Environmental Engineering (programme id mtech-env, folder Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering, 4 semesters); M.Tech Hydraulic Structures (programme id mtech-hyd, folder Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering, 4 semesters); M.Tech Sustainable Engineering (programme id mtech-sustain, folder Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering, 4 semesters); M.Tech Earthquake Engineering & Disaster Management (programme id mtech-quake, folder Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering, 4 semesters); M.Tech Geotechnical Engineering (programme id mtech-geotech, folder Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering, 4 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem4/CEA2162_Environmental-Engineering/Unit-4/Notes_Unit-4_Air-Pollution-Control-Devices_CEC-2170-ECEC2170.pdf",
+   "s": 868217,
+   "h": "4de65f27d884aab9b002382c587fc60d744b092d29d22b9ab91140729408b7db",
+   "t": 1797587576,
+   "meta": {
+    "professor": "Dr. Farrukh Basheer",
+    "credit": "Dr. Farrukh Basheer"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem4/CEA2162_Environmental-Engineering/PYQs-and-Assignments/Z_Tutorial-1_CEC-2170-ECEC2170.pdf",
+   "s": 148198,
+   "h": "50bfa187b83a1b34f6a2d7ecb8f851f3865dfef7f9e9fb1dc19e382476ff69d5",
+   "t": 1797587576,
+   "meta": {
+    "professor": "Dr. Farrukh Basheer",
+    "credit": "Dr. Farrukh Basheer"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Sem2/CEC6140_Solid-and-Hazardous-Waste-Management/Complete-Notes/Notes_Unit-2_Landfills-and-Composting.pdf",
+   "s": 751428,
+   "h": "78f90c7f135f8d2c7cadf29b309a9a2a92ba531d990f759b283b23a560c88e04",
+   "t": 1797587576,
+   "meta": {
+    "professor": "Dr. Farrukh Basheer",
+    "credit": "Dr. Farrukh Basheer"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Sem2/CEC6140_Solid-and-Hazardous-Waste-Management/Unit-3/Notes_Thermal-Treatment-and-Incineration.pdf",
+   "s": 2032945,
+   "h": "7918f5edec7e4a9e9e5ca90f84202e000d4c4576c2ae474539364278454332ac",
+   "t": 1797587576,
+   "meta": {
+    "professor": "Dr. Farrukh Basheer",
+    "credit": "Dr. Farrukh Basheer"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Sem2/CEC6140_Solid-and-Hazardous-Waste-Management/PYQs-and-Assignments/Z_Tutorial-1_CEC6140.pdf",
+   "s": 130948,
+   "h": "2da82c519ff05fde625c9e1c919b98950eaeb183204738fb805680bd98df67d6",
+   "t": 1797587576,
+   "meta": {
+    "professor": "Dr. Farrukh Basheer",
+    "credit": "Dr. Farrukh Basheer"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem4/CEA2162_Environmental-Engineering/PYQs-and-Assignments/Z_Tutorial-1_CEC-2170-ECEC2170_2.pdf",
+   "s": 84072,
+   "h": "180dba1e487eca4deb456eb1d02fc6b6664ceb045952ee7b399de91c463413f4",
+   "t": 1797587576,
+   "meta": {
+    "professor": "Dr. Farrukh Basheer",
+    "credit": "Dr. Farrukh Basheer"
+   }
+  }
+ ]
+}

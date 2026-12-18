@@ -1,0 +1,233 @@
+{
+ "id": "20261218-095447-amu-civil-engineering-prof-hassan-irtaza",
+ "created": "2026-12-18T09:54:47+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Prof. Hassan Irtaza",
+  "note": "Study material that Prof. Hassan Irtaza (Department of Civil Engineering, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/3135.pdf, https://api.amu.ac.in/storage/file/study_material/1504.pdf, https://api.amu.ac.in/storage/file/study_material/2131.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Tech Civil Engineering (programme id btech-ce, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering, 6 semesters); M.Tech Structural Engineering (programme id mtech-struct, folder Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering, 4 semesters); M.Tech Environmental Engineering (programme id mtech-env, folder Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering, 4 semesters); M.Tech Hydraulic Structures (programme id mtech-hyd, folder Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering, 4 semesters); M.Tech Sustainable Engineering (programme id mtech-sustain, folder Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering, 4 semesters); M.Tech Earthquake Engineering & Disaster Management (programme id mtech-quake, folder Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering, 4 semesters); M.Tech Geotechnical Engineering (programme id mtech-geotech, folder Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering, 4 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem6/CEC3162_Design-of-Concrete-Structure-II/Unit-3/Lecture-Slides_Intze-Tank-Design-Example.pdf",
+   "s": 567662,
+   "h": "a35a78f45c82c4634dadfdf483d72109a1c5d1ce15a5c7e9965e80bcf28284ad",
+   "t": 1797587687,
+   "meta": {
+    "professor": "Irtaza",
+    "credit": "Prof. Hassan Irtaza"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem6/CEC3162_Design-of-Concrete-Structure-II/Unit-2/Lecture-Slides_Cantilever-Retaining-Wall-Design-Example-1.pdf",
+   "s": 467225,
+   "h": "5e18113b5739b40b3730edb0f0e4effed21f4be493751cac6a292ab721b1da21",
+   "t": 1797587687,
+   "meta": {
+    "professor": "Irtaza",
+    "credit": "Prof. Hassan Irtaza"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Electives/CEE6250_Advanced-Steel-Design/Unit-3/Lecture-Slides_Microwave-Towers.pdf",
+   "s": 679354,
+   "h": "8fff1a06012dedc28c0bfe3e1bb4c8c2f59a0e29a6d45e89b84d964a464e86df",
+   "t": 1797587687,
+   "meta": {
+    "professor": "Hassan Irtaza",
+    "credit": "Prof. Hassan Irtaza"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Electives/CEE6250_Advanced-Steel-Design/Unit-3/Lecture-Slides_Microwave-Tower-Design-Example.pdf",
+   "s": 221843,
+   "h": "a2c697ab80d27c4284439544a7e8f34b4cdc8e96d85a035e21b2a4dee84b2e75",
+   "t": 1797587687,
+   "meta": {
+    "professor": "Hassan Irtaza",
+    "credit": "Prof. Hassan Irtaza"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Sem2/CEC6030_Structural-Dynamics/Unit-4/Lecture-Slides_Dynamic-Analysis-of-Systems-with-Distributed-Properties.pdf",
+   "s": 92491,
+   "h": "329d66f7d2595d23443aeb71e2a6401b6ed6b5571b79c9607c86a515fba4827d",
+   "t": 1797587687,
+   "meta": {
+    "professor": "Hassan Irtaza",
+    "credit": "Prof. Hassan Irtaza"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Electives/CEE6250_Advanced-Steel-Design/Unit-2/Lecture-Slides_Elevated-Steel-Water-Tank.pdf",
+   "s": 253004,
+   "h": "d2b208675b9a81520a72b8e51faaf53f4845a9560f9f546cba6f082da5887ba1",
+   "t": 1797587687,
+   "meta": {
+    "professor": "Hassan Irtaza",
+    "credit": "Prof. Hassan Irtaza"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem7/CEC4222_Elements-of-Earthquake-and-Wind-Engineering/Unit-2/Lecture-Notes_Forced-Motion-of-Shear-Building.pdf",
+   "s": 105188,
+   "h": "abc627ce70a31758603fb3c0f72519c272db5e1beb0d66e408c15788b32723bf",
+   "t": 1797587687,
+   "meta": {
+    "professor": "Hassan Irtaza",
+    "credit": "Prof. Hassan Irtaza"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem7/CEC4222_Elements-of-Earthquake-and-Wind-Engineering/Unit-2/Lecture-Notes_Free-Vibration-of-Shear-Building.pdf",
+   "s": 147742,
+   "h": "e18f77a89acf6f6c206e5a49b00db9b016c3cebff2afcf7a1ff55b2afe060b76",
+   "t": 1797587687,
+   "meta": {
+    "professor": "Hassan Irtaza",
+    "credit": "Prof. Hassan Irtaza"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem6/CEC3162_Design-of-Concrete-Structure-II/Unit-3/Lecture-Slides_Intze-Type-Water-Tank.pdf",
+   "s": 528364,
+   "h": "3dbbd60d7c828f30118156012ba60393021d42ac24017748b07785a33d006e8f",
+   "t": 1797587687,
+   "meta": {
+    "professor": "Hassan Irtaza",
+    "credit": "Prof. Hassan Irtaza"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Electives/CEE6250_Advanced-Steel-Design/Unit-3/Lecture-Notes_Microwave-Tower.pdf",
+   "s": 171360,
+   "h": "574096c883e76eb02b5ce45b29372b45742ebbb7dac733265f4643a12a38d14f",
+   "t": 1797587687,
+   "meta": {
+    "professor": "Hassan Irtaza",
+    "credit": "Prof. Hassan Irtaza"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem7/CEC4222_Elements-of-Earthquake-and-Wind-Engineering/Unit-2/Lecture-Notes_Multi-Storey-Shear-Building.pdf",
+   "s": 162754,
+   "h": "5b6bea513c0715b64160f77e35ebc0460aae0c83b593cab4ceb23e16364d3d06",
+   "t": 1797587687,
+   "meta": {
+    "professor": "Hassan Irtaza",
+    "credit": "Prof. Hassan Irtaza"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Sem2/CEC6030_Structural-Dynamics/Unit-4/Lecture-Notes_Natural-Frequency-and-Mode-Shapes-for-Uniform-Beams.pdf",
+   "s": 88871,
+   "h": "e3751fcc5398b3cc46cd616cf6747f0daa73233f8b6c4dc974c1a9c0dfda3be3",
+   "t": 1797587687,
+   "meta": {
+    "professor": "Hassan Irtaza",
+    "credit": "Prof. Hassan Irtaza"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Sem2/CEC6030_Structural-Dynamics/Unit-4/Lecture-Slides_Principle-of-Virtual-Work-and-Rayleighs-Method.pdf",
+   "s": 240045,
+   "h": "3cf14b17a6d5af9256043513549131a5e68cc0ce2115c5ff76ba4f060330d64f",
+   "t": 1797587687,
+   "meta": {
+    "professor": "Hassan Irtaza",
+    "credit": "Prof. Hassan Irtaza"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem6/CEC3162_Design-of-Concrete-Structure-II/Unit-2/Lecture-Slides_Rectangular-Water-Tank-Design-Example.pdf",
+   "s": 615133,
+   "h": "737e0973588895b342fe7c7ec915a66ccccbc4c52fa5194ca2bc7ab9c0c43e08",
+   "t": 1797587687,
+   "meta": {
+    "professor": "Hassan Irtaza",
+    "credit": "Prof. Hassan Irtaza"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem6/CEC3162_Design-of-Concrete-Structure-II/Unit-2/Lecture-Slides_Analysis-and-Design-of-Rectangular-Water-Tank.pdf",
+   "s": 669271,
+   "h": "1ab049790f389579655696cbf17154eb6d7e05ae317a5c610da6526b27aeb015",
+   "t": 1797587687,
+   "meta": {
+    "professor": "Hassan Irtaza",
+    "credit": "Prof. Hassan Irtaza"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem6/CEC3162_Design-of-Concrete-Structure-II/Unit-2/Lecture-Slides_Retaining-Wall-Theory-and-Analysis.pdf",
+   "s": 2176104,
+   "h": "c0248c8f7bd1e715b81142fa7fbbdb3ead5ec0ab52c544426f71832a20c5dc62",
+   "t": 1797587687,
+   "meta": {
+    "professor": "Hassan Irtaza",
+    "credit": "Prof. Hassan Irtaza"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem6/CEC3162_Design-of-Concrete-Structure-II/Unit-2/Lecture-Slides_Slab-Culvert.pdf",
+   "s": 233769,
+   "h": "6593133cdc6be47dfed5df80202e555b61dc82c5194d095fc3e2b0d3dedd3aad",
+   "t": 1797587687,
+   "meta": {
+    "professor": "Hassan Irtaza",
+    "credit": "Prof. Hassan Irtaza"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Electives/CEE6250_Advanced-Steel-Design/Unit-1/Notes_Steel-Bridges.pdf",
+   "s": 773323,
+   "h": "a97eb61bfff1b0f0d36cf103716c63d449b40b78a1dd5d470ed1d54d4629f63c",
+   "t": 1797587687,
+   "meta": {
+    "professor": "Hassan Irtaza",
+    "credit": "Prof. Hassan Irtaza"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Electives/CEE6250_Advanced-Steel-Design/Unit-2/Lecture-Slides_Steel-Chimney.pdf",
+   "s": 397325,
+   "h": "2e014d5d4576082cbdb845632b54f0c089f9970d3ef52b5994bdb07ff99942e7",
+   "t": 1797587687,
+   "meta": {
+    "professor": "Hassan Irtaza",
+    "credit": "Prof. Hassan Irtaza"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem6/CEC3162_Design-of-Concrete-Structure-II/Complete-Notes/Lecture-Slides_Water-Tank-Introduction.pdf",
+   "s": 1232589,
+   "h": "d3d866211cdf95567e5c2bf6dd0b3a002c352078ee74f2144f7483b824f27ce4",
+   "t": 1797587687,
+   "meta": {
+    "professor": "Irtaza",
+    "credit": "Prof. Hassan Irtaza"
+   }
+  }
+ ]
+}

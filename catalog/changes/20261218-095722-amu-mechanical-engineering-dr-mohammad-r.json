@@ -1,0 +1,255 @@
+{
+ "id": "20261218-095722-amu-mechanical-engineering-dr-mohammad-r",
+ "created": "2026-12-18T09:57:22+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Mohammad Rashid Zafar",
+  "note": "Study material that Dr. Mohammad Rashid Zafar (Department of Mechanical Engineering, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/2227.pdf, https://api.amu.ac.in/storage/file/study_material/1955.pdf, https://api.amu.ac.in/storage/file/study_material/2633.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Tech Mechanical Engineering (programme id btech-me, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); B.Tech Automobile Engineering (Electric & Hybrid Vehicles) (programme id btech-auto, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); B.E. Mechanical Engineering (Evening) (programme id be-me, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); M.Tech Machine Design (programme id mtech-md, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Robotics & Automation (programme id mtech-robo, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Thermal Engineering (programme id mtech-thermal, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Industrial & Production Engineering (programme id mtech-ipe, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/_Old-Syllabus-Subjects/ME478_Introduction-to-Aerospace-Structural-Analysis/Complete-Notes/Class-Notes_Aero-Part-2.pdf",
+   "s": 1026373,
+   "h": "8a95d9795e7fad0050f0f635a58c5568c0f4783fd441dca3971212950fcc57ed",
+   "t": 1797587842,
+   "meta": {
+    "credit": "Dr. Mohammad Rashid Zafar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/_Old-Syllabus-Subjects/ME478_Introduction-to-Aerospace-Structural-Analysis/Complete-Notes/Class-Notes_Aero-Part-3.pdf",
+   "s": 2880398,
+   "h": "86d05a10d4fdd0ae48684154683a255d82d07c76da2a55e3136062ff3923fd38",
+   "t": 1797587842,
+   "meta": {
+    "year": "2017-18",
+    "credit": "Dr. Mohammad Rashid Zafar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/_Old-Syllabus-Subjects/ME478_Introduction-to-Aerospace-Structural-Analysis/Complete-Notes/Lecture-Slides_Aerospace-Structures.pdf",
+   "s": 1874494,
+   "h": "67d9eb13abb35b9b2e4197f99a1d9e6f53ab1707a5e7cfa672b2268361da6303",
+   "t": 1797587842,
+   "meta": {
+    "professor": "Rashid Zafar",
+    "credit": "Dr. Mohammad Rashid Zafar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/_Old-Syllabus-Subjects/ME478_Introduction-to-Aerospace-Structural-Analysis/Complete-Notes/Class-Notes_Aero-Structures_2017-18.pdf",
+   "s": 7538909,
+   "h": "f7847dd329bd7bafb8e86e0fc9ec113ffc2bc9c63bd02fcb749e5b5eb3c6a014",
+   "t": 1797587842,
+   "meta": {
+    "year": "2017-18",
+    "credit": "Dr. Mohammad Rashid Zafar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Sem1/MEC6310_Advanced-Mechanics-of-Solids/Complete-Notes/Class-Notes_Circular-Plates.pdf",
+   "s": 2452877,
+   "h": "b4da493c029281885301e776d93230dda3916c4e36b0f2297f49d8913d9eec18",
+   "t": 1797587842,
+   "meta": {
+    "professor": "Rashid Zafar",
+    "credit": "Dr. Mohammad Rashid Zafar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem5/MEC3922_Machine-Design-Practice/Unit-1/Lecture-Slides_Cotter-Joint.pdf",
+   "s": 766554,
+   "h": "9e745314e28e5003a49ba24fa8bdcc6e00632ab644209deeb8bc70a00033ac26",
+   "t": 1797587842,
+   "meta": {
+    "professor": "Rashid Zafar",
+    "credit": "Dr. Mohammad Rashid Zafar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem5/MEC3922_Machine-Design-Practice/Unit-1/Lecture-Slides_Knuckle-Joint.pdf",
+   "s": 488831,
+   "h": "ed2a6326d54d16db966843630a7044d053aa72d2429d070759392221e0969882",
+   "t": 1797587842,
+   "meta": {
+    "professor": "Rashid Zafar",
+    "credit": "Dr. Mohammad Rashid Zafar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/_Old-Syllabus-Subjects/ME478_Introduction-to-Aerospace-Structural-Analysis/Syllabus/ME478_Syllabus.pdf",
+   "s": 244632,
+   "h": "6154356f04d3c406712507a205a9a989cd8a2b9929d991fb52da3b74933f9a42",
+   "t": 1797587842,
+   "meta": {
+    "professor": "Rashid Zafar",
+    "credit": "Dr. Mohammad Rashid Zafar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE7310_Continuum-Mechanics/Syllabus/ME758_Syllabus.pdf",
+   "s": 84574,
+   "h": "e56b03a4ae46ab716d821a4a56e0b6071d8d7aa05459df01574a015281dc23b4",
+   "t": 1797587842,
+   "meta": {
+    "professor": "Rashid Zafar",
+    "credit": "Dr. Mohammad Rashid Zafar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem3/MEC2112-AEC2112_Mechanics-of-Solids/Syllabus/MEC2110_Syllabus.pdf",
+   "s": 233198,
+   "h": "f62b5beaf4248900d04be909cf3aff56df9e25efba5859c18ceb3534ec901b94",
+   "t": 1797587842,
+   "meta": {
+    "professor": "Rashid Zafar",
+    "credit": "Dr. Mohammad Rashid Zafar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE7310_Continuum-Mechanics/Syllabus/MEE7310_Syllabus_2.pdf",
+   "s": 272506,
+   "h": "b13663032f4d7511ef5ed8ef4754ed29589dd824aa10b86b89900096d4015b8f",
+   "t": 1797587842,
+   "meta": {
+    "professor": "Rashid Zafar",
+    "credit": "Dr. Mohammad Rashid Zafar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE7310_Continuum-Mechanics/Syllabus/MEE7310_Teaching-Schedule_Continuum-Mechanics.pdf",
+   "s": 439825,
+   "h": "d999adde8b3d413ab753054ce1ab35210a31f98c9005f6ee183484a4a36bb2da",
+   "t": 1797587842,
+   "meta": {
+    "professor": "Rashid Zafar",
+    "credit": "Dr. Mohammad Rashid Zafar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/_Old-Syllabus-Subjects/MEE4120-EMEE4120_Introduction-to-Finite-Element-Method/PYQs-and-Assignments/Mid-Sem_2015-16_ME-465_Solution.pdf",
+   "s": 1570663,
+   "h": "517b78287f6cc0fe40af017535dde15aae8790ee1a426fdb0fe026d208f48836",
+   "t": 1797587842,
+   "meta": {
+    "author": "student (unsigned)",
+    "professor": "Rashid Zafar",
+    "year": "2015-16",
+    "credit": "Dr. Mohammad Rashid Zafar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/_Old-Syllabus-Subjects/MEE4120-EMEE4120_Introduction-to-Finite-Element-Method/Syllabus/ME-465_Old-Syllabus_Introduction-to-Finite-Element-Methods.pdf",
+   "s": 51766,
+   "h": "f5e52c91651795aa1376b7417742f6f84b9937f299992b6946b805ee31f77781",
+   "t": 1797587842,
+   "meta": {
+    "professor": "Rashid Zafar",
+    "credit": "Dr. Mohammad Rashid Zafar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem3/MEC2112-AEC2112_Mechanics-of-Solids/Syllabus/MEC2110_Syllabus_Teaching-Schedule.pdf",
+   "s": 231278,
+   "h": "f0cd110f777a4b3fdb38b1be9698ad9627e59cb97ea2af66d66888a0811f2c9d",
+   "t": 1797587842,
+   "meta": {
+    "professor": "Rashid Zafar",
+    "credit": "Dr. Mohammad Rashid Zafar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/_Old-Syllabus-Subjects/MEE4120-EMEE4120_Introduction-to-Finite-Element-Method/PYQs-and-Assignments/Z_Tutorial-1.pdf",
+   "s": 171331,
+   "h": "fa92d9c2f39150a886439931dba50224263ef5e9830f224e6e67968eb5a1bda9",
+   "t": 1797587842,
+   "meta": {
+    "professor": "Rashid Zafar",
+    "credit": "Dr. Mohammad Rashid Zafar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/_Old-Syllabus-Subjects/MEE4120-EMEE4120_Introduction-to-Finite-Element-Method/PYQs-and-Assignments/Z_Tutorial-2.pdf",
+   "s": 155221,
+   "h": "af03d86d9cc87375a6b2613844f1ed85a59ba0103ddc7efd93b52e1b4e7c7f65",
+   "t": 1797587842,
+   "meta": {
+    "professor": "Rashid Zafar",
+    "credit": "Dr. Mohammad Rashid Zafar"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/MEA1122_Engineering-Mechanics/Unit-1/Tutorial-Sheet_Ch2.pdf",
+   "meta": {
+    "credit": "Farhan Baig, Dr. Abdullah Yousuf Usmani, Dr. Mohammad Rashid Zafar",
+    "aka": [
+     "Mechanics Tutorial Sheet Ch2.pdf",
+     "MEA1120 Tutorial-Ch2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/MEA1122_Engineering-Mechanics/Unit-1/Tutorial-Sheet_Ch3.pdf",
+   "meta": {
+    "credit": "Farhan Baig, Dr. Abdullah Yousuf Usmani, Dr. Mohammad Asif, Dr. Mohammad Rashid Zafar",
+    "aka": [
+     "Tutorial Sheet- Ch 3.pdf",
+     "Tute-1.1_Ch.3_MEA1120.pdf",
+     "MEA1120 Tutorial-Ch3.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem3/MEC2112-AEC2112_Mechanics-of-Solids/PYQs-and-Assignments/Z_Tutorial-1_MEC2110_2.pdf",
+   "meta": {
+    "credit": "Hasan, Dr. Mohammad Rashid Zafar",
+    "aka": [
+     "MEC2110 Tutorial-1.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/MEA1912_Engineering-Graphics-Lab/Manuals/Lecture-Slides_Projection-of-Lines.pdf",
+   "meta": {
+    "credit": "Umar Iqbal, Dr. Mohammad Rashid Zafar",
+    "aka": [
+     "Projection of lines.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/MEA1122_Engineering-Mechanics/Syllabus/MEA1122_Syllabus.pdf",
+   "meta": {
+    "credit": "Farhan Baig, Yash Varshney, Dr. Mohammad Rashid Zafar",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/MEA1122_Engineering-Mechanics/Syllabus/MEA1122_Syllabus_2023-24.pdf",
+     "Syllabus MEA1122.pdf"
+    ]
+   }
+  }
+ ]
+}

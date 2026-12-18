@@ -1,0 +1,240 @@
+{
+ "id": "20261218-095240-amu-electrical-engineering-prof-safia-ak",
+ "created": "2026-12-18T09:52:40+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Prof. Safia Akhtar Kazmi",
+  "note": "Study material that Prof. Safia Akhtar Kazmi (Department of Electrical Engineering, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/100006216.pdf, https://api.amu.ac.in/storage/file/study_material/100018614.pdf, https://api.amu.ac.in/storage/file/study_material/100018615.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Tech Electrical Engineering (programme id btech-ee, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering, 6 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem6/EEC3412_Dynamic-System-Analysis/PYQs-and-Assignments/Z_Assignment_2020-21.pdf",
+   "s": 499048,
+   "h": "f3249d546a1eacccc58829df9516d4a6243292fcf98cb6c539145564733290f2",
+   "t": 1797587560,
+   "meta": {
+    "professor": "Safia Akhtar Kazmi",
+    "year": "2020-21",
+    "credit": "Prof. Safia Akhtar Kazmi"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem6/EEC3412_Dynamic-System-Analysis/Unit-4/Lecture-Slides_Bode-Plot_2.pdf",
+   "s": 1366500,
+   "h": "6dc4db41eeaa0096369b1a4b58aed66f9d5dbbb049b3a0d84a6d929e7f9c01d8",
+   "t": 1797587560,
+   "meta": {
+    "professor": "Safia Akhtar Kazmi",
+    "credit": "Prof. Safia Akhtar Kazmi"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem6/EEC3412_Dynamic-System-Analysis/Books-and-Resources/Reading-List_Unit-3_2019-20.pdf",
+   "s": 212925,
+   "h": "6b7a9a895e0573ef2da9de808f230e4041c7984d37d12c01d9761698d7ad5fdb",
+   "t": 1797587560,
+   "meta": {
+    "professor": "Safia Akhtar Kazmi",
+    "year": "2019-20",
+    "credit": "Prof. Safia Akhtar Kazmi"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem6/EEC3412_Dynamic-System-Analysis/Books-and-Resources/Reading-List_NPTEL-Link_2019-20.pdf",
+   "s": 219760,
+   "h": "7e6f60484be7ea1e68601cc918e8be02db4f02d2e73ec0cc08d9ef84d9dc9c14",
+   "t": 1797587560,
+   "meta": {
+    "professor": "Safia Akhtar Kazmi",
+    "year": "2019-20",
+    "credit": "Prof. Safia Akhtar Kazmi"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem6/EEC3412_Dynamic-System-Analysis/Unit-3/Lecture-Slides_PID-Controllers.pdf",
+   "s": 1173629,
+   "h": "0340c857603d287694c62f3a80281f28cffe417a59b610b70e62fbe34f3d796b",
+   "t": 1797587560,
+   "meta": {
+    "professor": "Safia Akhtar Kazmi",
+    "credit": "Prof. Safia Akhtar Kazmi"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem6/EEC3412_Dynamic-System-Analysis/Unit-2/Notes_State-Space-Representation-of-LTI-Systems.pdf",
+   "s": 137264,
+   "h": "bd365f5f6f0a8ac78fcd565b90c5c54c5763877e68bc3c384f011cec59632220",
+   "t": 1797587560,
+   "meta": {
+    "professor": "Safia Akhtar Kazmi",
+    "credit": "Prof. Safia Akhtar Kazmi"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem6/EEC3412_Dynamic-System-Analysis/Syllabus/EEC3410_Syllabus_Official_2.pdf",
+   "s": 532827,
+   "h": "20c35b086edeb8680a5653f160cd09a33842c70e04f47ce41f943079451b27f0",
+   "t": 1797587560,
+   "meta": {
+    "professor": "Safia Akhtar Kazmi",
+    "credit": "Prof. Safia Akhtar Kazmi"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem6/EEC3412_Dynamic-System-Analysis/Unit-3/Lecture-Slides_Time-Response-of-First-Order-Systems_2.pdf",
+   "s": 1239303,
+   "h": "a6e4cea314f44dd315d9281e3699046f8c7dac4ed5bae8f28bcf289295cb3f30",
+   "t": 1797587560,
+   "meta": {
+    "professor": "Safia Akhtar Kazmi",
+    "credit": "Prof. Safia Akhtar Kazmi"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem6/EEC3412_Dynamic-System-Analysis/Unit-3/Lecture-Slides_Time-Response-Analysis-of-Control-Systems.pdf",
+   "s": 1014628,
+   "h": "f6f546fae2fa102cb4154699892f021e66a437102d5032144f1448267e4f0771",
+   "t": 1797587560,
+   "meta": {
+    "professor": "Safia Akhtar Kazmi",
+    "credit": "Prof. Safia Akhtar Kazmi"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem6/EEC3412_Dynamic-System-Analysis/Unit-1/Lecture-Slides_Mathematical-Modelling_2.pdf",
+   "s": 1505503,
+   "h": "8ce36e653d0e757dc13fcc659350302ad5152fd4ce885abcf8f82a30defad07c",
+   "t": 1797587560,
+   "meta": {
+    "professor": "Safia Akhtar Kazmi",
+    "year": "2020-21",
+    "credit": "Prof. Safia Akhtar Kazmi"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem6/EEC3412_Dynamic-System-Analysis/Unit-2/Lecture-Slides_State-Space-Representation.pdf",
+   "s": 701932,
+   "h": "096ec16287203e84c4e039996ee88276f0e4e9a06d437c97634092c72c9a42d5",
+   "t": 1797587560,
+   "meta": {
+    "professor": "Safia Akhtar Kazmi",
+    "year": "2020-21",
+    "credit": "Prof. Safia Akhtar Kazmi"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem6/EEC3412_Dynamic-System-Analysis/Unit-1/Lecture-Slides_Transfer-Function-and-Stability-of-LTI-Systems_2.pdf",
+   "s": 332564,
+   "h": "af0f1a203f23d92f12c05d8f1bc100dccaadbc8de9dff6e1991eb25d6b629756",
+   "t": 1797587560,
+   "meta": {
+    "professor": "Safia Akhtar Kazmi",
+    "credit": "Prof. Safia Akhtar Kazmi"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem6/EEC3412_Dynamic-System-Analysis/Unit-1/Lecture-Slides_Introduction.pdf",
+   "meta": {
+    "credit": "Ali Imam, Prof. Safia Akhtar Kazmi",
+    "aka": [
+     "EEC3410 Unit 1 Introduction.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem6/EEC3412_Dynamic-System-Analysis/Unit-4/Lecture-Slides_Frequency-Response-Analysis.pdf",
+   "meta": {
+    "credit": "Ali Imam, Prof. Safia Akhtar Kazmi",
+    "aka": [
+     "Frequency response.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem6/EEC3412_Dynamic-System-Analysis/Unit-1/Lecture-Slides_Mathematical-Modelling-of-Electrical-Systems.pdf",
+   "meta": {
+    "credit": "Ali Imam, Prof. Safia Akhtar Kazmi",
+    "aka": [
+     "Modelling of electrical systems.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem6/EEC3412_Dynamic-System-Analysis/Unit-4/Lecture-Slides_Nyquist-Plot.pdf",
+   "meta": {
+    "credit": "Ali Imam, Prof. Safia Akhtar Kazmi",
+    "aka": [
+     "Nyquist plot.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem6/EEC3412_Dynamic-System-Analysis/Unit-4/Lecture-Slides_Nyquist-Stability-Criterion.pdf",
+   "meta": {
+    "credit": "Ali Imam, Prof. Safia Akhtar Kazmi",
+    "aka": [
+     "Nyquist stability criterion.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem6/EEC3412_Dynamic-System-Analysis/Unit-3/Lecture-Slides_Root-Locus-Technique.pdf",
+   "meta": {
+    "credit": "Ali Imam, Prof. Safia Akhtar Kazmi",
+    "aka": [
+     "Root locus technique.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem6/EEC3412_Dynamic-System-Analysis/Unit-3/Lecture-Slides_Routh-Hurwitz-Stability-Criterion.pdf",
+   "meta": {
+    "credit": "Ali Imam, Prof. Safia Akhtar Kazmi",
+    "aka": [
+     "Routh hurwitz stability criteria.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem6/EEC3412_Dynamic-System-Analysis/Unit-3/Lecture-Slides_Steady-State-Error.pdf",
+   "meta": {
+    "credit": "Ali Imam, Prof. Safia Akhtar Kazmi",
+    "aka": [
+     "Steady State Error.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem6/EEC3412_Dynamic-System-Analysis/Unit-3/Lecture-Slides_Time-Response-of-Second-Order-Systems.pdf",
+   "meta": {
+    "credit": "Ali Imam, Prof. Safia Akhtar Kazmi",
+    "aka": [
+     "Study material 8.pdf"
+    ]
+   }
+  }
+ ]
+}

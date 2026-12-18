@@ -1,0 +1,575 @@
+{
+ "id": "20261218-095901-amu-mechanical-engineering-prof-arshad-h",
+ "created": "2026-12-18T09:59:01+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Prof. Arshad Hussain Khan",
+  "note": "Study material that Prof. Arshad Hussain Khan (Department of Mechanical Engineering, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/1563077048_10055096.pdf, https://api.amu.ac.in/storage/file/study_material/2030652620_10055096.pdf, https://api.amu.ac.in/storage/file/study_material/1989569698_10055096.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Tech Mechanical Engineering (programme id btech-me, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); B.Tech Automobile Engineering (Electric & Hybrid Vehicles) (programme id btech-auto, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); B.E. Mechanical Engineering (Evening) (programme id be-me, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); M.Tech Machine Design (programme id mtech-md, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Robotics & Automation (programme id mtech-robo, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Thermal Engineering (programme id mtech-thermal, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Industrial & Production Engineering (programme id mtech-ipe, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Sem1/MEC6380_Advanced-Dynamics/Unit-1/Lecture-01_Overview-and-Introduction-to-Advanced-Dynamics.pdf",
+   "s": 495694,
+   "h": "bc0e8c8a6bebcf49f3c8337f40652410b223a14526be8dbd2da8f97ea9f89246",
+   "t": 1797587941,
+   "meta": {
+    "professor": "Arshad Hussain Khan",
+    "credit": "Prof. Arshad Hussain Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Sem1/MEC6380_Advanced-Dynamics/Unit-1/Lecture-02_Vibration-Analysis-and-Mathematical-Modelling.pdf",
+   "s": 1099202,
+   "h": "3f0811859b41ded7b0aa9274da099648a88573f58f3ef0accae5fabb6af20f5f",
+   "t": 1797587941,
+   "meta": {
+    "professor": "Arshad Hussain Khan",
+    "credit": "Prof. Arshad Hussain Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Sem1/MEC6380_Advanced-Dynamics/Unit-1/Lecture-03_Free-Vibration-of-Undamped-Single-DOF-System.pdf",
+   "s": 1668555,
+   "h": "7044754475c72795a85736062d66b356d61e1ec2887593123c3da062a4eb58bd",
+   "t": 1797587941,
+   "meta": {
+    "professor": "Arshad Hussain Khan",
+    "credit": "Prof. Arshad Hussain Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Sem1/MEC6380_Advanced-Dynamics/Unit-1/Lecture-04_Free-Damped-Vibration-and-Logarithmic-Decrement.pdf",
+   "s": 1076152,
+   "h": "8ee51bce6573cafeaacbe5e7fdd22f492b1711aeb5ae9de7db8608167edf0e41",
+   "t": 1797587941,
+   "meta": {
+    "professor": "Arshad Hussain Khan",
+    "credit": "Prof. Arshad Hussain Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Sem1/MEC6380_Advanced-Dynamics/Unit-1/Lecture-05_Forced-Vibration-of-Single-DOF-System.pdf",
+   "s": 672137,
+   "h": "af80b5e18cc4eb87a4a89dbb8af5adf91656fb9fdb115c873305fd38b7d6d8d4",
+   "t": 1797587941,
+   "meta": {
+    "professor": "Arshad Hussain Khan",
+    "credit": "Prof. Arshad Hussain Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Sem1/MEC6380_Advanced-Dynamics/Unit-1/Lecture-06_Forced-Vibration-under-General-Forcing-Function.pdf",
+   "s": 564412,
+   "h": "c53a1c4f5bf926720a0c7fa960d230445207ceabf0308388d36fcb19320d92f9",
+   "t": 1797587941,
+   "meta": {
+    "professor": "Arshad Hussain Khan",
+    "credit": "Prof. Arshad Hussain Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Sem1/MEC6380_Advanced-Dynamics/Unit-1/Lecture-01_Multi-DOF-System.pdf",
+   "s": 1134384,
+   "h": "90635a5e858af003ce39ed699b0cecf3acfb06fc95d0dd20f1cf58c4a7cfb9db",
+   "t": 1797587941,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Arshad Hussain Khan",
+    "year": "2025-26",
+    "credit": "Prof. Arshad Hussain Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE6370_Finite-Element-Methods/PYQs-and-Assignments/Z_Assignment-1_2021-22.pdf",
+   "s": 643022,
+   "h": "2d27bc9ad6f5079e08c3da5bb5f17e66744b58caecacf4f0c5a200f511f6d69c",
+   "t": 1797587941,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Arshad Hussain Khan",
+    "year": "2021-22",
+    "credit": "Prof. Arshad Hussain Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4112_Mechanical-Vibrations/PYQs-and-Assignments/Z_Assignment-1_2022-23.pdf",
+   "s": 155086,
+   "h": "226de3153cf803609cc9790dbf3f21c3b59ede3a15950b6c4ff9a2e3e8d5714b",
+   "t": 1797587941,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Arshad Hussain Khan",
+    "year": "2022-23",
+    "credit": "Prof. Arshad Hussain Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4112_Mechanical-Vibrations/PYQs-and-Assignments/Z_Assignment-1_2024-25.pdf",
+   "s": 140945,
+   "h": "81dfe76569a4997b21deaedd106a8730570eb464b5a4120aef78257dfff3f109",
+   "t": 1797587941,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Arshad Hussain Khan",
+    "year": "2024-25",
+    "credit": "Prof. Arshad Hussain Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem8/MEP4922-AEP4922_Project-Phase-II/Books-and-Resources/Z_Notice_BTech-Project-Report-Guidelines_2017-18_ME-491B.pdf",
+   "s": 144691,
+   "h": "3877cafa974f41f13b724bde7235eef5e25359507032b6194626eb1ea6748e8a",
+   "t": 1797587941,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Arshad Hussain Khan",
+    "year": "2017-18",
+    "credit": "Prof. Arshad Hussain Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4112_Mechanical-Vibrations/Books-and-Resources/CO-PO-PSO-Articulation-Matrix_MEC4110-ME411_Mechanical-Vibrations.pdf",
+   "s": 227176,
+   "h": "997e3b7ee97a7480a894bda2516682371f8873aff919b53b9d0c7bf34d8c7c2f",
+   "t": 1797587941,
+   "meta": {
+    "professor": "Arshad H Khan & Ahmad Ali Khan",
+    "year": "2024-25",
+    "credit": "Prof. Arshad Hussain Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE6370_Finite-Element-Methods/Unit-2/Lecture-Slides_One-Dimensional-Frame-Element.pdf",
+   "s": 786718,
+   "h": "579051432285e6f1718cbb0d4a0b77668e8e468571bd768959a5729d6a67bf5f",
+   "t": 1797587941,
+   "meta": {
+    "professor": "Arshad Hussain Khan",
+    "credit": "Prof. Arshad Hussain Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE6370_Finite-Element-Methods/Unit-4/Lecture-Slides_2D-Finite-Element-Analysis.pdf",
+   "s": 1088437,
+   "h": "772ba215c31ca23462cbe04911168f00b2e5ed34c4145bca444307bba01da8f2",
+   "t": 1797587941,
+   "meta": {
+    "professor": "Arshad Hussain Khan",
+    "credit": "Prof. Arshad Hussain Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE6370_Finite-Element-Methods/Unit-2/Class-Notes_One-Dimensional-FEM.pdf",
+   "s": 10351967,
+   "h": "cd1bb17eaeb9c95e244369efdbac1d120e497e89eac9c1c248153c1b3e42e047",
+   "t": 1797587941,
+   "meta": {
+    "credit": "Prof. Arshad Hussain Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE6370_Finite-Element-Methods/Unit-1/Lecture-01_Introduction-to-FEM.pdf",
+   "s": 499431,
+   "h": "cbbc652785efea6d0b0b487d6dc0e151988a153d63de1abbf42f0b8b7eb54780",
+   "t": 1797587941,
+   "meta": {
+    "professor": "Arshad Hussain Khan",
+    "credit": "Prof. Arshad Hussain Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE6370_Finite-Element-Methods/Unit-2/Lecture-Slides_One-Dimensional-Beam-Element.pdf",
+   "s": 2862543,
+   "h": "4b45af96f63d50b058c39fc94284b3cf2f9035e258a953bedff02b011910fb36",
+   "t": 1797587941,
+   "meta": {
+    "professor": "Arshad Hussain Khan",
+    "credit": "Prof. Arshad Hussain Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE6370_Finite-Element-Methods/Unit-1/Lecture-02_Approximate-Analytical-Solutions.pdf",
+   "s": 910907,
+   "h": "548c265a219f8d9ca83eef136261c4b3b019354f4913e2aa61b96bfd1c2760b9",
+   "t": 1797587941,
+   "meta": {
+    "professor": "Arshad Hussain Khan",
+    "credit": "Prof. Arshad Hussain Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE6370_Finite-Element-Methods/Unit-1/Lecture-03_Rayleigh-Ritz-and-Weighted-Residual-Formulation.pdf",
+   "s": 997166,
+   "h": "03ddb0cb4f8bdc36d51a27e324bbeb9d4ddb937781ea52501b9abbfb1e4284fe",
+   "t": 1797587941,
+   "meta": {
+    "professor": "Arshad Hussain Khan",
+    "credit": "Prof. Arshad Hussain Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE6370_Finite-Element-Methods/Unit-1/Lecture-04_Essential-and-Natural-Boundary-Conditions.pdf",
+   "s": 3106888,
+   "h": "03f28a0bc686d72b27f0944d668a6a289586f87edf1f82fb5062d263a1eec223",
+   "t": 1797587941,
+   "meta": {
+    "professor": "Arshad Hussain Khan",
+    "credit": "Prof. Arshad Hussain Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE6370_Finite-Element-Methods/Unit-1/Lecture-05_Integral-Function.pdf",
+   "s": 1288329,
+   "h": "c02814df2a159858e36b5f266e0ae67bc1e3a18734bd8c80c0f044b7d01f7020",
+   "t": 1797587941,
+   "meta": {
+    "professor": "Arshad Hussain Khan",
+    "credit": "Prof. Arshad Hussain Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE6370_Finite-Element-Methods/Unit-1/Lecture-Slides_One-Dimensional-Element.pdf",
+   "s": 595386,
+   "h": "8ba6891c351a43023bf223cb0ca6d7764eec620bd4252ac0ee770fbb45976d04",
+   "t": 1797587941,
+   "meta": {
+    "professor": "Arshad Hussain Khan",
+    "credit": "Prof. Arshad Hussain Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4112_Mechanical-Vibrations/Unit-1/Lecture-09_Problems-on-Single-DOF-Systems.pdf",
+   "s": 460484,
+   "h": "61f5dd84e8e88e98bd6716f409397b0dea2b131be13b9dda98bd8bff9cb6032d",
+   "t": 1797587941,
+   "meta": {
+    "professor": "Arshad Hussain Khan",
+    "credit": "Prof. Arshad Hussain Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4112_Mechanical-Vibrations/Syllabus/MEC4110-ME411_Syllabus.pdf",
+   "s": 248906,
+   "h": "1b055696a4ba192ee7fcb0f96172bd5bcdd4c5c7f2d5727043f649db7691b01b",
+   "t": 1797587941,
+   "meta": {
+    "professor": "Arshad Hussain Khan",
+    "credit": "Prof. Arshad Hussain Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4112_Mechanical-Vibrations/Unit-4/Z_Tutorial_2022-23_Unit-4_Approximate-Methods-Multi-DOF-and-Continuous-Systems.pdf",
+   "s": 380149,
+   "h": "0a8b669dcd789b1b0fea3a27bffad1a2a3bbfbfa50b70ffae2a5b063d52ce4c7",
+   "t": 1797587941,
+   "meta": {
+    "author": "Shaukat",
+    "year": "2022-23",
+    "credit": "Prof. Arshad Hussain Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4112_Mechanical-Vibrations/Unit-1/Lecture-Slides_Unit-1_Mass-Damping-Elements.pdf",
+   "s": 800379,
+   "h": "0288e5b9523581c0a2b3219b4558296f3e7121469ea0dbdb40935ea5bbac916f",
+   "t": 1797587941,
+   "meta": {
+    "professor": "Arshad Hussain Khan",
+    "credit": "Prof. Arshad Hussain Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4112_Mechanical-Vibrations/Unit-3/Lecture-Slides_Unit-3_Two-Degree-of-Freedom-Systems.pdf",
+   "s": 1058902,
+   "h": "5bdf4dba6a796d8766e8d97a5e8ec8d5c84d275a73b97def22f965c96d6a4420",
+   "t": 1797587941,
+   "meta": {
+    "professor": "Arshad Hussain Khan",
+    "credit": "Prof. Arshad Hussain Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4112_Mechanical-Vibrations/Unit-3/Lecture-Slides_Unit-3_Eigen-Value-Problem-Multi-DOF-Systems.pdf",
+   "s": 683452,
+   "h": "fff865395f53a1f0be569aea8fc2ae88ea166c6e0f26aa4980a14ef78bcc6444",
+   "t": 1797587941,
+   "meta": {
+    "professor": "Arshad Hussain Khan",
+    "credit": "Prof. Arshad Hussain Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4112_Mechanical-Vibrations/Unit-3/Lecture-Slides_Unit-3_Part-2_Two-DOF-Systems.pdf",
+   "s": 1681283,
+   "h": "d871028053bb5ccec549f50fca19970c344550e30dc8fdf57e6edfbf9848ce77",
+   "t": 1797587941,
+   "meta": {
+    "source": "AMU website (official), faculty profile of Prof. Arshad Huss",
+    "professor": "Arshad Hussain Khan",
+    "year": "2023-24",
+    "credit": "Prof. Arshad Hussain Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4112_Mechanical-Vibrations/Unit-3/Lecture-Slides_Unit-3_Part-3_Two-DOF-Systems.pdf",
+   "s": 1681196,
+   "h": "db6d12ae643951be754c5b5434689e1f41f9e7bce3c5e7544efe13135e60fea1",
+   "t": 1797587941,
+   "meta": {
+    "source": "AMU website (official), faculty profile of Prof. Arshad Huss",
+    "professor": "Arshad Hussain Khan",
+    "year": "2023-24",
+    "credit": "Prof. Arshad Hussain Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4112_Mechanical-Vibrations/Unit-2/Lecture-Slides_Unit-2_Part-1_Forced-Vibration.pdf",
+   "s": 876161,
+   "h": "b3b5befdefd335d524d5d3e01c44139f0ca0fe5cff7bdd2e3fa9873af14b921e",
+   "t": 1797587941,
+   "meta": {
+    "source": "AMU website (official), faculty profile of Prof. Arshad Huss",
+    "professor": "Arshad Hussain Khan",
+    "year": "2023-24",
+    "credit": "Prof. Arshad Hussain Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4112_Mechanical-Vibrations/Unit-2/Lecture-Slides_Unit-2_Part-2_Base-Excitation.pdf",
+   "s": 715936,
+   "h": "58d122be9440e77bc378c7f874a361054bb90a5985976acae8e650586e439e9f",
+   "t": 1797587941,
+   "meta": {
+    "source": "AMU website (official), faculty profile of Prof. Arshad Huss",
+    "professor": "Arshad Hussain Khan",
+    "year": "2023-24",
+    "credit": "Prof. Arshad Hussain Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4112_Mechanical-Vibrations/Unit-2/Lecture-Slides_Unit-2_Part-3_Forced-Vibration-Problems.pdf",
+   "s": 844488,
+   "h": "67f01159587deaea1d21d7a9c8d5e34f42f862a87d15b9886fba2532f8175c1b",
+   "t": 1797587941,
+   "meta": {
+    "source": "AMU website (official), faculty profile of Prof. Arshad Huss",
+    "professor": "Arshad Hussain Khan",
+    "year": "2023-24",
+    "credit": "Prof. Arshad Hussain Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4112_Mechanical-Vibrations/Unit-4/Lecture-Slides_Unit-4_Approximate-Methods-and-Continuous-Systems.pdf",
+   "s": 495113,
+   "h": "e530c52893b5e3a87f5d7bef24e08934718f5858df816d6858a12e58672c57d9",
+   "t": 1797587941,
+   "meta": {
+    "source": "AMU website (official), faculty profile of Prof. Arshad Huss",
+    "professor": "Arshad Hussain Khan",
+    "year": "2023-24",
+    "credit": "Prof. Arshad Hussain Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4112_Mechanical-Vibrations/Unit-4/Lecture-02_Holzers-Method.pdf",
+   "s": 506379,
+   "h": "1332c75cfeb411b50372ac2c9e499dbd4fb7dcc8aedaae9c31b13f12c8b5a6da",
+   "t": 1797587941,
+   "meta": {
+    "professor": "Arshad Hussain Khan",
+    "credit": "Prof. Arshad Hussain Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4112_Mechanical-Vibrations/Unit-4/Lecture-04_Rayleighs-Method.pdf",
+   "s": 408653,
+   "h": "95340908c97ae038817fe86fc61b3196e64385d1f015210e30369e45f16865e6",
+   "t": 1797587941,
+   "meta": {
+    "professor": "Arshad Hussain Khan",
+    "credit": "Prof. Arshad Hussain Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4112_Mechanical-Vibrations/Unit-4/Lecture-05_Continuous-Systems.pdf",
+   "s": 454842,
+   "h": "d68ce55e4f5f1b98f0dbe2d0d42cac8d17b3940231c7ba632d687ee4e43d1ec4",
+   "t": 1797587941,
+   "meta": {
+    "professor": "Arshad Hussain Khan",
+    "credit": "Prof. Arshad Hussain Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4112_Mechanical-Vibrations/Unit-4/Lecture-06_Longitudinal-Vibration-of-a-Bar.pdf",
+   "s": 460896,
+   "h": "5790eef61254c3f830c5c29c9012f3c47344d261188d2f69f4c4e185f951c6a2",
+   "t": 1797587941,
+   "meta": {
+    "professor": "Arshad Hussain Khan",
+    "credit": "Prof. Arshad Hussain Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4112_Mechanical-Vibrations/Unit-4/Lecture-07_Torsional-Vibration-of-a-Shaft.pdf",
+   "s": 645905,
+   "h": "b7477da025894a00fb05e423421ddf3cf30e443c9e3cf1508198ed088c2c3172",
+   "t": 1797587941,
+   "meta": {
+    "professor": "Arshad Hussain Khan",
+    "credit": "Prof. Arshad Hussain Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4112_Mechanical-Vibrations/Unit-4/Lecture-03_Dunkerleys-Formula.pdf",
+   "s": 578181,
+   "h": "137b2823e94925d1e9ea9dde0e6cf2f0f5bfaddd74cf8e415e3fd02f2605bfbd",
+   "t": 1797587941,
+   "meta": {
+    "professor": "Arshad Hussain Khan",
+    "credit": "Prof. Arshad Hussain Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4112_Mechanical-Vibrations/Unit-1/Lecture-01_Introduction-and-Degrees-of-Freedom.pdf",
+   "s": 450085,
+   "h": "4049db049f07ccd270e1360ce1c477d2cf7e94d90a79e55d8df6d862d0111200",
+   "t": 1797587941,
+   "meta": {
+    "professor": "Arshad Hussain Khan",
+    "credit": "Prof. Arshad Hussain Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4112_Mechanical-Vibrations/Unit-1/Lecture-04_Harmonic-Analysis-and-Fourier-Series.pdf",
+   "s": 806876,
+   "h": "38644f2990ce7d98765b0f0a3ffafd0687febbf400ad375f94089fd10ae6f07f",
+   "t": 1797587941,
+   "meta": {
+    "professor": "Arshad Hussain Khan",
+    "credit": "Prof. Arshad Hussain Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4112_Mechanical-Vibrations/Unit-1/Lecture-05_Free-Undamped-Vibration.pdf",
+   "s": 2060493,
+   "h": "d8bf6013b52762d66e5f9211849d6b376706e8926365709bb44f8453c5b277ed",
+   "t": 1797587941,
+   "meta": {
+    "professor": "Arshad Hussain Khan",
+    "credit": "Prof. Arshad Hussain Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4112_Mechanical-Vibrations/Unit-1/Lecture-06_Viscous-Damping.pdf",
+   "s": 957832,
+   "h": "0840e32ab925c5fc82e2c72754bf5fc7347b3113467848782b1f9132883441cd",
+   "t": 1797587941,
+   "meta": {
+    "professor": "Arshad Hussain Khan",
+    "credit": "Prof. Arshad Hussain Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4112_Mechanical-Vibrations/Unit-1/Lecture-07_Logarithmic-Decrement-and-Coulomb-Damping.pdf",
+   "s": 720453,
+   "h": "a61d47faee668d020674d8ad222b3f5869e4f59a41437aaee907e2086b9c7c69",
+   "t": 1797587941,
+   "meta": {
+    "professor": "Arshad Hussain Khan",
+    "credit": "Prof. Arshad Hussain Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4112_Mechanical-Vibrations/Unit-1/Lecture-08_Problems-on-Viscous-Damping.pdf",
+   "s": 1040742,
+   "h": "d382fba050f6c70812dbb5eb3a950951955134c7341c39fdf286613a01316f44",
+   "t": 1797587941,
+   "meta": {
+    "professor": "Arshad Hussain Khan",
+    "credit": "Prof. Arshad Hussain Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4112_Mechanical-Vibrations/PYQs-and-Assignments/Z_Tutorial-1_2022-23_Unit-1.pdf",
+   "s": 479106,
+   "h": "36b8a4297b94468711942c6c92573691701a0628f49d7faa4b41bd4ac44a1fe1",
+   "t": 1797587941,
+   "meta": {
+    "professor": "Arshad Hussain Khan",
+    "year": "2022-23",
+    "credit": "Prof. Arshad Hussain Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4112_Mechanical-Vibrations/Unit-3/Lecture-Slides_Unit-3_Part-4_Coordinate-Coupling-and-MDOF-Systems.pdf",
+   "s": 986116,
+   "h": "7363fd94863f2dbb1ba0819ee7feccb8cd7321e73d31d9431a64f88fdb9c59ab",
+   "t": 1797587941,
+   "meta": {
+    "professor": "Arshad Hussain Khan",
+    "credit": "Prof. Arshad Hussain Khan"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4112_Mechanical-Vibrations/Unit-1/Lecture-Slides_Unit-1_Introduction-to-Mechanical-Vibrations.pdf",
+   "meta": {
+    "credit": "Md Yousuf, Prof. Arshad Hussain Khan",
+    "aka": [
+     "Vibration Unit !_Part 2.pdf"
+    ]
+   }
+  }
+ ]
+}

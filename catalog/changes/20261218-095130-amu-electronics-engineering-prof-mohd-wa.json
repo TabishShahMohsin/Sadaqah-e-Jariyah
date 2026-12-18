@@ -1,0 +1,104 @@
+{
+ "id": "20261218-095130-amu-electronics-engineering-prof-mohd-wa",
+ "created": "2026-12-18T09:51:30+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Prof. Mohd Wajid",
+  "note": "Study material that Prof. Mohd Wajid (Department of Electronics Engineering, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/100008148.pdf, https://api.amu.ac.in/storage/file/study_material/5840.pdf, https://api.amu.ac.in/storage/file/study_material/1066.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Tech Electronics & Communication Engineering (programme id btech-ece, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering, 6 semesters); B.Tech VLSI Design & Technology (programme id btech-vlsi, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering, 6 semesters); M.Tech Electronic Circuits and Systems Design (programme id mtech-ecsd, folder Faculty-of-Engineering-and-Technology/MTech/Electronics-Engineering, 4 semesters); M.Tech VLSI and Embedded Systems (programme id mtech-vlsi, folder Faculty-of-Engineering-and-Technology/MTech/Electronics-Engineering, 4 semesters); M.Tech Wireless Networks (programme id mtech-wn, folder Faculty-of-Engineering-and-Technology/MTech/Electronics-Engineering, 4 semesters); M.Tech Communication and Signal Processing (programme id mtech-csp, folder Faculty-of-Engineering-and-Technology/MTech/Electronics-Engineering, 4 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering/Sem3/ELC2112_Electronic-Devices-and-Circuits/Unit-3/Lecture-Slides_Biasing-in-MOS-Amplifier-Circuits.pdf",
+   "s": 462573,
+   "h": "8574b225124368b19a7ca8a93c57be490837b3d79ef9ff577801d54c83892bb8",
+   "t": 1797587490,
+   "meta": {
+    "professor": "Mohd Wajid",
+    "credit": "Prof. Mohd Wajid"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering/Sem3/ELC2112_Electronic-Devices-and-Circuits/Unit-1/Lecture-Slides_Diode-Clipper-Circuits.pdf",
+   "s": 2853362,
+   "h": "6e6edb569d06bed0f1aef78f42da2e90e0fef690d55e45865080f2bb688a2802",
+   "t": 1797587490,
+   "meta": {
+    "professor": "Mohd Wajid",
+    "credit": "Prof. Mohd Wajid"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering/Sem3/ELC2112_Electronic-Devices-and-Circuits/Unit-1/Lecture-Slides_Diode-Circuits.pdf",
+   "s": 1135922,
+   "h": "0f3919116ff2aa3adea6be711296109b585b10a05f35042408923a6944b4c20c",
+   "t": 1797587490,
+   "meta": {
+    "professor": "Mohd Wajid",
+    "credit": "Prof. Mohd Wajid"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering/Sem3/ELC2112_Electronic-Devices-and-Circuits/Unit-1/Lecture-Slides_Diode-Rectifiers.pdf",
+   "s": 1361284,
+   "h": "7b02164798f4defe05de5b04ff0898e4df66fe4f0f9dc1a08abebfc1fd521c7d",
+   "t": 1797587490,
+   "meta": {
+    "professor": "Mohd Wajid",
+    "credit": "Prof. Mohd Wajid"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering/Sem3/ELC2112_Electronic-Devices-and-Circuits/Syllabus/EL-211_Syllabus_2013-14.pdf",
+   "s": 59961,
+   "h": "ed55c5979e8a45acfeda056c9b77153a1f5a0afecc64d0efd07af4f14673c6a3",
+   "t": 1797587490,
+   "meta": {
+    "year": "2013-14",
+    "credit": "Prof. Mohd Wajid"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering/Sem6/ELC3432_Digital-Signal-Processing/PYQs-and-Assignments/Z_Assignment-1_2017-18_MATLAB-Exercises.pdf",
+   "s": 258613,
+   "h": "3af56d1c1cc32c20a81a21e71557d257ad2ea2d19721bef111629ce489f8c055",
+   "t": 1797587490,
+   "meta": {
+    "professor": "Mohd Wajid",
+    "year": "2017-18",
+    "credit": "Prof. Mohd Wajid"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering/Sem4/ELC2952_Digital-Electronics-Lab/Manuals/ELC2920_Lab-Manual.pdf",
+   "s": 2077227,
+   "h": "23f9b311d7a3d1bce90974c7784f006dbfa7109016b2a35e5d12a7d3d034451a",
+   "t": 1797587490,
+   "meta": {
+    "author": "Javed Arif",
+    "professor": "Mohd Wajid",
+    "credit": "Prof. Mohd Wajid"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering/Sem3/ELC2412_Signals-and-Systems/PYQs-and-Assignments/Z_Assignment-1_2019-20.pdf",
+   "s": 64708,
+   "h": "ed5a2a9c6fca6ab30dc94e32b6c448c9b461ba89530e522b9ee272583c89afb3",
+   "t": 1797587490,
+   "meta": {
+    "professor": "Mohd Wajid",
+    "year": "2019-20",
+    "credit": "Prof. Mohd Wajid"
+   }
+  }
+ ]
+}

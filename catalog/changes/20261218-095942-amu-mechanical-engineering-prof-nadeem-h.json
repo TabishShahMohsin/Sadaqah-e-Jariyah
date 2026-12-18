@@ -1,0 +1,116 @@
+{
+ "id": "20261218-095942-amu-mechanical-engineering-prof-nadeem-h",
+ "created": "2026-12-18T09:59:42+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Prof. Nadeem Hasan",
+  "note": "Study material that Prof. Nadeem Hasan (Department of Mechanical Engineering, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/3908.pdf, https://api.amu.ac.in/storage/file/study_material/2931.pdf, https://api.amu.ac.in/storage/file/study_material/2520.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Tech Mechanical Engineering (programme id btech-me, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); B.Tech Automobile Engineering (Electric & Hybrid Vehicles) (programme id btech-auto, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); B.E. Mechanical Engineering (Evening) (programme id be-me, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); M.Tech Machine Design (programme id mtech-md, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Robotics & Automation (programme id mtech-robo, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Thermal Engineering (programme id mtech-thermal, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Industrial & Production Engineering (programme id mtech-ipe, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem5/MEC3312_Fluid-Mechanics-II/Unit-1/Lecture-Slides_Algebra-and-Calculus-of-Vector-and-Tensor-Functions.pdf",
+   "s": 137584,
+   "h": "1cf46c29a6da9678a0b3eedb0dcb77cb3208520bdc86e791458e7eb34cf493bf",
+   "t": 1797587982,
+   "meta": {
+    "professor": "Prof. Nadeem Hasan",
+    "credit": "Prof. Nadeem Hasan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Sem1/MEC6941_Simulation-Lab/Manuals/ME695_Lab-Manual_Simulation-Lab.pdf",
+   "s": 8271033,
+   "h": "de48aadcaef20fd90631dea2be21cdb367c4764c424ea0beb11a6a391ea2741b",
+   "t": 1797587982,
+   "meta": {
+    "source": "AMU website (official faculty profile)",
+    "professor": "Dr. Syed Fahad Anwer",
+    "credit": "Prof. Nadeem Hasan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Sem1/MEC6941_Simulation-Lab/Syllabus/ME695_Teaching-Schedule.pdf",
+   "s": 34762,
+   "h": "35d24d8ffa40af50cfb3214adf4d46796b78b8dd68776bb5774caeefe7758787",
+   "t": 1797587982,
+   "meta": {
+    "source": "AMU website (official faculty profile)",
+    "professor": "Prof. Nadeem Hasan",
+    "credit": "Prof. Nadeem Hasan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem3/MEC2312_Fluid-Mechanics-I/PYQs-and-Assignments/Z_Tutorial-1_Flow-Kinematics.pdf",
+   "s": 161834,
+   "h": "685181eb08dc37068330e71d10bc0787622da048ca3dfe225779bb675fa9c042",
+   "t": 1797587982,
+   "meta": {
+    "source": "AMU website (official faculty profile)",
+    "professor": "Prof. Nadeem Hasan",
+    "credit": "Prof. Nadeem Hasan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem5/MEC3312_Fluid-Mechanics-II/PYQs-and-Assignments/Z_Tutorial-4_2017-18_ME332_Boundary-Layers.pdf",
+   "s": 158737,
+   "h": "d0a63a1df9034d64b9eabddf201835213a92dd882c578dea488b5125d388de65",
+   "t": 1797587982,
+   "meta": {
+    "source": "AMU website (official faculty profile)",
+    "professor": "Prof. Nadeem Hasan",
+    "year": "2017-18",
+    "credit": "Prof. Nadeem Hasan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Sem1/MEC6451_Advanced-Fluid-Dynamics/Complete-Notes/Class-Notes_Stokes-Problems.pdf",
+   "s": 2460605,
+   "h": "d178dc70a238c144b0a0baee0e7c445257f2e51fd9e289f7d487b2cfa7c96c8b",
+   "t": 1797587982,
+   "meta": {
+    "author": "Arshad Bhai",
+    "professor": "Prof. Nadeem Hasan",
+    "credit": "Prof. Nadeem Hasan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Sem1/MEC6451_Advanced-Fluid-Dynamics/Complete-Notes/Lecture-Slides_Computing-of-Compressible-Flows.pdf",
+   "s": 109742,
+   "h": "61c27ae966e7dec34b3b50522f07fa24c4d3d74c15bdefe903e72f0a61a66b9a",
+   "t": 1797587982,
+   "meta": {
+    "professor": "Prof. Nadeem Hasan",
+    "credit": "Prof. Nadeem Hasan"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem5/MEC3312_Fluid-Mechanics-II/PYQs-and-Assignments/Z_Tutorial-2_ME332.pdf",
+   "meta": {
+    "credit": "Farhan Baig, Prof. Nadeem Hasan",
+    "aka": [
+     "Problem_sheet_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem5/MEC3312_Fluid-Mechanics-II/PYQs-and-Assignments/Z_Tutorial-3_ME332.pdf",
+   "meta": {
+    "credit": "Farhan Baig, Prof. Nadeem Hasan",
+    "aka": [
+     "Problem_sheet_3.pdf"
+    ]
+   }
+  }
+ ]
+}

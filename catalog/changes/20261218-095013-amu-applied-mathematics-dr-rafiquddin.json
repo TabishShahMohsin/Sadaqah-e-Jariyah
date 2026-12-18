@@ -1,0 +1,132 @@
+{
+ "id": "20261218-095013-amu-applied-mathematics-dr-rafiquddin",
+ "created": "2026-12-18T09:50:13+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Rafiquddin",
+  "note": "Study material that Dr. Rafiquddin (Department of Applied Mathematics, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/8319.pdf, https://api.amu.ac.in/storage/file/study_material/99995810.pdf, https://api.amu.ac.in/storage/file/study_material/99995707.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: none of its own (see below). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. This is a service department: it teaches its courses (codes like AMS/APS/ACS, older AM/AP/AC) to every engineering branch, so those courses sit inside each branch's folder, in First-Year-Common or in Shared-Courses. Place a file in the course its code or label names, in the branch it names; when the same paper is taught to several branches under one code, use that code's course. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/AMS1122_Higher-Mathematics-II/PYQs-and-Assignments/Z_Tutorial_AM-112_2.pdf",
+   "s": 107273,
+   "h": "da74c03549d6407a042d7496d53408fe690d94e53454d36b9ad39690dc49322a",
+   "t": 1797587413,
+   "meta": {
+    "source": "amu.ac.in faculty profile",
+    "professor": "Dr. Rafiquddin",
+    "credit": "Dr. Rafiquddin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/AMS1122_Higher-Mathematics-II/Unit-3/Class-Notes_Inverse-Laplace-Transforms_2020-21.pdf",
+   "s": 1467044,
+   "h": "d40ca09a82e4aa5d97fc08170cf5214800ad961e77065cc01ca6f3ce66fe77d8",
+   "t": 1797587413,
+   "meta": {
+    "source": "amu.ac.in faculty profile",
+    "professor": "Dr. Rafiquddin",
+    "credit": "Dr. Rafiquddin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/AMS1122_Higher-Mathematics-II/Unit-3/Class-Notes_Laplace-Transformation_2020-21.pdf",
+   "s": 1851882,
+   "h": "0e8ec88623d009d58ea757139b8c00302de0bfa3205e2a8e17f67af40810d543",
+   "t": 1797587413,
+   "meta": {
+    "source": "amu.ac.in faculty profile",
+    "professor": "Dr. Rafiquddin",
+    "credit": "Dr. Rafiquddin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/AMS1122_Higher-Mathematics-II/Unit-3/Class-Notes_Laplace-Transform-of-Periodic-Functions_2020-21.pdf",
+   "s": 1651023,
+   "h": "9371de86700e84fde9bacd394fec14dd29fef5f652bdbbb9094685705622a668",
+   "t": 1797587413,
+   "meta": {
+    "source": "amu.ac.in faculty profile",
+    "professor": "Dr. Rafiquddin",
+    "credit": "Dr. Rafiquddin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/AMS1122_Higher-Mathematics-II/Unit-3/Class-Notes_Application-of-Laplace-Transform-to-Differential-Equations_2020-21.pdf",
+   "s": 3224905,
+   "h": "18cd26a9d534d46cb28dda6cea361976bb674f735071c5b448bc90d87eb1de1a",
+   "t": 1797587413,
+   "meta": {
+    "source": "amu.ac.in faculty profile",
+    "professor": "Dr. Rafiquddin",
+    "credit": "Dr. Rafiquddin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/AMS1122_Higher-Mathematics-II/PYQs-and-Assignments/Mid-Sem-1_2019-20_AMS1120_Unit-2.pdf",
+   "s": 200504,
+   "h": "09a9ab0822895ff8acc68f8296f4ff0728f1de3ae56e6f820ffcd5441bf7a0c9",
+   "t": 1797587413,
+   "meta": {
+    "source": "amu.ac.in faculty profile",
+    "professor": "Dr. Rafiquddin",
+    "year": "2019-20",
+    "credit": "Dr. Rafiquddin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/AMS1122_Higher-Mathematics-II/PYQs-and-Assignments/Z_Assignment_2020-21_AM-112.pdf",
+   "s": 1088341,
+   "h": "720724da8b2d7d84967ddbcb725f0231274752e1748165cc4c455f7f774d0b25",
+   "t": 1797587413,
+   "meta": {
+    "professor": "Dr. Rafiquddin",
+    "year": "2020-21",
+    "credit": "Dr. Rafiquddin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/AMS1122_Higher-Mathematics-II/PYQs-and-Assignments/Z_Assignment_AMS1120_Mathematics-II.pdf",
+   "s": 627917,
+   "h": "c5062d0cf0433082bb80d1e339618bc913e59e5132ee1a6fb2c81669b2510aea",
+   "t": 1797587413,
+   "meta": {
+    "professor": "Dr. Rafiquddin",
+    "credit": "Dr. Rafiquddin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/AMS1122_Higher-Mathematics-II/PYQs-and-Assignments/Z_Assignment_AM-112_Home-Assignment.pdf",
+   "s": 560692,
+   "h": "4a5c8b8b67cde081bc1b20a26eafefbbe7e58672aa501e2c600b515322f81fe0",
+   "t": 1797587413,
+   "meta": {
+    "professor": "Dr. Rafiquddin",
+    "credit": "Dr. Rafiquddin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/AMS1122_Higher-Mathematics-II/Syllabus/AM-112_Old-Syllabus_2013-14.pdf",
+   "s": 286004,
+   "h": "557d2e1df74a9b0dcf2764f08a148bc74f8e368f77e0d924fe7bb57f4743df56",
+   "t": 1797587413,
+   "meta": {
+    "professor": "Dr. Rafiquddin",
+    "year": "2013-14",
+    "credit": "Dr. Rafiquddin"
+   }
+  }
+ ]
+}

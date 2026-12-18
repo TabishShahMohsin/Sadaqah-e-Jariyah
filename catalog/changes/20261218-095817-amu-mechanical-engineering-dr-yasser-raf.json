@@ -1,0 +1,391 @@
+{
+ "id": "20261218-095817-amu-mechanical-engineering-dr-yasser-raf",
+ "created": "2026-12-18T09:58:17+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Yasser Rafat",
+  "note": "Study material that Dr. Yasser Rafat (Department of Mechanical Engineering, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/99992437.pdf, https://api.amu.ac.in/storage/file/study_material/99992844.pdf, https://api.amu.ac.in/storage/file/study_material/99992845.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Tech Mechanical Engineering (programme id btech-me, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); B.Tech Automobile Engineering (Electric & Hybrid Vehicles) (programme id btech-auto, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); B.E. Mechanical Engineering (Evening) (programme id be-me, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); M.Tech Machine Design (programme id mtech-md, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Robotics & Automation (programme id mtech-robo, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Thermal Engineering (programme id mtech-thermal, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Industrial & Production Engineering (programme id mtech-ipe, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEO7100_Instrumentation-and-Automatic-Control-Systems/Complete-Notes/Lecture-Slides_Instrumentation.pdf",
+   "s": 265861,
+   "h": "087526f2860c19498e950ed919bf1bfc712f323978c1b39a308b0d964fe6c9fe",
+   "t": 1797587897,
+   "meta": {
+    "professor": "Yasser Rafat",
+    "credit": "Dr. Yasser Rafat"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEO7100_Instrumentation-and-Automatic-Control-Systems/Complete-Notes/Lecture-Slides_Static-Characteristics-of-Instruments.pdf",
+   "s": 512275,
+   "h": "1977f85cf88d9230e1aba6fc0c386d7169a4f3dcb5417b26b96d49a9b9838031",
+   "t": 1797587897,
+   "meta": {
+    "professor": "Yasser Rafat",
+    "credit": "Dr. Yasser Rafat"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEO7100_Instrumentation-and-Automatic-Control-Systems/Complete-Notes/Lecture-Slides_Dynamic-Characteristics-of-Instruments.pdf",
+   "s": 393299,
+   "h": "49e586082af9d07d2eace5a7d7a0b2d2f63c483f4f3d7e17e31a08a3b7663716",
+   "t": 1797587897,
+   "meta": {
+    "professor": "Yasser Rafat",
+    "credit": "Dr. Yasser Rafat"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEO7100_Instrumentation-and-Automatic-Control-Systems/Complete-Notes/Lecture-Slides_Noise-in-Measurement-Systems.pdf",
+   "s": 359631,
+   "h": "cb1f2cd60feadfe5da3ac8491f0eb5ea50cc825818cbcdf57cf07a1b429111b8",
+   "t": 1797587897,
+   "meta": {
+    "professor": "Yasser Rafat",
+    "credit": "Dr. Yasser Rafat"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEO7100_Instrumentation-and-Automatic-Control-Systems/Complete-Notes/Lecture-Slides_Reliability-in-Measurement-Systems.pdf",
+   "s": 244937,
+   "h": "39a734370eff44b9d006edd82026b2a1929b41cb8b5040b68a8104e1dbc67f49",
+   "t": 1797587897,
+   "meta": {
+    "professor": "Yasser Rafat",
+    "credit": "Dr. Yasser Rafat"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEO7100_Instrumentation-and-Automatic-Control-Systems/Complete-Notes/Lecture-Slides_Sensing-Elements.pdf",
+   "s": 248123,
+   "h": "72dd2cb33ec3efd18ef464033edee9304f91f8ceb53d7dfe420c7d3967969a82",
+   "t": 1797587897,
+   "meta": {
+    "professor": "Yasser Rafat",
+    "credit": "Dr. Yasser Rafat"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEO7100_Instrumentation-and-Automatic-Control-Systems/Complete-Notes/Lecture-Slides_Experimental-Data-Errors-and-Uncertainty-Analysis.pdf",
+   "s": 886576,
+   "h": "52fb69323c40debdc6e375d8db001b6281e3b471c749c0034b261ffb66cee83c",
+   "t": 1797587897,
+   "meta": {
+    "professor": "Yasser Rafat",
+    "credit": "Dr. Yasser Rafat"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEO7100_Instrumentation-and-Automatic-Control-Systems/Complete-Notes/Lecture-Slides_Measurement-Uncertainty.pdf",
+   "s": 147042,
+   "h": "c5076094b0098c773fee355e88838222f6f0de214cf1ab76626b7c4927a09297",
+   "t": 1797587897,
+   "meta": {
+    "professor": "Yasser Rafat",
+    "credit": "Dr. Yasser Rafat"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem3/MEC2312_Fluid-Mechanics-I/Syllabus/MEC2310_Syllabus.pdf",
+   "s": 282170,
+   "h": "2c64b07407f8abdd853f5a16a374bad70cfd3ec1156f0e7a27f1005bc0a35b22",
+   "t": 1797587897,
+   "meta": {
+    "professor": "Yasser Rafat",
+    "credit": "Dr. Yasser Rafat"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/MEA1122_Engineering-Mechanics/Unit-2/Tutorial-Sheet_Ch11.pdf",
+   "meta": {
+    "credit": "Farhan Baig, Dr. Yasser Rafat",
+    "aka": [
+     "Applied Mechanics Tutorial Ch11.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/MEA1122_Engineering-Mechanics/Unit-2/Tutorial-Sheet_Ch12.pdf",
+   "meta": {
+    "credit": "Farhan Baig, AMU Cloud, Dr. Yasser Rafat",
+    "aka": [
+     "Applied Mechanics Tutorial Ch12.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/MEA1122_Engineering-Mechanics/Unit-2/Tutorial-Sheet_Ch13.pdf",
+   "meta": {
+    "credit": "Farhan Baig, AMU Cloud, Dr. Yasser Rafat",
+    "aka": [
+     "Applied Mechanics Tutorial Ch13.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/MEA1122_Engineering-Mechanics/PYQs-and-Assignments/Z_Tutorial-14_Impulse-Momentum-and-Impact.pdf",
+   "meta": {
+    "credit": "Yash Varshney, Farhan Baig, Dr. Yasser Rafat",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/MEA1122_Engineering-Mechanics/Unit-2/Tutorial-Sheet_Ch14.pdf",
+     "Applied Mechanics Tutorial Ch14.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/MEA1122_Engineering-Mechanics/Unit-3/Tutorial-Sheet_Ch15.pdf",
+   "meta": {
+    "credit": "Farhan Baig, AMU Cloud, Dr. Yasser Rafat",
+    "aka": [
+     "Applied Mechanics Tutorial Ch15.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/MEA1122_Engineering-Mechanics/Unit-3/Z_Tutorial_Ch16-17.pdf",
+   "meta": {
+    "credit": "Farhan Baig, AMU Cloud, Dr. Yasser Rafat",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/MEA1122_Engineering-Mechanics/Unit-3/Tutorial-Sheet_Ch16-17.pdf",
+     "Applied Mechanics Tutorial Ch16 and 17.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/MEA1122_Engineering-Mechanics/Unit-1/Tutorial-Sheet_Ch2.pdf",
+   "meta": {
+    "credit": "Farhan Baig, Dr. Abdullah Yousuf Usmani, Dr. Mohammad Rashid Zafar, Dr. Yasser Rafat",
+    "aka": [
+     "Mechanics Tutorial Sheet Ch2.pdf",
+     "MEA1120 Tutorial-Ch2.pdf",
+     "Applied Mechanics Tutorial Ch2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/MEA1122_Engineering-Mechanics/Unit-1/Tutorial-Sheet_Ch3.pdf",
+   "meta": {
+    "credit": "Farhan Baig, Dr. Abdullah Yousuf Usmani, Dr. Mohammad Asif, Dr. Mohammad Rashid Zafar, Dr. Yasser Rafat",
+    "aka": [
+     "Tutorial Sheet- Ch 3.pdf",
+     "Tute-1.1_Ch.3_MEA1120.pdf",
+     "MEA1120 Tutorial-Ch3.pdf",
+     "Applied Mechanics Tutorial Ch3.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/MEA1122_Engineering-Mechanics/Unit-1/Tutorial-Sheet_Ch4.pdf",
+   "meta": {
+    "credit": "Farhan Baig, Dr. Abdullah Yousuf Usmani, Dr. Mohammad Asif, Dr. Yasser Rafat",
+    "aka": [
+     "Tutorial Sheet- Ch 4.pdf",
+     "Tute-1.2_Ch.4_MEA1120.pdf",
+     "Applied Mechanics Tutorial Ch4.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/MEA1122_Engineering-Mechanics/Unit-1/Tutorial-Sheet_Ch8.pdf",
+   "meta": {
+    "credit": "Farhan Baig, Dr. Mohammad Asif, Dr. Yasser Rafat",
+    "aka": [
+     "Tute-1.3_Ch.8_MEA1120.pdf",
+     "Applied Mechanics Tutorial Ch8.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Unit-2/Notes_Introduction-to-Management.pdf",
+   "meta": {
+    "credit": "Umar Iqbal, Dr. Mohammad Asif, Dr. Sanaur Rehman, Dr. Yasser Rafat",
+    "aka": [
+     "Unit3_management.pdf",
+     "Study material 46.pdf",
+     "ME 340- 3.1.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Unit-2/Notes_Managerial-Skills.pdf",
+   "meta": {
+    "credit": "Umar Iqbal, Hasan, Dr. Mohammad Asif, Dr. Sanaur Rehman, Dr. Yasser Rafat",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Unit-2/Saman-Mam_2024-25_3. Managers.pdf",
+     "Unit 3.2_manag.pdf",
+     "Study material 47.pdf",
+     "ME 340- 3.2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Unit-2/Saman-Mam_2024-25_1. Decision Making.pdf",
+   "meta": {
+    "credit": "Hasan, Dr. Mohammad Asif, Dr. Yasser Rafat",
+    "aka": [
+     "Unit3.3_manag.pdf",
+     "ME 340- 3.3.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Unit-2/Notes_Planning.pdf",
+   "meta": {
+    "credit": "Umar Iqbal, Hasan, Dr. Mohammad Asif, Dr. Sanaur Rehman, Dr. Yasser Rafat",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Unit-2/Saman-Mam_2024-25_4. Planning.pdf",
+     "Unit 4.1 economics.pdf",
+     "Planning MEH2450.pdf",
+     "ME 340- 4.1.pdf",
+     "MEH3450 Unit 4- Planning.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Unit-2/Saman-Mam_2024-25_5. Organising.pdf",
+   "meta": {
+    "credit": "Hasan, Dr. Yasser Rafat",
+    "aka": [
+     "ME 340- 4.2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Unit-2/Notes_Leadership.pdf",
+   "meta": {
+    "credit": "Umar Iqbal, Hasan, Dr. Mohammad Asif, Dr. Sanaur Rehman, Dr. Yasser Rafat",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Unit-2/Saman-Mam_2024-25_7. Leadership.pdf",
+     "Unit 4.3 economics.pdf",
+     "Leadership MEH2450.pdf",
+     "ME 340- 4.3.pdf",
+     "MEH3450 Unit 4.3- Leadership.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Unit-2/Saman-Mam_2024-25_8. Motivation.pdf",
+   "meta": {
+    "credit": "Hasan, Dr. Mohammad Asif, Dr. Yasser Rafat",
+    "aka": [
+     "Unit 4.4 economics.pdf",
+     "ME 340- 4.4.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Unit-2/Saman-Mam_2024-25_9. Controlling.pdf",
+   "meta": {
+    "credit": "Umar Iqbal, Dr. Mohammad Asif, Dr. Sanaur Rehman, Dr. Yasser Rafat",
+    "aka": [
+     "Unit 4.5 economics.pdf",
+     "Controlling MEH2450.pdf",
+     "ME 340- 4.5.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Unit-2/Notes_Operations-Management.pdf",
+   "meta": {
+    "credit": "Umar Iqbal, Dr. Mohammad Asif, Dr. Yasser Rafat",
+    "aka": [
+     "Unit 5.1b economics.pdf",
+     "ME 340- 5.1.pdf",
+     "MEH3450 Unit 4.5- Forecasting and Inventory.pdf",
+     "test 1.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Unit-2/2022-23_Prof-Notes_Old-Unit-4_Planning-to-Operations.pdf",
+   "meta": {
+    "credit": "Sayyed Arib Hussain, Dr. Arees Qamareen, Dr. Mohammad Asif, Dr. Sanaur Rehman, Dr. Yasser Rafat",
+    "aka": [
+     "MEH3450_UNIT4.pdf",
+     "Unit 5.1economics.pdf",
+     "Quality Management MEH2450.pdf",
+     "ME 340- 5.2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Unit-2/Notes_Marketing.pdf",
+   "meta": {
+    "credit": "Umar Iqbal, Hasan, Dr. Mohammad Asif, Dr. Yasser Rafat",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Unit-2/Saman-Mam_2024-25_10. Marketing mgmt.pdf",
+     "UNIT5.2_ME340.pdf",
+     "ME 340- 5.3.pdf",
+     "MEH3450 Unit 3.4- Marketing Management.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Unit-2/Saman-Mam_2024-25_12. Human resource.pdf",
+   "meta": {
+    "credit": "Hasan, Md Yousuf, Dr. Mohammad Asif, Dr. Yasser Rafat",
+    "aka": [
+     "UNIT5.4_ME340.pdf",
+     "ME 340- 5.4.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Unit-2/Saman-Mam_2024-25_11. International business.pdf",
+   "meta": {
+    "credit": "Hasan, Dr. Mohammad Asif, Dr. Yasser Rafat",
+    "aka": [
+     "UNIT5.3_ME340.pdf",
+     "ME 340- 5.5.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Complete-Notes/Notes_Financial-Management_2022-23.pdf",
+   "meta": {
+    "credit": "gk7093, Dr. Mohammad Asif, Dr. Yasser Rafat",
+    "aka": [
+     "UNIT5.5_ME340.pdf",
+     "ME 340- 5.6.pdf"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,142 @@
+{
+ "id": "20261218-095204-amu-electrical-engineering-dr-mohammad-s",
+ "created": "2026-12-18T09:52:04+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Mohammad Sarfraz",
+  "note": "Study material that Dr. Mohammad Sarfraz (Department of Electrical Engineering, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/100003806.pdf, https://api.amu.ac.in/storage/file/study_material/99995551.pdf, https://api.amu.ac.in/storage/file/study_material/99997447.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Tech Electrical Engineering (programme id btech-ee, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering, 6 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem4/EEC2512_Electrical-Measurement/Unit-2/Lecture-42_Study-of-DC-AC-Measuring-Instruments.pdf",
+   "s": 467701,
+   "h": "263345356e0a264c7aabba899e5b65f9af4cd413bef5b9d2f1876bcf14feb2c7",
+   "t": 1797587524,
+   "meta": {
+    "credit": "Dr. Mohammad Sarfraz"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem4/EEC2512_Electrical-Measurement/Unit-2/Reading_Galvanometer-Types-and-Conversions.pdf",
+   "s": 141769,
+   "h": "2c344f19af2c33c5f975964394e7935b29919a94d7bb5404099b94a30396ae54",
+   "t": 1797587524,
+   "meta": {
+    "source": "byjus.com",
+    "credit": "Dr. Mohammad Sarfraz"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem4/EEC2512_Electrical-Measurement/Unit-2/Reading_Moving-Iron-Instrument.pdf",
+   "s": 104738,
+   "h": "1b167bc2a4158c0f279556a6a84b95f43894eda6a029a0a98cf78cc886421652",
+   "t": 1797587524,
+   "meta": {
+    "source": "circuitglobe.com",
+    "credit": "Dr. Mohammad Sarfraz"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem4/EEC2512_Electrical-Measurement/Unit-2/Lecture-20_Measurement-of-Power-in-a-Three-Phase-Circuit.pdf",
+   "s": 314110,
+   "h": "6483c03dbb1b3178d78036e7e663567404c3fd7a6f1518dd9063ff8469db3e35",
+   "t": 1797587524,
+   "meta": {
+    "credit": "Dr. Mohammad Sarfraz"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem4/EEC2512_Electrical-Measurement/Unit-2/Reading_Moving-Iron-Vs-Moving-Coil.pdf",
+   "s": 62924,
+   "h": "cfc05f94889b56d48410a9ba528e456529dfc2c8c6e0f1f2830db5b7072f5ac6",
+   "t": 1797587524,
+   "meta": {
+    "source": "circuitglobe.com",
+    "credit": "Dr. Mohammad Sarfraz"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem4/EEC2512_Electrical-Measurement/Unit-2/Reading_Multi-Range-Ammeter.pdf",
+   "s": 461391,
+   "h": "539132e71097358175aa529d6cc34c22c80046544cdd5fe2925c3e3cef5a69c1",
+   "t": 1797587524,
+   "meta": {
+    "source": "allaboutcircuits.com",
+    "credit": "Dr. Mohammad Sarfraz"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem4/EEC2512_Electrical-Measurement/Unit-2/Notes_Multi-Range-Voltmeter_Design.pdf",
+   "s": 469024,
+   "h": "d077bb278bd7fac909b93c45668292e9333acfdbd15f5f4e3812297885c6374b",
+   "t": 1797587524,
+   "meta": {
+    "source": "AMU website (official) · Dr. Mohammad Sarfraz faculty profil",
+    "credit": "Dr. Mohammad Sarfraz"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem4/EEC2512_Electrical-Measurement/Unit-2/Notes_PMMC-Instrument.pdf",
+   "s": 110657,
+   "h": "0af4507d4cb2a08482179fb6603fa8745c51271fc88e76b320565905a7ba2ea1",
+   "t": 1797587524,
+   "meta": {
+    "source": "AMU website (official) · Dr. Mohammad Sarfraz faculty profil",
+    "credit": "Dr. Mohammad Sarfraz"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem4/EEC2512_Electrical-Measurement/Unit-2/Notes_Single-Phase-Induction-Type-Energy-Meter.pdf",
+   "s": 252016,
+   "h": "d8fdb344aab52fafa6b0fa7f86e67b46406de64e7acaaed5fe42c01c202b4f54",
+   "t": 1797587524,
+   "meta": {
+    "source": "AMU website (official) · Dr. Mohammad Sarfraz faculty profil",
+    "credit": "Dr. Mohammad Sarfraz"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem4/EEC2512_Electrical-Measurement/Unit-2/Notes_Phantom-Loading.pdf",
+   "s": 154665,
+   "h": "e7da4fa9b4adc60b4dc3d9fecd981acd9dcf8bd707c04fab409b85e58c2fe2d7",
+   "t": 1797587524,
+   "meta": {
+    "professor": "Mohammad Sarfraz",
+    "credit": "Dr. Mohammad Sarfraz"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem4/EEC2512_Electrical-Measurement/Unit-2/Notes_Unit-2_Electromechanical-Instruments.pdf",
+   "s": 62168842,
+   "h": "b92eda37fba07ee388c92999b5b88201d038874c98871030e0d4fabd4e27aa6a",
+   "t": 1797587524,
+   "meta": {
+    "professor": "Mohammad Sarfraz",
+    "credit": "Dr. Mohammad Sarfraz"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem4/EEC2512_Electrical-Measurement/Unit-4/Notes_Unit-4-Avg-RMS-True-RMS-Voltmeter_2022-23.pdf",
+   "meta": {
+    "credit": "gk7093, Dr. Mohammad Sarfraz",
+    "aka": [
+     "SRC- From 20.04.2020 - 02.05.2020, Lecture # Unit 4 , Average reading, RMS reading and True RMS reading voltme.pdf"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,488 @@
+{
+ "id": "20261218-095025-amu-applied-mathematics-dr-zubair-khan",
+ "created": "2026-12-18T09:50:25+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Zubair Khan",
+  "note": "Study material that Dr. Zubair Khan (Department of Applied Mathematics, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/626677631_10077431.pdf, https://api.amu.ac.in/storage/file/study_material/1198527139_10077431.pdf, https://api.amu.ac.in/storage/file/study_material/1439148179_10077431.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: none of its own (see below). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. This is a service department: it teaches its courses (codes like AMS/APS/ACS, older AM/AP/AC) to every engineering branch, so those courses sit inside each branch's folder, in First-Year-Common or in Shared-Courses. Place a file in the course its code or label names, in the branch it names; when the same paper is taught to several branches under one code, use that code's course. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/AMS1122_Higher-Mathematics-II/Unit-1/Notes_Unit-1_Partial-Differentiation.pdf",
+   "s": 819583,
+   "h": "4f94faad958d4a1187f5a972b80df4cedf834adb441ea6fbcd21b1bbbf2b5a03",
+   "t": 1797587425,
+   "meta": {
+    "professor": "Dr. Zubair Khan",
+    "year": "2021-22",
+    "credit": "Dr. Zubair Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Sem1/AMS6320_Advanced-Engineering-Mathematics/PYQs-and-Assignments/Z_Assignment-1_2020-21.pdf",
+   "s": 1064047,
+   "h": "f366de3904186de0e0ae341de161ef8feeb9ddfcea0973da2d18b62b9b98d3d0",
+   "t": 1797587425,
+   "meta": {
+    "professor": "Dr. Zubair Khan",
+    "year": "2020-21",
+    "credit": "Dr. Zubair Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Sem1/AMS6320_Advanced-Engineering-Mathematics/Complete-Notes/Lecture-01_Unit-1_Numerical-Solution-of-ODEs-by-Runge-Kutta.pdf",
+   "s": 2087762,
+   "h": "8edb56d9469e05be080f878b50c31621950136301ce135d19b98e8c0fe0fd779",
+   "t": 1797587425,
+   "meta": {
+    "professor": "Dr. Zubair Khan",
+    "year": "2020-21",
+    "credit": "Dr. Zubair Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Sem1/AMS6320_Advanced-Engineering-Mathematics/Unit-1/Class-Notes_Unit-1_Runge-Kutta-System-of-ODEs.pdf",
+   "s": 2880046,
+   "h": "f244c1ac459a6365fcc750d4a0f224eda972fcd7ce7a8c1fb30c06738739eab4",
+   "t": 1797587425,
+   "meta": {
+    "professor": "Dr. Zubair Khan",
+    "credit": "Dr. Zubair Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Sem1/AMS6320_Advanced-Engineering-Mathematics/Unit-1/Class-Notes_Unit-1_Runge-Kutta-System-of-ODEs_2.pdf",
+   "s": 2269448,
+   "h": "6bb9ce4370ed6176c7798c8fde73fbc411204a1de70b239e3e3f64d34bdee4bd",
+   "t": 1797587425,
+   "meta": {
+    "professor": "Dr. Zubair Khan",
+    "credit": "Dr. Zubair Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Sem1/AMS6320_Advanced-Engineering-Mathematics/Unit-1/Class-Notes_Unit-1_Numerical-Solution-of-PDEs.pdf",
+   "s": 8137311,
+   "h": "09d793ad42bed4ac66412dc3d8aedd6d9d17c5cbae85f1b141c7c7b699ffc2be",
+   "t": 1797587425,
+   "meta": {
+    "professor": "Dr. Zubair Khan",
+    "credit": "Dr. Zubair Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Sem1/AMS6320_Advanced-Engineering-Mathematics/Unit-1/Class-Notes_Unit-1_Crank-Nicholson-Difference-Method.pdf",
+   "s": 2935619,
+   "h": "ef6f0a323d8be31f2891ce03d615a15c4cc7f33c1f37be480decc7ad1f80c846",
+   "t": 1797587425,
+   "meta": {
+    "professor": "Dr. Zubair Khan",
+    "credit": "Dr. Zubair Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Sem1/AMS6320_Advanced-Engineering-Mathematics/Unit-1/Class-Notes_Unit-1_Principle-of-Least-Squares.pdf",
+   "s": 3185983,
+   "h": "310fe854b78cf1f2cdf702d95b7aeb0aa830b47479a68a5327e14c9b2c182890",
+   "t": 1797587425,
+   "meta": {
+    "professor": "Dr. Zubair Khan",
+    "credit": "Dr. Zubair Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Sem1/AMS6320_Advanced-Engineering-Mathematics/Unit-1/Class-Notes_Unit-1_Fitting-a-Parabola.pdf",
+   "s": 4195016,
+   "h": "67661e2d59c6625b5e3d986387a19837d7af4dac38b5f6cd51ed7387ba45d532",
+   "t": 1797587425,
+   "meta": {
+    "professor": "Dr. Zubair Khan",
+    "credit": "Dr. Zubair Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/AMS1112_Applied-Mathematics-I/Unit-3/Class-Notes_Asymptotes_AMS1110.pdf",
+   "s": 1032672,
+   "h": "fbc4e2a17fa8e6471cbe5e91f9494a02ee39969d398d606f5ad16bc1d7f3735a",
+   "t": 1797587425,
+   "meta": {
+    "professor": "Dr. Zubair Khan",
+    "credit": "Dr. Zubair Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/AMS1112_Applied-Mathematics-I/Unit-3/Class-Notes_Infinite-Series-Asymptotes_AMS1110.pdf",
+   "s": 2350248,
+   "h": "ac0867cf48ff4c0d072958ca50017cd205e18c3491086e196c48b5eaf8f7953c",
+   "t": 1797587425,
+   "meta": {
+    "professor": "Dr. Zubair Khan",
+    "credit": "Dr. Zubair Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/AMS1112_Applied-Mathematics-I/Unit-4/Class-Notes_Length-of-Curves_AMS1110.pdf",
+   "s": 1495397,
+   "h": "58707449edca311cf6afda9a615b1b3bffe56757e7ff14777fd4295024b19f42",
+   "t": 1797587425,
+   "meta": {
+    "professor": "Dr. Zubair Khan",
+    "credit": "Dr. Zubair Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/AMS1112_Applied-Mathematics-I/Unit-1/Class-Notes_Cayley-Hamilton-Theorem_AMS1110.pdf",
+   "s": 11690770,
+   "h": "9d2e0871a21a6e722ce37815dd5a16ed41340597862ad5e9ccb4b73406f9b67b",
+   "t": 1797587425,
+   "meta": {
+    "professor": "Dr. Zubair Khan",
+    "credit": "Dr. Zubair Khan"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/AMS1122_Higher-Mathematics-II/Unit-1/Class-Notes_Unit-1-Lecture-1.pdf",
+   "meta": {
+    "credit": "Farhan Baig, Dr. Zubair Khan",
+    "aka": [
+     "AMS1120 Unit-1(1).pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/AMS1122_Higher-Mathematics-II/Unit-1/Teacher-Notes_Lecture-2.pdf",
+   "meta": {
+    "credit": "Farhan Baig, AMU Cloud, Dr. Zubair Khan",
+    "aka": [
+     "AMS1120 Unit-1(3).pdf",
+     "EAMS1120 Unit-1(3).pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/AMS1112_Applied-Mathematics-I/PYQs-and-Assignments/Z_Assignment-1_2020-21_Home-Assignment.pdf",
+   "meta": {
+    "credit": "Mohammad Suhail, Sabahat Ahmad Khan, Dr. Ghazala Yasmin, Dr. Mohammad Salahuddin Khan, Dr. Zubair Khan",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/AMS1112_Applied-Mathematics-I/PYQs-and-Assignments/Z_Assignment-31-March.pdf",
+     "Assignment 1 AMS1110(2020-21).pdf",
+     "Assignment for the course AMS1110 (Applied Mathematics-I), 2020-2021.pdf",
+     "Assignment for the course EAMS1110 (Applied Mathematics-I), 2020-2021.pdf",
+     "Assignment-1(AMS1110)2020-2021.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/AMS1112_Applied-Mathematics-I/Unit-1/Lecture-02_Nonhomogeneous-Linear-Systems.pdf",
+   "meta": {
+    "credit": "Farhan Baig, Mohammad Suhail, Dr. Zubair Khan",
+    "aka": [
+     "Lecture 2 Unit-I (AMS1110).pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/AMS1112_Applied-Mathematics-I/Unit-1/Lecture-03_System-Consistency-Examples.pdf",
+   "meta": {
+    "credit": "Farhan Baig, Mohammad Suhail, Dr. Zubair Khan",
+    "aka": [
+     "Lecture 3 Unit-I (AMS1110).pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2622_Numerical-Analysis-Transforms-Probability/Unit-2/Class-Notes_Eulers-Method_2021-22.pdf",
+   "meta": {
+    "credit": "Md Yousuf, Dr. Zubair Khan",
+    "aka": [
+     "Lecture-2 Unit-3 (AMS2620).pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2622_Numerical-Analysis-Transforms-Probability/Unit-2/Class-Notes_ODE_2021-22.pdf",
+   "meta": {
+    "credit": "Md Yousuf, Dr. Zubair Khan",
+    "aka": [
+     "Lecture1 Unit-III(AMS2620).pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/AMS1112_Applied-Mathematics-I/Unit-2/Class-Notes_Lecture-1-Unit-2.pdf",
+   "meta": {
+    "credit": "Farhan Baig, Dr. Zubair Khan",
+    "aka": [
+     "Unit-2 Lecture 1 (AMS1110).pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/AMS1112_Applied-Mathematics-I/Unit-2/Class-Notes_Lecture-2-Unit-2.pdf",
+   "meta": {
+    "credit": "Farhan Baig, Dr. Zubair Khan",
+    "aka": [
+     "Unit-2 Lecture 2 (AMS1110).pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/AMS1112_Applied-Mathematics-I/Unit-2/Lecture-01_Asymptotes.pdf",
+   "meta": {
+    "credit": "Mohammad Suhail, Dr. Zubair Khan",
+    "aka": [
+     "Unit-2(AMS1110)(3).pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/AMS1112_Applied-Mathematics-I/Unit-2/Lecture-03_Intersection-of-Curve-and-Asymptotes.pdf",
+   "meta": {
+    "credit": "Mohammad Suhail, Dr. Zubair Khan",
+    "aka": [
+     "Unit-2(AMS1110)(5).pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/AMS1112_Applied-Mathematics-I/Unit-2/Class-Notes_Lecture-6-Unit-2.pdf",
+   "meta": {
+    "credit": "Farhan Baig, Dr. Zubair Khan",
+    "aka": [
+     "Unit-2(AMS1110)(6).pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/AMS1112_Applied-Mathematics-I/Unit-2/Lecture-05_Infinite-Series.pdf",
+   "meta": {
+    "credit": "Mohammad Suhail, Dr. Zubair Khan",
+    "aka": [
+     "Unit-2(AMS1110)(7).pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2622_Numerical-Analysis-Transforms-Probability/Unit-2/Class-Notes_Runge-Kutta-Fourth-Order.pdf",
+   "meta": {
+    "credit": "Md Yousuf, Dr. Zubair Khan",
+    "aka": [
+     "Unit-3 (AMS2620)(3).pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2622_Numerical-Analysis-Transforms-Probability/Unit-2/Class-Notes_Runge-Kutta-Simultaneous-Equations.pdf",
+   "meta": {
+    "credit": "Md Yousuf, Dr. Zubair Khan",
+    "aka": [
+     "Unit-3 (AMS2620)(4).pdf",
+     "Unit-I (AMS6320)(2).pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2622_Numerical-Analysis-Transforms-Probability/Unit-2/Class-Notes_ODE-Finite-Difference-Method.pdf",
+   "meta": {
+    "credit": "Md Yousuf, Dr. Zubair Khan",
+    "aka": [
+     "Unit-3 (AMS2620)(5).pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/AMS1112_Applied-Mathematics-I/Unit-3/Lecture-01_Length-of-Curves-Rectification.pdf",
+   "meta": {
+    "credit": "Mohammad Suhail, Dr. Zubair Khan",
+    "aka": [
+     "Unit-3(AMS1110)(1).pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/AMS1112_Applied-Mathematics-I/Unit-3/Lecture-04_Solids-of-Revolution.pdf",
+   "meta": {
+    "credit": "Farhan Baig, Dr. Zubair Khan",
+    "aka": [
+     "Unit-3(AMS1110)(3).pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/AMS1112_Applied-Mathematics-I/Unit-3/Notes_Gamma-Function-Appendix.pdf",
+   "meta": {
+    "credit": "Mohammad Suhail, Dr. Zubair Khan",
+    "aka": [
+     "Unit-3(AMS1110)(4).pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/AMS1112_Applied-Mathematics-I/Unit-3/Lecture-07_Surface-of-Revolution_2.pdf",
+   "meta": {
+    "credit": "Mohammad Suhail, Dr. Zubair Khan",
+    "aka": [
+     "Unit-3(AMS1110)(5).pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/AMS1112_Applied-Mathematics-I/Unit-4/Class-Notes_Unit-4-Lecture-1.pdf",
+   "meta": {
+    "credit": "Farhan Baig, Mohammad Suhail, Dr. Zubair Khan",
+    "aka": [
+     "Unit-4(AMS1110)(1).pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/AMS1112_Applied-Mathematics-I/Unit-4/Lecture-02_Integrating-Factors.pdf",
+   "meta": {
+    "credit": "Farhan Baig, Mohammad Suhail, Dr. Zubair Khan",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/AMS1112_Applied-Mathematics-I/Unit-4/Class-Notes_Unit-4-Lecture-2.pdf",
+     "Unit-4(AMS1110)(2).pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/AMS1112_Applied-Mathematics-I/Unit-4/Class-Notes_Unit-4-Lecture-3.pdf",
+   "meta": {
+    "credit": "Farhan Baig, Mohammad Suhail, Dr. Zubair Khan",
+    "aka": [
+     "Unit-4(AMS1110)(3).pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/AMS1112_Applied-Mathematics-I/Unit-4/Class-Notes_Unit-4-Lecture-4.pdf",
+   "meta": {
+    "credit": "Farhan Baig, Mohammad Suhail, Dr. Zubair Khan",
+    "aka": [
+     "Unit-4(AMS1110)(4).pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/AMS1112_Applied-Mathematics-I/Unit-4/Lecture-05_Cauchy-Euler-Equations.pdf",
+   "meta": {
+    "credit": "Farhan Baig, Mohammad Suhail, Sabahat Ahmad Khan, Dr. Zubair Khan",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/AMS1112_Applied-Mathematics-I/Unit-4/Class-Notes_Unit-4-Lecture-5.pdf",
+     "Unit-4(AMS1110)(5).pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/AMS1112_Applied-Mathematics-I/Unit-4/Class-Notes_Unit-4-Lecture-6.pdf",
+   "meta": {
+    "credit": "Sabahat Ahmad Khan, Farhan Baig, Mohammad Suhail, Dr. Zubair Khan",
+    "aka": [
+     "Unit-4(AMS1110)(6).pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/AMS1112_Applied-Mathematics-I/Unit-4/Lecture-07-08_Applications-of-Differential-Equations.pdf",
+   "meta": {
+    "credit": "Mohammad Suhail, Dr. Zubair Khan",
+    "aka": [
+     "Unit-4(AMS1110)(7).pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/AMS1112_Applied-Mathematics-I/Unit-1/Class-Notes_Lecture-4-Unit-1.pdf",
+   "meta": {
+    "credit": "Sabahat Ahmad Khan, Farhan Baig, Mohammad Suhail, Dr. Zubair Khan",
+    "aka": [
+     "Unit-I Lecture 4 (AMS1110).pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/AMS1112_Applied-Mathematics-I/Unit-1/Class-Notes_Lecture-5-Unit-1.pdf",
+   "meta": {
+    "credit": "Farhan Baig, Mohammad Suhail, Dr. Zubair Khan",
+    "aka": [
+     "Unit-I Lecture 5(AMS1110).pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/AMS1112_Applied-Mathematics-I/Unit-1/Lecture-06_Diagonalizable-Matrices.pdf",
+   "meta": {
+    "credit": "Farhan Baig, Mohammad Suhail, Dr. Zubair Khan",
+    "aka": [
+     "Unit-I Lecture 6(AMS1110).pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/AMS1112_Applied-Mathematics-I/PYQs-and-Assignments/Z_Tutorial-1_2020-21_Unit-1.pdf",
+   "meta": {
+    "credit": "Mohammad Suhail, Sabahat Ahmad Khan, Dr. Zubair Khan",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/AMS1112_Applied-Mathematics-I/PYQs-and-Assignments/Z_Tutorial-Sheet.pdf",
+     "Unit-I Tutorial Sheet (AMS1110).pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/AMS1112_Applied-Mathematics-I/Unit-1/Class-Notes_Lecture-1-Unit-1.pdf",
+   "meta": {
+    "credit": "Sabahat Ahmad Khan, Farhan Baig, Dr. Zubair Khan",
+    "aka": [
+     "lecture 1 Unit-I (AMS1110).pdf"
+    ]
+   }
+  }
+ ]
+}

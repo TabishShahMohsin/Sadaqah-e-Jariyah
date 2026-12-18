@@ -1,0 +1,67 @@
+{
+ "id": "20261218-095904-amu-mechanical-engineering-prof-faisal-h",
+ "created": "2026-12-18T09:59:04+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Prof. Faisal Hasan",
+  "note": "Study material that Prof. Faisal Hasan (Department of Mechanical Engineering, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/1267222869_10055091.pdf, https://api.amu.ac.in/storage/file/study_material/1218330446_10055091.pptx, https://api.amu.ac.in/storage/file/study_material/999086795_10055091.pptx). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Tech Mechanical Engineering (programme id btech-me, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); B.Tech Automobile Engineering (Electric & Hybrid Vehicles) (programme id btech-auto, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); B.E. Mechanical Engineering (Evening) (programme id be-me, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); M.Tech Machine Design (programme id mtech-md, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Robotics & Automation (programme id mtech-robo, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Thermal Engineering (programme id mtech-thermal, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Industrial & Production Engineering (programme id mtech-ipe, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/AEC2762_Additive-Manufacturing/Unit-1/Lecture-Slides_Introduction-to-Additive-Manufacturing_2.pdf",
+   "s": 1962259,
+   "h": "499abbf820fd8541382dc2dd8a883700e7dbe82afaf2da19e51acb59703057d2",
+   "t": 1797587944,
+   "meta": {
+    "professor": "Faisal Hasan",
+    "credit": "Prof. Faisal Hasan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/AEC2762_Additive-Manufacturing/Unit-2/Lecture-Slides_AM-Data-Formats-and-Pre-processing.pdf",
+   "s": 1433688,
+   "h": "51c671280aa2b8038cbae7209acff057b3f01887993b566914d08386546bf2a2",
+   "t": 1797587944,
+   "meta": {
+    "professor": "Faisal Hasan",
+    "credit": "Prof. Faisal Hasan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/AEC2762_Additive-Manufacturing/Unit-3/Lecture-Slides_Additive-Manufacturing-Methods-I.pdf",
+   "s": 1356672,
+   "h": "aefe6dbe2a705b9053d816e7d88efdc0e2c79827df23051203ee1aa28b3d51d1",
+   "t": 1797587944,
+   "meta": {
+    "professor": "Faisal Hasan",
+    "credit": "Prof. Faisal Hasan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/AEC2762_Additive-Manufacturing/Unit-4/Lecture-Slides_Additive-Manufacturing-Methods-II.pdf",
+   "s": 1426379,
+   "h": "a88139cb446c9e04a4e87880db991102e9f71cdfb260955918490f25ccf6bbb6",
+   "t": 1797587944,
+   "meta": {
+    "professor": "Faisal Hasan",
+    "credit": "Prof. Faisal Hasan"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/AEC2762_Additive-Manufacturing/Syllabus/AEC2762_Syllabus_Official.pdf",
+   "meta": {
+    "credit": "AMU website (official), Prof. Faisal Hasan",
+    "aka": [
+     "AEC2762 (ADDITIVE MANUFACTURING)- OBJECTIVES, OUTCOMES & SYLLABUS.pdf"
+    ]
+   }
+  }
+ ]
+}

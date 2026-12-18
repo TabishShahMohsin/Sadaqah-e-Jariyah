@@ -1,0 +1,131 @@
+{
+ "id": "20261218-095212-amu-electrical-engineering-dr-nidal-rafi",
+ "created": "2026-12-18T09:52:12+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Nidal Rafiuddin",
+  "note": "Study material that Dr. Nidal Rafiuddin (Department of Electrical Engineering, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/1490.pdf, https://api.amu.ac.in/storage/file/study_material/1492.pdf, https://api.amu.ac.in/storage/file/study_material/100013348.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Tech Electrical Engineering (programme id btech-ee, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering, 6 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem6/EEC3412_Dynamic-System-Analysis/Unit-2/Lecture-Slides_Block-Diagram-Reduction-Examples.pdf",
+   "s": 461161,
+   "h": "ad52cf56e5edeef6ff2ccd9b9adb70a28ef2c0a34bb8f3950bcebd5d58f3be42",
+   "t": 1797587532,
+   "meta": {
+    "professor": "Nidal Rafiuddin",
+    "credit": "Dr. Nidal Rafiuddin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem6/EEC3412_Dynamic-System-Analysis/Unit-1/Lecture-Slides_Control-Devices.pdf",
+   "s": 1166300,
+   "h": "b8dd500c20fefbbb5a6a0890a0cdb9bab1d4eed0987974433acbebc95433a2cb",
+   "t": 1797587532,
+   "meta": {
+    "professor": "Nidal Rafiuddin",
+    "credit": "Dr. Nidal Rafiuddin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem6/EEC3412_Dynamic-System-Analysis/Unit-4/Lecture-09_Control-System-Compensation.pdf",
+   "s": 1032007,
+   "h": "aaf74f4930595d814c415ccfb059e11c86546556fcd088deaa310205b70ec72d",
+   "t": 1797587532,
+   "meta": {
+    "professor": "Nidal Rafiuddin",
+    "credit": "Dr. Nidal Rafiuddin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem3/EEC2112_Electrical-Machines-I/PYQs-and-Assignments/Z_Tutorial_DC-Motor.pdf",
+   "s": 252153,
+   "h": "c9ace1440d53680e4ca7fc3f6e11f9c1863e0b2b026a1e524594d00ad99d548d",
+   "t": 1797587532,
+   "meta": {
+    "professor": "Nidal Rafiuddin",
+    "credit": "Dr. Nidal Rafiuddin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem6/EEC3412_Dynamic-System-Analysis/Unit-2/Z_Assignment_Block-Diagram-Reduction.pdf",
+   "s": 135818,
+   "h": "a4a50fbee4312e68754d00538b946d645274484c7c2677148d6ea9e9381cfeb2",
+   "t": 1797587532,
+   "meta": {
+    "professor": "Nidal Rafiuddin",
+    "credit": "Dr. Nidal Rafiuddin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem4/EEC2932_Circuits-and-Measurements-Lab/Manuals/Lab-Manual_Circuit-and-Measurement-Lab_EE-395.pdf",
+   "s": 1228119,
+   "h": "907c90c82ca422c4d41c6b008bb0956217d393e0bbaf5ac4703063c850e6216c",
+   "t": 1797587532,
+   "meta": {
+    "year": "2022-23",
+    "credit": "Dr. Nidal Rafiuddin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3512_Electrical-and-Electronic-Instrumentation/Complete-Notes/EE658_Syllabus_Course-Description-Form.pdf",
+   "s": 483451,
+   "h": "ffe1b07be6b7f5f797d03cb5d221094f180cf305829b57f3e8f0f26c0e1c1588",
+   "t": 1797587532,
+   "meta": {
+    "credit": "Dr. Nidal Rafiuddin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem7/EEC4412_Control-Systems/Syllabus/EEA3010_Syllabus_2019-20.pdf",
+   "s": 541022,
+   "h": "487cb0531ab24bf87a52f1996d2a26e42db4b62d353bbfe392fa689f2e6a6789",
+   "t": 1797587532,
+   "meta": {
+    "credit": "Dr. Nidal Rafiuddin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem6/EEC3412_Dynamic-System-Analysis/Unit-4/Lecture-04_Bode-Plots.pdf",
+   "s": 1732189,
+   "h": "631c34fe92dc05c75fe917bb0e81e11dd9b75bbf02c037d21c2510e2daaccfe7",
+   "t": 1797587532,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Nidal Rafiuddin",
+    "credit": "Dr. Nidal Rafiuddin"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/_Curriculum/BTech_Electrical-Engineering_Curriculum_2021-Scheme.pdf",
+   "meta": {
+    "credit": "gk7093, Dr. Nidal Rafiuddin",
+    "aka": [
+     "EEA1110 (Principles of Electrical Engineering)- CDF.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/EEA1112_Principles-of-Electrical-Engg/Unit-1/Single-Phase-AC.pdf",
+   "meta": {
+    "credit": "AMU Cloud, Dr. Nidal Rafiuddin",
+    "aka": [
+     "EEA1110-Lecture-1.pdf"
+    ]
+   }
+  }
+ ]
+}

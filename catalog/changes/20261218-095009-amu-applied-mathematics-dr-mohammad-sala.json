@@ -1,0 +1,393 @@
+{
+ "id": "20261218-095009-amu-applied-mathematics-dr-mohammad-sala",
+ "created": "2026-12-18T09:50:09+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Mohammad Salahuddin Khan",
+  "note": "Study material that Dr. Mohammad Salahuddin Khan (Department of Applied Mathematics, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/99991367.pdf, https://api.amu.ac.in/storage/file/study_material/2165.pdf, https://api.amu.ac.in/storage/file/study_material/99991933.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: none of its own (see below). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. This is a service department: it teaches its courses (codes like AMS/APS/ACS, older AM/AP/AC) to every engineering branch, so those courses sit inside each branch's folder, in First-Year-Common or in Shared-Courses. Place a file in the course its code or label names, in the branch it names; when the same paper is taught to several branches under one code, use that code's course. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/AMS1122_Higher-Mathematics-II/PYQs-and-Assignments/Z_Tutorial_2018-19_AMS1120.pdf",
+   "s": 261965,
+   "h": "4097a3a94f5dc315911a5b1838e0dccac5d4c5758d9af5ab48ea4154aaef01aa",
+   "t": 1797587409,
+   "meta": {
+    "year": "2018-19",
+    "credit": "Dr. Mohammad Salahuddin Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Technology/Sem4/AMS2422_Applied-Numerical-Methods/PYQs-and-Assignments/Z_Assignment_2017-18_AM-242.pdf",
+   "s": 319572,
+   "h": "b855bf39d86d95467483025ba29c674c8ca35ab40129021e494879da346a1219",
+   "t": 1797587409,
+   "meta": {
+    "professor": "Dr. Mohammad Salahuddin Khan",
+    "year": "2017-18",
+    "credit": "Dr. Mohammad Salahuddin Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/AMS1112_Applied-Mathematics-I/PYQs-and-Assignments/Z_Assignment_2019-20_AMS1110-AM111.pdf",
+   "s": 467657,
+   "h": "db9614569d4e5166f185ea7590ffeee4efe0c41c222b3cad017fc22dc5efe3b5",
+   "t": 1797587409,
+   "meta": {
+    "year": "2019-20",
+    "credit": "Dr. Mohammad Salahuddin Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem3/AMS2312_Higher-Mathematics/PYQs-and-Assignments/Z_Assignment_2018-19_AMS-2310.pdf",
+   "s": 473757,
+   "h": "5624a6fb3a6c2c2b1579c6b99dcc28eb2f5592626ecf5badcb98f0767ee14173",
+   "t": 1797587409,
+   "meta": {
+    "year": "2018-19",
+    "credit": "Dr. Mohammad Salahuddin Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/AMS2322_Numerical-Methods-and-Optimization/PYQs-and-Assignments/Z_Tutorial_2018-19_AMS2320.pdf",
+   "s": 388307,
+   "h": "a5181e328b90a2b9b057ee59b3a228c99f67cda1168a403620a1ae9584ddc3a2",
+   "t": 1797587409,
+   "meta": {
+    "year": "2018-19",
+    "credit": "Dr. Mohammad Salahuddin Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/AMS1112_Applied-Mathematics-I/PYQs-and-Assignments/Z_Assignment_2019-20_EAMS1110.pdf",
+   "s": 465552,
+   "h": "9eed296256e1f43c12487a9a116b26b2422726736db7938b15dbea27f39e181b",
+   "t": 1797587409,
+   "meta": {
+    "year": "2019-20",
+    "credit": "Dr. Mohammad Salahuddin Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/AMS2322_Numerical-Methods-and-Optimization/PYQs-and-Assignments/Z_Assignment_EAM-232.pdf",
+   "s": 557876,
+   "h": "7c8e901d478205218c3b6fc97a425e22ed8e7f7002656d03ebe38ff44f229793",
+   "t": 1797587409,
+   "meta": {
+    "professor": "Dr. Mohammad Salahuddin Khan",
+    "credit": "Dr. Mohammad Salahuddin Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/AMS1122_Higher-Mathematics-II/PYQs-and-Assignments/Z_Assignment_2018-19_EAMS1120.pdf",
+   "s": 404235,
+   "h": "1c7ce083bf8b74e99c5f96d7a83e39fcbc8e0ffe9f8aed35289de17c624f4a6b",
+   "t": 1797587409,
+   "meta": {
+    "year": "2018-19",
+    "credit": "Dr. Mohammad Salahuddin Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Sem1/AMS6110_Applied-Engineering-Mathematics/PYQs-and-Assignments/Z_Assignment_2019-20_AMS-6110.pdf",
+   "s": 261597,
+   "h": "25c80df5482b29f51ee0fe5d3e4e5722ea0cb5c12440a0bc937638029b704fff",
+   "t": 1797587409,
+   "meta": {
+    "year": "2019-20",
+    "credit": "Dr. Mohammad Salahuddin Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem3/AMS2312_Higher-Mathematics/PYQs-and-Assignments/Z_Assignment_2018-19_AMS-231.pdf",
+   "s": 425923,
+   "h": "bdbc52f5c7d2539278aa6fd43fafdd3383d0633471edf76822130e500e2e9cc5",
+   "t": 1797587409,
+   "meta": {
+    "year": "2018-19",
+    "credit": "Dr. Mohammad Salahuddin Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering/Sem3/AMS2512_Higher-Mathematics/PYQs-and-Assignments/Z_Assignment_2018-19_AM-251.pdf",
+   "s": 243626,
+   "h": "c37715dd9ab30b5d81de6449f7adaeed190e0394c5f2ac11f2391c0f20e84581",
+   "t": 1797587409,
+   "meta": {
+    "year": "2018-19",
+    "credit": "Dr. Mohammad Salahuddin Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering/Sem3/AMS2512_Higher-Mathematics/PYQs-and-Assignments/Z_Assignment_AM-252.pdf",
+   "s": 111974,
+   "h": "5a683b77b45ed1f34c1a69b736302e5d2bf7c614daf1ab376c431b463d62bc9c",
+   "t": 1797587409,
+   "meta": {
+    "credit": "Dr. Mohammad Salahuddin Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/AMS2612_Higher-Mathematics/PYQs-and-Assignments/Z_Assignment_2019-20_AM-261.pdf",
+   "s": 263274,
+   "h": "5b19cc4d9d773582baeb4da5f2d7a436add459edc4fd1cb0eb4bae9ff0a92791",
+   "t": 1797587409,
+   "meta": {
+    "professor": "Dr. Mohammad Salahuddin Khan",
+    "year": "2019-20",
+    "credit": "Dr. Mohammad Salahuddin Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/AMS2612_Higher-Mathematics/PYQs-and-Assignments/Z_Assignment_2020-21_AM-261.pdf",
+   "s": 272768,
+   "h": "c984424aa6ae4dd13f11b60f6c05ea6b9513d9b093ed5368a8c5ecc875e33218",
+   "t": 1797587409,
+   "meta": {
+    "year": "2020-21",
+    "credit": "Dr. Mohammad Salahuddin Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/AMS1122_Higher-Mathematics-II/PYQs-and-Assignments/Z_Assignment_AMS1120-EAMS1120.pdf",
+   "s": 627917,
+   "h": "c5062d0cf0433082bb80d1e339618bc913e59e5132ee1a6fb2c81669b2510aea",
+   "t": 1797587409,
+   "meta": {
+    "credit": "Dr. Mohammad Salahuddin Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem3/AMS2232_Higher-Mathematics/PYQs-and-Assignments/Z_Assignment_2019-20_EAMS-2230.pdf",
+   "s": 350481,
+   "h": "e1dcaa84a880624dac68449073a102ecfaf2c07a96c48557c53ca6498579e2bc",
+   "t": 1797587409,
+   "meta": {
+    "professor": "Dr. Mohammad Salahuddin Khan",
+    "year": "2019-20",
+    "credit": "Dr. Mohammad Salahuddin Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/AMS1112_Applied-Mathematics-I/PYQs-and-Assignments/Z_Assignment_2018-19_EAMS1110-EAM111.pdf",
+   "s": 154709,
+   "h": "6427a880902ca6f3bb1464d2e26454a66fb7bdc23eaa1635c1239efe4ba159d6",
+   "t": 1797587409,
+   "meta": {
+    "year": "2018-19",
+    "credit": "Dr. Mohammad Salahuddin Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Technology/Sem4/AMS2422_Applied-Numerical-Methods/PYQs-and-Assignments/Z_Assignment-1_2020-21_AMS-2420.pdf",
+   "s": 454922,
+   "h": "9b4f0d343e56e3690d4d50a691e490e684f4c150f581c4cf96f8da816fad26e3",
+   "t": 1797587409,
+   "meta": {
+    "professor": "Dr. Mohammad Salahuddin Khan",
+    "year": "2020-21",
+    "credit": "Dr. Mohammad Salahuddin Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/AMS1122_Higher-Mathematics-II/Unit-4/Lecture-Slides_Fourier-Series.pdf",
+   "s": 6151467,
+   "h": "5fe8757427bc17ec2fe82acc60fd22c7c578517bb926da0c3a0ce1522a1addf2",
+   "t": 1797587409,
+   "meta": {
+    "credit": "Dr. Mohammad Salahuddin Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/AMS1112_Applied-Mathematics-I/Unit-1/Lecture-Plan_Unit-1_AMS-1110.pdf",
+   "s": 125413,
+   "h": "07657141ec82df3b6fbc0027d1b58263997d8f2a9e26901f9ad4eb9abee881cb",
+   "t": 1797587409,
+   "meta": {
+    "credit": "Dr. Mohammad Salahuddin Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/AMS1122_Higher-Mathematics-II/Unit-3/Lecture-Plan_Unit-3_AMS-1120.pdf",
+   "s": 270061,
+   "h": "86bcacba11dbe843699653e5a809c76f3986d10ecc1619ed10c16a231d89aa7d",
+   "t": 1797587409,
+   "meta": {
+    "credit": "Dr. Mohammad Salahuddin Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/AMS1112_Applied-Mathematics-I/Unit-4/Lecture-Plan_Unit-4_AMS-1110.pdf",
+   "s": 471422,
+   "h": "780d0e73fff2de934a6c600ffca998b17a761de3c06cde7d3f157375e39087ee",
+   "t": 1797587409,
+   "meta": {
+    "credit": "Dr. Mohammad Salahuddin Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/AMS1122_Higher-Mathematics-II/Unit-4/Z_Exercise_Fourier-Series_Exercise-9.1_Solution.pdf",
+   "s": 3477531,
+   "h": "1f76a62c2fcb664f4da2fb54c35bc7d3403de52a4638bf3460ad01d268a7e009",
+   "t": 1797587409,
+   "meta": {
+    "professor": "Dr. Mohammad Salahuddin Khan",
+    "credit": "Dr. Mohammad Salahuddin Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem3/AMS2312_Higher-Mathematics/Syllabus/AMS2310_Syllabus_Lecture-Plan-Unit-1_2_2.pdf",
+   "s": 120982,
+   "h": "6f5dc650f4090470f64633bf511ad4430ace0ff7f7d39621b5e30de49d883a56",
+   "t": 1797587409,
+   "meta": {
+    "credit": "Dr. Mohammad Salahuddin Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/AMS2322_Numerical-Methods-and-Optimization/Complete-Notes/Class-Notes_Units-1-2_Numerical-Methods.pdf",
+   "s": 29916208,
+   "h": "69efa97fa84b5d8d040751d43d692a92bae069309f0eb7012257fcf4841b3006",
+   "t": 1797587409,
+   "meta": {
+    "professor": "Dr. Mohammad Salahuddin Khan",
+    "credit": "Dr. Mohammad Salahuddin Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/AMS2322_Numerical-Methods-and-Optimization/Complete-Notes/Class-Notes_Unit-2_Numerical-Differentiation-and-Integration.pdf",
+   "s": 19287083,
+   "h": "7db8200438f07d476f29ed1fd6edcd3a92251b3616a221bbc13e477c6e828127",
+   "t": 1797587409,
+   "meta": {
+    "professor": "Dr. Mohammad Salahuddin Khan",
+    "credit": "Dr. Mohammad Salahuddin Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/AMS2322_Numerical-Methods-and-Optimization/Complete-Notes/Class-Notes_Unit-3_Numerical-Solution-of-ODEs.pdf",
+   "s": 27161894,
+   "h": "cb4d4293c22ccdb2ceed16986c9da5b4b2c06139ed7b778e0a802aae50ae1129",
+   "t": 1797587409,
+   "meta": {
+    "professor": "Dr. Mohammad Salahuddin Khan",
+    "credit": "Dr. Mohammad Salahuddin Khan"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/AMS1122_Higher-Mathematics-II/PYQs-and-Assignments/Z_Assignment_2017-18.pdf",
+   "meta": {
+    "credit": "Umar Iqbal, Dr. Ghazala Yasmin, Dr. Mohammad Salahuddin Khan"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/AMS1112_Applied-Mathematics-I/PYQs-and-Assignments/Z_Assignment-1_2020-21_Home-Assignment.pdf",
+   "meta": {
+    "credit": "Mohammad Suhail, Sabahat Ahmad Khan, Dr. Ghazala Yasmin, Dr. Mohammad Salahuddin Khan",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/AMS1112_Applied-Mathematics-I/PYQs-and-Assignments/Z_Assignment-31-March.pdf",
+     "Assignment 1 AMS1110(2020-21).pdf",
+     "Assignment for the course AMS1110 (Applied Mathematics-I), 2020-2021.pdf",
+     "Assignment for the course EAMS1110 (Applied Mathematics-I), 2020-2021.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/AMS1112_Applied-Mathematics-I/PYQs-and-Assignments/Z_Assignment-1_2017-18.pdf",
+   "meta": {
+    "credit": "Umar Iqbal, Dr. Mohammad Salahuddin Khan",
+    "aka": [
+     "Assignment sheet of AMS1110-EAMS1110.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/AMS1122_Higher-Mathematics-II/Unit-4/Class-Notes_3-Half-Range-Series.pdf",
+   "meta": {
+    "credit": "Sabahat Ahmad Khan, Dr. Kamran Khan, Dr. Mohammad Salahuddin Khan",
+    "aka": [
+     "Fourier Half Range Series (Unit 4).pdf",
+     "Fourier Half Range Series-Solution.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/AMS1122_Higher-Mathematics-II/Unit-2/Lecture-Plan_Multiple-Integrals.pdf",
+   "meta": {
+    "credit": "AMU Cloud, Dr. Ghazala Yasmin, Dr. Mohammad Salahuddin Khan",
+    "aka": [
+     "Lecture Plan -Unit II.pdf",
+     "Lecture Plan of Unit-II (AMS-1120).pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/AMS1122_Higher-Mathematics-II/Unit-4/Lecture-Plan_Fourier.pdf",
+   "meta": {
+    "credit": "Umar Iqbal, AMU Cloud, Dr. Ghazala Yasmin, Dr. Kamran Khan, Dr. Mohammad Salahuddin Khan",
+    "aka": [
+     "Lecture Plan -Unit IV.pdf",
+     "AMS1120 Lecture plan (Unit 4).pdf",
+     "Lecture plan unit 4 (AMS1120).pdf",
+     "Lecture Plan of Unit-IV (AMS-1120).pdf",
+     "Lecture Plan of Unit-IV (AMS1120-EAMS1120).pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/AMS1122_Higher-Mathematics-II/Unit-1/Lecture-Plan_Unit-1-Partial-Differentiation.pdf",
+   "meta": {
+    "credit": "Umar Iqbal, Dr. Mohammad Salahuddin Khan",
+    "aka": [
+     "Lecture plan of Unit-I (AMS-1120).pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/AMS1122_Higher-Mathematics-II/Unit-3/Lecture-Plan_Unit-3-Laplace.pdf",
+   "meta": {
+    "credit": "Umar Iqbal, Dr. Mohammad Salahuddin Khan",
+    "aka": [
+     "Lecture plan of Unit-III (AMS-1120).pdf"
+    ]
+   }
+  }
+ ]
+}

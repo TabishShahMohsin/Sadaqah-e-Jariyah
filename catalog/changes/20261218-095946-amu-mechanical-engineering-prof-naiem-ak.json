@@ -1,0 +1,166 @@
+{
+ "id": "20261218-095946-amu-mechanical-engineering-prof-naiem-ak",
+ "created": "2026-12-18T09:59:46+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Prof. Naiem Akhtar",
+  "note": "Study material that Prof. Naiem Akhtar (Department of Mechanical Engineering, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/99992234.pdf, https://api.amu.ac.in/storage/file/study_material/99993309.pdf, https://api.amu.ac.in/storage/file/study_material/4864.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Tech Mechanical Engineering (programme id btech-me, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); B.Tech Automobile Engineering (Electric & Hybrid Vehicles) (programme id btech-auto, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); B.E. Mechanical Engineering (Evening) (programme id be-me, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); M.Tech Machine Design (programme id mtech-md, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Robotics & Automation (programme id mtech-robo, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Thermal Engineering (programme id mtech-thermal, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Industrial & Production Engineering (programme id mtech-ipe, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem5/MEC3212_Heat-and-Mass-Transfer/Syllabus/MEC3210_Syllabus_Lecture-Schedule.pdf",
+   "s": 687964,
+   "h": "267ac068fca1363fc76324ab99583980b904aaf78b82633fb745c65d72263a44",
+   "t": 1797587986,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Naiem Akhtar",
+    "credit": "Prof. Naiem Akhtar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE7630_Solar-Thermal-Energy/Syllabus/MEE7630_Syllabus_CO-and-Course-Outline.pdf",
+   "s": 10159,
+   "h": "99909a8c715b622ca744b862bde10f9533c9dbe970aaf5690dfae3487dd9af04",
+   "t": 1797587986,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Naiem Akhtar",
+    "credit": "Prof. Naiem Akhtar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE7630_Solar-Thermal-Energy/Unit-2/Notes_Glass-Cover-Temperature-and-Top-Heat-Loss_Users-Guide.pdf",
+   "s": 203383,
+   "h": "7319f69b2c6bcfeade71b4b048c03e563a60d1e9388f13056b74b0ff8483e0fa",
+   "t": 1797587986,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Naiem Akhtar",
+    "credit": "Prof. Naiem Akhtar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/MEC2212_Applied-Thermodynamics/Books-and-Resources/Property-Tables-and-Charts-SI-Units_Appendix.pdf",
+   "s": 1115809,
+   "h": "c6c8587e59de0a597d1a9f24051fdc2d7f40d0324ec4a32ea326bd35c2a36330",
+   "t": 1797587986,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Naiem Akhtar",
+    "credit": "Prof. Naiem Akhtar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem5/MEC3212_Heat-and-Mass-Transfer/Syllabus/MEC3210_Syllabus_Course-Outline_CO-PO.pdf",
+   "s": 146027,
+   "h": "a5142df9882b179930d75403579729685e1f864a53a6c1438a67e91b1bfd863a",
+   "t": 1797587986,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Naiem Akhtar",
+    "credit": "Prof. Naiem Akhtar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE7630_Solar-Thermal-Energy/Unit-1/Reading-Material_Radiation.pdf",
+   "s": 720333,
+   "h": "d40fd16c861e2185616c7f1ca20aca3978a8c13740712908f651c578ffa5b2b3",
+   "t": 1797587986,
+   "meta": {
+    "credit": "Prof. Naiem Akhtar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE7630_Solar-Thermal-Energy/Unit-3/Class-Notes_Solar-Cookers.pdf",
+   "s": 345459,
+   "h": "1f501b9a2c5c57e08524bcb33145f9aa211c6dd3b3016c01fbad1ca74c34f058",
+   "t": 1797587986,
+   "meta": {
+    "credit": "Prof. Naiem Akhtar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE7630_Solar-Thermal-Energy/Books-and-Resources/Notes_Solar-Thermal-Thrust-Areas.pdf",
+   "s": 60805,
+   "h": "07a9348474bc9e8feb025a8ad2c5957e16f0f89b97b65aaaac970c14b1ec7d6b",
+   "t": 1797587986,
+   "meta": {
+    "credit": "Prof. Naiem Akhtar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE7630_Solar-Thermal-Energy/Unit-4/Lecture-Slides_Solar-Thermal-Power-Generation-and-Solar-Refrigeration.pdf",
+   "s": 281317,
+   "h": "e07badfdb543309cd3d8970cac5ccde8cfdbe0849a0d995cb42079ed5d84744b",
+   "t": 1797587986,
+   "meta": {
+    "credit": "Prof. Naiem Akhtar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE7630_Solar-Thermal-Energy/Unit-3/Lecture-Slides_Solar-Distillation.pdf",
+   "s": 2067632,
+   "h": "5489338919864a446c82a8743c5a475097b4cbb9c18b2d37b9f5e6d9e8896a81",
+   "t": 1797587986,
+   "meta": {
+    "professor": "Naiem Akhtar",
+    "credit": "Prof. Naiem Akhtar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE7630_Solar-Thermal-Energy/Unit-3/Lecture-Slides_Solar-Water-Heating-Systems.pdf",
+   "s": 284329,
+   "h": "028c84b23b8f036b2a920ca75f56eafc822f941c88ce326a1f2e8e1871a2a120",
+   "t": 1797587986,
+   "meta": {
+    "professor": "Naiem Akhtar",
+    "credit": "Prof. Naiem Akhtar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/MEC2212_Applied-Thermodynamics/Books-and-Resources/R-134a_Pressure-Enthalpy-Diagram.pdf",
+   "s": 106514,
+   "h": "a4f2ba50fd5eb22df87fbfe3ede47d923cc26c813da3174789a0a7b337fcd45f",
+   "t": 1797587986,
+   "meta": {
+    "credit": "Prof. Naiem Akhtar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE7630_Solar-Thermal-Energy/Syllabus/MEE7630_Teaching-Schedule.pdf",
+   "s": 21630,
+   "h": "b323d1db0ab3025f1e2165cc1ce39d1493800550da11f9bc1fd9364a1a83d59a",
+   "t": 1797587986,
+   "meta": {
+    "professor": "Naiem Akhtar",
+    "credit": "Prof. Naiem Akhtar"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem5/MEC3212_Heat-and-Mass-Transfer/Unit-1/Lecture-Slides_Unit-1-Basic-Concept.pdf",
+   "meta": {
+    "credit": "Farhan Baig, Prof. Naiem Akhtar",
+    "aka": [
+     "MEC3210 - Basic concepts and Introduction to Heat Transfer.pdf"
+    ]
+   }
+  }
+ ]
+}

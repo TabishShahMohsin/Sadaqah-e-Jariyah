@@ -1,0 +1,345 @@
+{
+ "id": "20261218-095918-amu-mechanical-engineering-prof-md-naush",
+ "created": "2026-12-18T09:59:18+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Prof. Md. Naushad Alam",
+  "note": "Study material that Prof. Md. Naushad Alam (Department of Mechanical Engineering, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/100018429.pdf, https://api.amu.ac.in/storage/file/study_material/100019784.pdf, https://api.amu.ac.in/storage/file/study_material/100019847.pptx). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Tech Mechanical Engineering (programme id btech-me, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); B.Tech Automobile Engineering (Electric & Hybrid Vehicles) (programme id btech-auto, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); B.E. Mechanical Engineering (Evening) (programme id be-me, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); M.Tech Machine Design (programme id mtech-md, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Robotics & Automation (programme id mtech-robo, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Thermal Engineering (programme id mtech-thermal, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Industrial & Production Engineering (programme id mtech-ipe, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem5/MEC3112_Machine-Design-II/PYQs-and-Assignments/Z_Assignment-1_Journal-Bearing.pdf",
+   "s": 219377,
+   "h": "2812f9235dbede553431fca6c6b8abb5b7420517b22f6bf475e22dae57c2ed01",
+   "t": 1797587958,
+   "meta": {
+    "professor": "Prof. M. Naushad Alam",
+    "credit": "Prof. Md. Naushad Alam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem5/MEC3112_Machine-Design-II/Books-and-Resources/Design-Charts_Journal-Bearings.pdf",
+   "s": 676928,
+   "h": "7229af95b8d6e26139ee42f559abc244d9db9437f95cf540a412a64472a3dbc2",
+   "t": 1797587958,
+   "meta": {
+    "professor": "Prof. M. Naushad Alam",
+    "credit": "Prof. Md. Naushad Alam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4112_Mechanical-Vibrations/Unit-3/Lecture-11_Equations-of-Motion-and-Eigenvalue-Problem.pdf",
+   "s": 798964,
+   "h": "b1401e4c15f684b1c6de19a3c27eef157a5332f8c5cdbd1adf43663d5ad368d9",
+   "t": 1797587958,
+   "meta": {
+    "professor": "Prof. M. Naushad Alam",
+    "credit": "Prof. Md. Naushad Alam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4112_Mechanical-Vibrations/Unit-4/Lecture-12_Approximate-Methods.pdf",
+   "s": 799151,
+   "h": "0d1304fb1a58e5e5cd4f55d37325aa90fca95034b4fa17843f322d186dddded1",
+   "t": 1797587958,
+   "meta": {
+    "professor": "Prof. M. Naushad Alam",
+    "credit": "Prof. Md. Naushad Alam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4112_Mechanical-Vibrations/Unit-4/Lecture-14_Axial-Vibration-of-Bar-with-End-Springs-and-Masses.pdf",
+   "s": 1461008,
+   "h": "371e9a4173069e27e698396ef34d769af62a3e0e62e83670ace0e713fa1937c1",
+   "t": 1797587958,
+   "meta": {
+    "professor": "Prof. M. Naushad Alam",
+    "credit": "Prof. Md. Naushad Alam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4112_Mechanical-Vibrations/Unit-4/Lecture-15_Bar-Carrying-an-End-Mass.pdf",
+   "s": 1698009,
+   "h": "e9eae5a32216959d858477cdd98536a8886d245cd23d05b4f9ccedbb99b441bd",
+   "t": 1797587958,
+   "meta": {
+    "professor": "Prof. M. Naushad Alam",
+    "credit": "Prof. Md. Naushad Alam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4112_Mechanical-Vibrations/Unit-1/Lecture-06_Free-Vibration-with-Viscous-Damping.pdf",
+   "s": 879163,
+   "h": "8ec6a989e874225672e8d9a5ddcdbd59e599b5ad544b5dce664d555db964c4b2",
+   "t": 1797587958,
+   "meta": {
+    "source": "AMU website (official) — faculty profile study material",
+    "professor": "Prof. M. Naushad Alam",
+    "credit": "Prof. Md. Naushad Alam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4112_Mechanical-Vibrations/Unit-1/Lecture-07_Free-Vibration-with-Coulomb-Damping.pdf",
+   "s": 706686,
+   "h": "52ae0fa1b688ba6a11da51223197dcd2d32105ca520ad8baf493ceab67d412e0",
+   "t": 1797587958,
+   "meta": {
+    "source": "AMU website (official) — faculty profile study material",
+    "professor": "Prof. M. Naushad Alam",
+    "credit": "Prof. Md. Naushad Alam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4112_Mechanical-Vibrations/Unit-3/Lecture-08_Multidegree-of-Freedom-Systems.pdf",
+   "s": 618501,
+   "h": "398b52bde6f628ed01ec9ab08bb6e11c4432afe926fc45ee3b67f5039635d770",
+   "t": 1797587958,
+   "meta": {
+    "source": "AMU website (official) — faculty profile study material",
+    "professor": "Prof. M. Naushad Alam",
+    "credit": "Prof. Md. Naushad Alam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4112_Mechanical-Vibrations/Unit-3/Lecture-10_Stiffness-Influence-Coefficients.pdf",
+   "s": 721388,
+   "h": "7fa4b7ffcd9ed51e1b50c9b4606927e9762e00a4bac9b5cff9b736f10652fba9",
+   "t": 1797587958,
+   "meta": {
+    "source": "AMU website (official) — faculty profile study material",
+    "professor": "Prof. M. Naushad Alam",
+    "credit": "Prof. Md. Naushad Alam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4112_Mechanical-Vibrations/Unit-3/Lecture-09_Multidegree-of-Freedom-Systems.pdf",
+   "s": 710345,
+   "h": "a7c80e1ebe930f042a0120714dc28d00b0ca1abf2e833c825ee5ea864f0de513",
+   "t": 1797587958,
+   "meta": {
+    "source": "AMU website (official) — faculty profile study material",
+    "professor": "Prof. M. Naushad Alam",
+    "credit": "Prof. Md. Naushad Alam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4112_Mechanical-Vibrations/Unit-4/Lecture-13_Continuous-Systems.pdf",
+   "s": 1071880,
+   "h": "c89c3cb728240e85b9664cc6e054e3d573de08f5b43b35e9bb7c8c28b8b5e874",
+   "t": 1797587958,
+   "meta": {
+    "source": "AMU website (official) — faculty profile study material",
+    "professor": "Prof. M. Naushad Alam",
+    "credit": "Prof. Md. Naushad Alam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4112_Mechanical-Vibrations/Unit-1/Lecture-Slides_Introduction-to-Mechanical-Vibration.pdf",
+   "s": 494875,
+   "h": "0353ca648bb09dc1b61af4c03e9e9d5bc0b651743be8d4eb3886d061d43f7d05",
+   "t": 1797587958,
+   "meta": {
+    "professor": "Prof. M. Naushad Alam",
+    "credit": "Prof. Md. Naushad Alam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4112_Mechanical-Vibrations/Unit-1/Lecture-03_Combination-of-Masses.pdf",
+   "s": 406283,
+   "h": "7aedf226587e3ef47a4709bfd56d021c62a2a6447838dedab64bf9b04021a0e9",
+   "t": 1797587958,
+   "meta": {
+    "professor": "Prof. M. Naushad Alam",
+    "credit": "Prof. Md. Naushad Alam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem5/MEC3112_Machine-Design-II/Unit-2/Lecture-10_Hydrodynamic-Lubrication.pdf",
+   "s": 845478,
+   "h": "fdd891e239ee7a94078ea04991ddace6106cc056448fe480d692c289458fea4f",
+   "t": 1797587958,
+   "meta": {
+    "professor": "Prof. M. Naushad Alam",
+    "credit": "Prof. Md. Naushad Alam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4112_Mechanical-Vibrations/Unit-1/Lecture-02_Equivalent-Stiffness.pdf",
+   "s": 330054,
+   "h": "2e4767c888f078b05d43be63c43ffce8ace33ac759f84c3ed2b8a34917a07f76",
+   "t": 1797587958,
+   "meta": {
+    "professor": "Prof. M. Naushad Alam",
+    "credit": "Prof. Md. Naushad Alam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4112_Mechanical-Vibrations/Unit-1/Lecture-04_Harmonic-Motion.pdf",
+   "s": 417834,
+   "h": "3e61b5805a347ce8b46b893c411190088cb4e0c65bc6f7f1c96c163dfbe6bf5f",
+   "t": 1797587958,
+   "meta": {
+    "professor": "Prof. M. Naushad Alam",
+    "credit": "Prof. Md. Naushad Alam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem5/MEC3112_Machine-Design-II/Unit-2/Lecture-04_Hydrodynamic-Lubrication.pdf",
+   "s": 976341,
+   "h": "9d11e2f313b039f92283125b2186a30a1fe6eac0c84004a2008ed127b5431d05",
+   "t": 1797587958,
+   "meta": {
+    "professor": "Prof. M. Naushad Alam",
+    "credit": "Prof. Md. Naushad Alam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem5/MEC3112_Machine-Design-II/Unit-2/Lecture-06_Hydrodynamic-Lubrication.pdf",
+   "s": 834487,
+   "h": "fc972ae42be94229c089215041cb6c0cd5b80322e509d98fac1fdd5729f59a87",
+   "t": 1797587958,
+   "meta": {
+    "professor": "Prof. M. Naushad Alam",
+    "credit": "Prof. Md. Naushad Alam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem5/MEC3112_Machine-Design-II/Unit-2/Lecture-07_Hydrodynamic-Bearing-Design-Charts.pdf",
+   "s": 1175491,
+   "h": "acaba84b71d87c0806cd36c9bc8c705839bb820fe117140ab03cccfb40eb9d2a",
+   "t": 1797587958,
+   "meta": {
+    "professor": "Prof. M. Naushad Alam",
+    "credit": "Prof. Md. Naushad Alam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem5/MEC3112_Machine-Design-II/Unit-2/Lecture-08_Thermal-Aspect-in-Hydrodynamic-Lubrication.pdf",
+   "s": 1935235,
+   "h": "fd61740b34734bd290759a9ce5b5d126a8342f87e58c52ed5c6f0e59b44447ad",
+   "t": 1797587958,
+   "meta": {
+    "professor": "Prof. M. Naushad Alam",
+    "credit": "Prof. Md. Naushad Alam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem5/MEC3112_Machine-Design-II/Unit-2/Lecture-09_Hydrodynamically-Lubricated-Journal-Bearing-Design.pdf",
+   "s": 1791044,
+   "h": "3298f2076c1c77dcc3aa5c179931bb4f4dfc8a4781f20c2606ff6fa7b3618edf",
+   "t": 1797587958,
+   "meta": {
+    "professor": "Prof. M. Naushad Alam",
+    "credit": "Prof. Md. Naushad Alam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem5/MEC3112_Machine-Design-II/Unit-2/Lecture-05_Hydrodynamic-Lubrication-Theory.pdf",
+   "s": 418225,
+   "h": "b3e823b5fdf93ac2c159cc6c7b4ce17e5b9329710eab2ae1406bb5d6a718d396",
+   "t": 1797587958,
+   "meta": {
+    "professor": "Prof. M. Naushad Alam",
+    "credit": "Prof. Md. Naushad Alam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Sem2/MEC6340_Mechanics-of-Composite-Materials/Syllabus/MEC6340_Teaching-Schedule.pdf",
+   "s": 111056,
+   "h": "4dcfc6344a2e92af16d24017f7a80f7f1c35590503bb5bcad997039043b459f6",
+   "t": 1797587958,
+   "meta": {
+    "professor": "Dr. Ateeb Ahmad Khan",
+    "credit": "Prof. Md. Naushad Alam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem5/MEC3112_Machine-Design-II/Syllabus/MEC3110_Teaching-Schedule.pdf",
+   "s": 441322,
+   "h": "4bdb4b825a49d39c4c4299234477b9fad25aeadfdc9aefe1e3722989f1564e1a",
+   "t": 1797587958,
+   "meta": {
+    "professor": "Dr. Ateeb Ahmad Khan",
+    "credit": "Prof. Md. Naushad Alam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4112_Mechanical-Vibrations/PYQs-and-Assignments/Z_Tutorial-1_2017-18_ME411.pdf",
+   "s": 383891,
+   "h": "9add9b2534567885789c7fec338976c27cdcd576cf3655410cf63db413c2791b",
+   "t": 1797587958,
+   "meta": {
+    "professor": "Arshad Hussain Khan",
+    "year": "2017-18",
+    "credit": "Prof. Md. Naushad Alam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem5/MEC3112_Machine-Design-II/PYQs-and-Assignments/Z_Tutorial-2_2020-21_MEC3110.pdf",
+   "s": 216336,
+   "h": "86b1f3d2b65f3eb6ea49afd04524d8007637bad0a25c12f0f2ee17b0f765f84f",
+   "t": 1797587958,
+   "meta": {
+    "professor": "Dr. Ateeb Ahmad Khan",
+    "credit": "Prof. Md. Naushad Alam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4112_Mechanical-Vibrations/Unit-1/Lecture-05_Free-Vibration-of-SDOF-Systems.pdf",
+   "s": 875313,
+   "h": "4a0155c4091fc890cadd72e51b739c358cef914532acf7719f544ff9db9df4f7",
+   "t": 1797587958,
+   "meta": {
+    "professor": "Prof. M. Naushad Alam",
+    "credit": "Prof. Md. Naushad Alam"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem5/MEC3112_Machine-Design-II/Complete-Notes/Notes_Machine-Design-II.pdf",
+   "meta": {
+    "credit": "Hasan, Md Yousuf, Prof. Md. Naushad Alam",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem5/MEC3112_Machine-Design-II/Complete-Notes/Lecture-Slides_Unit-2-and-3_Machine-Design.pdf",
+     "Lecture 12; Machine Design-II (MEC 3110).pdf",
+     "Lecture-11; Machine Design-II (MEC 3110).pdf",
+     "Lecture-13; Machine Design-II (MEC 3110).pdf",
+     "Lecture-16; Machine Design-II (MEC 3110).pdf",
+     "Lecture-17; Machine Design-II (MEC 3110).pdf",
+     "Machine Design II(MEC3110), Lecture 14.pdf",
+     "Machine Design II(MEC3110), Lecture- Leaf& torsional spring.pdf"
+    ]
+   }
+  }
+ ]
+}

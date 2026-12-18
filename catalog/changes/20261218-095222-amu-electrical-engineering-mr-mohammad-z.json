@@ -1,0 +1,85 @@
+{
+ "id": "20261218-095222-amu-electrical-engineering-mr-mohammad-z",
+ "created": "2026-12-18T09:52:22+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Mr. Mohammad Zaid",
+  "note": "Study material that Mr. Mohammad Zaid (Department of Electrical Engineering, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/99999166.pdf, https://api.amu.ac.in/storage/file/study_material/100006338.pdf, https://api.amu.ac.in/storage/file/study_material/100009391.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Tech Electrical Engineering (programme id btech-ee, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering, 6 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Electives/EEE4322_Power-Quality/Syllabus/EEE437_Syllabus_2018-19.pdf",
+   "s": 200589,
+   "h": "dabd8446596c599a0700853597fafa8dce20d2ed04a145bd870aaa3a853a3a8b",
+   "t": 1797587542,
+   "meta": {
+    "professor": "Mohammad Zaid",
+    "credit": "Mr. Mohammad Zaid"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Electives/EEE4322_Power-Quality/Unit-3/Notes_Part-1_2024-25.pdf",
+   "meta": {
+    "credit": "gk7093, Ali Imam, Mr. Mohammad Zaid",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Electives/EEE4322_Power-Quality/Unit-3/Lecture-Slides_Harmonics.pdf",
+     "EE-EEE-437, Power Quality, Unit III,Harmonics, (Please see class wise video lectures of this unit in online se.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Electives/EEE4322_Power-Quality/Unit-3/Notes_Part-2_2024-25.pdf",
+   "meta": {
+    "credit": "gk7093, Mr. Mohammad Zaid",
+    "aka": [
+     "EE-EEE-437,(Power Quality), ,Unit III, Mitigation of Harmonics, (EATON Electrical ).pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Electives/EEE4322_Power-Quality/Unit-4/Notes_Unit-4_2024-25.pdf",
+   "meta": {
+    "credit": "gk7093, Mr. Mohammad Zaid",
+    "aka": [
+     "EE-EEE-437,Power Quality, Unit 4, Monitoring of Power Quality.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Electives/EEE4322_Power-Quality/Unit-1/Notes_Intro-Power-Quality_2024-25.pdf",
+   "meta": {
+    "credit": "gk7093, Mr. Mohammad Zaid",
+    "aka": [
+     "Introduction to Power Quality.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Electives/EEE4322_Power-Quality/Unit-1/Lecture-Slides_Intro-to-Power-Quality.pdf",
+   "meta": {
+    "credit": "Ali Imam, Mr. Mohammad Zaid",
+    "aka": [
+     "LECTURE 1, EEE-6360, POWER QUALITY, M.TECH III SEMESTER.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Electives/EEE4322_Power-Quality/Books-and-Resources/Power-Frequency-Disturbances_Book-Chapter.pdf",
+   "meta": {
+    "credit": "gk7093, Mr. Mohammad Zaid",
+    "aka": [
+     "Unit 2 Power Frequency Disturbances (Sags and Transients).pdf"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,298 @@
+{
+ "id": "20261218-095232-amu-electrical-engineering-prof-aejaz-ma",
+ "created": "2026-12-18T09:52:32+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Prof. Aejaz Masood",
+  "note": "Study material that Prof. Aejaz Masood (Department of Electrical Engineering, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/757794926_3112.pdf, https://api.amu.ac.in/storage/file/study_material/1674823336_3112.pdf, https://api.amu.ac.in/storage/file/study_material/1400977_3112.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Tech Electrical Engineering (programme id btech-ee, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering, 6 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/PYQs-and-Assignments/Z_Assignment-1_2020-21.pdf",
+   "s": 15703,
+   "h": "aa1ccc2b5e0f65d3daede48a41ad6f766f12fda1e9eba5115cabc64368e6697b",
+   "t": 1797587552,
+   "meta": {
+    "professor": "Aejaz Masood",
+    "credit": "Prof. Aejaz Masood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/Unit-2/Notes_Introduction_Unit-2_High-Voltage-Generation.pdf",
+   "s": 79802,
+   "h": "b08e9564ab1c50dad56f3536ff0364e64732066ebc38928968521a649574a164",
+   "t": 1797587552,
+   "meta": {
+    "professor": "Aejaz Masood",
+    "credit": "Prof. Aejaz Masood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/Unit-3/Notes_Electrostatic-Voltmeter-Construction_Fig-7-9.pdf",
+   "s": 103161,
+   "h": "fd683bf98a5a552bbb164db2c3cef8eb09051da583478a189ae1e1915449d052",
+   "t": 1797587552,
+   "meta": {
+    "professor": "Aejaz Masood",
+    "credit": "Prof. Aejaz Masood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/Unit-3/Notes_Sphere-Gap-Arrangement-and-Clearances_Fig-7-1.pdf",
+   "s": 86063,
+   "h": "2178a2ce64b319de9554b2d03f0b57392a35cf8eb959723deb129eebe7dfe3d9",
+   "t": 1797587552,
+   "meta": {
+    "professor": "Aejaz Masood",
+    "credit": "Prof. Aejaz Masood"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/Unit-2/Lecture-Slides_Generation-of-High-DC-Voltages.pdf",
+   "meta": {
+    "credit": "Ali Imam, Prof. Aejaz Masood",
+    "aka": [
+     "Generation of High DC voltages U2 L4-L7.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/Unit-2/Lecture-Slides_Generation-of-Impulse-Voltages.pdf",
+   "meta": {
+    "credit": "Ali Imam, Prof. Aejaz Masood",
+    "aka": [
+     "Generation of Impulse voltages U2 L8-L11.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/Unit-3/Notes_Measurement-of-High-Voltage-Techniques.pdf",
+   "meta": {
+    "credit": "Ali Imam, Prof. Aejaz Masood",
+    "aka": [
+     "L-1 Brief Introduction of Unit 3_3610 High Voltage Measurement Tech.pdf",
+     "L-2 Introduction & Series microammeter , potential divider method- U3_3610_P2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/Unit-3/Book-Page_Table-High-Voltage-Measurement-Techniques.pdf",
+   "meta": {
+    "credit": "Ali Imam, Prof. Aejaz Masood",
+    "aka": [
+     "L-2 INTRODUCTION MEASURING TECHS - U3_3610_P1.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/Unit-3/Notes_Measuring-Capacitors-Peak-Voltage-Measurement.pdf",
+   "meta": {
+    "credit": "Ali Imam, Prof. Aejaz Masood",
+    "aka": [
+     "L-3 Chubb & Fortescue U3_3610_P1.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/Unit-3/Notes_Chubb-Fortescue-Peak-Voltage-Measurement.pdf",
+   "meta": {
+    "credit": "Ali Imam, Prof. Aejaz Masood",
+    "aka": [
+     "L-3 Chubb & Fortescue U3_3610_P2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/Unit-3/Notes_Measurement-of-Peak-Voltage_Fig-7-3-7-4.pdf",
+   "meta": {
+    "credit": "Ali Imam, Prof. Aejaz Masood",
+    "aka": [
+     "L-3 Chubb & Fortescue U3_3610_P3.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/Unit-3/Notes_Digital-Peak-Voltmeter.pdf",
+   "meta": {
+    "credit": "Ali Imam, Prof. Aejaz Masood",
+    "aka": [
+     "L-3 Chubb & Fortescue U3_3610_P4.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/Unit-3/Notes_Electrostatic-Voltmeters-rms-Measurement.pdf",
+   "meta": {
+    "credit": "Ali Imam, Prof. Aejaz Masood",
+    "aka": [
+     "L-4 electrostatic voltmeter- U3_3610_P1.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/Unit-3/Notes_Unit-3_Electrostatic-Voltmeter-Force.pdf",
+   "meta": {
+    "credit": "Ali Imam, Prof. Aejaz Masood",
+    "aka": [
+     "L-4 electrostatic voltmeter- U3_3610_P2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/Unit-3/Book-Page_Generating-Voltmeters.pdf",
+   "meta": {
+    "credit": "Ali Imam, Prof. Aejaz Masood",
+    "aka": [
+     "L-5 generating voltmeter- U3_3610_P1.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/Unit-3/Book-Page_Generating-Voltmeter-Measurement.pdf",
+   "meta": {
+    "credit": "Ali Imam, Prof. Aejaz Masood",
+    "aka": [
+     "L-5 generating voltmeter- U3_3610_P2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/Unit-3/Book-Page_Generating-Voltmeter-Calibration-Curves.pdf",
+   "meta": {
+    "credit": "Ali Imam, Prof. Aejaz Masood",
+    "aka": [
+     "L-5 generating voltmeter- U3_3610_P4.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/Unit-3/Notes_Measurement-of-High-Voltages-Introduction.pdf",
+   "meta": {
+    "credit": "Ali Imam, Prof. Aejaz Masood",
+    "aka": [
+     "L-6 -L-7 sphere gap U3_3610_P1.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/Unit-3/Notes_Unit-3_Sphere-Gap-Measurement.pdf",
+   "meta": {
+    "credit": "Ali Imam, Prof. Aejaz Masood",
+    "aka": [
+     "L-6 -L-7 sphere gap U3_3610_P2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/Unit-3/Notes_Unit-3_Electrostatic-Voltmeters.pdf",
+   "meta": {
+    "credit": "Ali Imam, Prof. Aejaz Masood",
+    "aka": [
+     "L-6 -L-7 sphere gap U3_3610_P4.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/Unit-3/Notes_Sphere-Gap-Construction-and-Assembly.pdf",
+   "meta": {
+    "credit": "Ali Imam, Prof. Aejaz Masood",
+    "aka": [
+     "L-6 -L-7 sphere gap U3_3610_P5.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/Unit-3/Notes_Sphere-Gap-Nearby-Earthed-Objects.pdf",
+   "meta": {
+    "credit": "Ali Imam, Prof. Aejaz Masood",
+    "aka": [
+     "L-6 -L-7 sphere gap U3_3610_P6.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/Unit-3/Notes_Sphere-Gap-Atmospheric-Corrections.pdf",
+   "meta": {
+    "credit": "Ali Imam, Prof. Aejaz Masood",
+    "aka": [
+     "L-6 -L-7 sphere gap U3_3610_P7.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/Unit-3/Notes_Sphere-Gap-Humidity-and-Irradiation.pdf",
+   "meta": {
+    "credit": "Ali Imam, Prof. Aejaz Masood",
+    "aka": [
+     "L-8 uniform field electrode gaps U3_ 3610_P1.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/Unit-3/Notes_Uniform-Field-Electrode-Spark-Gap.pdf",
+   "meta": {
+    "credit": "Ali Imam, Prof. Aejaz Masood",
+    "aka": [
+     "L-8 uniform field electrode gaps U3_ 3610_P2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/Unit-3/Notes_Uniform-Field-Gap-Sparkover-Data.pdf",
+   "meta": {
+    "credit": "Ali Imam, Prof. Aejaz Masood",
+    "aka": [
+     "L-8 uniform field electrode gaps U3_ 3610_P3.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/ELA1112_Principles-of-Electronics-Engg/PYQs-and-Assignments/Mid-Sem_2020-21_BJT-Circuit-Vcc-10V.jpg",
+   "meta": {
+    "credit": "Mohammad Suhail, Prof. Aejaz Masood",
+    "aka": [
+     "P-10, EXP-4; EEC-6931,LOSS INDEX.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/COA1912_Computer-Programming-Lab/PYQs-and-Assignments/Z_Quiz_2020-21_End-Sem_COA1910_Decrement-Loop-and-Float-Operators.jpg",
+   "meta": {
+    "credit": "Mohammad Suhail, Prof. Aejaz Masood",
+    "aka": [
+     "P-9, EXP-4; EEC-6931,LOSS INDEX.pdf"
+    ]
+   }
+  }
+ ]
+}

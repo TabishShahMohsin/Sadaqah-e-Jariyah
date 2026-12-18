@@ -130,8 +130,8 @@ class Archive:
     def fingerprint(self, p):
         if p in self.fp:
             return self.fp[p]
-        if not self.local_root:
-            return None
+        if not self.local_root or os.environ.get("SEJ_LIVE_FP", "1") == "0":   # 0: only stored fingerprints (fast; the
+            return None                                                     # page check against the archive still runs)
         fp = os.path.join(self.local_root, p)
         ext = util.ext_of(p)
         if not os.path.exists(fp) or ext not in ("pdf", "jpg", "jpeg", "png"):

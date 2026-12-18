@@ -1,0 +1,130 @@
+{
+ "id": "20261218-100829-dedup",
+ "created": "2026-12-18T10:08:29+00:00",
+ "source": {
+  "kind": "dedup",
+  "by": "maintainer",
+  "note": "duplicates within a course after the Engineering faculty scrape, merged with tools/dupes.py"
+ },
+ "ops": [
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/PYQs-and-Assignments/Z_Assignment-1_2020-21.pdf",
+   "meta": {
+    "credit": "Prof. Aejaz Masood, Prof. Mujib Ullah Zuberi",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/PYQs-and-Assignments/Z_Assignment-1_EEE-3610.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/PYQs-and-Assignments/Z_Assignment-1_EEE-3610.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/PYQs-and-Assignments/Z_Assignment-1_2020-21.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/Unit-3/Notes_Electrostatic-Voltmeter-Construction_Fig-7-9.pdf",
+   "meta": {
+    "source": "AMU faculty profile (amu.ac.in)",
+    "credit": "Prof. Aejaz Masood, Prof. Mujib Ullah Zuberi",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/Unit-3/Notes_Unit-3_Electrostatic-Voltmeter-Fig-7-9.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/Unit-3/Notes_Unit-3_Electrostatic-Voltmeter-Fig-7-9.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/Unit-3/Notes_Electrostatic-Voltmeter-Construction_Fig-7-9.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/Unit-3/Notes_Sphere-Gap-Arrangement-and-Clearances_Fig-7-1.pdf",
+   "meta": {
+    "source": "AMU website (official)",
+    "credit": "Prof. Aejaz Masood, Prof. Mujib Ullah Zuberi",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/Unit-3/Book-Page_Sphere-Gap-Clearances.pdf",
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/Unit-3/Notes_Unit-3_Sphere-Gap-Arrangements-and-Clearances.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/Unit-3/Book-Page_Sphere-Gap-Clearances.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/Unit-3/Notes_Sphere-Gap-Arrangement-and-Clearances_Fig-7-1.pdf"
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/Unit-3/Notes_Unit-3_Sphere-Gap-Arrangements-and-Clearances.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/Unit-3/Notes_Sphere-Gap-Arrangement-and-Clearances_Fig-7-1.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3912_Power-Electronics-Lab/Manuals/Lab-Manual_Power-Electronics-Lab.pdf",
+   "meta": {
+    "year": "2025-26",
+    "credit": "Dr. Adil Sarwar, Prof. Abu Tariq",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3912_Power-Electronics-Lab/Manuals/Lab-Manual_Power-Electronics-Lab_2025-26.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3912_Power-Electronics-Lab/Manuals/Lab-Manual_Power-Electronics-Lab_2025-26.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3912_Power-Electronics-Lab/Manuals/Lab-Manual_Power-Electronics-Lab.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/_Old-Syllabus-Subjects/EE278-EEE278_Matlab-for-Engineers/PYQs-and-Assignments/Z_Assignment_Matlab-ODE-and-Series.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/_Old-Syllabus-Subjects/EE278-EEE278_Matlab-for-Engineers/Books-and-Resources/Notes_MATLAB-ODE-and-Function-Examples.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/_Old-Syllabus-Subjects/EE278-EEE278_Matlab-for-Engineers/Books-and-Resources/Notes_MATLAB-ODE-and-Function-Examples.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/_Old-Syllabus-Subjects/EE278-EEE278_Matlab-for-Engineers/PYQs-and-Assignments/Z_Assignment_Matlab-ODE-and-Series.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/_Old-Syllabus-Subjects/EE278-EEE278_Matlab-for-Engineers/Unit-3/Lecture-01_Programming-in-MATLAB-M-File-Scripts.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/_Old-Syllabus-Subjects/EE278-EEE278_Matlab-for-Engineers/Unit-3/Lecture-Slides_MATLAB-M-File-Scripts-Input-Output-Functions.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/_Old-Syllabus-Subjects/EE278-EEE278_Matlab-for-Engineers/Unit-3/Lecture-Slides_MATLAB-M-File-Scripts-Input-Output-Functions.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/_Old-Syllabus-Subjects/EE278-EEE278_Matlab-for-Engineers/Unit-3/Lecture-01_Programming-in-MATLAB-M-File-Scripts.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/_Old-Syllabus-Subjects/EE278-EEE278_Matlab-for-Engineers/Unit-5/Notes_Polynomial-Fitting_Study-Supplement-2.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/_Old-Syllabus-Subjects/EE278-EEE278_Matlab-for-Engineers/Books-and-Resources/Code_Polynomial-Fitting-Second-Order.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/_Old-Syllabus-Subjects/EE278-EEE278_Matlab-for-Engineers/Books-and-Resources/Code_Polynomial-Fitting-Second-Order.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/_Old-Syllabus-Subjects/EE278-EEE278_Matlab-for-Engineers/Unit-5/Notes_Polynomial-Fitting_Study-Supplement-2.pdf"
+  }
+ ]
+}

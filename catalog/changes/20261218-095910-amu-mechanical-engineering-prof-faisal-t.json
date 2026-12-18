@@ -1,0 +1,218 @@
+{
+ "id": "20261218-095910-amu-mechanical-engineering-prof-faisal-t",
+ "created": "2026-12-18T09:59:10+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Prof. Faisal Talib",
+  "note": "Study material that Prof. Faisal Talib (Department of Mechanical Engineering, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/832979948_10061772.pdf, https://api.amu.ac.in/storage/file/study_material/1774797796_10061772.pdf, https://api.amu.ac.in/storage/file/study_material/548199881_10061772.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Tech Mechanical Engineering (programme id btech-me, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); B.Tech Automobile Engineering (Electric & Hybrid Vehicles) (programme id btech-auto, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); B.E. Mechanical Engineering (Evening) (programme id be-me, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); M.Tech Machine Design (programme id mtech-md, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Robotics & Automation (programme id mtech-robo, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Thermal Engineering (programme id mtech-thermal, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Industrial & Production Engineering (programme id mtech-ipe, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem3/AEC2752_Lean-Methods-for-Automobile-Engineers/Syllabus/AEC2752_Syllabus_2026-27.pdf",
+   "s": 136857,
+   "h": "4c5d985f2f80dbd611b11ba30ff002b7c15490437425ae9fd3db84526d44a704",
+   "t": 1797587950,
+   "meta": {
+    "professor": "Dr. Faisal Talib",
+    "year": "2026-27",
+    "credit": "Prof. Faisal Talib"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem3/AEC2752_Lean-Methods-for-Automobile-Engineers/PYQs-and-Assignments/Z_Tutorial-5_2026-27.pdf",
+   "s": 127698,
+   "h": "cb16f30ff2f640beffad27feb63b269d1199286116c50c52c3154fc2373371ec",
+   "t": 1797587950,
+   "meta": {
+    "professor": "Dr. Faisal Talib",
+    "year": "2026-27",
+    "credit": "Prof. Faisal Talib"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem3/AEC2752_Lean-Methods-for-Automobile-Engineers/Unit-1/Lecture-Slides_Unit-1_Introduction-to-Lean-Manufacturing.pdf",
+   "s": 3395656,
+   "h": "7679ab6afcc7f75eea31e8eb24a3a9c7a7c4fb2e9a5a819ea057d94479574d21",
+   "t": 1797587950,
+   "meta": {
+    "professor": "Dr. Faisal Talib",
+    "year": "2026-27",
+    "credit": "Prof. Faisal Talib"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem3/AEC2752_Lean-Methods-for-Automobile-Engineers/Unit-2/Lecture-Slides_Unit-2_Part-A_Primary-Lean-Tools.pdf",
+   "s": 4132612,
+   "h": "c164b540165e042066b27b267e2459141310854d9d0e45d9c11c84b1ed974abc",
+   "t": 1797587950,
+   "meta": {
+    "professor": "Dr. Faisal Talib",
+    "year": "2026-27",
+    "credit": "Prof. Faisal Talib"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem3/AEC2752_Lean-Methods-for-Automobile-Engineers/Unit-2/Lecture-Slides_Unit-2_Part-B_Value-Stream-Mapping_2.pdf",
+   "s": 1447796,
+   "h": "38c3101220043ccfdead8c0e1bfb3cde7990d55d92c70938fdf84215470cc9df",
+   "t": 1797587950,
+   "meta": {
+    "professor": "Dr. Faisal Talib",
+    "year": "2026-27",
+    "credit": "Prof. Faisal Talib"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem3/AEC2752_Lean-Methods-for-Automobile-Engineers/Unit-3/Lecture-Slides_Unit-3_Part-A_Secondary-Lean-Tools_2.pdf",
+   "s": 2061683,
+   "h": "de7912d0552a368dec58e6cf0c851d76de59a917440fb044a81d6020bbea668c",
+   "t": 1797587950,
+   "meta": {
+    "professor": "Dr. Faisal Talib",
+    "year": "2026-27",
+    "credit": "Prof. Faisal Talib"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/MEC2412_Manufacturing-Technology-I/Syllabus/MEC2412-AEC2412_Syllabus_2023-24.pdf",
+   "s": 118541,
+   "h": "beb6d4a786a7920e62d4bb609575ec9b41c37445c525b5797c4d2ba3fa2a4edf",
+   "t": 1797587950,
+   "meta": {
+    "year": "2023-24",
+    "credit": "Prof. Faisal Talib"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Sem1/MEC6921_Production-Engineering-Lab/Manuals/Lab-Report-Guidelines_MEC6921.pdf",
+   "s": 71118,
+   "h": "0f475f9bcea50032019fdc83b44f640e3779163f481da3e2c1b5d8d900fceb17",
+   "t": 1797587950,
+   "meta": {
+    "professor": "Dr. Faisal Talib",
+    "credit": "Prof. Faisal Talib"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Sem1/MEC6921_Production-Engineering-Lab/Manuals/Lab-Manual_Production-Engineering-Laboratory.pdf",
+   "s": 698875,
+   "h": "7a6790da1e1bfdd34bc1daec02597679b2fd3cdca06bc77a3574527a90a9ba82",
+   "t": 1797587950,
+   "meta": {
+    "professor": "Dr. Faisal Talib",
+    "credit": "Prof. Faisal Talib"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem3/AEC2752_Lean-Methods-for-Automobile-Engineers/Unit-3/Lecture-Slides_Unit-3_Part-B_Kanban-System.pdf",
+   "meta": {
+    "credit": "Hasan, Prof. Faisal Talib",
+    "aka": [
+     "AEC2752-Unit-III (Part-b)_Secondary LM Tools.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem3/AEC2752_Lean-Methods-for-Automobile-Engineers/Unit-4/Lecture-Slides_Unit-4_LMS-Rules-and-Implementation.pdf",
+   "meta": {
+    "credit": "Hasan, Prof. Faisal Talib",
+    "aka": [
+     "AEC2752-Unit-IV (LMS Rules & Implementation).pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/MEC2412_Manufacturing-Technology-I/PYQs-and-Assignments/Z_Tutorial-1_2025-26_Units-2-and-4_Metal-Joining-and-Metrology.pdf",
+   "meta": {
+    "credit": "Syed Mohammad Talha, Prof. Faisal Talib",
+    "aka": [
+     "MEC2412-AEC2412-Tutorial Sheet-I (Submission Deadline- April 20, 2026 (Monday).pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/MEC2412_Manufacturing-Technology-I/Unit-2/Lecture-Slides_Metal-Joining_Part-A.pdf",
+   "meta": {
+    "credit": "Syed Mohammad Talha, Prof. Faisal Talib",
+    "aka": [
+     "MEC2412-AEC2412-Unit-II (Part-a)-Solid State Joining Processes.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/MEC2412_Manufacturing-Technology-I/Unit-2/Lecture-Slides_Liquid-Phase-Welding_Part-B.pdf",
+   "meta": {
+    "credit": "Syed Mohammad Talha, Prof. Faisal Talib",
+    "aka": [
+     "MEC2412-AEC2412-Unit-II (Part-b)-Liquid State Welding.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/MEC2412_Manufacturing-Technology-I/Unit-2/Lecture-Slides_Solid-Liquid-Phase-Welding_Part-C.pdf",
+   "meta": {
+    "credit": "Syed Mohammad Talha, Prof. Faisal Talib",
+    "aka": [
+     "MEC2412-AEC2412-Unit-II (Part-c)-Solid-Liquid State Welding.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/MEC2412_Manufacturing-Technology-I/Unit-4/Lecture-Slides_Metrology-and-Inspection_Part-A.pdf",
+   "meta": {
+    "credit": "Syed Mohammad Talha, Prof. Faisal Talib",
+    "aka": [
+     "MEC2412-AEC2412-Unit-IV (Part-a).pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/MEC2412_Manufacturing-Technology-I/Unit-4/Lecture-Slides_Angular-Measurement_Part-B.pdf",
+   "meta": {
+    "credit": "Syed Mohammad Talha, Prof. Faisal Talib",
+    "aka": [
+     "MEC2412-AEC2412-Unit-IV (Part-b)-Angular Measurement & CMM.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem3/MEC2932-AEC2932_Manufacturing-Technology-Lab-I/Manuals/Lab-Report-Structure.pdf",
+   "meta": {
+    "credit": "Farhan Baig, Prof. Faisal Talib",
+    "aka": [
+     "MEC2932-Guidelines for the Submission of Lab Report.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem3/MEC2932-AEC2932_Manufacturing-Technology-Lab-I/Manuals/Lab-Manual.pdf",
+   "meta": {
+    "credit": "Farhan Baig, Prof. Faisal Talib",
+    "aka": [
+     "MEC2932-Lab Manual.pdf"
+    ]
+   }
+  }
+ ]
+}

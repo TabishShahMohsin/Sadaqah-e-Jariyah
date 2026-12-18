@@ -1,0 +1,123 @@
+{
+ "id": "20261218-095504-amu-civil-engineering-prof-kausar-ali",
+ "created": "2026-12-18T09:55:04+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Prof. Kausar Ali",
+  "note": "Study material that Prof. Kausar Ali (Department of Civil Engineering, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/895870794_10077389.pdf, https://api.amu.ac.in/storage/file/study_material/1726438020_10077389.pdf, https://api.amu.ac.in/storage/file/study_material/511552422_10077389.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Tech Civil Engineering (programme id btech-ce, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering, 6 semesters); M.Tech Structural Engineering (programme id mtech-struct, folder Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering, 4 semesters); M.Tech Environmental Engineering (programme id mtech-env, folder Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering, 4 semesters); M.Tech Hydraulic Structures (programme id mtech-hyd, folder Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering, 4 semesters); M.Tech Sustainable Engineering (programme id mtech-sustain, folder Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering, 4 semesters); M.Tech Earthquake Engineering & Disaster Management (programme id mtech-quake, folder Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering, 4 semesters); M.Tech Geotechnical Engineering (programme id mtech-geotech, folder Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering, 4 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Sem2/CEC6180_Ground-Improvement-and-Geosynthetics/Unit-3/Class-Notes_Geosynthetics.pdf",
+   "s": 3131086,
+   "h": "9fafc54f53986a056a056899049bf3e62f5cc35e29d5c632cd51520c268166c6",
+   "t": 1797587704,
+   "meta": {
+    "professor": "Kausar",
+    "credit": "Prof. Kausar Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Sem2/CEC6180_Ground-Improvement-and-Geosynthetics/Unit-4/Class-Notes_Properties-of-Geosynthetics.pdf",
+   "s": 2089154,
+   "h": "8273e90511133994298af86055880d239f47b904effe65e4bf1a8b86ce4dd028",
+   "t": 1797587704,
+   "meta": {
+    "professor": "Kausar",
+    "credit": "Prof. Kausar Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem5/CEC3242_Foundation-Engineering/Unit-2/Lecture-Slides_Finite-Slopes.pdf",
+   "s": 3018466,
+   "h": "631ccc2275cec909978722d72eed1d856963c542499fe6d2662b8ba4bdd29044",
+   "t": 1797587704,
+   "meta": {
+    "professor": "Kausar",
+    "credit": "Prof. Kausar Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem5/CEC3242_Foundation-Engineering/Unit-2/Lecture-Slides_Infinite-Slopes.pdf",
+   "s": 2137549,
+   "h": "7f6f2561ea65666fab376470eefc06a438de13052401442cc932bf9538871b26",
+   "t": 1797587704,
+   "meta": {
+    "professor": "Kausar",
+    "credit": "Prof. Kausar Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem5/CEC3242_Foundation-Engineering/Unit-2/Class-Notes_Unit-2_Stability-of-Slopes.pdf",
+   "s": 1738761,
+   "h": "ece1541f914f39bfd84e48935b1fd80c035a43ea00a777100c88be32f9a6279f",
+   "t": 1797587704,
+   "meta": {
+    "credit": "Prof. Kausar Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Sem2/CEC6180_Ground-Improvement-and-Geosynthetics/Complete-Notes/Lecture-Slides_Ground-Improvement-and-Geosynthetics.pdf",
+   "s": 16223129,
+   "h": "1b33d693dafce986ebd8f3ff1b7c7ad9414bbf15c97a4ae6420c8e18260b7632",
+   "t": 1797587704,
+   "meta": {
+    "source": "amu.ac.in faculty profile",
+    "professor": "Kausar",
+    "credit": "Prof. Kausar Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem5/CEC3242_Foundation-Engineering/PYQs-and-Assignments/Z_Tutorial-2_Stability-of-Slopes.pdf",
+   "s": 499612,
+   "h": "174ef5d2c12e0fad644282c7d1e5760ef6fedb49d939cd2215b69fc332bdb5d9",
+   "t": 1797587704,
+   "meta": {
+    "source": "amu.ac.in faculty profile",
+    "professor": "Kausar",
+    "credit": "Prof. Kausar Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem5/CEC3242_Foundation-Engineering/PYQs-and-Assignments/Z_Tutorial_Pile-Foundation.pdf",
+   "s": 305284,
+   "h": "9683acf9731c79c40b7ae32b34b448cac840337c590deccbd78c6c471005af77",
+   "t": 1797587704,
+   "meta": {
+    "source": "amu.ac.in faculty profile",
+    "professor": "Kausar",
+    "credit": "Prof. Kausar Ali"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem5/CEC3242_Foundation-Engineering/Complete-Notes/Lecture-Slides_Pile-Foundation.pdf",
+   "meta": {
+    "credit": "Sabahat Ahmad Khan, Prof. Kausar Ali",
+    "aka": [
+     "PILE FOUNDATION.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem5/CEC3242_Foundation-Engineering/Complete-Notes/Lecture-Slides_Infinite-Slope.pdf",
+   "meta": {
+    "credit": "Sabahat Ahmad Khan, Prof. Kausar Ali",
+    "aka": [
+     "SLOPE STABILITY.pdf"
+    ]
+   }
+  }
+ ]
+}

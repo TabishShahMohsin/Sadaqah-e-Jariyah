@@ -1,0 +1,57 @@
+{
+ "id": "20261218-095758-amu-mechanical-engineering-dr-suhail-ahm",
+ "created": "2026-12-18T09:57:58+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Suhail Ahmad Khan",
+  "note": "Study material that Dr. Suhail Ahmad Khan (Department of Mechanical Engineering, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/2033456471_10079370.pdf, https://api.amu.ac.in/storage/file/study_material/808839030_10079370.pdf, https://api.amu.ac.in/storage/file/study_material/1753129418_10079370.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Tech Mechanical Engineering (programme id btech-me, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); B.Tech Automobile Engineering (Electric & Hybrid Vehicles) (programme id btech-auto, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); B.E. Mechanical Engineering (Evening) (programme id be-me, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); M.Tech Machine Design (programme id mtech-md, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Robotics & Automation (programme id mtech-robo, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Thermal Engineering (programme id mtech-thermal, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Industrial & Production Engineering (programme id mtech-ipe, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/MEC2212_Applied-Thermodynamics/PYQs-and-Assignments/Z_Tutorial-1_Unit-1.pdf",
+   "s": 110288,
+   "h": "f7f95e3283ce6c51ff4ae326907dc467e2ec6d9a067e96f6560cf049122725c5",
+   "t": 1797587878,
+   "meta": {
+    "credit": "Dr. Suhail Ahmad Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/MEC2212_Applied-Thermodynamics/Books-and-Resources/Chart_Generalized-Compressibility-and-Entropy-Departure.pdf",
+   "s": 856748,
+   "h": "5c4d85ede0ab9dc62996725bae677bbe8e7cb3b5c92e922029fffadb12c99347",
+   "t": 1797587878,
+   "meta": {
+    "source": "AMU website (official)",
+    "year": "2025-26",
+    "credit": "Dr. Suhail Ahmad Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/MEC2212_Applied-Thermodynamics/Unit-4/Lecture-Slides_Unit-4_Refrigeration-Systems-and-Compressors.pdf",
+   "s": 6054778,
+   "h": "3fa2984dd09d0a1cd6d6ecd4f2e837bbe3b36f45ddb0b844a99b1311b15c3121",
+   "t": 1797587878,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Dr. Mohammad Asif",
+    "credit": "Dr. Suhail Ahmad Khan"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/MEA1112_Thermal-Sciences/Unit-2/Lecture-Slides_Properties-of-Pure-Substances_Part-2.pdf",
+   "meta": {
+    "credit": "Farhan Baig, Dr. Suhail Ahmad Khan",
+    "aka": [
+     "EMEA1112- Pure Substance (UNIT 2).pdf"
+    ]
+   }
+  }
+ ]
+}

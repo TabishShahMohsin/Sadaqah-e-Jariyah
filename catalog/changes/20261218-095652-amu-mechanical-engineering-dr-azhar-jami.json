@@ -1,0 +1,308 @@
+{
+ "id": "20261218-095652-amu-mechanical-engineering-dr-azhar-jami",
+ "created": "2026-12-18T09:56:52+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Azhar Jamil",
+  "note": "Study material that Dr. Azhar Jamil (Department of Mechanical Engineering, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/1640568526_10059288.pdf, https://api.amu.ac.in/storage/file/study_material/1376876466_10059288.pdf, https://api.amu.ac.in/storage/file/study_material/43367438_10059288.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Tech Mechanical Engineering (programme id btech-me, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); B.Tech Automobile Engineering (Electric & Hybrid Vehicles) (programme id btech-auto, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); B.E. Mechanical Engineering (Evening) (programme id be-me, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); M.Tech Machine Design (programme id mtech-md, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Robotics & Automation (programme id mtech-robo, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Thermal Engineering (programme id mtech-thermal, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Industrial & Production Engineering (programme id mtech-ipe, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3942-AEC3942_Solid-Modelling-and-Analysis-Lab/Manuals/Tutorial_ABAQUS-Solid-Modelling-and-Analysis.pdf",
+   "s": 3262442,
+   "h": "933c8ad99761ddf9b6846d2463f27a624c16481a7464b9cd856657563070d833",
+   "t": 1797587812,
+   "meta": {
+    "professor": "Azhar Jamil",
+    "credit": "Dr. Azhar Jamil"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem5/AEC3112_Design-of-Vehicle-Components/Unit-4/Lecture-Slides_IC-Engine-Cylinder.pdf",
+   "s": 770744,
+   "h": "a327a6fa854042bc452ae5e9b6f23aada70792c17d876e4174390640effd19dc",
+   "t": 1797587812,
+   "meta": {
+    "professor": "Azhar Jamil",
+    "credit": "Dr. Azhar Jamil"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem5/AEC3112_Design-of-Vehicle-Components/Unit-4/Lecture-Slides_IC-Engine-Piston.pdf",
+   "s": 614964,
+   "h": "f0fe8c3ef3895cfa77dbea8ced49b961dc28eec12ed4148d1294a741b4d895f2",
+   "t": 1797587812,
+   "meta": {
+    "professor": "Azhar Jamil",
+    "credit": "Dr. Azhar Jamil"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/_Old-Syllabus-Subjects/MEE4110_Fracture-Mechanics/Complete-Notes/Lecture-01_Fracture-Mechanics-Overview.pdf",
+   "s": 846624,
+   "h": "96db5714813f63bd13622bfeffb477d90735af4d185873dd0e4ff04903b143aa",
+   "t": 1797587812,
+   "meta": {
+    "professor": "Azhar Jamil",
+    "credit": "Dr. Azhar Jamil"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/_Old-Syllabus-Subjects/MEE4110_Fracture-Mechanics/Complete-Notes/Lecture-10_Crack-Tip-Opening-Displacement.pdf",
+   "s": 515758,
+   "h": "e84856b49dee775aaca14f63563d764a46e328306e5206e65d6cf6a0ffd3535d",
+   "t": 1797587812,
+   "meta": {
+    "professor": "Azhar Jamil",
+    "credit": "Dr. Azhar Jamil"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/_Old-Syllabus-Subjects/MEE4110_Fracture-Mechanics/Complete-Notes/Lecture-11_Pressure-Vessel-Design-Example.pdf",
+   "s": 237720,
+   "h": "88a0f973caa155f8a7a83393d90b8e7c3dc0e634d592efe866ab686368cbe580",
+   "t": 1797587812,
+   "meta": {
+    "professor": "Azhar Jamil",
+    "credit": "Dr. Azhar Jamil"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/_Old-Syllabus-Subjects/MEE4110_Fracture-Mechanics/Unit-2/Lecture-02_Linear-Elastic-Fracture-Mechanics-Griffiths-Theory.pdf",
+   "s": 1411639,
+   "h": "035fc62db7b5ce1a765c66d0a32695b71e6f848dd6b050ae1bc838165a222435",
+   "t": 1797587812,
+   "meta": {
+    "professor": "Azhar Jamil",
+    "credit": "Dr. Azhar Jamil"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/_Old-Syllabus-Subjects/MEE4110_Fracture-Mechanics/Unit-1/Lecture-03_Fracture-Mechanics-and-Fracture-Toughness-Stress-Concentration.pdf",
+   "s": 1320058,
+   "h": "af6c37d75a58b76c98eee383a7a2da294b3fbf4458152c0be758f8d0be8cd764",
+   "t": 1797587812,
+   "meta": {
+    "professor": "Azhar Jamil",
+    "credit": "Dr. Azhar Jamil"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/_Old-Syllabus-Subjects/MEE4110_Fracture-Mechanics/Unit-2/Lecture-04_Westergaards-Solution-for-Cracks.pdf",
+   "s": 1315101,
+   "h": "f924c43a79bda99162fc755d4a0f5de0ea4f32a60dd77ffef3615b03293f2996",
+   "t": 1797587812,
+   "meta": {
+    "professor": "Azhar Jamil",
+    "credit": "Dr. Azhar Jamil"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/_Old-Syllabus-Subjects/MEE4110_Fracture-Mechanics/Unit-2/Lecture-05_Airy-Stress-Functions.pdf",
+   "s": 734297,
+   "h": "fcad6ee81a5d5cf7f174705bae2c2e9ac4e66ced30b5b11fbf16d78a8873525e",
+   "t": 1797587812,
+   "meta": {
+    "professor": "Azhar Jamil",
+    "credit": "Dr. Azhar Jamil"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/_Old-Syllabus-Subjects/MEE4110_Fracture-Mechanics/Unit-4/Lecture-06_Elastic-Plastic-Fracture-Mechanics.pdf",
+   "s": 739132,
+   "h": "7929b6e0082ceacd4f9f23c166858bfcfc289ea3df16500d65902521f08ade8d",
+   "t": 1797587812,
+   "meta": {
+    "professor": "Azhar Jamil",
+    "credit": "Dr. Azhar Jamil"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/_Old-Syllabus-Subjects/MEE4110_Fracture-Mechanics/Unit-3/Lecture-07_Energy-Release-Rate-of-a-DCB-Specimen.pdf",
+   "s": 847011,
+   "h": "ffeb4734952ac001988b6f4810bf6121475d64d51c1280078278b3e297a40205",
+   "t": 1797587812,
+   "meta": {
+    "professor": "Azhar Jamil",
+    "credit": "Dr. Azhar Jamil"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/_Old-Syllabus-Subjects/MEE4110_Fracture-Mechanics/Complete-Notes/Lecture-Slides_J-Integral_Defined-and-Path-Independence.pdf",
+   "s": 1027220,
+   "h": "f9fcf8b15f8668405f53982bb52a9e1b407003bd7ea8e8b1a1dfb4cac6e02b26",
+   "t": 1797587812,
+   "meta": {
+    "professor": "Azhar Jamil",
+    "credit": "Dr. Azhar Jamil"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/_Old-Syllabus-Subjects/MEE4110_Fracture-Mechanics/Complete-Notes/Lecture-Slides_J-Integral-Exercise-Session.pdf",
+   "s": 625208,
+   "h": "ff5c563c9d6baa6973c73a12a1b078468f444e4e4627fe31d0350dafbea491aa",
+   "t": 1797587812,
+   "meta": {
+    "professor": "Azhar Jamil",
+    "credit": "Dr. Azhar Jamil"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem5/MEC3112_Machine-Design-II/Unit-4/Lecture-Slides_Gear-Design-Classroom-Problem.pdf",
+   "s": 547532,
+   "h": "eeabf63b4b478ca4dc5d402756254918207416b417147ba8e473a7e5d7dd7866",
+   "t": 1797587812,
+   "meta": {
+    "professor": "Azhar Jamil",
+    "credit": "Dr. Azhar Jamil"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem5/MEC3112_Machine-Design-II/Unit-1/Lecture-Slides_Belt-Rope-and-Chain-Drives.pdf",
+   "s": 1099628,
+   "h": "3b9da95b1b55d54c01ad992564abf7b44737afd8c522fc9b112e1932e202a5a2",
+   "t": 1797587812,
+   "meta": {
+    "professor": "Azhar Jamil",
+    "credit": "Dr. Azhar Jamil"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem3/MEC2912-AEC2912_Machine-Drawing-Lab/Unit-1/Lecture-Slides_Introduction-and-AutoCAD.pdf",
+   "s": 2127646,
+   "h": "b5a60ede4deb36ce12f2066ca862a20028185a65bcf494d402c941eb847596c6",
+   "t": 1797587812,
+   "meta": {
+    "professor": "Azhar Jamil",
+    "credit": "Dr. Azhar Jamil"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem3/MEC2912-AEC2912_Machine-Drawing-Lab/Unit-3/Z_Assignment-3_Flexible-Coupling-Assembly.pdf",
+   "s": 421051,
+   "h": "30e3bc68273c44c4e69f0e1ec422207da63a0703983ad4fe548047a55d395823",
+   "t": 1797587812,
+   "meta": {
+    "professor": "Azhar Jamil",
+    "credit": "Dr. Azhar Jamil"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem5/MEC3112_Machine-Design-II/Unit-4/Lecture-Slides_Gears.pdf",
+   "meta": {
+    "credit": "Hasan, Md Yousuf, Dr. Azhar Jamil",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem5/MEC3112_Machine-Design-II/Unit-3/Lecture-Slides_Gears.pdf",
+     "Machine Design II Gears.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem5/MEC3112_Machine-Design-II/Unit-1/Lecture-01_Introduction.pdf",
+   "meta": {
+    "credit": "Farhan Baig, Hasan, Dr. Azhar Jamil",
+    "aka": [
+     "Machine Design II L1.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem5/MEC3112_Machine-Design-II/Unit-1/Lecture-Slides_Types-of-Welded-Joints.pdf",
+   "meta": {
+    "credit": "Hasan, Md Yousuf, Dr. Azhar Jamil",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem5/MEC3112_Machine-Design-II/Unit-1/Lecture-Slides_Welded-Joints.pdf",
+     "Machine Design II L2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem5/MEC3112_Machine-Design-II/Unit-1/Lecture-03_Unsymmetrical-Welded-Joints.pdf",
+   "meta": {
+    "credit": "Farhan Baig, Hasan, Md Yousuf, Dr. Azhar Jamil",
+    "aka": [
+     "Machine Design II L3.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem5/MEC3112_Machine-Design-II/Unit-1/Lecture-Slides_Brakes.pdf",
+   "meta": {
+    "credit": "Hasan, Md Yousuf, Dr. Azhar Jamil",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem5/MEC3112_Machine-Design-II/Unit-1/Lecture-Slides_Brakes_2.pdf",
+     "Machine Design II L4.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem5/MEC3112_Machine-Design-II/Unit-1/Lecture-Slides_Drum-Brake.pdf",
+   "meta": {
+    "credit": "Hasan, Md Yousuf, Dr. Azhar Jamil",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem5/MEC3112_Machine-Design-II/Unit-1/Lecture-Slides_Drum-Brakes.pdf",
+     "Machine Design II L5.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem5/MEC3112_Machine-Design-II/Unit-1/Lecture-Slides_Block-Brake.pdf",
+   "meta": {
+    "credit": "Hasan, Md Yousuf, Dr. Azhar Jamil",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem5/MEC3112_Machine-Design-II/Unit-1/Lecture-Slides_Block-Brakes.pdf",
+     "Machine Design II L6.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem5/MEC3112_Machine-Design-II/Unit-1/Lecture-Slides_Clutch.pdf",
+   "meta": {
+    "credit": "Hasan, Md Yousuf, Dr. Azhar Jamil",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem5/MEC3112_Machine-Design-II/Unit-1/Lecture-Slides_Clutch_2.pdf",
+     "Machine Design II L7 (Clutch).pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem5/MEC3112_Machine-Design-II/Unit-1/Lecture-Slides_Fillet-Welded-Joints.pdf",
+   "meta": {
+    "credit": "Hasan, Md Yousuf, Dr. Azhar Jamil",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem5/MEC3112_Machine-Design-II/Unit-1/Lecture-Slides_Fillet-Welded-Joints_2.pdf",
+     "Machine Design II MEC3110 L-2a.pdf"
+    ]
+   }
+  }
+ ]
+}

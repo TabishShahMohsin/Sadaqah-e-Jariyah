@@ -1,0 +1,379 @@
+{
+ "id": "20261218-095751-amu-mechanical-engineering-dr-shahid-hus",
+ "created": "2026-12-18T09:57:51+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Shahid Husain",
+  "note": "Study material that Dr. Shahid Husain (Department of Mechanical Engineering, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/1549.pdf, https://api.amu.ac.in/storage/file/study_material/99992638.pdf, https://api.amu.ac.in/storage/file/study_material/99992642.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Tech Mechanical Engineering (programme id btech-me, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); B.Tech Automobile Engineering (Electric & Hybrid Vehicles) (programme id btech-auto, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); B.E. Mechanical Engineering (Evening) (programme id be-me, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); M.Tech Machine Design (programme id mtech-md, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Robotics & Automation (programme id mtech-robo, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Thermal Engineering (programme id mtech-thermal, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Industrial & Production Engineering (programme id mtech-ipe, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3222-AEC3222_I-C-Engines/Unit-2/Notes_Ignition-Systems.pdf",
+   "s": 859142,
+   "h": "1cd145d613c8dac705e1c8644837efe42c9a1c0772636a355c2f581b02854a9b",
+   "t": 1797587871,
+   "meta": {
+    "professor": "Shahid Husain",
+    "credit": "Dr. Shahid Husain"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3222-AEC3222_I-C-Engines/Unit-2/Notes_Spark-Plugs-and-Ignition-Timing.pdf",
+   "s": 1019385,
+   "h": "3925a14c71bbae6c71caaf7236f21f6ebbd71754766c705ebadad9bc64e681d7",
+   "t": 1797587871,
+   "meta": {
+    "professor": "Shahid Husain",
+    "credit": "Dr. Shahid Husain"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem5/AEC3112_Design-of-Vehicle-Components/Unit-1/Lecture-Slides_Unit-1_Braking-System.pdf",
+   "s": 1118999,
+   "h": "e5cdf0486b9016dbd493aa62363b163aeef5f18657f51218205aa0e401911081",
+   "t": 1797587871,
+   "meta": {
+    "professor": "Shahid Husain",
+    "credit": "Dr. Shahid Husain"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem5/AEC3242_Fuels-Lubricants-and-Coolants/Unit-3/Lecture-Slides_Lubrication-System_2.pdf",
+   "s": 2741252,
+   "h": "ce26be8f89a5081e9abd7660f51d77e772ddd3558363cfe19bb76c50393efa3c",
+   "t": 1797587871,
+   "meta": {
+    "professor": "Shahid Husain",
+    "credit": "Dr. Shahid Husain"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3222-AEC3222_I-C-Engines/Unit-3/Notes_Combustion-Chambers-for-SI-Engines.pdf",
+   "s": 1363932,
+   "h": "0e66e060141f36b8282425fa6faeedcd50e6bb0dc6bb8458013154891d64abe1",
+   "t": 1797587871,
+   "meta": {
+    "professor": "Shahid Husain",
+    "credit": "Dr. Shahid Husain"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem3/MEA2422-AEA2422_Experimental-Methods-and-Analysis/Syllabus/MEA2422_Old-Syllabus.pdf",
+   "s": 802764,
+   "h": "8496be197119648d965e6fdb25595139b59381f20db8a57fa1e05c574033df4c",
+   "t": 1797587871,
+   "meta": {
+    "professor": "Shahid Husain",
+    "credit": "Dr. Shahid Husain"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3222-AEC3222_I-C-Engines/Unit-1/Lecture-Slides_Firing-Order-and-Ignition-System.pdf",
+   "s": 6468321,
+   "h": "6d8b8c857c2d74da00bfe2cc7a39392f6cb1ed7ded837e3a284149c7483a578b",
+   "t": 1797587871,
+   "meta": {
+    "professor": "Shahid Husain",
+    "credit": "Dr. Shahid Husain"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3222-AEC3222_I-C-Engines/Unit-2/Notes_Fuel-Air-Cycles-and-Actual-Cycles.pdf",
+   "s": 2784256,
+   "h": "32b77eff938ddad130101e12eb16e98f45e4074c69cc25c8abbde4dbb91e8e48",
+   "t": 1797587871,
+   "meta": {
+    "professor": "Shahid Husain",
+    "credit": "Dr. Shahid Husain"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3222-AEC3222_I-C-Engines/PYQs-and-Assignments/Z_Assignment-1_Alternate-Fuels-for-IC-Engines.pdf",
+   "s": 6444,
+   "h": "008e39d82973582d679a1aa52de4b8a727d2268f6ebbe920cbc55e771bd638b3",
+   "t": 1797587871,
+   "meta": {
+    "professor": "Shahid Husain",
+    "credit": "Dr. Shahid Husain"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3222-AEC3222_I-C-Engines/Unit-2/Lecture-Slides_Ideal-Intake-and-Exhaust-Processes.pdf",
+   "s": 443133,
+   "h": "6243b3842054bdf4011c37c3b6f5437357aa778b77c289d20056579506d01a48",
+   "t": 1797587871,
+   "meta": {
+    "credit": "Dr. Shahid Husain"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3222-AEC3222_I-C-Engines/Unit-1/Class-Notes_Unit-1_IC-Engines_MEC3222.pdf",
+   "s": 6752926,
+   "h": "e1cfb935982fde26756dad828e1d086da739de5470cf32eb8bce7371dcbe1e98",
+   "t": 1797587871,
+   "meta": {
+    "professor": "Shahid Husain",
+    "credit": "Dr. Shahid Husain"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem3/MEA2422-AEA2422_Experimental-Methods-and-Analysis/PYQs-and-Assignments/Z_Assignment-1_unknown_Home-Assignment.pdf",
+   "s": 423136,
+   "h": "1536203efb265eb78d8a79953c262639ed7aba45193256fdb647cd916082deb1",
+   "t": 1797587871,
+   "meta": {
+    "professor": "Shahid Husain",
+    "credit": "Dr. Shahid Husain"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem3/MEA2422-AEA2422_Experimental-Methods-and-Analysis/Unit-3/Class-Notes_Classification-of-Instruments.pdf",
+   "s": 1864292,
+   "h": "7e5217ca21343465a1f2bb5d454ebd57dc4975b777b843debbdddfd612f5cb54",
+   "t": 1797587871,
+   "meta": {
+    "professor": "Shahid Husain",
+    "credit": "Dr. Shahid Husain"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem3/MEA2422-AEA2422_Experimental-Methods-and-Analysis/Unit-3/Notes_Unit-3_Dynamic-Characteristics_MEA2420.pdf",
+   "s": 3346174,
+   "h": "1fddcf4427dd120bbb1c950493d03f805e5ede8a567267778c0ce8f9fc149261",
+   "t": 1797587871,
+   "meta": {
+    "professor": "Shahid Husain",
+    "credit": "Dr. Shahid Husain"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem3/MEA2422-AEA2422_Experimental-Methods-and-Analysis/Unit-3/Notes_Unit-3_Functional-Elements-of-a-Measurement-System.pdf",
+   "s": 2131596,
+   "h": "ba89d5327f9529ce258caa683d804464c032394aa071caeeccf0216a62dcea23",
+   "t": 1797587871,
+   "meta": {
+    "professor": "Shahid Husain",
+    "credit": "Dr. Shahid Husain"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem3/MEA2422-AEA2422_Experimental-Methods-and-Analysis/Unit-3/Lecture-Slides_Static-Characteristics-of-Instruments.pdf",
+   "s": 1403436,
+   "h": "da1a116d8f96d2bd8ea81b9427f661ef3efafe0cec2af38b356073b5cf6ebaa4",
+   "t": 1797587871,
+   "meta": {
+    "credit": "Dr. Shahid Husain"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE6420_Multiphase-flows/Syllabus/MEE6420_Syllabus_2.pdf",
+   "s": 412122,
+   "h": "106eb4e54f0b17324d34b3cb0e4640018288c115bbae55aae6d9f9ffb51b359a",
+   "t": 1797587871,
+   "meta": {
+    "credit": "Dr. Shahid Husain"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE6420_Multiphase-flows/Unit-1/Notes_Unit-1_Introduction-to-Multiphase-Flow.pdf",
+   "s": 3547803,
+   "h": "250c308375260bdcc4bbea9f067ac2f2a8ddf4e127d429f4c2d7d631df09fde5",
+   "t": 1797587871,
+   "meta": {
+    "credit": "Dr. Shahid Husain"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE6420_Multiphase-flows/Unit-2/Class-Notes_Unit-2_Homogeneous-Flow.pdf",
+   "s": 1368485,
+   "h": "004d5a5d094ae2441954c2630302c74c19949986e696ff097b9991671fea6039",
+   "t": 1797587871,
+   "meta": {
+    "credit": "Dr. Shahid Husain"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3232_Energy-Conversion-Systems/Unit-1/Lecture-Slides_Direct-Energy-Conversion-System.pdf",
+   "s": 1723432,
+   "h": "538378adc6e7203fda00de7b927ee69d3144602837497752e9b97953f46fbc59",
+   "t": 1797587871,
+   "meta": {
+    "professor": "Shahid Husain",
+    "credit": "Dr. Shahid Husain"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3232_Energy-Conversion-Systems/Unit-1/Lecture-Slides_Energy-Sources.pdf",
+   "s": 1120717,
+   "h": "e464098341bc31686ef63af43d01118df8016ee7a3ce4e65529a93d9c73a03e8",
+   "t": 1797587871,
+   "meta": {
+    "credit": "Dr. Shahid Husain"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3232_Energy-Conversion-Systems/Unit-1/Lecture-Slides_Gas-Power-Plant.pdf",
+   "s": 285165,
+   "h": "2c041bb5b620600548d2b7099d50ef90ec9446640283ff0c6cdcc53faf02e4c3",
+   "t": 1797587871,
+   "meta": {
+    "professor": "Shahid Husain",
+    "credit": "Dr. Shahid Husain"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3232_Energy-Conversion-Systems/Unit-1/Lecture-Slides_Geothermal-Power-Plant.pdf",
+   "s": 921239,
+   "h": "47b67a6a2fe5094e0e3ce83fb9ee4df36c9a293662efd93e3f0d07513e5accc8",
+   "t": 1797587871,
+   "meta": {
+    "professor": "Shahid Husain",
+    "credit": "Dr. Shahid Husain"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3232_Energy-Conversion-Systems/Unit-1/Lecture-Slides_Hydro-Power-Plant.pdf",
+   "s": 1260652,
+   "h": "75f38bc4f2bd8dab94b5fa4c51417441d4aca829ad23eaa017c920b2acd488ee",
+   "t": 1797587871,
+   "meta": {
+    "professor": "Shahid Husain",
+    "credit": "Dr. Shahid Husain"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3232_Energy-Conversion-Systems/Unit-1/Lecture-Slides_Thermal-Power-Plant.pdf",
+   "s": 1065956,
+   "h": "ae19d17babd690e8b534b6f14fef5888c8e67b1fdd977505ba6587ef66905922",
+   "t": 1797587871,
+   "meta": {
+    "professor": "Shahid Husain",
+    "credit": "Dr. Shahid Husain"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Sem2/MEC6942_Thermo-fluid-Lab/Manuals/Manuals_Thermo-Fluid-Lab-Manual.pdf",
+   "s": 4696083,
+   "h": "37e0bc59e91db7b2f4a6b073505c8b31b2b70f689f03a40be12d454ce5745513",
+   "t": 1797587871,
+   "meta": {
+    "professor": "Shahid Husain",
+    "credit": "Dr. Shahid Husain"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3222-AEC3222_I-C-Engines/PYQs-and-Assignments/Z_Tutorial_Cycle-Numericals_ME-324.pdf",
+   "s": 885443,
+   "h": "11ca390bcc44332646e23f909479a886e260b659740bbf7ee5476208a55746c3",
+   "t": 1797587871,
+   "meta": {
+    "professor": "Shahid Husain",
+    "credit": "Dr. Shahid Husain"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3222-AEC3222_I-C-Engines/PYQs-and-Assignments/Z_Tutorial_Gas-Turbines_2018-19_ME324.pdf",
+   "s": 134006,
+   "h": "aac07c322e5941fc1b74d7ca849307ccb91439fe950859ee2529e83e1e0dbee7",
+   "t": 1797587871,
+   "meta": {
+    "professor": "Shahid Husain",
+    "year": "2018-19",
+    "credit": "Dr. Shahid Husain"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3222-AEC3222_I-C-Engines/Unit-2/Lecture-Slides_Fuel-Injection-in-Gasoline-Engines.pdf",
+   "meta": {
+    "credit": "Md Yousuf, Dr. Shahid Husain",
+    "aka": [
+     "Automotive_Engg_Unit_2_Electronic_Injection.pdf",
+     "Automotive_Unit_2_Fuel_injection_in_gasoline_engines.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3222-AEC3222_I-C-Engines/Unit-2/Lecture-Slides_Fuel-Injection-System.pdf",
+   "meta": {
+    "credit": "Md Yousuf, Dr. Shahid Husain",
+    "aka": [
+     "Automotive_Unit_2_Fuel_injection_fuel pump_fuel injector_etc.pdf",
+     "Fuel_Injection.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3222-AEC3222_I-C-Engines/Unit-2/Lecture-Slides_Carburetion.pdf",
+   "meta": {
+    "credit": "Md Yousuf, Dr. Shahid Husain",
+    "aka": [
+     "Carburetion.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3222-AEC3222_I-C-Engines/Syllabus/ME324_Old-Syllabus.pdf",
+   "meta": {
+    "credit": "Md Yousuf, Dr. Shahid Husain",
+    "aka": [
+     "ME324_Syllabus.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3222-AEC3222_I-C-Engines/Unit-3/Lecture-Slides_Supercharging.pdf",
+   "meta": {
+    "credit": "Md Yousuf, Dr. Shahid Husain",
+    "aka": [
+     "Supercharging.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/PYQs-and-Assignments/Z_Tutorial-1_Unit-1.pdf",
+   "meta": {
+    "credit": "Umar Iqbal, Dr. Mohammad Asif, Dr. Shahid Husain",
+    "aka": [
+     "Tute1 EME 340.pdf",
+     "Tutorial_Sheet_Unit_1_Economics.pdf"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,314 @@
+{
+ "id": "20261218-095843-amu-mechanical-engineering-prof-ahmad-al",
+ "created": "2026-12-18T09:58:43+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Prof. Ahmad Ali Khan",
+  "note": "Study material that Prof. Ahmad Ali Khan (Department of Mechanical Engineering, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/1718011596_3403.pdf, https://api.amu.ac.in/storage/file/study_material/100012337.pdf, https://api.amu.ac.in/storage/file/study_material/100012338.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Tech Mechanical Engineering (programme id btech-me, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); B.Tech Automobile Engineering (Electric & Hybrid Vehicles) (programme id btech-auto, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); B.E. Mechanical Engineering (Evening) (programme id be-me, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); M.Tech Machine Design (programme id mtech-md, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Robotics & Automation (programme id mtech-robo, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Thermal Engineering (programme id mtech-thermal, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Industrial & Production Engineering (programme id mtech-ipe, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4112_Mechanical-Vibrations/Syllabus/MEC4110_Old-Syllabus_CO-PO-PSO-Artriculation-Matrix_Mechanical-Vibrations.pdf",
+   "s": 351737,
+   "h": "665957139680c2547a89f9561e4d57388cc6b0f9316d5fcb19e848bc2839e38b",
+   "t": 1797587923,
+   "meta": {
+    "professor": "Ahmad Ali Khan",
+    "credit": "Prof. Ahmad Ali Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4942_Vibrations-Lab/Manuals/Experiment-6_Two-Rotor-System.pdf",
+   "s": 1134318,
+   "h": "2a3468a3985c6461997c464d25ff26ab22931ecb30e146ba8fe8a764b8c0e0e8",
+   "t": 1797587923,
+   "meta": {
+    "credit": "Prof. Ahmad Ali Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4942_Vibrations-Lab/Manuals/Experiment-7_Forced-Vibration.pdf",
+   "s": 1627945,
+   "h": "959798630de264c3845ea313f5fcde2d4680e89820df8a6e352d01d68b81664f",
+   "t": 1797587923,
+   "meta": {
+    "credit": "Prof. Ahmad Ali Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4942_Vibrations-Lab/Manuals/Experiment-8_Whirling-of-Shaft.pdf",
+   "s": 1675877,
+   "h": "3968578eb7b0502c40d78fa741522a257863fb26eaf21a229ccd8a3c0a48ac24",
+   "t": 1797587923,
+   "meta": {
+    "credit": "Prof. Ahmad Ali Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4942_Vibrations-Lab/Manuals/Experiment-5_Spring-Mass-System.pdf",
+   "s": 1346018,
+   "h": "4790fb22b2e21302c4f33fb338ddd9d8b68556d820ec2908e64e8ed76d29bd60",
+   "t": 1797587923,
+   "meta": {
+    "credit": "Prof. Ahmad Ali Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4112_Mechanical-Vibrations/PYQs-and-Assignments/Z_Tutorial-2_2014-15_Forced-Vibrations.pdf",
+   "s": 426634,
+   "h": "9126f5f932c500af1be7089162e4f52f3b9af8d5b3aaa33d63b4aa2be2544e19",
+   "t": 1797587923,
+   "meta": {
+    "year": "2014-15",
+    "credit": "Prof. Ahmad Ali Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE7350_Condition-Monitoring/Complete-Notes/Lecture-Slides_Condition-Monitoring-of-Machines.pdf",
+   "s": 1699786,
+   "h": "a1223e4e167a508ab42202b95cfc432188d5d666c28957cb2a428c5051de95a4",
+   "t": 1797587923,
+   "meta": {
+    "professor": "Ahmad Ali Khan",
+    "credit": "Prof. Ahmad Ali Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE7350_Condition-Monitoring/Syllabus/MEE7350_Syllabus_2.pdf",
+   "s": 1485911,
+   "h": "eed04efbd7a5446b20474ce0fb2c24e4be2d6654ade4ffaa22ceda23c643c4f7",
+   "t": 1797587923,
+   "meta": {
+    "professor": "Ahmad Ali Khan",
+    "credit": "Prof. Ahmad Ali Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4112_Mechanical-Vibrations/PYQs-and-Assignments/Z_Tutorial-2_2020-21.pdf",
+   "s": 1077284,
+   "h": "f9ec95d7ff138be5d0439be6b9c2591df4b84d022868071b0b38507eab7db23d",
+   "t": 1797587923,
+   "meta": {
+    "professor": "Ahmad Ali Khan",
+    "year": "2020-21",
+    "credit": "Prof. Ahmad Ali Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE6770_Random-Vibrations/Complete-Notes/Lecture-Slides_Random-Vibration.pdf",
+   "s": 13371109,
+   "h": "bdf2b2d07d1f2a01625cb85d0f2828cf3159c5248eaffc393a99f2bf71f96105",
+   "t": 1797587923,
+   "meta": {
+    "professor": "Ahmad Ali Khan",
+    "credit": "Prof. Ahmad Ali Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4112_Mechanical-Vibrations/Syllabus/ME411_Old-Syllabus.pdf",
+   "s": 41068,
+   "h": "1016367e4df5c6406e31a0472db7145316b4094004dcad4054b0f2b3abfd4a6e",
+   "t": 1797587923,
+   "meta": {
+    "professor": "Ahmad Ali Khan",
+    "credit": "Prof. Ahmad Ali Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE6770_Random-Vibrations/Complete-Notes/Lecture-Slides_Analysis-of-Finite-Length-Records.pdf",
+   "s": 1980083,
+   "h": "cb1c5cd84af4dae2b5b393d74dd34943a26b571415aeb00c41146c6177d5191d",
+   "t": 1797587923,
+   "meta": {
+    "professor": "Ahmad Ali Khan",
+    "credit": "Prof. Ahmad Ali Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4112_Mechanical-Vibrations/Syllabus/MEC4112_Syllabus_2020-21.pdf",
+   "s": 69001,
+   "h": "997f6b21ef4c7dd27729982f26919c5315b50d0fe98b00f70b70f64a7306244f",
+   "t": 1797587923,
+   "meta": {
+    "professor": "Ahmad Ali Khan",
+    "year": "2020-21",
+    "credit": "Prof. Ahmad Ali Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4112_Mechanical-Vibrations/Syllabus/MEC4110_Old-Syllabus.pdf",
+   "s": 235549,
+   "h": "b032c9ab975db38aa001ab1b2548c8c6a3f11f888e889ac8c631fbe9616a0ae8",
+   "t": 1797587923,
+   "meta": {
+    "professor": "Ahmad Ali Khan",
+    "credit": "Prof. Ahmad Ali Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE6770_Random-Vibrations/Syllabus/MEE6770_Syllabus_2.pdf",
+   "s": 438653,
+   "h": "3cb56e8f8f22bbae9c7456d122e720cae09992342eb84b08754addabbb527bda",
+   "t": 1797587923,
+   "meta": {
+    "professor": "Ahmad Ali Khan",
+    "credit": "Prof. Ahmad Ali Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4112_Mechanical-Vibrations/Syllabus/ME411_Old-Syllabus_2020-21.pdf",
+   "s": 73590,
+   "h": "c59c43c3eee6b588e5cb2d5c7587a46661ffb92384faac5109667423d5fa68dc",
+   "t": 1797587923,
+   "meta": {
+    "professor": "Ahmad Ali Khan",
+    "year": "2020-21",
+    "credit": "Prof. Ahmad Ali Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4112_Mechanical-Vibrations/Syllabus/MEC4110_Teaching-Schedule_2020-21.pdf",
+   "s": 396219,
+   "h": "962f285862a110b762dbe0737bc6bce3637ad51e66736052323e132846ecfbdb",
+   "t": 1797587923,
+   "meta": {
+    "professor": "Ahmad Ali Khan",
+    "year": "2020-21",
+    "credit": "Prof. Ahmad Ali Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE6770_Random-Vibrations/Syllabus/MEE6770_Teaching-Schedule_2020-21.pdf",
+   "s": 390037,
+   "h": "ae762be5d406a7c2d997039f7ad173bd16e0cf283c48a088c12825a50a810348",
+   "t": 1797587923,
+   "meta": {
+    "professor": "Ahmad Ali Khan",
+    "year": "2020-21",
+    "credit": "Prof. Ahmad Ali Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4112_Mechanical-Vibrations/Syllabus/Teaching-Schedule_ME-411_2014-15.pdf",
+   "s": 79164,
+   "h": "a38ba8e45342f1f3688f7dcfd0d21133c703ad3d214fcb5c499deef022f2cd40",
+   "t": 1797587923,
+   "meta": {
+    "professor": "Ahmad Ali Khan",
+    "year": "2014-15",
+    "credit": "Prof. Ahmad Ali Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4112_Mechanical-Vibrations/Syllabus/Teaching-Schedule_ME-411_2017-18.pdf",
+   "s": 45214,
+   "h": "31081b83a0daa3bb19e5b0b3c02ef5f627a7d1e5a5812dedb5227abc70ad0da9",
+   "t": 1797587923,
+   "meta": {
+    "professor": "Ahmad Ali Khan",
+    "year": "2017-18",
+    "credit": "Prof. Ahmad Ali Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4112_Mechanical-Vibrations/PYQs-and-Assignments/Z_Tutorial-2_2022-23_Forced-Vibrations.pdf",
+   "s": 676273,
+   "h": "c42807a208282326ff8f5407677d07cb6ce6b4067aa7ac530defbc6a9ba86526",
+   "t": 1797587923,
+   "meta": {
+    "year": "2022-23",
+    "credit": "Prof. Ahmad Ali Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4112_Mechanical-Vibrations/PYQs-and-Assignments/Z_Tutorial-3_2020-21_Two-DOF-Systems.pdf",
+   "s": 1019404,
+   "h": "3afc6219e7df89a27421b5fe97f60537aab15828a9f2531a781574fedd0ab812",
+   "t": 1797587923,
+   "meta": {
+    "year": "2020-21",
+    "credit": "Prof. Ahmad Ali Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4112_Mechanical-Vibrations/PYQs-and-Assignments/Z_Tutorial-2_2020-21_Forced-Vibrations.pdf",
+   "s": 888208,
+   "h": "d1bd1597d8b862ecf4047d72fa8d4ec895092af47635e15127aaf864e1ff8053",
+   "t": 1797587923,
+   "meta": {
+    "year": "2020-21",
+    "credit": "Prof. Ahmad Ali Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4112_Mechanical-Vibrations/PYQs-and-Assignments/Z_Tutorial-2_2016-17_Forced-Vibrations.pdf",
+   "s": 817308,
+   "h": "93dc26dba347f613531ca6e5a40204dd4ebb6ba4550a9bf0d89bbd9dd4c7eec8",
+   "t": 1797587923,
+   "meta": {
+    "year": "2016-17",
+    "credit": "Prof. Ahmad Ali Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4112_Mechanical-Vibrations/PYQs-and-Assignments/Z_Tutorial-1_2019-20_ME-4111.pdf",
+   "s": 575775,
+   "h": "793a61bc48b37ad5fa1f31159a9a745fce24a3f2725abbc8d46c5032a816e248",
+   "t": 1797587923,
+   "meta": {
+    "professor": "Ahmad Ali Khan",
+    "year": "2019-20",
+    "credit": "Prof. Ahmad Ali Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4112_Mechanical-Vibrations/PYQs-and-Assignments/Z_Tutorial-1_2016-17.pdf",
+   "s": 352445,
+   "h": "70a02d356034106b41659a02ac495ca56836a77f1d044f4d75d979f35d1f5aa1",
+   "t": 1797587923,
+   "meta": {
+    "professor": "Arshad Hussain Khan",
+    "year": "2016-17",
+    "credit": "Prof. Ahmad Ali Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4942_Vibrations-Lab/Manuals/Experiment-1_Radius-of-Gyration-by-Bifilar-Suspension.pdf",
+   "s": 6165291,
+   "h": "63b0bb76eb3248b014b7a4819d05993779e48f946c0e8bd221d5909d51202810",
+   "t": 1797587923,
+   "meta": {
+    "credit": "Prof. Ahmad Ali Khan"
+   }
+  }
+ ]
+}

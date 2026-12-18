@@ -114,7 +114,31 @@ DEPT_PROGS = {"Physics": ["bsc-physics", "msc-physics"], "Chemistry": ["bsc-chem
               "Political Science": ["ba-polsci", "ma-polsci", "ma-pubadmin", "ma-humanrights"],
               "Psychology": ["ba-psychology", "ma-psychology"], "Social Work": ["ba-socialwork", "msw"],
               "Sociology": ["ba-sociology", "ma-sociology"], "Advanced Centre for Women's Studies": ["ba-womens", "ma-womens"],
-              "Law": ["ballb", "llm"], "Law - Murshidabad": ["ballb"], "Law - Malappuram": ["ballb"]}
+              "Law": ["ballb", "llm"], "Law - Murshidabad": ["ballb"], "Law - Malappuram": ["ballb"],
+              # Faculty of Engineering & Technology
+              "Computer Engineering": ["btech-coe", "btech-ai", "mtech-cse", "mtech-ai"],
+              "Electronics Engineering": ["btech-ece", "btech-vlsi", "mtech-ecsd", "mtech-vlsi", "mtech-wn", "mtech-csp"],
+              "Electrical Engineering": ["btech-ee", "be-ee", "mtech-ee"],
+              "Mechanical Engineering": ["btech-me", "btech-auto", "be-me", "mtech-md", "mtech-robo", "mtech-thermal", "mtech-ipe"],
+              "Civil Engineering": ["btech-ce", "be-ce", "mtech-struct", "mtech-env", "mtech-hyd", "mtech-sustain",
+                                    "mtech-quake", "mtech-geotech"],
+              "Chemical Engineering": ["btech-che", "mtech-chem"], "Petroleum Studies": ["btech-pk", "mtech-petro"],
+              "Applied Physics": ["mtech-mst"], "Applied Chemistry": ["msc-polymer"], "Applied Mathematics": []}
+ENGINEERING = {"Computer Engineering", "Electronics Engineering", "Electrical Engineering", "Mechanical Engineering",
+               "Civil Engineering", "Chemical Engineering", "Petroleum Studies", "Applied Physics", "Applied Chemistry",
+               "Applied Mathematics"}
+SERVICE = {"Applied Physics", "Applied Chemistry", "Applied Mathematics"}
+ENG_OLD = ("Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses "
+           "(Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by "
+           "every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes "
+           "starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, "
+           "ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. "
+           "Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old "
+           "semester number); say which old course it was in the reason. ")
+SERVICE_NOTE = ("This is a service department: it teaches its courses (codes like AMS/APS/ACS, older AM/AP/AC) to every "
+                "engineering branch, so those courses sit inside each branch's folder, in First-Year-Common or in Shared-Courses. "
+                "Place a file in the course its code or label names, in the branch it names; when the same paper is taught to "
+                "several branches under one code, use that code's course. ")
 
 SOCIAL_SCIENCES = {"Economics", "History", "Education", "Islamic Studies", "Library and Information Science",
                    "Mass Communication", "Physical Education", "Political Science", "Psychology", "Social Work",
@@ -169,6 +193,14 @@ def dept_context(dept):
         old_pg = "Only today's schemes are on the site. " + SS_OLD + " "
     if dept.startswith("Law"):
         old_pg = "Only today's schemes are on the site. " + LAW_OLD + " "
+    if dept in ENGINEERING:
+        old_pg = ENG_OLD + (SERVICE_NOTE if dept in SERVICE else "")
+        return ("THIS DEPARTMENT'S PROGRAMMES ON THE SITE: " + (lines or "none of its own (see below)") + ". " + old_pg +
+                "Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate "
+                "programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current "
+                "course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, "
+                "theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, "
+                "seating plans and lists of students are rejected.")
     return ("THIS DEPARTMENT'S PROGRAMMES ON THE SITE: " + (lines or "none yet") + ". " + old_pg +
             "Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Com/MBA/M.Phil goes to the postgraduate "
             "programme above (never an undergraduate course); B.Sc./BSc/B.A./B.Com/BBA/UG goes to the undergraduate one (never a "

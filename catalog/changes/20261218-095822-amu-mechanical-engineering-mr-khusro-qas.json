@@ -1,0 +1,68 @@
+{
+ "id": "20261218-095822-amu-mechanical-engineering-mr-khusro-qas",
+ "created": "2026-12-18T09:58:22+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Mr. Khusro Qasim",
+  "note": "Study material that Mr. Khusro Qasim (Department of Mechanical Engineering, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/100006940.pdf, https://api.amu.ac.in/storage/file/study_material/99999888.pdf, https://api.amu.ac.in/storage/file/study_material/99999890.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Tech Mechanical Engineering (programme id btech-me, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); B.Tech Automobile Engineering (Electric & Hybrid Vehicles) (programme id btech-auto, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); B.E. Mechanical Engineering (Evening) (programme id be-me, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); M.Tech Machine Design (programme id mtech-md, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Robotics & Automation (programme id mtech-robo, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Thermal Engineering (programme id mtech-thermal, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Industrial & Production Engineering (programme id mtech-ipe, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem3/MEC2432_Material-Science/Unit-3/Class-Notes_Copper-and-its-Alloys.pdf",
+   "s": 52220,
+   "h": "2629e05ce852ca4a0b4bf04b86dbbfd6ce3bd6e484d2c80616d0eff3c5041a8a",
+   "t": 1797587902,
+   "meta": {
+    "professor": "Khusro Qasim",
+    "credit": "Mr. Khusro Qasim"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem3/MEC2432_Material-Science/Unit-2/Class-Notes_Heat-Treatment-of-Steels-and-Other-Metals.pdf",
+   "s": 74965,
+   "h": "f24f1caa9c1cb85eeb4309bcd79a408ab89fd9af0fd4e9bf61381ee0a9e09c14",
+   "t": 1797587902,
+   "meta": {
+    "professor": "Khusro Qasim",
+    "credit": "Mr. Khusro Qasim"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem3/MEC2432_Material-Science/Unit-3/Class-Notes_Ceramic-Materials.pdf",
+   "s": 60140,
+   "h": "935045f679b4a892d294956f3064e8feb7e95f96689c64b9edb45e7ef7e49700",
+   "t": 1797587902,
+   "meta": {
+    "professor": "Khusro Qasim",
+    "credit": "Mr. Khusro Qasim"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem3/MEC2432_Material-Science/Unit-3/Class-Notes_Plastics-and-their-Properties.pdf",
+   "s": 46245,
+   "h": "23937690489ec2e58fe1a1deec712f3e486d9faa26dc151ed0015ff4401c8dc4",
+   "t": 1797587902,
+   "meta": {
+    "professor": "Khusro Qasim",
+    "credit": "Mr. Khusro Qasim"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem3/MEC2432_Material-Science/Unit-2/Lecture-Slides_Heat-Treatment-of-Steel.pdf",
+   "meta": {
+    "credit": "Farhan Baig, AMUPedia, Mr. Khusro Qasim",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem3/MEC2432_Material-Science/Unit-2/Lecture-Slides_Heat-Treatment-of-Steel_2.pdf",
+     "MEC2430- Heat Treatment of Steels.pdf"
+    ]
+   }
+  }
+ ]
+}

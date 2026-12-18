@@ -1,0 +1,169 @@
+{
+ "id": "20261218-095209-amu-electrical-engineering-dr-mohd-anas-",
+ "created": "2026-12-18T09:52:09+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Mohd Anas Anees",
+  "note": "Study material that Dr. Mohd Anas Anees (Department of Electrical Engineering, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/2666.pdf, https://api.amu.ac.in/storage/file/study_material/6075.pdf, https://api.amu.ac.in/storage/file/study_material/99992498.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Tech Electrical Engineering (programme id btech-ee, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering, 6 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Electives/EEE4352_HVDC-and-FACTS-Technology/Unit-1/Z_Tutorial_HVDC-Converter-Waveforms.pdf",
+   "s": 249404,
+   "h": "35ecbed3c4a5c45bc8816ccd77d1e74bcfbf445ca54c5a59c02bb77ade0df8cb",
+   "t": 1797587529,
+   "meta": {
+    "professor": "Mohd Anas Anees",
+    "credit": "Dr. Mohd Anas Anees"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3512_Electrical-and-Electronic-Instrumentation/Syllabus/EEC3512_Syllabus_2016-17.pdf",
+   "s": 339431,
+   "h": "a48ed31a073439fb65a68cbfe4fdb02900786b583e808bada9a665b95f5b6e0b",
+   "t": 1797587529,
+   "meta": {
+    "professor": "Mohd Anas Anees",
+    "year": "2016-17",
+    "credit": "Dr. Mohd Anas Anees"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Electives/EEE4522_Process-Instrumentation-and-Control/Complete-Notes/Lecture-Slides_Process-Control-and-Final-Control.pdf",
+   "s": 2677559,
+   "h": "3af12ec1fce0eb94af2b5f0bb8051bfaefdc57205b73a3034ccf09d2c98c343f",
+   "t": 1797587529,
+   "meta": {
+    "professor": "Mohd Anas Anees",
+    "credit": "Dr. Mohd Anas Anees"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Electives/EEE4522_Process-Instrumentation-and-Control/Unit-2/Lecture-Slides_Pneumatic-Controllers.pdf",
+   "s": 2009336,
+   "h": "ec94f9b4239a76c0c777720f352098c4ec78fff72286a95b63feeac50d447f44",
+   "t": 1797587529,
+   "meta": {
+    "professor": "Mohd Anas Anees",
+    "credit": "Dr. Mohd Anas Anees"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Electives/EEE4522_Process-Instrumentation-and-Control/Unit-2/Lecture-Slides_Final-Control-Elements-and-Actuators.pdf",
+   "s": 1819571,
+   "h": "0251db9decb34e8875ce6611e892c9165bcfd812a1ea3a904919db5172897dbf",
+   "t": 1797587529,
+   "meta": {
+    "professor": "Mohd Anas Anees",
+    "credit": "Dr. Mohd Anas Anees"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Electives/EEE4352_HVDC-and-FACTS-Technology/Complete-Notes/Notes_HVDC-Converters-Part-II-UI-and-Rectifier-Analysis.pdf",
+   "s": 9874058,
+   "h": "25ec06d8b1e46b04bf0bae8d4d178625706e5f5baba8807c5b19567df6d1eb4b",
+   "t": 1797587529,
+   "meta": {
+    "author": "Mohd Anas Anees",
+    "professor": "Mohd Anas Anees",
+    "credit": "Dr. Mohd Anas Anees"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Electives/EEE4352_HVDC-and-FACTS-Technology/Complete-Notes/Notes_HVDC-and-FACTS-Technology-Part-I.pdf",
+   "s": 6004923,
+   "h": "8995101f3f24bd75d5b01a60e19a875d5de081aaa03f8581eb293549a6d16675",
+   "t": 1797587529,
+   "meta": {
+    "author": "Mohd Anas Anees",
+    "professor": "Mohd Anas Anees",
+    "credit": "Dr. Mohd Anas Anees"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Electives/EEE4352_HVDC-and-FACTS-Technology/Complete-Notes/Notes_HVDC-and-FACTS-Technology-Part-III.pdf",
+   "s": 6628005,
+   "h": "4876766e902ab454a0d5a5f5c74d40abb058e01b4180502653c3ef9f934710f4",
+   "t": 1797587529,
+   "meta": {
+    "professor": "Mohd Anas Anees",
+    "credit": "Dr. Mohd Anas Anees"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem4/EEC2212_Power-Electronics-I/Unit-1/Notes_Power-Electronic-Devices.pdf",
+   "s": 1246705,
+   "h": "819e9513e8ba7312a9839f18089b1a7cb7ed212ab83f96f3c66e8a0bd40f10fa",
+   "t": 1797587529,
+   "meta": {
+    "professor": "Mohd Anas Anees",
+    "credit": "Dr. Mohd Anas Anees"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem7/EEC4412_Control-Systems/Unit-1/Lecture-Slides_Digital-Control-System-Unit-1.pdf",
+   "s": 1805334,
+   "h": "a622231c050d67e0d290edfe7d75d64e6bb7524e867a9b7a4d9194a5bde419ba",
+   "t": 1797587529,
+   "meta": {
+    "professor": "Mohd Anas Anees",
+    "credit": "Dr. Mohd Anas Anees"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3512_Electrical-and-Electronic-Instrumentation/Unit-1/Notes_Unit-1_Digital-Voltmeters.pdf",
+   "s": 981824,
+   "h": "be1956e3f851dd0453d1e5016b8fd025e494927edec5d8600c527ecc52c3ae82",
+   "t": 1797587529,
+   "meta": {
+    "professor": "Mohd Anas Anees",
+    "credit": "Dr. Mohd Anas Anees"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3512_Electrical-and-Electronic-Instrumentation/Unit-3/Reference_Temperature-Measurement-Thermistor.pdf",
+   "s": 94646,
+   "h": "7c73d14e6331b60bc4e3bc5135b170bef80e41bfb2987a3de250d48d09ed0984",
+   "t": 1797587529,
+   "meta": {
+    "professor": "Mohd Anas Anees",
+    "credit": "Dr. Mohd Anas Anees"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3512_Electrical-and-Electronic-Instrumentation/Unit-3/Reference_Temperature-Measurement-Thermocouple-Cold-Junction-Compensation.pdf",
+   "s": 92718,
+   "h": "4d3b521fb151c93ff9cbdd7aa21e35f3cc04d92522940ace4283dd205f6c07f8",
+   "t": 1797587529,
+   "meta": {
+    "professor": "Mohd Anas Anees",
+    "credit": "Dr. Mohd Anas Anees"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering/_Old-Syllabus-Subjects/EE202_Course-Code/Unit-1/Lecture-Slides_Unit-1-DC-Motors.pdf",
+   "meta": {
+    "credit": "AMUPedia, Dr. Mohd Anas Anees",
+    "aka": [
+     "EEA2010 Chapter 1 DC Motors.pdf"
+    ]
+   }
+  }
+ ]
+}

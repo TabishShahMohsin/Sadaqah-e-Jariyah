@@ -1,0 +1,217 @@
+{
+ "id": "20261218-095656-amu-mechanical-engineering-dr-md-reyaz-a",
+ "created": "2026-12-18T09:56:56+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Md. Reyaz Arif",
+  "note": "Study material that Dr. Md. Reyaz Arif (Department of Mechanical Engineering, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/99992662.pdf, https://api.amu.ac.in/storage/file/study_material/99992663.pdf, https://api.amu.ac.in/storage/file/study_material/99998389.pptx). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Tech Mechanical Engineering (programme id btech-me, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); B.Tech Automobile Engineering (Electric & Hybrid Vehicles) (programme id btech-auto, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); B.E. Mechanical Engineering (Evening) (programme id be-me, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); M.Tech Machine Design (programme id mtech-md, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Robotics & Automation (programme id mtech-robo, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Thermal Engineering (programme id mtech-thermal, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Industrial & Production Engineering (programme id mtech-ipe, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Sem1/MEC6310_Advanced-Mechanics-of-Solids/Complete-Notes/Class-Notes_Asymmetrical-Bending.pdf",
+   "s": 4633703,
+   "h": "a046e6ad2c4c3a5e52e70e2023ccd0739d2e906eb34d76c4585c150ebe79c6b6",
+   "t": 1797587816,
+   "meta": {
+    "source": "AMU website (official faculty profile)",
+    "professor": "Md. Reyaz Arif",
+    "credit": "Dr. Md. Reyaz Arif"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Sem1/MEC6310_Advanced-Mechanics-of-Solids/Complete-Notes/Class-Notes_Bending-of-Curved-Beams.pdf",
+   "s": 110777,
+   "h": "0c15f23cbd1239326de9d819ea35207620864bbd8343d086e36f294ebd8e483e",
+   "t": 1797587816,
+   "meta": {
+    "source": "AMU website (official faculty profile)",
+    "professor": "Md. Reyaz Arif",
+    "credit": "Dr. Md. Reyaz Arif"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3322_Fluid-Machinery/Unit-1/Lecture-Slides_Draft-Tube.pdf",
+   "s": 287217,
+   "h": "9eccb7dd12a891f8447b0a7d7f96fcf7a9d59c7eb2eecb5ef87eed567a8fff8d",
+   "t": 1797587816,
+   "meta": {
+    "source": "AMU website (official faculty profile)",
+    "professor": "Md. Reyaz Arif",
+    "credit": "Dr. Md. Reyaz Arif"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE6370_Finite-Element-Methods/Complete-Notes/Class-Notes_FEM-Beam-and-Frame-Elements.pdf",
+   "s": 5475894,
+   "h": "06651ae291864f05dff3590c48e66aa3f46c900147f615311ada98fe5956e672",
+   "t": 1797587816,
+   "meta": {
+    "source": "AMU website (official faculty profile)",
+    "professor": "Md. Reyaz Arif",
+    "credit": "Dr. Md. Reyaz Arif"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3322_Fluid-Machinery/Unit-1/Lecture-Slides_Governing-of-Turbines.pdf",
+   "s": 960480,
+   "h": "976210fe57879337bc614af4ed14c5a7a642d6acffc470e04d363e079675acf6",
+   "t": 1797587816,
+   "meta": {
+    "source": "AMU website (official faculty profile)",
+    "professor": "Md. Reyaz Arif",
+    "credit": "Dr. Md. Reyaz Arif"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4932_Manufacturing-Technology-Lab-III/Manuals/Experiment-4_Heat-Treatment.pdf",
+   "s": 293207,
+   "h": "c3a08ef0a44c55b4b75847134a3ce8a6ae110676c42b356cf811bb5ab12542c6",
+   "t": 1797587816,
+   "meta": {
+    "source": "AMU website (official faculty profile)",
+    "professor": "Md. Reyaz Arif",
+    "credit": "Dr. Md. Reyaz Arif"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3322_Fluid-Machinery/PYQs-and-Assignments/Z_Assignment-1_EMEC3320.pdf",
+   "s": 10430,
+   "h": "d45282619c1a5fd85bcaef666b9dae625d937797b7b1142835c0a28b53c678d2",
+   "t": 1797587816,
+   "meta": {
+    "professor": "Md. Reyaz Arif",
+    "credit": "Dr. Md. Reyaz Arif"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3322_Fluid-Machinery/Unit-1/Lecture-Slides_Hydraulic-Turbines.pdf",
+   "s": 2075883,
+   "h": "2b7c41f0bbf1eaf4e4608fc57555ddd9bcf52c1303c06e41faff5908606604ab",
+   "t": 1797587816,
+   "meta": {
+    "professor": "Md. Reyaz Arif",
+    "credit": "Dr. Md. Reyaz Arif"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4932_Manufacturing-Technology-Lab-III/Manuals/Experiment-2_Metal-Removal-Process.pdf",
+   "s": 416692,
+   "h": "6c0d34c1c47033579a6687402f33faa670c57ebac4a2dfb34ab163b789ba143a",
+   "t": 1797587816,
+   "meta": {
+    "professor": "Md. Reyaz Arif",
+    "credit": "Dr. Md. Reyaz Arif"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4932_Manufacturing-Technology-Lab-III/Manuals/Experiment-1_Pattern-Making-and-Casting.pdf",
+   "s": 209539,
+   "h": "1c1b14213d1a30b4a0cf41e4cfe8791375127c7cfdbe38df17474a455a931521",
+   "t": 1797587816,
+   "meta": {
+    "professor": "Md. Reyaz Arif",
+    "credit": "Dr. Md. Reyaz Arif"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4932_Manufacturing-Technology-Lab-III/Manuals/Experiment-3_Powder-Metallurgy.pdf",
+   "s": 305998,
+   "h": "b066b6a422d765f3836b1ac0fa07deeff7d8ae8f9b287359215fe72be2cf680f",
+   "t": 1797587816,
+   "meta": {
+    "professor": "Md. Reyaz Arif",
+    "credit": "Dr. Md. Reyaz Arif"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3322_Fluid-Machinery/Unit-2/Lecture-Slides_Pumps.pdf",
+   "s": 629511,
+   "h": "449b01e098da8d3800b49abae8160001fe04065aa5e51d0ed191108874c6787d",
+   "t": 1797587816,
+   "meta": {
+    "professor": "Md. Reyaz Arif",
+    "credit": "Dr. Md. Reyaz Arif"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Sem1/MEC6310_Advanced-Mechanics-of-Solids/Books-and-Resources/Advanced-Mechanics-of-Solids_Torsion-Elliptical-and-Triangular-Bars_Chapter-Excerpt.pdf",
+   "s": 642130,
+   "h": "1d4a5f3cb81ad5bae1a7203f91bfbb8894b5c2616f9b4e80b5c5ebbf7e90d022",
+   "t": 1797587816,
+   "meta": {
+    "professor": "Md. Reyaz Arif",
+    "credit": "Dr. Md. Reyaz Arif"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Sem1/MEC6310_Advanced-Mechanics-of-Solids/Books-and-Resources/Advanced-Mechanics-of-Solids_Torsion-Introduction_Chapter-Excerpt.pdf",
+   "s": 1714750,
+   "h": "a4d07b52ec665888de603505cf5dbd058971b77c452d45a940e6a1bc30b71eef",
+   "t": 1797587816,
+   "meta": {
+    "professor": "Md. Reyaz Arif",
+    "credit": "Dr. Md. Reyaz Arif"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Sem1/MEC6310_Advanced-Mechanics-of-Solids/Books-and-Resources/Advanced-Mechanics-of-Solids_Torsion-Rectangular-and-Squatty-Bars_Chapter-Excerpt.pdf",
+   "s": 523518,
+   "h": "75e0482911158a9ffc1f4a72bfba8d3f2058f11c113d39a6e48a48f408055699",
+   "t": 1797587816,
+   "meta": {
+    "professor": "Md. Reyaz Arif",
+    "credit": "Dr. Md. Reyaz Arif"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3322_Fluid-Machinery/Unit-1/Lecture-Slides_Unit-Quantities.pdf",
+   "s": 370676,
+   "h": "08b3e402e9fa8746e7cafd6897776988f4ed5b34470bce9645ca508b105ae1aa",
+   "t": 1797587816,
+   "meta": {
+    "professor": "Md. Reyaz Arif",
+    "credit": "Dr. Md. Reyaz Arif"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3322_Fluid-Machinery/Unit-1/Lecture-Slides_Performance-Characteristics.pdf",
+   "s": 712426,
+   "h": "f94baefd06818c7250989aec8eae73504f738a0751eb714ebcb89c01d94f91f4",
+   "t": 1797587816,
+   "meta": {
+    "professor": "Md. Reyaz Arif",
+    "credit": "Dr. Md. Reyaz Arif"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3322_Fluid-Machinery/Unit-1/Lecture-Slides_Specific-Speed.pdf",
+   "s": 325567,
+   "h": "6c021a08621a1ba1871af7a4c7f2d7bbc0272e4b321adc6c7ef8ec748b0ec47d",
+   "t": 1797587816,
+   "meta": {
+    "professor": "Md. Reyaz Arif",
+    "credit": "Dr. Md. Reyaz Arif"
+   }
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "id": "20261218-095041-amu-computer-engineering-dr-faisal-alam",
+ "created": "2026-12-18T09:50:41+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Faisal Alam",
+  "note": "Study material that Dr. Faisal Alam (Department of Computer Engineering, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/100009405.pdf, https://api.amu.ac.in/storage/file/study_material/99995264.pdf, https://api.amu.ac.in/storage/file/study_material/99995265.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Tech Computer Engineering (programme id btech-coe, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering, 6 semesters); B.Tech Artificial Intelligence (programme id btech-ai, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering, 6 semesters); M.Tech Computer Science & Engineering (programme id mtech-cse, folder Faculty-of-Engineering-and-Technology/MTech/Computer-Engineering, 4 semesters); M.Tech Artificial Intelligence (programme id mtech-ai, folder Faculty-of-Engineering-and-Technology/MTech/Computer-Engineering, 4 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/COC2142-AIC2142_Design-and-Analysis-of-Algorithm/Unit-2/Lecture-Slides_Dynamic-Programming.pdf",
+   "s": 660569,
+   "h": "91bda44639482e4f55ce075c5d1861011a1d16e97305702754b8d50c9c46aacc",
+   "t": 1797587441,
+   "meta": {
+    "year": "2023-24",
+    "credit": "Dr. Faisal Alam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/COC2142-AIC2142_Design-and-Analysis-of-Algorithm/Unit-3/Lecture-Slides_Graph-Algorithms-BFS-DFS.pdf",
+   "s": 124871,
+   "h": "3567cf1124e1ca18b622b73a7c7487e08e79a6040b9ca65448b224e9ab4c8ce4",
+   "t": 1797587441,
+   "meta": {
+    "credit": "Dr. Faisal Alam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/COC2142-AIC2142_Design-and-Analysis-of-Algorithm/Unit-2/Lecture-Slides_Greedy-Algorithms.pdf",
+   "s": 1645365,
+   "h": "7d2a5fe7f9d3c3ccc4bc7827b55605e1107b73030c852fd5f7b52ebb0df9efdc",
+   "t": 1797587441,
+   "meta": {
+    "credit": "Dr. Faisal Alam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/COC2142-AIC2142_Design-and-Analysis-of-Algorithm/Unit-3/Lecture-Slides_Max-Flow-Algorithm.pdf",
+   "s": 716474,
+   "h": "82843667d3444a191c398ee82cf00b185546d126a1c718e87941a308652689ee",
+   "t": 1797587441,
+   "meta": {
+    "credit": "Dr. Faisal Alam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/COC2142-AIC2142_Design-and-Analysis-of-Algorithm/Unit-3/Lecture-Slides_Minimum-Spanning-Tree.pdf",
+   "s": 659054,
+   "h": "087695a04af671f550999e5cdd9db4dbff1b796510a2f7f35fee695adf795936",
+   "t": 1797587441,
+   "meta": {
+    "credit": "Dr. Faisal Alam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/COC2142-AIC2142_Design-and-Analysis-of-Algorithm/Unit-4/Lecture-Slides_P-and-NP-Classes.pdf",
+   "s": 369572,
+   "h": "7e0cf08c4a2be2baba99bff37e919cab37ca003a90d778558fb6207c29f6261c",
+   "t": 1797587441,
+   "meta": {
+    "professor": "Dr. Faisal Alam",
+    "credit": "Dr. Faisal Alam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/COC2142-AIC2142_Design-and-Analysis-of-Algorithm/Unit-1/Lecture-Slides_Algorithms-and-Complexity.pdf",
+   "s": 505082,
+   "h": "0651b584db23bb4a53301e3c0243c4bbddd8cc6052d5abc19a02263f0270749d",
+   "t": 1797587441,
+   "meta": {
+    "professor": "Dr. Faisal Alam",
+    "credit": "Dr. Faisal Alam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/COC2142-AIC2142_Design-and-Analysis-of-Algorithm/Unit-2/Lecture-Slides_Divide-and-Conquer.pdf",
+   "s": 601076,
+   "h": "3c5eeb20bd38f8791352297c4b8c5ed84910ed20ab5d3e961aaab33192017e08",
+   "t": 1797587441,
+   "meta": {
+    "professor": "Dr. Faisal Alam",
+    "credit": "Dr. Faisal Alam"
+   }
+  }
+ ]
+}

@@ -1,0 +1,123 @@
+{
+ "id": "20261218-100853-dedup",
+ "created": "2026-12-18T10:08:53+00:00",
+ "source": {
+  "kind": "dedup",
+  "by": "maintainer",
+  "note": "duplicates within a course after the Engineering faculty scrape, merged with tools/dupes.py"
+ },
+ "ops": [
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem3/AMS2112_Applied-Mathematics-III/PYQs-and-Assignments/Z_Assignment_2014-15_AM-211.pdf",
+   "meta": {
+    "credit": "Dr. Ghazala Yasmin, Dr. Sabiha Tabassum",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem3/AMS2112_Applied-Mathematics-III/PYQs-and-Assignments/Z_Assignment_2014-15_AM-211_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem3/AMS2112_Applied-Mathematics-III/PYQs-and-Assignments/Z_Assignment_2014-15_AM-211_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem3/AMS2112_Applied-Mathematics-III/PYQs-and-Assignments/Z_Assignment_2014-15_AM-211.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem4/CEA2162_Environmental-Engineering/Complete-Notes/Lecture-Slides_Water-Quality-Parameters.pdf",
+   "meta": {
+    "credit": "AMUPedia, Prof. Izharul Haq Farooqi",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem4/CEA2162_Environmental-Engineering/Complete-Notes/Lecture-Slides_Water-Quality-Parameters_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem4/CEA2162_Environmental-Engineering/Complete-Notes/Lecture-Slides_Water-Quality-Parameters_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem4/CEA2162_Environmental-Engineering/Complete-Notes/Lecture-Slides_Water-Quality-Parameters.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem4/CEA2162_Environmental-Engineering/Unit-3/Lecture-Slides_Water-Softening-Soda-Lime-Process.pdf",
+   "meta": {
+    "credit": "Sabahat Ahmad Khan, AMUPedia, Prof. Izharul Haq Farooqi",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem4/CEA2162_Environmental-Engineering/Unit-3/Lecture-Slides_Water-Softening-Soda-Lime-Process_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem4/CEA2162_Environmental-Engineering/Unit-3/Lecture-Slides_Water-Softening-Soda-Lime-Process_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem4/CEA2162_Environmental-Engineering/Unit-3/Lecture-Slides_Water-Softening-Soda-Lime-Process.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem5/CEC3112_Design-of-Concrete-Structures-I/PYQs-and-Assignments/Sem-End_2016-17_CE311.pdf",
+   "meta": {
+    "note": "split from Sem-End_2016-17_Sem5-All-Courses.pdf, pages 1-2",
+    "credit": "Engineering College Library, Sabahat Ahmad Khan",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem5/CEC3112_Design-of-Concrete-Structures-I/PYQs-and-Assignments/Sem-End_2016-17_CE311_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem5/CEC3112_Design-of-Concrete-Structures-I/PYQs-and-Assignments/Sem-End_2016-17_CE311_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem5/CEC3112_Design-of-Concrete-Structures-I/PYQs-and-Assignments/Sem-End_2016-17_CE311.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem5/CEC3112_Design-of-Concrete-Structures-I/PYQs-and-Assignments/Sem-End_2018-19_CE311.pdf",
+   "meta": {
+    "note": "split from Sem-End_2018-19_Sem5-All-Courses.pdf, pages 1-5",
+    "credit": "Engineering College Library, Sabahat Ahmad Khan",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem5/CEC3112_Design-of-Concrete-Structures-I/PYQs-and-Assignments/Sem-End_2018-19_CE311_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem5/CEC3112_Design-of-Concrete-Structures-I/PYQs-and-Assignments/Sem-End_2018-19_CE311_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem5/CEC3112_Design-of-Concrete-Structures-I/PYQs-and-Assignments/Sem-End_2018-19_CE311.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem7/CEH4112_Construction-Planning-and-Management/Complete-Notes/Lecture-Slides_Materials-Management_2018-19.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem7/CEH4112_Construction-Planning-and-Management/Complete-Notes/Lecture-Slides_Materials-Management_2018-19_CE-410.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem7/CEH4112_Construction-Planning-and-Management/Complete-Notes/Lecture-Slides_Materials-Management_2018-19_CE-410.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem7/CEH4112_Construction-Planning-and-Management/Complete-Notes/Lecture-Slides_Materials-Management_2018-19.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem7/CEH4112_Construction-Planning-and-Management/Complete-Notes/Lecture-Slides_Resource-Management_2020-21.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem7/CEH4112_Construction-Planning-and-Management/Complete-Notes/Lecture-Slides_Resource-Management_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem7/CEH4112_Construction-Planning-and-Management/Complete-Notes/Lecture-Slides_Resource-Management_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem7/CEH4112_Construction-Planning-and-Management/Complete-Notes/Lecture-Slides_Resource-Management_2020-21.pdf"
+  }
+ ]
+}

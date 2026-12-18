@@ -1,0 +1,229 @@
+{
+ "id": "20261218-094957-amu-applied-mathematics-dr-kamran-khan",
+ "created": "2026-12-18T09:49:57+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Kamran Khan",
+  "note": "Study material that Dr. Kamran Khan (Department of Applied Mathematics, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/2293.pdf, https://api.amu.ac.in/storage/file/study_material/99991741.pdf, https://api.amu.ac.in/storage/file/study_material/836325426_10061937.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: none of its own (see below). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. This is a service department: it teaches its courses (codes like AMS/APS/ACS, older AM/AP/AC) to every engineering branch, so those courses sit inside each branch's folder, in First-Year-Common or in Shared-Courses. Place a file in the course its code or label names, in the branch it names; when the same paper is taught to several branches under one code, use that code's course. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/AMS1122_Higher-Mathematics-II/Unit-3/Lecture-Plan_Unit-3_Laplace-Transform.pdf",
+   "s": 77618,
+   "h": "e51abd5475e51d87394ad97e33bf7d5d54101830856ff03849421a76ab417b5e",
+   "t": 1797587397,
+   "meta": {
+    "professor": "Dr. Kamran Khan",
+    "credit": "Dr. Kamran Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/AMS2322_Numerical-Methods-and-Optimization/Unit-4/Class-Notes_Unit-4_Numerical-Solution-of-ODE_2021-22.pdf",
+   "s": 27161894,
+   "h": "cb4d4293c22ccdb2ceed16986c9da5b4b2c06139ed7b778e0a802aae50ae1129",
+   "t": 1797587397,
+   "meta": {
+    "source": "Dr. Kamran Khan, AMU faculty profile",
+    "year": "2021-22",
+    "credit": "Dr. Kamran Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/AMS1122_Higher-Mathematics-II/PYQs-and-Assignments/Z_Assignment_2021-22_AMS1120.pdf",
+   "s": 568251,
+   "h": "c4868469431f779b681e9ba0873a33e9b0247226261d6aa0a34aad71a6a4c43d",
+   "t": 1797587397,
+   "meta": {
+    "source": "Dr. Kamran Khan, AMU faculty profile",
+    "year": "2021-22",
+    "credit": "Dr. Kamran Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/AMS2322_Numerical-Methods-and-Optimization/PYQs-and-Assignments/Z_Assignment_2021-22_AMS2320_Unit-1.pdf",
+   "s": 485920,
+   "h": "73c8bf2db99cd9117ab0278f842d1fc33b2d61c7e6b7a018fcade7acd47bf90e",
+   "t": 1797587397,
+   "meta": {
+    "source": "Dr. Kamran Khan, AMU faculty profile",
+    "year": "2021-22",
+    "credit": "Dr. Kamran Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/AMS2322_Numerical-Methods-and-Optimization/PYQs-and-Assignments/Z_Assignment_2022-23_EAMS2320.pdf",
+   "s": 501219,
+   "h": "a6dec849a177136a84562a3a68eef128c6d44804f68f2f489643ddf442ed0c01",
+   "t": 1797587397,
+   "meta": {
+    "source": "Dr. Kamran Khan, AMU faculty profile",
+    "year": "2022-23",
+    "credit": "Dr. Kamran Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/AMS1122_Higher-Mathematics-II/Unit-4/Class-Notes_Fourier-Series_Unit-4.pdf",
+   "s": 6151475,
+   "h": "66372e6f4381cee74598ca21d89f6797d50029acdcb050de740a5f51e121357f",
+   "t": 1797587397,
+   "meta": {
+    "credit": "Dr. Kamran Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/AMS1112_Applied-Mathematics-I/Syllabus/AMS1110_Syllabus_Lecture-Plan-Unit-1.pdf",
+   "s": 125413,
+   "h": "07657141ec82df3b6fbc0027d1b58263997d8f2a9e26901f9ad4eb9abee881cb",
+   "t": 1797587397,
+   "meta": {
+    "professor": "Dr. Kamran Khan",
+    "credit": "Dr. Kamran Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem3/AMS2312_Higher-Mathematics/Syllabus/AMS2310_Syllabus_Lecture-Plan-Unit-1_2.pdf",
+   "s": 468531,
+   "h": "6d60aba4f2e284aec4b7f34d6f82f6fd0f3c9c0d5332b307219e20a9157c999e",
+   "t": 1797587397,
+   "meta": {
+    "professor": "Dr. Kamran Khan",
+    "credit": "Dr. Kamran Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/AMS1122_Higher-Mathematics-II/Syllabus/AMS1120_Syllabus_Lecture-Plan-Unit-1.pdf",
+   "s": 443985,
+   "h": "c03ee4e1a342388b87641c6f72caaad2156cb3c9144e57601f4bc4c4f1b866e9",
+   "t": 1797587397,
+   "meta": {
+    "credit": "Dr. Kamran Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/AMS1122_Higher-Mathematics-II/Syllabus/AMS1120_Syllabus_Lecture-Plan-Unit-2.pdf",
+   "s": 80768,
+   "h": "3dc4de4d3661a61c165a8fd6ce03f60dac98aebc32f94b35af319176524b422c",
+   "t": 1797587397,
+   "meta": {
+    "credit": "Dr. Kamran Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/AMS1122_Higher-Mathematics-II/Syllabus/AMS1120_Syllabus_Lecture-Plan-Unit-3.pdf",
+   "s": 77618,
+   "h": "e51abd5475e51d87394ad97e33bf7d5d54101830856ff03849421a76ab417b5e",
+   "t": 1797587397,
+   "meta": {
+    "credit": "Dr. Kamran Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/AMS2322_Numerical-Methods-and-Optimization/Unit-3/Lecture-Plan_Unit-3_Numerical-Solution-of-ODE.pdf",
+   "s": 384746,
+   "h": "a5751cb29384d4a3b3d614490611ce2db6355fefad2c95348e678905a37bea98",
+   "t": 1797587397,
+   "meta": {
+    "professor": "Dr. Ghazala Yasmin",
+    "credit": "Dr. Kamran Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/AMS1122_Higher-Mathematics-II/Unit-4/Z_Assignment_Exercise-9-1_Fourier-Series_Solution.pdf",
+   "s": 3477539,
+   "h": "b1a527e6b64360b98c1a2c5a9ca28205de4f9cda878fe81c76d520591d960c0c",
+   "t": 1797587397,
+   "meta": {
+    "credit": "Dr. Kamran Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/AMS2322_Numerical-Methods-and-Optimization/PYQs-and-Assignments/Z_Tutorial-1_2020-21_Numerical-Methods-and-Optimization.pdf",
+   "s": 656361,
+   "h": "47e0c069304e70ed85524d1b1597bec2d76901c25e4ac00a248bd6ed6819601b",
+   "t": 1797587397,
+   "meta": {
+    "professor": "Dr. Kamran Khan",
+    "year": "2020-21",
+    "credit": "Dr. Kamran Khan"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/AMS1122_Higher-Mathematics-II/Unit-4/Lecture-Plan_Fourier.pdf",
+   "meta": {
+    "credit": "Umar Iqbal, AMU Cloud, Dr. Ghazala Yasmin, Dr. Kamran Khan",
+    "aka": [
+     "Lecture Plan -Unit IV.pdf",
+     "AMS1120 Lecture plan (Unit 4).pdf",
+     "Lecture plan unit 4 (AMS1120).pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/AMS1122_Higher-Mathematics-II/Unit-2/Notes_Unit-2_Applications-of-Multiple-Integrals.pdf",
+   "meta": {
+    "credit": "Mohammad Suhail, Dr. Kamran Khan",
+    "aka": [
+     "AMS1120_Unit 2-Multiple Integrals-Part 1.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem3/AMS2312_Higher-Mathematics/PYQs-and-Assignments/Z_Assignment_2023-24.pdf",
+   "meta": {
+    "credit": "Hasan, Dr. Kamran Khan",
+    "aka": [
+     "Assignment_AMS2310_2023-24.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/AMS1122_Higher-Mathematics-II/Unit-4/Class-Notes_3-Half-Range-Series.pdf",
+   "meta": {
+    "credit": "Sabahat Ahmad Khan, Dr. Kamran Khan",
+    "aka": [
+     "Fourier Half Range Series (Unit 4).pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/AMS1122_Higher-Mathematics-II/Books-and-Resources/Reference_Hyperbolic-Identities.pdf",
+   "meta": {
+    "credit": "Umar Iqbal, Dr. Kamran Khan",
+    "aka": [
+     "Hyperbolic trigonometric identities.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/AMS2322_Numerical-Methods-and-Optimization/Unit-4/Notes_Numerical-Solution-of-ODE.pdf",
+   "meta": {
+    "credit": "Kamran Cloud, Dr. Kamran Khan",
+    "aka": [
+     "Notes on numerical solutions of ODE (unit 3).pdf"
+    ]
+   }
+  }
+ ]
+}

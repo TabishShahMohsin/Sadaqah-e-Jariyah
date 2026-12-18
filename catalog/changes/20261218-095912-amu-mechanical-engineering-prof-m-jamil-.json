@@ -1,0 +1,198 @@
+{
+ "id": "20261218-095912-amu-mechanical-engineering-prof-m-jamil-",
+ "created": "2026-12-18T09:59:12+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Prof. M. Jamil Ahmad",
+  "note": "Study material that Prof. M. Jamil Ahmad (Department of Mechanical Engineering, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/4436.pdf, https://api.amu.ac.in/storage/file/study_material/4432.pdf, https://api.amu.ac.in/storage/file/study_material/3796.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Tech Mechanical Engineering (programme id btech-me, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); B.Tech Automobile Engineering (Electric & Hybrid Vehicles) (programme id btech-auto, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); B.E. Mechanical Engineering (Evening) (programme id be-me, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); M.Tech Machine Design (programme id mtech-md, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Robotics & Automation (programme id mtech-robo, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Thermal Engineering (programme id mtech-thermal, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Industrial & Production Engineering (programme id mtech-ipe, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE6620_Refrigeration-and-Cryogenics/Unit-1/Lecture-09_Air-Cycle-Refrigeration-Systems.pdf",
+   "s": 227655,
+   "h": "1755ea9e02753b9b39e97ea1a481457df46eb1aefd2d37b43d8d84f7d34ddcc4",
+   "t": 1797587952,
+   "meta": {
+    "professor": "M. Jamil Ahmad",
+    "credit": "Prof. M. Jamil Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE6620_Refrigeration-and-Cryogenics/Unit-2/Lecture-16_Vapour-Absorption-Refrigeration-Ammonia-Water.pdf",
+   "s": 736091,
+   "h": "6722e706fbf33d3ddfaf5e1f836ec8552aa6efc4fa3828e482310fdc8192c27b",
+   "t": 1797587952,
+   "meta": {
+    "professor": "M. Jamil Ahmad",
+    "credit": "Prof. M. Jamil Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE6620_Refrigeration-and-Cryogenics/Books-and-Resources/BEE_Energy-Efficiency-India_Reference.pdf",
+   "s": 104176,
+   "h": "7a801ffb51b3b15e21b0f79864273509e5c1db84446e2c61cd28d70cc7b00357",
+   "t": 1797587952,
+   "meta": {
+    "professor": "M. Jamil Ahmad",
+    "credit": "Prof. M. Jamil Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE6620_Refrigeration-and-Cryogenics/Unit-2/Lecture_Clodic_Latest-Refrigeration-Technologies.pdf",
+   "s": 779503,
+   "h": "eb42bef3ff9b54a13f836f26428bd5e23d57bfcf69817a765642a9cfe83ac484",
+   "t": 1797587952,
+   "meta": {
+    "professor": "M. Jamil Ahmad",
+    "credit": "Prof. M. Jamil Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE6620_Refrigeration-and-Cryogenics/Unit-2/Lecture-15_Vapour-Absorption-Refrigeration-Water-Lithium-Bromide.pdf",
+   "s": 511068,
+   "h": "1d5037f9e762805b8620286af756dac32b20673a24ad18250ec64f1dcae38c85",
+   "t": 1797587952,
+   "meta": {
+    "professor": "M. Jamil Ahmad",
+    "credit": "Prof. M. Jamil Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE6620_Refrigeration-and-Cryogenics/Unit-1/Notes_Multi-Stage-Vapour-Compression-Refrigeration-Systems.pdf",
+   "s": 212436,
+   "h": "1b05eb50080821e8c0cf23a14a99b5e2a76b4ca285cb6dfdb0c158744bab6252",
+   "t": 1797587952,
+   "meta": {
+    "professor": "M. Jamil Ahmad",
+    "credit": "Prof. M. Jamil Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE6620_Refrigeration-and-Cryogenics/Unit-1/Notes_Multi-Evaporator-and-Cascade-Systems.pdf",
+   "s": 258899,
+   "h": "8a130df858f1346d50be500d4c80a99c3c7380b8c750e979ae85774d9e23ced6",
+   "t": 1797587952,
+   "meta": {
+    "professor": "M. Jamil Ahmad",
+    "credit": "Prof. M. Jamil Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE6620_Refrigeration-and-Cryogenics/Unit-1/Z_Assignment-1_Aircraft-Refrigeration-Systems.pdf",
+   "s": 9959,
+   "h": "dfa02b2eb41ef4afef5205cbb04c81d4f68821ea192ca85b3a9759ca16f86d48",
+   "t": 1797587952,
+   "meta": {
+    "professor": "M. Jamil Ahmad",
+    "credit": "Prof. M. Jamil Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE6620_Refrigeration-and-Cryogenics/Unit-2/Notes_Refrigerant-Reclamation.pdf",
+   "s": 233228,
+   "h": "9889fdababa628578cbe83f496e446569ef66fa888a938705c14a05b5efc5641",
+   "t": 1797587952,
+   "meta": {
+    "professor": "M. Jamil Ahmad",
+    "credit": "Prof. M. Jamil Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE6620_Refrigeration-and-Cryogenics/Unit-2/Notes_HCFC-to-HFC-Retrofit-Checklist.pdf",
+   "s": 466349,
+   "h": "13a4914495da0f6d7339319cc9bbdbd014e309e8b9896ea148865fed1fcaf131",
+   "t": 1797587952,
+   "meta": {
+    "professor": "M. Jamil Ahmad",
+    "credit": "Prof. M. Jamil Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE6620_Refrigeration-and-Cryogenics/Unit-2/Notes_Refrigerants.pdf",
+   "s": 164327,
+   "h": "6b0bac56c3d9615405d537c47096d10f077e789d94d4c65f0e1af6ac4e21e6ce",
+   "t": 1797587952,
+   "meta": {
+    "professor": "M. Jamil Ahmad",
+    "credit": "Prof. M. Jamil Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE6620_Refrigeration-and-Cryogenics/Unit-2/Class-Notes_Vapour-Absorption-Refrigeration-Systems.pdf",
+   "s": 218674,
+   "h": "3716ecd4fd5574b05bd3010668263cea08cb9765bac5e687ceed617b1a4fe5ef",
+   "t": 1797587952,
+   "meta": {
+    "professor": "M. Jamil Ahmad",
+    "credit": "Prof. M. Jamil Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE6620_Refrigeration-and-Cryogenics/PYQs-and-Assignments/Z_Tutorial-1_2025-26_Numerical-Problems.pdf",
+   "s": 197313,
+   "h": "f012d2d27af48d967c14498d7ed4984574f8cdb394bd05dc4224ab97693b6b13",
+   "t": 1797587952,
+   "meta": {
+    "professor": "M. Jamil Ahmad",
+    "credit": "Prof. M. Jamil Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE6620_Refrigeration-and-Cryogenics/PYQs-and-Assignments/Z_Tutorial-1_2025-26.pdf",
+   "s": 39183,
+   "h": "141fbb6d7b6cc0eb7a3171041c2a79971cba5b4088ea08cc321193d164f7688c",
+   "t": 1797587952,
+   "meta": {
+    "professor": "M. Jamil Ahmad",
+    "credit": "Prof. M. Jamil Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE6620_Refrigeration-and-Cryogenics/PYQs-and-Assignments/Z_Tutorial-2_Refrigerant-Properties.pdf",
+   "s": 52968,
+   "h": "55ae662adf50beb739f771d64f6d865100b07a49bb4652eb2b0a6448911c37ea",
+   "t": 1797587952,
+   "meta": {
+    "professor": "M. Jamil Ahmad",
+    "credit": "Prof. M. Jamil Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/MEC2212_Applied-Thermodynamics/Unit-2/Class-Notes_Psychrometry.pdf",
+   "s": 201321,
+   "h": "1b502bb755bb0fc23c41d96b601b95c647cfbb606e47dd771bec003b2cb79aad",
+   "t": 1797587952,
+   "meta": {
+    "credit": "Prof. M. Jamil Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE6620_Refrigeration-and-Cryogenics/PYQs-and-Assignments/Z_Question-Bank_Units-2-3_Vapour-Absorption-and-Refrigerants.pdf",
+   "s": 36411,
+   "h": "ec641b98de9990940370fdb90789ba8d62f4c69338eee3ba6a85210e0c921689",
+   "t": 1797587952,
+   "meta": {
+    "credit": "Prof. M. Jamil Ahmad"
+   }
+  }
+ ]
+}

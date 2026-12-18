@@ -1,0 +1,144 @@
+{
+ "id": "20261218-095958-amu-mechanical-engineering-prof-raisuddi",
+ "created": "2026-12-18T09:59:58+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Prof. Raisuddin Ansari",
+  "note": "Study material that Prof. Raisuddin Ansari (Department of Mechanical Engineering, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/296816073_3428.pdf, https://api.amu.ac.in/storage/file/study_material/918840816_3428.pdf, https://api.amu.ac.in/storage/file/study_material/1042187981_3428.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Tech Mechanical Engineering (programme id btech-me, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); B.Tech Automobile Engineering (Electric & Hybrid Vehicles) (programme id btech-auto, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); B.E. Mechanical Engineering (Evening) (programme id be-me, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); M.Tech Machine Design (programme id mtech-md, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Robotics & Automation (programme id mtech-robo, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Thermal Engineering (programme id mtech-thermal, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Industrial & Production Engineering (programme id mtech-ipe, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3122-AEC3122_Machinery-Dynamics/Unit-4/Class-Notes_Cam-Profile-Knife-Edge-Follower.pdf",
+   "s": 681332,
+   "h": "6384d7a6d9e3ed2c0c7f6315b4772663018bc1bfba8c3f0d71d6d30c70eedff3",
+   "t": 1797587998,
+   "meta": {
+    "professor": "Raisuddin Ansari",
+    "credit": "Prof. Raisuddin Ansari"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3122-AEC3122_Machinery-Dynamics/Unit-4/Class-Notes_Cam-Profile-Roller-Follower.pdf",
+   "s": 1934210,
+   "h": "d3b9216d35cfd04c4a60f8ca2473c6a83dc7ac41e6578b0d977f4339b49a78db",
+   "t": 1797587998,
+   "meta": {
+    "professor": "Raisuddin Ansari",
+    "credit": "Prof. Raisuddin Ansari"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3122-AEC3122_Machinery-Dynamics/Unit-4/Class-Notes_Cam-Follower-Motion-Diagrams.pdf",
+   "s": 4039672,
+   "h": "726aee8fe630b88469e7b95cc72ac16f23387e8a88c94f1bc223573845a8f26c",
+   "t": 1797587998,
+   "meta": {
+    "professor": "Raisuddin Ansari",
+    "credit": "Prof. Raisuddin Ansari"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3122-AEC3122_Machinery-Dynamics/Unit-4/Class-Notes_Cam-Profile-Solved-Examples.pdf",
+   "s": 1037874,
+   "h": "3e724f3d14e14009275e3a1c5d5f54dc2dc9e735cd6735ca2bb1f21d73cab7ba",
+   "t": 1797587998,
+   "meta": {
+    "professor": "Raisuddin Ansari",
+    "credit": "Prof. Raisuddin Ansari"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3122-AEC3122_Machinery-Dynamics/PYQs-and-Assignments/Z_Assignment-1_Cam-and-Follower.pdf",
+   "s": 282485,
+   "h": "d919bc4fe7c246667ab2919963e8dbf3c1b8744d0774c11b7928a51dcc76409b",
+   "t": 1797587998,
+   "meta": {
+    "professor": "Raisuddin Ansari",
+    "credit": "Prof. Raisuddin Ansari"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3122-AEC3122_Machinery-Dynamics/Unit-4/Class-Notes_Cam-Profile-SHM-Offset-Follower.pdf",
+   "s": 416772,
+   "h": "acfd8fffcc8cc83cd91d473e5b0993a242d21fa358ed4a0a3c16c39107a182c1",
+   "t": 1797587998,
+   "meta": {
+    "professor": "Raisuddin Ansari",
+    "credit": "Prof. Raisuddin Ansari"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3122-AEC3122_Machinery-Dynamics/Unit-4/Lecture-Slides_Cams-and-Followers.pdf",
+   "s": 3191974,
+   "h": "0a676803dfb1f24ffb1c8fabf84a08a6b8a5be2d6dc407b817ddacbf19f7de81",
+   "t": 1797587998,
+   "meta": {
+    "professor": "Raisuddin Ansari",
+    "credit": "Prof. Raisuddin Ansari"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3122-AEC3122_Machinery-Dynamics/Unit-4/Class-Notes_Gyroscopes.pdf",
+   "s": 4866895,
+   "h": "bb3357cd06edc15eed12e861f82ba9c5fdb2accfc1b7a9b064391a5593e7f5ba",
+   "t": 1797587998,
+   "meta": {
+    "credit": "Prof. Raisuddin Ansari"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Sem2/MEC6932_Stress-Analysis-and-Vibration-Lab/Manuals/Experiment-2_Pneumatic-Gun-Setup.pdf",
+   "s": 1713772,
+   "h": "7ed7dd72c0d3c0bcec11dc57ba7e1299befa4a2d7bfe1bcf2db0e941d3e89686",
+   "t": 1797587998,
+   "meta": {
+    "professor": "Raisuddin Ansari",
+    "credit": "Prof. Raisuddin Ansari"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3122-AEC3122_Machinery-Dynamics/Syllabus/MEC3122_Syllabus_Official_2.pdf",
+   "s": 153724,
+   "h": "44fab6c320ad420472b3bb55e9d5e1a7c2de3c88a55dccd8b34f3abcfc336f70",
+   "t": 1797587998,
+   "meta": {
+    "professor": "Rehan Ahmad",
+    "credit": "Prof. Raisuddin Ansari"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Sem1/MEC6310_Advanced-Mechanics-of-Solids/Complete-Notes/Notes_Torsion-General-Section.pdf",
+   "s": 5644501,
+   "h": "348cc60d067481719de270aa7cb816a03a476361e699447aa8641637049ecafe",
+   "t": 1797587998,
+   "meta": {
+    "professor": "Raisuddin Ansari",
+    "credit": "Prof. Raisuddin Ansari"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Sem1/MEC6310_Advanced-Mechanics-of-Solids/Complete-Notes/Notes_Torsion-Non-Circular-and-Thin-Walled-Tubes.pdf",
+   "s": 13642119,
+   "h": "b4958973e686a3e36af8fea7fadc8483e2313d0a83f7bece07def97305e08832",
+   "t": 1797587998,
+   "meta": {
+    "professor": "Raisuddin Ansari",
+    "credit": "Prof. Raisuddin Ansari"
+   }
+  }
+ ]
+}

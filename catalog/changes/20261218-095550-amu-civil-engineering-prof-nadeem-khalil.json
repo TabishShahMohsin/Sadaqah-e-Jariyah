@@ -1,0 +1,78 @@
+{
+ "id": "20261218-095550-amu-civil-engineering-prof-nadeem-khalil",
+ "created": "2026-12-18T09:55:50+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Prof. Nadeem Khalil",
+  "note": "Study material that Prof. Nadeem Khalil (Department of Civil Engineering, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/428923470_2809.pdf, https://api.amu.ac.in/storage/file/study_material/1611536675_2809.pdf, https://api.amu.ac.in/storage/file/study_material/638664021_2809.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Tech Civil Engineering (programme id btech-ce, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering, 6 semesters); M.Tech Structural Engineering (programme id mtech-struct, folder Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering, 4 semesters); M.Tech Environmental Engineering (programme id mtech-env, folder Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering, 4 semesters); M.Tech Hydraulic Structures (programme id mtech-hyd, folder Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering, 4 semesters); M.Tech Sustainable Engineering (programme id mtech-sustain, folder Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering, 4 semesters); M.Tech Earthquake Engineering & Disaster Management (programme id mtech-quake, folder Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering, 4 semesters); M.Tech Geotechnical Engineering (programme id mtech-geotech, folder Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering, 4 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Electives/CEE6450_Industrial-Wastewater-Management/Unit-2/Lecture-Slides_Equalization-Tank-Design.pdf",
+   "s": 218605,
+   "h": "cb264fded35bc7cf90f502ef8ecd915d895e3c4eee9273561cf559d69c94edf0",
+   "t": 1797587750,
+   "meta": {
+    "professor": "Nadeem Khalil",
+    "credit": "Prof. Nadeem Khalil"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Electives/CEE6450_Industrial-Wastewater-Management/Unit-1/Lecture-Slides_Collection-and-Preservation-of-Water-and-Wastewater-Samples.pdf",
+   "s": 257733,
+   "h": "9d4c41e10acbe16cb610ebe49fe74d792a832a4f399d16a753f16aeca244e39b",
+   "t": 1797587750,
+   "meta": {
+    "professor": "Nadeem Khalil",
+    "credit": "Prof. Nadeem Khalil"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Electives/CEE6450_Industrial-Wastewater-Management/Unit-2/Lecture-Slides_Overview-of-Wastewater-Treatment.pdf",
+   "s": 169953,
+   "h": "71794ca49cb18eff8e3f4ad2df3645523c53858c1aaa27c32d9bd58d3d86359f",
+   "t": 1797587750,
+   "meta": {
+    "professor": "Nadeem Khalil",
+    "credit": "Prof. Nadeem Khalil"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Electives/CEE6450_Industrial-Wastewater-Management/Unit-1/Lecture-Slides_Wastewater-Analysis-and-Significance-of-Parameters.pdf",
+   "s": 1986957,
+   "h": "e70eb5f84bfe17efe6f7bcf2d77a3e4490d8e954661ff3d7b9fb1dd6c1449f85",
+   "t": 1797587750,
+   "meta": {
+    "professor": "Nadeem Khalil",
+    "credit": "Prof. Nadeem Khalil"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Sem2/CEC6130_Biological-Treatment-Processes/Unit-4/Lecture-Slides_UASB-Treatment-System.pdf",
+   "s": 1967369,
+   "h": "e06a066dd036dd66dceff1c5b204ce4781d78c2e3f8b773c15e2260f2175fa65",
+   "t": 1797587750,
+   "meta": {
+    "professor": "Nadeem Khalil",
+    "credit": "Prof. Nadeem Khalil"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem4/CEA2162_Environmental-Engineering/Complete-Notes/Lecture-Slides_Wastewater-Characterization.pdf",
+   "meta": {
+    "credit": "Umar Iqbal, Prof. Nadeem Khalil",
+    "aka": [
+     "Lecture 1.pdf"
+    ]
+   }
+  }
+ ]
+}

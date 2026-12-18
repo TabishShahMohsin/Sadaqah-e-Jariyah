@@ -1,0 +1,306 @@
+{
+ "id": "20261218-095708-amu-mechanical-engineering-dr-mohammad-a",
+ "created": "2026-12-18T09:57:08+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Mohammad Asif",
+  "note": "Study material that Dr. Mohammad Asif (Department of Mechanical Engineering, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/2055.pdf, https://api.amu.ac.in/storage/file/study_material/4780.pdf, https://api.amu.ac.in/storage/file/study_material/2234.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Tech Mechanical Engineering (programme id btech-me, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); B.Tech Automobile Engineering (Electric & Hybrid Vehicles) (programme id btech-auto, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); B.E. Mechanical Engineering (Evening) (programme id be-me, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); M.Tech Machine Design (programme id mtech-md, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Robotics & Automation (programme id mtech-robo, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Thermal Engineering (programme id mtech-thermal, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Industrial & Production Engineering (programme id mtech-ipe, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3222-AEC3222_I-C-Engines/Unit-3/Lecture-Slides_Combustion-in-CI-Engines.pdf",
+   "s": 1623458,
+   "h": "b2af43bb07efc2aaebc2b825c4a013674c721b6e31aa428c1dea9f63fdce14c0",
+   "t": 1797587828,
+   "meta": {
+    "credit": "Dr. Mohammad Asif"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3222-AEC3222_I-C-Engines/Unit-4/Lecture-Slides_Jet-Propulsion-and-Rocket-Engines.pdf",
+   "s": 1666680,
+   "h": "2a9901b2293470b03b37f3ef9212c12703adbd5df16555256b6acda94662a148",
+   "t": 1797587828,
+   "meta": {
+    "professor": "Dr. Mohammad Asif",
+    "credit": "Dr. Mohammad Asif"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3932-AEC3932_Manufacturing-Technology-Lab-II/Manuals/Lab-Manual_ME-391_Manufacturing-Technology-Lab-II.pdf",
+   "s": 880908,
+   "h": "971a423c4016eaf54498c07d772b7564847e861cc8c90b4c9d59daccc5dbce62",
+   "t": 1797587828,
+   "meta": {
+    "credit": "Dr. Mohammad Asif"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem5/MEC3212_Heat-and-Mass-Transfer/Unit-3/Lecture-Slides_Natural-Free-Convection.pdf",
+   "s": 831163,
+   "h": "4443356e6fc3e4266ba2f38de8a3794df0eed062640d2f1eebe819a05e4ca560",
+   "t": 1797587828,
+   "meta": {
+    "source": "AMU website (official) — faculty profile study material",
+    "professor": "Mohammad Asif",
+    "year": "2023-24",
+    "credit": "Dr. Mohammad Asif"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/_Old-Syllabus-Subjects/ME428_Power-Plant-Engineering/Syllabus/ME428_Syllabus.pdf",
+   "s": 269680,
+   "h": "8aa9924b5e28406e74b83ca0d732b2cad43f40dd188e58bbfae30a7e8ff22f7f",
+   "t": 1797587828,
+   "meta": {
+    "source": "AMU website (official) — faculty profile study material",
+    "professor": "Dr. Mohammad Asif",
+    "credit": "Dr. Mohammad Asif"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/MEC2212_Applied-Thermodynamics/PYQs-and-Assignments/Z_Quiz-1_MEA1110.pdf",
+   "s": 622256,
+   "h": "f704ddaa34f0128cb32fc5e89a22eeb3d7e0f5f52575356c60e6bc138b83c9f0",
+   "t": 1797587828,
+   "meta": {
+    "source": "AMU website (official) — faculty profile study material",
+    "professor": "Dr. Mohammad Asif",
+    "credit": "Dr. Mohammad Asif"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/_Old-Syllabus-Subjects/MEE4230-EMEE4230_Refrigeration-and-Air-Conditioning/Syllabus/MEE4230_Syllabus.pdf",
+   "s": 332602,
+   "h": "7fbd2f83fa47ac3bf669d9f820f4d1554192b74153758b1d07a95071d399613c",
+   "t": 1797587828,
+   "meta": {
+    "source": "AMU website (official) — faculty profile study material",
+    "professor": "Dr. Mohammad Asif",
+    "credit": "Dr. Mohammad Asif"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/_Old-Syllabus-Subjects/MEE4230-EMEE4230_Refrigeration-and-Air-Conditioning/Unit-1/Lecture-Slides_Multi-Pressure-System.pdf",
+   "s": 1051250,
+   "h": "58bd227a50464253a4b0316dcc550c876012bc0e96b3b587e8753f8428113bc5",
+   "t": 1797587828,
+   "meta": {
+    "professor": "Dr. Mohammad Asif",
+    "credit": "Dr. Mohammad Asif"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/_Old-Syllabus-Subjects/MEE4230-EMEE4230_Refrigeration-and-Air-Conditioning/Unit-2/Lecture-Slides_Air-Refrigeration-Systems.pdf",
+   "s": 2470946,
+   "h": "40dd3783176020a2ce4c02ea7721ca7da63aa55454d4595d6eaeee8f21787232",
+   "t": 1797587828,
+   "meta": {
+    "professor": "Dr. Mohammad Asif",
+    "credit": "Dr. Mohammad Asif"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/_Old-Syllabus-Subjects/MEE4230-EMEE4230_Refrigeration-and-Air-Conditioning/Unit-2/Lecture-Slides_Vapour-Absorption-Refrigeration-System.pdf",
+   "s": 2533143,
+   "h": "0717d7b8ec49d82493d6d325e1767b6d39ec782cc112e4de10283747bdf8dce4",
+   "t": 1797587828,
+   "meta": {
+    "professor": "Dr. Mohammad Asif",
+    "credit": "Dr. Mohammad Asif"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/_Old-Syllabus-Subjects/MEE4230-EMEE4230_Refrigeration-and-Air-Conditioning/Unit-2/Lecture-Slides_Refrigerants.pdf",
+   "s": 2043085,
+   "h": "00d099103d3128399ec95d54e5740e1591f55bf1411751545de95b0123d5dcdb",
+   "t": 1797587828,
+   "meta": {
+    "professor": "Dr. Mohammad Asif",
+    "credit": "Dr. Mohammad Asif"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/_Old-Syllabus-Subjects/MEE4230-EMEE4230_Refrigeration-and-Air-Conditioning/Unit-3/Lecture-Slides_Psychrometry.pdf",
+   "s": 3029587,
+   "h": "9a600522c8006456a59ef77ae87b25f941fc1fff8a16b4cc7379bbf2120168e0",
+   "t": 1797587828,
+   "meta": {
+    "professor": "Dr. Mohammad Asif",
+    "credit": "Dr. Mohammad Asif"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/_Old-Syllabus-Subjects/MEE4230-EMEE4230_Refrigeration-and-Air-Conditioning/Unit-4/Lecture-Slides_Selection-of-Design-Conditions.pdf",
+   "s": 2812085,
+   "h": "0a49293d2273aae728ec94974f6ba23f2f75d0759f74913ea283f9383c77d555",
+   "t": 1797587828,
+   "meta": {
+    "professor": "Dr. Mohammad Asif",
+    "credit": "Dr. Mohammad Asif"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/_Old-Syllabus-Subjects/MEE4230-EMEE4230_Refrigeration-and-Air-Conditioning/Unit-1/Lecture-Slides_Refrigeration-and-Air-Conditioning-Unit-1.1.pdf",
+   "s": 3921237,
+   "h": "c1a7ed2b5649cf15720c6de166ca98228a1de4f736b9154dc1377bd25845766c",
+   "t": 1797587828,
+   "meta": {
+    "source": "amu.ac.in faculty profile",
+    "professor": "Dr. Mohammad Asif",
+    "credit": "Dr. Mohammad Asif"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/_Old-Syllabus-Subjects/MEE4230-EMEE4230_Refrigeration-and-Air-Conditioning/Unit-1/Lecture-Slides_Refrigeration-and-Air-Conditioning-Unit-1.3.pdf",
+   "s": 553890,
+   "h": "dd9fda671583f26ffb654997fed8afa50c827782e99fad1adfa557f56e81f2f0",
+   "t": 1797587828,
+   "meta": {
+    "source": "amu.ac.in faculty profile",
+    "professor": "Dr. Mohammad Asif",
+    "credit": "Dr. Mohammad Asif"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/_Old-Syllabus-Subjects/MEE4230-EMEE4230_Refrigeration-and-Air-Conditioning/Unit-1/Lecture-Slides_Refrigeration-and-Air-Conditioning-Unit-1.4.pdf",
+   "s": 1659468,
+   "h": "b3d2f7afc94368c8583939509de04122d6c28401ac5b19bb3011f936512dd1b6",
+   "t": 1797587828,
+   "meta": {
+    "source": "amu.ac.in faculty profile",
+    "professor": "Dr. Mohammad Asif",
+    "credit": "Dr. Mohammad Asif"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem5/MEC3212_Heat-and-Mass-Transfer/PYQs-and-Assignments/Z_Tutorial_Radiation_HMT.pdf",
+   "s": 352782,
+   "h": "9bb70ea28c3dc8984dc3b3a696eb2df104a03fc45cb68c89060cbfabd587f9da",
+   "t": 1797587828,
+   "meta": {
+    "source": "amu.ac.in faculty profile",
+    "professor": "Mohammad Asif",
+    "credit": "Dr. Mohammad Asif"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3222-AEC3222_I-C-Engines/Syllabus/ME324_Old-Syllabus_2.pdf",
+   "s": 286344,
+   "h": "962ca906ab433fbc0b68e3e31f6bcac5ece490173308c2ef7974d09039f44622",
+   "t": 1797587828,
+   "meta": {
+    "source": "amu.ac.in faculty profile",
+    "professor": "Dr. Mohammad Asif",
+    "credit": "Dr. Mohammad Asif"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem5/MEC3212_Heat-and-Mass-Transfer/Complete-Notes/Notes_Thermal-Contacts.pdf",
+   "s": 160880,
+   "h": "5219c166ab6a0223749ad577d30c9ec63fa55c092b774c10b6143982ffe81805",
+   "t": 1797587828,
+   "meta": {
+    "author": "Dr. Mohammad Asif",
+    "professor": "Mohammad Asif",
+    "credit": "Dr. Mohammad Asif"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem3/MEA2422-AEA2422_Experimental-Methods-and-Analysis/Unit-4/Lecture-Slides_Thermometry.pdf",
+   "s": 6192248,
+   "h": "77c40c31f15cecd25c7857683f3c3a6c8c801b5ce2d8a32d3d423c818435b21c",
+   "t": 1797587828,
+   "meta": {
+    "credit": "Dr. Mohammad Asif"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/MEC2212_Applied-Thermodynamics/PYQs-and-Assignments/Z_Tutorial-4_MEC2210_Air-Standard-Cycles.pdf",
+   "s": 21661,
+   "h": "b3b34d834cda50cc33de200404155158ca92a84af0f68c0409a558964ba7d01e",
+   "t": 1797587828,
+   "meta": {
+    "professor": "Dr. Mohammad Asif",
+    "credit": "Dr. Mohammad Asif"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem5/MEC3212_Heat-and-Mass-Transfer/PYQs-and-Assignments/Z_Tutorial-1_Conduction-Heat-Transfer_HMT.pdf",
+   "s": 199219,
+   "h": "4ce0d6790fff103f87fd1cadcad03d9c6b3d6d492d727a3fd324f0a841338de9",
+   "t": 1797587828,
+   "meta": {
+    "professor": "Mohammad Asif",
+    "credit": "Dr. Mohammad Asif"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3222-AEC3222_I-C-Engines/PYQs-and-Assignments/Z_Tutorial-1_Gas-Turbine-and-Jet-Propulsion.pdf",
+   "s": 377053,
+   "h": "5cc329dcca9f9ef5d81edfa46673c127169060754c56eba7833aa128778d5702",
+   "t": 1797587828,
+   "meta": {
+    "professor": "Dr. Mohammad Asif",
+    "credit": "Dr. Mohammad Asif"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/MEC2212_Applied-Thermodynamics/Syllabus/MEA1110_Old-Syllabus.pdf",
+   "meta": {
+    "aka": [
+     "MEA1110 Thermodynamics Syllabus 2017-2018.pdf",
+     "Engineering thermodynamics syllabus.pdf",
+     "MEA1110 syllabus.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/MEA1112_Thermal-Sciences/PYQs-and-Assignments/Z_Tutorial-2_2018-19.pdf",
+   "meta": {
+    "credit": "Farhan Baig, Dr. Mohammad Asif",
+    "aka": [
+     "MEA1110_tute 2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/MEA1112_Thermal-Sciences/PYQs-and-Assignments/Z_Tutorial-1_2016-17.pdf",
+   "meta": {
+    "credit": "Umar Iqbal, Farhan Baig, Dr. Mohammad Asif",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/MEA1112_Thermal-Sciences/PYQs-and-Assignments/Z_Tutorial-1_2016-17_ME101.pdf",
+     "Tute 1_MEA1110 (Engg. Thermo).pdf"
+    ]
+   }
+  }
+ ]
+}

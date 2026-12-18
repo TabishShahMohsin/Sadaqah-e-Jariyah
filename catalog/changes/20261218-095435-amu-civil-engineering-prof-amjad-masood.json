@@ -1,0 +1,221 @@
+{
+ "id": "20261218-095435-amu-civil-engineering-prof-amjad-masood",
+ "created": "2026-12-18T09:54:35+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Prof. Amjad Masood",
+  "note": "Study material that Prof. Amjad Masood (Department of Civil Engineering, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/99998329.pdf, https://api.amu.ac.in/storage/file/study_material/1708959190_2825.pdf, https://api.amu.ac.in/storage/file/study_material/99997964.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Tech Civil Engineering (programme id btech-ce, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering, 6 semesters); M.Tech Structural Engineering (programme id mtech-struct, folder Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering, 4 semesters); M.Tech Environmental Engineering (programme id mtech-env, folder Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering, 4 semesters); M.Tech Hydraulic Structures (programme id mtech-hyd, folder Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering, 4 semesters); M.Tech Sustainable Engineering (programme id mtech-sustain, folder Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering, 4 semesters); M.Tech Earthquake Engineering & Disaster Management (programme id mtech-quake, folder Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering, 4 semesters); M.Tech Geotechnical Engineering (programme id mtech-geotech, folder Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering, 4 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Sem1/CEC6280_Earthquake-Resistant-Design-of-Structures/Books-and-Resources/Chapter_Ductility-Detailing-RC-Structures_Thakkar.pdf",
+   "s": 5992292,
+   "h": "d4113399633d64b66c84b8254272d9d0e9ad7d161043a2888b847ede7ec1b446",
+   "t": 1797587675,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Amjad Masood",
+    "credit": "Prof. Amjad Masood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Sem1/CEC6280_Earthquake-Resistant-Design-of-Structures/Books-and-Resources/Reading_Nature-of-Earthquake-Ground-Motion.pdf",
+   "s": 2016873,
+   "h": "f0b94f96c10f6aba84fe5953c43cd861b96f7793d256e7ff8c8e59b3c83b8180",
+   "t": 1797587675,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Amjad Masood",
+    "credit": "Prof. Amjad Masood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Sem1/CEC6280_Earthquake-Resistant-Design-of-Structures/Unit-2/Notes_Base-Isolation.pdf",
+   "s": 18443951,
+   "h": "e0dc5903a981870086994e2b325d492c6645ecc0c2fa949d4f47bddb172ac613",
+   "t": 1797587675,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Amjad Masood",
+    "credit": "Prof. Amjad Masood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Sem1/CEC6280_Earthquake-Resistant-Design-of-Structures/Unit-3/Notes_Earthquake-Resistant-Design-and-Detailing-of-RC-Buildings.pdf",
+   "s": 4427262,
+   "h": "9b1c8a27ef2ff8f1de6733d353d73f0123327b85efecbe337fbdfab149eb2931",
+   "t": 1797587675,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Amjad Masood",
+    "credit": "Prof. Amjad Masood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Sem1/CEC6280_Earthquake-Resistant-Design-of-Structures/Unit-4/Notes_Guidelines-for-Earthquake-Resistant-Design-and-Evaluation.pdf",
+   "s": 8569359,
+   "h": "84ea87bed658d9b19cf5a981e194e9d9893641dc5614e67b4f08f170fb63a19c",
+   "t": 1797587675,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Amjad Masood",
+    "credit": "Prof. Amjad Masood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem7/CEC4222_Elements-of-Earthquake-and-Wind-Engineering/Unit-3/Lecture-Slides_Guidelines-for-Earthquake-Resistant-Design-of-Buildings.pdf",
+   "s": 11053518,
+   "h": "92ff14198143a45a13b0c50fd991715f62424d8dfd89cd2e1ca18aa19a246332",
+   "t": 1797587675,
+   "meta": {
+    "professor": "Amjad Masood",
+    "credit": "Prof. Amjad Masood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem7/CEC4222_Elements-of-Earthquake-and-Wind-Engineering/Unit-4/Class-Notes_Infill-Frames-vs-Shear-Walls.pdf",
+   "s": 2416024,
+   "h": "a19e26ab369b30746dad9ec778233106bf0ae5f749f0de2f47ff0458ccda77f9",
+   "t": 1797587675,
+   "meta": {
+    "credit": "Prof. Amjad Masood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Sem1/CEC6280_Earthquake-Resistant-Design-of-Structures/Unit-2/Notes_Lateral-Load-Resisting-Systems_2025-26.pdf",
+   "s": 4103159,
+   "h": "35fa36ceb144674681059a4b4176c2aad1966535521ac4dc03f9e2cd37a067f2",
+   "t": 1797587675,
+   "meta": {
+    "professor": "Amjad Masood",
+    "year": "2025-26",
+    "credit": "Prof. Amjad Masood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Sem1/CEC6280_Earthquake-Resistant-Design-of-Structures/Books-and-Resources/Reference_Guidelines-for-Earthquake-Resistant-Non-Engineered-Construction.pdf",
+   "s": 31118000,
+   "h": "d0a549895492b452b410a1e221a97f6b7b72d28757ef233c6d33ca6ae2adc197",
+   "t": 1797587675,
+   "meta": {
+    "professor": "Amjad Masood",
+    "credit": "Prof. Amjad Masood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Sem1/CEC6280_Earthquake-Resistant-Design-of-Structures/Unit-4/Notes_Observation-and-Classification-of-Damage-in-RC-Members_2025-26.pdf",
+   "s": 3409625,
+   "h": "4bc03d380381d59ee3d397fe7159c783f589b8fd080a7ab8df598e259342bd65",
+   "t": 1797587675,
+   "meta": {
+    "professor": "Amjad Masood",
+    "year": "2025-26",
+    "credit": "Prof. Amjad Masood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/Electives/CEE6640_Seismic-Evaluation-and-Retrofitting-of-Structures/Unit-3/Notes_Repair-Restoration-and-Retrofitting-of-Buildings_2025-26.pdf",
+   "s": 6227188,
+   "h": "2ea8b245f727c60c482cc2c9c3c295bd561fab3ae79a1f28466b30b54f8c402c",
+   "t": 1797587675,
+   "meta": {
+    "professor": "Amjad Masood",
+    "year": "2025-26",
+    "credit": "Prof. Amjad Masood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem7/CEC4222_Elements-of-Earthquake-and-Wind-Engineering/Unit-1/Book-Excerpt_Response-Spectrum-Concept-in-Seismic-Structural-Analysis.pdf",
+   "s": 13356352,
+   "h": "54f7eb7bd138f6db6973913dc3a6cc65328fc377dbfd6167a83ba20cfdce67ba",
+   "t": 1797587675,
+   "meta": {
+    "credit": "Prof. Amjad Masood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem7/CEC4222_Elements-of-Earthquake-and-Wind-Engineering/Unit-3/Book-Excerpt_Retrofitting-of-Masonry-Buildings.pdf",
+   "s": 6855217,
+   "h": "2902af6eface86ee8008cf5e2804226b5b37d0d04b9806934aeb1e9e14ea32f7",
+   "t": 1797587675,
+   "meta": {
+    "credit": "Prof. Amjad Masood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem5/CEC3112_Design-of-Concrete-Structures-I/Unit-1/Notes_Unit-4_Design-of-Beams.pdf",
+   "s": 212713,
+   "h": "66fe8f0a39038c09056effa6a35488229929d5fc6628db869cd61ad57a7258a1",
+   "t": 1797587675,
+   "meta": {
+    "credit": "Prof. Amjad Masood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem6/CEC3182_Design-of-Steel-Structures/Books-and-Resources/IS-800-2007_General-Construction-in-Steel-Code-of-Practice.pdf",
+   "s": 10466265,
+   "h": "49d87234af553b8ea44181aba6e2ca40bb7be054ea1d2c050aafe57b8db61197",
+   "t": 1797587675,
+   "meta": {
+    "credit": "Prof. Amjad Masood"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem6/CEC3182_Design-of-Steel-Structures/Complete-Notes/Class-Notes_3-Comp-Member-Lect-Design-Lacing-and-Battens-1.pdf",
+   "meta": {
+    "credit": "Sabahat Ahmad Khan, Prof. Amjad Masood",
+    "aka": [
+     "COMP MEMB LACING BATTENS PROBLEMS.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem6/CEC3182_Design-of-Steel-Structures/Complete-Notes/Lecture-Slides_2-Design-of-Comp-and-Built-Up-Comp.pdf",
+   "meta": {
+    "credit": "Sabahat Ahmad Khan, Prof. Amjad Masood",
+    "aka": [
+     "DESIGN OF COMP AND BUILTUP COMP MEMBERS.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem6/CEC3182_Design-of-Steel-Structures/Complete-Notes/Lecture-Slides_Connections-and-Bolts.pdf",
+   "meta": {
+    "credit": "Sabahat Ahmad Khan, Prof. Amjad Masood",
+    "aka": [
+     "STEEL PROPERTIES COLUMN SPLICE AND BASE.pptx"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Civil-Engineering/Sem6/CEC3182_Design-of-Steel-Structures/Complete-Notes/Lecture-Slides_Tension-Member.pdf",
+   "meta": {
+    "credit": "Sabahat Ahmad Khan, Prof. Amjad Masood",
+    "aka": [
+     "Tension Member.pptx"
+    ]
+   }
+  }
+ ]
+}

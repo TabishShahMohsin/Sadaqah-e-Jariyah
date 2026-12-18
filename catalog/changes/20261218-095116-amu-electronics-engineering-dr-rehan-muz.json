@@ -1,0 +1,212 @@
+{
+ "id": "20261218-095116-amu-electronics-engineering-dr-rehan-muz",
+ "created": "2026-12-18T09:51:16+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Rehan Muzammil",
+  "note": "Study material that Dr. Rehan Muzammil (Department of Electronics Engineering, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/2003497878_10072472.pdf, https://api.amu.ac.in/storage/file/study_material/99991904.pdf, https://api.amu.ac.in/storage/file/study_material/99993349.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Tech Electronics & Communication Engineering (programme id btech-ece, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering, 6 semesters); B.Tech VLSI Design & Technology (programme id btech-vlsi, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering, 6 semesters); M.Tech Electronic Circuits and Systems Design (programme id mtech-ecsd, folder Faculty-of-Engineering-and-Technology/MTech/Electronics-Engineering, 4 semesters); M.Tech VLSI and Embedded Systems (programme id mtech-vlsi, folder Faculty-of-Engineering-and-Technology/MTech/Electronics-Engineering, 4 semesters); M.Tech Wireless Networks (programme id mtech-wn, folder Faculty-of-Engineering-and-Technology/MTech/Electronics-Engineering, 4 semesters); M.Tech Communication and Signal Processing (programme id mtech-csp, folder Faculty-of-Engineering-and-Technology/MTech/Electronics-Engineering, 4 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering/Sem3/ELC2112_Electronic-Devices-and-Circuits/PYQs-and-Assignments/Z_Assignment_ELA2110_BJT-and-MOSFET-Biasing.pdf",
+   "s": 384853,
+   "h": "e7b598357a902f0d63611e71f5376d44b1209b03057f0c7b59718ab896d74d48",
+   "t": 1797587476,
+   "meta": {
+    "professor": "Rehan Muzammil",
+    "credit": "Dr. Rehan Muzammil"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering/Sem3/ELC2112_Electronic-Devices-and-Circuits/Syllabus/ELA2110_Syllabus_2017-18.pdf",
+   "s": 612297,
+   "h": "fb46d02a09b84da1ad1a98031b7f40d84ad40751d6949362eebee674a828b0c1",
+   "t": 1797587476,
+   "meta": {
+    "professor": "Rehan Muzammil",
+    "year": "2017-18",
+    "credit": "Dr. Rehan Muzammil"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering/Sem3/ELC2112_Electronic-Devices-and-Circuits/Unit-1/Lecture-Slides_Unit-1_Semiconductors-and-PN-Junction.pdf",
+   "s": 1966446,
+   "h": "027760f5f37be6ece81d492e61661188a92cfbd3286426ba3da1c18069a0dd77",
+   "t": 1797587476,
+   "meta": {
+    "professor": "Rehan Muzammil",
+    "credit": "Dr. Rehan Muzammil"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering/Sem3/ELC2112_Electronic-Devices-and-Circuits/Unit-2/Z_Solved-Problems_Unit-2_MOSFET-Circuits_Handwritten.pdf",
+   "s": 5203077,
+   "h": "06441cd4ceef094586eb32277060f358d907c2f317fe26f864366e5538e4f0a2",
+   "t": 1797587476,
+   "meta": {
+    "professor": "Rehan Muzammil",
+    "credit": "Dr. Rehan Muzammil"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering/Sem3/ELC2112_Electronic-Devices-and-Circuits/Unit-2/Lecture-Slides_Unit-2_Bipolar-Junction-Transistor.pdf",
+   "s": 1204881,
+   "h": "1cb1c4d3f70e190cc2aaf4f5f9446e7e86be1aac0555a8f78c672583ec9b2a64",
+   "t": 1797587476,
+   "meta": {
+    "professor": "Rehan Muzammil",
+    "credit": "Dr. Rehan Muzammil"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering/Sem3/ELC2112_Electronic-Devices-and-Circuits/Unit-3/Lecture-Slides_Unit-3_Single-Stage-BJT-Amplifiers.pdf",
+   "s": 1735001,
+   "h": "487bac2ef228165e2c01cbca31db86aeae5194590ff02c17df0dcae25b977dc7",
+   "t": 1797587476,
+   "meta": {
+    "professor": "Rehan Muzammil",
+    "credit": "Dr. Rehan Muzammil"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering/Sem3/ELC2942_Electronic-Circuits-Lab/Manuals/Lab-Manual_ELC2910_Electronics-Circuits-Lab.pdf",
+   "s": 792151,
+   "h": "1290009fef33beaa0aa9a33fef1caacf1702493b7a1409d0e183e6a3c328d781",
+   "t": 1797587476,
+   "meta": {
+    "professor": "Rehan Muzammil",
+    "credit": "Dr. Rehan Muzammil"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering/Sem5/ELC3212_Control-Systems/Unit-1/Lecture-Slides_Unit-1_Components-and-Transfer-Function-Representation.pdf",
+   "s": 2403074,
+   "h": "ce4ace5b42c24fc7c45f0795b0f79900ef6e746a20f3b88fb53815caed2ff25d",
+   "t": 1797587476,
+   "meta": {
+    "professor": "Rehan Muzammil",
+    "credit": "Dr. Rehan Muzammil"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering/Sem5/ELC3212_Control-Systems/Unit-1/Lecture-Slides_Unit-1_Components-and-Transfer-Function-Representation_2.pdf",
+   "s": 8067934,
+   "h": "ec1412ff45de1e07dfb79a5e0a0cfbf3b7b09a48b58fd0ae48d2dac0571c3ba3",
+   "t": 1797587476,
+   "meta": {
+    "professor": "Rehan Muzammil",
+    "credit": "Dr. Rehan Muzammil"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering/Sem5/ELC3212_Control-Systems/Unit-1/Lecture-Slides_Unit-1_Practice-Problems.pdf",
+   "s": 1283905,
+   "h": "a7857b3f8b751411405424b1282e1cce25aa762baf7e22f5b830cf6f4842c948",
+   "t": 1797587476,
+   "meta": {
+    "professor": "Rehan Muzammil",
+    "credit": "Dr. Rehan Muzammil"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering/Sem5/ELC3212_Control-Systems/Unit-2/Lecture-Slides_Unit-2_Poles-and-Time-Response.pdf",
+   "s": 11090255,
+   "h": "f31272aad88ae9c191b67694c67f6b87cc9a48e1d7dc2c3d693a1afcc5f68c4c",
+   "t": 1797587476,
+   "meta": {
+    "professor": "Rehan Muzammil",
+    "credit": "Dr. Rehan Muzammil"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering/Sem3/ELC2112_Electronic-Devices-and-Circuits/Books-and-Resources/Z_Assignment_Sedra-Smith-Important-Problems.pdf",
+   "s": 24416,
+   "h": "1a52c4eafdc361ebd494cddb254e6d69fcf453c7b8507e8b8d4b25cd9c980e9c",
+   "t": 1797587476,
+   "meta": {
+    "professor": "Rehan Muzammil",
+    "credit": "Dr. Rehan Muzammil"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering/_Old-Syllabus-Subjects/EL458_TV-and-Radar-Engineering/PYQs-and-Assignments/Mid-Sem-1_2019-20_EL458N.pdf",
+   "s": 7897,
+   "h": "ed34b72a59cd549d86293165468647c0392f2fb3f8d895e02166a5aa61848dc3",
+   "t": 1797587476,
+   "meta": {
+    "professor": "Rehan Muzammil",
+    "year": "2019-20",
+    "credit": "Dr. Rehan Muzammil"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering/Sem3/ELC2112_Electronic-Devices-and-Circuits/Unit-2/Z_Tutorial-Selected-Problems_Unit-I_Solutions.pdf",
+   "s": 1247828,
+   "h": "22ed232f1411890a7557c3ff4505c0c4bcbd70007497071ee4097d54509670fb",
+   "t": 1797587476,
+   "meta": {
+    "professor": "Rehan Muzammil",
+    "credit": "Dr. Rehan Muzammil"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering/Sem5/ELC3212_Control-Systems/Complete-Notes/Solutions_Selected-Problems_Control-Systems.pdf",
+   "s": 3267417,
+   "h": "7060017e1eafc21b5bd0ef2907ae35d39c14afe889c5dc30e9fc48a62fda8712",
+   "t": 1797587476,
+   "meta": {
+    "professor": "Rehan Muzammil",
+    "credit": "Dr. Rehan Muzammil"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering/Sem3/ELC2112_Electronic-Devices-and-Circuits/Syllabus/EL-201_Syllabus.pdf",
+   "s": 132376,
+   "h": "f26664021e515ffe203805499559226a1a60c80aa7891483d20f07f738070d76",
+   "t": 1797587476,
+   "meta": {
+    "professor": "Rehan Muzammil",
+    "credit": "Dr. Rehan Muzammil"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/ELA1112_Principles-of-Electronics-Engg/Unit-1/Digital-Logic_Introduction-to-Number-Systems_slides.pdf",
+   "meta": {
+    "credit": "Dr. Rehan Muzammil",
+    "aka": [
+     "ELA 1110 UNIT IV.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Phys-Sem/ELA1112_Principles-of-Electronics-Engg/Unit-2/Lecture-Slides_Bipolar-Junction-Transistor.pdf",
+   "meta": {
+    "credit": "Farhan Baig, Dr. Rehan Muzammil",
+    "aka": [
+     "ELA 1110 Unit II.pdf",
+     "ELA1110 UNIT II.pdf"
+    ]
+   }
+  }
+ ]
+}

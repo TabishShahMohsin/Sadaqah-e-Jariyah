@@ -1,0 +1,359 @@
+{
+ "id": "20261218-095951-amu-mechanical-engineering-prof-parveen-",
+ "created": "2026-12-18T09:59:51+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Prof. Parveen Farooquie",
+  "note": "Study material that Prof. Parveen Farooquie (Department of Mechanical Engineering, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/1982101910_10055095.pdf, https://api.amu.ac.in/storage/file/study_material/100006918.pdf, https://api.amu.ac.in/storage/file/study_material/3867548_10055095.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Tech Mechanical Engineering (programme id btech-me, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); B.Tech Automobile Engineering (Electric & Hybrid Vehicles) (programme id btech-auto, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); B.E. Mechanical Engineering (Evening) (programme id be-me, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); M.Tech Machine Design (programme id mtech-md, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Robotics & Automation (programme id mtech-robo, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Thermal Engineering (programme id mtech-thermal, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Industrial & Production Engineering (programme id mtech-ipe, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Sem2/MEC6270_Quality-Reliability-and-Maintenance/Complete-Notes/Class-Notes_Unit-1_Quality-Introduction.pdf",
+   "s": 200672,
+   "h": "1b063f4367d119460976fe0fe3a7d8088606f0708272698fd295bcfd28f38f54",
+   "t": 1797587991,
+   "meta": {
+    "professor": "Parveen Farooquie",
+    "credit": "Prof. Parveen Farooquie"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Sem2/MEC6270_Quality-Reliability-and-Maintenance/PYQs-and-Assignments/Z_Assignment-1_2019-20.pdf",
+   "s": 23699,
+   "h": "4129f3f5634741c65449d98fc334d031f22ceaf85e58fdcdd21fe016320e7902",
+   "t": 1797587991,
+   "meta": {
+    "professor": "Parveen Farooquie",
+    "year": "2019-20",
+    "credit": "Prof. Parveen Farooquie"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Sem1/MES6260_Probability-and-Statistics/Syllabus/ME-626_Old-Syllabus.pdf",
+   "s": 123901,
+   "h": "135b40f91ffd7a7a54b9b486686e2d332767baeb202c12b42296c2c98cdb9f14",
+   "t": 1797587991,
+   "meta": {
+    "professor": "Parveen Farooquie",
+    "credit": "Prof. Parveen Farooquie"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Sem2/MEC6270_Quality-Reliability-and-Maintenance/Complete-Notes/Notes_Acceptance-Sampling.pdf",
+   "s": 440205,
+   "h": "cdea5cf853570d379bdae4df4265015aae565242c02b2bfb711aade3c0f39434",
+   "t": 1797587991,
+   "meta": {
+    "professor": "Parveen Farooquie",
+    "credit": "Prof. Parveen Farooquie"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Sem2/MEC6270_Quality-Reliability-and-Maintenance/PYQs-and-Assignments/Z_Assignment-1_2020-21.pdf",
+   "s": 135088,
+   "h": "d92acf83f93ca7e64e9897e6484198d64c3c8cd545d1df178a83bb294acaad64",
+   "t": 1797587991,
+   "meta": {
+    "professor": "Parveen Farooquie",
+    "year": "2020-21",
+    "credit": "Prof. Parveen Farooquie"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Sem2/MEC6270_Quality-Reliability-and-Maintenance/PYQs-and-Assignments/Z_Assignment-2_2019-20.pdf",
+   "s": 25432,
+   "h": "ee7f827bd816c64453965fdf83d4a3d91eecbbf07918666a0aa89d7d15f4e891",
+   "t": 1797587991,
+   "meta": {
+    "professor": "Parveen Farooquie",
+    "year": "2019-20",
+    "credit": "Prof. Parveen Farooquie"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Sem2/MEC6270_Quality-Reliability-and-Maintenance/Complete-Notes/Notes_Control-Chart-Patterns.pdf",
+   "s": 4328589,
+   "h": "4b0bcd631973d8db3dce0edf1655213f7ca4a2acc417c776f8f6afb484007d5e",
+   "t": 1797587991,
+   "meta": {
+    "professor": "Parveen Farooquie",
+    "credit": "Prof. Parveen Farooquie"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Sem2/MEC6270_Quality-Reliability-and-Maintenance/Complete-Notes/Notes_Maintenance.pdf",
+   "s": 6472961,
+   "h": "87cf0bd72295a35893564a8f265deb242dc2fe1b8acc9759ecd6362d4dbc9062",
+   "t": 1797587991,
+   "meta": {
+    "professor": "Parveen Farooquie",
+    "credit": "Prof. Parveen Farooquie"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Sem2/MEC6270_Quality-Reliability-and-Maintenance/Complete-Notes/Notes_Process-Capability-and-Measurement-Errors.pdf",
+   "s": 2283664,
+   "h": "1b844f9f42145515923864390ee642fa97102532d57dc59093ee3f37ea49b759",
+   "t": 1797587991,
+   "meta": {
+    "professor": "Parveen Farooquie",
+    "credit": "Prof. Parveen Farooquie"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Sem2/MEC6270_Quality-Reliability-and-Maintenance/Books-and-Resources/Z_References_SQC-Topics.pdf",
+   "s": 114139,
+   "h": "d05a5faf1da2235f7f38966fe1f650a57abd33f3d78eed2a547b911cb27232b5",
+   "t": 1797587991,
+   "meta": {
+    "professor": "Parveen Farooquie",
+    "credit": "Prof. Parveen Farooquie"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Sem2/MEC6270_Quality-Reliability-and-Maintenance/Complete-Notes/Notes_Reliability.pdf",
+   "s": 1411207,
+   "h": "c49f7562299b8551a6ddccb3cda48c6ffc02151819fabcb0629ca236f73448b2",
+   "t": 1797587991,
+   "meta": {
+    "professor": "Parveen Farooquie",
+    "credit": "Prof. Parveen Farooquie"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Sem2/MEC6270_Quality-Reliability-and-Maintenance/Syllabus/MEC-6270_Syllabus.pdf",
+   "s": 121828,
+   "h": "22bce2612448619e7cce2857273e0f193b007bca0a7da8b807be649d18ca9596",
+   "t": 1797587991,
+   "meta": {
+    "professor": "Parveen Farooquie",
+    "credit": "Prof. Parveen Farooquie"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Sem1/MES6260_Probability-and-Statistics/Books-and-Resources/MES6260_Topic-wise-References_Probability-and-Statistics.pdf",
+   "s": 67057,
+   "h": "688a18ebcbc6b938a723680cfa9081aa555910fe547891136063678b649d842d",
+   "t": 1797587991,
+   "meta": {
+    "professor": "Parveen Farooquie",
+    "year": "2025-26",
+    "credit": "Prof. Parveen Farooquie"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Sem1/MEC6210_Operations-Management/Complete-Notes/Lecture-Slides_Supply-Chain-Management-Unit-2_Inventory-Management.pdf",
+   "s": 1616251,
+   "h": "448e4c394542dffd31a5a7eceb032fdcf697284989b782df3eef9bd2dba03f38",
+   "t": 1797587991,
+   "meta": {
+    "professor": "Parveen Farooquie",
+    "credit": "Prof. Parveen Farooquie"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Sem1/MEC6210_Operations-Management/Complete-Notes/Lecture-Slides_Supply-Chain-Management.pdf",
+   "s": 1568778,
+   "h": "82dd0bf463f9fcecf61feb84f764a9d7885628a9aa01e66cd127dab18db63765",
+   "t": 1797587991,
+   "meta": {
+    "professor": "Parveen Farooquie",
+    "credit": "Prof. Parveen Farooquie"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Sem1/MEC6210_Operations-Management/Complete-Notes/Resource-Links_Warehousing-in-Supply-Chain-Management.pdf",
+   "s": 173965,
+   "h": "324b0db777facaf6a47284916566ec2949fd3901b4acdc0b842f93b07d171cc8",
+   "t": 1797587991,
+   "meta": {
+    "professor": "Parveen Farooquie",
+    "credit": "Prof. Parveen Farooquie"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Syllabus/MEH3450_Syllabus.pdf",
+   "meta": {
+    "credit": "Umar Iqbal, Afzal Malik, Dr. Arees Qamareen, Dr. Mohammad Asif, Prof. Parveen Farooquie",
+    "aka": [
+     "MEH3450_Syllabus.pdf",
+     "Econ And Manag Syllabus.pdf",
+     "MEH 3450 Syllabus.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Unit-2/Saman-Mam_2024-25_Unit-3_Intro-to-Management.pdf",
+   "meta": {
+    "credit": "Hasan, Prof. Parveen Farooquie",
+    "aka": [
+     "MEH-3450 Unit 3- 1 of 4.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Unit-2/Notes_Managerial-Skills.pdf",
+   "meta": {
+    "credit": "Umar Iqbal, Hasan, Dr. Mohammad Asif, Dr. Sanaur Rehman, Dr. Yasser Rafat, Prof. Mohammad Muzammil, Prof. Parveen Farooquie",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Unit-2/Saman-Mam_2024-25_3. Managers.pdf",
+     "Unit 3.2_manag.pdf",
+     "Study material 47.pdf",
+     "ME 340- 3.2.pdf",
+     "Management_Unit3_2.pdf",
+     "MEH-3450 Unit 3- 2 of 4.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Unit-2/Saman-Mam_2024-25_1. Decision Making.pdf",
+   "meta": {
+    "credit": "Hasan, Dr. Mohammad Asif, Dr. Yasser Rafat, Prof. Mohammad Muzammil, Prof. Parveen Farooquie",
+    "aka": [
+     "Unit3.3_manag.pdf",
+     "ME 340- 3.3.pdf",
+     "Management_Unit3_3.pdf",
+     "MEH-3450 Unit 3- 3 of 4.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Unit-2/Notes_Marketing.pdf",
+   "meta": {
+    "credit": "Umar Iqbal, Hasan, Dr. Mohammad Asif, Dr. Yasser Rafat, Prof. Mohammad Muzammil, Prof. Parveen Farooquie",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Unit-2/Saman-Mam_2024-25_10. Marketing mgmt.pdf",
+     "UNIT5.2_ME340.pdf",
+     "ME 340- 5.3.pdf",
+     "MEH3450 Unit 3.4- Marketing Management.pdf",
+     "Management_Unit_5_3.pdf",
+     "MEH-3450 Unit 3- 4 of 4.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Unit-2/Saman-Mam_2024-25_9. Controlling.pdf",
+   "meta": {
+    "credit": "Umar Iqbal, Dr. Mohammad Asif, Dr. Sanaur Rehman, Dr. Yasser Rafat, Prof. Mohammad Muzammil, Prof. Parveen Farooquie",
+    "aka": [
+     "Unit 4.5 economics.pdf",
+     "Controlling MEH2450.pdf",
+     "ME 340- 4.5.pdf",
+     "Management_Unit_4_5.pdf",
+     "MEH-3450 Unit 4- Controlling.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Unit-2/Notes_Leadership.pdf",
+   "meta": {
+    "credit": "Umar Iqbal, Hasan, Dr. Mohammad Asif, Dr. Sanaur Rehman, Dr. Yasser Rafat, Prof. Mohammad Muzammil, Prof. Parveen Farooquie",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Unit-2/Saman-Mam_2024-25_7. Leadership.pdf",
+     "Unit 4.3 economics.pdf",
+     "Leadership MEH2450.pdf",
+     "ME 340- 4.3.pdf",
+     "MEH3450 Unit 4.3- Leadership.pdf",
+     "Management_Unit_4_3.pdf",
+     "MEH-3450 Unit 4- Leadership.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Unit-2/Saman-Mam_2024-25_8. Motivation.pdf",
+   "meta": {
+    "credit": "Hasan, Dr. Mohammad Asif, Dr. Yasser Rafat, Prof. Mohammad Muzammil, Prof. Parveen Farooquie",
+    "aka": [
+     "Unit 4.4 economics.pdf",
+     "ME 340- 4.4.pdf",
+     "Management_Unit_4_4.pdf",
+     "MEH-3450 Unit 4- Motivation.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Unit-2/Notes_Operations-Management.pdf",
+   "meta": {
+    "credit": "Umar Iqbal, Dr. Mohammad Asif, Dr. Yasser Rafat, Prof. Mohammad Muzammil, Prof. Parveen Farooquie",
+    "aka": [
+     "Unit 5.1b economics.pdf",
+     "ME 340- 5.1.pdf",
+     "MEH3450 Unit 4.5- Forecasting and Inventory.pdf",
+     "test 1.pdf",
+     "Management_Unit_5_1.pdf",
+     "MEH-3450 Unit 4- Operations Mgmt (Forecasting & Inventory).pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Unit-2/2022-23_Prof-Notes_Old-Unit-4_Planning-to-Operations.pdf",
+   "meta": {
+    "credit": "Sayyed Arib Hussain, Dr. Arees Qamareen, Dr. Mohammad Asif, Dr. Sanaur Rehman, Dr. Yasser Rafat, Prof. Mohammad Muzammil, Prof. Parveen Farooquie",
+    "aka": [
+     "MEH3450_UNIT4.pdf",
+     "Unit 5.1economics.pdf",
+     "Quality Management MEH2450.pdf",
+     "ME 340- 5.2.pdf",
+     "Management_Unit_5_2.pdf",
+     "MEH-3450 Unit 4- Operations Mgmt (Quality).pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Unit-2/Saman-Mam_2024-25_5. Organising.pdf",
+   "meta": {
+    "credit": "Hasan, Dr. Yasser Rafat, Prof. Mohammad Muzammil, Prof. Parveen Farooquie",
+    "aka": [
+     "ME 340- 4.2.pdf",
+     "Management_Unit_4_2.pdf",
+     "MEH-3450 Unit 4- Organising.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Unit-2/Notes_Planning.pdf",
+   "meta": {
+    "credit": "Umar Iqbal, Hasan, Dr. Mohammad Asif, Dr. Sanaur Rehman, Dr. Yasser Rafat, Prof. Mohammad Muzammil, Prof. Parveen Farooquie",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/Unit-2/Saman-Mam_2024-25_4. Planning.pdf",
+     "Unit 4.1 economics.pdf",
+     "Planning MEH2450.pdf",
+     "ME 340- 4.1.pdf",
+     "MEH3450 Unit 4- Planning.pdf",
+     "Management_Unit_4_!.pdf",
+     "MEH-3450 Unit 4- Planning.pdf"
+    ]
+   }
+  }
+ ]
+}

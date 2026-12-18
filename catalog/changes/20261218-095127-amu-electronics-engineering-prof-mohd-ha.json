@@ -1,0 +1,191 @@
+{
+ "id": "20261218-095127-amu-electronics-engineering-prof-mohd-ha",
+ "created": "2026-12-18T09:51:27+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Prof. Mohd. Hasan",
+  "note": "Study material that Prof. Mohd. Hasan (Department of Electronics Engineering, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/99996593.pdf, https://api.amu.ac.in/storage/file/study_material/99992510.pdf, https://api.amu.ac.in/storage/file/study_material/99992513.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Tech Electronics & Communication Engineering (programme id btech-ece, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering, 6 semesters); B.Tech VLSI Design & Technology (programme id btech-vlsi, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering, 6 semesters); M.Tech Electronic Circuits and Systems Design (programme id mtech-ecsd, folder Faculty-of-Engineering-and-Technology/MTech/Electronics-Engineering, 4 semesters); M.Tech VLSI and Embedded Systems (programme id mtech-vlsi, folder Faculty-of-Engineering-and-Technology/MTech/Electronics-Engineering, 4 semesters); M.Tech Wireless Networks (programme id mtech-wn, folder Faculty-of-Engineering-and-Technology/MTech/Electronics-Engineering, 4 semesters); M.Tech Communication and Signal Processing (programme id mtech-csp, folder Faculty-of-Engineering-and-Technology/MTech/Electronics-Engineering, 4 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Electronics-Engineering/Sem2/ELC6200_Digital-Circuit-Design/Unit-1/Lecture-Slides_Adders.pdf",
+   "s": 2166928,
+   "h": "4d75f3f41c4bb9b06a480824913a6edf39e702a35ee323ff5b591a12288d9288",
+   "t": 1797587487,
+   "meta": {
+    "professor": "Mohd. Hasan",
+    "credit": "Prof. Mohd. Hasan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering/Sem5/ELC3612_VLSI-Design-and-Technology/Unit-3/Lecture-Slides_CMOS-Manufacturing.pdf",
+   "s": 645504,
+   "h": "03e2626020cb03c9cf74caedb6a59861ae25e6406500567192c83ccf08065ddd",
+   "t": 1797587487,
+   "meta": {
+    "professor": "Prof. Mohd. Hasan",
+    "credit": "Prof. Mohd. Hasan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering/Sem5/ELC3612_VLSI-Design-and-Technology/Unit-1/Lecture-Slides_CMOS-Static-Inverter.pdf",
+   "s": 462559,
+   "h": "387e22ba3a194dc072d0292dd0ec712448b1fed183a69414ae60c70d04c1072c",
+   "t": 1797587487,
+   "meta": {
+    "professor": "Prof. Mohd. Hasan",
+    "credit": "Prof. Mohd. Hasan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering/Sem5/ELC3612_VLSI-Design-and-Technology/Unit-1/Lecture-Slides_CMOS-Power-Consumption.pdf",
+   "s": 630018,
+   "h": "39487f45027da752280d3c8a42c0c5a91b5138a709c721047f382498c8e021a4",
+   "t": 1797587487,
+   "meta": {
+    "professor": "Prof. Mohd. Hasan",
+    "credit": "Prof. Mohd. Hasan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering/Sem5/ELC3642_DIgital-IC-Design/Unit-1/Z_Assignment_Chapter-3_Diode-and-MOSFET-Device-Problems.pdf",
+   "s": 214151,
+   "h": "420193ca733df37254ca13cd9d7ad55b79d8c4d838ce1ed906cae976d288488a",
+   "t": 1797587487,
+   "meta": {
+    "professor": "Mohd. Hasan",
+    "credit": "Prof. Mohd. Hasan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering/Sem5/ELC3642_DIgital-IC-Design/Unit-1/Lecture-Slides_Design-Metrics.pdf",
+   "s": 1021893,
+   "h": "3dad1b45681dbbe36694083b9871bab50e9cfc0f8594b8e67b4b0c0a3cb7c3d3",
+   "t": 1797587487,
+   "meta": {
+    "professor": "Mohd. Hasan",
+    "credit": "Prof. Mohd. Hasan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering/Sem5/ELC3642_DIgital-IC-Design/Unit-2/Lecture-Slides_Inverter-Capacitance-and-Propagation-Delay.pdf",
+   "s": 431917,
+   "h": "f9b8c06db4de26fc384fd2dc82e8925a1be630f5ebc00db584eb093b29f49a9e",
+   "t": 1797587487,
+   "meta": {
+    "professor": "Mohd. Hasan",
+    "credit": "Prof. Mohd. Hasan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering/Sem5/ELC3642_DIgital-IC-Design/Unit-3/Lecture-Slides_Dynamic-CMOS-Logic.pdf",
+   "s": 650347,
+   "h": "696f5c8070c56e9a783c3fd70cd84978a65885d123d492a15d4c9627e50ab083",
+   "t": 1797587487,
+   "meta": {
+    "professor": "Mohd. Hasan",
+    "credit": "Prof. Mohd. Hasan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering/Sem5/ELC3642_DIgital-IC-Design/Unit-4/Lecture-Slides_Dynamic-Sequential-Circuits.pdf",
+   "s": 515888,
+   "h": "0847992d12405429a56af325e308ae967600724981b29b6bb0a4cb54548bb139",
+   "t": 1797587487,
+   "meta": {
+    "professor": "Mohd. Hasan",
+    "credit": "Prof. Mohd. Hasan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering/Sem5/ELC3642_DIgital-IC-Design/Unit-1/Lecture-Slides_Introduction_2.pdf",
+   "s": 4102595,
+   "h": "860c138c306a4fcec76372615e228d40e42c5d7de662ccfc89c772930fe39b10",
+   "t": 1797587487,
+   "meta": {
+    "professor": "Mohd. Hasan",
+    "credit": "Prof. Mohd. Hasan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Electronics-Engineering/Sem2/ELC6200_Digital-Circuit-Design/PYQs-and-Assignments/Z_Assignment-1_2019-20.pdf",
+   "s": 53336,
+   "h": "5a67f796fa7519864a8e2b6ce5038d45d87245e2ffbe5c7b2f17501383f22ce7",
+   "t": 1797587487,
+   "meta": {
+    "professor": "Mohd. Hasan",
+    "year": "2019-20",
+    "credit": "Prof. Mohd. Hasan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering/Sem5/ELC3642_DIgital-IC-Design/Unit-1/Lecture-Slides_MOS-Transistor.pdf",
+   "s": 1059039,
+   "h": "38fbbd10472b1900f8db92503a252cdae2ef29b3ec9ea572553d8d1b94015cf9",
+   "t": 1797587487,
+   "meta": {
+    "professor": "Mohd. Hasan",
+    "credit": "Prof. Mohd. Hasan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering/Sem5/ELC3642_DIgital-IC-Design/Unit-3/Lecture-Slides_Pass-Transistor-Logic.pdf",
+   "s": 612741,
+   "h": "25e0e77bd88aff1979834c6d29541e2781b3759e54c2fa92fc4f478d981521fe",
+   "t": 1797587487,
+   "meta": {
+    "professor": "Mohd. Hasan",
+    "credit": "Prof. Mohd. Hasan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering/Sem5/ELC3642_DIgital-IC-Design/PYQs-and-Assignments/Mid-Sem-2_2019-20.pdf",
+   "s": 124255,
+   "h": "fd8cee062fb00208336253cd93751b4ef3cf13bba916bc76c6610cb1a6cfed56",
+   "t": 1797587487,
+   "meta": {
+    "professor": "Mohd. Hasan",
+    "year": "2019-20",
+    "credit": "Prof. Mohd. Hasan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering/Sem5/ELC3642_DIgital-IC-Design/Unit-3/Lecture-Slides_Static-CMOS-Logic.pdf",
+   "s": 1118580,
+   "h": "f53f0fa427d349e3cee5321deba536d426b4596752f79a72abe4edeecb58a9e8",
+   "t": 1797587487,
+   "meta": {
+    "professor": "Mohd. Hasan",
+    "credit": "Prof. Mohd. Hasan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering/Sem5/ELC3642_DIgital-IC-Design/Unit-4/Lecture-Slides_Static-Sequential-Circuits.pdf",
+   "s": 542221,
+   "h": "4ab3d06ad1cc49426dda6b803bb4d451abe8e0468a03fb51dbb708088e2de01e",
+   "t": 1797587487,
+   "meta": {
+    "professor": "Mohd. Hasan",
+    "credit": "Prof. Mohd. Hasan"
+   }
+  }
+ ]
+}

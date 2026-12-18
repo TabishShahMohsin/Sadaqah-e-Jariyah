@@ -1,0 +1,285 @@
+{
+ "id": "20261218-095231-amu-electrical-engineering-prof-aejaz-ma",
+ "created": "2026-12-18T09:52:31+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Prof. Aejaz Masood",
+  "note": "Study material that Prof. Aejaz Masood (Department of Electrical Engineering, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/351974714_3112.pdf, https://api.amu.ac.in/storage/file/study_material/800903600_3112.pdf, https://api.amu.ac.in/storage/file/study_material/8173.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Tech Electrical Engineering (programme id btech-ee, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering, 6 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/Unit-1/Notes_Breakdown-Due-to-Internal-Discharges.pdf",
+   "s": 272897,
+   "h": "f84df88b8dee3c6b96cc2d52ba2b36a440b41cd9beeaf978ebe5c04560eb09df",
+   "t": 1797587551,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Aejaz Masood",
+    "credit": "Prof. Aejaz Masood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/Unit-1/Notes_Experimental-Techniques-Breakdown-Strength-Measurement-Part-1.pdf",
+   "s": 57723,
+   "h": "3180960febe84e7d1cc350d4a103998d591c2645e57daaf60ff5f69496dd2114",
+   "t": 1797587551,
+   "meta": {
+    "professor": "Aejaz Masood",
+    "credit": "Prof. Aejaz Masood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/Unit-1/Notes_Experimental-Techniques-Breakdown-Strength-Measurement-Part-3.pdf",
+   "s": 98408,
+   "h": "ca064f0b2777a38c07f97c6703d7a03aba2dcab4867660ac16a4f81af7e0f16d",
+   "t": 1797587551,
+   "meta": {
+    "professor": "Aejaz Masood",
+    "credit": "Prof. Aejaz Masood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/Unit-3/Lecture-Slides_Breakdown-Strength-Measurement.pdf",
+   "s": 75841,
+   "h": "ec50e6a28a64dab5e7010b14f076a7d79776ae93e807499be5b74ffd89e95c07",
+   "t": 1797587551,
+   "meta": {
+    "professor": "Aejaz Masood",
+    "credit": "Prof. Aejaz Masood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/Unit-3/Lecture-Slides_Breakdown-Strength-Measurement-Setup-Details.pdf",
+   "s": 63141,
+   "h": "61681e93a927b6a24c065e0d656287f919ad2df52e2aab7058b843582ae6bea9",
+   "t": 1797587551,
+   "meta": {
+    "professor": "Aejaz Masood",
+    "credit": "Prof. Aejaz Masood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/Unit-3/Lecture-Slides_Breakdown-Strength-Measurement-Calculation.pdf",
+   "s": 91774,
+   "h": "18f9a1a752a55e798d842ab4e43cfd131f087b8269c4e5f335270740dcb742e4",
+   "t": 1797587551,
+   "meta": {
+    "professor": "Aejaz Masood",
+    "credit": "Prof. Aejaz Masood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/PYQs-and-Assignments/Z_Notice_Mid-Sem_2020-21_EEC-3610.pdf",
+   "s": 73065,
+   "h": "71eed42d94abd815da9494808c6fca192db08232a93f06c438754b3a7255ff14",
+   "t": 1797587551,
+   "meta": {
+    "professor": "Aejaz Masood",
+    "year": "2020-21",
+    "credit": "Prof. Aejaz Masood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/Unit-1/Lecture-Slides_Correlation-of-Resistivity-and-Loss-Index-with-Breakdown-Voltage.pdf",
+   "s": 77454,
+   "h": "de7e7efaf3b8e76eb7439f8328d7a26173539680af381df81c8a948d4c5a4fe3",
+   "t": 1797587551,
+   "meta": {
+    "professor": "Aejaz Masood",
+    "credit": "Prof. Aejaz Masood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/Complete-Notes/Notes_PDIV-in-Voids-and-Interfaces.pdf",
+   "s": 64874,
+   "h": "5fc054433c982191312b21dc44e3ca3314c44142928c6845e3830538deffde09",
+   "t": 1797587551,
+   "meta": {
+    "professor": "Aejaz Masood",
+    "credit": "Prof. Aejaz Masood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/Unit-3/Lecture-Slides_Schering-Bridge-Dissipation-Factor.pdf",
+   "s": 49675,
+   "h": "addb7c3d3a8e0e437521f1e9679e2960115aee91ae37444a3298ddc0dac27b16",
+   "t": 1797587551,
+   "meta": {
+    "professor": "Aejaz Masood",
+    "credit": "Prof. Aejaz Masood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/Unit-1/Book-Page_Transformer-Oil_P1.pdf",
+   "s": 146900,
+   "h": "5597882c8375f43d4eea81418fc19a2622475be3ea7c971b619d748c9c62d13c",
+   "t": 1797587551,
+   "meta": {
+    "professor": "Aejaz Masood",
+    "credit": "Prof. Aejaz Masood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/Unit-1/Book-Page_Transformer-Oil_P2.pdf",
+   "s": 173720,
+   "h": "8112be679fd54fd69d27d5c6f12249b2c67f4931cce9b6a0c8594c334325f04f",
+   "t": 1797587551,
+   "meta": {
+    "professor": "Aejaz Masood",
+    "credit": "Prof. Aejaz Masood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/Unit-1/Book-Page_Transformer-Oil_P3.pdf",
+   "s": 128361,
+   "h": "4036461def53f07a5f80bb5ed76549cb5ad5848fd494dcda866bd68a208ec018",
+   "t": 1797587551,
+   "meta": {
+    "professor": "Aejaz Masood",
+    "credit": "Prof. Aejaz Masood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/Unit-1/Book-Page_Transformer-Oil_P4.pdf",
+   "s": 124069,
+   "h": "540f58bfece1224f2704cfc7b73ccc7595e7b9947679ec1b2078c7a03282c5ac",
+   "t": 1797587551,
+   "meta": {
+    "professor": "Aejaz Masood",
+    "credit": "Prof. Aejaz Masood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/Unit-1/Book-Page_Transformer-Oil_P5.pdf",
+   "s": 113442,
+   "h": "04c8433c0f535c65b19a16af3000fc75a3366232dc690b046894d4ab6f882962",
+   "t": 1797587551,
+   "meta": {
+    "professor": "Aejaz Masood",
+    "credit": "Prof. Aejaz Masood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/Unit-1/Book-Page_Transformer-Oil_P6.pdf",
+   "s": 152761,
+   "h": "b25b9e2615930381f9a22bd8511ec0c741a3521de21551628dcc6946125bd7e4",
+   "t": 1797587551,
+   "meta": {
+    "professor": "Aejaz Masood",
+    "credit": "Prof. Aejaz Masood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/Unit-3/Experiment-2_Sphere-Gap-Calibration.pdf",
+   "s": 77133,
+   "h": "62da2651afca0ef09245e603fb5de6a9a447c0e7c5dcc5dacf135bce6d10dc81",
+   "t": 1797587551,
+   "meta": {
+    "professor": "Aejaz Masood",
+    "credit": "Prof. Aejaz Masood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/Complete-Notes/Notes_Cryogenic-Liquid-Dielectrics_Week-5-6.pdf",
+   "s": 78425,
+   "h": "3e8346738e23790b1100c075d7a248a5477c2d4c53db9e62f11ccef2e37805ec",
+   "t": 1797587551,
+   "meta": {
+    "professor": "Aejaz Masood",
+    "credit": "Prof. Aejaz Masood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/Unit-1/Notes_Electrode-Assembly-for-Breakdown-Voltage-Test.pdf",
+   "s": 63273,
+   "h": "3339b58ec95789fea7bc495179d575c04d721aafb3246abebac08f3d7d4f45b3",
+   "t": 1797587551,
+   "meta": {
+    "professor": "Aejaz Masood",
+    "credit": "Prof. Aejaz Masood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/Unit-1/Class-Notes_Week-4_Liquid-and-Cryogenic-Breakdown.pdf",
+   "s": 74930,
+   "h": "12bcae036af958c4881a8aa0bf3b9bda54ed86b5e3dffebdbcab37fec512cb44",
+   "t": 1797587551,
+   "meta": {
+    "professor": "Aejaz Masood",
+    "credit": "Prof. Aejaz Masood"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/Unit-1/Lecture-Slides_Breakdown-in-Gaseous-Insulation.pdf",
+   "meta": {
+    "credit": "Ali Imam, Prof. Aejaz Masood",
+    "aka": [
+     "Breakdown in Gases U1L9-L11.pptx"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/Unit-1/Lecture-Slides_Breakdown-in-Electronegative-Gases.pdf",
+   "meta": {
+    "credit": "Ali Imam, Prof. Aejaz Masood",
+    "aka": [
+     "Breakdown in electronegative Gases U1L12.pptx"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/Unit-1/Notes_Electrical-Properties-of-Liquid-Dielectrics.pdf",
+   "meta": {
+    "credit": "Ali Imam, Prof. Aejaz Masood",
+    "aka": [
+     "Dielectric liquids Breakdown_ part 1_U1L2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/Unit-1/Lecture-Slides_Conduction-and-Breakdown-in-Pure-Liquids.pdf",
+   "meta": {
+    "credit": "Ali Imam, Prof. Aejaz Masood",
+    "aka": [
+     "Dielectric liquids Breakdown_ part-2 U1L3-L4.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/Unit-2/Lecture-Slides_Generation-of-High-AC-DC-and-Impulse-Voltages.pdf",
+   "meta": {
+    "credit": "Ali Imam, Prof. Aejaz Masood",
+    "aka": [
+     "Generation of High AC voltages U2 L1-L3.pdf"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,303 @@
+{
+ "id": "20261218-095813-amu-mechanical-engineering-dr-taliv-huss",
+ "created": "2026-12-18T09:58:13+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Taliv Hussain",
+  "note": "Study material that Dr. Taliv Hussain (Department of Mechanical Engineering, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/6143.pdf, https://api.amu.ac.in/storage/file/study_material/1651.pdf, https://api.amu.ac.in/storage/file/study_material/5598.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Tech Mechanical Engineering (programme id btech-me, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); B.Tech Automobile Engineering (Electric & Hybrid Vehicles) (programme id btech-auto, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); B.E. Mechanical Engineering (Evening) (programme id be-me, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering, 6 semesters); M.Tech Machine Design (programme id mtech-md, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Robotics & Automation (programme id mtech-robo, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Thermal Engineering (programme id mtech-thermal, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters); M.Tech Industrial & Production Engineering (programme id mtech-ipe, folder Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering, 4 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3232_Energy-Conversion-Systems/Unit-1/Lecture-01_Energy-Resources.pdf",
+   "s": 4706739,
+   "h": "78131af98fd276bf83a050e92a6c4567a02b7da3e733f5fac738358b5e76a2d0",
+   "t": 1797587893,
+   "meta": {
+    "professor": "Taliv Hussain",
+    "year": "2018-19",
+    "credit": "Dr. Taliv Hussain"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3232_Energy-Conversion-Systems/PYQs-and-Assignments/Z_Tutorial-1_Power-Plant.pdf",
+   "s": 60464,
+   "h": "9ecfddd9e7495f86f34979760c582de597c85f24e08455edcaf665d045c40527",
+   "t": 1797587893,
+   "meta": {
+    "professor": "Taliv Hussain",
+    "credit": "Dr. Taliv Hussain"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3232_Energy-Conversion-Systems/Unit-1/Lecture-Slides_Geothermal-Energy.pdf",
+   "s": 921239,
+   "h": "47b67a6a2fe5094e0e3ce83fb9ee4df36c9a293662efd93e3f0d07513e5accc8",
+   "t": 1797587893,
+   "meta": {
+    "professor": "Taliv Hussain",
+    "year": "2018-19",
+    "credit": "Dr. Taliv Hussain"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3232_Energy-Conversion-Systems/Unit-1/Lecture-Slides_Gas-Power-Plants.pdf",
+   "s": 285165,
+   "h": "2c041bb5b620600548d2b7099d50ef90ec9446640283ff0c6cdcc53faf02e4c3",
+   "t": 1797587893,
+   "meta": {
+    "professor": "Taliv Hussain",
+    "year": "2018-19",
+    "credit": "Dr. Taliv Hussain"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3232_Energy-Conversion-Systems/Unit-1/Lecture-Slides_Hydro-Power-Plant_2.pdf",
+   "s": 1260652,
+   "h": "75f38bc4f2bd8dab94b5fa4c51417441d4aca829ad23eaa017c920b2acd488ee",
+   "t": 1797587893,
+   "meta": {
+    "professor": "Taliv Hussain",
+    "year": "2018-19",
+    "credit": "Dr. Taliv Hussain"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/_Old-Syllabus-Subjects/EMEE4220_Power-Plant-Technology/Unit-1/Class-Notes_Site-Selection-Hydro-Power-Plant_2018-19.pdf",
+   "s": 333224,
+   "h": "39590bf13b6aa1d9d96ed4ae4bdb78bf044bec93dff0d3de782304fc2c706371",
+   "t": 1797587893,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Taliv Hussain",
+    "year": "2018-19",
+    "credit": "Dr. Taliv Hussain"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/_Old-Syllabus-Subjects/EMEE4220_Power-Plant-Technology/Unit-1/Class-Notes_Thermal-Power-Plant_2018-19.pdf",
+   "s": 1065956,
+   "h": "ae19d17babd690e8b534b6f14fef5888c8e67b1fdd977505ba6587ef66905922",
+   "t": 1797587893,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Taliv Hussain",
+    "year": "2018-19",
+    "credit": "Dr. Taliv Hussain"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/_Old-Syllabus-Subjects/EMEE4220_Power-Plant-Technology/Unit-1/Class-Notes_Wind-Turbine_2018-19.pdf",
+   "s": 509988,
+   "h": "4138d7a89d6150cc9dac4501980671c6148943e40e4b79c1e5d9f4665565813c",
+   "t": 1797587893,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Taliv Hussain",
+    "year": "2018-19",
+    "credit": "Dr. Taliv Hussain"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/MEC2212_Applied-Thermodynamics/Unit-4/Lecture-Slides_Refrigeration-and-Air-Conditioning_Introduction.pdf",
+   "s": 1818827,
+   "h": "a47a99c3ca86170ac570510675bffbb783db2a7b79fc124cee58dd1698059a14",
+   "t": 1797587893,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Taliv Hussain",
+    "credit": "Dr. Taliv Hussain"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/MEC2212_Applied-Thermodynamics/Unit-4/Lecture-Slides_Refrigerants-and-Vapour-Compression-Systems.pdf",
+   "s": 911999,
+   "h": "98ef07dc8092a7bd033a07dc9237324507823b99686fb28540b1669a12e7d0f3",
+   "t": 1797587893,
+   "meta": {
+    "source": "AMU website (official)",
+    "professor": "Taliv Hussain",
+    "credit": "Dr. Taliv Hussain"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/_Old-Syllabus-Subjects/MEE4230-EMEE4230_Refrigeration-and-Air-Conditioning/Complete-Notes/Notes_Desiccant-Air-Conditioning-System.pdf",
+   "s": 1035857,
+   "h": "12496fd35076c1c84fec26ee718ab0608d07a1c2c5d5345e79264ef14c235411",
+   "t": 1797587893,
+   "meta": {
+    "professor": "Taliv Hussain",
+    "credit": "Dr. Taliv Hussain"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/_Old-Syllabus-Subjects/MEE4230-EMEE4230_Refrigeration-and-Air-Conditioning/Complete-Notes/Notes_Steam-Heating-Systems.pdf",
+   "s": 1235327,
+   "h": "f22ac31af89de1f95bb074d720c5597d60569716a65f88a6c390dfffa6ea8441",
+   "t": 1797587893,
+   "meta": {
+    "professor": "Taliv Hussain",
+    "credit": "Dr. Taliv Hussain"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE6660_Thermal-Environmental-Engineering/Unit-1/Lecture-32_Cooling-and-Heating-Load-Calculations-Solar-Radiation.pdf",
+   "s": 350284,
+   "h": "4f6e37be8ff796a4d97892a226c5d84efbe3a14718232e412f335a9e3ee6acd3",
+   "t": 1797587893,
+   "meta": {
+    "professor": "Taliv Hussain",
+    "credit": "Dr. Taliv Hussain"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE6660_Thermal-Environmental-Engineering/Unit-1/Lecture-33_Cooling-and-Heating-Load-Calculations-Solar-Radiation-Through-Fenestration.pdf",
+   "s": 186230,
+   "h": "511a654fd0081add8248a478bb13ff39d5987c9a98096afd765fdf96da3a37b9",
+   "t": 1797587893,
+   "meta": {
+    "professor": "Taliv Hussain",
+    "credit": "Dr. Taliv Hussain"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE6660_Thermal-Environmental-Engineering/Unit-3/Lecture-36_Selection-of-Air-Conditioning-Systems.pdf",
+   "s": 296397,
+   "h": "d41ba143620c9a08fc541799f72487ea7f56f86b70f9ef3aff334c4b355b4c20",
+   "t": 1797587893,
+   "meta": {
+    "professor": "Taliv Hussain",
+    "credit": "Dr. Taliv Hussain"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE6660_Thermal-Environmental-Engineering/Unit-4/Lecture-Slides_Temperature-Reset-Based-on-Zone-Load.pdf",
+   "s": 511858,
+   "h": "35f2bcceb3bb04d89cf69c22a7075813f528ee5569bae2c9b2a51f51aa34175f",
+   "t": 1797587893,
+   "meta": {
+    "professor": "Taliv Hussain",
+    "credit": "Dr. Taliv Hussain"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE7620_Wind-Energy-Technology/Unit-1/Lecture-Slides_Wind-Turbine.pdf",
+   "s": 509980,
+   "h": "0f10f4f062dcf2161a9374a5ea2bc443bb1cf7a89f180522721323143d6fc5ae",
+   "t": 1797587893,
+   "meta": {
+    "professor": "Taliv Hussain",
+    "credit": "Dr. Taliv Hussain"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/_Old-Syllabus-Subjects/EMEE4220_Power-Plant-Technology/Unit-1/Class-Notes_Energy-Resources_Chapter-1.pdf",
+   "s": 4706731,
+   "h": "025e2b11c287447e9000eb84c1462c12a293ff96e519e02f743b4bb98f24c04e",
+   "t": 1797587893,
+   "meta": {
+    "professor": "Taliv Hussain",
+    "credit": "Dr. Taliv Hussain"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/_Old-Syllabus-Subjects/EMEE4220_Power-Plant-Technology/Unit-1/Lecture-Slides_Gas-Turbine-Plant.pdf",
+   "s": 285157,
+   "h": "130c62ea78f90be0f3327a4b281c4ff241bd87ac7fe8c75f95056420cf5b3ccb",
+   "t": 1797587893,
+   "meta": {
+    "professor": "Taliv Hussain",
+    "credit": "Dr. Taliv Hussain"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/_Old-Syllabus-Subjects/EMEE4220_Power-Plant-Technology/Unit-1/Lecture-Slides_Hydropower-Plant.pdf",
+   "s": 1260644,
+   "h": "36d523254f166095ee278bb55cd851cd08f17d4e5581ff6273f4584b8da0035e",
+   "t": 1797587893,
+   "meta": {
+    "professor": "Taliv Hussain",
+    "credit": "Dr. Taliv Hussain"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/MEC2212_Applied-Thermodynamics/Unit-2/Psychrometric-Chart_Normal-Temperatures-Sea-Level.pdf",
+   "s": 121068,
+   "h": "c8430f0df68ed8d40ff7630485e8d934b2e7763da6f8a753088190227e813ac9",
+   "t": 1797587893,
+   "meta": {
+    "professor": "Taliv Hussain",
+    "credit": "Dr. Taliv Hussain"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Mechanical-Engineering/Electives/MEE6660_Thermal-Environmental-Engineering/Unit-4/Lecture-Slides_Thermostats-and-Humidistat.pdf",
+   "s": 558206,
+   "h": "01b11862fad5f04be3e24c308e3755b97823a482092c07e62e4a2b68015cdd13",
+   "t": 1797587893,
+   "meta": {
+    "source": "AMU website (official) — Dr. Taliv Hussain's faculty profile",
+    "professor": "Taliv Hussain",
+    "credit": "Dr. Taliv Hussain"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/MEC2212_Applied-Thermodynamics/PYQs-and-Assignments/Z_Tutorial_Psychrometry-Moist-Air.pdf",
+   "s": 39046,
+   "h": "c5c85fa2715ccc9e13ee35e4de850f916790b9bf99201b5c7a02aa60bd889cf0",
+   "t": 1797587893,
+   "meta": {
+    "source": "AMU website (official) — Dr. Taliv Hussain's faculty profile",
+    "professor": "Taliv Hussain",
+    "credit": "Dr. Taliv Hussain"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/MEA1112_Thermal-Sciences/PYQs-and-Assignments/Z_Tutorial-1_2016-17.pdf",
+   "meta": {
+    "credit": "Umar Iqbal, Farhan Baig, Dr. Mohammad Asif, Dr. Taliv Hussain",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/MEA1112_Thermal-Sciences/PYQs-and-Assignments/Z_Tutorial-1_2016-17_ME101.pdf",
+     "Tute 1_MEA1110 (Engg. Thermo).pdf",
+     "tutorial sheet 1 ME101.pdf",
+     "tutorial sheet ME 101 unit 1.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/MEA1112_Thermal-Sciences/PYQs-and-Assignments/Z_Tutorial-2.pdf",
+   "meta": {
+    "credit": "Umar Iqbal, Dr. Taliv Hussain",
+    "aka": [
+     "tutorial sheet 2 ME101.pdf"
+    ]
+   }
+  }
+ ]
+}

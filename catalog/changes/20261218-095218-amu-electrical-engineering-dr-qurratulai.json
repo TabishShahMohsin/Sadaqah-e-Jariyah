@@ -1,0 +1,69 @@
+{
+ "id": "20261218-095218-amu-electrical-engineering-dr-qurratulai",
+ "created": "2026-12-18T09:52:18+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Qurratulain",
+  "note": "Study material that Dr. Qurratulain (Department of Electrical Engineering, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/1366228711_10078020.pdf, https://api.amu.ac.in/storage/file/study_material/1143428720_10078020.pdf, https://api.amu.ac.in/storage/file/study_material/1012967760_10078020.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Tech Electrical Engineering (programme id btech-ee, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering, 6 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem4/EEC2512_Electrical-Measurement/Unit-3/Class-Notes_Current-Transformer.pdf",
+   "s": 1945168,
+   "h": "06ad775fcd9a05914f40a4c96a9a25f51fc33b9dd0c98b2b2bd03ab10b8841d8",
+   "t": 1797587538,
+   "meta": {
+    "professor": "Qurratulain",
+    "credit": "Dr. Qurratulain"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem4/EEC2512_Electrical-Measurement/Unit-3/Class-Notes_Instrument-Transformers.pdf",
+   "s": 1590415,
+   "h": "fb1fbb9b4bd2d02accbe690575cfe3d409db6e751fc1cd87e6bd5a4e67b9796e",
+   "t": 1797587538,
+   "meta": {
+    "professor": "Qurratulain",
+    "credit": "Dr. Qurratulain"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem3/EEC2112_Electrical-Machines-I/Unit-3/Class-Notes_Unit-3_Three-Phase-Induction-Motor_2020-21.pdf",
+   "s": 26364316,
+   "h": "049a6e6ad990f8e98405fc6489110cb7e07dcf812b163b49cb9367a5f94a7b02",
+   "t": 1797587538,
+   "meta": {
+    "professor": "Qurratulain",
+    "year": "2020-21",
+    "credit": "Dr. Qurratulain"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Electives/EEE4312_Power-Station-Practice/Unit-1/Class-Notes_Unit-1_Economics-of-Generation_2020-21.pdf",
+   "s": 3856115,
+   "h": "0cf1b1bc5cb7c060ff7167b3a8cdd4f6f3b2488f1107fb3898618e1c1b2ab645",
+   "t": 1797587538,
+   "meta": {
+    "professor": "Qurratulain",
+    "year": "2020-21",
+    "credit": "Dr. Qurratulain"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Electives/EEE4312_Power-Station-Practice/Unit-4/Notes_Unit-4_Substations_2025-26.pdf",
+   "meta": {
+    "credit": "Ali Imam, Dr. Qurratulain",
+    "aka": [
+     "PSP_EHV.pdf"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,326 @@
+{
+ "id": "20261218-100902-dedup",
+ "created": "2026-12-18T10:09:02+00:00",
+ "source": {
+  "kind": "dedup",
+  "by": "maintainer",
+  "note": "duplicates within a course after the Engineering faculty scrape, merged with tools/dupes.py"
+ },
+ "ops": [
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem3/AMS2312_Higher-Mathematics/PYQs-and-Assignments/Z_Assignment_2018-19.pdf",
+   "meta": {
+    "credit": "Dr. Ghazala Yasmin, Dr. Mohammad Salahuddin Khan",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem3/AMS2312_Higher-Mathematics/PYQs-and-Assignments/Z_Assignment_2018-19_AMS-2310.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem3/AMS2312_Higher-Mathematics/PYQs-and-Assignments/Z_Assignment_2018-19_AMS-2310.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem3/AMS2312_Higher-Mathematics/PYQs-and-Assignments/Z_Assignment_2018-19.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem3/AMS2312_Higher-Mathematics/Syllabus/AMS2310_Old-Syllabus-Lecture-Plan_Unit-1.pdf",
+   "meta": {
+    "credit": "Dr. Ghazala Yasmin, Dr. Mohammad Salahuddin Khan",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem3/AMS2312_Higher-Mathematics/Syllabus/AMS2310_Syllabus_Lecture-Plan-Unit-1_2_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem3/AMS2312_Higher-Mathematics/Syllabus/AMS2310_Syllabus_Lecture-Plan-Unit-1_2_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem3/AMS2312_Higher-Mathematics/Syllabus/AMS2310_Old-Syllabus-Lecture-Plan_Unit-1.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem3/AMS2312_Higher-Mathematics/Syllabus/AMS2310_Syllabus_Lecture-Plan-Unit-1.pdf",
+   "meta": {
+    "credit": "Hasan, AMUPedia, Dr. Kamran Khan",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem3/AMS2312_Higher-Mathematics/Syllabus/AMS2310_Syllabus_Lecture-Plan-Unit-1_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem3/AMS2312_Higher-Mathematics/Syllabus/AMS2310_Syllabus_Lecture-Plan-Unit-1_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem3/AMS2312_Higher-Mathematics/Syllabus/AMS2310_Syllabus_Lecture-Plan-Unit-1.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/AMS2322_Numerical-Methods-and-Optimization/Complete-Notes/Class-Notes_Unit-3_Numerical-Solution-of-ODEs.pdf",
+   "meta": {
+    "year": "2021-22",
+    "source": "Dr. Kamran Khan, AMU faculty profile",
+    "credit": "Dr. Mohammad Salahuddin Khan, Dr. Kamran Khan, Prof. Nabiullah Khan",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/AMS2322_Numerical-Methods-and-Optimization/Unit-4/Class-Notes_Unit-4_Numerical-Solution-of-ODE_2021-22.pdf",
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/AMS2322_Numerical-Methods-and-Optimization/Unit-3/Notes_Unit-3_Venkatraman-Chapter-XI.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/AMS2322_Numerical-Methods-and-Optimization/Unit-4/Class-Notes_Unit-4_Numerical-Solution-of-ODE_2021-22.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/AMS2322_Numerical-Methods-and-Optimization/Complete-Notes/Class-Notes_Unit-3_Numerical-Solution-of-ODEs.pdf"
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/AMS2322_Numerical-Methods-and-Optimization/Unit-3/Notes_Unit-3_Venkatraman-Chapter-XI.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/AMS2322_Numerical-Methods-and-Optimization/Complete-Notes/Class-Notes_Unit-3_Numerical-Solution-of-ODEs.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/AMS2322_Numerical-Methods-and-Optimization/PYQs-and-Assignments/Z_Tutorial_2018-19_AMS2320_Unit-1.pdf",
+   "meta": {
+    "credit": "Dr. Ghazala Yasmin, Dr. Mohammad Salahuddin Khan",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/AMS2322_Numerical-Methods-and-Optimization/PYQs-and-Assignments/Z_Tutorial_2018-19_AMS2320.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/AMS2322_Numerical-Methods-and-Optimization/PYQs-and-Assignments/Z_Tutorial_2018-19_AMS2320.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/AMS2322_Numerical-Methods-and-Optimization/PYQs-and-Assignments/Z_Tutorial_2018-19_AMS2320_Unit-1.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/AMS2322_Numerical-Methods-and-Optimization/Unit-3/AMS2322_Lecture-Plan_Unit-3.pdf",
+   "meta": {
+    "credit": "Dr. Ghazala Yasmin, Dr. Kamran Khan",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/AMS2322_Numerical-Methods-and-Optimization/Unit-3/Lecture-Plan_Unit-3_Numerical-Solution-of-ODE.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/AMS2322_Numerical-Methods-and-Optimization/Unit-3/Lecture-Plan_Unit-3_Numerical-Solution-of-ODE.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/AMS2322_Numerical-Methods-and-Optimization/Unit-3/AMS2322_Lecture-Plan_Unit-3.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/MEC2212_Applied-Thermodynamics/Books-and-Resources/Chart_Generalized-Compressibility-and-Entropy-Departure.pdf",
+   "meta": {
+    "professor": "Dr. Mohammad Faizan",
+    "credit": "Dr. Suhail Ahmad Khan, Prof. Mohammad Faizan",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/MEC2212_Applied-Thermodynamics/Books-and-Resources/Generalized-Compressibility-Charts_Nelson-Obert.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/MEC2212_Applied-Thermodynamics/Books-and-Resources/Generalized-Compressibility-Charts_Nelson-Obert.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/MEC2212_Applied-Thermodynamics/Books-and-Resources/Chart_Generalized-Compressibility-and-Entropy-Departure.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/MEC2212_Applied-Thermodynamics/PYQs-and-Assignments/Z_Tutorial-1_2018-19_MEA-1110.pdf",
+   "meta": {
+    "source": "Telegram material group (B.Tech first year)",
+    "credit": "Mohammad Suhail, Alfia Saifi",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/MEC2212_Applied-Thermodynamics/PYQs-and-Assignments/Z_Tutorial-1_2018-19_Unit-1-Pressure_MEA-1110.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/MEC2212_Applied-Thermodynamics/PYQs-and-Assignments/Z_Tutorial-1_2018-19_Unit-1-Pressure_MEA-1110.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/MEC2212_Applied-Thermodynamics/PYQs-and-Assignments/Z_Tutorial-1_2018-19_MEA-1110.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/MEC2212_Applied-Thermodynamics/PYQs-and-Assignments/Z_Tutorial-2_2018-19_MEA-1110.pdf",
+   "meta": {
+    "credit": "Mohammad Suhail, Sabahat Ahmad Khan",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/MEC2212_Applied-Thermodynamics/PYQs-and-Assignments/Z_Assignment_MEA-1110.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/MEC2212_Applied-Thermodynamics/PYQs-and-Assignments/Z_Assignment_MEA-1110.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/MEC2212_Applied-Thermodynamics/PYQs-and-Assignments/Z_Tutorial-2_2018-19_MEA-1110.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/MEC2212_Applied-Thermodynamics/PYQs-and-Assignments/Z_Tutorial-4_MEC2210_Air-Standard-Cycles.pdf",
+   "meta": {
+    "credit": "Dr. Mohammad Asif, Dr. Sanaur Rehman",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/MEC2212_Applied-Thermodynamics/PYQs-and-Assignments/Z_Tutorial-4_ME221.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/MEC2212_Applied-Thermodynamics/PYQs-and-Assignments/Z_Tutorial-4_ME221.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/MEC2212_Applied-Thermodynamics/PYQs-and-Assignments/Z_Tutorial-4_MEC2210_Air-Standard-Cycles.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem5/MEC3212_Heat-and-Mass-Transfer/Unit-3/Lecture-Slides_Boiling-and-Condensation.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem5/MEC3212_Heat-and-Mass-Transfer/Unit-3/Lecture-Slides_Boiling-and-Condensation_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem5/MEC3212_Heat-and-Mass-Transfer/Unit-3/Lecture-Slides_Boiling-and-Condensation_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem5/MEC3212_Heat-and-Mass-Transfer/Unit-3/Lecture-Slides_Boiling-and-Condensation.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem5/MEC3212_Heat-and-Mass-Transfer/Unit-3/Lecture-Slides_Natural-Free-Convection.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem5/MEC3212_Heat-and-Mass-Transfer/Unit-3/Lecture-Slides_Free-Convection.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem5/MEC3212_Heat-and-Mass-Transfer/Unit-3/Lecture-Slides_Free-Convection.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem5/MEC3212_Heat-and-Mass-Transfer/Unit-3/Lecture-Slides_Natural-Free-Convection.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3222-AEC3222_I-C-Engines/Unit-3/Lecture-Slides_Combustion-in-CI-Engines.pdf",
+   "meta": {
+    "credit": "Dr. Mohammad Asif, Dr. Sanaur Rehman",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3222-AEC3222_I-C-Engines/Unit-3/Lecture-Slides_Combustion-in-CI-Engines_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3222-AEC3222_I-C-Engines/Unit-3/Lecture-Slides_Combustion-in-CI-Engines_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3222-AEC3222_I-C-Engines/Unit-3/Lecture-Slides_Combustion-in-CI-Engines.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3232_Energy-Conversion-Systems/Unit-1/Lecture-Slides_Geothermal-Energy.pdf",
+   "meta": {
+    "credit": "Dr. Taliv Hussain, Dr. Shahid Husain",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3232_Energy-Conversion-Systems/Unit-1/Lecture-Slides_Geothermal-Power-Plant.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3232_Energy-Conversion-Systems/Unit-1/Lecture-Slides_Geothermal-Power-Plant.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3232_Energy-Conversion-Systems/Unit-1/Lecture-Slides_Geothermal-Energy.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3932-AEC3932_Manufacturing-Technology-Lab-II/Manuals/Experiment-Sheet_Optical-Projector.pdf",
+   "meta": {
+    "professor": "Mohammad Nasir Khan",
+    "credit": "Dr. Mohammad Asif, Mr. Mohammad Nasir Khan",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3932-AEC3932_Manufacturing-Technology-Lab-II/Manuals/Experiment-Sheet_Optical-Projector_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3932-AEC3932_Manufacturing-Technology-Lab-II/Manuals/Experiment-Sheet_Optical-Projector_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3932-AEC3932_Manufacturing-Technology-Lab-II/Manuals/Experiment-Sheet_Optical-Projector.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3932-AEC3932_Manufacturing-Technology-Lab-II/Manuals/Lab-Manual_ME-391_Manufacturing-Technology-Lab-II.pdf",
+   "meta": {
+    "credit": "Dr. Mohammad Asif, Mr. Mohammad Nasir Khan",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3932-AEC3932_Manufacturing-Technology-Lab-II/Manuals/Lab-Manual_Manufacturing-Technology-Lab-II_ME-391.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3932-AEC3932_Manufacturing-Technology-Lab-II/Manuals/Lab-Manual_Manufacturing-Technology-Lab-II_ME-391.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3932-AEC3932_Manufacturing-Technology-Lab-II/Manuals/Lab-Manual_ME-391_Manufacturing-Technology-Lab-II.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3932-AEC3932_Manufacturing-Technology-Lab-II/Manuals/Manual_Manufacturing-Technology-Lab-II_ME-391.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3932-AEC3932_Manufacturing-Technology-Lab-II/Manuals/Lab-Manual_Manufacturing-Technology-Lab-II_ME-EME-391.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3932-AEC3932_Manufacturing-Technology-Lab-II/Manuals/Lab-Manual_Manufacturing-Technology-Lab-II_ME-EME-391.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem6/MEC3932-AEC3932_Manufacturing-Technology-Lab-II/Manuals/Manual_Manufacturing-Technology-Lab-II_ME-391.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4932_Manufacturing-Technology-Lab-III/Manuals/Experiment-1_Pattern-Making-and-Casting.pdf",
+   "meta": {
+    "year": "2017-18",
+    "credit": "Dr. Md. Reyaz Arif, Prof. Mohammed Ali",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4932_Manufacturing-Technology-Lab-III/Manuals/Experiment-1_Pattern-Making-and-Casting_2017-18.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4932_Manufacturing-Technology-Lab-III/Manuals/Experiment-1_Pattern-Making-and-Casting_2017-18.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4932_Manufacturing-Technology-Lab-III/Manuals/Experiment-1_Pattern-Making-and-Casting.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4932_Manufacturing-Technology-Lab-III/Manuals/Experiment-2_Metal-Removal-Process.pdf",
+   "meta": {
+    "year": "2017-18",
+    "credit": "Dr. Md. Reyaz Arif, Prof. Mohammed Ali",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4932_Manufacturing-Technology-Lab-III/Manuals/Experiment-2_Metal-Removal-Process_2017-18.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4932_Manufacturing-Technology-Lab-III/Manuals/Experiment-2_Metal-Removal-Process_2017-18.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem7/MEC4932_Manufacturing-Technology-Lab-III/Manuals/Experiment-2_Metal-Removal-Process.pdf"
+  }
+ ]
+}

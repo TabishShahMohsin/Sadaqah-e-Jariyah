@@ -1,0 +1,185 @@
+{
+ "id": "20261218-095153-amu-electrical-engineering-dr-adil-sarwa",
+ "created": "2026-12-18T09:51:53+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Adil Sarwar",
+  "note": "Study material that Dr. Adil Sarwar (Department of Electrical Engineering, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/7801.pdf, https://api.amu.ac.in/storage/file/study_material/5538.pdf, https://api.amu.ac.in/storage/file/study_material/6874.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Tech Electrical Engineering (programme id btech-ee, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering, 6 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/_Old-Syllabus-Subjects/EE278-EEE278_Matlab-for-Engineers/Unit-3/Lecture-03_Unit-3_EEE278.pdf",
+   "s": 914081,
+   "h": "e9017b24712be077529a63b27cf08e192f244f58498f7cab81c61cce665d7c87",
+   "t": 1797587513,
+   "meta": {
+    "professor": "Dr. Adil Sarwar",
+    "credit": "Dr. Adil Sarwar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3912_Power-Electronics-Lab/Manuals/Lab-Manual_Power-Electronics-Lab.pdf",
+   "s": 1408596,
+   "h": "4ceca9095af1253e82116a640bff74e1fcafbc29daa0de634ef6b2817e69faf1",
+   "t": 1797587513,
+   "meta": {
+    "author": "Abu Tariq",
+    "professor": "Abu Tariq",
+    "credit": "Dr. Adil Sarwar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem6/EEC3322_Electrical-Power-Generation-and-Utilization/Unit-4/Lecture-Slides_Railway-Electrification-System.pdf",
+   "s": 1079564,
+   "h": "bd9a309de82bc66ed6da1d26bf42670850ddd5f987d521321102b0218ba9079e",
+   "t": 1797587513,
+   "meta": {
+    "credit": "Dr. Adil Sarwar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem4/EEC2212_Power-Electronics-I/Unit-1/Lecture-Slides_Ratings-of-SCR.pdf",
+   "s": 649777,
+   "h": "8378f5cad30a4bc8827ac4604857ec1fba36c7c5fb6bc81a33587e2a224aa958",
+   "t": 1797587513,
+   "meta": {
+    "credit": "Dr. Adil Sarwar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem3/EEC2712_Circuit-Theory/PYQs-and-Assignments/Z_Assignment_EEE276_Solution-Q3-Q4.pdf",
+   "s": 285555,
+   "h": "d1cb676f1f5392aa71aea6b69ef726981ec64a2d69b831b98416b81bd2a9a069",
+   "t": 1797587513,
+   "meta": {
+    "credit": "Dr. Adil Sarwar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem6/EEP3812_Seminar/PYQs-and-Assignments/Z_Assignment_3rd-Year-Seminar-Suggestions.pdf",
+   "s": 336756,
+   "h": "5990a90cad20b2cb8527487beb3c538812301849759d2887b91945fe8df05b44",
+   "t": 1797587513,
+   "meta": {
+    "professor": "Dr. Adil Sarwar",
+    "credit": "Dr. Adil Sarwar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem3/EEC2112_Electrical-Machines-I/Unit-4/Lecture-Slides_Single-Phase-Induction-Motor-Cogging-Crawling-Space-Harmonics.pdf",
+   "s": 2860721,
+   "h": "b4e6d650eb850ce3eb76ba9cc57e27243346b0b163866a9635bf4b96ea424a56",
+   "t": 1797587513,
+   "meta": {
+    "professor": "Dr. Adil Sarwar",
+    "credit": "Dr. Adil Sarwar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/_Old-Syllabus-Subjects/EE278-EEE278_Matlab-for-Engineers/Unit-3/Lecture-Slides_MATLAB-M-File-Scripts-Input-Output-Functions.pdf",
+   "s": 1753360,
+   "h": "2b26c1886a8a29bbdeffede5f750b32b484f7c9e6b8b77431ce231192fd19aed",
+   "t": 1797587513,
+   "meta": {
+    "credit": "Dr. Adil Sarwar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/_Old-Syllabus-Subjects/EE278-EEE278_Matlab-for-Engineers/Books-and-Resources/Code_Polynomial-Fitting-Second-Order.pdf",
+   "s": 208205,
+   "h": "6f2839775c3ceac7df8aa53c6e3a620f11f881c93e87ffe372f8c12d5b8ca046",
+   "t": 1797587513,
+   "meta": {
+    "credit": "Dr. Adil Sarwar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3212_Power-Electronics-II/Unit-3/Class-Notes_Three-Phase-Line-and-Phase-Voltages.pdf",
+   "s": 466672,
+   "h": "e66543904a3cbe1ca0a8ca95833cadba82cac134682c0fb9710ffdefb9bc8994",
+   "t": 1797587513,
+   "meta": {
+    "professor": "Dr. Adil Sarwar",
+    "credit": "Dr. Adil Sarwar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem3/EEC2112_Electrical-Machines-I/Complete-Notes/Notes_Three-Phase-Induction-Motor.pdf",
+   "s": 989606,
+   "h": "138146e2a9502c1db2a99be7401a9b729e54b4ed76806aaac0699a8625ee40e0",
+   "t": 1797587513,
+   "meta": {
+    "professor": "Dr. Adil Sarwar",
+    "credit": "Dr. Adil Sarwar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem4/EEC2212_Power-Electronics-I/Unit-1/Lecture-Slides_TRIAC-and-GTO.pdf",
+   "s": 621309,
+   "h": "d4029e583c9d2ed4b4736dad241918ade0fb6da2fcf6347297ea1ed49c158c70",
+   "t": 1797587513,
+   "meta": {
+    "professor": "Dr. Adil Sarwar",
+    "credit": "Dr. Adil Sarwar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem3/EEC2112_Electrical-Machines-I/Unit-1/Lecture-Slides_Transformer.pdf",
+   "s": 662821,
+   "h": "9eba54d1bb76a2b4f0cc551f2a893e80396abc8e1df085b0536561720cfda417",
+   "t": 1797587513,
+   "meta": {
+    "professor": "Dr. Adil Sarwar",
+    "credit": "Dr. Adil Sarwar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem4/EEC2212_Power-Electronics-I/Unit-2/Lecture-Slides_Turn-On-Methods-of-SCR.pdf",
+   "s": 496368,
+   "h": "2f116d27cf8a5226b2a24a8cc39551af3d44f76563cd60160bb4a9382a129b2a",
+   "t": 1797587513,
+   "meta": {
+    "professor": "Dr. Adil Sarwar",
+    "credit": "Dr. Adil Sarwar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem6/EEC3712_Microcontroller-Systems-and-Applications/Unit-1/Class-Notes_8051-Memory-Transfer-and-Swap-Programs.pdf",
+   "s": 77805,
+   "h": "6b72398b80f2fecf29bfc378434ad171cc2f21ba481668689a331d66cfde1ae9",
+   "t": 1797587513,
+   "meta": {
+    "professor": "Dr. Adil Sarwar",
+    "credit": "Dr. Adil Sarwar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/_Old-Syllabus-Subjects/EE278-EEE278_Matlab-for-Engineers/PYQs-and-Assignments/Z_Assignment_Matlab-ODE-and-Series.pdf",
+   "s": 233296,
+   "h": "fe01b8079f5bdbec1e2f07c26e30322bd85bef039b24eb5a2c9b564313782159",
+   "t": 1797587513,
+   "meta": {
+    "professor": "Dr. Adil Sarwar",
+    "credit": "Dr. Adil Sarwar"
+   }
+  }
+ ]
+}
