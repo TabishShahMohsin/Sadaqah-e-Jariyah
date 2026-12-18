@@ -1,0 +1,80 @@
+{
+ "id": "20261218-161437-amu-paediatrics-dr-zeeba-zaka-ur-rab",
+ "created": "2026-12-18T16:14:37+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Zeeba Zaka-ur-Rab",
+  "note": "Study material that Dr. Zeeba Zaka-ur-Rab (Department of Paediatrics, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/100012551.pdf, https://api.amu.ac.in/storage/file/study_material/99998810.pdf, https://api.amu.ac.in/storage/file/study_material/100013624.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: MBBS Bachelor of Medicine and Bachelor of Surgery (JNMC) (programme id mbbs, folder Faculty-of-Medicine/MBBS, 4 semesters). This is a department of Jawaharlal Nehru Medical College (Faculty of Medicine). The site has the MBBS programme (Faculty-of-Medicine/MBBS/Prof-1 … Prof-4). Under the CBME scheme psychiatry, dermatology, respiratory medicine and radiodiagnosis material for MBBS students goes to General Medicine, and anaesthesiology to General Surgery (orthopaedics has its own course). Material for MBBS students goes to the MBBS course of its subject, in the unit or Complete-Notes. Community Medicine, Ophthalmology and ENT have no MBBS course on the site yet, and nothing for BDS, MD/MS, B.Sc. Paramedical or nursing students is on the site: decide review for those (do not invent a course). Published papers, case reports, theses and the teacher's own research are rejected; marks, attendance, rosters, duty lists, timetables and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4108_Paediatrics/Complete-Notes/Lecture-Slides_Anemia-Classification-and-Nutritional-Anemia-I.pdf",
+   "s": 3007354,
+   "h": "65f21f5926d8c0e834da9eff228bab82de8a43fa58f352a73ed86ecdbb8066cf",
+   "t": 1797610477,
+   "meta": {
+    "professor": "Zeeba Zaka-ur-Rab",
+    "year": "2019-20",
+    "credit": "Dr. Zeeba Zaka-ur-Rab"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4108_Paediatrics/Complete-Notes/Lecture-Slides_Common-Behavioural-Problems-in-Children.pdf",
+   "s": 413042,
+   "h": "58ddf35e4f6eb235e3874d5f72275c4801b5b212af806f02b33a43b55831b2ad",
+   "t": 1797610477,
+   "meta": {
+    "credit": "Dr. Zeeba Zaka-ur-Rab"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4108_Paediatrics/Complete-Notes/Lecture-Slides_Haemolytic-Anemia-I.pdf",
+   "s": 2732217,
+   "h": "01f2e6f99b4fb84c8f58fddb4830a089607dc8d770c849745158ad0e611ab570",
+   "t": 1797610477,
+   "meta": {
+    "professor": "Zeeba Zaka-ur-Rab",
+    "credit": "Dr. Zeeba Zaka-ur-Rab"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4108_Paediatrics/Complete-Notes/Lecture-Slides_Leukemia.pdf",
+   "s": 1178515,
+   "h": "496b9e0f3f2358cf712182d9fe19ddec796e45fdfa9fff0e6fb174626649a818",
+   "t": 1797610477,
+   "meta": {
+    "professor": "Zeeba Zaka-ur-Rab",
+    "credit": "Dr. Zeeba Zaka-ur-Rab"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4108_Paediatrics/Complete-Notes/Lecture-Slides_Pediatric-Lymphoma.pdf",
+   "s": 1413385,
+   "h": "0b6c783ba80b2ee817926c07a1c605c4328d3b9a2458bd67b2db1d0e553e7ec1",
+   "t": 1797610477,
+   "meta": {
+    "professor": "Zeeba Zaka-ur-Rab",
+    "credit": "Dr. Zeeba Zaka-ur-Rab"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4108_Paediatrics/Complete-Notes/Lecture-Slides_Nutritional-Anemia-II-Megaloblastic-Anemia.pdf",
+   "s": 953894,
+   "h": "a2808548b4438be022178c16ef447814eab7ae6aa78cf24beb6b42f7c35eb0ca",
+   "t": 1797610477,
+   "meta": {
+    "professor": "Zeeba Zaka-ur-Rab",
+    "year": "2019-20",
+    "credit": "Dr. Zeeba Zaka-ur-Rab"
+   }
+  }
+ ]
+}

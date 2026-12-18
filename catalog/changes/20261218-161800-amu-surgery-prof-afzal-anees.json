@@ -1,0 +1,90 @@
+{
+ "id": "20261218-161800-amu-surgery-prof-afzal-anees",
+ "created": "2026-12-18T16:18:00+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Prof. Afzal Anees",
+  "note": "Study material that Prof. Afzal Anees (Department of Surgery, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/1187701809_5202.pptx, https://api.amu.ac.in/storage/file/study_material/1992089217_5202.pptx, https://api.amu.ac.in/storage/file/study_material/1443401675_5202.pptx). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: MBBS Bachelor of Medicine and Bachelor of Surgery (JNMC) (programme id mbbs, folder Faculty-of-Medicine/MBBS, 4 semesters). This is a department of Jawaharlal Nehru Medical College (Faculty of Medicine). The site has the MBBS programme (Faculty-of-Medicine/MBBS/Prof-1 … Prof-4). Under the CBME scheme psychiatry, dermatology, respiratory medicine and radiodiagnosis material for MBBS students goes to General Medicine, and anaesthesiology to General Surgery (orthopaedics has its own course). Material for MBBS students goes to the MBBS course of its subject, in the unit or Complete-Notes. Community Medicine, Ophthalmology and ENT have no MBBS course on the site yet, and nothing for BDS, MD/MS, B.Sc. Paramedical or nursing students is on the site: decide review for those (do not invent a course). Published papers, case reports, theses and the teacher's own research are rejected; marks, attendance, rosters, duty lists, timetables and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4103-MBBD4104_General-Surgery/Complete-Notes/Lecture-Slides_Benign-Tumours-of-Breast.pdf",
+   "s": 1482608,
+   "h": "111e2212828a9976597f70e46f68aad12bc4652b688e4b34229c12d88ad3bc0c",
+   "t": 1797610680,
+   "meta": {
+    "professor": "Afzal Anees",
+    "credit": "Prof. Afzal Anees"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4103-MBBD4104_General-Surgery/Complete-Notes/Lecture-Slides_Benign-Anal-Diseases.pdf",
+   "s": 5257052,
+   "h": "6087855f61e921af29a0d9496088a0fe7d11d219c048a0dfdde0730ca119bf3b",
+   "t": 1797610680,
+   "meta": {
+    "professor": "Afzal Anees",
+    "credit": "Prof. Afzal Anees"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4103-MBBD4104_General-Surgery/Complete-Notes/Lecture-Slides_Breast-Malignancy.pdf",
+   "s": 1882815,
+   "h": "2c6b597f6b397d0137b073e5ca6062f5d8fd9b201679b40c0b2ea82f985bcfae",
+   "t": 1797610680,
+   "meta": {
+    "professor": "Afzal Anees",
+    "credit": "Prof. Afzal Anees"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4103-MBBD4104_General-Surgery/Complete-Notes/Lecture-Slides_Femoral-Hernia.pdf",
+   "s": 641799,
+   "h": "e010f1bb458f9684c5bc16ee411068886f62de30fc012480605d411f9b5fff9f",
+   "t": 1797610680,
+   "meta": {
+    "professor": "Afzal Anees",
+    "credit": "Prof. Afzal Anees"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4103-MBBD4104_General-Surgery/Complete-Notes/Lecture-Slides_Parathyroid-Gland.pdf",
+   "s": 385321,
+   "h": "06b5414e2b90f39e582724d5f88b590629be89b34e8b57e1527921ce1d19f6d9",
+   "t": 1797610680,
+   "meta": {
+    "professor": "Afzal Anees",
+    "credit": "Prof. Afzal Anees"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4103-MBBD4104_General-Surgery/Complete-Notes/Lecture-Slides_Gastric-Malignancy.pdf",
+   "s": 1526465,
+   "h": "d966092c033ac40c2cd241aa72cc6139d6d49c92eaee66f2d6da8ce6ebecf57b",
+   "t": 1797610680,
+   "meta": {
+    "professor": "Afzal Anees",
+    "credit": "Prof. Afzal Anees"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4103-MBBD4104_General-Surgery/Complete-Notes/Lecture-Slides_Haemorrhage-and-Blood-Transfusion.pdf",
+   "s": 167723,
+   "h": "4621fa5624d451b6b1f01dcd63ccb168d59b403a1ee10eb35650588e732c8e87",
+   "t": 1797610680,
+   "meta": {
+    "professor": "Afzal Anees",
+    "credit": "Prof. Afzal Anees"
+   }
+  }
+ ]
+}

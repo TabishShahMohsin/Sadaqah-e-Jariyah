@@ -1,0 +1,80 @@
+{
+ "id": "20261218-161417-amu-paediatrics-dr-iraj-alam-khan",
+ "created": "2026-12-18T16:14:17+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Iraj Alam Khan",
+  "note": "Study material that Dr. Iraj Alam Khan (Department of Paediatrics, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/100014277.pptx, https://api.amu.ac.in/storage/file/study_material/100007867.pdf, https://api.amu.ac.in/storage/file/study_material/100014146.pptx). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: MBBS Bachelor of Medicine and Bachelor of Surgery (JNMC) (programme id mbbs, folder Faculty-of-Medicine/MBBS, 4 semesters). This is a department of Jawaharlal Nehru Medical College (Faculty of Medicine). The site has the MBBS programme (Faculty-of-Medicine/MBBS/Prof-1 … Prof-4). Under the CBME scheme psychiatry, dermatology, respiratory medicine and radiodiagnosis material for MBBS students goes to General Medicine, and anaesthesiology to General Surgery (orthopaedics has its own course). Material for MBBS students goes to the MBBS course of its subject, in the unit or Complete-Notes. Community Medicine, Ophthalmology and ENT have no MBBS course on the site yet, and nothing for BDS, MD/MS, B.Sc. Paramedical or nursing students is on the site: decide review for those (do not invent a course). Published papers, case reports, theses and the teacher's own research are rejected; marks, attendance, rosters, duty lists, timetables and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4108_Paediatrics/Complete-Notes/Lecture-Slides_Acute-Liver-Failure.pdf",
+   "s": 3617817,
+   "h": "e4e83735f0e2d2f2d8d4e9e3b5cc19ec0ba1b6250eee2c687b2220dd32b1012e",
+   "t": 1797610457,
+   "meta": {
+    "professor": "Iraj Alam Khan",
+    "year": "2024-25",
+    "credit": "Dr. Iraj Alam Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4108_Paediatrics/Complete-Notes/Lecture-Slides_Chronic-Liver-Disease.pdf",
+   "s": 624717,
+   "h": "ed2ad92c099db906e19d72d64987bae606f590ceaad0f3cc3c5fb06e7b853779",
+   "t": 1797610457,
+   "meta": {
+    "professor": "Iraj Alam Khan",
+    "credit": "Dr. Iraj Alam Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4108_Paediatrics/Complete-Notes/Lecture-Slides_Gastrointestinal-Bleeding.pdf",
+   "s": 1201561,
+   "h": "ab97f034606fd30499538df102b4ddac2a15cdfcdea758881637804825a240f5",
+   "t": 1797610457,
+   "meta": {
+    "professor": "Iraj Alam Khan",
+    "credit": "Dr. Iraj Alam Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4108_Paediatrics/Complete-Notes/Lecture-Slides_Neurocysticercosis.pdf",
+   "s": 1549293,
+   "h": "7296a948d0dc38bc1116ca79c393286cb6a12b3cb872462ef02a2b3162f1e704",
+   "t": 1797610457,
+   "meta": {
+    "professor": "Iraj Alam Khan",
+    "credit": "Dr. Iraj Alam Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4108_Paediatrics/Complete-Notes/Lecture-Slides_Acute-Hepatitis.pdf",
+   "s": 609775,
+   "h": "992f90529f513317c999696ef48e029b5f57f484f395d858d9935e6b3d04d6ee",
+   "t": 1797610457,
+   "meta": {
+    "professor": "Iraj Alam Khan",
+    "credit": "Dr. Iraj Alam Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4108_Paediatrics/Complete-Notes/Lecture-Slides_Acute-Encephalitis.pdf",
+   "s": 447872,
+   "h": "53d9538df653e36958300927dcc62c05f1626c41921611df5d9a289d2ff284e6",
+   "t": 1797610457,
+   "meta": {
+    "professor": "Iraj Alam Khan",
+    "credit": "Dr. Iraj Alam Khan"
+   }
+  }
+ ]
+}

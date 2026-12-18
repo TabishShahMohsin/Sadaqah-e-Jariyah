@@ -1,0 +1,57 @@
+{
+ "id": "20261218-161319-amu-microbiology-dr-shariq-ahmed",
+ "created": "2026-12-18T16:13:19+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Shariq Ahmed",
+  "note": "Study material that Dr. Shariq Ahmed (Department of Microbiology, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/548161869_10073569.pptx, https://api.amu.ac.in/storage/file/study_material/1917004318_10073569.pptx, https://api.amu.ac.in/storage/file/study_material/394349185_10073569.pptx). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: MBBS Bachelor of Medicine and Bachelor of Surgery (JNMC) (programme id mbbs, folder Faculty-of-Medicine/MBBS, 4 semesters). This is a department of Jawaharlal Nehru Medical College (Faculty of Medicine). The site has the MBBS programme (Faculty-of-Medicine/MBBS/Prof-1 … Prof-4). Under the CBME scheme psychiatry, dermatology, respiratory medicine and radiodiagnosis material for MBBS students goes to General Medicine, and anaesthesiology to General Surgery (orthopaedics has its own course). Material for MBBS students goes to the MBBS course of its subject, in the unit or Complete-Notes. Community Medicine, Ophthalmology and ENT have no MBBS course on the site yet, and nothing for BDS, MD/MS, B.Sc. Paramedical or nursing students is on the site: decide review for those (do not invent a course). Published papers, case reports, theses and the teacher's own research are rejected; marks, attendance, rosters, duty lists, timetables and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4101-MBBD4102_General-Medicine/Complete-Notes/Lecture-Slides_Acute-and-Chronic-Pyelonephritis.pdf",
+   "s": 5673778,
+   "h": "adcb9e4a9006afe2867e16434a2b28b5fb94408c9bd79d1dd6b9cc6e5e70045b",
+   "t": 1797610399,
+   "meta": {
+    "professor": "Dr. Shariq Ahmed",
+    "credit": "Dr. Shariq Ahmed"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4101-MBBD4102_General-Medicine/Complete-Notes/Lecture-Slides_Dengue-Fever_2.pdf",
+   "s": 5574206,
+   "h": "bf5b267cbd325da90f661e2b7853b79a0333c9e7921ccf0182c02a934fda95f4",
+   "t": 1797610399,
+   "meta": {
+    "professor": "Dr. Shariq Ahmed",
+    "credit": "Dr. Shariq Ahmed"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-2/MBBD2005-MBBD2006_Microbiology/Complete-Notes/Lecture-Slides_Infective-Syndromes-of-Hepatobiliary-System.pdf",
+   "s": 6490527,
+   "h": "b2b6c329b4f3615b8b5ce24c1c987c61b1ac68c261ed4b9e6d8623d9a2f7eadd",
+   "t": 1797610399,
+   "meta": {
+    "professor": "Dr. Shariq Ahmed",
+    "credit": "Dr. Shariq Ahmed"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-2/MBBD2005-MBBD2006_Microbiology/Complete-Notes/Lecture-Slides_Lab-Diagnosis-of-CNS-Infections.pdf",
+   "s": 4035941,
+   "h": "3871bc3a4fb702a52d8535dde21da2d94b472aadb285ba5e13023b083b78d4fa",
+   "t": 1797610399,
+   "meta": {
+    "professor": "Dr. Shariq Ahmed",
+    "credit": "Dr. Shariq Ahmed"
+   }
+  }
+ ]
+}

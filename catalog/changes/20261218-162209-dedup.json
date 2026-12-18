@@ -1,0 +1,28 @@
+{
+ "id": "20261218-162209-dedup",
+ "created": "2026-12-18T16:22:09+00:00",
+ "source": {
+  "kind": "dedup",
+  "by": "maintainer",
+  "note": "duplicates within a course after the Engineering faculty scrape, merged with tools/dupes.py"
+ },
+ "ops": [
+  {
+   "op": "meta",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4101-MBBD4102_General-Medicine/Complete-Notes/Lecture-Slides_Primary-Glomerulopathies.pdf",
+   "meta": {
+    "source": "AMU website (official) — faculty profile, Prof. Mohd. Aslam",
+    "credit": "Dr. Syed Hasan Amir, Prof. Mohd. Aslam",
+    "aka": [
+     "Faculty-of-Medicine/MBBS/Prof-4/MBBD4101-MBBD4102_General-Medicine/Complete-Notes/Lecture-Slides_Primary-Glomerulopathies_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4101-MBBD4102_General-Medicine/Complete-Notes/Lecture-Slides_Primary-Glomerulopathies_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4101-MBBD4102_General-Medicine/Complete-Notes/Lecture-Slides_Primary-Glomerulopathies.pdf"
+  }
+ ]
+}

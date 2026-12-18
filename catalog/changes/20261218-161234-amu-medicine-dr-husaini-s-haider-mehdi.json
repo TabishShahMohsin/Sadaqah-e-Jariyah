@@ -1,0 +1,73 @@
+{
+ "id": "20261218-161234-amu-medicine-dr-husaini-s-haider-mehdi",
+ "created": "2026-12-18T16:12:34+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Husaini S. Haider Mehdi",
+  "note": "Study material that Dr. Husaini S. Haider Mehdi (Department of Medicine, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/99993889.pdf, https://api.amu.ac.in/storage/file/study_material/710864212_10062777.pptx, https://api.amu.ac.in/storage/file/study_material/99993837.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: MBBS Bachelor of Medicine and Bachelor of Surgery (JNMC) (programme id mbbs, folder Faculty-of-Medicine/MBBS, 4 semesters). This is a department of Jawaharlal Nehru Medical College (Faculty of Medicine). The site has the MBBS programme (Faculty-of-Medicine/MBBS/Prof-1 … Prof-4). Under the CBME scheme psychiatry, dermatology, respiratory medicine and radiodiagnosis material for MBBS students goes to General Medicine, and anaesthesiology to General Surgery (orthopaedics has its own course). Material for MBBS students goes to the MBBS course of its subject, in the unit or Complete-Notes. Community Medicine, Ophthalmology and ENT have no MBBS course on the site yet, and nothing for BDS, MD/MS, B.Sc. Paramedical or nursing students is on the site: decide review for those (do not invent a course). Published papers, case reports, theses and the teacher's own research are rejected; marks, attendance, rosters, duty lists, timetables and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4101-MBBD4102_General-Medicine/Complete-Notes/Lecture-Slides_Acute-Viral-Hepatitis.pdf",
+   "s": 1036538,
+   "h": "70b252f2037d8a45914c14c6e34e3b28c990ff89b5bd273de04980f365b35262",
+   "t": 1797610354,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Dr. Husaini S. Haider Mehdi)",
+    "professor": "Haider Husaini",
+    "credit": "Dr. Husaini S. Haider Mehdi"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4101-MBBD4102_General-Medicine/Complete-Notes/Lecture-Slides_Acute-Pancreatitis.pdf",
+   "s": 874268,
+   "h": "070078412ef73550bd6f944ba6b3f2f2820889bc3cd3ac82d7d245a326a98a32",
+   "t": 1797610354,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Dr. Husaini S. Haider Mehdi)",
+    "professor": "Haider Husaini",
+    "credit": "Dr. Husaini S. Haider Mehdi"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4101-MBBD4102_General-Medicine/Complete-Notes/Lecture-Slides_Clinical-Approach-to-GI-Hepatobiliary-and-Pancreatic-Systems.pdf",
+   "s": 682457,
+   "h": "e4809b8b56c1737a8eb5783fc9eddce842fcbf4b359ee5480aa3b01e7dbb8292",
+   "t": 1797610354,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Dr. Husaini S. Haider Mehdi)",
+    "professor": "Haider Husaini",
+    "credit": "Dr. Husaini S. Haider Mehdi"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4101-MBBD4102_General-Medicine/Complete-Notes/Lecture-Slides_Malabsorption-Syndrome.pdf",
+   "s": 729155,
+   "h": "1d421a596881a28d56fdab412cec93a661cb0416f6cd6ee90c0d8ca647f639a5",
+   "t": 1797610354,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Dr. Husaini S. Haider Mehdi)",
+    "professor": "Haider Husaini",
+    "credit": "Dr. Husaini S. Haider Mehdi"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4101-MBBD4102_General-Medicine/Complete-Notes/Lecture-Slides_Ulcerative-Colitis.pdf",
+   "s": 1454130,
+   "h": "d66e6d95aaac774da5e69cdd9bc96478e180143b30fa5a2f408fb95bfb82c3ea",
+   "t": 1797610354,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Dr. Husaini S. Haider Mehdi)",
+    "professor": "Haider Husaini",
+    "credit": "Dr. Husaini S. Haider Mehdi"
+   }
+  }
+ ]
+}

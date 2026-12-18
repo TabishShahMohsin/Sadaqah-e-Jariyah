@@ -1,0 +1,376 @@
+{
+ "id": "20261218-161256-amu-medicine-dr-syed-hasan-amir-p2",
+ "created": "2026-12-18T16:12:56+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Syed Hasan Amir",
+  "note": "Study material that Dr. Syed Hasan Amir (Department of Medicine, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/100014170.pdf, https://api.amu.ac.in/storage/file/study_material/100015797.ppt, https://api.amu.ac.in/storage/file/study_material/100013884.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: MBBS Bachelor of Medicine and Bachelor of Surgery (JNMC) (programme id mbbs, folder Faculty-of-Medicine/MBBS, 4 semesters). This is a department of Jawaharlal Nehru Medical College (Faculty of Medicine). The site has the MBBS programme (Faculty-of-Medicine/MBBS/Prof-1 … Prof-4). Under the CBME scheme psychiatry, dermatology, respiratory medicine and radiodiagnosis material for MBBS students goes to General Medicine, and anaesthesiology to General Surgery (orthopaedics has its own course). Material for MBBS students goes to the MBBS course of its subject, in the unit or Complete-Notes. Community Medicine, Ophthalmology and ENT have no MBBS course on the site yet, and nothing for BDS, MD/MS, B.Sc. Paramedical or nursing students is on the site: decide review for those (do not invent a course). Published papers, case reports, theses and the teacher's own research are rejected; marks, attendance, rosters, duty lists, timetables and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4101-MBBD4102_General-Medicine/Complete-Notes/Lecture-Slides_Hypercalcemia-and-Hyperparathyroidism.pdf",
+   "s": 6827193,
+   "h": "4a5dab74942ee8b66db0228401e86d3757dfbddca6879cf3e037d0742d81dd9e",
+   "t": 1797610376,
+   "meta": {
+    "professor": "S.S Siddiqui",
+    "credit": "Dr. Syed Hasan Amir"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4101-MBBD4102_General-Medicine/Complete-Notes/Lecture-Slides_Hypocalcemia.pdf",
+   "s": 701215,
+   "h": "8a777c448019b361792110bedcfd0e7c6dd6e79aec55bd1ea8ef6551f793d753",
+   "t": 1797610376,
+   "meta": {
+    "professor": "Hamid Ashraf",
+    "credit": "Dr. Syed Hasan Amir"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4101-MBBD4102_General-Medicine/Complete-Notes/Lecture-Slides_Hypothalamus-and-its-Disorders.pdf",
+   "s": 1012084,
+   "h": "bee5511fa3d2604efb23206e3999a592f9ee9cfaf649b09f5221a1acd7467521",
+   "t": 1797610376,
+   "meta": {
+    "professor": "Hamid Ashraf",
+    "credit": "Dr. Syed Hasan Amir"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4101-MBBD4102_General-Medicine/Complete-Notes/Lecture-Slides_Liver-Cirrhosis.pdf",
+   "s": 1472829,
+   "h": "eedad391a3f8d4cefcea8c785c1bd1b11c911ec9685545734f7cedd7e1d63669",
+   "t": 1797610376,
+   "meta": {
+    "professor": "Haider Husaini",
+    "credit": "Dr. Syed Hasan Amir"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-2/MBBD2005-MBBD2006_Microbiology/Complete-Notes/Lecture-Slides_Leishmaniasis.pdf",
+   "s": 1714114,
+   "h": "7c3b521e8e42493377bbed532ddd2a2b636d63474310098d0a2663763c8e04fb",
+   "t": 1797610376,
+   "meta": {
+    "professor": "Suchita K",
+    "credit": "Dr. Syed Hasan Amir"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-2/MBBD2005-MBBD2006_Microbiology/Complete-Notes/Lecture-Slides_Malaria.pdf",
+   "s": 1932991,
+   "h": "53f14f4ec5a4a6a52126f0953bcfea11c03af64ee5e0d604b37f570c2557e2e4",
+   "t": 1797610376,
+   "meta": {
+    "professor": "Suchita K",
+    "credit": "Dr. Syed Hasan Amir"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4101-MBBD4102_General-Medicine/Complete-Notes/Lecture-Slides_Multiple-Myeloma.pdf",
+   "s": 1337209,
+   "h": "f59c3fdc04bbc666bf0bd30887502684867c5fd239699e41d60118aaf0c24055",
+   "t": 1797610376,
+   "meta": {
+    "professor": "Rizwan Ahmad",
+    "credit": "Dr. Syed Hasan Amir"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4101-MBBD4102_General-Medicine/Complete-Notes/Lecture-Slides_Neurogenic-Coma.pdf",
+   "s": 2068255,
+   "h": "77e0fdf2b4328c9af5a060e427018ab443f50a64cf720e593287979b85e893a3",
+   "t": 1797610376,
+   "meta": {
+    "professor": "Mohd Nadeem",
+    "credit": "Dr. Syed Hasan Amir"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4101-MBBD4102_General-Medicine/Complete-Notes/Lecture-Slides_Neurogenic-Shock.pdf",
+   "s": 342513,
+   "h": "d71c2386b8bfb9dfc6f50499f4443e2ea555622542959a4605ac7b2d10c467b8",
+   "t": 1797610376,
+   "meta": {
+    "credit": "Dr. Syed Hasan Amir"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4101-MBBD4102_General-Medicine/Complete-Notes/Lecture-Slides_Obstructive-Sleep-Apnea.pdf",
+   "s": 1474873,
+   "h": "102f52ae4b6c66f2009d38a1c3ae8fdb7acf96b0be675cc757a78edaf609ce61",
+   "t": 1797610376,
+   "meta": {
+    "professor": "Syed Hasan Amir",
+    "credit": "Dr. Syed Hasan Amir"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4101-MBBD4102_General-Medicine/Complete-Notes/Lecture-Slides_Organophosphorus-and-Alphos-Poisoning.pdf",
+   "s": 680252,
+   "h": "e9333687c708e2e3199ababa9d3dd63b5a12058362de90c46d1ed21fe3f9c273",
+   "t": 1797610376,
+   "meta": {
+    "professor": "Md. Mahboob Alam",
+    "credit": "Dr. Syed Hasan Amir"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4101-MBBD4102_General-Medicine/Complete-Notes/Lecture-Slides_Peripheral-Neuropathy.pdf",
+   "s": 1591471,
+   "h": "09db3d5f26e9d800ba976d49860c2fab3eb7a01b02dcec8c650288a02276541c",
+   "t": 1797610376,
+   "meta": {
+    "professor": "Syed Hasan Amir",
+    "credit": "Dr. Syed Hasan Amir"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4101-MBBD4102_General-Medicine/Complete-Notes/Lecture-Slides_Primary-Glomerulopathies.pdf",
+   "s": 5293046,
+   "h": "f745f72b817920fb1e69009f97b8ab56dc76cc4102795a6be3454e91d0348cab",
+   "t": 1797610376,
+   "meta": {
+    "professor": "Mohd Aslam",
+    "credit": "Dr. Syed Hasan Amir"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4101-MBBD4102_General-Medicine/Complete-Notes/Lecture-Slides_Pulmonary-Edema.pdf",
+   "s": 915525,
+   "h": "85e5f202948e4ac750df1ed3b4c3c66a624ce8573f5604aae222235647696cf4",
+   "t": 1797610376,
+   "meta": {
+    "professor": "Mohd Nadeem",
+    "credit": "Dr. Syed Hasan Amir"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4101-MBBD4102_General-Medicine/Complete-Notes/Lecture-Slides_Pulmonary-Hypertension.pdf",
+   "s": 2459753,
+   "h": "82a330d8b5dadd16bba70572cf026b6263b6a610965e8e0b954b1d2848bb693f",
+   "t": 1797610376,
+   "meta": {
+    "professor": "Syed Hasan Amir",
+    "credit": "Dr. Syed Hasan Amir"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4101-MBBD4102_General-Medicine/Complete-Notes/Lecture-Slides_Pulmonary-Thromboembolism.pdf",
+   "s": 1245823,
+   "h": "aca15d9c2b2f9f243672c76840d042f760a89314c5434a425c38bad644ee933c",
+   "t": 1797610376,
+   "meta": {
+    "credit": "Dr. Syed Hasan Amir"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4101-MBBD4102_General-Medicine/Complete-Notes/Lecture-Slides_Acute-Respiratory-Failure.pdf",
+   "s": 773180,
+   "h": "928425a9496a943bc85c593bcb18b274a0d06d9193e9d18bc80969452f74cf25",
+   "t": 1797610376,
+   "meta": {
+    "professor": "Ahmed Wayez",
+    "credit": "Dr. Syed Hasan Amir"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4101-MBBD4102_General-Medicine/Complete-Notes/Lecture-Slides_Rabies.pdf",
+   "s": 3706682,
+   "h": "673b37aeb085196bda0346ea88f92257453ef0be75ca266d112d3942bd4243fa",
+   "t": 1797610376,
+   "meta": {
+    "professor": "Ahmed Wayez",
+    "credit": "Dr. Syed Hasan Amir"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4101-MBBD4102_General-Medicine/Complete-Notes/Lecture-Slides_Snake-Bite.pdf",
+   "s": 5811704,
+   "h": "2c2e60fae4135017cf55f404a884aa3cbb816a2981e4f8e1deb86bd0e0d2a8dc",
+   "t": 1797610376,
+   "meta": {
+    "source": "AMU website (official), faculty profile",
+    "professor": "Ahmed Wayez",
+    "credit": "Dr. Syed Hasan Amir"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4101-MBBD4102_General-Medicine/Complete-Notes/Lecture-Slides_Shock.pdf",
+   "s": 745133,
+   "h": "7778255358fce8a90ac654b1d9172084c5fd817658805d512ab4fe677f99d152",
+   "t": 1797610376,
+   "meta": {
+    "source": "AMU website (official), faculty profile",
+    "credit": "Dr. Syed Hasan Amir"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4101-MBBD4102_General-Medicine/Complete-Notes/Lecture-Slides_Total-Parenteral-Nutrition.pdf",
+   "s": 711762,
+   "h": "ef274cff5a569b77d4d51553517411e7d782875b0a899b182722f0f5aa9616fb",
+   "t": 1797610376,
+   "meta": {
+    "source": "AMU website (official), faculty profile",
+    "professor": "Dr. Suchita K.",
+    "credit": "Dr. Syed Hasan Amir"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4101-MBBD4102_General-Medicine/Complete-Notes/Lecture-Slides_The-Thyroid.pdf",
+   "s": 1367762,
+   "h": "dc84e2585690c9aa9472f8b13fc232cbbb041250539b1ddbc7fa404963878068",
+   "t": 1797610376,
+   "meta": {
+    "source": "AMU website (official), faculty profile",
+    "professor": "Hamid Ashraf",
+    "credit": "Dr. Syed Hasan Amir"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4101-MBBD4102_General-Medicine/Complete-Notes/Lecture-Slides_Disorders-of-the-Thyroid.pdf",
+   "s": 415292,
+   "h": "0ab13ebfce839c61652af5c3846019e1f43507e066bef940adb818bce57be88e",
+   "t": 1797610376,
+   "meta": {
+    "source": "AMU website (official), faculty profile",
+    "credit": "Dr. Syed Hasan Amir"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4101-MBBD4102_General-Medicine/Complete-Notes/Lecture-Slides_Thyroid-Emergencies.pdf",
+   "s": 552063,
+   "h": "196e6a0cf569184cf0a6279adb077c41f3f99c3c2537324eb95d1f6d1b4988b6",
+   "t": 1797610376,
+   "meta": {
+    "source": "AMU website (official), faculty profile",
+    "professor": "Ahmed Wayez",
+    "credit": "Dr. Syed Hasan Amir"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4101-MBBD4102_General-Medicine/Complete-Notes/Lecture-Slides_Urinary-Tract-Infection.pdf",
+   "s": 1778122,
+   "h": "b5f2a34fe5b76fd618560f94fee9f780970e10ccecca793e25475ae8aff9b960",
+   "t": 1797610376,
+   "meta": {
+    "professor": "Rizwan Ahmad",
+    "credit": "Dr. Syed Hasan Amir"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4101-MBBD4102_General-Medicine/Complete-Notes/Lecture-Slides_Viral-Hemorrhagic-Fevers.pdf",
+   "s": 1298609,
+   "h": "98917251d313848543da6d5c5d026bf545a1386c1ec71221dc56914a08b10b98",
+   "t": 1797610376,
+   "meta": {
+    "credit": "Dr. Syed Hasan Amir"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4101-MBBD4102_General-Medicine/Complete-Notes/Lecture-Slides_Chronic-Hepatitis.pdf",
+   "s": 696188,
+   "h": "8c990d069e5975abb9862859fa3595e6b9b657cd3c3f2de28cfcd31eeca5a733",
+   "t": 1797610376,
+   "meta": {
+    "professor": "Haider Husaini",
+    "credit": "Dr. Syed Hasan Amir"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4101-MBBD4102_General-Medicine/Complete-Notes/Lecture-Slides_Tuberculosis-of-the-Spine.pdf",
+   "s": 1056226,
+   "h": "f4dd4bcb5f6e72d1b897e449d06caad0f1e0fc44d7d78e2311b8bc57ee8055f1",
+   "t": 1797610376,
+   "meta": {
+    "professor": "Prof. Shadab A. Khan",
+    "credit": "Dr. Syed Hasan Amir"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4101-MBBD4102_General-Medicine/Complete-Notes/Lecture-Slides_Fever-with-Low-Blood-Counts.pdf",
+   "s": 352487,
+   "h": "dc9e0563b23e4530cc6e2f65cad52edca9bcbff76d0cac5c259695798a2f5008",
+   "t": 1797610376,
+   "meta": {
+    "professor": "S.F. Haque",
+    "credit": "Dr. Syed Hasan Amir"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4101-MBBD4102_General-Medicine/Complete-Notes/Lecture-Slides_Myopathy.pdf",
+   "s": 1383099,
+   "h": "deed953ea98dd19022afc888c059d68dbf7eb1c176658c520cd6f0f9cc597f93",
+   "t": 1797610376,
+   "meta": {
+    "professor": "Mujahid Beg",
+    "credit": "Dr. Syed Hasan Amir"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4101-MBBD4102_General-Medicine/Complete-Notes/Lecture-Slides_Clinical-Approach-to-Jaundice-on-ATT.pdf",
+   "s": 1307285,
+   "h": "046d4d1a5ba15e033ce79f8f1e2dad357e37a750829e424b4cb241d08f1ddce2",
+   "t": 1797610376,
+   "meta": {
+    "professor": "S.F. Haque",
+    "credit": "Dr. Syed Hasan Amir"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4101-MBBD4102_General-Medicine/Complete-Notes/Lecture-Slides_COVID-19-Early-Identification-and-Management.pdf",
+   "s": 1578805,
+   "h": "6cf39ecab9e1f985223e1c7a163f3046fa986e9e16252ca3537b7ec54ecf82a3",
+   "t": 1797610376,
+   "meta": {
+    "credit": "Dr. Syed Hasan Amir"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4101-MBBD4102_General-Medicine/Complete-Notes/Lecture-Slides_Pulse-Examination.pdf",
+   "s": 1281454,
+   "h": "9fb3dede65370a260b3984e48a9e05d7828cba6354e8d71e3747e9e041d0d8fe",
+   "t": 1797610376,
+   "meta": {
+    "professor": "M.U. Rabbani",
+    "credit": "Dr. Syed Hasan Amir"
+   }
+  }
+ ]
+}

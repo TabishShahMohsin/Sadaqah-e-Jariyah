@@ -1,0 +1,73 @@
+{
+ "id": "20261218-162011-dedup",
+ "created": "2026-12-18T16:20:11+00:00",
+ "source": {
+  "kind": "dedup",
+  "by": "maintainer",
+  "note": "duplicates within a course after the Engineering faculty scrape, merged with tools/dupes.py"
+ },
+ "ops": [
+  {
+   "op": "meta",
+   "p": "Faculty-of-Medicine/MBBS/Prof-2/MBBS201-MBBS202_Pharmacology/Complete-Notes/Lecture-Slides_Antidepressant-Drugs.pdf",
+   "meta": {
+    "professor": "Dr. Irfan Ahmad Khan",
+    "aka": [
+     "Faculty-of-Medicine/MBBS/Prof-2/MBBS201-MBBS202_Pharmacology/Complete-Notes/Lecture-Slides_Antidepressant-Drugs_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Medicine/MBBS/Prof-2/MBBS201-MBBS202_Pharmacology/Complete-Notes/Lecture-Slides_Antidepressant-Drugs_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Medicine/MBBS/Prof-2/MBBS201-MBBS202_Pharmacology/Complete-Notes/Lecture-Slides_Antidepressant-Drugs.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Medicine/MBBS/Prof-2/MBBS201-MBBS202_Pharmacology/Complete-Notes/Lecture-Slides_General-Anaesthetics.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Medicine/MBBS/Prof-2/MBBS201-MBBS202_Pharmacology/Complete-Notes/Lecture-Slides_Anaesthetics-Local-and-General.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Medicine/MBBS/Prof-2/MBBS201-MBBS202_Pharmacology/Complete-Notes/Lecture-Slides_Anaesthetics-Local-and-General.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Medicine/MBBS/Prof-2/MBBS201-MBBS202_Pharmacology/Complete-Notes/Lecture-Slides_General-Anaesthetics.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4101-MBBD4102_General-Medicine/Complete-Notes/Lecture-Slides_Approach-to-Respiratory-Failure.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Medicine/MBBS/Prof-4/MBBD4101-MBBD4102_General-Medicine/Complete-Notes/Lecture-Slides_Acute-Respiratory-Failure.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4101-MBBD4102_General-Medicine/Complete-Notes/Lecture-Slides_Acute-Respiratory-Failure.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4101-MBBD4102_General-Medicine/Complete-Notes/Lecture-Slides_Approach-to-Respiratory-Failure.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4108_Paediatrics/Complete-Notes/Lecture-Slides_Neonatal-Jaundice.pdf",
+   "meta": {
+    "credit": "Dr. Syed Hussain Amir, Dr. Uzma Firdaus",
+    "aka": [
+     "Faculty-of-Medicine/MBBS/Prof-4/MBBD4108_Paediatrics/Unit-1/Lecture-Slides_Neonatal-Jaundice.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4108_Paediatrics/Unit-1/Lecture-Slides_Neonatal-Jaundice.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4108_Paediatrics/Complete-Notes/Lecture-Slides_Neonatal-Jaundice.pdf"
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "id": "20261218-161414-amu-paediatrics-dr-ayesha-ahmad",
+ "created": "2026-12-18T16:14:14+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Ayesha Ahmad",
+  "note": "Study material that Dr. Ayesha Ahmad (Department of Paediatrics, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/99999524.pptx, https://api.amu.ac.in/storage/file/study_material/100011715.pptx, https://api.amu.ac.in/storage/file/study_material/99998613.ppt). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: MBBS Bachelor of Medicine and Bachelor of Surgery (JNMC) (programme id mbbs, folder Faculty-of-Medicine/MBBS, 4 semesters). This is a department of Jawaharlal Nehru Medical College (Faculty of Medicine). The site has the MBBS programme (Faculty-of-Medicine/MBBS/Prof-1 … Prof-4). Under the CBME scheme psychiatry, dermatology, respiratory medicine and radiodiagnosis material for MBBS students goes to General Medicine, and anaesthesiology to General Surgery (orthopaedics has its own course). Material for MBBS students goes to the MBBS course of its subject, in the unit or Complete-Notes. Community Medicine, Ophthalmology and ENT have no MBBS course on the site yet, and nothing for BDS, MD/MS, B.Sc. Paramedical or nursing students is on the site: decide review for those (do not invent a course). Published papers, case reports, theses and the teacher's own research are rejected; marks, attendance, rosters, duty lists, timetables and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4108_Paediatrics/Complete-Notes/Lecture-Slides_Clinical-Case-Presentation_2017-18.pdf",
+   "s": 2060909,
+   "h": "044730e89b3f19556be1bcf394f38c13da1035f11dab8f8994f781c9ee2484e4",
+   "t": 1797610454,
+   "meta": {
+    "professor": "Ayesha Ahmad",
+    "year": "2017-18",
+    "credit": "Dr. Ayesha Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4108_Paediatrics/Complete-Notes/Lecture-Slides_Hypothyroidism-in-Children.pdf",
+   "s": 669373,
+   "h": "d0aa56945fedf37837953c774dab4570e57e429ccf84b26ff1c9a7eb4fcdf321",
+   "t": 1797610454,
+   "meta": {
+    "professor": "Ayesha Ahmad",
+    "credit": "Dr. Ayesha Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4108_Paediatrics/Complete-Notes/Lecture-Slides_Macronutrients.pdf",
+   "s": 270329,
+   "h": "cf4cac502d5f04072eee8ee02781ddf96352615bcf56b8ecf3b5dcf2757b3990",
+   "t": 1797610454,
+   "meta": {
+    "professor": "Ayesha Ahmad",
+    "credit": "Dr. Ayesha Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4108_Paediatrics/Complete-Notes/Lecture-Slides_Malnutrition-1.pdf",
+   "s": 387722,
+   "h": "c3222c57b340db79c5624c6e22097eefcba3908c2f904551d0832a511b67cb97",
+   "t": 1797610454,
+   "meta": {
+    "professor": "Ayesha Ahmad",
+    "credit": "Dr. Ayesha Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4108_Paediatrics/Complete-Notes/Lecture-Slides_Management-of-Malnutrition.pdf",
+   "s": 226313,
+   "h": "95b1604ed7d7b1789700185a7a38ca08c37eacdf13a152c9a27e00972855866d",
+   "t": 1797610454,
+   "meta": {
+    "professor": "Ayesha Ahmad",
+    "credit": "Dr. Ayesha Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4108_Paediatrics/Complete-Notes/Class-Notes_Type-1-Diabetes.pdf",
+   "s": 734456,
+   "h": "0b40161224dae855da5b83ad8657d5629af64d2e0d9e0dd282ecc9308dd9262d",
+   "t": 1797610454,
+   "meta": {
+    "professor": "Ayesha Ahmad",
+    "credit": "Dr. Ayesha Ahmad"
+   }
+  }
+ ]
+}

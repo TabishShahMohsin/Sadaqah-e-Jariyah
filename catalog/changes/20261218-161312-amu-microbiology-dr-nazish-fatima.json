@@ -1,0 +1,78 @@
+{
+ "id": "20261218-161312-amu-microbiology-dr-nazish-fatima",
+ "created": "2026-12-18T16:13:12+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Nazish Fatima",
+  "note": "Study material that Dr. Nazish Fatima (Department of Microbiology, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/100004567.pptx, https://api.amu.ac.in/storage/file/study_material/100004568.ppt, https://api.amu.ac.in/storage/file/study_material/100004565.ppt). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: MBBS Bachelor of Medicine and Bachelor of Surgery (JNMC) (programme id mbbs, folder Faculty-of-Medicine/MBBS, 4 semesters). This is a department of Jawaharlal Nehru Medical College (Faculty of Medicine). The site has the MBBS programme (Faculty-of-Medicine/MBBS/Prof-1 … Prof-4). Under the CBME scheme psychiatry, dermatology, respiratory medicine and radiodiagnosis material for MBBS students goes to General Medicine, and anaesthesiology to General Surgery (orthopaedics has its own course). Material for MBBS students goes to the MBBS course of its subject, in the unit or Complete-Notes. Community Medicine, Ophthalmology and ENT have no MBBS course on the site yet, and nothing for BDS, MD/MS, B.Sc. Paramedical or nursing students is on the site: decide review for those (do not invent a course). Published papers, case reports, theses and the teacher's own research are rejected; marks, attendance, rosters, duty lists, timetables and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-2/MBBD2005-MBBD2006_Microbiology/Unit-4/Lecture-Slides_Candida-and-Candidiasis.pdf",
+   "s": 1927547,
+   "h": "f0bbb1993468d60f11ad36e6fa9fae59b56428711414b9e21a468ba10dbe71b0",
+   "t": 1797610392,
+   "meta": {
+    "professor": "Nazish Fatima",
+    "credit": "Dr. Nazish Fatima"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-2/MBBD2005-MBBD2006_Microbiology/Unit-4/Lecture-Slides_Dermatophytes-and-Cutaneous-Mycoses.pdf",
+   "s": 4025041,
+   "h": "227813922ef0edc8bb2d97921ae385845ccd0cafe14b98c935e6961eb07bb2b4",
+   "t": 1797610392,
+   "meta": {
+    "professor": "Nazish Fatima",
+    "credit": "Dr. Nazish Fatima"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-2/MBBD2005-MBBD2006_Microbiology/Unit-4/Lecture-Slides_Fungal-Culture-and-Media.pdf",
+   "s": 2210663,
+   "h": "b97013130340d0edfb36d155f20488a141e28431f47ab064845b83bae55db93f",
+   "t": 1797610392,
+   "meta": {
+    "professor": "Nazish Fatima",
+    "credit": "Dr. Nazish Fatima"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-2/MBBD2005-MBBD2006_Microbiology/Complete-Notes/Lecture-Slides_Bordetella.pdf",
+   "s": 7038603,
+   "h": "e48c11971ea58966fd4235c57cb8a856eea53f75bfc351cd345a5adbe5a59863",
+   "t": 1797610392,
+   "meta": {
+    "professor": "Nazish Fatima",
+    "credit": "Dr. Nazish Fatima"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-2/MBBD2005-MBBD2006_Microbiology/Complete-Notes/Lecture-Slides_Brucella-and-Brucellosis.pdf",
+   "s": 1285236,
+   "h": "9154836c7ad7959dba2a9a1fe1cb0564f0a05d249fcedb318a868b582194f721",
+   "t": 1797610392,
+   "meta": {
+    "professor": "Nazish Fatima",
+    "credit": "Dr. Nazish Fatima"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-2/MBBD2005-MBBD2006_Microbiology/Complete-Notes/Lecture-Slides_Haemophilus-influenzae.pdf",
+   "s": 394507,
+   "h": "d0a254773208b8af1bf6e84a7342082c22bd01bb027c02634ba666cb420de651",
+   "t": 1797610392,
+   "meta": {
+    "credit": "Dr. Nazish Fatima"
+   }
+  }
+ ]
+}

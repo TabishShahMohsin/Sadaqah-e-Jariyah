@@ -1,0 +1,57 @@
+{
+ "id": "20261218-161456-amu-pathology-dr-roobina-khan",
+ "created": "2026-12-18T16:14:56+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Roobina Khan",
+  "note": "Study material that Dr. Roobina Khan (Department of Pathology, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/1185079817_10071375.ppt, https://api.amu.ac.in/storage/file/study_material/24991753_10071375.ppt, https://api.amu.ac.in/storage/file/study_material/1461650296_10071375.ppt). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: MBBS Bachelor of Medicine and Bachelor of Surgery (JNMC) (programme id mbbs, folder Faculty-of-Medicine/MBBS, 4 semesters). This is a department of Jawaharlal Nehru Medical College (Faculty of Medicine). The site has the MBBS programme (Faculty-of-Medicine/MBBS/Prof-1 … Prof-4). Under the CBME scheme psychiatry, dermatology, respiratory medicine and radiodiagnosis material for MBBS students goes to General Medicine, and anaesthesiology to General Surgery (orthopaedics has its own course). Material for MBBS students goes to the MBBS course of its subject, in the unit or Complete-Notes. Community Medicine, Ophthalmology and ENT have no MBBS course on the site yet, and nothing for BDS, MD/MS, B.Sc. Paramedical or nursing students is on the site: decide review for those (do not invent a course). Published papers, case reports, theses and the teacher's own research are rejected; marks, attendance, rosters, duty lists, timetables and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-2/MBBD2003-MBBD2004_Pathology/Complete-Notes/Lecture-Slides_Autoimmune-Disorders-and-Hypersensitivity.pdf",
+   "s": 2417315,
+   "h": "813e1dddb25503bbe71bf83768802d1be165dd058867ebe4d93a08080a9e6c67",
+   "t": 1797610496,
+   "meta": {
+    "professor": "Dr. Roobina Khan",
+    "credit": "Dr. Roobina Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-2/MBBD2003-MBBD2004_Pathology/Complete-Notes/Lecture-Slides_Hypersensitivity-Reactions.pdf",
+   "s": 934171,
+   "h": "c88f00f16f3bee1156e54a093ca1f61ae3aea8c6c30615d9fd98b90080196400",
+   "t": 1797610496,
+   "meta": {
+    "professor": "Dr. Roobina Khan",
+    "credit": "Dr. Roobina Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-2/MBBD2003-MBBD2004_Pathology/Complete-Notes/Lecture-Slides_Immunity.pdf",
+   "s": 532550,
+   "h": "8e0a18dc8003ac680d6e19046e1d4bdde99982bd73f121d3f97cb417bead48db",
+   "t": 1797610496,
+   "meta": {
+    "professor": "Dr. Roobina Khan",
+    "credit": "Dr. Roobina Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-2/MBBD2003-MBBD2004_Pathology/Complete-Notes/Lecture-Slides_Tumours-of-Oral-Cavity-and-Oropharynx.pdf",
+   "s": 2288783,
+   "h": "171d62f5e8b5b1566278d3133b007a4fd0479972c4d312fc78b3792b5fd12dc7",
+   "t": 1797610496,
+   "meta": {
+    "professor": "Dr. Roobina Khan",
+    "credit": "Dr. Roobina Khan"
+   }
+  }
+ ]
+}

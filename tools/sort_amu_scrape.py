@@ -139,6 +139,19 @@ DEPT_PROGS = {"Physics": ["bsc-physics", "msc-physics"], "Chemistry": ["bsc-chem
               "Applied Science and Humanities Section Women's Polytechnic": ["wdip-co", "wdip-it", "wdip-el", "wdip-cm", "wdip-sp", "wdip-cdgt", "wdip-id"],
               "Costume Design and Dress Making Section": ["wdip-cdgt", "wdip-id"],
               "Secretarial Practice Section Women's Polytechnic": ["wdip-sp"]}
+MEDICAL = {"Anatomy", "Physiology", "Bio-chemistry (JNMC)", "Pharmacology", "Pathology", "Microbiology", "Forensic Medicine",
+           "Medicine", "Surgery", "Orthopaedic Surgery", "Obstetrics and Gynaecology", "Paediatrics", "Psychiatry",
+           "Anaesthesiology", "Radio-Diagnosis", "Radiotherapy", "Cardiology", "TB and Chest Diseases", "Dermatology",
+           "Cardiothoracic Surgery", "Plastic Surgery", "Paediatric Surgery", "Community Medicine", "Ophthalmology",
+           "OTO-Rhino-Laryngology (E.N.T.)"}
+for _d in MEDICAL:
+    DEPT_PROGS[_d] = ["mbbs"]
+MED_NOTE = ("This is a department of Jawaharlal Nehru Medical College (Faculty of Medicine). The site has the MBBS programme "
+            "(Faculty-of-Medicine/MBBS/Prof-1 … Prof-4). Under the CBME scheme psychiatry, dermatology, respiratory medicine and "
+            "radiodiagnosis material for MBBS students goes to General Medicine, and anaesthesiology to General Surgery "
+            "(orthopaedics has its own course). Material for MBBS students goes to the MBBS course of its subject, in the unit "
+            "or Complete-Notes. Community Medicine, Ophthalmology and ENT have no MBBS course on the site yet, and nothing for "
+            "BDS, MD/MS, B.Sc. Paramedical or nursing students is on the site: decide review for those (do not invent a course). ")
 POLYTECHNIC = {d for d in DEPT_PROGS if "Section" in d or d == "Leather and Footwear Technology"}
 POLY_NOTE = ("This is a section of AMU's University Polytechnic (or Women's Polytechnic): it teaches the three-year Diploma in "
              "Engineering, whose courses are under Faculty-of-Engineering-and-Technology/Diploma/<Branch>/Sem<n>/ (shared science and "
@@ -217,6 +230,10 @@ def dept_context(dept):
         old_pg = "Only today's schemes are on the site. " + SS_OLD + " "
     if dept.startswith("Law"):
         old_pg = "Only today's schemes are on the site. " + LAW_OLD + " "
+    if dept in MEDICAL:
+        return ("THIS DEPARTMENT'S PROGRAMMES ON THE SITE: " + (lines or "none") + ". " + MED_NOTE +
+                "Published papers, case reports, theses and the teacher's own research are rejected; marks, attendance, "
+                "rosters, duty lists, timetables and lists of students are rejected.")
     if dept in POLYTECHNIC:
         return ("THIS SECTION'S PROGRAMMES ON THE SITE: " + (lines or "none") + ". " + POLY_NOTE +
                 "If no current course covers the topic, decide review. Published papers, theses and the teacher's own research are "

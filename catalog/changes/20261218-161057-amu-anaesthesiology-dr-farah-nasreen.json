@@ -1,0 +1,57 @@
+{
+ "id": "20261218-161057-amu-anaesthesiology-dr-farah-nasreen",
+ "created": "2026-12-18T16:10:57+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Farah Nasreen",
+  "note": "Study material that Dr. Farah Nasreen (Department of Anaesthesiology, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/523768811_10060242.pptx, https://api.amu.ac.in/storage/file/study_material/100010421.pdf, https://api.amu.ac.in/storage/file/study_material/99999328.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: MBBS Bachelor of Medicine and Bachelor of Surgery (JNMC) (programme id mbbs, folder Faculty-of-Medicine/MBBS, 4 semesters). This is a department of Jawaharlal Nehru Medical College (Faculty of Medicine). The site has the MBBS programme (Faculty-of-Medicine/MBBS/Prof-1 … Prof-4). Under the CBME scheme psychiatry, dermatology, respiratory medicine and radiodiagnosis material for MBBS students goes to General Medicine, and anaesthesiology to General Surgery (orthopaedics has its own course). Material for MBBS students goes to the MBBS course of its subject, in the unit or Complete-Notes. Community Medicine, Ophthalmology and ENT have no MBBS course on the site yet, and nothing for BDS, MD/MS, B.Sc. Paramedical or nursing students is on the site: decide review for those (do not invent a course). Published papers, case reports, theses and the teacher's own research are rejected; marks, attendance, rosters, duty lists, timetables and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4103-MBBD4104_General-Surgery/Complete-Notes/Lecture-Slides_PACU.pdf",
+   "s": 3833168,
+   "h": "9da046e4adfd5654a6dbf48e540d4f552f7d08be1485333d79713b8c9d3d6506",
+   "t": 1797610257,
+   "meta": {
+    "professor": "Dr. Farah Nasreen",
+    "credit": "Dr. Farah Nasreen"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4103-MBBD4104_General-Surgery/PYQs-and-Assignments/Z_Assignment-1_Paediatric-Anaesthesia.pdf",
+   "s": 139454,
+   "h": "c789288d853b9c2c2f62b1b4359c16de3080a1c5df33c47f813c900036305fa3",
+   "t": 1797610257,
+   "meta": {
+    "professor": "Dr. Farah Nasreen",
+    "credit": "Dr. Farah Nasreen"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4103-MBBD4104_General-Surgery/Complete-Notes/Lecture-Slides_Anaesthetic-Management-of-Meningomyelocele.pdf",
+   "s": 1275612,
+   "h": "d4b3ae3c43e56ad3c72936060f924c315c34328ebdcadbe829c8386f5505c2e6",
+   "t": 1797610257,
+   "meta": {
+    "professor": "Dr. Farah Nasreen",
+    "credit": "Dr. Farah Nasreen"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4103-MBBD4104_General-Surgery/Complete-Notes/Lecture-Slides_Post-Anaesthetic-Complications-and-Management.pdf",
+   "s": 663574,
+   "h": "d6a4bafa234d2c263b25f6e8ac7f4ea3233be419633769c39883d7f48e531cfd",
+   "t": 1797610257,
+   "meta": {
+    "professor": "Dr. Farah Nasreen",
+    "credit": "Dr. Farah Nasreen"
+   }
+  }
+ ]
+}

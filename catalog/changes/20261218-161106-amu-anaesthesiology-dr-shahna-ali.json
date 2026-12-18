@@ -1,0 +1,46 @@
+{
+ "id": "20261218-161106-amu-anaesthesiology-dr-shahna-ali",
+ "created": "2026-12-18T16:11:06+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Shahna Ali",
+  "note": "Study material that Dr. Shahna Ali (Department of Anaesthesiology, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/99999931.pptx, https://api.amu.ac.in/storage/file/study_material/100007416.pdf, https://api.amu.ac.in/storage/file/study_material/290612442_10060246.pptx). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: MBBS Bachelor of Medicine and Bachelor of Surgery (JNMC) (programme id mbbs, folder Faculty-of-Medicine/MBBS, 4 semesters). This is a department of Jawaharlal Nehru Medical College (Faculty of Medicine). The site has the MBBS programme (Faculty-of-Medicine/MBBS/Prof-1 … Prof-4). Under the CBME scheme psychiatry, dermatology, respiratory medicine and radiodiagnosis material for MBBS students goes to General Medicine, and anaesthesiology to General Surgery (orthopaedics has its own course). Material for MBBS students goes to the MBBS course of its subject, in the unit or Complete-Notes. Community Medicine, Ophthalmology and ENT have no MBBS course on the site yet, and nothing for BDS, MD/MS, B.Sc. Paramedical or nursing students is on the site: decide review for those (do not invent a course). Published papers, case reports, theses and the teacher's own research are rejected; marks, attendance, rosters, duty lists, timetables and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4103-MBBD4104_General-Surgery/Complete-Notes/Lecture-Slides_Airway-Management-in-Cleft-Lip-and-Cleft-Palate.pdf",
+   "s": 5227297,
+   "h": "652666e4be7da1ac31e7a03a31c0d46c525533ad0dd8a98a3f8c140fc8854eea",
+   "t": 1797610266,
+   "meta": {
+    "professor": "Shahna Ali",
+    "credit": "Dr. Shahna Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4103-MBBD4104_General-Surgery/Complete-Notes/Lecture-Slides_Airway-Management-in-ICU.pdf",
+   "s": 1304048,
+   "h": "ed031760db4a12e156756986c268c352f934fbdf62447763a848cb5b8d030408",
+   "t": 1797610266,
+   "meta": {
+    "professor": "Shahna Ali",
+    "credit": "Dr. Shahna Ali"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4103-MBBD4104_General-Surgery/Complete-Notes/Lecture-Slides_COVID-ICU-for-Interns.pdf",
+   "s": 3105292,
+   "h": "62eab9009d9fbb067964c26aafde66291d89f5dbb66906492c0aa016da8653df",
+   "t": 1797610266,
+   "meta": {
+    "professor": "Shahna Ali",
+    "credit": "Dr. Shahna Ali"
+   }
+  }
+ ]
+}

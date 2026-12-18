@@ -1,0 +1,44 @@
+{
+ "id": "20261218-161743-amu-surgery-department-useful-downloads",
+ "created": "2026-12-18T16:17:43+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Department of Surgery, AMU",
+  "note": "Files the Department of Surgery posts under 'Useful Downloads' on amu.ac.in (lab manuals, syllabi, notices and forms mixed together; only study material is kept). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: MBBS Bachelor of Medicine and Bachelor of Surgery (JNMC) (programme id mbbs, folder Faculty-of-Medicine/MBBS, 4 semesters). This is a department of Jawaharlal Nehru Medical College (Faculty of Medicine). The site has the MBBS programme (Faculty-of-Medicine/MBBS/Prof-1 … Prof-4). Under the CBME scheme psychiatry, dermatology, respiratory medicine and radiodiagnosis material for MBBS students goes to General Medicine, and anaesthesiology to General Surgery (orthopaedics has its own course). Material for MBBS students goes to the MBBS course of its subject, in the unit or Complete-Notes. Community Medicine, Ophthalmology and ENT have no MBBS course on the site yet, and nothing for BDS, MD/MS, B.Sc. Paramedical or nursing students is on the site: decide review for those (do not invent a course). Published papers, case reports, theses and the teacher's own research are rejected; marks, attendance, rosters, duty lists, timetables and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4103-MBBD4104_General-Surgery/Books-and-Resources/Books-and-Resources_Library-Book-List_Surgery.pdf",
+   "s": 103537,
+   "h": "a3068102b360abde3113937c697f5168ab697a292e076cd4c27580fec8ba805a",
+   "t": 1797610663,
+   "meta": {
+    "credit": "Department of Surgery, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4103-MBBD4104_General-Surgery/PYQs-and-Assignments/Sem-End_2023-24_MBBD4103_Paper-I_MCQ-and-Long.pdf",
+   "s": 6310660,
+   "h": "fc6dc7b40290a5a1092510fbac94c7eba7cbd6434ff8989a9e40a32c8316b30e",
+   "t": 1797610663,
+   "meta": {
+    "year": "2023-24",
+    "credit": "Department of Surgery, AMU"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common/Chem-Sem/MEA1912_Engineering-Graphics-Lab/Records/Drawing-Sheet-1_2020-21.pdf",
+   "meta": {
+    "credit": "Mohammad Suhail, Department of Surgery, AMU",
+    "aka": [
+     "Dr. Manzoor Ahmad Certificate of MMTTC.pdf"
+    ]
+   }
+  }
+ ]
+}

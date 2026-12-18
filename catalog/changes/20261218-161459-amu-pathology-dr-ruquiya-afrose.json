@@ -1,0 +1,57 @@
+{
+ "id": "20261218-161459-amu-pathology-dr-ruquiya-afrose",
+ "created": "2026-12-18T16:14:59+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Ruquiya Afrose",
+  "note": "Study material that Dr. Ruquiya Afrose (Department of Pathology, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/1504428978_10069904.pdf, https://api.amu.ac.in/storage/file/study_material/2133093690_10069904.pptx, https://api.amu.ac.in/storage/file/study_material/369410943_10069904.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: MBBS Bachelor of Medicine and Bachelor of Surgery (JNMC) (programme id mbbs, folder Faculty-of-Medicine/MBBS, 4 semesters). This is a department of Jawaharlal Nehru Medical College (Faculty of Medicine). The site has the MBBS programme (Faculty-of-Medicine/MBBS/Prof-1 … Prof-4). Under the CBME scheme psychiatry, dermatology, respiratory medicine and radiodiagnosis material for MBBS students goes to General Medicine, and anaesthesiology to General Surgery (orthopaedics has its own course). Material for MBBS students goes to the MBBS course of its subject, in the unit or Complete-Notes. Community Medicine, Ophthalmology and ENT have no MBBS course on the site yet, and nothing for BDS, MD/MS, B.Sc. Paramedical or nursing students is on the site: decide review for those (do not invent a course). Published papers, case reports, theses and the teacher's own research are rejected; marks, attendance, rosters, duty lists, timetables and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-2/MBBD2003-MBBD2004_Pathology/Complete-Notes/Lecture-Slides_Hematology-and-Hematopoiesis.pdf",
+   "s": 1952001,
+   "h": "17bf15b3f4a2a75d1f5a49b6e4b6be4e3ad564cd07371efcd703e20fde7a8ba4",
+   "t": 1797610499,
+   "meta": {
+    "professor": "Dr. Ruquiya Afrose",
+    "credit": "Dr. Ruquiya Afrose"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-2/MBBD2003-MBBD2004_Pathology/Complete-Notes/Lecture-Slides_Glomerular-Diseases.pdf",
+   "s": 5350346,
+   "h": "eced6a7cbfdd1ef05d09de933400df01936f42e06a58daf26326c880bcc41b9b",
+   "t": 1797610499,
+   "meta": {
+    "professor": "Dr. Ruquiya Afrose",
+    "credit": "Dr. Ruquiya Afrose"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-2/MBBD2003-MBBD2004_Pathology/Complete-Notes/Lecture-Slides_Immunology-and-Immunotherapy-of-Cancer.pdf",
+   "s": 1347746,
+   "h": "16d7e2c3fc2bc7f46dbc764af3e04acab28fc588e6e104f1905601339c39214f",
+   "t": 1797610499,
+   "meta": {
+    "professor": "Dr. Ruquiya Afrose",
+    "credit": "Dr. Ruquiya Afrose"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-2/MBBD2003-MBBD2004_Pathology/Complete-Notes/Lecture-Slides_Regeneration-Repair-and-Wound-Healing_2.pdf",
+   "s": 2511784,
+   "h": "32334a4faf931bb25fe00c49447c1edf2898815a56a20ca29c27d5372b99fbb0",
+   "t": 1797610499,
+   "meta": {
+    "professor": "Dr. Ruquiya Afrose",
+    "credit": "Dr. Ruquiya Afrose"
+   }
+  }
+ ]
+}

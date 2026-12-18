@@ -1,0 +1,81 @@
+{
+ "id": "20261218-161601-amu-physiology-dr-s-aijaz-abbas-rizvi",
+ "created": "2026-12-18T16:16:01+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. S. Aijaz Abbas Rizvi",
+  "note": "Study material that Dr. S. Aijaz Abbas Rizvi (Department of Physiology, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/583897000_6001.pdf, https://api.amu.ac.in/storage/file/study_material/2061591618_6001.pdf, https://api.amu.ac.in/storage/file/study_material/1724261_6001.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: MBBS Bachelor of Medicine and Bachelor of Surgery (JNMC) (programme id mbbs, folder Faculty-of-Medicine/MBBS, 4 semesters). This is a department of Jawaharlal Nehru Medical College (Faculty of Medicine). The site has the MBBS programme (Faculty-of-Medicine/MBBS/Prof-1 … Prof-4). Under the CBME scheme psychiatry, dermatology, respiratory medicine and radiodiagnosis material for MBBS students goes to General Medicine, and anaesthesiology to General Surgery (orthopaedics has its own course). Material for MBBS students goes to the MBBS course of its subject, in the unit or Complete-Notes. Community Medicine, Ophthalmology and ENT have no MBBS course on the site yet, and nothing for BDS, MD/MS, B.Sc. Paramedical or nursing students is on the site: decide review for those (do not invent a course). Published papers, case reports, theses and the teacher's own research are rejected; marks, attendance, rosters, duty lists, timetables and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-1/MBBD1003-MBBD1004_Physiology/Complete-Notes/Lecture-Slides_Cellular-Physiology_2025-26.pdf",
+   "s": 12773037,
+   "h": "49e309e6d7521e5f55f3a75be618da98df38dedc4bc21e5f578099093dbea710",
+   "t": 1797610561,
+   "meta": {
+    "professor": "S. Aijaz A. Rizvi",
+    "year": "2025-26",
+    "credit": "Dr. S. Aijaz Abbas Rizvi"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-1/MBBD1003-MBBD1004_Physiology/Unit-1/Lecture-Slides_Autonomic-Nervous-System_2025-26.pdf",
+   "s": 7910458,
+   "h": "726d7ac527ac4dae3584b7988c08540fa358da386964c2c24b2d1ee9b53458ea",
+   "t": 1797610561,
+   "meta": {
+    "professor": "S. Aijaz A. Rizvi",
+    "year": "2025-26",
+    "credit": "Dr. S. Aijaz Abbas Rizvi"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-1/MBBD1003-MBBD1004_Physiology/Unit-1/Lecture-Slides_Neuromuscular-Junction_2025-26.pdf",
+   "s": 3439004,
+   "h": "3f8620720426d8f83c070dfc46572dfee944ec6ca32a67bf7a528bb4d56dfc2b",
+   "t": 1797610561,
+   "meta": {
+    "year": "2025-26",
+    "credit": "Dr. S. Aijaz Abbas Rizvi"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-1/MBBD1003-MBBD1004_Physiology/Complete-Notes/Lecture-Slides_Membrane-Potential-and-Biophysics_2025-26.pdf",
+   "s": 10077021,
+   "h": "d40b92ed5904763e1d05394f17c0caa5e0ffaf99de840a0899bfabcf0d9770a3",
+   "t": 1797610561,
+   "meta": {
+    "year": "2025-26",
+    "credit": "Dr. S. Aijaz Abbas Rizvi"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-1/MBBD1003-MBBD1004_Physiology/Unit-1/Lecture-Slides_Muscular-Physiology_2025-26.pdf",
+   "s": 12697575,
+   "h": "2e8962fa3ce8385c7e4c87ccadcdbfe2d6402f9c56711848a2d1e0d079f8f856",
+   "t": 1797610561,
+   "meta": {
+    "year": "2025-26",
+    "credit": "Dr. S. Aijaz Abbas Rizvi"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-1/MBBD1003-MBBD1004_Physiology/Unit-1/Lecture-Slides_Neurotransmitters_2025-26.pdf",
+   "s": 2046084,
+   "h": "72c5e3521f2498fc3c3580fe5f7c032664cff425cb30c28df78406fa02e712d5",
+   "t": 1797610561,
+   "meta": {
+    "year": "2025-26",
+    "credit": "Dr. S. Aijaz Abbas Rizvi"
+   }
+  }
+ ]
+}

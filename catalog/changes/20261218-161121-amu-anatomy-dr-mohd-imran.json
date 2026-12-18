@@ -1,0 +1,57 @@
+{
+ "id": "20261218-161121-amu-anatomy-dr-mohd-imran",
+ "created": "2026-12-18T16:11:21+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Mohd Imran",
+  "note": "Study material that Dr. Mohd Imran (Department of Anatomy, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/1557536875_10060839.pdf, https://api.amu.ac.in/storage/file/study_material/639034843_10060839.pdf, https://api.amu.ac.in/storage/file/study_material/386851441_10060839.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: MBBS Bachelor of Medicine and Bachelor of Surgery (JNMC) (programme id mbbs, folder Faculty-of-Medicine/MBBS, 4 semesters). This is a department of Jawaharlal Nehru Medical College (Faculty of Medicine). The site has the MBBS programme (Faculty-of-Medicine/MBBS/Prof-1 … Prof-4). Under the CBME scheme psychiatry, dermatology, respiratory medicine and radiodiagnosis material for MBBS students goes to General Medicine, and anaesthesiology to General Surgery (orthopaedics has its own course). Material for MBBS students goes to the MBBS course of its subject, in the unit or Complete-Notes. Community Medicine, Ophthalmology and ENT have no MBBS course on the site yet, and nothing for BDS, MD/MS, B.Sc. Paramedical or nursing students is on the site: decide review for those (do not invent a course). Published papers, case reports, theses and the teacher's own research are rejected; marks, attendance, rosters, duty lists, timetables and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-1/MBBD1001-MBBD1002_Human-Anatomy/Complete-Notes/Lecture-Slides_Suboccipital-Triangle-and-Deep-Muscles-of-Back.pdf",
+   "s": 869459,
+   "h": "93660f56cde9ed4e4684be46dfa8b454a534b551dfd8dd30f36fc8b207048016",
+   "t": 1797610281,
+   "meta": {
+    "professor": "Dr. Mohd Imran",
+    "credit": "Dr. Mohd Imran"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-1/MBBD1001-MBBD1002_Human-Anatomy/Complete-Notes/Lecture-Slides_Cardiovascular-System.pdf",
+   "s": 717102,
+   "h": "ae9b54dfcc96cb1b10404ad61c82fa90a2ce43bfa2e34bda7f7ad828d28786c1",
+   "t": 1797610281,
+   "meta": {
+    "professor": "Dr. Mohd Imran",
+    "credit": "Dr. Mohd Imran"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-1/MBBD1001-MBBD1002_Human-Anatomy/Complete-Notes/Lecture-Slides_Fascia.pdf",
+   "s": 761022,
+   "h": "e563d36cabd7513c1a0762e04d719dbd4c64e6513cb5e1f16367913421da3dcc",
+   "t": 1797610281,
+   "meta": {
+    "professor": "Dr. Mohd Imran",
+    "credit": "Dr. Mohd Imran"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-1/MBBD1001-MBBD1002_Human-Anatomy/Complete-Notes/Lecture-Slides_Muscle.pdf",
+   "s": 805259,
+   "h": "19c04c720b243bee87e11af1980651a6c25a90e0a8f1fa055af070694b833b18",
+   "t": 1797610281,
+   "meta": {
+    "professor": "Dr. Mohd Imran",
+    "credit": "Dr. Mohd Imran"
+   }
+  }
+ ]
+}

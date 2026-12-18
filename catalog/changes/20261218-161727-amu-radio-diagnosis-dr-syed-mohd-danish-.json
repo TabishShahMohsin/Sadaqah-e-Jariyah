@@ -1,0 +1,57 @@
+{
+ "id": "20261218-161727-amu-radio-diagnosis-dr-syed-mohd-danish-",
+ "created": "2026-12-18T16:17:27+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Syed Mohd Danish Qaseem",
+  "note": "Study material that Dr. Syed Mohd Danish Qaseem (Department of Radio-Diagnosis, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/1481348116_10077834.pptx, https://api.amu.ac.in/storage/file/study_material/283652039_10077834.pptx, https://api.amu.ac.in/storage/file/study_material/2054005980_10077834.pptx). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: MBBS Bachelor of Medicine and Bachelor of Surgery (JNMC) (programme id mbbs, folder Faculty-of-Medicine/MBBS, 4 semesters). This is a department of Jawaharlal Nehru Medical College (Faculty of Medicine). The site has the MBBS programme (Faculty-of-Medicine/MBBS/Prof-1 … Prof-4). Under the CBME scheme psychiatry, dermatology, respiratory medicine and radiodiagnosis material for MBBS students goes to General Medicine, and anaesthesiology to General Surgery (orthopaedics has its own course). Material for MBBS students goes to the MBBS course of its subject, in the unit or Complete-Notes. Community Medicine, Ophthalmology and ENT have no MBBS course on the site yet, and nothing for BDS, MD/MS, B.Sc. Paramedical or nursing students is on the site: decide review for those (do not invent a course). Published papers, case reports, theses and the teacher's own research are rejected; marks, attendance, rosters, duty lists, timetables and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4101-MBBD4102_General-Medicine/Complete-Notes/Lecture-Slides_MRI-Physics-and-Basic-Sequences.pdf",
+   "s": 5561008,
+   "h": "de1daab458f1b4f2491a4dc9fb5d13ae68c77166a3863e0ea8e38cc748114158",
+   "t": 1797610647,
+   "meta": {
+    "professor": "Syed Mohd Danish Qaseem",
+    "credit": "Dr. Syed Mohd Danish Qaseem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4101-MBBD4102_General-Medicine/Complete-Notes/Lecture-Slides_Recent-Advances-in-CT.pdf",
+   "s": 1630099,
+   "h": "360c1a2eb1f2ee7bb34f7f3d7b63b51c3564e05fe1b438436407f50054e4829b",
+   "t": 1797610647,
+   "meta": {
+    "professor": "Syed Mohd Danish Qaseem",
+    "credit": "Dr. Syed Mohd Danish Qaseem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4105_Orthopaedics/Complete-Notes/Lecture-Slides_Fracture.pdf",
+   "s": 3746290,
+   "h": "bd61980b587753eedd82801b8feb833466fa14bb530f04d184e1e59b64262328",
+   "t": 1797610647,
+   "meta": {
+    "professor": "Syed Mohd Danish Qaseem",
+    "credit": "Dr. Syed Mohd Danish Qaseem"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4105_Orthopaedics/Complete-Notes/Lecture-Slides_X-Ray-Teaching-Fractures.pdf",
+   "s": 9753677,
+   "h": "f1e850cbf7e734b78a20a8486073563c813a77aeff969c049acc9417a728a8f5",
+   "t": 1797610647,
+   "meta": {
+    "professor": "Syed Mohd Danish Qaseem",
+    "credit": "Dr. Syed Mohd Danish Qaseem"
+   }
+  }
+ ]
+}
