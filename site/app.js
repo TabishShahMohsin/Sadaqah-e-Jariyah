@@ -603,7 +603,9 @@ function syllabusFallback(node) {
   const byCode = c => S.courses.find(x => (parseCourse(x.n)?.codes || []).includes(c) || (S.pg?.courses?.[x.p]?.codes || []).includes(c));
   const theory = named.map(byCode).filter(Boolean)
     .map(c => ({ c, f: (c.d.find(d => d.n === 'Syllabus')?.f || []).filter(f => !/Old-Syllabus/.test(f.n)) })).filter(x => x.f.length);
-  const progs = Object.keys(meta.progs || {}).map(id => S.pg.programmes.find(p => p.id === id)).filter(p => p && p.published);
+  // taught by another department whose syllabus the programme's document leaves out: don't point there
+  if (meta.nosyl && !theory.length) return `<p class="syl-note">This course is taught by the ${esc(meta.nosyl)}, and its syllabus isn't in the programme's official syllabus document. If you have a copy or a photo of it, please send it through <a href="/contribute/">Contribute</a>.</p>`;
+  const progs = meta.nosyl ? [] : Object.keys(meta.progs || {}).map(id => S.pg.programmes.find(p => p.id === id)).filter(p => p && p.published);
   const off = [];
   progs.forEach(p => {
     const docs = p.official.map(x => S.files.get(x)).filter(Boolean);

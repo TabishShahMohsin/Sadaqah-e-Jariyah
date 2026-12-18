@@ -1,0 +1,214 @@
+{
+ "id": "20261218-080504-math-syllabus",
+ "created": "2026-12-18T08:05:04+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "note": "AMS2622 and AMS2632: 2024-25 syllabi added; unit folders follow them; LP files from Jibraan moved from BSc Statistics OR to Discrete Structures Unit-4"
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2622_Numerical-Analysis-Transforms-Probability/Syllabus/AMS2622_Syllabus_2024-25.jpg",
+   "s": 111068,
+   "h": "dabedb2448a39465a74afbf42cab8adab622d68d1bd4d74071b3c20beedc1d1e",
+   "t": 1797581104,
+   "meta": {
+    "title": "AMS2622 syllabus 2024-25 (Department of Applied Mathematics, BOS 12.06.24)",
+    "summary": "Numerical Analysis, Transforms & Probability: 3 units (equations & interpolation; numerical differentiation, integration & ODEs; probability)",
+    "year": "2024-25",
+    "kind": "photo"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2632_Discrete-Structures/Syllabus/AMS2632_Syllabus_2024-25.jpg",
+   "s": 291594,
+   "h": "0644c0862a8814504b7ef0b4831dad2a1a75ebf41d09aec5edb617fa8fb30d57",
+   "t": 1797581104,
+   "meta": {
+    "title": "AMS2632 syllabus 2024-25 (Department of Applied Mathematics, BOS 12.06.24)",
+    "summary": "Discrete Structures: 4 units (algebraic structures; graph theory; combinatorics; linear programming)",
+    "year": "2024-25",
+    "kind": "photo"
+   }
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2622_Numerical-Analysis-Transforms-Probability/Unit-1/Class-Notes_Numerical-Differentiation_2021-22.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2622_Numerical-Analysis-Transforms-Probability/Unit-2/Class-Notes_Numerical-Differentiation_2021-22.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2622_Numerical-Analysis-Transforms-Probability/Unit-3/Notes_Unit-3.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2622_Numerical-Analysis-Transforms-Probability/Unit-2/Notes_Numerical-Solution-of-ODE.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2622_Numerical-Analysis-Transforms-Probability/Unit-3/Class-Notes_Unit-3_2021-22.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2622_Numerical-Analysis-Transforms-Probability/Unit-2/Class-Notes_ODE_2021-22.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2622_Numerical-Analysis-Transforms-Probability/Unit-2/Class-Notes_ODE_2021-22.pdf",
+   "meta": {
+    "title": "Class notes · Numerical solution of ordinary differential equations"
+   }
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2622_Numerical-Analysis-Transforms-Probability/Unit-3/Class-Notes_Unit-3-Eulers-Method_2021-22.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2622_Numerical-Analysis-Transforms-Probability/Unit-2/Class-Notes_Eulers-Method_2021-22.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2622_Numerical-Analysis-Transforms-Probability/Unit-2/Class-Notes_Eulers-Method_2021-22.pdf",
+   "meta": {
+    "title": "Class notes · Euler's method"
+   }
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2622_Numerical-Analysis-Transforms-Probability/Unit-3/Class-Notes_Unit-3_ODE-Finite-Difference-Method.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2622_Numerical-Analysis-Transforms-Probability/Unit-2/Class-Notes_ODE-Finite-Difference-Method.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2622_Numerical-Analysis-Transforms-Probability/Unit-2/Class-Notes_ODE-Finite-Difference-Method.pdf",
+   "meta": {
+    "title": "Class notes · Numerical solution of ODEs by the finite difference method"
+   }
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2622_Numerical-Analysis-Transforms-Probability/Unit-3/Class-Notes_Unit-3_Runge-Kutta-Fourth-Order.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2622_Numerical-Analysis-Transforms-Probability/Unit-2/Class-Notes_Runge-Kutta-Fourth-Order.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2622_Numerical-Analysis-Transforms-Probability/Unit-2/Class-Notes_Runge-Kutta-Fourth-Order.pdf",
+   "meta": {
+    "title": "Class notes · Runge-Kutta method of fourth order"
+   }
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2622_Numerical-Analysis-Transforms-Probability/Unit-3/Class-Notes_Unit-3_Runge-Kutta-Simultaneous-Equations.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2622_Numerical-Analysis-Transforms-Probability/Unit-2/Class-Notes_Runge-Kutta-Simultaneous-Equations.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2622_Numerical-Analysis-Transforms-Probability/Unit-2/Class-Notes_Runge-Kutta-Simultaneous-Equations.pdf",
+   "meta": {
+    "title": "Class notes · Runge-Kutta method for simultaneous first-order equations"
+   }
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2632_Discrete-Structures/Unit-2/Notes_Unit-2.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2632_Discrete-Structures/Unit-3/Notes_Combinatorics.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2632_Discrete-Structures/Unit-3/Notes_Unit-3.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2632_Discrete-Structures/Unit-2/Notes_Graph-Theory.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2632_Discrete-Structures/Unit-1/Z_Exercise_Telescoping-Induction-2025-26.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2632_Discrete-Structures/Unit-3/Z_Exercise_Telescoping-Induction-2025-26.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BSc-Statistics/Sem5/STBSMJ5002_Operations-Research/Unit-1/Lecture-Slides_Simplex-Method.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2632_Discrete-Structures/Unit-4/Lecture-Slides_Simplex-Method.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BSc-Statistics/Sem5/STBSMJ5002_Operations-Research/Unit-2/Lecture-13_Dual-Simplex-Method.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2632_Discrete-Structures/Unit-4/Lecture-Slides_Dual-Simplex-Method.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BSc-Statistics/Sem5/STBSMJ5002_Operations-Research/Unit-2/Notes_Duality_2025-26.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2632_Discrete-Structures/Unit-4/Notes_Duality_2025-26.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2622_Numerical-Analysis-Transforms-Probability/Unit-4/Class-Notes_Unit-4_Addition-and-Conditional-Probability.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2622_Numerical-Analysis-Transforms-Probability/Unit-3/Class-Notes_Addition-and-Conditional-Probability.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2622_Numerical-Analysis-Transforms-Probability/Unit-3/Class-Notes_Addition-and-Conditional-Probability.pdf",
+   "meta": {
+    "title": "Class notes · Addition Theorem and Conditional Probability"
+   }
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2622_Numerical-Analysis-Transforms-Probability/Unit-4/Class-Notes_Unit-4_Bayes-Theorem.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2622_Numerical-Analysis-Transforms-Probability/Unit-3/Class-Notes_Bayes-Theorem.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2622_Numerical-Analysis-Transforms-Probability/Unit-3/Class-Notes_Bayes-Theorem.pdf",
+   "meta": {
+    "title": "Class notes · Bayes' Theorem"
+   }
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2622_Numerical-Analysis-Transforms-Probability/Unit-4/Class-Notes_Unit-4_Binomial-Distribution.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2622_Numerical-Analysis-Transforms-Probability/Unit-3/Class-Notes_Binomial-Distribution.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2622_Numerical-Analysis-Transforms-Probability/Unit-3/Class-Notes_Binomial-Distribution.pdf",
+   "meta": {
+    "title": "Class notes · Binomial Distribution"
+   }
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2622_Numerical-Analysis-Transforms-Probability/Unit-4/Class-Notes_Unit-4_Normal-Distribution.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2622_Numerical-Analysis-Transforms-Probability/Unit-3/Class-Notes_Normal-Distribution.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2622_Numerical-Analysis-Transforms-Probability/Unit-3/Class-Notes_Normal-Distribution.pdf",
+   "meta": {
+    "title": "Class notes · Normal Distribution"
+   }
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2622_Numerical-Analysis-Transforms-Probability/Unit-4/Class-Notes_Unit-4_Probability-Basics.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2622_Numerical-Analysis-Transforms-Probability/Unit-3/Class-Notes_Probability-Basics.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2622_Numerical-Analysis-Transforms-Probability/Unit-3/Class-Notes_Probability-Basics.pdf",
+   "meta": {
+    "title": "Class notes · Probability: Experiments, Sample Space and Events"
+   }
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2622_Numerical-Analysis-Transforms-Probability/Unit-4/Class-Notes_Unit-4_Probability-Problems.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2622_Numerical-Analysis-Transforms-Probability/Unit-3/Class-Notes_Probability-Problems.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2622_Numerical-Analysis-Transforms-Probability/Unit-3/Class-Notes_Probability-Problems.pdf",
+   "meta": {
+    "title": "Class notes · Solved Probability Problems"
+   }
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2622_Numerical-Analysis-Transforms-Probability/Unit-4/Notes_Unit-4.pdf",
+   "to": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2622_Numerical-Analysis-Transforms-Probability/Unit-3/Notes_Probability.pdf"
+  }
+ ]
+}
