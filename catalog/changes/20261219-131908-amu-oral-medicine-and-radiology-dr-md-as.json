@@ -1,0 +1,57 @@
+{
+ "id": "20261219-131908-amu-oral-medicine-and-radiology-dr-md-as",
+ "created": "2026-12-19T13:19:08+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Md Asadullah",
+  "note": "Study material that Dr. Md Asadullah (Department of Oral Medicine and Radiology, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/125797676_10061115.pptx, https://api.amu.ac.in/storage/file/study_material/13592598_10061115.ppt, https://api.amu.ac.in/storage/file/study_material/144919038_10061115.pptx). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: BDS Bachelor of Dental Surgery (Dr. Ziauddin Ahmad Dental College) (programme id bds, folder Faculty-of-Medicine/BDS, 4 semesters). This is a department of Dr. Ziauddin Ahmad Dental College (Faculty of Medicine). The site has the BDS programme (Faculty-of-Medicine/BDS/Prof-1 … Prof-4: I, II, III and Final BDS), with courses numbered BDS-NN by subject because AMU publishes no BDS codes; each course lists named units (topics): put a file in the unit of its topic. Dental Anatomy material goes to BDS-13, Dental Materials to BDS-23, pre-clinical lab work to BDS-24 / BDS-25. Material for MDS (postgraduate) students, and the Diploma in Dental Mechanics, are not on the site: decide review for those. Published papers, case reports, theses and the teacher's own research are rejected; marks, attendance, rosters, duty lists, timetables and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/BDS/Prof-4/BDS-44_Oral-Medicine-and-Radiology/Unit-4/Lecture-Slides_Computed-Tomography.pdf",
+   "s": 346234,
+   "h": "ecdf633d5f7e35c8be0e82c1c84151de730802a3d8721515e5fcae1a6e6f4b2e",
+   "t": 1797686348,
+   "meta": {
+    "professor": "Md. Asadullah",
+    "credit": "Dr. Md Asadullah"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/BDS/Prof-4/BDS-44_Oral-Medicine-and-Radiology/Unit-4/Lecture-Slides_Extra-Oral-Radiography.pdf",
+   "s": 7420171,
+   "h": "26a05cd959161fda8e25b79b6de5f0e90d40c643ad51b4aa9fb741f3078ac83e",
+   "t": 1797686348,
+   "meta": {
+    "professor": "Md. Asadullah",
+    "credit": "Dr. Md Asadullah"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/BDS/Prof-4/BDS-44_Oral-Medicine-and-Radiology/Unit-4/Lecture-Slides_Intraoral-Radiography.pdf",
+   "s": 3693694,
+   "h": "cf276a379a68c69dc72cb659c8ca70e0ac233bdebbb634751afb6f2ce9367451",
+   "t": 1797686348,
+   "meta": {
+    "professor": "Md. Asadullah",
+    "credit": "Dr. Md Asadullah"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/BDS/Prof-4/BDS-44_Oral-Medicine-and-Radiology/Unit-4/Lecture-Slides_Radiation-Biology.pdf",
+   "s": 11289794,
+   "h": "f85db18128e535129a37fbd76f56abee7f01e06d0c60f4c483fe2c1e7218ba4b",
+   "t": 1797686348,
+   "meta": {
+    "professor": "Md. Asadullah",
+    "credit": "Dr. Md Asadullah"
+   }
+  }
+ ]
+}

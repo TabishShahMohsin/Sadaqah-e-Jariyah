@@ -1,0 +1,81 @@
+{
+ "id": "20261219-132408-amu-community-medicine-prof-uzma-eram-re",
+ "created": "2026-12-19T13:24:08+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Prof. Uzma Eram",
+  "note": "Study material that Prof. Uzma Eram (Department of Community Medicine, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/100000796.pdf, https://api.amu.ac.in/storage/file/study_material/100015250.pptx, https://api.amu.ac.in/storage/file/study_material/100015211.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: MBBS Bachelor of Medicine and Bachelor of Surgery (JNMC) (programme id mbbs, folder Faculty-of-Medicine/MBBS, 4 semesters); BDS Bachelor of Dental Surgery (Dr. Ziauddin Ahmad Dental College) (programme id bds, folder Faculty-of-Medicine/BDS, 4 semesters). This is a department of Jawaharlal Nehru Medical College (Faculty of Medicine). The site has the MBBS programme (Faculty-of-Medicine/MBBS/Prof-1 … Prof-4). Under the CBME scheme psychiatry, dermatology, respiratory medicine and radiodiagnosis material for MBBS students goes to General Medicine, and anaesthesiology to General Surgery (orthopaedics has its own course). Material for MBBS students goes to the MBBS course of its subject, in the unit or Complete-Notes. Community Medicine, Ophthalmology and ENT have no MBBS course on the site yet, and nothing for MD/MS, B.Sc. Paramedical or nursing students is on the site: decide review for those (do not invent a course). Material for BDS students goes to the BDS programme's course of that subject (Faculty-of-Medicine/BDS/Prof-N/BDS-NN_...). Published papers, case reports, theses and the teacher's own research are rejected; marks, attendance, rosters, duty lists, timetables and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4101-MBBD4102_General-Medicine/Unit-1/Lecture-Slides_Hypertension_2020-21.pdf",
+   "s": 1259452,
+   "h": "91b58c0225d03b7c0fac32e178d3c2c20c6c6bb6728325333041b37bfb2d7a84",
+   "t": 1797686648,
+   "meta": {
+    "professor": "Uzma Eram",
+    "year": "2020-21",
+    "credit": "Prof. Uzma Eram"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4101-MBBD4102_General-Medicine/Unit-8/Lecture-Slides_Influenza-Part-2.pdf",
+   "s": 5439842,
+   "h": "e9bf979bf4a4b0ba7b205218c285dd21b789ee20b8ee8175c736a82d0b6e3fbd",
+   "t": 1797686648,
+   "meta": {
+    "professor": "Uzma Eram",
+    "credit": "Prof. Uzma Eram"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4101-MBBD4102_General-Medicine/Unit-8/Lecture-Slides_Influenza.pdf",
+   "s": 2111616,
+   "h": "b144051a6c3e4582c7e21616ec64ff8a956dd1e9537c1293b7a096ad27302db7",
+   "t": 1797686648,
+   "meta": {
+    "professor": "Uzma Eram",
+    "credit": "Prof. Uzma Eram"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4101-MBBD4102_General-Medicine/Unit-8/Lecture-Slides_Investigation-of-an-Epidemic-Food-Borne-Disease.pdf",
+   "s": 2572579,
+   "h": "42a97b0024de35ba6e1a7becc4b507864268b72832bb7d58627c38f181858278",
+   "t": 1797686648,
+   "meta": {
+    "professor": "Yasir Alvi",
+    "credit": "Prof. Uzma Eram"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4101-MBBD4102_General-Medicine/Unit-8/Lecture-Slides_Japanese-Encephalitis.pdf",
+   "s": 445274,
+   "h": "94d34fbc927b2bdb051af791924476b219de6cff8673b8fc1b880502cf19d4bb",
+   "t": 1797686648,
+   "meta": {
+    "professor": "Uzma Eram",
+    "credit": "Prof. Uzma Eram"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4101-MBBD4102_General-Medicine/Unit-11/Lecture-Slides_Sexually-Transmitted-Diseases-Revision_2020-21.pdf",
+   "s": 1962935,
+   "h": "0ffea27fb8d569379f93a40325d7e740f4cd1f312a6b97123f040e1d28eba414",
+   "t": 1797686648,
+   "meta": {
+    "professor": "Uzma Eram",
+    "year": "2020-21",
+    "credit": "Prof. Uzma Eram"
+   }
+  }
+ ]
+}

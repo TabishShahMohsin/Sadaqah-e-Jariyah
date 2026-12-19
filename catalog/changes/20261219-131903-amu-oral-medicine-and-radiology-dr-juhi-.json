@@ -1,0 +1,68 @@
+{
+ "id": "20261219-131903-amu-oral-medicine-and-radiology-dr-juhi-",
+ "created": "2026-12-19T13:19:03+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Juhi Gupta",
+  "note": "Study material that Dr. Juhi Gupta (Department of Oral Medicine and Radiology, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/1367827780_10061116.pdf, https://api.amu.ac.in/storage/file/study_material/1151294337_10061116.pdf, https://api.amu.ac.in/storage/file/study_material/128246444_10061116.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: BDS Bachelor of Dental Surgery (Dr. Ziauddin Ahmad Dental College) (programme id bds, folder Faculty-of-Medicine/BDS, 4 semesters). This is a department of Dr. Ziauddin Ahmad Dental College (Faculty of Medicine). The site has the BDS programme (Faculty-of-Medicine/BDS/Prof-1 … Prof-4: I, II, III and Final BDS), with courses numbered BDS-NN by subject because AMU publishes no BDS codes; each course lists named units (topics): put a file in the unit of its topic. Dental Anatomy material goes to BDS-13, Dental Materials to BDS-23, pre-clinical lab work to BDS-24 / BDS-25. Material for MDS (postgraduate) students, and the Diploma in Dental Mechanics, are not on the site: decide review for those. Published papers, case reports, theses and the teacher's own research are rejected; marks, attendance, rosters, duty lists, timetables and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/BDS/Prof-3/BDS-33_Oral-Pathology-and-Oral-Microbiology/Unit-6/Lecture-Slides_Age-Estimation-in-Forensic-Odontology.pdf",
+   "s": 2786506,
+   "h": "13cdc645c117905c87fef40afafd4725c93c3a8a5f4327514da19fb7b0bacfc3",
+   "t": 1797686343,
+   "meta": {
+    "professor": "Juhi Gupta",
+    "credit": "Dr. Juhi Gupta"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/BDS/Prof-4/BDS-44_Oral-Medicine-and-Radiology/Unit-2/Lecture-Slides_Radiotherapy-in-Oral-Cancer-and-its-Complications.pdf",
+   "s": 1757909,
+   "h": "73f3d1e4803da16b46d6abc353b4ac180c2e1a9fb9b83dd6069c865f601d91ce",
+   "t": 1797686343,
+   "meta": {
+    "professor": "Juhi Gupta",
+    "credit": "Dr. Juhi Gupta"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/BDS/Prof-3/BDS-33_Oral-Pathology-and-Oral-Microbiology/Unit-6/Lecture-Slides_Sex-Determination-in-Forensic-Odontology.pdf",
+   "s": 2828615,
+   "h": "39e75e8cbfe96266e4e5e77c2758f75495ec83ca62ae9e53435afed6e531fb75",
+   "t": 1797686343,
+   "meta": {
+    "professor": "Juhi Gupta",
+    "credit": "Dr. Juhi Gupta"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/BDS/Prof-3/BDS-33_Oral-Pathology-and-Oral-Microbiology/Unit-6/Lecture-Slides_Forensic-Odontology.pdf",
+   "s": 1554379,
+   "h": "82d6f49afcf0fd2d1d639e75e8746989de4140a3cf2e043fd6a9914afc954eb8",
+   "t": 1797686343,
+   "meta": {
+    "professor": "Juhi Gupta",
+    "credit": "Dr. Juhi Gupta"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/BDS/Prof-4/BDS-44_Oral-Medicine-and-Radiology/Unit-1/Lecture-Slides_Investigations-in-Dentistry.pdf",
+   "s": 1188988,
+   "h": "46c0b523ed7a9bbed1dd74b22bb4add7a14842993d3cd265e06c160a7fb4b06d",
+   "t": 1797686343,
+   "meta": {
+    "professor": "Juhi Gupta",
+    "credit": "Dr. Juhi Gupta"
+   }
+  }
+ ]
+}

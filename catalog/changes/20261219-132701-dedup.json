@@ -1,0 +1,87 @@
+{
+ "id": "20261219-132701-dedup",
+ "created": "2026-12-19T13:27:01+00:00",
+ "source": {
+  "kind": "dedup",
+  "by": "maintainer",
+  "note": "duplicates within a course after the Engineering faculty scrape, merged with tools/dupes.py"
+ },
+ "ops": [
+  {
+   "op": "meta",
+   "p": "Faculty-of-Medicine/BDS/Prof-2/BDS-23_Dental-Materials/Complete-Notes/Lecture-Slides_Dental-Waxes.pdf",
+   "meta": {
+    "year": "2019-20",
+    "aka": [
+     "Faculty-of-Medicine/BDS/Prof-2/BDS-23_Dental-Materials/Unit-5/Lecture-Slides_Dental-Waxes_2019-20.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Medicine/BDS/Prof-2/BDS-23_Dental-Materials/Unit-5/Lecture-Slides_Dental-Waxes_2019-20.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Medicine/BDS/Prof-2/BDS-23_Dental-Materials/Complete-Notes/Lecture-Slides_Dental-Waxes.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Medicine/BDS/Prof-2/BDS-23_Dental-Materials/Unit-2/Lecture-Slides_Impression-Materials.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Medicine/BDS/Prof-2/BDS-23_Dental-Materials/Unit-2/Lecture-Slides_Impression-Materials_2019-20.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Medicine/BDS/Prof-2/BDS-23_Dental-Materials/Unit-2/Lecture-Slides_Impression-Materials_2019-20.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Medicine/BDS/Prof-2/BDS-23_Dental-Materials/Unit-2/Lecture-Slides_Impression-Materials.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Medicine/BDS/Prof-2/BDS-23_Dental-Materials/Unit-4/Lecture-Slides_Dental-Amalgam.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Medicine/BDS/Prof-2/BDS-23_Dental-Materials/Unit-4/Lecture-Slides_Dental-Amalgam_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Medicine/BDS/Prof-2/BDS-23_Dental-Materials/Unit-4/Lecture-Slides_Dental-Amalgam_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Medicine/BDS/Prof-2/BDS-23_Dental-Materials/Unit-4/Lecture-Slides_Dental-Amalgam.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Medicine/BDS/Prof-4/BDS-41_Public-Health-Dentistry/Unit-1/Lecture-Slides_Epidemiology-of-Dental-Caries.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Medicine/BDS/Prof-4/BDS-41_Public-Health-Dentistry/Unit-1/Lecture-Slides_Epidemiology-of-Dental-Caries_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Medicine/BDS/Prof-4/BDS-41_Public-Health-Dentistry/Unit-1/Lecture-Slides_Epidemiology-of-Dental-Caries_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Medicine/BDS/Prof-4/BDS-41_Public-Health-Dentistry/Unit-1/Lecture-Slides_Epidemiology-of-Dental-Caries.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Medicine/BDS/Prof-4/BDS-41_Public-Health-Dentistry/Unit-6/Lecture-Slides_Consumer-Protection-Act-and-Medical-Profession.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Medicine/BDS/Prof-4/BDS-41_Public-Health-Dentistry/Unit-6/Lecture-Slides_Consumer-Protection-Act-and-Medical-Profession_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Medicine/BDS/Prof-4/BDS-41_Public-Health-Dentistry/Unit-6/Lecture-Slides_Consumer-Protection-Act-and-Medical-Profession_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Medicine/BDS/Prof-4/BDS-41_Public-Health-Dentistry/Unit-6/Lecture-Slides_Consumer-Protection-Act-and-Medical-Profession.pdf"
+  }
+ ]
+}

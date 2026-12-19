@@ -1,0 +1,91 @@
+{
+ "id": "20261219-131914-amu-oral-medicine-and-radiology-prof-ans",
+ "created": "2026-12-19T13:19:14+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Prof. Anshul Aggarwal",
+  "note": "Study material that Prof. Anshul Aggarwal (Department of Oral Medicine and Radiology, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/658226897_10055301.pptx, https://api.amu.ac.in/storage/file/study_material/1308211873_10055301.pptx, https://api.amu.ac.in/storage/file/study_material/37918703_10055301.pptx). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: BDS Bachelor of Dental Surgery (Dr. Ziauddin Ahmad Dental College) (programme id bds, folder Faculty-of-Medicine/BDS, 4 semesters). This is a department of Dr. Ziauddin Ahmad Dental College (Faculty of Medicine). The site has the BDS programme (Faculty-of-Medicine/BDS/Prof-1 … Prof-4: I, II, III and Final BDS), with courses numbered BDS-NN by subject because AMU publishes no BDS codes; each course lists named units (topics): put a file in the unit of its topic. Dental Anatomy material goes to BDS-13, Dental Materials to BDS-23, pre-clinical lab work to BDS-24 / BDS-25. Material for MDS (postgraduate) students, and the Diploma in Dental Mechanics, are not on the site: decide review for those. Published papers, case reports, theses and the teacher's own research are rejected; marks, attendance, rosters, duty lists, timetables and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/BDS/Prof-4/BDS-44_Oral-Medicine-and-Radiology/Unit-4/Lecture-Slides_Digital-Radiology.pdf",
+   "s": 712524,
+   "h": "0c1d29551d4f02765cb73d7c4375676c6a68d8cf6590b7df4fbbfe314c067582",
+   "t": 1797686354,
+   "meta": {
+    "professor": "Anshul Aggarwal",
+    "credit": "Prof. Anshul Aggarwal"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/BDS/Prof-2/BDS-22_General-and-Dental-Pharmacology-and-Therapeutics/Unit-5/Lecture-Slides_Drugs-Used-in-Dentistry.pdf",
+   "s": 2037243,
+   "h": "775dd36f6bd4576d1fca2b8aa330f9c8efcc92475307cdf3adc1102970f02e9e",
+   "t": 1797686354,
+   "meta": {
+    "author": "Firas Kassab",
+    "professor": "Anshul Aggarwal",
+    "credit": "Prof. Anshul Aggarwal"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/BDS/Prof-4/BDS-44_Oral-Medicine-and-Radiology/Unit-4/Lecture-Slides_Intraoral-Radiography_2.pdf",
+   "s": 3723190,
+   "h": "84085ac66bdf1a11a384112737bc9efe7ac2e42f40414cb2dbd959db80340bc7",
+   "t": 1797686354,
+   "meta": {
+    "professor": "Anshul Aggarwal",
+    "credit": "Prof. Anshul Aggarwal"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/BDS/Prof-4/BDS-44_Oral-Medicine-and-Radiology/Unit-4/Lecture-Slides_TMJ-Radiography.pdf",
+   "s": 4168744,
+   "h": "1a52fb7d177fc90ec6f8cfa3f89dee42760748f3fd7ab578d2a9a89947aa8a49",
+   "t": 1797686354,
+   "meta": {
+    "professor": "Anshul Aggarwal",
+    "credit": "Prof. Anshul Aggarwal"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/BDS/Prof-4/BDS-44_Oral-Medicine-and-Radiology/Unit-4/Lecture-Slides_OPG-Guide.pdf",
+   "s": 6944315,
+   "h": "8986ab3a268c0e62956dbb0249fcefd0d935d5f64e6c7b49e1ca591ce5f98597",
+   "t": 1797686354,
+   "meta": {
+    "professor": "Anshul Aggarwal",
+    "credit": "Prof. Anshul Aggarwal"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/BDS/Prof-4/BDS-44_Oral-Medicine-and-Radiology/Unit-4/Lecture-Slides_Extraoral-Techniques.pdf",
+   "s": 420170,
+   "h": "01a689ce1d8798f5455f1706bbc01e61958130bb68b05e0f2995aeda53cfd384",
+   "t": 1797686354,
+   "meta": {
+    "professor": "Anshul Aggarwal",
+    "credit": "Prof. Anshul Aggarwal"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/BDS/Prof-4/BDS-44_Oral-Medicine-and-Radiology/Unit-4/Lecture-Slides_Radiation-Protection.pdf",
+   "s": 235285,
+   "h": "c89ec03ea268ad30cc3a6bf9b95df1f804454197899bca5bb3207fa37efeb0b3",
+   "t": 1797686354,
+   "meta": {
+    "professor": "Anshul Aggarwal",
+    "credit": "Prof. Anshul Aggarwal"
+   }
+  }
+ ]
+}

@@ -145,13 +145,24 @@ MEDICAL = {"Anatomy", "Physiology", "Bio-chemistry (JNMC)", "Pharmacology", "Pat
            "Cardiothoracic Surgery", "Plastic Surgery", "Paediatric Surgery", "Community Medicine", "Ophthalmology",
            "OTO-Rhino-Laryngology (E.N.T.)"}
 for _d in MEDICAL:
-    DEPT_PROGS[_d] = ["mbbs"]
+    DEPT_PROGS[_d] = ["mbbs", "bds"]
+DENTAL = {"Prosthodontics-Dental Material", "Public Health Dentistry", "Orthodontics and Dentofacial Orthopedics and Dental Anatomy",
+          "Periodontology", "Oral & Maxillofacial Surgery", "Oral Pathology and Microbiology", "Conservative Dentistry & Endodontics",
+          "Paediatrics & Preventive Dentistry", "Oral Medicine and Radiology"}
+for _d in DENTAL:
+    DEPT_PROGS[_d] = ["bds"]
+DENT_NOTE = ("This is a department of Dr. Ziauddin Ahmad Dental College (Faculty of Medicine). The site has the BDS programme "
+             "(Faculty-of-Medicine/BDS/Prof-1 … Prof-4: I, II, III and Final BDS), with courses numbered BDS-NN by subject because AMU "
+             "publishes no BDS codes; each course lists named units (topics): put a file in the unit of its topic. Dental Anatomy "
+             "material goes to BDS-13, Dental Materials to BDS-23, pre-clinical lab work to BDS-24 / BDS-25. Material for MDS "
+             "(postgraduate) students, and the Diploma in Dental Mechanics, are not on the site: decide review for those. ")
 MED_NOTE = ("This is a department of Jawaharlal Nehru Medical College (Faculty of Medicine). The site has the MBBS programme "
             "(Faculty-of-Medicine/MBBS/Prof-1 … Prof-4). Under the CBME scheme psychiatry, dermatology, respiratory medicine and "
             "radiodiagnosis material for MBBS students goes to General Medicine, and anaesthesiology to General Surgery "
             "(orthopaedics has its own course). Material for MBBS students goes to the MBBS course of its subject, in the unit "
             "or Complete-Notes. Community Medicine, Ophthalmology and ENT have no MBBS course on the site yet, and nothing for "
-            "BDS, MD/MS, B.Sc. Paramedical or nursing students is on the site: decide review for those (do not invent a course). ")
+            "MD/MS, B.Sc. Paramedical or nursing students is on the site: decide review for those (do not invent a course). Material "
+            "for BDS students goes to the BDS programme's course of that subject (Faculty-of-Medicine/BDS/Prof-N/BDS-NN_...). ")
 POLYTECHNIC = {d for d in DEPT_PROGS if "Section" in d or d == "Leather and Footwear Technology"}
 POLY_NOTE = ("This is a section of AMU's University Polytechnic (or Women's Polytechnic): it teaches the three-year Diploma in "
              "Engineering, whose courses are under Faculty-of-Engineering-and-Technology/Diploma/<Branch>/Sem<n>/ (shared science and "
@@ -230,6 +241,10 @@ def dept_context(dept):
         old_pg = "Only today's schemes are on the site. " + SS_OLD + " "
     if dept.startswith("Law"):
         old_pg = "Only today's schemes are on the site. " + LAW_OLD + " "
+    if dept in DENTAL:
+        return ("THIS DEPARTMENT'S PROGRAMMES ON THE SITE: " + (lines or "none") + ". " + DENT_NOTE +
+                "Published papers, case reports, theses and the teacher's own research are rejected; marks, attendance, "
+                "rosters, duty lists, timetables and lists of students are rejected.")
     if dept in MEDICAL:
         return ("THIS DEPARTMENT'S PROGRAMMES ON THE SITE: " + (lines or "none") + ". " + MED_NOTE +
                 "Published papers, case reports, theses and the teacher's own research are rejected; marks, attendance, "

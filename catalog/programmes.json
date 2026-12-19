@@ -106,7 +106,8 @@
   "Womens-Communication-Engineering": "Communication Engineering (Women's Polytechnic)",
   "Womens-Secretarial-Practice": "Secretarial Practice (Women's Polytechnic)",
   "Womens-Costume-Design-Garment-Technology": "Costume Design & Garment Technology (Women's Polytechnic)",
-  "Womens-Interior-Decoration": "Interior Decoration (Women's Polytechnic)"
+  "Womens-Interior-Decoration": "Interior Decoration (Women's Polytechnic)",
+  "BDS": "BDS"
  },
  "programmes": [
   {
@@ -22281,6 +22282,104 @@
    "official": [],
    "published": true,
    "note": "Course list from the Women's Polytechnic's 2024-25 registration cards (odd semesters) and the teachers' course codes; even semesters are incomplete."
+  },
+  {
+   "id": "bds",
+   "degree": "BDS",
+   "name": "Bachelor of Dental Surgery (Dr. Ziauddin Ahmad Dental College)",
+   "short": "BDS",
+   "branch": "Faculty-of-Medicine/BDS",
+   "semesters": {
+    "1": [
+     {
+      "p": "Faculty-of-Medicine/BDS/Prof-1/BDS-11_General-Human-Anatomy-including-Embryology-and-Histology",
+      "c": "BDS-11"
+     },
+     {
+      "p": "Faculty-of-Medicine/BDS/Prof-1/BDS-12_General-Human-Physiology-and-Biochemistry",
+      "c": "BDS-12"
+     },
+     {
+      "p": "Faculty-of-Medicine/BDS/Prof-1/BDS-13_Dental-Anatomy-Embryology-and-Oral-Histology",
+      "c": "BDS-13"
+     }
+    ],
+    "2": [
+     {
+      "p": "Faculty-of-Medicine/BDS/Prof-2/BDS-21_General-Pathology-and-Microbiology",
+      "c": "BDS-21"
+     },
+     {
+      "p": "Faculty-of-Medicine/BDS/Prof-2/BDS-22_General-and-Dental-Pharmacology-and-Therapeutics",
+      "c": "BDS-22"
+     },
+     {
+      "p": "Faculty-of-Medicine/BDS/Prof-2/BDS-23_Dental-Materials",
+      "c": "BDS-23"
+     },
+     {
+      "p": "Faculty-of-Medicine/BDS/Prof-2/BDS-24_Pre-clinical-Conservative-Dentistry",
+      "c": "BDS-24"
+     },
+     {
+      "p": "Faculty-of-Medicine/BDS/Prof-2/BDS-25_Pre-clinical-Prosthodontics-and-Crown-and-Bridge",
+      "c": "BDS-25"
+     }
+    ],
+    "3": [
+     {
+      "p": "Faculty-of-Medicine/BDS/Prof-3/BDS-31_General-Medicine",
+      "c": "BDS-31"
+     },
+     {
+      "p": "Faculty-of-Medicine/BDS/Prof-3/BDS-32_General-Surgery",
+      "c": "BDS-32"
+     },
+     {
+      "p": "Faculty-of-Medicine/BDS/Prof-3/BDS-33_Oral-Pathology-and-Oral-Microbiology",
+      "c": "BDS-33"
+     }
+    ],
+    "4": [
+     {
+      "p": "Faculty-of-Medicine/BDS/Prof-4/BDS-41_Public-Health-Dentistry",
+      "c": "BDS-41"
+     },
+     {
+      "p": "Faculty-of-Medicine/BDS/Prof-4/BDS-42_Periodontology",
+      "c": "BDS-42"
+     },
+     {
+      "p": "Faculty-of-Medicine/BDS/Prof-4/BDS-43_Orthodontics-and-Dentofacial-Orthopaedics",
+      "c": "BDS-43"
+     },
+     {
+      "p": "Faculty-of-Medicine/BDS/Prof-4/BDS-44_Oral-Medicine-and-Radiology",
+      "c": "BDS-44"
+     },
+     {
+      "p": "Faculty-of-Medicine/BDS/Prof-4/BDS-45_Paediatric-and-Preventive-Dentistry",
+      "c": "BDS-45"
+     },
+     {
+      "p": "Faculty-of-Medicine/BDS/Prof-4/BDS-46_Conservative-Dentistry-and-Endodontics",
+      "c": "BDS-46"
+     },
+     {
+      "p": "Faculty-of-Medicine/BDS/Prof-4/BDS-47_Oral-and-Maxillofacial-Surgery",
+      "c": "BDS-47"
+     },
+     {
+      "p": "Faculty-of-Medicine/BDS/Prof-4/BDS-48_Prosthodontics-and-Crown-and-Bridge",
+      "c": "BDS-48"
+     }
+    ]
+   },
+   "official": [
+    "Faculty-of-Medicine/BDS/_Curriculum/Official/BDS_DCI-Course-Regulations-2007.pdf"
+   ],
+   "published": true,
+   "note": "Dr. Ziauddin Ahmad Dental College, Faculty of Medicine, AMU. Subjects and the year each is examined follow the Dental Council of India BDS Course Regulations 2007, which AMU publishes as its BDS curriculum. AMU publishes no BDS course codes, so courses are numbered BDS-<year><subject>; 3rd and 4th year here are the III and Final BDS examinations."
   }
  ],
  "courses": {
@@ -88268,6 +88367,416 @@
     ]
    },
    "kind": "lab"
+  },
+  "Faculty-of-Medicine/BDS/Prof-1/BDS-11_General-Human-Anatomy-including-Embryology-and-Histology": {
+   "title": "General Human Anatomy including Embryology and Histology",
+   "codes": [],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bds": [
+     1
+    ]
+   },
+   "kind": "core",
+   "units": {
+    "1": "General Anatomy",
+    "2": "Head and Neck",
+    "3": "Thorax and Abdomen",
+    "4": "Neuroanatomy",
+    "5": "Histology",
+    "6": "Embryology"
+   },
+   "sections": {
+    "Books-and-Resources": "Spotters, Slides & Books",
+    "Complete-Notes": "Whole-Subject Notes"
+   }
+  },
+  "Faculty-of-Medicine/BDS/Prof-1/BDS-12_General-Human-Physiology-and-Biochemistry": {
+   "title": "General Human Physiology and Biochemistry",
+   "codes": [],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bds": [
+     1
+    ]
+   },
+   "kind": "core",
+   "units": {
+    "1": "General Physiology and Blood",
+    "2": "Nerve and Muscle",
+    "3": "Cardiovascular and Respiratory",
+    "4": "Gastrointestinal System",
+    "5": "Kidney and Endocrine",
+    "6": "Nervous System and Special Senses",
+    "7": "Biochemistry and Nutrition"
+   },
+   "sections": {
+    "Books-and-Resources": "Spotters, Slides & Books",
+    "Complete-Notes": "Whole-Subject Notes"
+   }
+  },
+  "Faculty-of-Medicine/BDS/Prof-1/BDS-13_Dental-Anatomy-Embryology-and-Oral-Histology": {
+   "title": "Dental Anatomy, Embryology and Oral Histology",
+   "codes": [],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bds": [
+     1
+    ]
+   },
+   "kind": "core",
+   "units": {
+    "1": "Tooth Morphology",
+    "2": "Oral Embryology",
+    "3": "Oral Histology",
+    "4": "Occlusion"
+   },
+   "sections": {
+    "Books-and-Resources": "Spotters, Slides & Books",
+    "Complete-Notes": "Whole-Subject Notes"
+   }
+  },
+  "Faculty-of-Medicine/BDS/Prof-2/BDS-21_General-Pathology-and-Microbiology": {
+   "title": "General Pathology and Microbiology",
+   "codes": [],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bds": [
+     2
+    ]
+   },
+   "kind": "core",
+   "units": {
+    "1": "General Pathology",
+    "2": "Systemic Pathology",
+    "3": "General Microbiology and Immunology",
+    "4": "Systemic Microbiology"
+   },
+   "sections": {
+    "Books-and-Resources": "Spotters, Slides & Books",
+    "Complete-Notes": "Whole-Subject Notes"
+   }
+  },
+  "Faculty-of-Medicine/BDS/Prof-2/BDS-22_General-and-Dental-Pharmacology-and-Therapeutics": {
+   "title": "General and Dental Pharmacology and Therapeutics",
+   "codes": [],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bds": [
+     2
+    ]
+   },
+   "kind": "core",
+   "units": {
+    "1": "General Pharmacology",
+    "2": "ANS and Cardiovascular Drugs",
+    "3": "CNS Drugs",
+    "4": "Chemotherapy",
+    "5": "Dental Pharmacology"
+   },
+   "sections": {
+    "Books-and-Resources": "Spotters, Slides & Books",
+    "Complete-Notes": "Whole-Subject Notes"
+   }
+  },
+  "Faculty-of-Medicine/BDS/Prof-2/BDS-23_Dental-Materials": {
+   "title": "Dental Materials",
+   "codes": [],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bds": [
+     2
+    ]
+   },
+   "kind": "core",
+   "units": {
+    "1": "Properties of Materials",
+    "2": "Impression Materials",
+    "3": "Gypsum and Investment Materials",
+    "4": "Restorative Materials",
+    "5": "Polymers, Metals and Ceramics"
+   },
+   "sections": {
+    "Books-and-Resources": "Spotters, Slides & Books",
+    "Complete-Notes": "Whole-Subject Notes"
+   }
+  },
+  "Faculty-of-Medicine/BDS/Prof-2/BDS-24_Pre-clinical-Conservative-Dentistry": {
+   "title": "Pre-clinical Conservative Dentistry",
+   "codes": [],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bds": [
+     2
+    ]
+   },
+   "kind": "core",
+   "sections": {
+    "Books-and-Resources": "Spotters, Slides & Books",
+    "Complete-Notes": "Whole-Subject Notes"
+   }
+  },
+  "Faculty-of-Medicine/BDS/Prof-2/BDS-25_Pre-clinical-Prosthodontics-and-Crown-and-Bridge": {
+   "title": "Pre-clinical Prosthodontics and Crown and Bridge",
+   "codes": [],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bds": [
+     2
+    ]
+   },
+   "kind": "core",
+   "sections": {
+    "Books-and-Resources": "Spotters, Slides & Books",
+    "Complete-Notes": "Whole-Subject Notes"
+   }
+  },
+  "Faculty-of-Medicine/BDS/Prof-3/BDS-31_General-Medicine": {
+   "title": "General Medicine",
+   "codes": [],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bds": [
+     3
+    ]
+   },
+   "kind": "core",
+   "sections": {
+    "Books-and-Resources": "Spotters, Slides & Books",
+    "Complete-Notes": "Whole-Subject Notes"
+   }
+  },
+  "Faculty-of-Medicine/BDS/Prof-3/BDS-32_General-Surgery": {
+   "title": "General Surgery",
+   "codes": [],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bds": [
+     3
+    ]
+   },
+   "kind": "core",
+   "sections": {
+    "Books-and-Resources": "Spotters, Slides & Books",
+    "Complete-Notes": "Whole-Subject Notes"
+   }
+  },
+  "Faculty-of-Medicine/BDS/Prof-3/BDS-33_Oral-Pathology-and-Oral-Microbiology": {
+   "title": "Oral Pathology and Oral Microbiology",
+   "codes": [],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bds": [
+     3
+    ]
+   },
+   "kind": "core",
+   "units": {
+    "1": "Developmental Disturbances",
+    "2": "Dental Caries and Pulp Pathology",
+    "3": "Infections of the Oral Cavity",
+    "4": "Cysts and Tumours",
+    "5": "Regressive and Miscellaneous Changes",
+    "6": "Forensic Odontology"
+   },
+   "sections": {
+    "Books-and-Resources": "Spotters, Slides & Books",
+    "Complete-Notes": "Whole-Subject Notes"
+   }
+  },
+  "Faculty-of-Medicine/BDS/Prof-4/BDS-41_Public-Health-Dentistry": {
+   "title": "Public Health Dentistry",
+   "codes": [],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bds": [
+     4
+    ]
+   },
+   "kind": "core",
+   "units": {
+    "1": "Public Health and Epidemiology",
+    "2": "Dental Indices and Surveys",
+    "3": "Preventive Dentistry",
+    "4": "Health Education and Planning",
+    "5": "Research Methods and Biostatistics",
+    "6": "Ethics and Jurisprudence"
+   },
+   "sections": {
+    "Books-and-Resources": "Spotters, Slides & Books",
+    "Complete-Notes": "Whole-Subject Notes"
+   }
+  },
+  "Faculty-of-Medicine/BDS/Prof-4/BDS-42_Periodontology": {
+   "title": "Periodontology",
+   "codes": [],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bds": [
+     4
+    ]
+   },
+   "kind": "core",
+   "units": {
+    "1": "Periodontium",
+    "2": "Etiology and Classification",
+    "3": "Gingival and Periodontal Diseases",
+    "4": "Diagnosis and Treatment Planning",
+    "5": "Non-surgical Therapy",
+    "6": "Periodontal Surgery and Implants"
+   },
+   "sections": {
+    "Books-and-Resources": "Spotters, Slides & Books",
+    "Complete-Notes": "Whole-Subject Notes"
+   }
+  },
+  "Faculty-of-Medicine/BDS/Prof-4/BDS-43_Orthodontics-and-Dentofacial-Orthopaedics": {
+   "title": "Orthodontics and Dentofacial Orthopaedics",
+   "codes": [],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bds": [
+     4
+    ]
+   },
+   "kind": "core",
+   "units": {
+    "1": "Growth and Development",
+    "2": "Occlusion and Malocclusion",
+    "3": "Diagnosis",
+    "4": "Orthodontic Appliances",
+    "5": "Treatment and Retention"
+   },
+   "sections": {
+    "Books-and-Resources": "Spotters, Slides & Books",
+    "Complete-Notes": "Whole-Subject Notes"
+   }
+  },
+  "Faculty-of-Medicine/BDS/Prof-4/BDS-44_Oral-Medicine-and-Radiology": {
+   "title": "Oral Medicine and Radiology",
+   "codes": [],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bds": [
+     4
+    ]
+   },
+   "kind": "core",
+   "units": {
+    "1": "Diagnostic Methods",
+    "2": "Oral Mucosal Lesions",
+    "3": "Systemic Disease and Orofacial Pain",
+    "4": "Oral Radiology"
+   },
+   "sections": {
+    "Books-and-Resources": "Spotters, Slides & Books",
+    "Complete-Notes": "Whole-Subject Notes"
+   }
+  },
+  "Faculty-of-Medicine/BDS/Prof-4/BDS-45_Paediatric-and-Preventive-Dentistry": {
+   "title": "Paediatric and Preventive Dentistry",
+   "codes": [],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bds": [
+     4
+    ]
+   },
+   "kind": "core",
+   "units": {
+    "1": "Child Growth and Behaviour Management",
+    "2": "Preventive Paediatric Dentistry",
+    "3": "Pulp Therapy and Restorations",
+    "4": "Traumatic Injuries",
+    "5": "Space Management and Special Children"
+   },
+   "sections": {
+    "Books-and-Resources": "Spotters, Slides & Books",
+    "Complete-Notes": "Whole-Subject Notes"
+   }
+  },
+  "Faculty-of-Medicine/BDS/Prof-4/BDS-46_Conservative-Dentistry-and-Endodontics": {
+   "title": "Conservative Dentistry and Endodontics",
+   "codes": [],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bds": [
+     4
+    ]
+   },
+   "kind": "core",
+   "units": {
+    "1": "Operative Dentistry",
+    "2": "Restorative Materials and Techniques",
+    "3": "Endodontics",
+    "4": "Aesthetic Dentistry"
+   },
+   "sections": {
+    "Books-and-Resources": "Spotters, Slides & Books",
+    "Complete-Notes": "Whole-Subject Notes"
+   }
+  },
+  "Faculty-of-Medicine/BDS/Prof-4/BDS-47_Oral-and-Maxillofacial-Surgery": {
+   "title": "Oral and Maxillofacial Surgery",
+   "codes": [],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bds": [
+     4
+    ]
+   },
+   "kind": "core",
+   "units": {
+    "1": "Exodontia and Local Anaesthesia",
+    "2": "Infections and Cysts",
+    "3": "Maxillofacial Trauma",
+    "4": "TMJ and Orthognathic Surgery",
+    "5": "Oral Oncology and Implants"
+   },
+   "sections": {
+    "Books-and-Resources": "Spotters, Slides & Books",
+    "Complete-Notes": "Whole-Subject Notes"
+   }
+  },
+  "Faculty-of-Medicine/BDS/Prof-4/BDS-48_Prosthodontics-and-Crown-and-Bridge": {
+   "title": "Prosthodontics and Crown and Bridge",
+   "codes": [],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bds": [
+     4
+    ]
+   },
+   "kind": "core",
+   "units": {
+    "1": "Complete Dentures",
+    "2": "Removable Partial Dentures",
+    "3": "Fixed Partial Dentures (Crown and Bridge)",
+    "4": "Implants and Maxillofacial Prosthesis"
+   },
+   "sections": {
+    "Books-and-Resources": "Spotters, Slides & Books",
+    "Complete-Notes": "Whole-Subject Notes"
+   }
   }
  },
  "umbrellas": {

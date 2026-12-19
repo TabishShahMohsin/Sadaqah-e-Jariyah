@@ -569,7 +569,7 @@ def build_index(state, scan, repo_id, root=REPO, ref=None):
     return idx, pub, left, unscanned
 
 
-COURSE_RE = re.compile(r"^((?:[A-Z]{2,6}[\dX][0-9A-Z]\d{1,2}[A-Z]?|(?:DE|OE)-\d+)(?:-[A-Z]{2,6}[\dX][0-9A-Z]\d{1,2}[A-Z]?)*)_(.+)$")  # as in site/app.js
+COURSE_RE = re.compile(r"^((?:[A-Z]{2,6}[\dX][0-9A-Z]\d{1,2}[A-Z]?|(?:DE|OE|BDS)-\d+)(?:-[A-Z]{2,6}[\dX][0-9A-Z]\d{1,2}[A-Z]?)*)_(.+)$")  # as in site/app.js
 
 
 def pinned_ref(repo_id):
@@ -626,7 +626,7 @@ def write_api(out, idx, pub, repo_id):
         for i, part in enumerate(parts[:-1]):
             m = COURSE_RE.match(part)
             if m:
-                codes = [m.group(1)] if re.match(r"(DE|OE)-", m.group(1)) else m.group(1).split("-")
+                codes = [] if m.group(1).startswith("BDS-") else [m.group(1)] if re.match(r"(DE|OE)-", m.group(1)) else m.group(1).split("-")
                 w["course"] = {"codes": codes, "title": m.group(2).replace("-", " "), "path": "/".join(parts[:i + 1])}
                 if i + 2 < len(parts):
                     w["section"] = parts[i + 1]

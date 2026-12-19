@@ -1,0 +1,79 @@
+{
+ "id": "20261219-132048-amu-prosthodontics-dental-material-dr-ga",
+ "created": "2026-12-19T13:20:48+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Dr. Gaurav Singh",
+  "note": "Study material that Dr. Gaurav Singh (Department of Prosthodontics-Dental Material, AMU) posted on their faculty profile on amu.ac.in (e.g. https://api.amu.ac.in/storage/file/study_material/100007584.pdf, https://api.amu.ac.in/storage/file/study_material/100009631.pdf, https://api.amu.ac.in/storage/file/study_material/100013517.pdf). File names are the labels the site shows. Older course codes (AR103, CO309 …) are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. The file names are the teacher's own labels and can be trusted: when the pages cannot be read (handwritten or image-only scans), place by the label — the course it names, at the level it names, in the unit it names when today's course teaches that topic in that unit, else Complete-Notes (a label that names the course but no unit, like 'Numerical Analysis notes part 4', goes to Complete-Notes) — instead of sending it to review. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: BDS Bachelor of Dental Surgery (Dr. Ziauddin Ahmad Dental College) (programme id bds, folder Faculty-of-Medicine/BDS, 4 semesters). This is a department of Dr. Ziauddin Ahmad Dental College (Faculty of Medicine). The site has the BDS programme (Faculty-of-Medicine/BDS/Prof-1 … Prof-4: I, II, III and Final BDS), with courses numbered BDS-NN by subject because AMU publishes no BDS codes; each course lists named units (topics): put a file in the unit of its topic. Dental Anatomy material goes to BDS-13, Dental Materials to BDS-23, pre-clinical lab work to BDS-24 / BDS-25. Material for MDS (postgraduate) students, and the Diploma in Dental Mechanics, are not on the site: decide review for those. Published papers, case reports, theses and the teacher's own research are rejected; marks, attendance, rosters, duty lists, timetables and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/BDS/Prof-4/BDS-43_Orthodontics-and-Dentofacial-Orthopaedics/Complete-Notes/Lecture-Slides_Anchorage_2020-21.pdf",
+   "s": 3395561,
+   "h": "6711e60748c028c3c5bf9122f17ecf4ebadaf67e7176ad3b5fe8fc19ada436d2",
+   "t": 1797686448,
+   "meta": {
+    "professor": "Gaurav Singh",
+    "year": "2020-21",
+    "credit": "Dr. Gaurav Singh"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/BDS/Prof-2/BDS-23_Dental-Materials/Unit-5/Lecture-Slides_Dental-Casting-Alloys.pdf",
+   "s": 2803718,
+   "h": "948cda73d3155dc62a8642339c25f32e1901c5eedf764f52924a5935456b8ab7",
+   "t": 1797686448,
+   "meta": {
+    "professor": "Gaurav Singh",
+    "credit": "Dr. Gaurav Singh"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/BDS/Prof-2/BDS-23_Dental-Materials/Unit-5/Lecture-Slides_Dental-Ceramics.pdf",
+   "s": 2131542,
+   "h": "b9230b4a9f71df992fa4ac5b600d42d8bd4390e1306c47d1bd62d60a366207d9",
+   "t": 1797686448,
+   "meta": {
+    "professor": "Gaurav Singh",
+    "credit": "Dr. Gaurav Singh"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/BDS/Prof-2/BDS-23_Dental-Materials/Unit-1/Lecture-Slides_Physical-and-Mechanical-Properties-of-Dental-Materials.pdf",
+   "s": 2375290,
+   "h": "5d505f0ae13a2c2dc786c8e5fe9789b338685677d89a4c2ec95d184089296173",
+   "t": 1797686448,
+   "meta": {
+    "professor": "Gaurav Singh",
+    "credit": "Dr. Gaurav Singh"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/BDS/Prof-4/BDS-48_Prosthodontics-and-Crown-and-Bridge/Unit-3/Lecture-Slides_Pontics-in-FPD.pdf",
+   "s": 403184,
+   "h": "24372b38e1b6055101b25666dde7ae5dd4266e0684cf283ea18f4a210c153c22",
+   "t": 1797686448,
+   "meta": {
+    "professor": "Gaurav Singh",
+    "credit": "Dr. Gaurav Singh"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/BDS/Prof-2/BDS-23_Dental-Materials/Unit-5/Class-Notes_Tarnish-and-Corrosion.pdf",
+   "s": 178634,
+   "h": "ddc19d024790b24eaf103121c101e95325a5cbcf5c77ecd9cf18085c9a46f3c4",
+   "t": 1797686448,
+   "meta": {
+    "credit": "Dr. Gaurav Singh"
+   }
+  }
+ ]
+}
