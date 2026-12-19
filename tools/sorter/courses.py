@@ -85,6 +85,7 @@ class Archive:
                         progs.append(f"{pr['degree']} {pr['name']} sem {','.join(map(str, sems))}")
                 idx.append({"path": cp, "title": title, "codes": codes, "programmes": progs,
                             "kind": m.get("kind", ""), "sections": self.folders.get(cp, {}).get("sections", {}),
+                            **({"units": m["units"]} if m.get("units") else {}),
                             "norm": {norm_code(c) for c in codes}, "words": set(re.findall(r"[a-z0-9]+", (title + " " + cp).lower()))})
             self._index = idx
         return self._index

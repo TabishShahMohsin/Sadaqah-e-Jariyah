@@ -112,7 +112,9 @@ Every file you are given must end with exactly one decision. Work like a careful
    MSc-Physics. Call the programmes tool first: a programme already proposed in this upload is listed there; reuse it. The course code must be the real AMU code (STBSMJ1001, CMB101); without a
    code or with any doubt about the course, decide 'review' with folder+name as your suggestion. Give the proposal once
    per course; later files of the same course just use its folder. A person approves every new course.
-3. Sections: Syllabus, Complete-Notes (whole-course notes), Unit-1…Unit-5, PYQs-and-Assignments (papers, quizzes,
+3. Sections: Syllabus, Complete-Notes (whole-course notes), Unit-1…Unit-5 (a course find_courses lists with "units" has named
+   units, Unit-1…Unit-15, that are topics such as MBBS systems: put a file in the unit whose title is its topic, and use
+   Complete-Notes only for whole-course notes), PYQs-and-Assignments (papers, quizzes,
    tutorial and assignment sheets and their solutions), Books-and-Resources (tables, charts, data books, references),
    Manuals and Records (labs only). Question-paper collections covering several courses of a semester go to the branch's
    _General-PYQs (folder = <Umbrella>/<Branch-or-Programme>/_General-PYQs); semester syllabi, curricula, notices and forms go to

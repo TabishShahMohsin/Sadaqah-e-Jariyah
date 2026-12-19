@@ -30839,7 +30839,23 @@
      1
     ]
    },
-   "kind": "core"
+   "kind": "core",
+   "units": {
+    "1": "General Anatomy",
+    "2": "Upper Limb",
+    "3": "Lower Limb",
+    "4": "Thorax",
+    "5": "Abdomen and Pelvis",
+    "6": "Head and Neck",
+    "7": "Neuroanatomy",
+    "8": "Histology",
+    "9": "Embryology",
+    "10": "Genetics"
+   },
+   "sections": {
+    "Books-and-Resources": "Spotters, Slides & Books",
+    "Complete-Notes": "Whole-Subject Notes"
+   }
   },
   "Faculty-of-Medicine/MBBS/Prof-1/MBBD1003-MBBD1004_Physiology": {
    "title": "Physiology",
@@ -30857,7 +30873,23 @@
      1
     ]
    },
-   "kind": "core"
+   "kind": "core",
+   "units": {
+    "1": "General Physiology and Blood",
+    "2": "Nerve and Muscle",
+    "3": "Gastrointestinal System",
+    "4": "Respiratory System",
+    "5": "Cardiovascular System",
+    "6": "Renal System",
+    "7": "Endocrine System",
+    "8": "Reproductive System",
+    "9": "Central Nervous System",
+    "10": "Special Senses"
+   },
+   "sections": {
+    "Books-and-Resources": "Spotters, Slides & Books",
+    "Complete-Notes": "Whole-Subject Notes"
+   }
   },
   "Faculty-of-Medicine/MBBS/Prof-1/MBBD1005-MBBD1006_Biochemistry": {
    "title": "Biochemistry",
@@ -30875,7 +30907,22 @@
      1
     ]
    },
-   "kind": "core"
+   "kind": "core",
+   "units": {
+    "1": "Cell and Biomolecules",
+    "2": "Enzymes",
+    "3": "Carbohydrate Metabolism",
+    "4": "Lipid Metabolism",
+    "5": "Protein and Amino Acid Metabolism",
+    "6": "Nucleic Acids and Molecular Biology",
+    "7": "Vitamins and Minerals",
+    "8": "Nutrition",
+    "9": "Clinical Biochemistry and Organ Function Tests"
+   },
+   "sections": {
+    "Books-and-Resources": "Spotters, Slides & Books",
+    "Complete-Notes": "Whole-Subject Notes"
+   }
   },
   "Faculty-of-Medicine/MBBS/Prof-2/MBBS201-MBBS202_Pharmacology": {
    "title": "Pharmacology",
@@ -30890,7 +30937,24 @@
      2
     ]
    },
-   "kind": "core"
+   "kind": "core",
+   "units": {
+    "1": "General Pharmacology",
+    "2": "Autonomic Nervous System",
+    "3": "Autacoids and Respiratory System",
+    "4": "Cardiovascular and Renal Drugs",
+    "5": "Drugs Acting on Blood",
+    "6": "Gastrointestinal Drugs",
+    "7": "Endocrine Drugs",
+    "8": "Central Nervous System",
+    "9": "Antimicrobials (Chemotherapy)",
+    "10": "Anticancer and Immunomodulators",
+    "11": "Miscellaneous and Toxicology"
+   },
+   "sections": {
+    "Books-and-Resources": "Spotters, Slides & Books",
+    "Complete-Notes": "Whole-Subject Notes"
+   }
   },
   "Faculty-of-Medicine/MBBS/Prof-2/MBBD2003-MBBD2004_Pathology": {
    "title": "Pathology",
@@ -30908,7 +30972,24 @@
      2
     ]
    },
-   "kind": "core"
+   "kind": "core",
+   "units": {
+    "1": "Cell Injury, Inflammation and Repair",
+    "2": "Haemodynamic Disorders",
+    "3": "Immunopathology and Infections",
+    "4": "Neoplasia and Genetic Disorders",
+    "5": "Haematology and Blood Banking",
+    "6": "Cardiovascular and Respiratory Pathology",
+    "7": "GIT, Liver and Pancreas",
+    "8": "Kidney and Male Genital Tract",
+    "9": "Female Genital Tract and Breast",
+    "10": "Endocrine, Bone, Skin and CNS",
+    "11": "Clinical Pathology"
+   },
+   "sections": {
+    "Books-and-Resources": "Spotters, Slides & Books",
+    "Complete-Notes": "Whole-Subject Notes"
+   }
   },
   "Faculty-of-Medicine/MBBS/Prof-2/MBBD2005-MBBD2006_Microbiology": {
    "title": "Microbiology",
@@ -30926,7 +31007,20 @@
      2
     ]
    },
-   "kind": "core"
+   "kind": "core",
+   "units": {
+    "1": "General Microbiology",
+    "2": "Immunology",
+    "3": "Bacteriology",
+    "4": "Virology",
+    "5": "Mycology",
+    "6": "Parasitology",
+    "7": "Applied and Clinical Microbiology"
+   },
+   "sections": {
+    "Books-and-Resources": "Spotters, Slides & Books",
+    "Complete-Notes": "Whole-Subject Notes"
+   }
   },
   "Faculty-of-Medicine/MBBS/Prof-3/MBBD3101_Forensic-Medicine-and-Toxicology": {
    "title": "Forensic Medicine and Toxicology",
@@ -30943,7 +31037,19 @@
      3
     ]
    },
-   "kind": "core"
+   "kind": "core",
+   "units": {
+    "1": "Legal Procedure and Medical Jurisprudence",
+    "2": "Identification and Death",
+    "3": "Injuries",
+    "4": "Asphyxia, Sexual Offences and Infanticide",
+    "5": "Forensic Psychiatry",
+    "6": "Toxicology"
+   },
+   "sections": {
+    "Books-and-Resources": "Spotters, Slides & Books",
+    "Complete-Notes": "Whole-Subject Notes"
+   }
   },
   "Faculty-of-Medicine/MBBS/Prof-4/MBBD4101-MBBD4102_General-Medicine": {
    "title": "General Medicine",
@@ -30961,7 +31067,25 @@
      4
     ]
    },
-   "kind": "core"
+   "kind": "core",
+   "units": {
+    "1": "Cardiology",
+    "2": "Respiratory Medicine",
+    "3": "Gastroenterology and Hepatology",
+    "4": "Nephrology",
+    "5": "Endocrinology and Metabolism",
+    "6": "Neurology",
+    "7": "Haematology",
+    "8": "Infectious Diseases",
+    "9": "Rheumatology and Immunology",
+    "10": "Psychiatry",
+    "11": "Dermatology and STDs",
+    "12": "Emergency, Toxicology and Geriatrics"
+   },
+   "sections": {
+    "Books-and-Resources": "Spotters, Slides & Books",
+    "Complete-Notes": "Whole-Subject Notes"
+   }
   },
   "Faculty-of-Medicine/MBBS/Prof-4/MBBD4103-MBBD4104_General-Surgery": {
    "title": "General Surgery",
@@ -30980,7 +31104,25 @@
      4
     ]
    },
-   "kind": "core"
+   "kind": "core",
+   "units": {
+    "1": "General Surgical Principles",
+    "2": "Trauma and Burns",
+    "3": "Head, Neck and Endocrine Surgery",
+    "4": "Breast",
+    "5": "GIT and Abdominal Wall",
+    "6": "Hepatobiliary and Pancreas",
+    "7": "Urology",
+    "8": "Vascular and Cardiothoracic Surgery",
+    "9": "Plastic Surgery and Skin",
+    "10": "Anaesthesiology",
+    "11": "Radiology",
+    "12": "Surgical Oncology"
+   },
+   "sections": {
+    "Books-and-Resources": "Spotters, Slides & Books",
+    "Complete-Notes": "Whole-Subject Notes"
+   }
   },
   "Faculty-of-Medicine/MBBS/Prof-4/MBBD4105_Orthopaedics": {
    "title": "Orthopaedics",
@@ -30994,7 +31136,21 @@
      4
     ]
    },
-   "kind": "core"
+   "kind": "core",
+   "units": {
+    "1": "Fractures and Trauma",
+    "2": "Bone and Joint Infections",
+    "3": "Bone Tumours",
+    "4": "Metabolic and Degenerative Disorders",
+    "5": "Paediatric and Congenital Orthopaedics",
+    "6": "Spine",
+    "7": "Sports Injuries and Peripheral Nerves",
+    "8": "Rehabilitation"
+   },
+   "sections": {
+    "Books-and-Resources": "Spotters, Slides & Books",
+    "Complete-Notes": "Whole-Subject Notes"
+   }
   },
   "Faculty-of-Medicine/MBBS/Prof-4/MBBD4106-MBBD4107_Obstetrics-and-Gynaecology": {
    "title": "Obstetrics and Gynaecology",
@@ -31012,7 +31168,22 @@
      4
     ]
    },
-   "kind": "core"
+   "kind": "core",
+   "units": {
+    "1": "Reproductive Anatomy and Physiology",
+    "2": "Normal Pregnancy and Antenatal Care",
+    "3": "Normal Labour and Puerperium",
+    "4": "High-Risk Pregnancy",
+    "5": "Abnormal Labour and Obstetric Procedures",
+    "6": "Menstrual Disorders and Infertility",
+    "7": "Gynaecological Infections and Benign Conditions",
+    "8": "Gynaecological Oncology",
+    "9": "Contraception and Family Planning"
+   },
+   "sections": {
+    "Books-and-Resources": "Spotters, Slides & Books",
+    "Complete-Notes": "Whole-Subject Notes"
+   }
   },
   "Faculty-of-Medicine/MBBS/Prof-4/MBBD4108_Paediatrics": {
    "title": "Paediatrics",
@@ -31028,7 +31199,25 @@
      4
     ]
    },
-   "kind": "core"
+   "kind": "core",
+   "units": {
+    "1": "Growth and Development",
+    "2": "Nutrition",
+    "3": "Neonatology",
+    "4": "Immunization and Infectious Diseases",
+    "5": "Respiratory System",
+    "6": "Cardiovascular System",
+    "7": "GIT and Liver",
+    "8": "Neurology",
+    "9": "Nephrology",
+    "10": "Haematology and Oncology",
+    "11": "Endocrine and Genetic Disorders",
+    "12": "Paediatric Emergencies"
+   },
+   "sections": {
+    "Books-and-Resources": "Spotters, Slides & Books",
+    "Complete-Notes": "Whole-Subject Notes"
+   }
   },
   "Faculty-of-Commerce/BCom/Sem1/CMBCMJ1001_Financial-Accounting": {
    "title": "Financial Accounting",

@@ -86,6 +86,9 @@ function parseCourse(n) {
   return { codes, title: m[2].replace(/-/g, ' ') };
 }
 const PROF = { 1: '1st', 2: '2nd', 3: '3rd', 4: '4th' };
+// courses whose units are named topics (catalog/programmes.json "units", e.g. MBBS systems): Unit-7 shows as its topic
+let UNIT_T = {};
+function nlabel(d) { return UNIT_T[d.p] || label(d.n); }
 function label(n) {
   if (NAMES[n]) return NAMES[n];
   let m;
@@ -245,7 +248,7 @@ function render(node) {
   v.innerHTML = node === S.root ? homeView() : node.course ? courseView(node) : dirView(node);
   const codes = node.course ? (parseCourse(node.n)?.codes || []).join(' / ') : '';
   document.title = node === S.root ? 'Sadaqah-e-Jariyah — notes, PYQs & syllabus for all of AMU'
-    : `${label(node.n)}${codes ? ` (${codes})` : ''} – ${node.course ? 'Notes, PYQs & Syllabus' : 'AMU Notes, PYQs & Syllabus'} | Sadaqah-e-Jariyah`;
+    : `${nlabel(node)}${codes ? ` (${codes})` : ''} – ${node.course ? 'Notes, PYQs & Syllabus' : 'AMU Notes, PYQs & Syllabus'} | Sadaqah-e-Jariyah`;
   seo(SITE_URL + href(node.p), false);
   window.scrollTo(0, 0);
   bindView(v);
@@ -266,7 +269,7 @@ function seo(canonical, noindex) {
 
 function crumbs(node) {
   const a = ancestors(node);
-  $('#crumbs').innerHTML = a.map(n => `<span class="sep">›</span><a href="${href(n.p)}">${esc(label(n.n))}</a>`).join('');
+  $('#crumbs').innerHTML = a.map(n => `<span class="sep">›</span><a href="${href(n.p)}">${esc(nlabel(n))}</a>`).join('');
 }
 
 /* ── pieces ─────────────────────────────────────────── */
@@ -559,7 +562,7 @@ function courseView(node) {
     const html = s.count
       ? (s.f.length ? fileRows(s.f) : '') + subs.map(x => `<div class="sub-head">${esc(x.dir.p.slice(s.p.length + 1).split('/').map(label).join(' › '))} <span>· ${x.dir.f.length}</span></div>${fileRows(x.dir.f)}`).join('')
       : `<div class="empty">Nothing here yet. Drop files into <code>${esc(s.p)}/</code> and open a pull request.</div>`;
-    blocks.push({ id: 'sec-' + s.n, name: label(s.n), count: s.count, html });
+    blocks.push({ id: 'sec-' + s.n, name: nlabel(s), count: s.count, html });
   });
   // no syllabus of its own yet: show where it is — the theory courses a lab goes with, and the programme's official syllabus
   const sylSec = sections.find(s => s.n === 'Syllabus');
@@ -2108,6 +2111,10 @@ async function boot() {
     S.generated = idx.generated;
     S.root = idx.root;
     S.pg = idx.programmes || null;
+    UNIT_T = {};
+    for (const [cp, m] of Object.entries(S.pg?.courses || {}))
+    { for (const [k, t] of Object.entries(m.units || {})) UNIT_T[cp + '/Unit-' + k] = t;
+      for (const [n, t] of Object.entries(m.sections || {})) UNIT_T[cp + '/' + n] = t; }
     S.gone = idx.gone || {};
     S.sources = idx.sources || [];
     if (S.pg) Object.assign(NAMES, S.pg.labels || {}, { 'BTech-and-BE': 'B.Tech & B.E.' }, S.pg.umbrellas || {});

@@ -18,7 +18,7 @@ from datetime import datetime, timezone
 
 SITE_URL = "https://sej.org.in"
 MANIFEST = ".seo-pages.json"  # the page folders written last time, so pages of moved folders don't linger
-SECTIONS = ["Syllabus", "Complete-Notes", "Unit-1", "Unit-2", "Unit-3", "Unit-4", "Unit-5", "PYQs-and-Assignments",
+SECTIONS = ["Syllabus", "Complete-Notes"] + [f"Unit-{i}" for i in range(1, 16)] + ["PYQs-and-Assignments",
             "Manuals", "Records", "Books-and-Resources"]
 COURSE_RE = re.compile(r"^((?:[A-Z]{2,6}[\dX][0-9A-Z]\d{1,2}[A-Z]?|(?:DE|OE)-\d+)(?:-[A-Z]{2,6}[\dX][0-9A-Z]\d{1,2}[A-Z]?)*)_(.+)$")
 PROF = {"1": "1st", "2": "2nd", "3": "3rd", "4": "4th"}
@@ -121,8 +121,10 @@ class Pages:
                 links = self.file_links(s, sp)
                 for sub in s["d"]:  # e.g. Unit-2/Video-Lectures
                     links += self.file_links(sub, f"{sp}/{sub['n']}")
+                um = re.fullmatch(r"Unit-(\d+)", s["n"])
+                sl = ((meta.get("units") or {}).get(um.group(1)) if um else (meta.get("sections") or {}).get(s["n"])) or self.label(s["n"])
                 if links:
-                    body += [f'<h2 class="label">{esc(self.label(s["n"]))} <b>{self.count(s)}</b></h2><ul class="seo-list">', *links, "</ul>"]
+                    body += [f'<h2 class="label">{esc(sl)} <b>{self.count(s)}</b></h2><ul class="seo-list">', *links, "</ul>"]
             if prog:
                 body.append(f'<p class="lede-sm">Part of <a href="{esc(url_of(chain[-1][1]))}">{esc(where[-1])}</a>, {esc(prog)} at Aligarh Muslim University.</p>')
         else:

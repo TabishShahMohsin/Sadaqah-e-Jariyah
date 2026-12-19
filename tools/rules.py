@@ -45,7 +45,7 @@ def course_prefix(path):
     n = k + 2 if parts[k:k + 1] == ["Shared-Courses"] else k + 3
     return "/".join(parts[:n])
 
-SECTIONS = ["Syllabus", "Complete-Notes", "Unit-1", "Unit-2", "Unit-3", "Unit-4", "Unit-5",
+SECTIONS = ["Syllabus", "Complete-Notes"] + [f"Unit-{i}" for i in range(1, 16)] + [  # Unit-6+ for courses whose units are topics (MBBS)
             "PYQs-and-Assignments", "Books-and-Resources", "Manuals", "Records"]
 LAB_ONLY = {"Manuals", "Records"}
 BRANCH_FOLDERS = {"_Curriculum", "_General-PYQs"}
