@@ -2293,8 +2293,8 @@
     ],
     "2": [
      {
-      "p": "Faculty-of-Medicine/MBBS/Prof-2/MBBS201-MBBS202_Pharmacology",
-      "c": "MBBS201"
+      "p": "Faculty-of-Medicine/MBBS/Prof-2/MBBD2001-MBBD2002_Pharmacology",
+      "c": "MBBD2001-MBBD2002"
      },
      {
       "p": "Faculty-of-Medicine/MBBS/Prof-2/MBBD2003-MBBD2004_Pathology",
@@ -2307,8 +2307,20 @@
     ],
     "3": [
      {
-      "p": "Faculty-of-Medicine/MBBS/Prof-3/MBBD3101_Forensic-Medicine-and-Toxicology",
-      "c": "MBBD3101"
+      "p": "Faculty-of-Medicine/MBBS/Prof-3/MBBD3101-MBBD3106_Forensic-Medicine-and-Toxicology",
+      "c": "MBBD3101-MBBD3106"
+     },
+     {
+      "p": "Faculty-of-Medicine/MBBS/Prof-3/MBBD3102_Ophthalmology",
+      "c": "MBBD3102"
+     },
+     {
+      "p": "Faculty-of-Medicine/MBBS/Prof-3/MBBD3103_Otorhinolaryngology",
+      "c": "MBBD3103"
+     },
+     {
+      "p": "Faculty-of-Medicine/MBBS/Prof-3/MBBD3104-MBBD3105_Community-Medicine",
+      "c": "MBBD3104-MBBD3105"
      }
     ],
     "4": [
@@ -22292,86 +22304,86 @@
    "semesters": {
     "1": [
      {
-      "p": "Faculty-of-Medicine/BDS/Prof-1/BDS-11_General-Human-Anatomy-including-Embryology-and-Histology",
-      "c": "BDS-11"
+      "p": "Faculty-of-Medicine/BDS/Prof-1/BDS107-BDS108_General-Human-Anatomy-including-Embryology-and-Histology",
+      "c": "BDS107-BDS108"
      },
      {
-      "p": "Faculty-of-Medicine/BDS/Prof-1/BDS-12_General-Human-Physiology-and-Biochemistry",
-      "c": "BDS-12"
+      "p": "Faculty-of-Medicine/BDS/Prof-1/BDS111-BDS112_General-Human-Physiology-and-Biochemistry",
+      "c": "BDS111-BDS112"
      },
      {
-      "p": "Faculty-of-Medicine/BDS/Prof-1/BDS-13_Dental-Anatomy-Embryology-and-Oral-Histology",
-      "c": "BDS-13"
+      "p": "Faculty-of-Medicine/BDS/Prof-1/BDS109-BDS110_Dental-Anatomy-Embryology-and-Oral-Histology",
+      "c": "BDS109-BDS110"
      }
     ],
     "2": [
      {
-      "p": "Faculty-of-Medicine/BDS/Prof-2/BDS-21_General-Pathology-and-Microbiology",
-      "c": "BDS-21"
+      "p": "Faculty-of-Medicine/BDS/Prof-2/BDS209-BDS210_General-Pathology-and-Microbiology",
+      "c": "BDS209-BDS210"
      },
      {
-      "p": "Faculty-of-Medicine/BDS/Prof-2/BDS-22_General-and-Dental-Pharmacology-and-Therapeutics",
-      "c": "BDS-22"
+      "p": "Faculty-of-Medicine/BDS/Prof-2/BDS207-BDS208_General-and-Dental-Pharmacology-and-Therapeutics",
+      "c": "BDS207-BDS208"
      },
      {
-      "p": "Faculty-of-Medicine/BDS/Prof-2/BDS-23_Dental-Materials",
-      "c": "BDS-23"
+      "p": "Faculty-of-Medicine/BDS/Prof-2/BDS211-BDS212_Dental-Materials",
+      "c": "BDS211-BDS212"
      },
      {
-      "p": "Faculty-of-Medicine/BDS/Prof-2/BDS-24_Pre-clinical-Conservative-Dentistry",
-      "c": "BDS-24"
+      "p": "Faculty-of-Medicine/BDS/Prof-2/BDS2P5_Pre-clinical-Conservative-Dentistry",
+      "c": "BDS2P5"
      },
      {
-      "p": "Faculty-of-Medicine/BDS/Prof-2/BDS-25_Pre-clinical-Prosthodontics-and-Crown-and-Bridge",
-      "c": "BDS-25"
+      "p": "Faculty-of-Medicine/BDS/Prof-2/BDS2P6_Pre-clinical-Prosthodontics-and-Crown-and-Bridge",
+      "c": "BDS2P6"
      }
     ],
     "3": [
      {
-      "p": "Faculty-of-Medicine/BDS/Prof-3/BDS-31_General-Medicine",
-      "c": "BDS-31"
+      "p": "Faculty-of-Medicine/BDS/Prof-3/BDS311-BDS312_General-Medicine",
+      "c": "BDS311-BDS312"
      },
      {
-      "p": "Faculty-of-Medicine/BDS/Prof-3/BDS-32_General-Surgery",
-      "c": "BDS-32"
+      "p": "Faculty-of-Medicine/BDS/Prof-3/BDS313-BDS314_General-Surgery",
+      "c": "BDS313-BDS314"
      },
      {
-      "p": "Faculty-of-Medicine/BDS/Prof-3/BDS-33_Oral-Pathology-and-Oral-Microbiology",
-      "c": "BDS-33"
+      "p": "Faculty-of-Medicine/BDS/Prof-3/BDS309-BDS310_Oral-Pathology-and-Oral-Microbiology",
+      "c": "BDS309-BDS310"
      }
     ],
     "4": [
      {
-      "p": "Faculty-of-Medicine/BDS/Prof-4/BDS-41_Public-Health-Dentistry",
-      "c": "BDS-41"
+      "p": "Faculty-of-Medicine/BDS/Prof-4/BDS427-BDS428_Public-Health-Dentistry",
+      "c": "BDS427-BDS428"
      },
      {
-      "p": "Faculty-of-Medicine/BDS/Prof-4/BDS-42_Periodontology",
-      "c": "BDS-42"
+      "p": "Faculty-of-Medicine/BDS/Prof-4/BDS425-BDS426_Periodontology",
+      "c": "BDS425-BDS426"
      },
      {
-      "p": "Faculty-of-Medicine/BDS/Prof-4/BDS-43_Orthodontics-and-Dentofacial-Orthopaedics",
-      "c": "BDS-43"
+      "p": "Faculty-of-Medicine/BDS/Prof-4/BDS421-BDS422_Orthodontics-and-Dentofacial-Orthopaedics",
+      "c": "BDS421-BDS422"
      },
      {
-      "p": "Faculty-of-Medicine/BDS/Prof-4/BDS-44_Oral-Medicine-and-Radiology",
-      "c": "BDS-44"
+      "p": "Faculty-of-Medicine/BDS/Prof-4/BDS429-BDS430_Oral-Medicine-and-Radiology",
+      "c": "BDS429-BDS430"
      },
      {
-      "p": "Faculty-of-Medicine/BDS/Prof-4/BDS-45_Paediatric-and-Preventive-Dentistry",
-      "c": "BDS-45"
+      "p": "Faculty-of-Medicine/BDS/Prof-4/BDS419-BDS420_Paediatric-and-Preventive-Dentistry",
+      "c": "BDS419-BDS420"
      },
      {
-      "p": "Faculty-of-Medicine/BDS/Prof-4/BDS-46_Conservative-Dentistry-and-Endodontics",
-      "c": "BDS-46"
+      "p": "Faculty-of-Medicine/BDS/Prof-4/BDS417-BDS418_Conservative-Dentistry-and-Endodontics",
+      "c": "BDS417-BDS418"
      },
      {
-      "p": "Faculty-of-Medicine/BDS/Prof-4/BDS-47_Oral-and-Maxillofacial-Surgery",
-      "c": "BDS-47"
+      "p": "Faculty-of-Medicine/BDS/Prof-4/BDS423-BDS424_Oral-and-Maxillofacial-Surgery",
+      "c": "BDS423-BDS424"
      },
      {
-      "p": "Faculty-of-Medicine/BDS/Prof-4/BDS-48_Prosthodontics-and-Crown-and-Bridge",
-      "c": "BDS-48"
+      "p": "Faculty-of-Medicine/BDS/Prof-4/BDS415-BDS416_Prosthodontics-and-Crown-and-Bridge",
+      "c": "BDS415-BDS416"
      }
     ]
    },
@@ -30930,8 +30942,9 @@
    ],
    "be": [],
    "old": [
-    "MBBS101",
-    "MBBS102"
+    "MB101",
+    "MB102",
+    "MBBD1101"
    ],
    "progs": {
     "mbbs": [
@@ -30964,8 +30977,9 @@
    ],
    "be": [],
    "old": [
-    "MBBS103",
-    "MBBS104"
+    "MB103",
+    "MB104",
+    "MBBD1102"
    ],
    "progs": {
     "mbbs": [
@@ -30998,8 +31012,9 @@
    ],
    "be": [],
    "old": [
-    "MBBS105",
-    "MBBS106"
+    "MB105",
+    "MB106",
+    "MBBD1103"
    ],
    "progs": {
     "mbbs": [
@@ -31023,38 +31038,6 @@
     "Complete-Notes": "Whole-Subject Notes"
    }
   },
-  "Faculty-of-Medicine/MBBS/Prof-2/MBBS201-MBBS202_Pharmacology": {
-   "title": "Pharmacology",
-   "codes": [
-    "MBBS201",
-    "MBBS202"
-   ],
-   "be": [],
-   "old": [],
-   "progs": {
-    "mbbs": [
-     2
-    ]
-   },
-   "kind": "core",
-   "units": {
-    "1": "General Pharmacology",
-    "2": "Autonomic Nervous System",
-    "3": "Autacoids and Respiratory System",
-    "4": "Cardiovascular and Renal Drugs",
-    "5": "Drugs Acting on Blood",
-    "6": "Gastrointestinal Drugs",
-    "7": "Endocrine Drugs",
-    "8": "Central Nervous System",
-    "9": "Antimicrobials (Chemotherapy)",
-    "10": "Anticancer and Immunomodulators",
-    "11": "Miscellaneous and Toxicology"
-   },
-   "sections": {
-    "Books-and-Resources": "Spotters, Slides & Books",
-    "Complete-Notes": "Whole-Subject Notes"
-   }
-  },
   "Faculty-of-Medicine/MBBS/Prof-2/MBBD2003-MBBD2004_Pathology": {
    "title": "Pathology",
    "codes": [
@@ -31063,8 +31046,9 @@
    ],
    "be": [],
    "old": [
-    "MBBS203",
-    "MBBS204"
+    "MB203",
+    "MB204",
+    "MBBD2102"
    ],
    "progs": {
     "mbbs": [
@@ -31098,8 +31082,9 @@
    ],
    "be": [],
    "old": [
-    "MBBS205",
-    "MBBS206"
+    "MB205",
+    "MB206",
+    "MBBD2103"
    ],
    "progs": {
     "mbbs": [
@@ -31121,35 +31106,6 @@
     "Complete-Notes": "Whole-Subject Notes"
    }
   },
-  "Faculty-of-Medicine/MBBS/Prof-3/MBBD3101_Forensic-Medicine-and-Toxicology": {
-   "title": "Forensic Medicine and Toxicology",
-   "codes": [
-    "MBBD3101"
-   ],
-   "be": [],
-   "old": [
-    "MBBS207",
-    "MBBS208"
-   ],
-   "progs": {
-    "mbbs": [
-     3
-    ]
-   },
-   "kind": "core",
-   "units": {
-    "1": "Legal Procedure and Medical Jurisprudence",
-    "2": "Identification and Death",
-    "3": "Injuries",
-    "4": "Asphyxia, Sexual Offences and Infanticide",
-    "5": "Forensic Psychiatry",
-    "6": "Toxicology"
-   },
-   "sections": {
-    "Books-and-Resources": "Spotters, Slides & Books",
-    "Complete-Notes": "Whole-Subject Notes"
-   }
-  },
   "Faculty-of-Medicine/MBBS/Prof-4/MBBD4101-MBBD4102_General-Medicine": {
    "title": "General Medicine",
    "codes": [
@@ -31158,8 +31114,8 @@
    ],
    "be": [],
    "old": [
-    "MBBS323",
-    "MBBS324"
+    "MB323",
+    "MB324"
    ],
    "progs": {
     "mbbs": [
@@ -31194,9 +31150,8 @@
    ],
    "be": [],
    "old": [
-    "MBBS326",
-    "MBBS327",
-    "MBBS328"
+    "MB326",
+    "MB328"
    ],
    "progs": {
     "mbbs": [
@@ -31229,7 +31184,9 @@
     "MBBD4105"
    ],
    "be": [],
-   "old": [],
+   "old": [
+    "MB327"
+   ],
    "progs": {
     "mbbs": [
      4
@@ -31259,8 +31216,8 @@
    ],
    "be": [],
    "old": [
-    "MBBS321",
-    "MBBS322"
+    "MB321",
+    "MB322"
    ],
    "progs": {
     "mbbs": [
@@ -31291,7 +31248,7 @@
    ],
    "be": [],
    "old": [
-    "MBBS325"
+    "MB325"
    ],
    "progs": {
     "mbbs": [
@@ -88368,9 +88325,12 @@
    },
    "kind": "lab"
   },
-  "Faculty-of-Medicine/BDS/Prof-1/BDS-11_General-Human-Anatomy-including-Embryology-and-Histology": {
+  "Faculty-of-Medicine/BDS/Prof-1/BDS107-BDS108_General-Human-Anatomy-including-Embryology-and-Histology": {
    "title": "General Human Anatomy including Embryology and Histology",
-   "codes": [],
+   "codes": [
+    "BDS107",
+    "BDS108"
+   ],
    "be": [],
    "old": [],
    "progs": {
@@ -88392,9 +88352,12 @@
     "Complete-Notes": "Whole-Subject Notes"
    }
   },
-  "Faculty-of-Medicine/BDS/Prof-1/BDS-12_General-Human-Physiology-and-Biochemistry": {
+  "Faculty-of-Medicine/BDS/Prof-1/BDS111-BDS112_General-Human-Physiology-and-Biochemistry": {
    "title": "General Human Physiology and Biochemistry",
-   "codes": [],
+   "codes": [
+    "BDS111",
+    "BDS112"
+   ],
    "be": [],
    "old": [],
    "progs": {
@@ -88417,9 +88380,12 @@
     "Complete-Notes": "Whole-Subject Notes"
    }
   },
-  "Faculty-of-Medicine/BDS/Prof-1/BDS-13_Dental-Anatomy-Embryology-and-Oral-Histology": {
+  "Faculty-of-Medicine/BDS/Prof-1/BDS109-BDS110_Dental-Anatomy-Embryology-and-Oral-Histology": {
    "title": "Dental Anatomy, Embryology and Oral Histology",
-   "codes": [],
+   "codes": [
+    "BDS109",
+    "BDS110"
+   ],
    "be": [],
    "old": [],
    "progs": {
@@ -88439,9 +88405,12 @@
     "Complete-Notes": "Whole-Subject Notes"
    }
   },
-  "Faculty-of-Medicine/BDS/Prof-2/BDS-21_General-Pathology-and-Microbiology": {
+  "Faculty-of-Medicine/BDS/Prof-2/BDS209-BDS210_General-Pathology-and-Microbiology": {
    "title": "General Pathology and Microbiology",
-   "codes": [],
+   "codes": [
+    "BDS209",
+    "BDS210"
+   ],
    "be": [],
    "old": [],
    "progs": {
@@ -88461,9 +88430,12 @@
     "Complete-Notes": "Whole-Subject Notes"
    }
   },
-  "Faculty-of-Medicine/BDS/Prof-2/BDS-22_General-and-Dental-Pharmacology-and-Therapeutics": {
+  "Faculty-of-Medicine/BDS/Prof-2/BDS207-BDS208_General-and-Dental-Pharmacology-and-Therapeutics": {
    "title": "General and Dental Pharmacology and Therapeutics",
-   "codes": [],
+   "codes": [
+    "BDS207",
+    "BDS208"
+   ],
    "be": [],
    "old": [],
    "progs": {
@@ -88484,9 +88456,12 @@
     "Complete-Notes": "Whole-Subject Notes"
    }
   },
-  "Faculty-of-Medicine/BDS/Prof-2/BDS-23_Dental-Materials": {
+  "Faculty-of-Medicine/BDS/Prof-2/BDS211-BDS212_Dental-Materials": {
    "title": "Dental Materials",
-   "codes": [],
+   "codes": [
+    "BDS211",
+    "BDS212"
+   ],
    "be": [],
    "old": [],
    "progs": {
@@ -88507,9 +88482,11 @@
     "Complete-Notes": "Whole-Subject Notes"
    }
   },
-  "Faculty-of-Medicine/BDS/Prof-2/BDS-24_Pre-clinical-Conservative-Dentistry": {
+  "Faculty-of-Medicine/BDS/Prof-2/BDS2P5_Pre-clinical-Conservative-Dentistry": {
    "title": "Pre-clinical Conservative Dentistry",
-   "codes": [],
+   "codes": [
+    "BDS2P5"
+   ],
    "be": [],
    "old": [],
    "progs": {
@@ -88523,9 +88500,11 @@
     "Complete-Notes": "Whole-Subject Notes"
    }
   },
-  "Faculty-of-Medicine/BDS/Prof-2/BDS-25_Pre-clinical-Prosthodontics-and-Crown-and-Bridge": {
+  "Faculty-of-Medicine/BDS/Prof-2/BDS2P6_Pre-clinical-Prosthodontics-and-Crown-and-Bridge": {
    "title": "Pre-clinical Prosthodontics and Crown and Bridge",
-   "codes": [],
+   "codes": [
+    "BDS2P6"
+   ],
    "be": [],
    "old": [],
    "progs": {
@@ -88539,9 +88518,12 @@
     "Complete-Notes": "Whole-Subject Notes"
    }
   },
-  "Faculty-of-Medicine/BDS/Prof-3/BDS-31_General-Medicine": {
+  "Faculty-of-Medicine/BDS/Prof-3/BDS311-BDS312_General-Medicine": {
    "title": "General Medicine",
-   "codes": [],
+   "codes": [
+    "BDS311",
+    "BDS312"
+   ],
    "be": [],
    "old": [],
    "progs": {
@@ -88555,9 +88537,12 @@
     "Complete-Notes": "Whole-Subject Notes"
    }
   },
-  "Faculty-of-Medicine/BDS/Prof-3/BDS-32_General-Surgery": {
+  "Faculty-of-Medicine/BDS/Prof-3/BDS313-BDS314_General-Surgery": {
    "title": "General Surgery",
-   "codes": [],
+   "codes": [
+    "BDS313",
+    "BDS314"
+   ],
    "be": [],
    "old": [],
    "progs": {
@@ -88571,9 +88556,12 @@
     "Complete-Notes": "Whole-Subject Notes"
    }
   },
-  "Faculty-of-Medicine/BDS/Prof-3/BDS-33_Oral-Pathology-and-Oral-Microbiology": {
+  "Faculty-of-Medicine/BDS/Prof-3/BDS309-BDS310_Oral-Pathology-and-Oral-Microbiology": {
    "title": "Oral Pathology and Oral Microbiology",
-   "codes": [],
+   "codes": [
+    "BDS309",
+    "BDS310"
+   ],
    "be": [],
    "old": [],
    "progs": {
@@ -88595,9 +88583,12 @@
     "Complete-Notes": "Whole-Subject Notes"
    }
   },
-  "Faculty-of-Medicine/BDS/Prof-4/BDS-41_Public-Health-Dentistry": {
+  "Faculty-of-Medicine/BDS/Prof-4/BDS427-BDS428_Public-Health-Dentistry": {
    "title": "Public Health Dentistry",
-   "codes": [],
+   "codes": [
+    "BDS427",
+    "BDS428"
+   ],
    "be": [],
    "old": [],
    "progs": {
@@ -88619,9 +88610,12 @@
     "Complete-Notes": "Whole-Subject Notes"
    }
   },
-  "Faculty-of-Medicine/BDS/Prof-4/BDS-42_Periodontology": {
+  "Faculty-of-Medicine/BDS/Prof-4/BDS425-BDS426_Periodontology": {
    "title": "Periodontology",
-   "codes": [],
+   "codes": [
+    "BDS425",
+    "BDS426"
+   ],
    "be": [],
    "old": [],
    "progs": {
@@ -88643,9 +88637,12 @@
     "Complete-Notes": "Whole-Subject Notes"
    }
   },
-  "Faculty-of-Medicine/BDS/Prof-4/BDS-43_Orthodontics-and-Dentofacial-Orthopaedics": {
+  "Faculty-of-Medicine/BDS/Prof-4/BDS421-BDS422_Orthodontics-and-Dentofacial-Orthopaedics": {
    "title": "Orthodontics and Dentofacial Orthopaedics",
-   "codes": [],
+   "codes": [
+    "BDS421",
+    "BDS422"
+   ],
    "be": [],
    "old": [],
    "progs": {
@@ -88666,9 +88663,12 @@
     "Complete-Notes": "Whole-Subject Notes"
    }
   },
-  "Faculty-of-Medicine/BDS/Prof-4/BDS-44_Oral-Medicine-and-Radiology": {
+  "Faculty-of-Medicine/BDS/Prof-4/BDS429-BDS430_Oral-Medicine-and-Radiology": {
    "title": "Oral Medicine and Radiology",
-   "codes": [],
+   "codes": [
+    "BDS429",
+    "BDS430"
+   ],
    "be": [],
    "old": [],
    "progs": {
@@ -88688,9 +88688,12 @@
     "Complete-Notes": "Whole-Subject Notes"
    }
   },
-  "Faculty-of-Medicine/BDS/Prof-4/BDS-45_Paediatric-and-Preventive-Dentistry": {
+  "Faculty-of-Medicine/BDS/Prof-4/BDS419-BDS420_Paediatric-and-Preventive-Dentistry": {
    "title": "Paediatric and Preventive Dentistry",
-   "codes": [],
+   "codes": [
+    "BDS419",
+    "BDS420"
+   ],
    "be": [],
    "old": [],
    "progs": {
@@ -88711,9 +88714,12 @@
     "Complete-Notes": "Whole-Subject Notes"
    }
   },
-  "Faculty-of-Medicine/BDS/Prof-4/BDS-46_Conservative-Dentistry-and-Endodontics": {
+  "Faculty-of-Medicine/BDS/Prof-4/BDS417-BDS418_Conservative-Dentistry-and-Endodontics": {
    "title": "Conservative Dentistry and Endodontics",
-   "codes": [],
+   "codes": [
+    "BDS417",
+    "BDS418"
+   ],
    "be": [],
    "old": [],
    "progs": {
@@ -88733,9 +88739,12 @@
     "Complete-Notes": "Whole-Subject Notes"
    }
   },
-  "Faculty-of-Medicine/BDS/Prof-4/BDS-47_Oral-and-Maxillofacial-Surgery": {
+  "Faculty-of-Medicine/BDS/Prof-4/BDS423-BDS424_Oral-and-Maxillofacial-Surgery": {
    "title": "Oral and Maxillofacial Surgery",
-   "codes": [],
+   "codes": [
+    "BDS423",
+    "BDS424"
+   ],
    "be": [],
    "old": [],
    "progs": {
@@ -88756,9 +88765,12 @@
     "Complete-Notes": "Whole-Subject Notes"
    }
   },
-  "Faculty-of-Medicine/BDS/Prof-4/BDS-48_Prosthodontics-and-Crown-and-Bridge": {
+  "Faculty-of-Medicine/BDS/Prof-4/BDS415-BDS416_Prosthodontics-and-Crown-and-Bridge": {
    "title": "Prosthodontics and Crown and Bridge",
-   "codes": [],
+   "codes": [
+    "BDS415",
+    "BDS416"
+   ],
    "be": [],
    "old": [],
    "progs": {
@@ -88777,6 +88789,124 @@
     "Books-and-Resources": "Spotters, Slides & Books",
     "Complete-Notes": "Whole-Subject Notes"
    }
+  },
+  "Faculty-of-Medicine/MBBS/Prof-2/MBBD2001-MBBD2002_Pharmacology": {
+   "title": "Pharmacology",
+   "codes": [
+    "MBBD2001",
+    "MBBD2002"
+   ],
+   "be": [],
+   "old": [
+    "MB201",
+    "MB202",
+    "MBBD2101"
+   ],
+   "progs": {
+    "mbbs": [
+     2
+    ]
+   },
+   "kind": "core",
+   "units": {
+    "1": "General Pharmacology",
+    "2": "Autonomic Nervous System",
+    "3": "Autacoids and Respiratory System",
+    "4": "Cardiovascular and Renal Drugs",
+    "5": "Drugs Acting on Blood",
+    "6": "Gastrointestinal Drugs",
+    "7": "Endocrine Drugs",
+    "8": "Central Nervous System",
+    "9": "Antimicrobials (Chemotherapy)",
+    "10": "Anticancer and Immunomodulators",
+    "11": "Miscellaneous and Toxicology"
+   },
+   "sections": {
+    "Books-and-Resources": "Spotters, Slides & Books",
+    "Complete-Notes": "Whole-Subject Notes"
+   }
+  },
+  "Faculty-of-Medicine/MBBS/Prof-3/MBBD3101-MBBD3106_Forensic-Medicine-and-Toxicology": {
+   "title": "Forensic Medicine and Toxicology",
+   "codes": [
+    "MBBD3101",
+    "MBBD3106"
+   ],
+   "be": [],
+   "old": [
+    "MB207",
+    "MB208"
+   ],
+   "progs": {
+    "mbbs": [
+     3
+    ]
+   },
+   "kind": "core",
+   "units": {
+    "1": "Legal Procedure and Medical Jurisprudence",
+    "2": "Identification and Death",
+    "3": "Injuries",
+    "4": "Asphyxia, Sexual Offences and Infanticide",
+    "5": "Forensic Psychiatry",
+    "6": "Toxicology"
+   },
+   "sections": {
+    "Books-and-Resources": "Spotters, Slides & Books",
+    "Complete-Notes": "Whole-Subject Notes"
+   }
+  },
+  "Faculty-of-Medicine/MBBS/Prof-3/MBBD3102_Ophthalmology": {
+   "title": "Ophthalmology",
+   "codes": [
+    "MBBD3102"
+   ],
+   "be": [],
+   "old": [
+    "MBBD4109",
+    "MB311"
+   ],
+   "progs": {
+    "mbbs": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Medicine/MBBS/Prof-3/MBBD3103_Otorhinolaryngology": {
+   "title": "Otorhinolaryngology (ENT)",
+   "codes": [
+    "MBBD3103"
+   ],
+   "be": [],
+   "old": [
+    "MBBD4110",
+    "MB314"
+   ],
+   "progs": {
+    "mbbs": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Medicine/MBBS/Prof-3/MBBD3104-MBBD3105_Community-Medicine": {
+   "title": "Community Medicine",
+   "codes": [
+    "MBBD3104",
+    "MBBD3105"
+   ],
+   "be": [],
+   "old": [
+    "MB312",
+    "MB313"
+   ],
+   "progs": {
+    "mbbs": [
+     3
+    ]
+   },
+   "kind": "core"
   }
  },
  "umbrellas": {
@@ -89184,6 +89314,27 @@
   "Faculty-of-Life-Sciences/MSc-Biochemistry/Electives/BYM3091_Nanobiotechnology": "Faculty-of-Life-Sciences/MSc-Biotechnology/Electives/BYM3091_Nanobiotechnology",
   "Faculty-of-Life-Sciences/MSc-Biochemistry/Electives/MUM3091_Preservation-Techniques-in-Bio-Spe": "Faculty-of-Life-Sciences/MSc-Museology/Electives/MUM3091_Preservation-Techniques-in-Bio-Spe",
   "Faculty-of-Life-Sciences/MSc-Biochemistry/Electives/WLM3091_Wildlife-Conservation-in-India": "Faculty-of-Life-Sciences/MSc-Wildlife-Science/Electives/WLM3091_Wildlife-Conservation-in-India",
-  "Faculty-of-Life-Sciences/MSc-Biochemistry/Electives/ZYM3091_Recent-Trends-in-Zoology": "Faculty-of-Life-Sciences/MSc-Zoology/Electives/ZYM3091_Recent-Trends-in-Zoology"
+  "Faculty-of-Life-Sciences/MSc-Biochemistry/Electives/ZYM3091_Recent-Trends-in-Zoology": "Faculty-of-Life-Sciences/MSc-Zoology/Electives/ZYM3091_Recent-Trends-in-Zoology",
+  "Faculty-of-Medicine/BDS/Prof-1/BDS-11_General-Human-Anatomy-including-Embryology-and-Histology": "Faculty-of-Medicine/BDS/Prof-1/BDS107-BDS108_General-Human-Anatomy-including-Embryology-and-Histology",
+  "Faculty-of-Medicine/BDS/Prof-1/BDS-12_General-Human-Physiology-and-Biochemistry": "Faculty-of-Medicine/BDS/Prof-1/BDS111-BDS112_General-Human-Physiology-and-Biochemistry",
+  "Faculty-of-Medicine/BDS/Prof-1/BDS-13_Dental-Anatomy-Embryology-and-Oral-Histology": "Faculty-of-Medicine/BDS/Prof-1/BDS109-BDS110_Dental-Anatomy-Embryology-and-Oral-Histology",
+  "Faculty-of-Medicine/BDS/Prof-2/BDS-21_General-Pathology-and-Microbiology": "Faculty-of-Medicine/BDS/Prof-2/BDS209-BDS210_General-Pathology-and-Microbiology",
+  "Faculty-of-Medicine/BDS/Prof-2/BDS-22_General-and-Dental-Pharmacology-and-Therapeutics": "Faculty-of-Medicine/BDS/Prof-2/BDS207-BDS208_General-and-Dental-Pharmacology-and-Therapeutics",
+  "Faculty-of-Medicine/BDS/Prof-2/BDS-23_Dental-Materials": "Faculty-of-Medicine/BDS/Prof-2/BDS211-BDS212_Dental-Materials",
+  "Faculty-of-Medicine/BDS/Prof-2/BDS-24_Pre-clinical-Conservative-Dentistry": "Faculty-of-Medicine/BDS/Prof-2/BDS2P5_Pre-clinical-Conservative-Dentistry",
+  "Faculty-of-Medicine/BDS/Prof-2/BDS-25_Pre-clinical-Prosthodontics-and-Crown-and-Bridge": "Faculty-of-Medicine/BDS/Prof-2/BDS2P6_Pre-clinical-Prosthodontics-and-Crown-and-Bridge",
+  "Faculty-of-Medicine/BDS/Prof-3/BDS-31_General-Medicine": "Faculty-of-Medicine/BDS/Prof-3/BDS311-BDS312_General-Medicine",
+  "Faculty-of-Medicine/BDS/Prof-3/BDS-32_General-Surgery": "Faculty-of-Medicine/BDS/Prof-3/BDS313-BDS314_General-Surgery",
+  "Faculty-of-Medicine/BDS/Prof-3/BDS-33_Oral-Pathology-and-Oral-Microbiology": "Faculty-of-Medicine/BDS/Prof-3/BDS309-BDS310_Oral-Pathology-and-Oral-Microbiology",
+  "Faculty-of-Medicine/BDS/Prof-4/BDS-41_Public-Health-Dentistry": "Faculty-of-Medicine/BDS/Prof-4/BDS427-BDS428_Public-Health-Dentistry",
+  "Faculty-of-Medicine/BDS/Prof-4/BDS-42_Periodontology": "Faculty-of-Medicine/BDS/Prof-4/BDS425-BDS426_Periodontology",
+  "Faculty-of-Medicine/BDS/Prof-4/BDS-43_Orthodontics-and-Dentofacial-Orthopaedics": "Faculty-of-Medicine/BDS/Prof-4/BDS421-BDS422_Orthodontics-and-Dentofacial-Orthopaedics",
+  "Faculty-of-Medicine/BDS/Prof-4/BDS-44_Oral-Medicine-and-Radiology": "Faculty-of-Medicine/BDS/Prof-4/BDS429-BDS430_Oral-Medicine-and-Radiology",
+  "Faculty-of-Medicine/BDS/Prof-4/BDS-45_Paediatric-and-Preventive-Dentistry": "Faculty-of-Medicine/BDS/Prof-4/BDS419-BDS420_Paediatric-and-Preventive-Dentistry",
+  "Faculty-of-Medicine/BDS/Prof-4/BDS-46_Conservative-Dentistry-and-Endodontics": "Faculty-of-Medicine/BDS/Prof-4/BDS417-BDS418_Conservative-Dentistry-and-Endodontics",
+  "Faculty-of-Medicine/BDS/Prof-4/BDS-47_Oral-and-Maxillofacial-Surgery": "Faculty-of-Medicine/BDS/Prof-4/BDS423-BDS424_Oral-and-Maxillofacial-Surgery",
+  "Faculty-of-Medicine/BDS/Prof-4/BDS-48_Prosthodontics-and-Crown-and-Bridge": "Faculty-of-Medicine/BDS/Prof-4/BDS415-BDS416_Prosthodontics-and-Crown-and-Bridge",
+  "Faculty-of-Medicine/MBBS/Prof-2/MBBS201-MBBS202_Pharmacology": "Faculty-of-Medicine/MBBS/Prof-2/MBBD2001-MBBD2002_Pharmacology",
+  "Faculty-of-Medicine/MBBS/Prof-3/MBBD3101_Forensic-Medicine-and-Toxicology": "Faculty-of-Medicine/MBBS/Prof-3/MBBD3101-MBBD3106_Forensic-Medicine-and-Toxicology"
  }
 }

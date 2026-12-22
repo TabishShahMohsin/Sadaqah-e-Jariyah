@@ -1,0 +1,35 @@
+{
+ "id": "20261222-161427-bds-file-names",
+ "created": "2026-12-22T16:14:27+00:00",
+ "source": {
+  "kind": "curation",
+  "note": "file names: BDS-NN pseudo numbers replaced by real paper codes"
+ },
+ "ops": [
+  {
+   "op": "move",
+   "from": "Faculty-of-Medicine/BDS/Prof-3/BDS309-BDS310_Oral-Pathology-and-Oral-Microbiology/Syllabus/BDS-33-309-310_Syllabus_2015-16.pdf",
+   "to": "Faculty-of-Medicine/BDS/Prof-3/BDS309-BDS310_Oral-Pathology-and-Oral-Microbiology/Syllabus/BDS309-BDS310_Syllabus_2015-16.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Medicine/BDS/Prof-4/BDS421-BDS422_Orthodontics-and-Dentofacial-Orthopaedics/Syllabus/BDS-43_Syllabus_2026-27.pdf",
+   "to": "Faculty-of-Medicine/BDS/Prof-4/BDS421-BDS422_Orthodontics-and-Dentofacial-Orthopaedics/Syllabus/BDS421-BDS422_Syllabus_2026-27.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Medicine/BDS/Prof-4/BDS421-BDS422_Orthodontics-and-Dentofacial-Orthopaedics/Syllabus/BDS-43_Syllabus_2026-27_2.pdf",
+   "to": "Faculty-of-Medicine/BDS/Prof-4/BDS421-BDS422_Orthodontics-and-Dentofacial-Orthopaedics/Syllabus/BDS421-BDS422_Syllabus_2026-27_2.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Medicine/BDS/Prof-4/BDS421-BDS422_Orthodontics-and-Dentofacial-Orthopaedics/Syllabus/BDS-43_Teaching-Schedule_2017-18.pdf",
+   "to": "Faculty-of-Medicine/BDS/Prof-4/BDS421-BDS422_Orthodontics-and-Dentofacial-Orthopaedics/Syllabus/BDS421-BDS422_Teaching-Schedule_2017-18.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Medicine/BDS/Prof-4/BDS423-BDS424_Oral-and-Maxillofacial-Surgery/Syllabus/BDS-47_Syllabus.pdf",
+   "to": "Faculty-of-Medicine/BDS/Prof-4/BDS423-BDS424_Oral-and-Maxillofacial-Surgery/Syllabus/BDS423-BDS424_Syllabus.pdf"
+  }
+ ]
+}

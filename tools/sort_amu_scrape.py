@@ -152,9 +152,9 @@ DENTAL = {"Prosthodontics-Dental Material", "Public Health Dentistry", "Orthodon
 for _d in DENTAL:
     DEPT_PROGS[_d] = ["bds"]
 DENT_NOTE = ("This is a department of Dr. Ziauddin Ahmad Dental College (Faculty of Medicine). The site has the BDS programme "
-             "(Faculty-of-Medicine/BDS/Prof-1 … Prof-4: I, II, III and Final BDS), with courses numbered BDS-NN by subject because AMU "
-             "publishes no BDS codes; each course lists named units (topics): put a file in the unit of its topic. Dental Anatomy "
-             "material goes to BDS-13, Dental Materials to BDS-23, pre-clinical lab work to BDS-24 / BDS-25. Material for MDS "
+             "(Faculty-of-Medicine/BDS/Prof-1 … Prof-4: I, II, III and Final BDS), with courses named by their AMU paper codes (e.g. BDS421-BDS422 for Orthodontics Part A+B); "
+             "each course lists named units (topics): put a file in the unit of its topic. Dental Anatomy "
+             "material goes to BDS109-BDS110, Dental Materials to BDS211-BDS212, pre-clinical lab work to BDS2P5 / BDS2P6. Material for MDS "
              "(postgraduate) students, and the Diploma in Dental Mechanics, are not on the site: decide review for those. ")
 MED_NOTE = ("This is a department of Jawaharlal Nehru Medical College (Faculty of Medicine). The site has the MBBS programme "
             "(Faculty-of-Medicine/MBBS/Prof-1 … Prof-4). Under the CBME scheme psychiatry, dermatology, respiratory medicine and "
@@ -162,7 +162,7 @@ MED_NOTE = ("This is a department of Jawaharlal Nehru Medical College (Faculty o
             "(orthopaedics has its own course). Material for MBBS students goes to the MBBS course of its subject, in the unit "
             "or Complete-Notes. Community Medicine, Ophthalmology and ENT have no MBBS course on the site yet, and nothing for "
             "MD/MS, B.Sc. Paramedical or nursing students is on the site: decide review for those (do not invent a course). Material "
-            "for BDS students goes to the BDS programme's course of that subject (Faculty-of-Medicine/BDS/Prof-N/BDS-NN_...). ")
+            "for BDS students goes to the BDS programme's course of that subject (Faculty-of-Medicine/BDS/Prof-N/<codes>_...). ")
 POLYTECHNIC = {d for d in DEPT_PROGS if "Section" in d or d == "Leather and Footwear Technology"}
 POLY_NOTE = ("This is a section of AMU's University Polytechnic (or Women's Polytechnic): it teaches the three-year Diploma in "
              "Engineering, whose courses are under Faculty-of-Engineering-and-Technology/Diploma/<Branch>/Sem<n>/ (shared science and "

@@ -78,11 +78,11 @@ function sectionRank(n) {
 const ENV = document.querySelector('meta[name="sej-env"]')?.content || 'production';
 const STAGING = ENV === 'staging';
 const FAST = !STAGING && /^(www\.)?sej\.org\.in$/.test(location.hostname) ? 'https://sadaqah-e-jariyah.pages.dev/' : '';
-const COURSE_RE = /^((?:[A-Z]{2,6}[\dX][0-9A-Z]\d{1,2}[A-Z]?|(?:DE|OE|BDS)-\d+)(?:-[A-Z]{2,6}[\dX][0-9A-Z]\d{1,2}[A-Z]?)*)_(.+)$/;
+const COURSE_RE = /^((?:[A-Z]{2,6}[\dX][0-9A-Z]\d{1,2}[A-Z]?|(?:DE|OE)-\d+)(?:-[A-Z]{2,6}[\dX][0-9A-Z]\d{1,2}[A-Z]?)*)_(.+)$/;
 function parseCourse(n) {
   const m = n.match(COURSE_RE);
   if (!m) return null;
-  const codes = /^BDS-/.test(m[1]) ? [] : /^(DE|OE)-/.test(m[1]) ? [m[1]] : m[1].split('-');  // BDS-NN: a subject number (AMU publishes no BDS course codes)
+  const codes = /^(DE|OE)-/.test(m[1]) ? [m[1]] : m[1].split('-');
   return { codes, title: m[2].replace(/-/g, ' ') };
 }
 const PROF = { 1: '1st', 2: '2nd', 3: '3rd', 4: '4th' };
