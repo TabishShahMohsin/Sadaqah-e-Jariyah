@@ -9,6 +9,7 @@ Contributions from the site's Contribute page (worker/, at intake.sej.org.in) �
                                                         in_review | needs_info | rejected | … (the contributor sees it)
     python3 tools/intake.py done <id> <change-set.json> [--note "…"]
                                                         mark published, with the archive paths from that change set
+    python3 tools/intake.py refresh                     re-point contributors' file links that broke after moves/merges
     python3 tools/intake.py purge <id>                  delete its files from the private inbox (after done/rejected)
     (done also lists a named contributor on the Sources & credits page; `credit <id> <change-set>` does just that)
 
@@ -118,14 +119,58 @@ def cmd_status(a):
     print(f"{a.id}: {a.status}")
 
 
+def submission_paths(sid, extra=None):
+    """Every archive path an upload ended up as, today: the change sets recorded for this submission (plus `extra`),
+    followed through later moves and merges; removed files drop out. Also the archive files it was credited on
+    because they were already there."""
+    import dupes
+    import sej
+    files = [os.path.join(sej.CHANGES, f) for f in sej.change_files()]
+    chs = [json.load(open(p)) for p in files]
+    if extra:
+        chs.append(json.load(open(extra)))
+    step = {}
+    for ch in chs:
+        for o in ch.get("ops", []):
+            if o.get("op") == "move":
+                step[o["from"]] = o["to"]
+    gone = dupes.gone()
+    state = sej.load_state()
+
+    def cur(p):
+        seen = set()
+        while p not in state and p not in seen and (p in step or p in gone):
+            seen.add(p)
+            p = step.get(p) or gone[p]
+        return p
+    mine = [ch for ch in chs if (ch.get("source") or {}).get("submission") == sid or ch is chs[-1] and extra]
+    added, credited, who = [], [], None
+    for ch in mine:
+        who = who or (ch.get("source") or {}).get("credit")
+        for o in ch.get("ops", []):
+            if o.get("op") in ("add", "link"):
+                p = cur(o["p"])
+                if p in state and p not in added:
+                    added.append(p)
+            elif o.get("op") == "meta" and who and who in str((o.get("meta") or {}).get("credit", "")):
+                p = cur(o["p"])
+                if p in state and p not in credited:
+                    credited.append(p)
+    credited = [p for p in credited if p not in added]
+    return added, credited, who
+
+
 def cmd_done(a):
-    ch = json.load(open(a.change))
-    paths = [o.get("p") or o.get("to") for o in ch.get("ops", []) if o.get("op") in ("add", "link", "move")]
-    body = {"status": "published", "published": paths[:200]}
-    body["note"] = a.note or f"{len(paths)} file{'s' if len(paths) != 1 else ''} added to the archive. Thank you!"
+    added, credited, who = submission_paths(a.id, a.change)
+    n, k = len(added), len(credited)
+    body = {"status": "published", "published": (added + credited)[:200]}
+    msg = f"{n} file{'s' if n != 1 else ''} added to the archive"
+    if k:
+        msg += f", and {k} that were already there now carry your name too"
+    body["note"] = a.note or msg + ". Thank you!"
     call(f"/api/admin/submissions/{a.id}", "POST", body)
-    print(f"{a.id}: published, {len(paths)} paths")
-    credit_contributor(a.id, paths, (ch.get("source") or {}).get("credit"))
+    print(f"{a.id}: published, {n} added, {k} credited")
+    credit_contributor(a.id, added + credited, who)
 
 
 def credit_contributor(sid, paths, who=None):
@@ -133,7 +178,7 @@ def credit_contributor(sid, paths, who=None):
     who: the name as the change set credits it (e.g. 'Abdul Mustafa' for a form that said 'ABDUL MUSTAFA')."""
     s = call(f"/api/admin/submissions/{sid}")
     who = (who or s.get("credit") or "").strip()
-    if not who or not paths:
+    if not who or not paths or who.lower().startswith("anonymous"):
         return
     courses = []
     for p in paths:
@@ -161,17 +206,55 @@ def cmd_purge(a):
     print(call(f"/api/admin/submissions/{a.id}/purge", "POST", {}))
 
 
+
+def cmd_refresh(a):
+    """Contributors' status pages link to their files: after moves, merges or restructures, point those links at where
+    the files are now. Only published submissions whose links broke are touched; their message is kept."""
+    state = sej_state()
+    for r in call("/api/admin/submissions?status=published")["submissions"]:
+        s = call(f"/api/admin/submissions/{r['id']}")
+        old = s.get("published") or []
+        if all(p in state or p.endswith(".link") for p in old):
+            continue
+        added, credited, _ = submission_paths(r["id"])
+        live = added + credited
+        if not live:      # older uploads without a recorded submission: follow each link through moves
+            live = [p for p in (follow(p) for p in old) if p in state]
+        if live:
+            call(f"/api/admin/submissions/{r['id']}", "POST", {"status": "published", "published": live[:200], "note": s.get("note")})
+            print(f"{r['id']}: {len(old)} links → {len(live)} live")
+
+
+def sej_state():
+    import sej
+    return sej.load_state()
+
+
+def follow(p):
+    import dupes, sej
+    step = {}
+    for f in sej.change_files():
+        for o in json.load(open(os.path.join(sej.CHANGES, f))).get("ops", []):
+            if o.get("op") == "move":
+                step[o["from"]] = o["to"]
+    gone, seen = dupes.gone(), set()
+    while p not in seen and (p in step or p in gone):
+        seen.add(p)
+        p = step.get(p) or gone[p]
+    return p
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
     p = sub.add_parser("list"); p.add_argument("--status")
+    sub.add_parser("refresh")
     p = sub.add_parser("pull"); p.add_argument("id")
     p = sub.add_parser("status"); p.add_argument("id"); p.add_argument("status"); p.add_argument("--note")
     p = sub.add_parser("done"); p.add_argument("id"); p.add_argument("change"); p.add_argument("--note")
     p = sub.add_parser("purge"); p.add_argument("id")
     p = sub.add_parser("credit"); p.add_argument("id"); p.add_argument("change")
     a = ap.parse_args()
-    {"list": cmd_list, "pull": cmd_pull, "status": cmd_status, "done": cmd_done, "purge": cmd_purge,
+    {"refresh": cmd_refresh, "list": cmd_list, "pull": cmd_pull, "status": cmd_status, "done": cmd_done, "purge": cmd_purge,
      "credit": lambda a: credit_contributor(a.id, [o.get("p") or o.get("to") for o in json.load(open(a.change)).get("ops", [])])}[a.cmd](a)
 
 

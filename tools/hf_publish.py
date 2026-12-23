@@ -829,6 +829,9 @@ def cmd_site(a, root=REPO):
         fh.write(html)
     for sub in ("fonts", "brand", "vendor"):
         shutil.copytree(os.path.join(root, "site", sub), os.path.join(out, sub), dirs_exist_ok=True)
+    # a contributor's status page (the link they keep after sending) is a real page: 200, not the 404 fallback
+    with open(os.path.join(out, "_redirects"), "w") as fh:
+        fh.write("/status/*  /index.html  200\n")
     with open(os.path.join(out, "_headers"), "w") as fh:
         fh.write(HEADERS + ("/*\n  X-Robots-Tag: noindex, nofollow\n" if staging else ""))
     # Pages Functions run only where needed: pages (functions/_middleware.js sends pages.dev page requests to
