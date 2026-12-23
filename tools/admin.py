@@ -169,7 +169,7 @@ def job_prepare(sid):
         return
     if not os.path.exists(os.path.join(work, "plan.json")):
         log(f"Fetching {sid} from {credit}")
-        run([PY, "tools/intake.py", "pull", sid], log)       # uploaded files, and marks it 'sorting' for the contributor
+        run([PY, "tools/intake.py", "pull", sid, "--skip-links"], log)       # uploaded files, and marks it 'sorting' for the contributor
         import drive_fetch
         others = []
         for i, link in enumerate(sub.get("links") or [], 1):
@@ -811,6 +811,18 @@ def archive():
         return _ARCH["obj"]
 
 
+def mark_joined(items):
+    """How many later pages each placed photo carries (shown on the review page; joined into one PDF when applied)."""
+    n = {}
+    for it in items:
+        o = it.get("outcome") or {}
+        if o.get("action") == "page":
+            n[o.get("of")] = n.get(o.get("of"), 0) + 1
+    for it in items:
+        it["_joined"] = n.get(it["id"], 0)
+    return items
+
+
 def view_item(it):
     o = it.get("outcome") or {}
     i = it.get("info") or {}
@@ -820,7 +832,8 @@ def view_item(it):
             "action": o.get("action"), "path": o.get("path"), "reason": o.get("reason"), "confidence": o.get("confidence"),
             "flags": o.get("flags") or [], "meta": o.get("meta") or {}, "target": o.get("target") or o.get("of"),
             "category": o.get("category"), "suggested": o.get("suggested"), "held": bool(o.get("held")),
-            "new_course": (o.get("new_course") or {}).get("path"), "convert_to": o.get("convert_to")}
+            "new_course": (o.get("new_course") or {}).get("path"), "convert_to": o.get("convert_to"),
+            "page": o.get("page"), "joined": it.get("_joined", 0)}
 
 
 def save_decisions(sid, body):
@@ -1030,7 +1043,7 @@ def detail(sid):
         out["inbox"] = {"rel": st["rel"], "permission": st.get("permission"), "files": a[0], "bytes": a[1]}
     if plan:
         ar = archive()
-        out["items"] = [view_item(it) for it in plan["items"]]
+        out["items"] = [view_item(it) for it in mark_joined(plan["items"])]
         props = newcourse.proposals(plan["items"])
         for it in plan["items"]:                                  # held files remember their proposal
             w = ((it.get("outcome") or {}).get("was") or {}).get("new_course")

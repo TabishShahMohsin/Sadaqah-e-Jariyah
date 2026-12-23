@@ -222,6 +222,7 @@ def cmd_decide(a):
         save(None)
         sys.exit(f"{len(open_left)} files still undecided (a batch failed); run decide again to continue")
     decide.resolve_twins(items)
+    decide.join_by_paper_number(items)
     plan = {**{k: meta.get(k) for k in ("slug", "inputs", "credit", "note", "permission", "submission")}, "notes": notes,
             "usage": call.usage, "items": items, "staged": True}
     stages.save_json(os.path.join(work, "plan.json"), plan, REPO)

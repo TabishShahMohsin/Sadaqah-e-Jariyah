@@ -247,8 +247,9 @@ async function refreshLog() {
   if (d && pre) { const atEnd = pre.scrollTop + pre.clientHeight >= pre.scrollHeight - 30; pre.textContent = d.log || ''; if (atEnd) pre.scrollTop = pre.scrollHeight; }
 }
 const GROUPS = [['place', 'Will be added'], ['review', 'Needs you'], ['reject', 'Not added'],
-  ['dup', 'Already in the archive or a copy'], ['other', 'Opened / ignored']];
+  ['pages', "Later pages — joined into their paper's PDF"], ['dup', 'Already in the archive or a copy'], ['other', 'Opened / ignored']];
 const groupOf = it => it.action === 'place' ? 'place' : it.action === 'review' ? 'review' : it.action === 'reject' ? 'reject' :
+  it.action === 'page' ? 'pages' :
   ['duplicate', 'credit', 'twin', 'link'].includes(it.action) ? 'dup' : 'other';
 const WARN = f => /copyright|personal|check/i.test(f);
 const LABELS = {'Faculty-of-Engineering-and-Technology': '', 'BTech-and-BE': 'B.Tech'};
@@ -360,7 +361,7 @@ function row(it) {
     <div>${check}</div><div>${thumb}</div>
     <div><div class="src">${esc(it.src.split('/').pop())} <small>${esc(it.src.split('/').slice(0, -1).join('/'))}</small></div>
     ${it.meta.title ? `<div class="small">${esc(it.meta.title)}</div>` : ''}
-    <div class="why">${it.held ? '<b>Held.</b> ' : ''}${esc(it.reason || '')}${it.category ? ` <b>(${esc(it.category)})</b>` : ''}</div>
+    <div class="why">${it.held ? '<b>Held.</b> ' : ''}${it.joined ? `<b>+ ${it.joined} more page${it.joined > 1 ? 's' : ''}: published as one PDF.</b> ` : ''}${it.action === 'page' ? `<b>Page ${it.page} of ${esc(it.target || '')}.</b> ` : ''}${esc(it.reason || '')}${it.category ? ` <b>(${esc(it.category)})</b>` : ''}</div>
     <div class="chips">${chips}</div>${body}${err}</div></div>`;
 }
 

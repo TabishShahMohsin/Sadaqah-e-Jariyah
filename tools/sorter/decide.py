@@ -270,6 +270,44 @@ def attach_pages(items):
             continue
         pages.sort(key=lambda p: p["outcome"].get("page", 0))
         ho["pages"] = [first] + [p["id"] for p in pages]
+        meta = ho.get("meta") or {}
+        if meta.get("title"):                          # the PDF is the whole paper, not its page 1
+            meta["title"] = re.sub(r"\s*[·,(-]*\s*page 1\b\)?", "", meta["title"], flags=re.I).strip(" ·,-")
         root, ext = os.path.splitext(ho["path"])
         if ext.lower() != ".pdf":
             ho["path"] = root + ".pdf"
+
+
+PAPER_NO = re.compile(r"\((\d{4})(?:\s*/\s*\d{4})*\)")
+IMAGE_EXT = ("jpg", "jpeg", "png", "webp")
+
+
+def join_by_paper_number(items):
+    """AMU exam papers print a paper number, e.g. (8423) or (8314/8315), at the top of every page. Photos in one upload
+    placed separately but carrying the same number are pages of one paper: the one with the paper's header (or the first
+    in the upload) stays placed and the others become its pages, in upload order. Catches pages the AI decided in a
+    different batch from page 1."""
+    groups = {}
+    for it in items:
+        o = it.get("outcome") or {}
+        if o.get("action") not in ("place", "page") or it.get("ext") not in IMAGE_EXT:
+            continue
+        head = (it.get("info") or {}).get("ocr", "")[:400]
+        m = PAPER_NO.search(head)
+        if m:
+            groups.setdefault(m.group(1), []).append(it)
+    for no, group in groups.items():
+        placed = [it for it in group if it["outcome"]["action"] == "place"]
+        if len(placed) < 2:
+            continue
+        ocr = lambda it: (it.get("info") or {}).get("ocr", "")[:600].upper()  # noqa: E731
+        heads = [it for it in placed if "EXAMINATION" in ocr(it) or "MAXIMUM MARKS" in ocr(it)]
+        if len(heads) > 1:                                # two headers: two papers (or a repeat) — leave it to a person
+            continue
+        first = heads[0] if heads else placed[0]
+        rest = [it for it in group if it is not first]
+        order = {it["id"]: i for i, it in enumerate(items)}
+        rest.sort(key=lambda it: order[it["id"]])
+        for n, it in enumerate(rest, 2):
+            it["outcome"] = {"action": "page", "of": first["id"], "page": n, "auto": True,
+                             "reason": f"page {n} of paper ({no}): the same paper number is printed on {first['id']}"}

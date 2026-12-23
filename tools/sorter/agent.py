@@ -137,6 +137,9 @@ Every file you are given must end with exactly one decision. Work like a careful
    Files in this upload marked as look-alikes of each other: view them; real copies → twin.
    Photos of the pages of one paper (page 1 has the header; later pages continue the questions, "No. of Pages: 2", page numbers):
    place page 1 and mark each later page as page (of = page 1's id) — never place the pages as separate files.
+   AMU exam papers print a paper number such as (8314/8315) at the top of every page: pages with the same number
+   are one paper, different numbers are different papers. The course code and year printed on the paper decide its
+   course and year; an archive file is a duplicate only if it is the same paper (same number, same year).
 6. Reject only for: copyright (published books, chapters, solution manuals, paid course material like Unacademy),
    personal_data (documents that are personal records rather than study material: marks or attendance lists, admit
    cards, fee receipts, ID or registration cards, CVs, phone numbers), not_study_material, out_of_scope (not

@@ -39,6 +39,46 @@ def pdf_text(path, first=1, last=3):
                           capture_output=True, text=True, errors="ignore", timeout=120).stdout
 
 
+_TURN = {}
+_TURN_LOCK = __import__("threading").Lock()
+_TURN_FILE = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), ".sej-cache", "upright.json")
+
+
+def upright(path, im):
+    """A photo the right way up: its EXIF rotation, then the direction of its text (phones photographing a page lying
+    flat often record the wrong EXIF orientation). Both what the sorter sees and what it OCRs go through this."""
+    from PIL import ImageOps
+    try:
+        im = ImageOps.exif_transpose(im)
+    except Exception:  # noqa: BLE001
+        pass
+    key = f"{os.path.abspath(path)}|{int(os.path.getmtime(path)) if os.path.exists(path) else 0}"
+    with _TURN_LOCK:
+        if not _TURN:
+            try:
+                with open(_TURN_FILE) as fh:
+                    _TURN.update(json.load(fh))
+            except (OSError, ValueError):
+                _TURN["_"] = 0
+        known = _TURN.get(key)
+    if known is None:                                 # 4 OCR passes: worked out once per photo, kept across runs
+        try:
+            import scrub                              # tools/ is on sys.path when the sorter runs
+            known = scrub.text_rotation(im)
+        except Exception:  # noqa: BLE001
+            known = 0
+        with _TURN_LOCK:
+            _TURN[key] = known
+            try:
+                os.makedirs(os.path.dirname(_TURN_FILE), exist_ok=True)
+                with open(_TURN_FILE + ".tmp", "w") as fh:
+                    json.dump(_TURN, fh)
+                os.replace(_TURN_FILE + ".tmp", _TURN_FILE)
+            except OSError:
+                pass
+    return im.rotate(known, expand=True) if known else im
+
+
 def render(path, ext, page=1, px=1100):
     """A JPEG of one page (PDF) or the image itself, scaled to at most px on its long side."""
     if ext == "pdf":
@@ -56,6 +96,7 @@ def render(path, ext, page=1, px=1100):
     elif ext in ("jpg", "jpeg", "png"):
         im = Image.open(path)
         im.load()
+        im = upright(path, im)
     else:
         return None
     if im.mode not in ("RGB", "L"):
@@ -111,7 +152,7 @@ def ocr_page(path, ext, page=1):
                 return ""
         else:
             try:
-                im = Image.open(path)
+                im = upright(path, Image.open(path))
                 im.thumbnail((2200, 2200))
                 im.convert("L").save(img)
             except OSError:

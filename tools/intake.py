@@ -87,13 +87,13 @@ def cmd_pull(a):
         got += 1
         print(f"  {f['name']}  ({f['size'] / 1e6:.1f} MB)")
     import drive_fetch                       # Drive links come down here too, so the sorter never starts on an empty folder
-    for l in s.get("links") or []:
+    for l in ([] if a.skip_links else s.get("links") or []):
         try:
             drive_fetch.fetch(l, out)
         except Exception as e:  # noqa: BLE001
             print(f"  link failed: {l} ({e})")
     files_in = sum(len(fs) for _, _, fs in os.walk(out)) if os.path.isdir(out) else 0
-    if not files_in:
+    if not files_in and not a.skip_links:
         sys.exit(f"nothing downloaded into {os.path.relpath(out, REPO)}/ (uploads or links); not marking it 'sorting'. Retry the pull.")
     note = [f"Contribution {a.id} from the site's Contribute page."]
     if s.get("course_hint"):
@@ -249,6 +249,7 @@ def main():
     p = sub.add_parser("list"); p.add_argument("--status")
     sub.add_parser("refresh")
     p = sub.add_parser("pull"); p.add_argument("id")
+    p.add_argument("--skip-links", action="store_true", help="uploaded files only (the admin page fetches links itself)")
     p = sub.add_parser("status"); p.add_argument("id"); p.add_argument("status"); p.add_argument("--note")
     p = sub.add_parser("done"); p.add_argument("id"); p.add_argument("change"); p.add_argument("--note")
     p = sub.add_parser("purge"); p.add_argument("id")

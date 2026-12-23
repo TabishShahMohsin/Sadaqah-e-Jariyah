@@ -55,6 +55,7 @@ def sort(items, *, archive, rules, workdir, upload_text, call, conventions, perm
 
         agent.run(items, archive, ctx, call, conventions, upload_text, log, on_batch=save, notes=notes, work=workdir)
     decide.resolve_twins(items)
+    decide.join_by_paper_number(items)
     for it in items:
         if not it.get("outcome"):
             it["outcome"] = {"action": "review", "reason": "no decision was made", "auto": True}
@@ -86,10 +87,12 @@ def finalize(it, workdir, scrub, by_id=None):
             tmp = os.path.join(workdir, "final", f"{pid}.page.{p['ext']}")
             shutil.copyfile(p["path"], tmp)
             scrub.clean(tmp, p["ext"])
-            imgs.append(Image.open(tmp).convert("RGB"))
+            im = Image.open(tmp).convert("RGB")
+            im.thumbnail((2400, 2400))                 # a phone photo is 4000-9000 px: 2400 keeps print-quality text at a few MB
+            imgs.append(im)
             os.remove(tmp)
         final = os.path.join(workdir, "final", f"{it['id']}.pdf")
-        imgs[0].save(final, "PDF", save_all=True, append_images=imgs[1:], resolution=200, quality=85)
+        imgs[0].save(final, "PDF", save_all=True, append_images=imgs[1:], resolution=200, quality=80)
         return {"path": final, "size": os.path.getsize(final), "sha": util.sha256(final)}
     final = os.path.join(workdir, "final", f"{it['id']}.{it['ext']}")
     shutil.copyfile(it["path"], final)
