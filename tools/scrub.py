@@ -42,15 +42,51 @@ def image_findings(path):
         return [], False
 
 
+def text_rotation(im):
+    """Degrees (counter-clockwise, for Image.rotate) that make the text in a photo upright, or 0.
+
+    Phones often record the wrong EXIF orientation when a page is photographed lying flat, so the EXIF
+    rotation alone is not enough. Reads the page at 0/90/180/270 with tesseract (--psm 6, which does not
+    correct orientation itself) and keeps the turn under which clearly more words read. No tesseract, or no
+    clear winner (no text, a diagram): 0.
+    """
+    import shutil, subprocess, tempfile
+    if not shutil.which("tesseract"):
+        return 0
+    small = im.convert("L")
+    small.thumbnail((1600, 1600))
+    scores = {}
+    for deg in (0, 90, 180, 270):
+        with tempfile.NamedTemporaryFile(suffix=".png") as t:
+            small.rotate(deg, expand=True).save(t.name)
+            try:
+                r = subprocess.run(["tesseract", t.name, "-", "--psm", "6", "tsv"],
+                                   capture_output=True, text=True, timeout=90)
+            except (subprocess.SubprocessError, OSError):
+                return 0
+        n = 0
+        for line in r.stdout.splitlines()[1:]:
+            f = line.split("\t")
+            if len(f) == 12 and f[11].isalpha() and len(f[11]) >= 4 and float(f[10] or 0) > 75:
+                n += 1
+        scores[deg] = n
+    best = max(scores, key=scores.get)
+    second = max(v for d, v in scores.items() if d != best)
+    return best if best and scores[best] >= 5 and scores[best] >= 3 * max(second, 1) else 0
+
+
 def scrub_image(path):
-    """Re-save without EXIF/XMP, applying the EXIF rotation first so photos stay upright."""
+    """Re-save without EXIF/XMP, turning photos upright (EXIF rotation, then the text's own direction)."""
     from PIL import Image, ImageOps
     with Image.open(path) as im:
         fmt = im.format
         exif = im.getexif()
-        if not exif and not im.info.get("xmp"):
-            return False
         im = ImageOps.exif_transpose(im)
+        turn = text_rotation(im) if fmt in ("JPEG", "PNG", "WEBP") else 0
+        if turn:
+            im = im.rotate(turn, expand=True)
+        if not exif and not im.info.get("xmp") and not turn:
+            return False
         icc = im.info.get("icc_profile")
         buf = io.BytesIO()
         kw = {"icc_profile": icc} if icc else {}
