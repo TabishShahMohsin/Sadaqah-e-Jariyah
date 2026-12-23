@@ -85,6 +85,15 @@ def cmd_pull(a):
         os.replace(dest + ".part", dest)
         got += 1
         print(f"  {f['name']}  ({f['size'] / 1e6:.1f} MB)")
+    import drive_fetch                       # Drive links come down here too, so the sorter never starts on an empty folder
+    for l in s.get("links") or []:
+        try:
+            drive_fetch.fetch(l, out)
+        except Exception as e:  # noqa: BLE001
+            print(f"  link failed: {l} ({e})")
+    files_in = sum(len(fs) for _, _, fs in os.walk(out)) if os.path.isdir(out) else 0
+    if not files_in:
+        sys.exit(f"nothing downloaded into {os.path.relpath(out, REPO)}/ (uploads or links); not marking it 'sorting'. Retry the pull.")
     note = [f"Contribution {a.id} from the site's Contribute page."]
     if s.get("course_hint"):
         note.append(f"Course they picked: {s['course_hint']}")
@@ -98,7 +107,7 @@ def cmd_pull(a):
         print(f"  link: {l}")
     credit = s.get("credit") or "anonymous contributor"
     print("\nNext:\n  python3 tools/sort_inbox.py prepare " + json.dumps(os.path.relpath(out, REPO))
-          + f" --name contrib-{a.id} --credit {json.dumps(credit)} --note {json.dumps(' '.join(note)[:1500])}")
+          + f" --name contrib-{a.id} --submission {a.id} --credit {json.dumps(credit)} --note {json.dumps(' '.join(note)[:1500])}")
 
 
 def cmd_status(a):

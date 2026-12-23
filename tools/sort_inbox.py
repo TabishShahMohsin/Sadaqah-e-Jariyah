@@ -159,8 +159,11 @@ def cmd_prepare(a):
                 ingest.new_item(items, os.path.basename(p), p)
             else:
                 sys.exit(f"not found: {p}")
+        if not items:
+            sys.exit(f"{slug}: no files found in {', '.join(a.paths)}; nothing to sort")
+        sub = a.submission or (slug[len("contrib-"):] if slug.startswith("contrib-") else None)   # a Contribute-page upload
         meta = {"slug": slug, "inputs": [os.path.abspath(p) for p in a.paths], "credit": a.credit, "note": a.note,
-                "permission": a.permission, "submission": a.submission, "items": items}
+                "permission": a.permission, "submission": sub, "items": items}
         print(f"{slug}: {len(items)} files collected")
     meta["prepared"] = False
     done = stages.prepare(items, work, rules, a.budget, save=lambda: stages.save_json(ip, meta, REPO))
@@ -293,7 +296,7 @@ def recheck(items, state, archive, permission):
     return bad
 
 
-SETTLED = ("place", "duplicate", "credit", "twin", "ignored", "unpacked", "link")
+SETTLED = ("place", "duplicate", "credit", "twin", "page", "ignored", "unpacked", "link")
 
 
 def settle_originals(items, plan, work, keep_all=False, leave=False):
@@ -387,6 +390,7 @@ def cmd_apply(a):
     if os.path.exists(prog_path):
         with open(prog_path, encoding="utf-8") as fh:
             finals = json.load(fh)
+    decide.attach_pages(items)
     placed = [it for it in items if (it.get("outcome") or {}).get("action") == "place"]
     new = {p: r for p, r in newcourse.proposals(items).items() if p not in archive.known}
     if a.dry_run:
@@ -407,7 +411,7 @@ def cmd_apply(a):
         dst = os.path.join(REPO, o["path"])
         if os.path.exists(dst):
             sys.exit(f"refusing to overwrite {o['path']}")
-        f = pipeline.finalize(it, work, scrub)
+        f = pipeline.finalize(it, work, scrub, {x["id"]: x for x in items})
         if not f:
             finals[it["id"]] = {"failed": True}
             continue

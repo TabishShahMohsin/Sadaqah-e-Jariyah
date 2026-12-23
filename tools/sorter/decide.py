@@ -1,9 +1,10 @@
+import os
 """Every decision the agent makes is checked here before it counts. Claude proposes; code decides."""
 import re
 
 from . import util
 
-ACTIONS = ("place", "duplicate", "twin", "link", "reject", "review")
+ACTIONS = ("place", "duplicate", "twin", "page", "link", "reject", "review")
 REJECT_CATEGORIES = ("copyright", "personal_data", "not_study_material", "out_of_scope", "unreadable", "format", "still_due")
 YEAR_RE = re.compile(r"^(19|20)\d\d-\d\d$")
 BRANCH_LEVEL = ("_General-PYQs", "_Curriculum")
@@ -104,6 +105,16 @@ class Context:
             if t not in self.items or t == it["id"]:
                 return None, "twin needs 'of': the id of the other file in this upload that should be kept"
             return {**base, "of": t}, None
+        if action == "page":
+            t = str(d.get("of") or "").strip()
+            try:
+                n = int(d.get("page"))
+            except (TypeError, ValueError):
+                n = 0
+            if t not in self.items or t == it["id"] or n < 2:
+                return None, ("page needs 'of' (the id of page 1 of the same paper in this upload, which you place) and "
+                              "'page' (this file's page number, 2 or more)")
+            return {**base, "of": t, "page": n}, None
         if action == "reject":
             cat = d.get("category")
             if cat not in REJECT_CATEGORIES:
@@ -238,3 +249,27 @@ def resolve_twins(items):
             if other.get("action") in ("reject", "ignored"):
                 it["outcome"] = {**other, "reason": f"same as {o['of']}: {other.get('reason', '')}", "auto": True}
             break
+
+
+def attach_pages(items):
+    """Photos that are later pages of one paper (action 'page') are joined to the placed page 1: that item gets
+    outcome['pages'] = [its own id, page 2 id, …] and a .pdf destination, so the paper is published as one PDF.
+    Pages whose page 1 is not placed go to review with it."""
+    by = {it["id"]: it for it in items}
+    groups = {}
+    for it in items:
+        o = it.get("outcome") or {}
+        if o.get("action") == "page":
+            groups.setdefault(o.get("of"), []).append(it)
+    for first, pages in groups.items():
+        head = by.get(first)
+        ho = (head or {}).get("outcome") or {}
+        if not head or ho.get("action") != "place":
+            for p in pages:
+                p["outcome"] = {"action": "review", "reason": f"a later page of {first}, which is not placed", "auto": True}
+            continue
+        pages.sort(key=lambda p: p["outcome"].get("page", 0))
+        ho["pages"] = [first] + [p["id"] for p in pages]
+        root, ext = os.path.splitext(ho["path"])
+        if ext.lower() != ".pdf":
+            ho["path"] = root + ".pdf"

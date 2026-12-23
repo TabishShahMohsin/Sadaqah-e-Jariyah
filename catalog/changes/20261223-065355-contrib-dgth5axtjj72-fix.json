@@ -1,0 +1,187 @@
+{
+ "id": "20261223-065355-contrib-dgth5axtjj72-fix",
+ "created": "2026-12-23T06:53:55+00:00",
+ "source": {
+  "kind": "contribution",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "anonymous contributor",
+  "submission": "dgth5axtjj72",
+  "note": "Contribution dgth5axtjj72 from the site's Contribute page: Mid sem 1 and 2 papers of 5th sem, CSE (2026-27) of all subjects. Corrected: pages of one paper joined into one PDF, repeat photos removed, an Operating Systems page that was filed under Software Engineering moved to its course."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/COC3162_Software-Engineering/PYQs-and-Assignments/Mid-Sem-2_2026-27.pdf",
+   "s": 986241,
+   "h": "5ea8a4cb593039573b5d34f1bcee31a13988b7dd34fcc620b0f2aa211ce19f41",
+   "t": 1798008835,
+   "meta": {
+    "title": "Mid-Sem 2 · 2026-27 · Software Engineering (COC3162)",
+    "summary": "Second Internal Examination, both pages: risk projection, architectural styles, top-down vs bottom-up integration, basis-path testing (pseudocode on page 2).",
+    "kind": "photo",
+    "year": "2026-27",
+    "credit": "Jibraan, anonymous contributor",
+    "aka": [
+     "Mid-Sem-2_2026-27.jpg",
+     "Mid-Sem-2_2026-27_Last-Page.jpg"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/COC3162_Software-Engineering/PYQs-and-Assignments/Mid-Sem-2_2026-27.jpg",
+   "reason": "page of a multi-page paper; joined into Mid-Sem-2_2026-27.pdf"
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/COC3162_Software-Engineering/PYQs-and-Assignments/Mid-Sem-2_2026-27_Last-Page.jpg",
+   "reason": "page of a multi-page paper; joined into Mid-Sem-2_2026-27.pdf"
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/COC3102-AIC3102_Operating-Systems/PYQs-and-Assignments/Mid-Sem-1_2026-27.pdf",
+   "s": 2326751,
+   "h": "e634486fd2ca006a0ef65df49440cbb68e0a8442123e8d3fa104afb182794f48",
+   "t": 1798008835,
+   "meta": {
+    "title": "Mid-Sem 1 · 2026-27 · Operating Systems (COC3100/AIC3100)",
+    "summary": "First Internal Examination, multiple-choice paper (Android process termination, fork, dual mode, CPU-burst estimation, NUMA, chip multithreading …); the two pages as photographed.",
+    "kind": "photo",
+    "year": "2026-27",
+    "credit": "anonymous contributor",
+    "aka": [
+     "Mid-Sem-2_2026-27_2.jpg",
+     "Mid-Sem-2_2026-27_2.jpg"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/COC3162_Software-Engineering/PYQs-and-Assignments/Mid-Sem-2_2026-27_2.jpg",
+   "reason": "page of a multi-page paper; joined into Mid-Sem-1_2026-27.pdf"
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/COC3102-AIC3102_Operating-Systems/PYQs-and-Assignments/Mid-Sem-2_2026-27_2.jpg",
+   "reason": "page of a multi-page paper; joined into Mid-Sem-1_2026-27.pdf"
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/PYQs-and-Assignments/Mid-Sem-1_2026-27_MEH3452.pdf",
+   "s": 2174019,
+   "h": "eff4088e8c4b511f9e47de6a279af93e60b83a3e07c0a32fb682f5ead5159dad",
+   "t": 1798008835,
+   "meta": {
+    "title": "Mid-Sem 1 · 2026-27 · Engineering Economy and Management (MEH3452)",
+    "summary": "First Internal Examination, both pages: MCQs on demand and market structures, break-even analysis, least-squares trend, present worth; with a student's workings.",
+    "kind": "photo",
+    "year": "2026-27",
+    "credit": "anonymous contributor",
+    "aka": [
+     "Mid-Sem-1_2026-27_MEH3452.jpg",
+     "Mid-Sem-1_2026-27_MEH3452_Solution.jpg"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/PYQs-and-Assignments/Mid-Sem-1_2026-27_MEH3452.jpg",
+   "reason": "page of a multi-page paper; joined into Mid-Sem-1_2026-27_MEH3452.pdf"
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/PYQs-and-Assignments/Mid-Sem-1_2026-27_MEH3452_Solution.jpg",
+   "reason": "page of a multi-page paper; joined into Mid-Sem-1_2026-27_MEH3452.pdf"
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COU4042_Internet-Protocols-and-Models/PYQs-and-Assignments/Mid-Sem-1_2026-27.pdf",
+   "s": 2288512,
+   "h": "59bf7fb350fba72e384be53c4a150a67326a72ef39dc6ee36f9b6c74a5e01dbe",
+   "t": 1798008835,
+   "meta": {
+    "title": "Mid-Sem 1 · 2026-27 · Internet Protocols and Models (COU4042)",
+    "summary": "Internal Examination-I, 5th semester Computer Engineering, both pages: multiple-choice questions on channel capacity, transmission media, switching and the physical layer.",
+    "kind": "photo",
+    "year": "2026-27",
+    "credit": "anonymous contributor",
+    "aka": [
+     "Mid-Sem-1_2026-27_Page-1.jpg",
+     "Mid-Sem-1_2026-27_Page-2.jpg"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COU4042_Internet-Protocols-and-Models/PYQs-and-Assignments/Mid-Sem-1_2026-27_Page-1.jpg",
+   "reason": "page of a multi-page paper; joined into Mid-Sem-1_2026-27.pdf"
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COU4042_Internet-Protocols-and-Models/PYQs-and-Assignments/Mid-Sem-1_2026-27_Page-2.jpg",
+   "reason": "page of a multi-page paper; joined into Mid-Sem-1_2026-27.pdf"
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/COC3102-AIC3102_Operating-Systems/PYQs-and-Assignments/Mid-Sem-2_2026-27_3.jpg",
+   "reason": "another photo of the same paper as Mid-Sem-2_2026-27.jpg"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/COC3102-AIC3102_Operating-Systems/PYQs-and-Assignments/Mid-Sem-2_2026-27.jpg",
+   "meta": {
+    "title": "Mid-Sem-2 2026-27 · Operating Systems",
+    "summary": "Second internal examination paper on the Banker's algorithm safety calculation, with a resource-allocation snapshot and a request-grant question.",
+    "kind": "photo",
+    "year": "2026-27",
+    "credit": "Tabish, anonymous contributor"
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/ELA3402_Communication-Systems/PYQs-and-Assignments/Mid-Sem-1_2026-27_ELA3400.jpg",
+   "reason": "another photo of the same paper as Mid-Sem-1_2026-27_ELA3400.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/ELA3402_Communication-Systems/PYQs-and-Assignments/Mid-Sem-1_2026-27_ELA3400.pdf",
+   "meta": {
+    "year": "2026-27",
+    "credit": "Jibraan, anonymous contributor",
+    "note": "Cut from Collection_Papers_ELA3400_All.pdf (pages 12-12)",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/ELA3402_Communication-Systems/PYQs-and-Assignments/Z_Sessional_2026-27_ELA3402ELA3400.pdf"
+    ]
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/COC3092-AIC3092_Microprocessor-Theory-and-Applications/PYQs-and-Assignments/Mid-Sem-1_2026-27_COC3092.jpg",
+   "s": 1961869,
+   "h": "149bc5d285306bbe96f48b560a7e54d7e36ae1006087f0ea3d47fc879389b22b",
+   "t": 1798005011,
+   "meta": {
+    "title": "Mid-Sem 1 · 2026-27 · Microprocessor Theory and Applications (COC3092)",
+    "summary": "First Internal Examination question paper (photo).",
+    "kind": "photo",
+    "year": "2026-27",
+    "credit": "anonymous contributor"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/_Old-Syllabus-Subjects/AMO3512-EAMO3510_Numerical-Techniques/PYQs-and-Assignments/Mid-Sem-1_2026-27_AMS3512.jpg",
+   "s": 1824219,
+   "h": "4cebdff24a34112345f09362b96708f546ca12dfd97d69b3676962aaeed8ee54",
+   "t": 1798005049,
+   "meta": {
+    "title": "Mid-Sem 1 · 2026-27 · Numerical Techniques (AMS3512)",
+    "summary": "First Internal Examination, all branches: LU factorisation, SVD, Gerschgorin bounds, Jacobi eigenvalues, Taylor approximation error.",
+    "kind": "photo",
+    "year": "2026-27",
+    "credit": "anonymous contributor"
+   }
+  }
+ ]
+}

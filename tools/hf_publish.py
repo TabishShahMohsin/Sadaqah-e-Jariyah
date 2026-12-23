@@ -509,6 +509,10 @@ def recent_contributions(pub, limit=12):
             continue
         note = src.get("note", "")
         what = note.split(": ", 1)[1] if ": " in note else ""
+        rec = load_json(os.path.join(REPO, "_Inbox", f"Contrib-{src.get('submission')}.json"), {}) \
+            if src.get("submission") else {}
+        if rec.get("course_hint") or rec.get("context"):      # the contributor's own words, not the maintainer's notes
+            what = rec.get("course_hint") or rec.get("context")
         what = (what[:1].upper() + what[1:]).rstrip(".")
         courses = []
         for p in paths:

@@ -69,7 +69,7 @@ def merge_credit(old, who):
     return ", ".join(names)
 
 
-def finalize(it, workdir, scrub):
+def finalize(it, workdir, scrub, by_id=None):
     """The bytes that get published for a placed item: converted if needed, hidden metadata stripped.
     Works on a copy, so the contributor's original is never modified."""
     o = it["outcome"]
@@ -78,6 +78,19 @@ def finalize(it, workdir, scrub):
             it["outcome"] = {"action": "review", "reason": "couldn't convert to PDF", "auto": True}
             return None
     os.makedirs(os.path.join(workdir, "final"), exist_ok=True)
+    if o.get("pages") and by_id:                       # photos of one paper's pages → one PDF, each page upright
+        from PIL import Image
+        imgs = []
+        for pid in o["pages"]:
+            p = by_id[pid]
+            tmp = os.path.join(workdir, "final", f"{pid}.page.{p['ext']}")
+            shutil.copyfile(p["path"], tmp)
+            scrub.clean(tmp, p["ext"])
+            imgs.append(Image.open(tmp).convert("RGB"))
+            os.remove(tmp)
+        final = os.path.join(workdir, "final", f"{it['id']}.pdf")
+        imgs[0].save(final, "PDF", save_all=True, append_images=imgs[1:], resolution=200, quality=85)
+        return {"path": final, "size": os.path.getsize(final), "sha": util.sha256(final)}
     final = os.path.join(workdir, "final", f"{it['id']}.{it['ext']}")
     shutil.copyfile(it["path"], final)
     scrub.clean(final, it["ext"])

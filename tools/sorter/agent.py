@@ -48,11 +48,11 @@ TOOLS = [
          "id": {"type": "string"}, "archive_path": {"type": "string"}, "page": {"type": "integer"}}, "required": ["id", "archive_path"]}},
     {"name": "decide", "description": "Record decisions (one or more). Each is checked by the archive rules; errors come back "
      "and must be fixed. Actions: place (folder + name, optional professor/author/year/source), duplicate (of = archive path: "
-     "the archive already has this content; the existing copy gets the credit), twin (of = another id in this upload that is "
+     "the archive already has this content; the existing copy gets the credit), page (a photo that is page 2, 3 … of the same paper or document as another photo in this upload: of = the id of page 1, which you place; page = this page's number; they are published as one PDF), twin (of = another id in this upload that is "
      "kept instead), link (link inputs only: folder + name as title), reject (category + reason shown to the contributor), "
      "review (a person must look: say what to check; optional folder+name suggestion).",
      "input_schema": {"type": "object", "properties": {"decisions": {"type": "array", "items": {"type": "object", "properties": {
-         "id": {"type": "string"}, "action": {"type": "string", "enum": ["place", "duplicate", "twin", "link", "reject", "review"]},
+         "id": {"type": "string"}, "action": {"type": "string", "enum": ["place", "duplicate", "twin", "page", "link", "reject", "review"]},
          "folder": {"type": "string", "description": "e.g. Faculty-of-Engineering-and-Technology/BTech-and-BE/Mechanical-Engineering/Sem4/MEC2132_Machine-Design-I/Unit-3"},
          "name": {"type": "string", "description": "file name per CONVENTIONS.md, with the file's extension"},
          "professor": {"type": "string"}, "author": {"type": "string"}, "year": {"type": "string", "description": "YYYY-YY"},
@@ -60,7 +60,7 @@ TOOLS = [
          "title": {"type": "string", "description": "what students see in the list, e.g. 'Lecture 5 · Binary Codes and Binary Logic' (no teacher name; it is shown separately)"},
          "summary": {"type": "string", "description": "one sentence on what the file covers, max ~30 words"},
          "of": {"type": "string"}, "category": {"type": "string"}, "reason": {"type": "string"},
-         "confidence": {"type": "number"}, "flags": {"type": "array", "items": {"type": "string"}},
+         "page": {"type": "integer", "description": "with page: this file's page number (2 or more)"}, "confidence": {"type": "number"}, "flags": {"type": "array", "items": {"type": "string"}},
          "new_course": {"type": "object", "description": "only with place, when the course folder doesn't exist yet (rule 2b)",
                         "properties": {
                             "title": {"type": "string", "description": "official course title, e.g. 'Descriptive Statistics'"},
@@ -135,6 +135,8 @@ Every file you are given must end with exactly one decision. Work like a careful
    question paper, slides or notes, call similar (and view / compare when unsure). Same exam or same slides, even as a
    different scan or photo, → duplicate (of = that archive path). A different year, edition or extra pages → place it.
    Files in this upload marked as look-alikes of each other: view them; real copies → twin.
+   Photos of the pages of one paper (page 1 has the header; later pages continue the questions, "No. of Pages: 2", page numbers):
+   place page 1 and mark each later page as page (of = page 1's id) — never place the pages as separate files.
 6. Reject only for: copyright (published books, chapters, solution manuals, paid course material like Unacademy),
    personal_data (documents that are personal records rather than study material: marks or attendance lists, admit
    cards, fee receipts, ID or registration cards, CVs, phone numbers), not_study_material, out_of_scope (not

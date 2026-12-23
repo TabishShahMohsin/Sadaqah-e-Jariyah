@@ -4,9 +4,9 @@ from collections import Counter, defaultdict
 
 
 LABEL = {"place": "Placed", "credit": "Already in the archive (credited)", "duplicate": "Already in the archive (credited)",
-         "twin": "Copy of another file in this upload", "link": "Link entries", "review": "Needs a person",
+         "twin": "Copy of another file in this upload", "page": "Later page of a paper (joined into its PDF)", "link": "Link entries", "review": "Needs a person",
          "reject": "Not added", "ignored": "System files ignored", "unpacked": "Opened (zip or multi-sheet file)"}
-ORDER = ["review", "place", "link", "duplicate", "credit", "twin", "reject", "unpacked", "ignored"]
+ORDER = ["review", "place", "link", "duplicate", "credit", "twin", "page", "reject", "unpacked", "ignored"]
 
 
 def md(s):
