@@ -1,0 +1,106 @@
+{
+ "id": "20261224-210715-rename-old-subjects",
+ "created": "2026-12-24T21:07:15+00:00",
+ "source": {
+  "kind": "rename",
+  "by": "maintainer",
+  "note": "folder names of retired subjects spelled out"
+ },
+ "ops": [
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BSc-Chemistry/_Old-Syllabus-Subjects/CHB353_Physical-Chemistry-H/PYQs-and-Assignments/Sem-End_2022-23.pdf",
+   "to": "Faculty-of-Science/BSc-Chemistry/_Old-Syllabus-Subjects/CHB353_Physical-Chemistry-II/PYQs-and-Assignments/Sem-End_2022-23.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/BSc-Chemistry/_Old-Syllabus-Subjects/CHB353_Physical-Chemistry-H/PYQs-and-Assignments/Sem-End_2022-23_2.pdf",
+   "to": "Faculty-of-Science/BSc-Chemistry/_Old-Syllabus-Subjects/CHB353_Physical-Chemistry-II/PYQs-and-Assignments/Sem-End_2022-23_2.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MSc-Chemistry/_Old-Syllabus-Subjects/CHM1012_Metals-and-Health-Inorg-Pha-and-Metalloenzymes/PYQs-and-Assignments/Sem-End_2022-23.pdf",
+   "to": "Faculty-of-Science/MSc-Chemistry/_Old-Syllabus-Subjects/CHM1012_Metals-and-Health-Inorganic-Pharmaceuticals-and-Metalloenzymes/PYQs-and-Assignments/Sem-End_2022-23.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MSc-Chemistry/_Old-Syllabus-Subjects/CHM1012_Metals-and-Health-Inorg-Pha-and-Metalloenzymes/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "to": "Faculty-of-Science/MSc-Chemistry/_Old-Syllabus-Subjects/CHM1012_Metals-and-Health-Inorganic-Pharmaceuticals-and-Metalloenzymes/PYQs-and-Assignments/Sem-End_2023-24.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MSc-Chemistry/_Old-Syllabus-Subjects/CHM3002_Application-of-spectroscopy-to-Inorganic-Systems/PYQs-and-Assignments/Sem-End_2022-23.pdf",
+   "to": "Faculty-of-Science/MSc-Chemistry/_Old-Syllabus-Subjects/CHM3002_Application-of-Spectroscopy-to-Inorganic-Systems/PYQs-and-Assignments/Sem-End_2022-23.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MSc-Geography/_Old-Syllabus-Subjects/GGM3072_Geographical-Information-Systems-gis/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "to": "Faculty-of-Science/MSc-Geography/_Old-Syllabus-Subjects/GGM3072_Geographical-Information-Systems/PYQs-and-Assignments/Sem-End_2023-24.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MSc-Geography/_Old-Syllabus-Subjects/GGM3072_Geographical-Information-Systems-gis/PYQs-and-Assignments/Sem-End_2024-25.pdf",
+   "to": "Faculty-of-Science/MSc-Geography/_Old-Syllabus-Subjects/GGM3072_Geographical-Information-Systems/PYQs-and-Assignments/Sem-End_2024-25.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MSc-Geography/_Old-Syllabus-Subjects/GGM3072_Geographical-Information-Systems-gis/PYQs-and-Assignments/Sem-End_2025-26.pdf",
+   "to": "Faculty-of-Science/MSc-Geography/_Old-Syllabus-Subjects/GGM3072_Geographical-Information-Systems/PYQs-and-Assignments/Sem-End_2025-26.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MSc-Geography/_Old-Syllabus-Subjects/GGM4005_Modern-Concept-in-Geography/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "to": "Faculty-of-Science/MSc-Geography/_Old-Syllabus-Subjects/GGM4005_Modern-Concepts-in-Geography/PYQs-and-Assignments/Sem-End_2023-24.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MSc-Geography/_Old-Syllabus-Subjects/GGM4005_Modern-Concept-in-Geography/PYQs-and-Assignments/Sem-End_2025-26.pdf",
+   "to": "Faculty-of-Science/MSc-Geography/_Old-Syllabus-Subjects/GGM4005_Modern-Concepts-in-Geography/PYQs-and-Assignments/Sem-End_2025-26.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MSc-Geography/_Old-Syllabus-Subjects/GGM4091_General-Geography-0-e/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "to": "Faculty-of-Science/MSc-Geography/_Old-Syllabus-Subjects/GGM4091_General-Geography/PYQs-and-Assignments/Sem-End_2023-24.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Science/MSc-Mathematics/_Old-Syllabus-Subjects/MMM2091_Elementuof-Basic-Mathematics/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "to": "Faculty-of-Science/MSc-Mathematics/_Old-Syllabus-Subjects/MMM2091_Elements-of-Basic-Mathematics/PYQs-and-Assignments/Sem-End_2023-24.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Social-Sciences/BA-Political-Science/_Old-Syllabus-Subjects/PLB351_Western-Political-Thought-Plato-to-Rousseau-Main/PYQs-and-Assignments/Sem-End_2025-26.pdf",
+   "to": "Faculty-of-Social-Sciences/BA-Political-Science/_Old-Syllabus-Subjects/PLB351_Western-Political-Thought-Plato-to-Rousseau/PYQs-and-Assignments/Sem-End_2025-26.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Social-Sciences/BA-Political-Science/_Old-Syllabus-Subjects/PLB351_Western-Political-Thought-Plato-to-Rousseau-Main/PYQs-and-Assignments/Sem-End_2025-26_2.pdf",
+   "to": "Faculty-of-Social-Sciences/BA-Political-Science/_Old-Syllabus-Subjects/PLB351_Western-Political-Thought-Plato-to-Rousseau/PYQs-and-Assignments/Sem-End_2025-26_2.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Social-Sciences/MA-Political-Science/_Old-Syllabus-Subjects/PLM1003_Principles-of-public-administration/PYQs-and-Assignments/Sem-End_2025-26.pdf",
+   "to": "Faculty-of-Social-Sciences/MA-Political-Science/_Old-Syllabus-Subjects/PLM1003_Principles-of-Public-Administration/PYQs-and-Assignments/Sem-End_2025-26.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Social-Sciences/MA-Political-Science/_Old-Syllabus-Subjects/PLM1005_International-Law-peace/PYQs-and-Assignments/Sem-End_2024-25.pdf",
+   "to": "Faculty-of-Social-Sciences/MA-Political-Science/_Old-Syllabus-Subjects/PLM1005_International-Law-Peace/PYQs-and-Assignments/Sem-End_2024-25.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Social-Sciences/MA-Political-Science/_Old-Syllabus-Subjects/PLM1005_International-Law-peace/PYQs-and-Assignments/Sem-End_2025-26.pdf",
+   "to": "Faculty-of-Social-Sciences/MA-Political-Science/_Old-Syllabus-Subjects/PLM1005_International-Law-Peace/PYQs-and-Assignments/Sem-End_2025-26.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Social-Sciences/MA-Political-Science/_Old-Syllabus-Subjects/PLM3001_Modern-Indian-and-Social-Political-Thought/PYQs-and-Assignments/Sem-End_2025-26.pdf",
+   "to": "Faculty-of-Social-Sciences/MA-Political-Science/_Old-Syllabus-Subjects/PLM3001_Modern-Indian-Social-and-Political-Thought/PYQs-and-Assignments/Sem-End_2025-26.pdf"
+  },
+  {
+   "op": "move",
+   "from": "Faculty-of-Social-Sciences/MA-Political-Science/_Old-Syllabus-Subjects/PLM3005_Foreign-Policy-in-India/PYQs-and-Assignments/Sem-End_2025-26.pdf",
+   "to": "Faculty-of-Social-Sciences/MA-Political-Science/_Old-Syllabus-Subjects/PLM3005_Foreign-Policy-of-India/PYQs-and-Assignments/Sem-End_2025-26.pdf"
+  }
+ ]
+}

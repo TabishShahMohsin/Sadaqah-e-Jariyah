@@ -1,0 +1,59 @@
+{
+ "id": "20261224-210513-dedup",
+ "created": "2026-12-24T21:05:13+00:00",
+ "source": {
+  "kind": "dedup",
+  "by": "maintainer",
+  "note": "duplicates within a course, merged with tools/dupes.py"
+ },
+ "ops": [
+  {
+   "op": "meta",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4103-MBBD4104_General-Surgery/PYQs-and-Assignments/Prof-Exam_2023-24.pdf",
+   "meta": {
+    "title": "General Surgery Paper-I (section A) (mcq) · end-semester paper, 2023-24",
+    "aka": [
+     "Faculty-of-Medicine/MBBS/Prof-4/MBBD4103-MBBD4104_General-Surgery/PYQs-and-Assignments/Sem-End_2023-24.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4103-MBBD4104_General-Surgery/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4103-MBBD4104_General-Surgery/PYQs-and-Assignments/Prof-Exam_2023-24.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4103-MBBD4104_General-Surgery/PYQs-and-Assignments/Prof-Exam_2023-24_2.pdf",
+   "meta": {
+    "title": "General Surgery Paper-II (section B) · end-semester paper, 2023-24",
+    "aka": [
+     "Faculty-of-Medicine/MBBS/Prof-4/MBBD4103-MBBD4104_General-Surgery/PYQs-and-Assignments/Sem-End_2023-24_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4103-MBBD4104_General-Surgery/PYQs-and-Assignments/Sem-End_2023-24_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4103-MBBD4104_General-Surgery/PYQs-and-Assignments/Prof-Exam_2023-24_2.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4103-MBBD4104_General-Surgery/PYQs-and-Assignments/Prof-Exam_2023-24_MBBD4013.pdf",
+   "meta": {
+    "title": "General Surgery Paper-I (section B) · end-semester paper, 2023-24",
+    "aka": [
+     "Faculty-of-Medicine/MBBS/Prof-4/MBBD4103-MBBD4104_General-Surgery/PYQs-and-Assignments/Sem-End_2023-24_3.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4103-MBBD4104_General-Surgery/PYQs-and-Assignments/Sem-End_2023-24_3.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4103-MBBD4104_General-Surgery/PYQs-and-Assignments/Prof-Exam_2023-24_MBBD4013.pdf"
+  }
+ ]
+}

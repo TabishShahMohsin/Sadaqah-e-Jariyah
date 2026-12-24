@@ -1,0 +1,165 @@
+{
+ "id": "20261224-210645-dedup",
+ "created": "2026-12-24T21:06:45+00:00",
+ "source": {
+  "kind": "dedup",
+  "by": "maintainer",
+  "note": "almost-duplicates inside a course, each pair compared page by page and by eye twice (tools/near_dupes.py)"
+ },
+ "ops": [
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/MSc-Statistics/_Old-Syllabus-Subjects/STM1005_Linear-Algebra-and-Matrix-Computations/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Science/MSc-Statistics/_Old-Syllabus-Subjects/STM1005_Linear-Algebra-and-Matrix-Computations/PYQs-and-Assignments/Sem-End_2023-24_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Science/MSc-Statistics/_Old-Syllabus-Subjects/STM1005_Linear-Algebra-and-Matrix-Computations/PYQs-and-Assignments/Sem-End_2023-24_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Science/MSc-Statistics/_Old-Syllabus-Subjects/STM1005_Linear-Algebra-and-Matrix-Computations/PYQs-and-Assignments/Sem-End_2023-24.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/MSc-Statistics/Electives/STM4091_Applied-Statistics/PYQs-and-Assignments/Sem-End_2023-24_STM-2091.pdf",
+   "meta": {
+    "year": "2017-24",
+    "summary": "Eight-page compilation of older STM-4091/ORM-4091 Applied Statistics end-semester question papers from 2017-18 onwards.",
+    "source": "Mohd Rameez Khan",
+    "credit": "Department of Computer Science, AMU, Mohd Rameez Khan",
+    "aka": [
+     "Faculty-of-Science/MSc-Statistics/Electives/STM4091_Applied-Statistics/PYQs-and-Assignments/Sem-End_2023-24_STM2091.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Science/MSc-Statistics/Electives/STM4091_Applied-Statistics/PYQs-and-Assignments/Sem-End_2023-24_STM2091.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Science/MSc-Statistics/Electives/STM4091_Applied-Statistics/PYQs-and-Assignments/Sem-End_2023-24_STM-2091.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/MSc-Mathematics/_Old-Syllabus-Subjects/MMM2091_Elementuof-Basic-Mathematics/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Science/MSc-Mathematics/_Old-Syllabus-Subjects/MMM2091_Elementuof-Basic-Mathematics/PYQs-and-Assignments/Sem-End_2023-24_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Science/MSc-Mathematics/_Old-Syllabus-Subjects/MMM2091_Elementuof-Basic-Mathematics/PYQs-and-Assignments/Sem-End_2023-24_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Science/MSc-Mathematics/_Old-Syllabus-Subjects/MMM2091_Elementuof-Basic-Mathematics/PYQs-and-Assignments/Sem-End_2023-24.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BSc-Geography/_Old-Syllabus-Subjects/GGB5P3_Astronomy-and-Map-Projections/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Science/BSc-Geography/_Old-Syllabus-Subjects/GGB5P3_Astronomy-and-Map-Projections/PYQs-and-Assignments/Sem-End_2023-24_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Science/BSc-Geography/_Old-Syllabus-Subjects/GGB5P3_Astronomy-and-Map-Projections/PYQs-and-Assignments/Sem-End_2023-24_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Science/BSc-Geography/_Old-Syllabus-Subjects/GGB5P3_Astronomy-and-Map-Projections/PYQs-and-Assignments/Sem-End_2023-24.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/MSc-Cyber-Security-and-Digital-Forensics/Sem1/CSMS1P01_Laboratory-Course-I/Manuals/Lab-Manual_2022-23.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Science/MSc-Cyber-Security-and-Digital-Forensics/Sem1/CSMS1P01_Laboratory-Course-I/Manuals/Lab-Manual.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Science/MSc-Cyber-Security-and-Digital-Forensics/Sem1/CSMS1P01_Laboratory-Course-I/Manuals/Lab-Manual.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Science/MSc-Cyber-Security-and-Digital-Forensics/Sem1/CSMS1P01_Laboratory-Course-I/Manuals/Lab-Manual_2022-23.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BSc-Chemistry/_Old-Syllabus-Subjects/CHB663_Inorganic-Chemistry/PYQs-and-Assignments/Sem-End_2022-23_2.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Science/BSc-Chemistry/_Old-Syllabus-Subjects/CHB663_Inorganic-Chemistry/PYQs-and-Assignments/Sem-End_2022-23.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Science/BSc-Chemistry/_Old-Syllabus-Subjects/CHB663_Inorganic-Chemistry/PYQs-and-Assignments/Sem-End_2022-23.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Science/BSc-Chemistry/_Old-Syllabus-Subjects/CHB663_Inorganic-Chemistry/PYQs-and-Assignments/Sem-End_2022-23_2.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BSc-Chemistry/Sem2/CHBSMJ2001_Foundation-Course-of-Organic-Chemistry/PYQs-and-Assignments/Sem-End_2022-23_2.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Science/BSc-Chemistry/Sem2/CHBSMJ2001_Foundation-Course-of-Organic-Chemistry/PYQs-and-Assignments/Sem-End_2022-23.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Science/BSc-Chemistry/Sem2/CHBSMJ2001_Foundation-Course-of-Organic-Chemistry/PYQs-and-Assignments/Sem-End_2022-23.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Science/BSc-Chemistry/Sem2/CHBSMJ2001_Foundation-Course-of-Organic-Chemistry/PYQs-and-Assignments/Sem-End_2022-23_2.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BSc-Chemistry/Sem2/CHBSMJ2002_Chemistry-of-Noble-gases-d-block-elements-and-Coordination-chemistry/PYQs-and-Assignments/Sem-End_2022-23_2.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Science/BSc-Chemistry/Sem2/CHBSMJ2002_Chemistry-of-Noble-gases-d-block-elements-and-Coordination-chemistry/PYQs-and-Assignments/Sem-End_2022-23.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Science/BSc-Chemistry/Sem2/CHBSMJ2002_Chemistry-of-Noble-gases-d-block-elements-and-Coordination-chemistry/PYQs-and-Assignments/Sem-End_2022-23.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Science/BSc-Chemistry/Sem2/CHBSMJ2002_Chemistry-of-Noble-gases-d-block-elements-and-Coordination-chemistry/PYQs-and-Assignments/Sem-End_2022-23_2.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Manuals/CCB-5S2_Lab-Manual_2020-21.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Manuals/Lab-Manual_CCB5S2_2021-22_Senior-Project-I.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Manuals/Lab-Manual_CCB5S2_2021-22_Senior-Project-I.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Manuals/CCB-5S2_Lab-Manual_2020-21.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/MSc-Data-Science/_Old-Syllabus-Subjects/DSM1004_Probability-and-Distributions-Theory/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Science/MSc-Data-Science/_Old-Syllabus-Subjects/DSM1004_Probability-and-Distributions-Theory/PYQs-and-Assignments/Sem-End_2023-24_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Science/MSc-Data-Science/_Old-Syllabus-Subjects/DSM1004_Probability-and-Distributions-Theory/PYQs-and-Assignments/Sem-End_2023-24_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Science/MSc-Data-Science/_Old-Syllabus-Subjects/DSM1004_Probability-and-Distributions-Theory/PYQs-and-Assignments/Sem-End_2023-24.pdf"
+  }
+ ]
+}
