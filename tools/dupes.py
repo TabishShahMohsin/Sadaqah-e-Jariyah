@@ -472,9 +472,13 @@ def merge(groups, note="", log=print, move_files=True, credit_all=None):
         return None
     path = sej.write_change(ops, {"kind": "dedup", "by": "maintainer", "note": note or "duplicates merged"}, "dedup")
     if move_files:
+        gone = {op["p"] for op in ops if op["op"] == "remove"}
+        kept = {p.lower() for p in sej.load_state() if p not in gone}
         for op in ops:
             if op["op"] == "remove":
                 src = os.path.join(REPO, op["p"])
+                if op["p"].lower() in kept:     # on a drive blind to capitals this name IS the kept file
+                    continue
                 if os.path.exists(src):
                     dst = os.path.join(DUP_DIR, op["p"])
                     os.makedirs(os.path.dirname(dst), exist_ok=True)
