@@ -1,0 +1,3048 @@
+{
+ "id": "20261224-181604-split-papers",
+ "created": "2026-12-24T18:16:04+00:00",
+ "source": {
+  "kind": "reorganise",
+  "by": "maintainer",
+  "note": "Question-paper sets and collections split into single papers, each in its course"
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem4/CHC2002_Process-Instrumentation/PYQs-and-Assignments/Mid-Sem_2024-25_CHC3090.pdf",
+   "s": 575557,
+   "h": "ec1122b477774d6afaaf7474aea9e2b3af3db6d65d8c47a6fc5790e0c8c5c93d",
+   "t": 1798136158,
+   "meta": {
+    "credit": "Kazmin Ahmad",
+    "note": "Cut from Sem5-Papers-Collection_00007684-2nd-midsem-5th-semester.pdf (pages 1-1)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem4/CHC2022_Chemical-Reaction-Engineering/PYQs-and-Assignments/Mid-Sem_2024-25_CHC3100.pdf",
+   "s": 101294,
+   "h": "db974077117ccc3963cc36a83aff752c5f11b36e5ed7c2fcfe57570dd90b2287",
+   "t": 1798136158,
+   "meta": {
+    "credit": "Kazmin Ahmad",
+    "note": "Cut from Sem5-Papers-Collection_00007684-2nd-midsem-5th-semester.pdf (pages 2-2)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem4/CHC2082_Mass-Transfer-Operations/PYQs-and-Assignments/Mid-Sem_2024-25_CHC3080.pdf",
+   "s": 614808,
+   "h": "32c8b2cf8e297395a5b7dd7eb4825751f21bcf97d9d695eab3ebc56a881b5bc9",
+   "t": 1798136158,
+   "meta": {
+    "credit": "Kazmin Ahmad",
+    "note": "Cut from Sem5-Papers-Collection_00007684-2nd-midsem-5th-semester.pdf (pages 3-3)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem4/CHC2092_Equilibrium-Stage-Processes/PYQs-and-Assignments/Mid-Sem_2024-25_CHC3110.pdf",
+   "s": 449795,
+   "h": "3b91d36b86b52757307853c3ad7dbca0ef1f48db561f8725758223220b94e95b",
+   "t": 1798136158,
+   "meta": {
+    "credit": "Kazmin Ahmad",
+    "note": "Cut from Sem5-Papers-Collection_00007684-2nd-midsem-5th-semester.pdf (pages 4-4)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/_Old-Syllabus-Subjects/CHE3210_De-I-Bioprocess-Engineering/PYQs-and-Assignments/Mid-Sem_2024-25.pdf",
+   "s": 582192,
+   "h": "272cca50e9bcb2f76431f1516b6ae97f4b94a8b537300df2f128716853fbc8aa",
+   "t": 1798136158,
+   "meta": {
+    "credit": "Kazmin Ahmad",
+    "note": "Cut from Sem5-Papers-Collection_00007684-2nd-midsem-5th-semester.pdf (pages 5-5)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/PYQs-and-Assignments/Mid-Sem_2024-25_MEH3450_2.pdf",
+   "s": 1450645,
+   "h": "8b4c32f0722ca10eaf278dcc1484e328f8a3ef7dd2245578405466ef07f283b4",
+   "t": 1798136158,
+   "meta": {
+    "credit": "Kazmin Ahmad",
+    "note": "Cut from Sem5-Papers-Collection_00007684-2nd-midsem-5th-semester.pdf (pages 6-7)"
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/_General-PYQs/Sem5-Papers-Collection_00007684-2nd-midsem-5th-semester.pdf",
+   "reason": "split into its papers (tools/split_papers.py)"
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem4/CHC2002_Process-Instrumentation/PYQs-and-Assignments/Mid-Sem_2024-25_CHC3090_2.pdf",
+   "s": 434452,
+   "h": "5353e6c0b46375e3f8eeb82ccfc690a95947b58b012cbab88e974b5515afe734",
+   "t": 1798136158,
+   "meta": {
+    "credit": "Kazmin Ahmad",
+    "note": "Cut from Sem5-Papers-Collection_00007685-Midsem-1st-5th-sem.pdf (pages 1-1)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/_Old-Syllabus-Subjects/CHE3210_De-I-Bioprocess-Engineering/PYQs-and-Assignments/Mid-Sem_2024-25_2.pdf",
+   "s": 1371578,
+   "h": "52142c326d793761106dc5e089f4ea83df2359ad5b92c4e5d46c531885dc895c",
+   "t": 1798136158,
+   "meta": {
+    "credit": "Kazmin Ahmad",
+    "note": "Cut from Sem5-Papers-Collection_00007685-Midsem-1st-5th-sem.pdf (pages 2-3)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem4/CHC2092_Equilibrium-Stage-Processes/PYQs-and-Assignments/Mid-Sem_2024-25_CHC3110_2.pdf",
+   "s": 637546,
+   "h": "590ccad489869a5508b5fcba970ac0ad7b1bf93f371c55021659bb7431bc105a",
+   "t": 1798136158,
+   "meta": {
+    "credit": "Kazmin Ahmad",
+    "note": "Cut from Sem5-Papers-Collection_00007685-Midsem-1st-5th-sem.pdf (pages 4-4)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/PYQs-and-Assignments/Mid-Sem_2024-25_MEH3450_3.pdf",
+   "s": 1951939,
+   "h": "fab999da1c658ab3c73f44cc6a0e91bfc6f5e82176374a455af9a3b0cc2405c3",
+   "t": 1798136158,
+   "meta": {
+    "credit": "Kazmin Ahmad",
+    "note": "Cut from Sem5-Papers-Collection_00007685-Midsem-1st-5th-sem.pdf (pages 5-7)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem4/CHC2082_Mass-Transfer-Operations/PYQs-and-Assignments/Mid-Sem_2024-25_CHC3080_2.pdf",
+   "s": 763924,
+   "h": "8234a9b248ec23aa780744e69832427e535f1091470424bdba8acaca07f4ddbe",
+   "t": 1798136158,
+   "meta": {
+    "credit": "Kazmin Ahmad",
+    "note": "Cut from Sem5-Papers-Collection_00007685-Midsem-1st-5th-sem.pdf (pages 8-8)"
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/_General-PYQs/Sem5-Papers-Collection_00007685-Midsem-1st-5th-sem.pdf",
+   "reason": "split into its papers (tools/split_papers.py)"
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem6/CHC3132_Chemical-Process-Industries/PYQs-and-Assignments/Sem-End_2022-23_CHC3130_2.pdf",
+   "s": 505385,
+   "h": "0f5c747dc34287ee2028367ca587e3f91a93b13c3fa20c37a76cc0a5333bb4d6",
+   "t": 1798136158,
+   "meta": {
+    "credit": "Kazmin Ahmad",
+    "note": "Cut from Sem5-Papers-Collection_22-23-paper-end-sem.pdf (pages 1-1)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem5/CHC3122_Process-Equipment-Design/PYQs-and-Assignments/Sem-End_2022-23_CHC3140_2.pdf",
+   "s": 4976999,
+   "h": "9824ebf8b9613e45afaaeed8b3186454db5ac22e0f58c66f6f2615a4880a0d07",
+   "t": 1798136158,
+   "meta": {
+    "credit": "Kazmin Ahmad",
+    "note": "Cut from Sem5-Papers-Collection_22-23-paper-end-sem.pdf (pages 2-11)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem7/CHC4122_Process-Dynamics-and-Control/PYQs-and-Assignments/Sem-End_2022-23_CHC3150_2.pdf",
+   "s": 1086658,
+   "h": "26f44b42793ae178b9df151995e2e87caa430cf99d794efd09022aafdfa7c4fc",
+   "t": 1798136159,
+   "meta": {
+    "credit": "Kazmin Ahmad",
+    "note": "Cut from Sem5-Papers-Collection_22-23-paper-end-sem.pdf (pages 12-13)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem6/CHC3162_Energy-Engineering-and-Management/PYQs-and-Assignments/Sem-End_2022-23_CHC3160_2.pdf",
+   "s": 1013207,
+   "h": "7d0271da431d735195025b934994115af01a21983ff27aa8c6e116bed155b1df",
+   "t": 1798136159,
+   "meta": {
+    "credit": "Kazmin Ahmad",
+    "note": "Cut from Sem5-Papers-Collection_22-23-paper-end-sem.pdf (pages 14-15)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem4/CHC2022_Chemical-Reaction-Engineering/PYQs-and-Assignments/Sem-End_2022-23_CHC3170.pdf",
+   "s": 1087090,
+   "h": "09f2bb005ff13407463b66b191597eeea6e7aee7e38b4a1d3166488047b8b8cd",
+   "t": 1798136159,
+   "meta": {
+    "credit": "Kazmin Ahmad",
+    "note": "Cut from Sem5-Papers-Collection_22-23-paper-end-sem.pdf (pages 16-17)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem6/CHC3182_Transport-Phenomena/PYQs-and-Assignments/Sem-End_2022-23_CHC3180_3.pdf",
+   "s": 3144548,
+   "h": "25063c27b3763cbeae480130e1c14caad3c1145c4d576889769be97158ec8c3a",
+   "t": 1798136159,
+   "meta": {
+    "credit": "Kazmin Ahmad",
+    "note": "Cut from Sem5-Papers-Collection_22-23-paper-end-sem.pdf (pages 18-23)"
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/_General-PYQs/Sem5-Papers-Collection_22-23-paper-end-sem.pdf",
+   "reason": "split into its papers (tools/split_papers.py)"
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem6/CHC3132_Chemical-Process-Industries/PYQs-and-Assignments/Sem-End_2023-24_CHC3130_2.pdf",
+   "s": 572836,
+   "h": "be21d48a63ab99843d197546bf086445054979e3c8c5dbfbae72113447f2eff8",
+   "t": 1798136159,
+   "meta": {
+    "credit": "Kazmin Ahmad",
+    "note": "Cut from Sem5-Papers-Collection_5th-sem-pyq-end-sem.pdf (pages 1-2)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem5/CHC3122_Process-Equipment-Design/PYQs-and-Assignments/Sem-End_2023-24_CHC3140_2.pdf",
+   "s": 4274714,
+   "h": "5c990e8a154b8553b7dd0ccf6a60598de3e388a0bf2b17a85c85237f0de995f5",
+   "t": 1798136159,
+   "meta": {
+    "credit": "Kazmin Ahmad",
+    "note": "Cut from Sem5-Papers-Collection_5th-sem-pyq-end-sem.pdf (pages 3-15)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem7/CHC4122_Process-Dynamics-and-Control/PYQs-and-Assignments/Sem-End_2023-24_CHC3150_2.pdf",
+   "s": 771092,
+   "h": "136abe54bb2acb2c542c94ce7e9f645f22206885127169305e26ad8ef1638265",
+   "t": 1798136159,
+   "meta": {
+    "credit": "Kazmin Ahmad",
+    "note": "Cut from Sem5-Papers-Collection_5th-sem-pyq-end-sem.pdf (pages 16-17)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem6/CHC3162_Energy-Engineering-and-Management/PYQs-and-Assignments/Sem-End_2023-24_CHC3160_2.pdf",
+   "s": 689985,
+   "h": "d663b394725520cf2d37aefd33f241ad09c22b0118af5ab2257fa3e04ade52d3",
+   "t": 1798136159,
+   "meta": {
+    "credit": "Kazmin Ahmad",
+    "note": "Cut from Sem5-Papers-Collection_5th-sem-pyq-end-sem.pdf (pages 18-19)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem4/CHC2022_Chemical-Reaction-Engineering/PYQs-and-Assignments/Sem-End_2023-24_CHC3170_2.pdf",
+   "s": 728197,
+   "h": "b8c990079d51de0a28a7963bbf281eadd63e0074fbd234bac1ea8cb6cb076450",
+   "t": 1798136159,
+   "meta": {
+    "credit": "Kazmin Ahmad",
+    "note": "Cut from Sem5-Papers-Collection_5th-sem-pyq-end-sem.pdf (pages 20-21)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem6/CHC3182_Transport-Phenomena/PYQs-and-Assignments/Sem-End_2023-24_CHC3180_2.pdf",
+   "s": 5595858,
+   "h": "c19bef48c38373ef2fcc48ce11a2873b1b685b868611fe3a8ac36226bde7ce17",
+   "t": 1798136159,
+   "meta": {
+    "credit": "Kazmin Ahmad",
+    "note": "Cut from Sem5-Papers-Collection_5th-sem-pyq-end-sem.pdf (pages 22-37)"
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/_General-PYQs/Sem5-Papers-Collection_5th-sem-pyq-end-sem.pdf",
+   "reason": "split into its papers (tools/split_papers.py)"
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Technology/Sem3/AMS2412_Higher-Mathematics/PYQs-and-Assignments/Mid-Sem_2023-24_AMS2410.pdf",
+   "s": 91850,
+   "h": "1fc228d15657d02bce0af5d1cf6faa32d764f0172d4b3b572e359cdda499f1a0",
+   "t": 1798136159,
+   "meta": {
+    "credit": "Kazmin Ahmad",
+    "note": "Cut from Sem5-Papers-Collection_Math-masoom-5-sem-pyq-midsem-01.pdf (pages 1-1)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Technology/Sem3/AMS2412_Higher-Mathematics/PYQs-and-Assignments/Mid-Sem_2018-19_AM2410.pdf",
+   "s": 103299,
+   "h": "b6d3adc08ce1c99a57e1b7d392d95c850b5a2216a5315d0e72dfd14c2899839b",
+   "t": 1798136159,
+   "meta": {
+    "credit": "Kazmin Ahmad",
+    "note": "Cut from Sem5-Papers-Collection_Math-masoom-5-sem-pyq-midsem-01.pdf (pages 2-2)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Technology/Sem3/AMS2412_Higher-Mathematics/PYQs-and-Assignments/Mid-Sem_2022-23_AMS2410.pdf",
+   "s": 102953,
+   "h": "6c746f127b0d217c0619dfc9e6396b35f496e31746a613eff69402ded10cc00a",
+   "t": 1798136159,
+   "meta": {
+    "credit": "Kazmin Ahmad",
+    "note": "Cut from Sem5-Papers-Collection_Math-masoom-5-sem-pyq-midsem-01.pdf (pages 3-3)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Technology/Sem3/AMS2412_Higher-Mathematics/PYQs-and-Assignments/Mid-Sem_2023-24_AMS2410_2.pdf",
+   "s": 72397,
+   "h": "0d8422e77d1904c835dd903d4e1e898223653d9d60f0e49858ddb6c1ecfa1087",
+   "t": 1798136159,
+   "meta": {
+    "credit": "Kazmin Ahmad",
+    "note": "Cut from Sem5-Papers-Collection_Math-masoom-5-sem-pyq-midsem-01.pdf (pages 4-4)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Technology/Sem3/AMS2412_Higher-Mathematics/PYQs-and-Assignments/Sem-End_2023-24_AMS2410_3.pdf",
+   "s": 239565,
+   "h": "eecec933cfd56c4ae2db4eb2e41a965593597d1c0420143b8565ec500519fe32",
+   "t": 1798136159,
+   "meta": {
+    "credit": "Kazmin Ahmad",
+    "note": "Cut from Sem5-Papers-Collection_Math-masoom-5-sem-pyq-midsem-01.pdf (pages 5-6)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Technology/Sem3/AMS2412_Higher-Mathematics/PYQs-and-Assignments/Sem-End_2024-25_AMS2410_3.pdf",
+   "s": 181259,
+   "h": "ed8b233de23789a6a67a71f129e1f372dbd7569ccfd12d14f8e194116c85d4db",
+   "t": 1798136159,
+   "meta": {
+    "credit": "Kazmin Ahmad",
+    "note": "Cut from Sem5-Papers-Collection_Math-masoom-5-sem-pyq-midsem-01.pdf (pages 7-8)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Technology/Sem3/AMS2412_Higher-Mathematics/PYQs-and-Assignments/Sem-End_2022-23_AMS2410_3.pdf",
+   "s": 297959,
+   "h": "0e31bbe916c7e3386efec4e3ce5ca505d43f9433ac530819b77170ef3b438c51",
+   "t": 1798136159,
+   "meta": {
+    "credit": "Kazmin Ahmad",
+    "note": "Cut from Sem5-Papers-Collection_Math-masoom-5-sem-pyq-midsem-01.pdf (pages 9-10)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/AMS2612_Higher-Mathematics/PYQs-and-Assignments/Sem-End_2019-20_AM241.pdf",
+   "s": 238080,
+   "h": "9a1e564635095378fb10e2cae917972d8bb32c618e14fd2b75b42fb0e30bfa16",
+   "t": 1798136159,
+   "meta": {
+    "credit": "Kazmin Ahmad",
+    "note": "Cut from Sem5-Papers-Collection_Math-masoom-5-sem-pyq-midsem-01.pdf (pages 11-12)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/AMS2612_Higher-Mathematics/PYQs-and-Assignments/Sem-End_2018-19_AM241.pdf",
+   "s": 203490,
+   "h": "f62dcfce56ca0c78a43b40d84c552fdab5e26bfcb19edd728e6355f68e00f2fc",
+   "t": 1798136159,
+   "meta": {
+    "credit": "Kazmin Ahmad",
+    "note": "Cut from Sem5-Papers-Collection_Math-masoom-5-sem-pyq-midsem-01.pdf (pages 13-14)"
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/_General-PYQs/Sem5-Papers-Collection_Math-masoom-5-sem-pyq-midsem-01.pdf",
+   "reason": "split into its papers (tools/split_papers.py)"
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/_Old-Syllabus-Subjects/ACA2120_Material-Science-and-Engineering-Materials/PYQs-and-Assignments/Mid-Sem_2023-24.pdf",
+   "s": 464567,
+   "h": "729b6e3dc54a3b92dca371c8276d9ee6260d5ce30afcc36bb4a36864a799fac8",
+   "t": 1798136159,
+   "meta": {
+    "credit": "Kazmin Ahmad",
+    "note": "Cut from Sem5-Papers-Collection_Midsem-Endsem.pdf (pages 1-1)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Technology/Sem3/AMS2412_Higher-Mathematics/PYQs-and-Assignments/Sem-End_2023-24_AMS2410_4.pdf",
+   "s": 909299,
+   "h": "ba7cc441e54d31dd6c952dc5c736b66127188a5776559c33a35b0477975c86ec",
+   "t": 1798136159,
+   "meta": {
+    "credit": "Kazmin Ahmad",
+    "note": "Cut from Sem5-Papers-Collection_Midsem-Endsem.pdf (pages 2-3)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem5/CHA3012_Biology-for-Engineers/PYQs-and-Assignments/Sem-End_2023-24_CHA2020_2.pdf",
+   "s": 678447,
+   "h": "0c34e612ad916bd0c936e31d92d46984733a187369b3e35e950d29faa28887f4",
+   "t": 1798136159,
+   "meta": {
+    "credit": "Kazmin Ahmad",
+    "note": "Cut from Sem5-Papers-Collection_Midsem-Endsem.pdf (pages 4-5)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem5/CHC3122_Process-Equipment-Design/PYQs-and-Assignments/Sem-End_2024-25_CHC3140_2.pdf",
+   "s": 1490147,
+   "h": "a24dcc2c6b319e7ead0c216a8b12752add5c38c78b9bf431394bb66dfe3418af",
+   "t": 1798136159,
+   "meta": {
+    "credit": "Kazmin Ahmad",
+    "note": "Cut from Sem5-Papers-Collection_Midsem-Endsem.pdf (pages 6-8)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Technology/Sem3/AMS2412_Higher-Mathematics/PYQs-and-Assignments/Mid-Sem_2023-24_AMS2410_3.pdf",
+   "s": 504841,
+   "h": "17ebb46633d09fdd671cb30b15e03804404d6ed486a4d06cedc75e52446db8f5",
+   "t": 1798136159,
+   "meta": {
+    "credit": "Kazmin Ahmad",
+    "note": "Cut from Sem5-Papers-Collection_Midsem-Endsem.pdf (pages 9-9)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem5/CHA3012_Biology-for-Engineers/PYQs-and-Assignments/Mid-Sem_2023-24_CHA2020.pdf",
+   "s": 494960,
+   "h": "10d0482aa944b9a8f45ec197f6f13394c20af718f8655d46cfba2213f8c413ea",
+   "t": 1798136159,
+   "meta": {
+    "credit": "Kazmin Ahmad",
+    "note": "Cut from Sem5-Papers-Collection_Midsem-Endsem.pdf (pages 10-10)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/PYQs-and-Assignments/Sem-End_2024-25_MEH3450_2.pdf",
+   "s": 2264450,
+   "h": "2a8fb39096bf46ae4d95728014c8c2980fc57af7e11ff08db08895d4693d9837",
+   "t": 1798136159,
+   "meta": {
+    "credit": "Kazmin Ahmad",
+    "note": "Cut from Sem5-Papers-Collection_Midsem-Endsem.pdf (pages 11-14)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem5/CHA3012_Biology-for-Engineers/PYQs-and-Assignments/Mid-Sem_2023-24_CHA2020_2.pdf",
+   "s": 356703,
+   "h": "16ad829b424ff5ff7e2eabd7b88cb524d8202d8d46568b9acccdf28a10d42f68",
+   "t": 1798136159,
+   "meta": {
+    "credit": "Kazmin Ahmad",
+    "note": "Cut from Sem5-Papers-Collection_Midsem-Endsem.pdf (pages 15-15)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/_Old-Syllabus-Subjects/ACA2120_Material-Science-and-Engineering-Materials/PYQs-and-Assignments/Mid-Sem_2022-23.pdf",
+   "s": 448950,
+   "h": "c174a341e79e7c3fa7e68c5cb06f6541c67d8bd51a395686fbe391fd4617c797",
+   "t": 1798136159,
+   "meta": {
+    "credit": "Kazmin Ahmad",
+    "note": "Cut from Sem5-Papers-Collection_Midsem-Endsem.pdf (pages 16-16)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/_Old-Syllabus-Subjects/ACA2120_Material-Science-and-Engineering-Materials/PYQs-and-Assignments/Sem-End_2022-23_2.pdf",
+   "s": 527334,
+   "h": "3e70687dae0e47ce6ebe48b9bb01c1eef33cb63a185aab3ccbf82d6981a51af3",
+   "t": 1798136159,
+   "meta": {
+    "credit": "Kazmin Ahmad",
+    "note": "Cut from Sem5-Papers-Collection_Midsem-Endsem.pdf (pages 17-17)"
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/_General-PYQs/Sem5-Papers-Collection_Midsem-Endsem.pdf",
+   "reason": "split into its papers (tools/split_papers.py)"
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem6/CHC3162_Energy-Engineering-and-Management/PYQs-and-Assignments/Paper_2024-25_CHC3160.pdf",
+   "s": 575421,
+   "h": "3f47f095d7bec04ed388244abda3baf0460c9550cae0efd60a62570a9ac1da71",
+   "t": 1798136159,
+   "meta": {
+    "credit": "Kazmin Ahmad",
+    "note": "Cut from Sem5-Papers-Collection_PYQ.pdf (pages 1-1)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem6/CHC3132_Chemical-Process-Industries/PYQs-and-Assignments/Mid-Sem_2024-25_CHC3130.pdf",
+   "s": 544914,
+   "h": "08776885e699b68516398307098f6ed61f14b5b8923a5c4b79fc9781d5adbb37",
+   "t": 1798136159,
+   "meta": {
+    "credit": "Kazmin Ahmad",
+    "note": "Cut from Sem5-Papers-Collection_PYQ.pdf (pages 2-2)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem6/CHC3132_Chemical-Process-Industries/PYQs-and-Assignments/Mid-Sem_2024-25_CHC3130_2.pdf",
+   "s": 678008,
+   "h": "1ecaa9ee79c8095cd409b85feefc1e01857a2edfe4c749d912905a24a5248322",
+   "t": 1798136159,
+   "meta": {
+    "credit": "Kazmin Ahmad",
+    "note": "Cut from Sem5-Papers-Collection_PYQ.pdf (pages 3-3)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem6/CHC3182_Transport-Phenomena/PYQs-and-Assignments/Mid-Sem_2024-25_CHC3180.pdf",
+   "s": 698710,
+   "h": "5c3b76de23cacca34317a65bf910d9d20c72e2003546309fc23cdd6f591e11cd",
+   "t": 1798136159,
+   "meta": {
+    "credit": "Kazmin Ahmad",
+    "note": "Cut from Sem5-Papers-Collection_PYQ.pdf (pages 4-4)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem4/CHC2022_Chemical-Reaction-Engineering/PYQs-and-Assignments/Mid-Sem_2024-25_CHC3170.pdf",
+   "s": 527133,
+   "h": "266dee1c05b97ceb04b59e09cac720f53e7fb9caf40e96ffbb98c54e0da0d598",
+   "t": 1798136159,
+   "meta": {
+    "credit": "Kazmin Ahmad",
+    "note": "Cut from Sem5-Papers-Collection_PYQ.pdf (pages 5-5)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem7/CHC4122_Process-Dynamics-and-Control/PYQs-and-Assignments/Mid-Sem_2024-25_CHC3150.pdf",
+   "s": 1762195,
+   "h": "dcea7fa4fe418ce97b2a4806e5bca89d0a27c1db667543a553da8b19d7ca4ed3",
+   "t": 1798136159,
+   "meta": {
+    "credit": "Kazmin Ahmad",
+    "note": "Cut from Sem5-Papers-Collection_PYQ.pdf (pages 6-8)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem6/CHC3182_Transport-Phenomena/PYQs-and-Assignments/Mid-Sem_2024-25_CHC3180_2.pdf",
+   "s": 399055,
+   "h": "6acca56673eee071ba9a5e5ec57341aab4c507fb5ad8a998eb074f6984423f6a",
+   "t": 1798136159,
+   "meta": {
+    "credit": "Kazmin Ahmad",
+    "note": "Cut from Sem5-Papers-Collection_PYQ.pdf (pages 9-9)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem7/CHC4122_Process-Dynamics-and-Control/PYQs-and-Assignments/Mid-Sem_2024-25_CHC3150_2.pdf",
+   "s": 526779,
+   "h": "dd5f8e653fc6385294ac3b4f98f47b1c98260fc46764b14ac6385e1cc9a9b3be",
+   "t": 1798136159,
+   "meta": {
+    "credit": "Kazmin Ahmad",
+    "note": "Cut from Sem5-Papers-Collection_PYQ.pdf (pages 10-10)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/_General-PYQs/Sem5-Papers-Collection_PYQ_Unsorted-Pages.pdf",
+   "s": 488394,
+   "h": "730e5a5055ad195eebbff5dae6072d3ae453b4976e7a25b102c9c2b5f5789222",
+   "t": 1798136159,
+   "meta": {
+    "credit": "Kazmin Ahmad",
+    "note": "Pages of Sem5-Papers-Collection_PYQ.pdf whose course could not be told"
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/_General-PYQs/Sem5-Papers-Collection_PYQ.pdf",
+   "reason": "split into its papers (tools/split_papers.py)"
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/_Old-Syllabus-Subjects/CHE3210_De-I-Bioprocess-Engineering/PYQs-and-Assignments/Mid-Sem_2024-25_3.pdf",
+   "s": 726969,
+   "h": "6f0ee552f7773331882c297cfc808221b0d3905132589f40357eb2c6bba6d863",
+   "t": 1798136159,
+   "meta": {
+    "credit": "Kazmin Ahmad",
+    "note": "Cut from Sem5-Papers-Collection_pyq-5-th-semester-masoom-FARWAN.pdf (pages 1-1)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/PYQs-and-Assignments/Mid-Sem_2024-25_MEH3450_4.pdf",
+   "s": 1295902,
+   "h": "1e444f1f18a45b3a09e6cbbb49d44b96d21e72e61120d96e8ca07dbd8c35d13d",
+   "t": 1798136159,
+   "meta": {
+    "credit": "Kazmin Ahmad",
+    "note": "Cut from Sem5-Papers-Collection_pyq-5-th-semester-masoom-FARWAN.pdf (pages 2-3)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/PYQs-and-Assignments/Mid-Sem_2024-25_MEH3450_5.pdf",
+   "s": 1509677,
+   "h": "b3b7aa45d936d5b61bbfa24039242d19bb70dfb9972ab2f697404c9d789a3071",
+   "t": 1798136159,
+   "meta": {
+    "credit": "Kazmin Ahmad",
+    "note": "Cut from Sem5-Papers-Collection_pyq-5-th-semester-masoom-FARWAN.pdf (pages 4-5)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/_Old-Syllabus-Subjects/CHE3210_De-I-Bioprocess-Engineering/PYQs-and-Assignments/Paper_2024-25.pdf",
+   "s": 686777,
+   "h": "dccc207e1598094fe85d054682e45ca4653909bb182530b8cac9b0c6f18a49d3",
+   "t": 1798136159,
+   "meta": {
+    "credit": "Kazmin Ahmad",
+    "note": "Cut from Sem5-Papers-Collection_pyq-5-th-semester-masoom-FARWAN.pdf (pages 6-6)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/_Old-Syllabus-Subjects/CHE3210_De-I-Bioprocess-Engineering/PYQs-and-Assignments/Sem-End_2024-25.pdf",
+   "s": 3548577,
+   "h": "3be845ed364b9bf53bae048a497f081e469bda2ea027d81c02e8e16b75e76d97",
+   "t": 1798136159,
+   "meta": {
+    "credit": "Kazmin Ahmad",
+    "note": "Cut from Sem5-Papers-Collection_pyq-5-th-semester-masoom-FARWAN.pdf (pages 7-11)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem5/CHA3012_Biology-for-Engineers/PYQs-and-Assignments/Mid-Sem_2023-24_CHA2020_3.pdf",
+   "s": 569580,
+   "h": "6e920168a49dd9343f9515ea72b7706d286790811e248aecf920b8b48741dd31",
+   "t": 1798136159,
+   "meta": {
+    "credit": "Kazmin Ahmad",
+    "note": "Cut from Sem5-Papers-Collection_pyq-5-th-semester-masoom-FARWAN.pdf (pages 12-12)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/_Old-Syllabus-Subjects/ACA2120_Material-Science-and-Engineering-Materials/PYQs-and-Assignments/Sem-End_2023-24_2.pdf",
+   "s": 629406,
+   "h": "ea71635de0657e83145b2aef9cae910398407bc64f8a6f5d46165de3c1f1181c",
+   "t": 1798136159,
+   "meta": {
+    "credit": "Kazmin Ahmad",
+    "note": "Cut from Sem5-Papers-Collection_pyq-5-th-semester-masoom-FARWAN.pdf (pages 13-13)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/PYQs-and-Assignments/Sem-End_2024-25_MEH3450_3.pdf",
+   "s": 2994005,
+   "h": "880fdcb0b91647d535b32c8ef87f0d4cee74aeb659af437725f4cdb0c13a4f8e",
+   "t": 1798136159,
+   "meta": {
+    "credit": "Kazmin Ahmad",
+    "note": "Cut from Sem5-Papers-Collection_pyq-5-th-semester-masoom-FARWAN.pdf (pages 14-17)"
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/_General-PYQs/Sem5-Papers-Collection_pyq-5-th-semester-masoom-FARWAN.pdf",
+   "reason": "split into its papers (tools/split_papers.py)"
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/ELA2112_Electronic-Devices-and-Circuits/PYQs-and-Assignments/Mid-Sem_2023-24_ELA2110.pdf",
+   "s": 1185578,
+   "h": "9d766be99e2c6d2a08b8cfc3286848f078ac80b62d681c17d05bdb8f98bacf0e",
+   "t": 1798136159,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem3-Papers-Collection_2nd-year-CS-pyqs.pdf (pages 1-2)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/ELA2112_Electronic-Devices-and-Circuits/PYQs-and-Assignments/Mid-Sem_2023-24_ELA2110_2.pdf",
+   "s": 1037357,
+   "h": "0f4b2c0dd8d3ac46167db68ba9e2f2a40e35c33e76cb8cd2f88c092ffe1198cc",
+   "t": 1798136159,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem3-Papers-Collection_2nd-year-CS-pyqs.pdf (pages 3-4)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/ELA2112_Electronic-Devices-and-Circuits/PYQs-and-Assignments/Sem-End_2023-24_ELA2110_2.pdf",
+   "s": 1324394,
+   "h": "38cc29bc008116a6e59e90f2e32472992a64a3d1c25dc76f1be271e909403621",
+   "t": 1798136159,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem3-Papers-Collection_2nd-year-CS-pyqs.pdf (pages 5-7)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/COC2072-AIC2072_Digital-Logic-and-System-Design/PYQs-and-Assignments/Mid-Sem_2023-24_COC2070.pdf",
+   "s": 547608,
+   "h": "d02e2d99b0eaf5850c2b46cd39a4e47dda424866dd5bf4a18dbf6348f34bee67",
+   "t": 1798136159,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem3-Papers-Collection_2nd-year-CS-pyqs.pdf (pages 8-8)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/COC2072-AIC2072_Digital-Logic-and-System-Design/PYQs-and-Assignments/Sem-End_2023-24_COC2070_2.pdf",
+   "s": 984719,
+   "h": "365ca7479358fab188f99ab26ca6dbadba52704868b5e9214b11ebdc993e94e5",
+   "t": 1798136159,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem3-Papers-Collection_2nd-year-CS-pyqs.pdf (pages 9-10)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/COC2032_Object-Oriented-Programming/PYQs-and-Assignments/Mid-Sem_2023-24_COC2030.pdf",
+   "s": 566851,
+   "h": "eb947dc6ec098216a2f72074deecae362b567d17c6ea2a3cdfd30959da122e4e",
+   "t": 1798136159,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem3-Papers-Collection_2nd-year-CS-pyqs.pdf (pages 11-11)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/COC2032_Object-Oriented-Programming/PYQs-and-Assignments/Sem-End_2023-24_COC2030.pdf",
+   "s": 1090094,
+   "h": "c950fc700eed62baac583f1adb00c5f4f31c9cdf401599d5ab252bc240d0469f",
+   "t": 1798136159,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem3-Papers-Collection_2nd-year-CS-pyqs.pdf (pages 12-13)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/COC2062-AIC2062_Data-Structure-and-Algorithm/PYQs-and-Assignments/Mid-Sem_2023-24_COC2060.pdf",
+   "s": 616881,
+   "h": "a97416a4cc3622523444257d91a95dc51e6a86503277e03bae2db7c073452e55",
+   "t": 1798136159,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem3-Papers-Collection_2nd-year-CS-pyqs.pdf (pages 14-14)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/COC2062-AIC2062_Data-Structure-and-Algorithm/PYQs-and-Assignments/Mid-Sem_2023-24_COC2060_2.pdf",
+   "s": 654610,
+   "h": "a32f599e8f5ffabdce04d524c3cf792a102410a9b6d409f3a85ceef3c5f350b7",
+   "t": 1798136159,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem3-Papers-Collection_2nd-year-CS-pyqs.pdf (pages 15-15)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/COC2062-AIC2062_Data-Structure-and-Algorithm/PYQs-and-Assignments/Paper_2023-24_COC2060.pdf",
+   "s": 986540,
+   "h": "1e1059e89ea467fe22700defe8b8a3de653a93fd75fcb2596fdd62a45de6f489",
+   "t": 1798136159,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem3-Papers-Collection_2nd-year-CS-pyqs.pdf (pages 16-17)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/COC3162_Software-Engineering/PYQs-and-Assignments/Mid-Sem_2023-24_COC2090.pdf",
+   "s": 961163,
+   "h": "b16a051d2b44452f8c0d0eacc5b92d88d30df2cb9e4bc68521dd62fbc0bf379e",
+   "t": 1798136159,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem3-Papers-Collection_2nd-year-CS-pyqs.pdf (pages 18-19)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/COC2082_Computer-Architecture/PYQs-and-Assignments/Sem-End_2023-24_COC2080_3.pdf",
+   "s": 1052746,
+   "h": "bb198d8b65fa4b93e98e27f39b54905d49296dc87036be71a0102c20e7ca1ab4",
+   "t": 1798136159,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem3-Papers-Collection_2nd-year-CS-pyqs.pdf (pages 20-21)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering/Sem3/ELC2412_Signals-and-Systems/PYQs-and-Assignments/Mid-Sem_2023-24_ELA2410.pdf",
+   "s": 578894,
+   "h": "aa53ca84b10a928a85bb3271b0699a84f80d0866e057812cddbe2e9249ee3f57",
+   "t": 1798136159,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem3-Papers-Collection_2nd-year-CS-pyqs.pdf (pages 22-22)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering/Sem3/ELC2412_Signals-and-Systems/PYQs-and-Assignments/Sem-End_2023-24_ELA2410.pdf",
+   "s": 1274601,
+   "h": "8f8cfadb7c1704113df0e4ce5ac9ed840ca3c694de030fe0e50be321774d178f",
+   "t": 1798136159,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem3-Papers-Collection_2nd-year-CS-pyqs.pdf (pages 23-25)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/COC2142-AIC2142_Design-and-Analysis-of-Algorithm/PYQs-and-Assignments/Mid-Sem_2023-24_COC2140.pdf",
+   "s": 991076,
+   "h": "bc9343d2c1c04a18aa063a70f0533667bc014f6a02b30035cd9822f10dd5e876",
+   "t": 1798136159,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem3-Papers-Collection_2nd-year-CS-pyqs.pdf (pages 26-27)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/COC2142-AIC2142_Design-and-Analysis-of-Algorithm/PYQs-and-Assignments/Sem-End_2023-24_COC2140.pdf",
+   "s": 1213502,
+   "h": "e2c1dc4837680dda19e5ec59f31f57db7e43f4eec00cc7856bc8dc800da75c7a",
+   "t": 1798136159,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem3-Papers-Collection_2nd-year-CS-pyqs.pdf (pages 28-30)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2622_Numerical-Analysis-Transforms-Probability/PYQs-and-Assignments/Mid-Sem_2023-24_AMS2620.pdf",
+   "s": 532222,
+   "h": "b0686c771575e0e41ba86b45924bb1d3881dc0b795e5d92864d61ddc5f26c874",
+   "t": 1798136159,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem3-Papers-Collection_2nd-year-CS-pyqs.pdf (pages 31-31)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2632_Discrete-Structures/PYQs-and-Assignments/Mid-Sem_2023-24_AMS2630.pdf",
+   "s": 585461,
+   "h": "52f896f8fa1b5830c228f5e6cf2759088bf1eb221dae976b5a1a7ab8607f2e31",
+   "t": 1798136161,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem3-Papers-Collection_2nd-year-CS-pyqs.pdf (pages 32-32)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2632_Discrete-Structures/PYQs-and-Assignments/Sem-End_2023-24_AMS2630_2.pdf",
+   "s": 1330494,
+   "h": "d25055b365f701223a612d64b36838926e3e67a8ee0c658ee330c0bc2e739ad8",
+   "t": 1798136161,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem3-Papers-Collection_2nd-year-CS-pyqs.pdf (pages 33-35)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/COC3162_Software-Engineering/PYQs-and-Assignments/Mid-Sem_2023-24_COC2090_2.pdf",
+   "s": 1307453,
+   "h": "d9fb87eec6599905492be29621052a9651399d3c518e442e014ad6ba323e50ee",
+   "t": 1798136161,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem3-Papers-Collection_2nd-year-CS-pyqs.pdf (pages 36-37)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering/Sem3/ELC2412_Signals-and-Systems/PYQs-and-Assignments/Mid-Sem_2023-24_ELA2410_2.pdf",
+   "s": 469051,
+   "h": "b43d7ed2c7b62fce48b7c695c0f76d395ef9408815476b656208fe75655e1333",
+   "t": 1798136161,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem3-Papers-Collection_2nd-year-CS-pyqs.pdf (pages 38-38)"
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/_General-PYQs/Sem3-Papers-Collection_2nd-year-CS-pyqs.pdf",
+   "reason": "split into its papers (tools/split_papers.py)"
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/COC2032_Object-Oriented-Programming/PYQs-and-Assignments/Mid-Sem_2023-24_COC2030_2.pdf",
+   "s": 566851,
+   "h": "cdafd882d254a7aa8808f839d79a76e47a56a4820876abadbdf8a51b86462e46",
+   "t": 1798136161,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem3-Papers-Collection_oops-merged.pdf (pages 1-1)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/COC2032_Object-Oriented-Programming/PYQs-and-Assignments/Sem-End_2023-24_COC2030_2.pdf",
+   "s": 953681,
+   "h": "9d00ea2e14a08fc171b0772a4a9b134f335bf1f90d9be902ffc60a687895ae5f",
+   "t": 1798136161,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem3-Papers-Collection_oops-merged.pdf (pages 2-3)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/COC2032_Object-Oriented-Programming/PYQs-and-Assignments/Mid-Sem_2022-23_COC2030.pdf",
+   "s": 62547,
+   "h": "9ecfee7ffdff8b0ede268fca79ce6ab275f565ceb8702f774b356b4e23a093df",
+   "t": 1798136161,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem3-Papers-Collection_oops-merged.pdf (pages 4-4)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/COC2032_Object-Oriented-Programming/PYQs-and-Assignments/Sem-End_2022-23_COC2030.pdf",
+   "s": 1398128,
+   "h": "b96c35303a8f3bbe4ba208053f0a1e2d840555666082b8892ae05dae31ce182c",
+   "t": 1798136161,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem3-Papers-Collection_oops-merged.pdf (pages 5-7)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/COC2032_Object-Oriented-Programming/PYQs-and-Assignments/Sem-End_2019-20_COC2030.pdf",
+   "s": 866036,
+   "h": "6b6f4141ff992a215ed8795d6c579f52b7cfc2e456df88306a14ea99fc3cf270",
+   "t": 1798136161,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem3-Papers-Collection_oops-merged.pdf (pages 8-9)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/COC2032_Object-Oriented-Programming/PYQs-and-Assignments/Sem-End_2018-19_CO203.pdf",
+   "s": 843173,
+   "h": "0e8bb4abd5b312f28d3fc4b9be485d5503354f8c2073a03ef1cf145d93a7f3f6",
+   "t": 1798136161,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem3-Papers-Collection_oops-merged.pdf (pages 10-11)"
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/_General-PYQs/Sem3-Papers-Collection_oops-merged.pdf",
+   "reason": "split into its papers (tools/split_papers.py)"
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2622_Numerical-Analysis-Transforms-Probability/PYQs-and-Assignments/Mid-Sem_2023-24_AMS2620_2.pdf",
+   "s": 77694,
+   "h": "bf37e90aa92e1eaed503f0bda301a73ee7395ca6d2c7940151838fbc2919195f",
+   "t": 1798136161,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem4-Papers-Collection_2024-Mid1-2-End-1.pdf (pages 1-1)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2622_Numerical-Analysis-Transforms-Probability/PYQs-and-Assignments/Mid-Sem_2023-24_AMS2620_3.pdf",
+   "s": 92635,
+   "h": "745adccfc950fcf5a51fa0bec4ac69d73ee73a2d9750f9f0d33922cf15fc7def",
+   "t": 1798136161,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem4-Papers-Collection_2024-Mid1-2-End-1.pdf (pages 2-2)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2622_Numerical-Analysis-Transforms-Probability/PYQs-and-Assignments/Sem-End_2023-24_AMS2620.pdf",
+   "s": 565789,
+   "h": "c1d36e01110ea0c37ac884d7324423e7c2339b956981cb6dccd4f665a4d24127",
+   "t": 1798136161,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem4-Papers-Collection_2024-Mid1-2-End-1.pdf (pages 3-4)"
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/_General-PYQs/Sem4-Papers-Collection_2024-Mid1-2-End-1.pdf",
+   "reason": "split into its papers (tools/split_papers.py)"
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/COC2142-AIC2142_Design-and-Analysis-of-Algorithm/PYQs-and-Assignments/Mid-Sem_2023-24_COC2140_2.pdf",
+   "s": 588075,
+   "h": "2bfc794ec12d955ae1b21e8d2f13d6ce09deb26e38364df1b7805c9c42ec4322",
+   "t": 1798136161,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem4-Papers-Collection_2024-Mid1-2-End-1_DAA.pdf (pages 1-2)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/COC2142-AIC2142_Design-and-Analysis-of-Algorithm/PYQs-and-Assignments/Mid-Sem_2023-24_COC2140_3.pdf",
+   "s": 749168,
+   "h": "8d083cfac9067204a81acb9270688a34df79bf427b0001ad945e9a1a5893e765",
+   "t": 1798136161,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem4-Papers-Collection_2024-Mid1-2-End-1_DAA.pdf (pages 3-4)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/COC2142-AIC2142_Design-and-Analysis-of-Algorithm/PYQs-and-Assignments/Sem-End_2023-24_COC2140_2.pdf",
+   "s": 645861,
+   "h": "18191c1d7ac6d7e1d53a1e0d55302bd6de216da2c8cc2e05b25f6dead5774dee",
+   "t": 1798136161,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem4-Papers-Collection_2024-Mid1-2-End-1_DAA.pdf (pages 5-7)"
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/_General-PYQs/Sem4-Papers-Collection_2024-Mid1-2-End-1_DAA.pdf",
+   "reason": "split into its papers (tools/split_papers.py)"
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/COC2082_Computer-Architecture/PYQs-and-Assignments/Mid-Sem_2023-24_COC2080.pdf",
+   "s": 311619,
+   "h": "cd033551f8650fbe62548866b6363f60dace4026ef79df1d9026066a7459befb",
+   "t": 1798136161,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem4-Papers-Collection_2024-Mid1-2-End.pdf (pages 1-1)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/COC2082_Computer-Architecture/PYQs-and-Assignments/Mid-Sem_2023-24_COC2080_2.pdf",
+   "s": 235526,
+   "h": "d55586aac32aeed91fd3014926bd59bb2e334e3a14b578195fd2f6d1ac0b3e5d",
+   "t": 1798136161,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem4-Papers-Collection_2024-Mid1-2-End.pdf (pages 2-2)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/COC2082_Computer-Architecture/PYQs-and-Assignments/Sem-End_2023-24_COC2080_4.pdf",
+   "s": 732530,
+   "h": "fb5569a08d877a56d1612c758342fbfdaef478baf8f2bdff14253f5243953bd1",
+   "t": 1798136161,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem4-Papers-Collection_2024-Mid1-2-End.pdf (pages 3-4)"
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/_General-PYQs/Sem4-Papers-Collection_2024-Mid1-2-End.pdf",
+   "reason": "split into its papers (tools/split_papers.py)"
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2622_Numerical-Analysis-Transforms-Probability/PYQs-and-Assignments/Sem-End_2021-22_AMS2620.pdf",
+   "s": 1141361,
+   "h": "30fc5fcb035f10b8b1abefc7b63cc7af7af4f53a64bf1dcb188a922747b34c6b",
+   "t": 1798136161,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem4-Papers-Collection_4th-sem-2022.pdf (pages 1-2)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2632_Discrete-Structures/PYQs-and-Assignments/Sem-End_2021-22_AMS2630.pdf",
+   "s": 1213479,
+   "h": "9020dc1f2968d5e3f48d6a8f4a96badeffd0ba90af2f5cfcfacb580bad26bb4d",
+   "t": 1798136161,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem4-Papers-Collection_4th-sem-2022.pdf (pages 3-4)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/COC2082_Computer-Architecture/PYQs-and-Assignments/Sem-End_2021-22_COC2080.pdf",
+   "s": 1421421,
+   "h": "e58435ad81bc2906378eac99039d48c492c950379d67a22f1a8bbd23ee399a8e",
+   "t": 1798136161,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem4-Papers-Collection_4th-sem-2022.pdf (pages 5-6)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/COC3162_Software-Engineering/PYQs-and-Assignments/Sem-End_2021-22_COC2090.pdf",
+   "s": 1314957,
+   "h": "9a753c796309565b3d5cd2aba53a107a7a58a627865938006556eb52420041fd",
+   "t": 1798136161,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem4-Papers-Collection_4th-sem-2022.pdf (pages 7-8)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/COC2142-AIC2142_Design-and-Analysis-of-Algorithm/PYQs-and-Assignments/Sem-End_2021-22_COC2140_2.pdf",
+   "s": 1335110,
+   "h": "ffe93dcba57084593c1fe970aa9454bb0b03b024cb54e1fa503db69fc9a2a639",
+   "t": 1798136161,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem4-Papers-Collection_4th-sem-2022.pdf (pages 9-10)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering/Sem3/ELC2412_Signals-and-Systems/PYQs-and-Assignments/Sem-End_2021-22_ELA2410.pdf",
+   "s": 1337319,
+   "h": "7986fea022113bf0d15b1839626a3409d80c5d7da6972805451639a7c0ede1ee",
+   "t": 1798136161,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem4-Papers-Collection_4th-sem-2022.pdf (pages 11-12)"
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/_General-PYQs/Sem4-Papers-Collection_4th-sem-2022.pdf",
+   "reason": "split into its papers (tools/split_papers.py)"
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2622_Numerical-Analysis-Transforms-Probability/PYQs-and-Assignments/Sem-End_2022-23_AMS2620.pdf",
+   "s": 1145712,
+   "h": "ff3e98853b411ff99ed067cbc0b22ea421fb3a67151b66b90348c8da28626553",
+   "t": 1798136161,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem4-Papers-Collection_4th-sem-2023.pdf (pages 1-2)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2632_Discrete-Structures/PYQs-and-Assignments/Sem-End_2022-23_AMS2630_2.pdf",
+   "s": 1554004,
+   "h": "d9b01bb298179e14074f78ae34ed7aac9c491b0508e036688ef95d70a1541fdc",
+   "t": 1798136161,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem4-Papers-Collection_4th-sem-2023.pdf (pages 3-5)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/COC2082_Computer-Architecture/PYQs-and-Assignments/Sem-End_2022-23_COC2080.pdf",
+   "s": 1157923,
+   "h": "9249fc232919c59910c9d85b58c9a4e488ca8f605d0f33e9cab206bdb8ad6dbe",
+   "t": 1798136161,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem4-Papers-Collection_4th-sem-2023.pdf (pages 6-7)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/COC3162_Software-Engineering/PYQs-and-Assignments/Sem-End_2022-23_COC2090.pdf",
+   "s": 1244397,
+   "h": "80cc556eb200e495f69d89a00519f0ab20a7b44dce899530da0ecc82249ca028",
+   "t": 1798136161,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem4-Papers-Collection_4th-sem-2023.pdf (pages 8-9)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/COC2142-AIC2142_Design-and-Analysis-of-Algorithm/PYQs-and-Assignments/Sem-End_2022-23_COC2140.pdf",
+   "s": 1459587,
+   "h": "a86beb2e26a112b9acaf2e055ba6fcc964bee730c2304999ed1513e649a38337",
+   "t": 1798136161,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem4-Papers-Collection_4th-sem-2023.pdf (pages 10-12)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering/Sem3/ELC2412_Signals-and-Systems/PYQs-and-Assignments/Sem-End_2022-23_ELA2410.pdf",
+   "s": 1577482,
+   "h": "2f62e40490d08181869af2b3d58aa4b28eec2724fc08eac6d60b1515ab355592",
+   "t": 1798136162,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem4-Papers-Collection_4th-sem-2023.pdf (pages 13-15)"
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/_General-PYQs/Sem4-Papers-Collection_4th-sem-2023.pdf",
+   "reason": "split into its papers (tools/split_papers.py)"
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2622_Numerical-Analysis-Transforms-Probability/PYQs-and-Assignments/Sem-End_2023-24_AMS2620_2.pdf",
+   "s": 855106,
+   "h": "f5815e429e25611b89fcd309ab9a6c3d6ba463b500843560795f9013913505d5",
+   "t": 1798136162,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem4-Papers-Collection_4th-sem-2024.pdf (pages 1-2)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2632_Discrete-Structures/PYQs-and-Assignments/Sem-End_2023-24_AMS2630_3.pdf",
+   "s": 1152925,
+   "h": "dc08d6f7683a747a87db5a9cf06701f31ff00375846228425b686cd8daae1666",
+   "t": 1798136162,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem4-Papers-Collection_4th-sem-2024.pdf (pages 3-5)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/COC2082_Computer-Architecture/PYQs-and-Assignments/Sem-End_2023-24_COC2080_5.pdf",
+   "s": 961163,
+   "h": "0ed2f06a034a66da53d0c134e94d3522a8d3d50d2842dd812fa894c65f737a08",
+   "t": 1798136162,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem4-Papers-Collection_4th-sem-2024.pdf (pages 6-7)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/COC3162_Software-Engineering/PYQs-and-Assignments/Sem-End_2023-24_COC2090.pdf",
+   "s": 956408,
+   "h": "b690a598d6d874edde62af1a4ec16725017f403ce0e4c023cf7892dffbb110d1",
+   "t": 1798136162,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem4-Papers-Collection_4th-sem-2024.pdf (pages 8-9)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/COC2142-AIC2142_Design-and-Analysis-of-Algorithm/PYQs-and-Assignments/Sem-End_2023-24_COC2140_3.pdf",
+   "s": 1107381,
+   "h": "5de0a5be24726a14dac8110919b6d798a977a9ec035b1e9b6827b24c714fbc70",
+   "t": 1798136162,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem4-Papers-Collection_4th-sem-2024.pdf (pages 10-12)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electronics-Engineering/Sem3/ELC2412_Signals-and-Systems/PYQs-and-Assignments/Sem-End_2023-24_ELA2410_2.pdf",
+   "s": 999220,
+   "h": "19b8fc1feedaced93837590b4f2b30eb60f96aadf20e1c63742526fe848b745b",
+   "t": 1798136162,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem4-Papers-Collection_4th-sem-2024.pdf (pages 13-15)"
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/_General-PYQs/Sem4-Papers-Collection_4th-sem-2024.pdf",
+   "reason": "split into its papers (tools/split_papers.py)"
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/PYQs-and-Assignments/Mid-Sem_2022-23_MEH3450_2.pdf",
+   "s": 314655,
+   "h": "574bb8a3784a3d6a11d30b42130dc2a967ba6bc1dfec82fb158560397d1f70f9",
+   "t": 1798136162,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem5-Papers-Collection_PYQ-ECO-AND-MANAGEMENT.pdf (pages 1-1)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/PYQs-and-Assignments/Sem-End-Supplementary_2022-23_MEH3450.pdf",
+   "s": 557307,
+   "h": "ac354f4d0c4dd7da2f003ddeddb72b4b19d2b7ba0a6e39eb60dd109183f566ce",
+   "t": 1798136162,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem5-Papers-Collection_PYQ-ECO-AND-MANAGEMENT.pdf (pages 2-3)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/PYQs-and-Assignments/Mid-Sem_2021-22_MEH2450.pdf",
+   "s": 1412068,
+   "h": "0f867d5bc337011d484bb4bf773bb14edb057b32e53f67589fedf1285d9244a9",
+   "t": 1798136162,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem5-Papers-Collection_PYQ-ECO-AND-MANAGEMENT.pdf (pages 4-4)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/PYQs-and-Assignments/Sem-End_2021-22_MEH2450_2.pdf",
+   "s": 452754,
+   "h": "69e89f38f8c1c71b1847dcc52e174a4857b34478a5cf17ff5101d1a6f1c40ac2",
+   "t": 1798136162,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem5-Papers-Collection_PYQ-ECO-AND-MANAGEMENT.pdf (pages 5-7)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/PYQs-and-Assignments/Sem-End_2019-20_MEH3450.pdf",
+   "s": 966771,
+   "h": "6b420bc5a610a27fd5537dcbb5a783e1648cfa309b26d5f0f2779668552bf17d",
+   "t": 1798136162,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem5-Papers-Collection_PYQ-ECO-AND-MANAGEMENT.pdf (pages 8-10)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/PYQs-and-Assignments/Sem-End_2019-20_ME340.pdf",
+   "s": 910265,
+   "h": "83a36d97385696f38f406457752497bf988cb8cc3365cd9052e75d39a53e7be0",
+   "t": 1798136162,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem5-Papers-Collection_PYQ-ECO-AND-MANAGEMENT.pdf (pages 11-13)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/PYQs-and-Assignments/Sem-End_2017-18_ME340.pdf",
+   "s": 1913335,
+   "h": "bd84914399ab16ed9b99dc5ccd4803c42b0c566ca84766dcc1704e49e73856c1",
+   "t": 1798136162,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem5-Papers-Collection_PYQ-ECO-AND-MANAGEMENT.pdf (pages 14-15)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/PYQs-and-Assignments/Sem-End_2016-17_ME340.pdf",
+   "s": 1197019,
+   "h": "1b3902830a431d99448b22c05fee01868cd6f45e2cc3930bfc28f52fe63886ca",
+   "t": 1798136162,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem5-Papers-Collection_PYQ-ECO-AND-MANAGEMENT.pdf (pages 16-18)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/PYQs-and-Assignments/Sem-End_2015-16_ME340_3.pdf",
+   "s": 157411,
+   "h": "8e6cc61efd1969b7e931fc1725d630279452daaa5b2cf1c37f2fc792abc614b8",
+   "t": 1798136162,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem5-Papers-Collection_PYQ-ECO-AND-MANAGEMENT.pdf (pages 19-20)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/PYQs-and-Assignments/Sem-End_2014-15_ME340.pdf",
+   "s": 172701,
+   "h": "6128e7f516b5ac7c8fc886100230943166ccacaf04a3914034090c4eebda8e13",
+   "t": 1798136162,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem5-Papers-Collection_PYQ-ECO-AND-MANAGEMENT.pdf (pages 21-22)"
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/_General-PYQs/Sem5-Papers-Collection_PYQ-ECO-AND-MANAGEMENT.pdf",
+   "reason": "split into its papers (tools/split_papers.py)"
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem6/COC3112_Theory-of-Computation/PYQs-and-Assignments/Sem-End_2022-23_COC3110.pdf",
+   "s": 309194,
+   "h": "d0b80cc261f1c1f7f6ddb14e42da2abc0d5c14fc302d0545179e45e4052fa4cf",
+   "t": 1798136162,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem6-Papers-Collection_6th-Sem-EndSem-QPs-2022-23.pdf (pages 1-2)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/COC2122-AIC2122_Database-Management-System/PYQs-and-Assignments/Sem-End_2022-23_COC3120.pdf",
+   "s": 347845,
+   "h": "5e99772be6319be0168dedc03023896316aff6eea5fa1010d48b3762774e098c",
+   "t": 1798136162,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem6-Papers-Collection_6th-Sem-EndSem-QPs-2022-23.pdf (pages 3-4)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem6/COC3132-AIC3132_Computer-Networks/PYQs-and-Assignments/Sem-End_2022-23_COC3130.pdf",
+   "s": 796135,
+   "h": "cd365731eccef7f67084035c5ad796efbab706e18dbcc6a05209e3fe0bdcf7d5",
+   "t": 1798136162,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem6-Papers-Collection_6th-Sem-EndSem-QPs-2022-23.pdf (pages 5-9)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem6/COC3152_Computer-Graphics/PYQs-and-Assignments/Sem-End_2022-23_COC3150.pdf",
+   "s": 289026,
+   "h": "df17da90a5058676b7eb12ae392596cebcf603e346a52663e62e10ff66c8637b",
+   "t": 1798136162,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem6-Papers-Collection_6th-Sem-EndSem-QPs-2022-23.pdf (pages 10-11)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/_Old-Syllabus-Subjects/EZH3020-EEZH3020_Intellectual-Property-Rights-for-Engineers/PYQs-and-Assignments/Sem-End_2022-23_3.pdf",
+   "s": 183146,
+   "h": "15006386a4e4fe8b4772f0fcc1d9436a713f408335ba20a36e73b2883054d1ce",
+   "t": 1798136162,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem6-Papers-Collection_6th-Sem-EndSem-QPs-2022-23.pdf (pages 12-12)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/_Old-Syllabus-Subjects/EZH3010_Fundamentals-of-Entrepreneurship/PYQs-and-Assignments/Sem-End_2022-23.pdf",
+   "s": 184583,
+   "h": "8d27b1abd83045a90728744c8bbc0855aff2685eb491d72276c8773dfe9d18d7",
+   "t": 1798136162,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem6-Papers-Collection_6th-Sem-EndSem-QPs-2022-23.pdf (pages 13-14)"
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/_General-PYQs/Sem6-Papers-Collection_6th-Sem-EndSem-QPs-2022-23.pdf",
+   "reason": "split into its papers (tools/split_papers.py)"
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem6/COC3152_Computer-Graphics/PYQs-and-Assignments/Mid-Sem_2022-23_COC3150.pdf",
+   "s": 1323142,
+   "h": "5b46b88f9548555dc546203bffda3b57f5d555cd833b9726a096ce13cadd47e3",
+   "t": 1798136162,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem6-Papers-Collection_6th-Sem-MidSem-QPs-2022-23.pdf (pages 1-1)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem6/COC3132-AIC3132_Computer-Networks/PYQs-and-Assignments/Mid-Sem_2022-23_COC3130.pdf",
+   "s": 1896168,
+   "h": "84407323944b5ec8f3531256baf819f1aae7fdd79b97692efbee453b197fbcdc",
+   "t": 1798136162,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem6-Papers-Collection_6th-Sem-MidSem-QPs-2022-23.pdf (pages 2-2)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/COC2122-AIC2122_Database-Management-System/PYQs-and-Assignments/Mid-Sem_2022-23_CO3120.pdf",
+   "s": 1352904,
+   "h": "23527384bfded590c0129a334ad98b9d6f57697b02a3efb7b28fac974e61fcfb",
+   "t": 1798136162,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem6-Papers-Collection_6th-Sem-MidSem-QPs-2022-23.pdf (pages 3-3)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem6/COC3112_Theory-of-Computation/PYQs-and-Assignments/Mid-Sem_2022-23_COC3110_2.pdf",
+   "s": 1110084,
+   "h": "44ad7c28dff22e80048b56c571207df09dcee4cea063ae49641aa85f92293fc7",
+   "t": 1798136162,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem6-Papers-Collection_6th-Sem-MidSem-QPs-2022-23.pdf (pages 4-4)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem6/COC3112_Theory-of-Computation/PYQs-and-Assignments/Mid-Sem_2022-23_COC3110_3.pdf",
+   "s": 712390,
+   "h": "3fb6df32c7b0b4d373ce462966a305c2517bf83ad2101e94317c0619125b8293",
+   "t": 1798136162,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem6-Papers-Collection_6th-Sem-MidSem-QPs-2022-23.pdf (pages 5-7)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/_Old-Syllabus-Subjects/EZH3010_Fundamentals-of-Entrepreneurship/PYQs-and-Assignments/Mid-Sem_2022-23.pdf",
+   "s": 1515077,
+   "h": "a4640d85e9be0d6c3994126bac86bd38eb386c4c76af6195a79c39f25863a206",
+   "t": 1798136162,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem6-Papers-Collection_6th-Sem-MidSem-QPs-2022-23.pdf (pages 8-8)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/_Old-Syllabus-Subjects/EZH3020-EEZH3020_Intellectual-Property-Rights-for-Engineers/PYQs-and-Assignments/Mid-Sem_2022-23.pdf",
+   "s": 386214,
+   "h": "54be8ee3d25ec1921e34383b4805570d8e739c341f53e7888e262aa02f9d7d47",
+   "t": 1798136162,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem6-Papers-Collection_6th-Sem-MidSem-QPs-2022-23.pdf (pages 9-10)"
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/_General-PYQs/Sem6-Papers-Collection_6th-Sem-MidSem-QPs-2022-23.pdf",
+   "reason": "split into its papers (tools/split_papers.py)"
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/_Old-Syllabus-Subjects/EZH3010_Fundamentals-of-Entrepreneurship/PYQs-and-Assignments/Mid-Sem_2023-24.pdf",
+   "s": 312668,
+   "h": "362dc1827ad714f1eb9d87fbdd6ce4cb6e3c825d82aa79d6e210fe88525962b9",
+   "t": 1798136162,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem6-Papers-Collection_6th-sem-mid-sem-papers.pdf (pages 1-1)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem6/COC3152_Computer-Graphics/PYQs-and-Assignments/Mid-Sem_2023-24_COC3150.pdf",
+   "s": 507660,
+   "h": "0cc40bc4573e56ba9631de0fa5f7d936b498d9d35f7acc1eff93138959a90b32",
+   "t": 1798136162,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem6-Papers-Collection_6th-sem-mid-sem-papers.pdf (pages 2-2)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem6/COC3112_Theory-of-Computation/PYQs-and-Assignments/Mid-Sem_2023-24_COC3110.pdf",
+   "s": 436338,
+   "h": "9685f74b7b7249b47471cf47b1c9778d5c6f31abb86c6605abbfcb76d1a94174",
+   "t": 1798136162,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem6-Papers-Collection_6th-sem-mid-sem-papers.pdf (pages 3-3)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem6/COC3132-AIC3132_Computer-Networks/PYQs-and-Assignments/Mid-Sem_2023-24_COC3130.pdf",
+   "s": 636924,
+   "h": "d77ba896a588dd0f7a19cfb4793606b0aa336ae2001b33555aa563cac5071654",
+   "t": 1798136162,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem6-Papers-Collection_6th-sem-mid-sem-papers.pdf (pages 4-4)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/COC2122-AIC2122_Database-Management-System/PYQs-and-Assignments/Mid-Sem_2023-24_COC3120.pdf",
+   "s": 439864,
+   "h": "e4a00aea0a3dcae2d50dbdc3a827a4af45034c779404655fd6f5e70b004d63ef",
+   "t": 1798136162,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem6-Papers-Collection_6th-sem-mid-sem-papers.pdf (pages 5-5)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/COC2122-AIC2122_Database-Management-System/PYQs-and-Assignments/Mid-Sem_2023-24_COC3120_2.pdf",
+   "s": 491111,
+   "h": "d77d703c516999cf9a5ecb03da194fc46f5c203ff1a36a9189bb149042050c5e",
+   "t": 1798136162,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem6-Papers-Collection_6th-sem-mid-sem-papers.pdf (pages 6-6)"
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/_General-PYQs/Sem6-Papers-Collection_6th-sem-mid-sem-papers.pdf",
+   "reason": "split into its papers (tools/split_papers.py)"
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem6/COC3132-AIC3132_Computer-Networks/PYQs-and-Assignments/Mid-Sem_2023-24_COC3130_2.pdf",
+   "s": 425688,
+   "h": "ff764cd30568f852f19f4f56b7cd357631b262d52b469d414d92b4a908d34f9e",
+   "t": 1798136162,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem6-Papers-Collection_COC3130.pdf (pages 1-1)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem6/COC3132-AIC3132_Computer-Networks/PYQs-and-Assignments/Mid-Sem_2024-25_COC3130.pdf",
+   "s": 469367,
+   "h": "fef34eec233c2986ad25927de45d4a973e8a4d8fa53b151e42ab2098c597b162",
+   "t": 1798136162,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem6-Papers-Collection_COC3130.pdf (pages 2-2)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem6/COC3132-AIC3132_Computer-Networks/PYQs-and-Assignments/Sem-End_2024-25_COC3130.pdf",
+   "s": 1415146,
+   "h": "80e9efb9dfd246c2c78dc0442bc177d1070c90a3849a465cca12e77858261ca5",
+   "t": 1798136162,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem6-Papers-Collection_COC3130.pdf (pages 3-7)"
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/_General-PYQs/Sem6-Papers-Collection_COC3130.pdf",
+   "reason": "split into its papers (tools/split_papers.py)"
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem7/COC4060_Compiler-Design/PYQs-and-Assignments/Sem-End_2019-20_CO406.pdf",
+   "s": 1281415,
+   "h": "e62c868e94bb53f498eb8a3b0b651b5c9b94c587803d8d09b7968696fe5e92b8",
+   "t": 1798136162,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem7-Papers-Collection_2019-20.pdf (pages 1-4)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem6/COC3132-AIC3132_Computer-Networks/PYQs-and-Assignments/Sem-End_2019-20_CO451.pdf",
+   "s": 935465,
+   "h": "7d651cc4ed2f514ca2cd8c5f84ef4f9535176969fd2ab6782a9e0775448d34ae",
+   "t": 1798136162,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem7-Papers-Collection_2019-20.pdf (pages 5-7)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AIC2042-COE4610_Principles-of-Machine-Learning/PYQs-and-Assignments/Sem-End_2019-20_CO461.pdf",
+   "s": 1065360,
+   "h": "0ffd6f32ce84d62725826f68f19ac1f32b6a4fb73a4c445914e55f2e62d0363e",
+   "t": 1798136162,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem7-Papers-Collection_2019-20.pdf (pages 10-13)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/_General-PYQs/Sem7-Papers-Collection_2019-20_Unsorted-Pages.pdf",
+   "s": 607992,
+   "h": "a831cc8646943a9bc63ff9aeceec5917319118407d787b1b3beadcd7e456766f",
+   "t": 1798136162,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Pages of Sem7-Papers-Collection_2019-20.pdf whose course could not be told"
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/_General-PYQs/Sem7-Papers-Collection_2019-20.pdf",
+   "reason": "split into its papers (tools/split_papers.py)"
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem7/COC4010-AIE4010_Information-Security/PYQs-and-Assignments/Sem-End_2022-23_2.pdf",
+   "s": 1193884,
+   "h": "34d700bdc1eed231ae74f929f0763d5478bfe63b77c87737cbb9f71089eec0a9",
+   "t": 1798136162,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem7-Papers-Collection_2022-23.pdf (pages 1-2)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem7/COC4060_Compiler-Design/PYQs-and-Assignments/Sem-End_2022-23_2.pdf",
+   "s": 970906,
+   "h": "63751c9f41339a4487c3198959fcfa419377b6f7378a225431f95f9ce834448d",
+   "t": 1798136162,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem7-Papers-Collection_2022-23.pdf (pages 3-4)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COE4310_Internet-Tools/PYQs-and-Assignments/Sem-End_2022-23_2.pdf",
+   "s": 959559,
+   "h": "aa5e23b4924a60564a2d22ce4cdf771eec699d874ec8a5d715380f797588181a",
+   "t": 1798136162,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem7-Papers-Collection_2022-23.pdf (pages 5-6)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COE4500_Multimedia-Technologies/PYQs-and-Assignments/Sem-End_2022-23_2.pdf",
+   "s": 1216273,
+   "h": "d0de40afe4f0d9c48121dd2ecf8562937daac89f87cbd80a3cac203421a7bfa1",
+   "t": 1798136162,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem7-Papers-Collection_2022-23.pdf (pages 7-8)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COE4580_Cloud-Computing/PYQs-and-Assignments/Sem-End_2022-23_2.pdf",
+   "s": 706342,
+   "h": "4a06fc770e0da83ec6e4d2119b0ff3f23f77f4ab23d36a969b572a8d4283e4a3",
+   "t": 1798136162,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem7-Papers-Collection_2022-23.pdf (pages 9-9)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AIC2042-COE4610_Principles-of-Machine-Learning/PYQs-and-Assignments/Sem-End_2022-23_3.pdf",
+   "s": 1527709,
+   "h": "0b69dc70d3156e10f864c7f294cd32c9307bfbe620dce2752667a0463a33e6c2",
+   "t": 1798136162,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem7-Papers-Collection_2022-23.pdf (pages 10-12)"
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/_General-PYQs/Sem7-Papers-Collection_2022-23.pdf",
+   "reason": "split into its papers (tools/split_papers.py)"
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem7/COC4010-AIE4010_Information-Security/PYQs-and-Assignments/Sem-End_2023-24_2.pdf",
+   "s": 802564,
+   "h": "0067a7f6853234df32bb3eea54f071226c98b80adb772a037664ba6d79c3f6d9",
+   "t": 1798136162,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem7-Papers-Collection_2023-24.pdf (pages 1-2)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem7/COC4060_Compiler-Design/PYQs-and-Assignments/Sem-End_2023-24_2.pdf",
+   "s": 752097,
+   "h": "34dcc5555269fb8d0fee9729484c2c32681af1aee61086fde151c2c967e0e481",
+   "t": 1798136162,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem7-Papers-Collection_2023-24.pdf (pages 3-4)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COE4310_Internet-Tools/PYQs-and-Assignments/Sem-End_2023-24_2.pdf",
+   "s": 707775,
+   "h": "f7f9d3a5c3eac1bc49b422a0874bbe43944db3914979712fe6d59668da0679d0",
+   "t": 1798136162,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem7-Papers-Collection_2023-24.pdf (pages 5-6)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem6/AIC3172-COE4620_Natural-Language-Processing/PYQs-and-Assignments/Sem-End_2023-24_2.pdf",
+   "s": 772154,
+   "h": "8e0830b1216e65aa9a7276eaaa2d813e1657435ccb879e8d7bd8f3a000b5a20c",
+   "t": 1798136162,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem7-Papers-Collection_2023-24.pdf (pages 7-8)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COE4630-AIE4270_Data-Mining/PYQs-and-Assignments/Sem-End_2023-24_2.pdf",
+   "s": 1236477,
+   "h": "d3e8f5d05311c156249feeb3b95da7427006174c5c79897291bd6b748bca685d",
+   "t": 1798136162,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem7-Papers-Collection_2023-24.pdf (pages 9-11)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COE4640_Applied-Machine-Learning/PYQs-and-Assignments/Sem-End_2023-24_2.pdf",
+   "s": 477577,
+   "h": "a30e1b53a0ded7b9648b2549610fccbaf140decfa65650158318bc5a561a1b2a",
+   "t": 1798136162,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem7-Papers-Collection_2023-24.pdf (pages 12-12)"
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/_General-PYQs/Sem7-Papers-Collection_2023-24.pdf",
+   "reason": "split into its papers (tools/split_papers.py)"
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem7/COC4010-AIE4010_Information-Security/PYQs-and-Assignments/Sem-End_2024-25_2.pdf",
+   "s": 1114917,
+   "h": "74e66460433134c7bc5754ee97c49c058499f8cd0287fed6f47e95fe926d4dc9",
+   "t": 1798136162,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem7-Papers-Collection_2024-25.pdf (pages 1-2)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem7/COC4060_Compiler-Design/PYQs-and-Assignments/Sem-End_2024-25_2.pdf",
+   "s": 766051,
+   "h": "38a0f377014b400fbba51105ab690a9f062055226d6db671628b52051758a2d9",
+   "t": 1798136162,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem7-Papers-Collection_2024-25.pdf (pages 3-4)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COE4310_Internet-Tools/PYQs-and-Assignments/Sem-End_2024-25_2.pdf",
+   "s": 859168,
+   "h": "30feb60649d9afc9de78d102ff6f2d2509fbe00ac44d7fee5bb68d393911ca80",
+   "t": 1798136162,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem7-Papers-Collection_2024-25.pdf (pages 5-6)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COE4320_Image-Processing/PYQs-and-Assignments/Sem-End_2024-25_2.pdf",
+   "s": 753696,
+   "h": "52781c2b3bc5a62f6a3c3c0278294a4f2bd92c56bcf027cfc6afb4956065f7cd",
+   "t": 1798136162,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem7-Papers-Collection_2024-25.pdf (pages 7-8)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COE4630-AIE4270_Data-Mining/PYQs-and-Assignments/Sem-End_2024-25_2.pdf",
+   "s": 1496801,
+   "h": "86dbdbeb91f730afc04bab6ede7459adad95f7f5c9028f3195b4f27e77e14e7d",
+   "t": 1798136162,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem7-Papers-Collection_2024-25.pdf (pages 9-11)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COE4640_Applied-Machine-Learning/PYQs-and-Assignments/Sem-End_2024-25_2.pdf",
+   "s": 1209891,
+   "h": "74028e651efc33b17f7726f6cd669735b34e3240ab10d7280af65a3ba0431e1c",
+   "t": 1798136162,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem7-Papers-Collection_2024-25.pdf (pages 12-13)"
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/_General-PYQs/Sem7-Papers-Collection_2024-25.pdf",
+   "reason": "split into its papers (tools/split_papers.py)"
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem7/COC4010-AIE4010_Information-Security/PYQs-and-Assignments/Sem-End_2025-26_2.pdf",
+   "s": 1030337,
+   "h": "6fd728bba5272ade6ebcc0cef1107e93cf766aec32d5523ed67118a132697093",
+   "t": 1798136162,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem7-Papers-Collection_2025-26.pdf (pages 1-2)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem7/COC4060_Compiler-Design/PYQs-and-Assignments/Sem-End_2025-26_2.pdf",
+   "s": 690086,
+   "h": "e6dce7501bdceaf519068542c3dc37ed85eaebde180a8fe9eacbe2eab2c2a5c5",
+   "t": 1798136162,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem7-Papers-Collection_2025-26.pdf (pages 3-4)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COE4310_Internet-Tools/PYQs-and-Assignments/Sem-End_2025-26_2.pdf",
+   "s": 863132,
+   "h": "cb498d25473286f6e3cbd5cd0ef371e6dfd0987b5ac68e8fbcae0699d8df5717",
+   "t": 1798136162,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem7-Papers-Collection_2025-26.pdf (pages 5-6)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COE4320_Image-Processing/PYQs-and-Assignments/Sem-End_2025-26_2.pdf",
+   "s": 1111429,
+   "h": "c755ee4050e6dabad8bdfc4261a6317dde4f2aa98ff01edcfb3dfaccca1a31ed",
+   "t": 1798136162,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem7-Papers-Collection_2025-26.pdf (pages 7-9)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COE4630-AIE4270_Data-Mining/PYQs-and-Assignments/Sem-End_2025-26_2.pdf",
+   "s": 1339853,
+   "h": "f2becc21a3c10068cf8024203151c26874ce3c97b8871fdc0ce8b792d22561bf",
+   "t": 1798136162,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem7-Papers-Collection_2025-26.pdf (pages 10-13)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COE4640_Applied-Machine-Learning/PYQs-and-Assignments/Sem-End_2025-26_2.pdf",
+   "s": 1244197,
+   "h": "67e66dff788a8427db91f22d253cbd0d69e432ddabf2cf8fbcc2851f530039be",
+   "t": 1798136162,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem7-Papers-Collection_2025-26.pdf (pages 14-16)"
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/_General-PYQs/Sem7-Papers-Collection_2025-26.pdf",
+   "reason": "split into its papers (tools/split_papers.py)"
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem7/COC4060_Compiler-Design/PYQs-and-Assignments/Sem-End_2025-26_3.pdf",
+   "s": 690050,
+   "h": "4f0c9a6816d238e6aa91c1d76ecaa4939b1ea005075173f5e33d7ba56928e430",
+   "t": 1798136163,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem7-Papers-Collection_Compiler-Design-PYQs.pdf (pages 1-2)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem7/COC4060_Compiler-Design/PYQs-and-Assignments/Sem-End_2024-25_3.pdf",
+   "s": 766015,
+   "h": "a46b3184df75d9d6f8dcf8de30f7aef7511b565e2db982f4b55913c5472b5d15",
+   "t": 1798136163,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem7-Papers-Collection_Compiler-Design-PYQs.pdf (pages 3-4)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem7/COC4060_Compiler-Design/PYQs-and-Assignments/Sem-End_2023-24_3.pdf",
+   "s": 752061,
+   "h": "41b837f18bdf58481732045cb5093eb5e355e6c879d097e2c3502c2865ffe8e3",
+   "t": 1798136163,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem7-Papers-Collection_Compiler-Design-PYQs.pdf (pages 5-6)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem7/COC4060_Compiler-Design/PYQs-and-Assignments/Sem-End_2022-23_3.pdf",
+   "s": 970870,
+   "h": "2534f046d7a51a567999843da67fcf88e9744322f849c81d0dc92607b6a581e1",
+   "t": 1798136163,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem7-Papers-Collection_Compiler-Design-PYQs.pdf (pages 7-8)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem7/COC4060_Compiler-Design/PYQs-and-Assignments/Sem-End_2019-20_CO406_2.pdf",
+   "s": 596498,
+   "h": "cc36d8d3f86570398b7c4462919c67659553db5ecb9f3d0bca8e27a7eaf1aa00",
+   "t": 1798136163,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem7-Papers-Collection_Compiler-Design-PYQs.pdf (pages 9-10)"
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/_General-PYQs/Sem7-Papers-Collection_Compiler-Design-PYQs.pdf",
+   "reason": "split into its papers (tools/split_papers.py)"
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem7/COC4010-AIE4010_Information-Security/PYQs-and-Assignments/Sem-End_2025-26_3.pdf",
+   "s": 1030301,
+   "h": "be05e30e13a0cfb0e6045b1aaae7fe521a7de6b2f454cce7bf67da630f8adbbe",
+   "t": 1798136163,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem7-Papers-Collection_Information-Security-PYQs.pdf (pages 1-2)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem7/COC4010-AIE4010_Information-Security/PYQs-and-Assignments/Sem-End_2024-25_3.pdf",
+   "s": 1114881,
+   "h": "92b566363a1f1e6f5e93588aa3571afa41b55721d67c21afb99a7289fd062ac2",
+   "t": 1798136163,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem7-Papers-Collection_Information-Security-PYQs.pdf (pages 3-4)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem7/COC4010-AIE4010_Information-Security/PYQs-and-Assignments/Sem-End_2023-24_3.pdf",
+   "s": 802528,
+   "h": "526f1067cdd8db6c9198fa5c0085b8045bdebdd978495df1b669032061fbf0b9",
+   "t": 1798136163,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem7-Papers-Collection_Information-Security-PYQs.pdf (pages 5-6)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem7/COC4010-AIE4010_Information-Security/PYQs-and-Assignments/Sem-End_2022-23_3.pdf",
+   "s": 1193848,
+   "h": "8c4836cf52b2de58ae97dde47427d9225196f99e294e0e7ae4bcb7f979a761e8",
+   "t": 1798136163,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem7-Papers-Collection_Information-Security-PYQs.pdf (pages 7-8)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem7/COC4010-AIE4010_Information-Security/PYQs-and-Assignments/Sem-End_2019-20_CO446N.pdf",
+   "s": 685148,
+   "h": "5275307d814a2948c7e35c3e2cf5d3e19cf4c2b267037670ff93f8623dc66e22",
+   "t": 1798136163,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem7-Papers-Collection_Information-Security-PYQs.pdf (pages 9-10)"
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/_General-PYQs/Sem7-Papers-Collection_Information-Security-PYQs.pdf",
+   "reason": "split into its papers (tools/split_papers.py)"
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem7/COC4060_Compiler-Design/PYQs-and-Assignments/Mid-Sem_2025-26.pdf",
+   "s": 242607,
+   "h": "f4e743d475f23b1484d8f1405bd71d94b078f21f75f798eb5e57ad82f81da26d",
+   "t": 1798136163,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem7-Papers-Collection_PYQ.pdf (pages 1-1)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COE4630-AIE4270_Data-Mining/PYQs-and-Assignments/Mid-Sem_2025-26.pdf",
+   "s": 609168,
+   "h": "73a5abfa6aa797a29d9cd3678e4591cc27f2ac4af109f8ebeb6799f11b03ce15",
+   "t": 1798136163,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem7-Papers-Collection_PYQ.pdf (pages 2-3)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem7/COC4010-AIE4010_Information-Security/PYQs-and-Assignments/Mid-Sem_2025-26.pdf",
+   "s": 544540,
+   "h": "43ec238f4ab1fe5bcb293cb8efffe643bb891793f71b3876b360b0de66cfe305",
+   "t": 1798136163,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem7-Papers-Collection_PYQ.pdf (pages 4-4)"
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/_General-PYQs/Sem7-Papers-Collection_PYQ.pdf",
+   "reason": "split into its papers (tools/split_papers.py)"
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COE4320_Image-Processing/PYQs-and-Assignments/Sem-End_2025-26_3.pdf",
+   "s": 123715,
+   "h": "a1982a28f5559ea5710414ed7e109af34869c744f2f50ea70d0b961b793b15a1",
+   "t": 1798136163,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem7-Papers-Collection_imageProcessingpyqs.pdf (pages 1-3)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COE4320_Image-Processing/PYQs-and-Assignments/Sem-End_2024-25_3.pdf",
+   "s": 86390,
+   "h": "31f9bd525ccd706c3e52a7934d1e12937ed5b369c5ad08d9a18cfcd6e313f74b",
+   "t": 1798136163,
+   "meta": {
+    "credit": "Shashank",
+    "note": "Cut from Sem7-Papers-Collection_imageProcessingpyqs.pdf (pages 4-5)"
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/_General-PYQs/Sem7-Papers-Collection_imageProcessingpyqs.pdf",
+   "reason": "split into its papers (tools/split_papers.py)"
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4103-MBBD4104_General-Surgery/PYQs-and-Assignments/Prof-Exam_2023-24.pdf",
+   "s": 4553912,
+   "h": "0d83ca726df4faee2eea4b8024725625079b024a42d306a3b9f2fca251093d75",
+   "t": 1798136163,
+   "meta": {
+    "year": "2023-24",
+    "credit": "Department of Surgery, AMU",
+    "note": "Cut from Sem-End_2023-24_MBBD4103_Paper-I_MCQ-and-Long.pdf (pages 1-4)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4103-MBBD4104_General-Surgery/PYQs-and-Assignments/Prof-Exam_2023-24_2.pdf",
+   "s": 827360,
+   "h": "539a2eb4a64d9890aab78ba6bf295c757ddb1aa989a660b859e2a849c07f068d",
+   "t": 1798136163,
+   "meta": {
+    "year": "2023-24",
+    "credit": "Department of Surgery, AMU",
+    "note": "Cut from Sem-End_2023-24_MBBD4103_Paper-I_MCQ-and-Long.pdf (pages 5-5)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4103-MBBD4104_General-Surgery/PYQs-and-Assignments/Prof-Exam_2023-24_MBBD4013.pdf",
+   "s": 935360,
+   "h": "606776e6f856ef63a043e3f381311005fe8636fc82eb4676e2c82f3b7e85f9ca",
+   "t": 1798136163,
+   "meta": {
+    "year": "2023-24",
+    "credit": "Department of Surgery, AMU",
+    "note": "Cut from Sem-End_2023-24_MBBD4103_Paper-I_MCQ-and-Long.pdf (pages 6-6)"
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Medicine/MBBS/Prof-4/MBBD4103-MBBD4104_General-Surgery/PYQs-and-Assignments/Sem-End_2023-24_MBBD4103_Paper-I_MCQ-and-Long.pdf",
+   "reason": "split into its papers (tools/split_papers.py)"
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-3/MBBD3104-MBBD3105_Community-Medicine/PYQs-and-Assignments/Prof-Exam_2016-17_MBBS312.pdf",
+   "s": 177618,
+   "h": "29dd8ace85e6cf455be7feaff4b484e9faf23c38b897ae54ccfff9fc33bbc6f9",
+   "t": 1798136163,
+   "meta": {
+    "title": "Community Medicine (Final Prof Part I) question papers, 2016-17 and nearby years (photos)",
+    "kind": "scan",
+    "credit": "Vibhor Gupta, via Bashaar Taj",
+    "note": "Cut from Prof-3_Community-Medicine_Papers_2016-17_Photos.pdf (pages 1-1)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-3/MBBD3104-MBBD3105_Community-Medicine/PYQs-and-Assignments/Prof-Exam_2016-17_MBBS313.pdf",
+   "s": 145945,
+   "h": "07f589d37e8c2377de161366e1ed97408c0d990a6f417bdd860c04b7395d7ca6",
+   "t": 1798136163,
+   "meta": {
+    "title": "Community Medicine (Final Prof Part I) question papers, 2016-17 and nearby years (photos)",
+    "kind": "scan",
+    "credit": "Vibhor Gupta, via Bashaar Taj",
+    "note": "Cut from Prof-3_Community-Medicine_Papers_2016-17_Photos.pdf (pages 2-2)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-3/MBBD3104-MBBD3105_Community-Medicine/PYQs-and-Assignments/Prof-Exam_2017-18_MBBS312.pdf",
+   "s": 164858,
+   "h": "656da2e80f54f7c8e9ccfe6d8f776781652a631f59df3ab16cb3c7f6589f54e8",
+   "t": 1798136163,
+   "meta": {
+    "title": "Community Medicine (Final Prof Part I) question papers, 2016-17 and nearby years (photos)",
+    "kind": "scan",
+    "credit": "Vibhor Gupta, via Bashaar Taj",
+    "note": "Cut from Prof-3_Community-Medicine_Papers_2016-17_Photos.pdf (pages 3-3)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-3/MBBD3104-MBBD3105_Community-Medicine/PYQs-and-Assignments/Prof-Exam_2017-18_MBBS313.pdf",
+   "s": 135011,
+   "h": "c7a2dfcb6201146bf2837e903edf3741c30e65a933acc7a170de6cf54b70db2b",
+   "t": 1798136163,
+   "meta": {
+    "title": "Community Medicine (Final Prof Part I) question papers, 2016-17 and nearby years (photos)",
+    "kind": "scan",
+    "credit": "Vibhor Gupta, via Bashaar Taj",
+    "note": "Cut from Prof-3_Community-Medicine_Papers_2016-17_Photos.pdf (pages 4-4)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-3/MBBD3104-MBBD3105_Community-Medicine/PYQs-and-Assignments/Prof-Exam_2015-16_MBBS312.pdf",
+   "s": 330890,
+   "h": "041ed709935f56bd0796bea30603addfd27d3b9beb9a659ec005a95826dd5d63",
+   "t": 1798136163,
+   "meta": {
+    "title": "Community Medicine (Final Prof Part I) question papers, 2016-17 and nearby years (photos)",
+    "kind": "scan",
+    "credit": "Vibhor Gupta, via Bashaar Taj",
+    "note": "Cut from Prof-3_Community-Medicine_Papers_2016-17_Photos.pdf (pages 5-6)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-3/MBBD3104-MBBD3105_Community-Medicine/PYQs-and-Assignments/Prof-Exam_2013-14_MBBS313.pdf",
+   "s": 152443,
+   "h": "2010ea91279ab8ee6d0751f38ea50190ab3013e6a8c0dbf148262eb8efda1783",
+   "t": 1798136163,
+   "meta": {
+    "title": "Community Medicine (Final Prof Part I) question papers, 2016-17 and nearby years (photos)",
+    "kind": "scan",
+    "credit": "Vibhor Gupta, via Bashaar Taj",
+    "note": "Cut from Prof-3_Community-Medicine_Papers_2016-17_Photos.pdf (pages 7-7)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-3/MBBD3104-MBBD3105_Community-Medicine/PYQs-and-Assignments/Prof-Exam_2015-16_MBBS313.pdf",
+   "s": 129118,
+   "h": "7c612d7a72073962f88c893e5e1999ab03b30c91ebcb21ab4d9f439ba6381b87",
+   "t": 1798136163,
+   "meta": {
+    "title": "Community Medicine (Final Prof Part I) question papers, 2016-17 and nearby years (photos)",
+    "kind": "scan",
+    "credit": "Vibhor Gupta, via Bashaar Taj",
+    "note": "Cut from Prof-3_Community-Medicine_Papers_2016-17_Photos.pdf (pages 8-8)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-3/MBBD3104-MBBD3105_Community-Medicine/PYQs-and-Assignments/Prof-Exam_2012-13_MBBS312.pdf",
+   "s": 143919,
+   "h": "a129eb3e48f80282e0e2cf05dd5c34d2fb3fa6192ab868eb4d9c598b4a9ae486",
+   "t": 1798136163,
+   "meta": {
+    "title": "Community Medicine (Final Prof Part I) question papers, 2016-17 and nearby years (photos)",
+    "kind": "scan",
+    "credit": "Vibhor Gupta, via Bashaar Taj",
+    "note": "Cut from Prof-3_Community-Medicine_Papers_2016-17_Photos.pdf (pages 9-9)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-3/MBBD3104-MBBD3105_Community-Medicine/PYQs-and-Assignments/Prof-Exam_2012-13_MBBS313.pdf",
+   "s": 168798,
+   "h": "9601b37e830021a6647aca6f8ffb0d78acc5295f92c46e8b011953604babf73a",
+   "t": 1798136163,
+   "meta": {
+    "title": "Community Medicine (Final Prof Part I) question papers, 2016-17 and nearby years (photos)",
+    "kind": "scan",
+    "credit": "Vibhor Gupta, via Bashaar Taj",
+    "note": "Cut from Prof-3_Community-Medicine_Papers_2016-17_Photos.pdf (pages 10-10)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-3/MBBD3104-MBBD3105_Community-Medicine/PYQs-and-Assignments/Prof-Exam_2011-12_MBBS313.pdf",
+   "s": 139796,
+   "h": "8b2d3ba645eb859f338e36092e8ee4fb97b3aaf3ff808c1a368079f82bfe6c93",
+   "t": 1798136163,
+   "meta": {
+    "title": "Community Medicine (Final Prof Part I) question papers, 2016-17 and nearby years (photos)",
+    "kind": "scan",
+    "credit": "Vibhor Gupta, via Bashaar Taj",
+    "note": "Cut from Prof-3_Community-Medicine_Papers_2016-17_Photos.pdf (pages 11-11)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-3/MBBD3104-MBBD3105_Community-Medicine/PYQs-and-Assignments/Prof-Exam_2011-12_MBBS311.pdf",
+   "s": 156921,
+   "h": "140176f12853c92141f380c80d9c7f20f26406413b561aedfd22b66e6a512c4a",
+   "t": 1798136163,
+   "meta": {
+    "title": "Community Medicine (Final Prof Part I) question papers, 2016-17 and nearby years (photos)",
+    "kind": "scan",
+    "credit": "Vibhor Gupta, via Bashaar Taj",
+    "note": "Cut from Prof-3_Community-Medicine_Papers_2016-17_Photos.pdf (pages 12-12)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-3/MBBD3104-MBBD3105_Community-Medicine/PYQs-and-Assignments/Prof-Exam_2009-10_MBBS312.pdf",
+   "s": 137670,
+   "h": "3817e5b70632de244b0e6d4acc785a89574cb909067c6455552b91f3c7127422",
+   "t": 1798136163,
+   "meta": {
+    "title": "Community Medicine (Final Prof Part I) question papers, 2016-17 and nearby years (photos)",
+    "kind": "scan",
+    "credit": "Vibhor Gupta, via Bashaar Taj",
+    "note": "Cut from Prof-3_Community-Medicine_Papers_2016-17_Photos.pdf (pages 13-13)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-3/MBBD3104-MBBD3105_Community-Medicine/PYQs-and-Assignments/Prof-Exam_2009-10_MBBS313.pdf",
+   "s": 133265,
+   "h": "1e38824117ca736e85b0f5becc59551cc195e2fe32ccf7906e5c8e2f56e6aabd",
+   "t": 1798136163,
+   "meta": {
+    "title": "Community Medicine (Final Prof Part I) question papers, 2016-17 and nearby years (photos)",
+    "kind": "scan",
+    "credit": "Vibhor Gupta, via Bashaar Taj",
+    "note": "Cut from Prof-3_Community-Medicine_Papers_2016-17_Photos.pdf (pages 14-14)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-3/MBBD3104-MBBD3105_Community-Medicine/PYQs-and-Assignments/Prof-Exam_2008-09_MBBS312.pdf",
+   "s": 107192,
+   "h": "00e985c421b5c00ab624eccf116e36f261031e2ce23db8321fe0c559b81a9b20",
+   "t": 1798136163,
+   "meta": {
+    "title": "Community Medicine (Final Prof Part I) question papers, 2016-17 and nearby years (photos)",
+    "kind": "scan",
+    "credit": "Vibhor Gupta, via Bashaar Taj",
+    "note": "Cut from Prof-3_Community-Medicine_Papers_2016-17_Photos.pdf (pages 15-15)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-3/MBBD3104-MBBD3105_Community-Medicine/PYQs-and-Assignments/Prof-Exam_2007-08_MBBS312.pdf",
+   "s": 138176,
+   "h": "a7fed54fb5fa2535fac6c4ca4f3b314660d2d48e58f1086b4faf5de8b9452471",
+   "t": 1798136163,
+   "meta": {
+    "title": "Community Medicine (Final Prof Part I) question papers, 2016-17 and nearby years (photos)",
+    "kind": "scan",
+    "credit": "Vibhor Gupta, via Bashaar Taj",
+    "note": "Cut from Prof-3_Community-Medicine_Papers_2016-17_Photos.pdf (pages 16-16)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-3/MBBD3104-MBBD3105_Community-Medicine/PYQs-and-Assignments/Prof-Exam_2005-06_MBBS312.pdf",
+   "s": 116214,
+   "h": "948a44df5984685c36115afdac12b35377abac9058117ffeea50e15e0f8ddbbe",
+   "t": 1798136163,
+   "meta": {
+    "title": "Community Medicine (Final Prof Part I) question papers, 2016-17 and nearby years (photos)",
+    "kind": "scan",
+    "credit": "Vibhor Gupta, via Bashaar Taj",
+    "note": "Cut from Prof-3_Community-Medicine_Papers_2016-17_Photos.pdf (pages 17-17)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-3/MBBD3104-MBBD3105_Community-Medicine/PYQs-and-Assignments/Prof-Exam_2006-07_MBBS312.pdf",
+   "s": 137421,
+   "h": "88b35d74b2fb3d5f4d3358480aa8f7ceb6022d3985d931c3dff93cb4c4c5534c",
+   "t": 1798136163,
+   "meta": {
+    "title": "Community Medicine (Final Prof Part I) question papers, 2016-17 and nearby years (photos)",
+    "kind": "scan",
+    "credit": "Vibhor Gupta, via Bashaar Taj",
+    "note": "Cut from Prof-3_Community-Medicine_Papers_2016-17_Photos.pdf (pages 18-18)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-3/MBBD3104-MBBD3105_Community-Medicine/PYQs-and-Assignments/Prof-Exam_2005-06_MBBS313.pdf",
+   "s": 143758,
+   "h": "29cdfe55559101b357f7a4f87784d90d7bd18fbef9cc94f1ec96d5af7be75c92",
+   "t": 1798136163,
+   "meta": {
+    "title": "Community Medicine (Final Prof Part I) question papers, 2016-17 and nearby years (photos)",
+    "kind": "scan",
+    "credit": "Vibhor Gupta, via Bashaar Taj",
+    "note": "Cut from Prof-3_Community-Medicine_Papers_2016-17_Photos.pdf (pages 19-19)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-3/MBBD3104-MBBD3105_Community-Medicine/PYQs-and-Assignments/Prof-Exam_2004-05_MBBS312.pdf",
+   "s": 127202,
+   "h": "6ad3f5927c9fa54b97b4868d70586064266fb0e4da357890a0c13bed522d535b",
+   "t": 1798136163,
+   "meta": {
+    "title": "Community Medicine (Final Prof Part I) question papers, 2016-17 and nearby years (photos)",
+    "kind": "scan",
+    "credit": "Vibhor Gupta, via Bashaar Taj",
+    "note": "Cut from Prof-3_Community-Medicine_Papers_2016-17_Photos.pdf (pages 20-20)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-3/MBBD3104-MBBD3105_Community-Medicine/PYQs-and-Assignments/Prof-Exam_2003-04_MBBS312.pdf",
+   "s": 137095,
+   "h": "3b8535b1441fd5356609edf9b216cfb4408e39073951cb3004fdff37b0d9a53f",
+   "t": 1798136163,
+   "meta": {
+    "title": "Community Medicine (Final Prof Part I) question papers, 2016-17 and nearby years (photos)",
+    "kind": "scan",
+    "credit": "Vibhor Gupta, via Bashaar Taj",
+    "note": "Cut from Prof-3_Community-Medicine_Papers_2016-17_Photos.pdf (pages 21-21)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-3/MBBD3104-MBBD3105_Community-Medicine/PYQs-and-Assignments/Prof-Exam_2004-05_MBBS313.pdf",
+   "s": 121275,
+   "h": "82139ebd04d99b658869bbf314300b5fd4af0a85f0d0843d32a5d8c57ea6d5b2",
+   "t": 1798136163,
+   "meta": {
+    "title": "Community Medicine (Final Prof Part I) question papers, 2016-17 and nearby years (photos)",
+    "kind": "scan",
+    "credit": "Vibhor Gupta, via Bashaar Taj",
+    "note": "Cut from Prof-3_Community-Medicine_Papers_2016-17_Photos.pdf (pages 22-22)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-3/MBBD3104-MBBD3105_Community-Medicine/PYQs-and-Assignments/Prof-Exam_2003-04_MBBS313.pdf",
+   "s": 143332,
+   "h": "3a99d6fc60de7a434dfd8be89bd83f62f97659ca529d53c57f2102ef27daa321",
+   "t": 1798136163,
+   "meta": {
+    "title": "Community Medicine (Final Prof Part I) question papers, 2016-17 and nearby years (photos)",
+    "kind": "scan",
+    "credit": "Vibhor Gupta, via Bashaar Taj",
+    "note": "Cut from Prof-3_Community-Medicine_Papers_2016-17_Photos.pdf (pages 23-23)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-3/MBBD3104-MBBD3105_Community-Medicine/PYQs-and-Assignments/Prof-Exam_2003-04.pdf",
+   "s": 150543,
+   "h": "f7a4da22e647829bd3df687ca500ead58d1c6c32afc9975452febeac1ab4cf8c",
+   "t": 1798136163,
+   "meta": {
+    "title": "Community Medicine (Final Prof Part I) question papers, 2016-17 and nearby years (photos)",
+    "kind": "scan",
+    "credit": "Vibhor Gupta, via Bashaar Taj",
+    "note": "Cut from Prof-3_Community-Medicine_Papers_2016-17_Photos.pdf (pages 24-24)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-3/MBBD3104-MBBD3105_Community-Medicine/PYQs-and-Assignments/Z_Terminal_Year-Unknown.pdf",
+   "s": 163385,
+   "h": "8f04ce00656134a710e43867d7012868d69ce65c6f7c742666780a40debb325b",
+   "t": 1798136163,
+   "meta": {
+    "title": "Community Medicine (Final Prof Part I) question papers, 2016-17 and nearby years (photos)",
+    "kind": "scan",
+    "credit": "Vibhor Gupta, via Bashaar Taj",
+    "note": "Cut from Prof-3_Community-Medicine_Papers_2016-17_Photos.pdf (pages 25-25)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-3/MBBD3104-MBBD3105_Community-Medicine/PYQs-and-Assignments/Z_Terminal_2010-11.pdf",
+   "s": 171943,
+   "h": "d5cb5e965096fe450a5c8376ddceade14b55370497de2ec1cf54cc8b8b72aaf4",
+   "t": 1798136163,
+   "meta": {
+    "title": "Community Medicine (Final Prof Part I) question papers, 2016-17 and nearby years (photos)",
+    "kind": "scan",
+    "credit": "Vibhor Gupta, via Bashaar Taj",
+    "note": "Cut from Prof-3_Community-Medicine_Papers_2016-17_Photos.pdf (pages 26-26)"
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Medicine/MBBS/_General-PYQs/Prof-3_Community-Medicine_Papers_2016-17_Photos.pdf",
+   "reason": "split into its papers (tools/split_papers.py)"
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem3/CAMS3002_Software-Engineering/PYQs-and-Assignments/Sem-End_2015-16_CS511.pdf",
+   "s": 405972,
+   "h": "d1da4593aa56b3aae8a646b558116e5c5d480217d920d6ed54375fa715bd3a8c",
+   "t": 1798136163,
+   "meta": {
+    "source": "Mohd Rameez Khan",
+    "title": "End-semester papers 2015–2025 · Software Engineering",
+    "summary": "Compiled older MCA Software Engineering end-semester papers from 2015 to 2025 (old codes CS-513, CAMS-3002).",
+    "kind": "scan-printed",
+    "credit": "Mohd Rameez Khan",
+    "note": "Cut from Z_PYQ-Collection_Sem-End_2015-2025_SOFTWARE-ENGINEERING.pdf (pages 1-1)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem3/CAMS3002_Software-Engineering/PYQs-and-Assignments/Sem-End_2016-17_CS513.pdf",
+   "s": 626857,
+   "h": "4047d36304e75a56e89518274764b241f912883dabc4c3d77c1cfacecfe5d222",
+   "t": 1798136163,
+   "meta": {
+    "source": "Mohd Rameez Khan",
+    "title": "End-semester papers 2015–2025 · Software Engineering",
+    "summary": "Compiled older MCA Software Engineering end-semester papers from 2015 to 2025 (old codes CS-513, CAMS-3002).",
+    "kind": "scan-printed",
+    "credit": "Mohd Rameez Khan",
+    "note": "Cut from Z_PYQ-Collection_Sem-End_2015-2025_SOFTWARE-ENGINEERING.pdf (pages 2-3)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem3/CAMS3002_Software-Engineering/PYQs-and-Assignments/Sem-End_2017-18_CSM5001.pdf",
+   "s": 642195,
+   "h": "f34805e12dbec1599b31640b450c13b314625e798bc694d20810871bffd892b2",
+   "t": 1798136163,
+   "meta": {
+    "source": "Mohd Rameez Khan",
+    "title": "End-semester papers 2015–2025 · Software Engineering",
+    "summary": "Compiled older MCA Software Engineering end-semester papers from 2015 to 2025 (old codes CS-513, CAMS-3002).",
+    "kind": "scan-printed",
+    "credit": "Mohd Rameez Khan",
+    "note": "Cut from Z_PYQ-Collection_Sem-End_2015-2025_SOFTWARE-ENGINEERING.pdf (pages 4-5)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem3/CAMS3002_Software-Engineering/PYQs-and-Assignments/Sem-End_2018-19_CSM5001.pdf",
+   "s": 704365,
+   "h": "3f2e93e7506d8f8f573b25c44e8de45b830bfe33cc823a83c0899e99c87e2074",
+   "t": 1798136163,
+   "meta": {
+    "source": "Mohd Rameez Khan",
+    "title": "End-semester papers 2015–2025 · Software Engineering",
+    "summary": "Compiled older MCA Software Engineering end-semester papers from 2015 to 2025 (old codes CS-513, CAMS-3002).",
+    "kind": "scan-printed",
+    "credit": "Mohd Rameez Khan",
+    "note": "Cut from Z_PYQ-Collection_Sem-End_2015-2025_SOFTWARE-ENGINEERING.pdf (pages 6-7)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem3/CAMS3002_Software-Engineering/PYQs-and-Assignments/Sem-End_2018-19_CSM3303.pdf",
+   "s": 482110,
+   "h": "e3fab1dda1f1277474462477df5f90d44501b1a8c7b90bc08774d1e53ad0ed06",
+   "t": 1798136163,
+   "meta": {
+    "source": "Mohd Rameez Khan",
+    "title": "End-semester papers 2015–2025 · Software Engineering",
+    "summary": "Compiled older MCA Software Engineering end-semester papers from 2015 to 2025 (old codes CS-513, CAMS-3002).",
+    "kind": "scan-printed",
+    "credit": "Mohd Rameez Khan",
+    "note": "Cut from Z_PYQ-Collection_Sem-End_2015-2025_SOFTWARE-ENGINEERING.pdf (pages 8-8)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem3/CAMS3002_Software-Engineering/PYQs-and-Assignments/Sem-End_2019-20_CSM3303.pdf",
+   "s": 659003,
+   "h": "131103baf0a41145c10dc23a78b5526542c945d1b4040b437a01ae11492b5752",
+   "t": 1798136163,
+   "meta": {
+    "source": "Mohd Rameez Khan",
+    "title": "End-semester papers 2015–2025 · Software Engineering",
+    "summary": "Compiled older MCA Software Engineering end-semester papers from 2015 to 2025 (old codes CS-513, CAMS-3002).",
+    "kind": "scan-printed",
+    "credit": "Mohd Rameez Khan",
+    "note": "Cut from Z_PYQ-Collection_Sem-End_2015-2025_SOFTWARE-ENGINEERING.pdf (pages 9-10)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem3/CAMS3002_Software-Engineering/PYQs-and-Assignments/Sem-End_2022-23.pdf",
+   "s": 208999,
+   "h": "e83758c618b8ec127ba5dbaad8625a1eaacac31fabf5254ec463b196344420ba",
+   "t": 1798136163,
+   "meta": {
+    "source": "Mohd Rameez Khan",
+    "title": "End-semester papers 2015–2025 · Software Engineering",
+    "summary": "Compiled older MCA Software Engineering end-semester papers from 2015 to 2025 (old codes CS-513, CAMS-3002).",
+    "kind": "scan-printed",
+    "credit": "Mohd Rameez Khan",
+    "note": "Cut from Z_PYQ-Collection_Sem-End_2015-2025_SOFTWARE-ENGINEERING.pdf (pages 11-12)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem3/CAMS3002_Software-Engineering/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "s": 1078673,
+   "h": "c6747569dced72eede3d0b7de429436f80f61920a5e6ee499f1762d0537b7ec1",
+   "t": 1798136163,
+   "meta": {
+    "source": "Mohd Rameez Khan",
+    "title": "End-semester papers 2015–2025 · Software Engineering",
+    "summary": "Compiled older MCA Software Engineering end-semester papers from 2015 to 2025 (old codes CS-513, CAMS-3002).",
+    "kind": "scan-printed",
+    "credit": "Mohd Rameez Khan",
+    "note": "Cut from Z_PYQ-Collection_Sem-End_2015-2025_SOFTWARE-ENGINEERING.pdf (pages 13-14)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem3/CAMS3002_Software-Engineering/PYQs-and-Assignments/Sem-End_2024-25.pdf",
+   "s": 1387431,
+   "h": "6bb99f1944035e2a3f3d2948df5e12d826f3beb2a05e5a0627c457547801f68d",
+   "t": 1798136163,
+   "meta": {
+    "source": "Mohd Rameez Khan",
+    "title": "End-semester papers 2015–2025 · Software Engineering",
+    "summary": "Compiled older MCA Software Engineering end-semester papers from 2015 to 2025 (old codes CS-513, CAMS-3002).",
+    "kind": "scan-printed",
+    "credit": "Mohd Rameez Khan",
+    "note": "Cut from Z_PYQ-Collection_Sem-End_2015-2025_SOFTWARE-ENGINEERING.pdf (pages 15-16)"
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Science/MCA/Sem3/CAMS3002_Software-Engineering/PYQs-and-Assignments/Z_PYQ-Collection_Sem-End_2015-2025_SOFTWARE-ENGINEERING.pdf",
+   "reason": "split into its papers (tools/split_papers.py)"
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem3/CAMS3003_Theory-of-Computation/PYQs-and-Assignments/Mid-Sem_Year-Unknown_CSM3004.pdf",
+   "s": 296897,
+   "h": "341029310f186c065c9e03584174c7aa98c415e65cb135ff1598f5573b0e98a4",
+   "t": 1798136163,
+   "meta": {
+    "source": "Mohd Rameez Khan",
+    "title": "Collection of older papers (2016-2025)",
+    "summary": "Thirteen-page compilation of older Theory of Computation mid-sem and sessional papers, 2016 to 2025 (CSM-3004 / CAMS-3003).",
+    "kind": "scan-printed",
+    "credit": "Mohd Rameez Khan",
+    "note": "Cut from Z_Past-Papers_2016-2025_CAMS-3003_CSM-3004.pdf (pages 1-1)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem3/CAMS3003_Theory-of-Computation/PYQs-and-Assignments/Sem-End_2016-17_CSM3004.pdf",
+   "s": 698381,
+   "h": "ee0c9694cbadfdd44d5bf997c9df42911a0edc0c23c17db384f8868999db7407",
+   "t": 1798136163,
+   "meta": {
+    "source": "Mohd Rameez Khan",
+    "title": "Collection of older papers (2016-2025)",
+    "summary": "Thirteen-page compilation of older Theory of Computation mid-sem and sessional papers, 2016 to 2025 (CSM-3004 / CAMS-3003).",
+    "kind": "scan-printed",
+    "credit": "Mohd Rameez Khan",
+    "note": "Cut from Z_Past-Papers_2016-2025_CAMS-3003_CSM-3004.pdf (pages 2-3)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem3/CAMS3003_Theory-of-Computation/PYQs-and-Assignments/Sem-End_2017-18_CSM3004.pdf",
+   "s": 643455,
+   "h": "44f43ba99c0188146c7b09b363260f927822827dc9afd5a38e885403e68dc921",
+   "t": 1798136163,
+   "meta": {
+    "source": "Mohd Rameez Khan",
+    "title": "Collection of older papers (2016-2025)",
+    "summary": "Thirteen-page compilation of older Theory of Computation mid-sem and sessional papers, 2016 to 2025 (CSM-3004 / CAMS-3003).",
+    "kind": "scan-printed",
+    "credit": "Mohd Rameez Khan",
+    "note": "Cut from Z_Past-Papers_2016-2025_CAMS-3003_CSM-3004.pdf (pages 4-5)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem3/CAMS3003_Theory-of-Computation/PYQs-and-Assignments/Sem-End_2018-19_CSM4402.pdf",
+   "s": 694322,
+   "h": "7e50aa2827abe55d61ad8fccba72268541bc501ea28f79ed670353f0644242e6",
+   "t": 1798136163,
+   "meta": {
+    "source": "Mohd Rameez Khan",
+    "title": "Collection of older papers (2016-2025)",
+    "summary": "Thirteen-page compilation of older Theory of Computation mid-sem and sessional papers, 2016 to 2025 (CSM-3004 / CAMS-3003).",
+    "kind": "scan-printed",
+    "credit": "Mohd Rameez Khan",
+    "note": "Cut from Z_Past-Papers_2016-2025_CAMS-3003_CSM-3004.pdf (pages 6-7)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem3/CAMS3003_Theory-of-Computation/PYQs-and-Assignments/Sem-End_2022-23.pdf",
+   "s": 1153076,
+   "h": "1b7c724bf571ff8abc7aeeea10003570acf6ce62bd5a52ba771439f91a88544d",
+   "t": 1798136163,
+   "meta": {
+    "source": "Mohd Rameez Khan",
+    "title": "Collection of older papers (2016-2025)",
+    "summary": "Thirteen-page compilation of older Theory of Computation mid-sem and sessional papers, 2016 to 2025 (CSM-3004 / CAMS-3003).",
+    "kind": "scan-printed",
+    "credit": "Mohd Rameez Khan",
+    "note": "Cut from Z_Past-Papers_2016-2025_CAMS-3003_CSM-3004.pdf (pages 8-9)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem3/CAMS3003_Theory-of-Computation/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "s": 998670,
+   "h": "33fa5816b3e1f5e31b6d680e1b88a2e3c71f04419b8ab4c4a3b435408759de54",
+   "t": 1798136163,
+   "meta": {
+    "source": "Mohd Rameez Khan",
+    "title": "Collection of older papers (2016-2025)",
+    "summary": "Thirteen-page compilation of older Theory of Computation mid-sem and sessional papers, 2016 to 2025 (CSM-3004 / CAMS-3003).",
+    "kind": "scan-printed",
+    "credit": "Mohd Rameez Khan",
+    "note": "Cut from Z_Past-Papers_2016-2025_CAMS-3003_CSM-3004.pdf (pages 10-11)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem3/CAMS3003_Theory-of-Computation/PYQs-and-Assignments/Sem-End_2024-25.pdf",
+   "s": 1346150,
+   "h": "38f1f1d35eed0ffd20de4ec431b5a451897ceb272e12680c70ca2ab6c914bac5",
+   "t": 1798136163,
+   "meta": {
+    "source": "Mohd Rameez Khan",
+    "title": "Collection of older papers (2016-2025)",
+    "summary": "Thirteen-page compilation of older Theory of Computation mid-sem and sessional papers, 2016 to 2025 (CSM-3004 / CAMS-3003).",
+    "kind": "scan-printed",
+    "credit": "Mohd Rameez Khan",
+    "note": "Cut from Z_Past-Papers_2016-2025_CAMS-3003_CSM-3004.pdf (pages 12-13)"
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Science/MCA/Sem3/CAMS3003_Theory-of-Computation/PYQs-and-Assignments/Z_Past-Papers_2016-2025_CAMS-3003_CSM-3004.pdf",
+   "reason": "split into its papers (tools/split_papers.py)"
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem3/CAMS3004_Data-Science-Using-Python/PYQs-and-Assignments/Sem-End_2022-23.pdf",
+   "s": 209434,
+   "h": "2b6eb0105a5ed186512f9064ad2cbfbe00257b2bb76b2aca4f18ef1e04440758",
+   "t": 1798136163,
+   "meta": {
+    "source": "Mohd Rameez Khan",
+    "title": "Data Science Using Python · End-semester papers (2022–2025)",
+    "summary": "Compilation of six pages of past MCA end-semester question papers for Data Science Using Python (Paper Code 7281), 2022 to 2025.",
+    "kind": "typed",
+    "year": "2024-25",
+    "credit": "Mohd Rameez Khan",
+    "note": "Cut from Z_PYQ-Collection_Sem-End_2022-2025_CAMS-3004.pdf (pages 1-2)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem3/CAMS3004_Data-Science-Using-Python/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "s": 1156355,
+   "h": "d6c48d2287a9180ded50b2c1f66952677db660e1c8e7ec9f09665d2a5a295ded",
+   "t": 1798136163,
+   "meta": {
+    "source": "Mohd Rameez Khan",
+    "title": "Data Science Using Python · End-semester papers (2022–2025)",
+    "summary": "Compilation of six pages of past MCA end-semester question papers for Data Science Using Python (Paper Code 7281), 2022 to 2025.",
+    "kind": "typed",
+    "year": "2024-25",
+    "credit": "Mohd Rameez Khan",
+    "note": "Cut from Z_PYQ-Collection_Sem-End_2022-2025_CAMS-3004.pdf (pages 3-4)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem3/CAMS3004_Data-Science-Using-Python/PYQs-and-Assignments/Sem-End_2024-25.pdf",
+   "s": 1356017,
+   "h": "8053198f9f88fd625b1584537c0bbc0bdbb40def3a6a13d834b1ab89ab5c4865",
+   "t": 1798136163,
+   "meta": {
+    "source": "Mohd Rameez Khan",
+    "title": "Data Science Using Python · End-semester papers (2022–2025)",
+    "summary": "Compilation of six pages of past MCA end-semester question papers for Data Science Using Python (Paper Code 7281), 2022 to 2025.",
+    "kind": "typed",
+    "year": "2024-25",
+    "credit": "Mohd Rameez Khan",
+    "note": "Cut from Z_PYQ-Collection_Sem-End_2022-2025_CAMS-3004.pdf (pages 5-6)"
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Science/MCA/Sem3/CAMS3004_Data-Science-Using-Python/PYQs-and-Assignments/Z_PYQ-Collection_Sem-End_2022-2025_CAMS-3004.pdf",
+   "reason": "split into its papers (tools/split_papers.py)"
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1003_Database-Management-System/PYQs-and-Assignments/Sem-End_2014-15_CS214.pdf",
+   "s": 457533,
+   "h": "12a4955fa4bea641717d257a05b550358f4f83ed5e4df4ec61cb2a24ff602ea3",
+   "t": 1798136163,
+   "meta": {
+    "title": "DBMS end-semester papers (2014-2024)",
+    "summary": "Scanned collection of MCA end-semester DBMS question papers from 2014-15 onwards.",
+    "kind": "scan-printed",
+    "credit": "Mohd Rameez Khan",
+    "note": "Cut from Sem-End_Papers-DBMS_2014-2024.pdf (pages 1-2)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1003_Database-Management-System/PYQs-and-Assignments/Sem-End_2015-16_CSM2004.pdf",
+   "s": 384416,
+   "h": "0e8a4991b9744230509db859c8f8db7ed8228ea1d01a337e373920b6c0ab5ab3",
+   "t": 1798136163,
+   "meta": {
+    "title": "DBMS end-semester papers (2014-2024)",
+    "summary": "Scanned collection of MCA end-semester DBMS question papers from 2014-15 onwards.",
+    "kind": "scan-printed",
+    "credit": "Mohd Rameez Khan",
+    "note": "Cut from Sem-End_Papers-DBMS_2014-2024.pdf (pages 3-4)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1003_Database-Management-System/PYQs-and-Assignments/Sem-End_2016-17_CSM2004.pdf",
+   "s": 508546,
+   "h": "f85fcc73e96636c17714398999546f485b9f21d46eab8963879052ac66d924cf",
+   "t": 1798136163,
+   "meta": {
+    "title": "DBMS end-semester papers (2014-2024)",
+    "summary": "Scanned collection of MCA end-semester DBMS question papers from 2014-15 onwards.",
+    "kind": "scan-printed",
+    "credit": "Mohd Rameez Khan",
+    "note": "Cut from Sem-End_Papers-DBMS_2014-2024.pdf (pages 5-6)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1003_Database-Management-System/PYQs-and-Assignments/Sem-End_2017-18_CSM2202.pdf",
+   "s": 353039,
+   "h": "18e5708dd9b2b9ea17784bcf594a277cc0139e83f25d8a44a68fcff725625983",
+   "t": 1798136163,
+   "meta": {
+    "title": "DBMS end-semester papers (2014-2024)",
+    "summary": "Scanned collection of MCA end-semester DBMS question papers from 2014-15 onwards.",
+    "kind": "scan-printed",
+    "credit": "Mohd Rameez Khan",
+    "note": "Cut from Sem-End_Papers-DBMS_2014-2024.pdf (pages 7-8)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1003_Database-Management-System/PYQs-and-Assignments/Sem-End_2018-19_CSM2202.pdf",
+   "s": 377135,
+   "h": "1e45e02fa2536dc38ddb8ba20ee9c34799242ea110d67d7b5e94bd3ad1c7eca8",
+   "t": 1798136163,
+   "meta": {
+    "title": "DBMS end-semester papers (2014-2024)",
+    "summary": "Scanned collection of MCA end-semester DBMS question papers from 2014-15 onwards.",
+    "kind": "scan-printed",
+    "credit": "Mohd Rameez Khan",
+    "note": "Cut from Sem-End_Papers-DBMS_2014-2024.pdf (pages 9-10)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1003_Database-Management-System/PYQs-and-Assignments/Mid-Sem_2022-23.pdf",
+   "s": 82836,
+   "h": "92cca9c2b63c81db8ef45cc0e9956096a4584e8f1f7013c666e50742beb8e473",
+   "t": 1798136163,
+   "meta": {
+    "title": "DBMS end-semester papers (2014-2024)",
+    "summary": "Scanned collection of MCA end-semester DBMS question papers from 2014-15 onwards.",
+    "kind": "scan-printed",
+    "credit": "Mohd Rameez Khan",
+    "note": "Cut from Sem-End_Papers-DBMS_2014-2024.pdf (pages 11-11)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1003_Database-Management-System/PYQs-and-Assignments/Sem-End_2022-23.pdf",
+   "s": 1035305,
+   "h": "16b747e5f3bab3d4bf98492bac5ad9e6c8888b0a17431b6a4746cdbb42a801c3",
+   "t": 1798136163,
+   "meta": {
+    "title": "DBMS end-semester papers (2014-2024)",
+    "summary": "Scanned collection of MCA end-semester DBMS question papers from 2014-15 onwards.",
+    "kind": "scan-printed",
+    "credit": "Mohd Rameez Khan",
+    "note": "Cut from Sem-End_Papers-DBMS_2014-2024.pdf (pages 12-13)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1003_Database-Management-System/PYQs-and-Assignments/Sem-End_2022-23_2.pdf",
+   "s": 290901,
+   "h": "380932e49c9b3f974cbaca9c8deac2f9738606b6ed8bfdb7e1e2cb727882c231",
+   "t": 1798136164,
+   "meta": {
+    "title": "DBMS end-semester papers (2014-2024)",
+    "summary": "Scanned collection of MCA end-semester DBMS question papers from 2014-15 onwards.",
+    "kind": "scan-printed",
+    "credit": "Mohd Rameez Khan",
+    "note": "Cut from Sem-End_Papers-DBMS_2014-2024.pdf (pages 14-15)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1003_Database-Management-System/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "s": 197153,
+   "h": "f04bfd44771d0f458219f46099cade7a8d4bd7f50262a41e80150d5fd9cb2ff3",
+   "t": 1798136164,
+   "meta": {
+    "title": "DBMS end-semester papers (2014-2024)",
+    "summary": "Scanned collection of MCA end-semester DBMS question papers from 2014-15 onwards.",
+    "kind": "scan-printed",
+    "credit": "Mohd Rameez Khan",
+    "note": "Cut from Sem-End_Papers-DBMS_2014-2024.pdf (pages 16-17)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1003_Database-Management-System/PYQs-and-Assignments/Mid-Sem_Year-Unknown.pdf",
+   "s": 107430,
+   "h": "529fd315925cbeadaef6ff9aaf599b32f09e254792f295d1c97c9e54fcdd2346",
+   "t": 1798136164,
+   "meta": {
+    "title": "DBMS end-semester papers (2014-2024)",
+    "summary": "Scanned collection of MCA end-semester DBMS question papers from 2014-15 onwards.",
+    "kind": "scan-printed",
+    "credit": "Mohd Rameez Khan",
+    "note": "Cut from Sem-End_Papers-DBMS_2014-2024.pdf (pages 18-18)"
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Science/MCA/_General-PYQs/Sem-End_Papers-DBMS_2014-2024.pdf",
+   "reason": "split into its papers (tools/split_papers.py)"
+  }
+ ]
+}
