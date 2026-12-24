@@ -22392,6 +22392,58 @@
    ],
    "published": true,
    "note": "Dr. Ziauddin Ahmad Dental College, Faculty of Medicine, AMU. Subjects and the year each is examined follow the Dental Council of India BDS Course Regulations 2007, which AMU publishes as its BDS curriculum. AMU publishes no BDS course codes, so courses are numbered BDS-<year><subject>; 3rd and 4th year here are the III and Final BDS examinations."
+  },
+  {
+   "id": "dip-arch",
+   "degree": "Diploma",
+   "name": "Architecture Assistantship",
+   "short": "AA",
+   "branch": "Faculty-of-Engineering-and-Technology/Diploma/Architecture-Assistantship",
+   "semesters": {
+    "5": [
+     {
+      "p": "Faculty-of-Engineering-and-Technology/Diploma/Architecture-Assistantship/Sem5/PAR501C_Specifications-and-Estimation",
+      "c": "PAR501C"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/Diploma/Architecture-Assistantship/Sem5/PAR503C_Working-Drawing",
+      "c": "PAR503C"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/Diploma/Architecture-Assistantship/Sem5/PCE501A_Structural-Design",
+      "c": "PCE501A"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/Diploma/Architecture-Assistantship/Sem5/BAR502_Building-Construction-II",
+      "c": "BAR502"
+     }
+    ]
+   },
+   "official": [],
+   "published": true,
+   "note": "Courses known from the 5th-semester papers on the University Polytechnic library's website."
+  },
+  {
+   "id": "dip-id",
+   "degree": "Diploma",
+   "name": "Interior Design",
+   "short": "ID",
+   "branch": "Faculty-of-Engineering-and-Technology/Diploma/Interior-Design",
+   "semesters": {
+    "5": [
+     {
+      "p": "Faculty-of-Engineering-and-Technology/Diploma/Interior-Design/Sem5/PID501E_Furnishing-Materials",
+      "c": "PID501E"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/Diploma/Interior-Design/Sem5/BAR503_Interior-Design",
+      "c": "BAR503"
+     }
+    ]
+   },
+   "official": [],
+   "published": true,
+   "note": "Courses known from the 5th-semester papers on the University Polytechnic library's website."
   }
  ],
  "courses": {
@@ -88917,6 +88969,90 @@
    "old": [],
    "progs": {},
    "kind": "elective"
+  },
+  "Faculty-of-Engineering-and-Technology/Diploma/Architecture-Assistantship/Sem5/PAR501C_Specifications-and-Estimation": {
+   "title": "Specifications & Estimation",
+   "codes": [
+    "PAR501C"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "dip-arch": [
+     5
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Engineering-and-Technology/Diploma/Architecture-Assistantship/Sem5/PAR503C_Working-Drawing": {
+   "title": "Working Drawing",
+   "codes": [
+    "PAR503C"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "dip-arch": [
+     5
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Engineering-and-Technology/Diploma/Architecture-Assistantship/Sem5/PCE501A_Structural-Design": {
+   "title": "Structural Design",
+   "codes": [
+    "PCE501A"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "dip-arch": [
+     5
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Engineering-and-Technology/Diploma/Architecture-Assistantship/Sem5/BAR502_Building-Construction-II": {
+   "title": "Building Construction II",
+   "codes": [
+    "BAR502"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "dip-arch": [
+     5
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Engineering-and-Technology/Diploma/Interior-Design/Sem5/PID501E_Furnishing-Materials": {
+   "title": "Furnishing Materials",
+   "codes": [
+    "PID501E"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "dip-id": [
+     5
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Engineering-and-Technology/Diploma/Interior-Design/Sem5/BAR503_Interior-Design": {
+   "title": "Interior Design",
+   "codes": [
+    "BAR503"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "dip-id": [
+     5
+    ]
+   },
+   "kind": "core"
   }
  },
  "umbrellas": {
