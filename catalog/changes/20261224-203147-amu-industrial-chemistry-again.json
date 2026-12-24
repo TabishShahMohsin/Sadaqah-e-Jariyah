@@ -1,0 +1,44 @@
+{
+ "id": "20261224-203147-amu-industrial-chemistry-again",
+ "created": "2026-12-24T20:31:47+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "note": "Study material that teachers of the Department of Industrial Chemistry, AMU, posted on their faculty profiles on amu.ac.in. File names are the labels the site shows; they are the teachers' own and can be trusted: when the pages cannot be read (handwritten, Urdu/Hindi/Arabic or image-only scans), place by the label and what you see in the page images, else Complete-Notes, instead of sending it to review. Older course codes are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Sc. (Hons.) Industrial Chemistry (programme id bsc-indchem, folder Faculty-of-Science/BSc-Industrial-Chemistry, 8 semesters); M.Sc. Industrial Chemistry (programme id msc-indchem, folder Faculty-of-Science/MSc-Industrial-Chemistry, 4 semesters). Only today's schemes are on the site; old-scheme material passes to today's course that teaches the same subject, as departments do when a scheme changes. For old M.A./M.Sc. material: the M.Sc. course that teaches the topic, else the 4th-year (Sem7 or Sem8) B.Sc. (Hons.) course that does, else the B.Sc. (Hons.) course that does (say in the reason that it was old M.A./M.Sc. material). Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Com/MBA/M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./B.Com/BBA/UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Industrial-Chemistry/_Curriculum/PhD-Course-Work_Paper-II_Research-Ethics_Syllabus.pdf",
+   "s": 463873,
+   "h": "fd9381ac1a9a6ee3099fdb7bbc303294b1c095667eb2066daef063f37f32fc1b",
+   "t": 1798144307,
+   "meta": {
+    "credit": "Department of Industrial Chemistry, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Industrial-Chemistry/Sem8/ICBSMJ8E02_Alternative-Energies/Unit-1/Unit-1_Notes_Alternative-Energies.pdf",
+   "s": 639625,
+   "h": "bde5d60b1a4dafaf0e382e3ffa18625ee54b2ecc0751c53e29296b7ea0202d1f",
+   "t": 1798144307,
+   "meta": {
+    "professor": "Mohammad Tariq",
+    "credit": "Dr. Mohammad Tariq"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Industrial-Chemistry/Sem4/ICBSMJ4001_Industrial-Waste-Treatment-and-Management/Unit-4/Unit-4_Notes_Biotechnological-Intervention-in-Environmental-Management.pdf",
+   "s": 545773,
+   "h": "1215800553cdf78de599c174b2f0d558a6dff6d6a8dc6f412d40d41adc59c5ff",
+   "t": 1798144307,
+   "meta": {
+    "professor": "Mohd Azfar Shaida",
+    "credit": "Dr. Mohd Azfar Shaida"
+   }
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "id": "20261224-203132-amu-electrical-engineering-section-again",
+ "created": "2026-12-24T20:31:32+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "note": "Study material that teachers of the Department of Electrical Engineering Section, AMU, posted on their faculty profiles on amu.ac.in. File names are the labels the site shows; they are the teachers' own and can be trusted: when the pages cannot be read (handwritten, Urdu/Hindi/Arabic or image-only scans), place by the label and what you see in the page images, else Complete-Notes, instead of sending it to review. Older course codes are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. THIS SECTION'S PROGRAMMES ON THE SITE: Diploma Electrical Engineering (programme id dip-ee, folder Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering, 6 semesters); Diploma Electrical & Instrumentation Engineering (programme id dip-ei, folder Faculty-of-Engineering-and-Technology/Diploma/Electrical-Instrumentation-Engineering, 6 semesters); Diploma Electronics & Communication Engineering (programme id dip-ec, folder Faculty-of-Engineering-and-Technology/Diploma/Electronics-Communication-Engineering, 6 semesters); Diploma Computer Science & Engineering (programme id dip-cs, folder Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering, 6 semesters). This is a section of AMU's University Polytechnic (or Women's Polytechnic): it teaches the three-year Diploma in Engineering, whose courses are under Faculty-of-Engineering-and-Technology/Diploma/<Branch>/Sem<n>/ (shared science and humanities courses in Diploma/Shared-Courses or Diploma/Womens-Shared-Courses). Current course codes start with P (University Polytechnic, e.g. PME601C) or W (Women's Polytechnic, e.g. WEL603C); the first digit is the semester. Older diploma codes (BME-605, BCE-403, BLC-501, WLE-205, WIT-102 ...) are the previous scheme: place such material in today's diploma course that teaches the same topic. Many of these teachers also teach B.E. (Evening) or B.Tech courses (codes like MEH3450, MEC6270, ELA2110): those files go to the B.Tech/B.E. course, not the diploma. Architecture Assistantship and Interior Design have only their 5th-semester courses on the site: other architecture material is review. If no current course covers the topic, decide review. Published papers, theses and the teacher's own research are rejected; marks, attendance, seating plans, timetables and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/Sem3/PEE302C_Electronics-Devices-and-Circuits/Manuals/Instruction-Sheets_Electrical-Engg-Lab-III_BEE-392.pdf",
+   "s": 588410,
+   "h": "8a633bc571162a8b742627a9164891aed955b870ea9849e8ad64c3e545ac3cd8",
+   "t": 1798144292,
+   "meta": {
+    "professor": "Imdadullah",
+    "credit": "Dr. Imdadullah"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/Sem2/PEE201C_Electronics-Engineering/Complete-Notes/Lecture-Slides_Field-Effect-Transistors.pdf",
+   "s": 1579501,
+   "h": "2e6845a214beb135d905929e47b178e5a8a1a3cfe82aa1012b59019e86ad3eaa",
+   "t": 1798144292,
+   "meta": {
+    "professor": "Imdadullah",
+    "credit": "Dr. Imdadullah"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/Sem2/PEE201C_Electronics-Engineering/Unit-4/Class-Notes_Unit-4_Bipolar-Junction-Transistor.pdf",
+   "s": 1105132,
+   "h": "e357e09bf92697884fd591c3e14aab6188762c4b795e7deed16650e99fec5310",
+   "t": 1798144292,
+   "meta": {
+    "professor": "Imdadullah",
+    "credit": "Dr. Imdadullah"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/Sem2/PEE201C_Electronics-Engineering/Unit-4/Class-Notes_Unit-4_Field-Effect-Transistors.pdf",
+   "s": 1930178,
+   "h": "42544c67a6d1b2a0e0a9527b66b943667c60ed828b8323623e664d63198f171f",
+   "t": 1798144292,
+   "meta": {
+    "professor": "Imdadullah",
+    "credit": "Dr. Imdadullah"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/_Curriculum/PEE191C_Teaching-Plan_2020-21.pdf",
+   "s": 78574,
+   "h": "c55ccfc0eec46cfef1995399ef26f81abe452c2fe66955be7126a9158087a8b3",
+   "t": 1798144292,
+   "meta": {
+    "professor": "Imdadullah",
+    "year": "2020-21",
+    "credit": "Dr. Imdadullah"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem5/PCO501C_Computer-Graphics/Complete-Notes/BLC-695_Syllabus_2.pdf",
+   "s": 17870,
+   "h": "aae1803bca801f145012d7fa1c8ddb7b16417f3d5e1c766271f79a8bf2b6881f",
+   "t": 1798144292,
+   "meta": {
+    "professor": "Salim Istyaq",
+    "credit": "Dr. Salim Istyaq"
+   }
+  }
+ ]
+}

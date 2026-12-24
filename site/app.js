@@ -448,7 +448,7 @@ function progRow(it, i) {
   const title = node ? label(node.n) : (meta.title || it.p.split('/').pop());
   const inner = `<span class="ci">${pad(i + 1)}</span>
     <span class="cc">${codes.map(x => `<i>${esc(x)}</i>`).join('')}</span>
-    <span class="ct">${esc(title)}${it.p.split('/')[1] === 'Shared-Courses' ? '<small>shared course</small>' : ''}</span>
+    <span class="ct">${esc(title)}${/(^|\/)(Womens-)?Shared-Courses\//.test(it.p) ? '<small>shared course</small>' : ''}</span>
     ${node && node.course ? coverage(node) : '<span class="cov"></span>'}
     <span class="cn">${node && node.count ? plural(node.count, 'file') : 'no files yet'}</span>
     <span class="arr">→</span>`;

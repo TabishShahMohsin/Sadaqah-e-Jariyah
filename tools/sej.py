@@ -166,7 +166,7 @@ def courses(state):
     for p in state:
         parts = p.split("/")
         k = rules.umbrella_depth(parts)  # '<umbrella>/Branch/Term/Course/...'
-        if parts[k:k + 1] == ["Shared-Courses"] and len(parts) >= k + 4 and not rules.TERM_RE.match(parts[k + 1]):
+        if parts[k:k + 1] and parts[k] in rules.SHARED and len(parts) >= k + 4 and not rules.TERM_RE.match(parts[k + 1]):
             cp = "/".join(parts[:k + 2])  # Shared-Courses/Course/Section/file
             c = out.setdefault(cp, {"sections": {}})
             c["sections"][parts[k + 2]] = c["sections"].get(parts[k + 2], 0) + 1

@@ -19,7 +19,7 @@ class Syllabi:
             m = re.match(r"(.+?)/Syllabus/[^/]+\.pdf$", p)
             if m and m.group(1) in known:
                 self.by_course.setdefault(m.group(1), []).append((p, e.get("h")))
-        self.dirty = False
+        self.dirty, self.unsaved = False, 0
 
     def text(self, course):
         out = []
@@ -36,6 +36,9 @@ class Syllabi:
                         t = ""
                 self.cache[h] = re.sub(r"\s+", " ", t)[:6000]
                 self.dirty = True
+                self.unsaved += 1
+                if self.unsaved >= 60:                     # a run cut short keeps what it read
+                    self.save()
             if self.cache.get(h):
                 out.append(self.cache[h])
         return "\n".join(out)
@@ -43,8 +46,16 @@ class Syllabi:
     def save(self):
         if self.dirty:
             os.makedirs(os.path.dirname(self.path), exist_ok=True)
-            json.dump(self.cache, open(self.path, "w", encoding="utf-8"))
-            self.dirty = False
+            try:                                           # several sorters run side by side: add to what they saved
+                with open(self.path, encoding="utf-8") as fh:
+                    self.cache = {**json.load(fh), **self.cache}
+            except (OSError, ValueError):
+                pass
+            tmp = f"{self.path}.{os.getpid()}.tmp"
+            with open(tmp, "w", encoding="utf-8") as fh:
+                json.dump(dict(self.cache), fh)
+            os.replace(tmp, self.path)
+            self.dirty, self.unsaved = False, 0
 
     def find(self, query, within=None, limit=8):
         """Courses whose syllabus mentions the query's words, best first, with the matching unit."""

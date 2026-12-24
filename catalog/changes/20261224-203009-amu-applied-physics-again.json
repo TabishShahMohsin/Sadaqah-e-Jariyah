@@ -1,0 +1,34 @@
+{
+ "id": "20261224-203009-amu-applied-physics-again",
+ "created": "2026-12-24T20:30:09+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "note": "Study material that teachers of the Department of Applied Physics, AMU, posted on their faculty profiles on amu.ac.in. File names are the labels the site shows; they are the teachers' own and can be trusted: when the pages cannot be read (handwritten, Urdu/Hindi/Arabic or image-only scans), place by the label and what you see in the page images, else Complete-Notes, instead of sending it to review. Older course codes are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: M.Tech Materials Science & Technology (programme id mtech-mst, folder Faculty-of-Engineering-and-Technology/MTech/Applied-Physics, 4 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. This is a service department: it teaches its courses (codes like AMS/APS/ACS, older AM/AP/AC) to every engineering branch, so those courses sit inside each branch's folder, in First-Year-Common or in Shared-Courses. Place a file in the course its code or label names, in the branch it names; when the same paper is taught to several branches under one code, use that code's course. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Applied-Physics/Sem2/APC6150_Physics-of-Semiconductor-Devices/Complete-Notes/Z_Assignment-1_Applied-Physics.pdf",
+   "s": 72031,
+   "h": "85c8aa155cb202f5068348e491e8aa4c20d5a7cd5d1ced34ddfccbcff6659739",
+   "t": 1798144209,
+   "meta": {
+    "professor": "Mohammad Hashim",
+    "credit": "Dr. Mohammad Hashim"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Applied-Physics/Sem2/APC6150_Physics-of-Semiconductor-Devices/Complete-Notes/Notes_Applied-Physics_Study-Material.pdf",
+   "s": 289410,
+   "h": "52307015dc5256301e19a3df3f0726029e9523d7b6789f64da54c62024c3b42f",
+   "t": 1798144209,
+   "meta": {
+    "professor": "Mohammad Hashim",
+    "credit": "Dr. Mohammad Hashim"
+   }
+  }
+ ]
+}

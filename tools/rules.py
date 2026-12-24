@@ -38,11 +38,14 @@ def umbrella_depth(parts):
     return 1 if parts and (parts[0] in UMBRELLAS or FACULTY_RE.match(parts[0])) else 0
 
 
+SHARED = {"Shared-Courses", "Womens-Shared-Courses"}   # courses several branches take: no semester folder
+
+
 def course_prefix(path):
     """The course folder a path sits in (or would): <umbrella>/<Branch>/<Term>/<Course>, or …/Shared-Courses/<Course>."""
     parts = path.split("/")
     k = umbrella_depth(parts)
-    n = k + 2 if parts[k:k + 1] == ["Shared-Courses"] else k + 3
+    n = k + 2 if parts[k:k + 1] and parts[k] in SHARED else k + 3
     return "/".join(parts[:n])
 
 SECTIONS = ["Syllabus", "Complete-Notes"] + [f"Unit-{i}" for i in range(1, 16)] + [  # Unit-6+ for courses whose units are topics (MBBS)
@@ -143,7 +146,7 @@ def check_destination(dir_path, filename, original_ext, known_courses, new_cours
 
     if len(parts) == 2 and parts[1] in BRANCH_FOLDERS:
         return None
-    if parts[0] == "Shared-Courses" and len(parts) in (3, 4) and not TERM_RE.match(parts[1]):
+    if parts[0] in SHARED and len(parts) in (3, 4) and not TERM_RE.match(parts[1]):
         # a course several branches take lives directly in Shared-Courses (no term folder): Shared-Courses/Course/Section
         course_path = "/".join(pre + parts[:2])
         if course_path not in known_courses and course_path not in new_courses:

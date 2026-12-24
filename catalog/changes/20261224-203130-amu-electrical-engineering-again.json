@@ -1,0 +1,177 @@
+{
+ "id": "20261224-203130-amu-electrical-engineering-again",
+ "created": "2026-12-24T20:31:30+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "note": "Study material that teachers of the Department of Electrical Engineering, AMU, posted on their faculty profiles on amu.ac.in. File names are the labels the site shows; they are the teachers' own and can be trusted: when the pages cannot be read (handwritten, Urdu/Hindi/Arabic or image-only scans), place by the label and what you see in the page images, else Complete-Notes, instead of sending it to review. Older course codes are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Tech Electrical Engineering (programme id btech-ee, folder Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering, 6 semesters). Only today's schemes are on the site. The B.Tech is four years: semesters 1-2 are the common first-year courses (Faculty-of-Engineering-and-Technology/BTech-and-BE/First-Year-Common, the Phys-Sem and Chem-Sem halves), shared by every branch; courses taught to several branches sit in BTech-and-BE/Shared-Courses; B.E. (Evening) courses (codes starting with E, like EAMS2110) sit with the day course of the same number. Older course codes (CO-309, EL-340, ME-213, AM-112, AMS2620 for AMS2622 …) are listed as older codes of today's courses: find_courses finds them. Old-scheme material goes to today's course that teaches the same topic (match the topic and unit, not the old semester number); say which old course it was in the reason. Rules for this collection: a file whose name or header says M.Tech/MTech/M.Sc./Ph.D goes to a postgraduate programme's course (never an undergraduate one); B.Tech/B.E./UG goes to an undergraduate course. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses, conference or project proposals and the teacher's own research are rejected; marks, attendance, seating plans and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/_Curriculum/EEC-BTech-Course-Structure-2017_Syllabus-and-BOS-Minutes_2019-20.pdf",
+   "s": 22477371,
+   "h": "9114497006314e63d0ce918006dc0ef88a7fde874f494c58085a2434fd27894f",
+   "t": 1798144290,
+   "meta": {
+    "year": "2019-20",
+    "credit": "Department of Electrical Engineering, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3212_Power-Electronics-II/PYQs-and-Assignments/Z_Assignment-1_Multilevel-Converters.pdf",
+   "s": 663241,
+   "h": "0e3823819b77e39a554c0fbf193ed167332e23510bcdc3c7e9892a64b5d19400",
+   "t": 1798144290,
+   "meta": {
+    "professor": "Adil Sarwar",
+    "credit": "Dr. Adil Sarwar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Electives/EEE4742_Digital-Signal-Processing/Unit-5/Lecture-01_MATLAB-Applications-in-DSP.pdf",
+   "s": 5612069,
+   "h": "841ba1eca468c52957279ef2ba9d5ee0df76accb209e818a37a2f9c0d7ca82b3",
+   "t": 1798144290,
+   "meta": {
+    "credit": "Dr. Adil Sarwar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem4/EEC2312_Power-System-Engineering/Unit-4/Class-Notes_Murray-Loop-Test_2025-26.pdf",
+   "s": 123224,
+   "h": "aefd5b3fa26be1d5684db05276e101a636ec092c53763f13ef3e37d9529ca393",
+   "t": 1798144290,
+   "meta": {
+    "professor": "Dr. Mohammad Sarfraz",
+    "credit": "Dr. Mohammad Sarfraz"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem4/EEC2312_Power-System-Engineering/Unit-4/Class-Notes_Varley-Loop-Test_2025-26.pdf",
+   "s": 138980,
+   "h": "fe90efee0bf776b13ed3b48665c9c34a73e5f537759c7a3158a1de06a6431247",
+   "t": 1798144290,
+   "meta": {
+    "professor": "Dr. Mohammad Sarfraz",
+    "credit": "Dr. Mohammad Sarfraz"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Electives/EEE4522_Process-Instrumentation-and-Control/Complete-Notes/Lab-Manual_Instrumentation-and-Control-Lab.pdf",
+   "s": 12503667,
+   "h": "8ec97ca0408bc3f666f645ca4c2b4058f5bd9e293a6f1c3f2cfa82a968f031ed",
+   "t": 1798144290,
+   "meta": {
+    "author": "Aslam",
+    "professor": "Dr. Mohd Anas Anees",
+    "credit": "Dr. Mohd Anas Anees"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/Sem4/PEE402C_Renewable-Energy-Systems/Complete-Notes/Notes_Wind-Turbine-Generators_2025-26.pdf",
+   "s": 78553,
+   "h": "974c4faeb26b4484dde7cc5273919f0374221cadeab94cee71f6ba6bf5221b2b",
+   "t": 1798144290,
+   "meta": {
+    "professor": "Mohd Faisal Khan",
+    "credit": "Dr. Mohd Faisal Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/Sem5/PEE504C_Electrical-Machines-II/Complete-Notes/Notes_Mathematical-Modeling-of-Single-Phase-SEIG.pdf",
+   "s": 243157,
+   "h": "8e29da8102f00096b84adf1cbfb83119e0df605adbf45e3947e300f852654227",
+   "t": 1798144290,
+   "meta": {
+    "professor": "Mohd Faisal Khan",
+    "credit": "Dr. Mohd Faisal Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem4/EEC2122_Electrical-Machines-II/Unit-2/Notes_Unit-2_DC-Motor-Construction-and-Characteristics_2020-21.pdf",
+   "s": 10942717,
+   "h": "56d93ad264d53ceecb961f76cb3c63b68f71dcf9f4d0dac49776b4fa36f9f0d4",
+   "t": 1798144290,
+   "meta": {
+    "professor": "Nidal Rafiuddin",
+    "year": "2019-20",
+    "credit": "Dr. Nidal Rafiuddin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/_Old-Syllabus-Subjects/EEE6600_Partial-Discharges-in-Power-Apparatus/Complete-Notes/Notes_Unit-4_Partial-Discharges-and-Ageing-at-Cryogenic-Temperature.pdf",
+   "s": 92012,
+   "h": "28897168ceb3f24ebf8c83d51f70bc00a4e0d970db515db3b77f2e3764ef0455",
+   "t": 1798144290,
+   "meta": {
+    "professor": "Aejaz Masood",
+    "credit": "Prof. Aejaz Masood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/_Old-Syllabus-Subjects/EEE6600_Partial-Discharges-in-Power-Apparatus/Complete-Notes/Lecture-Slides_Partial-Discharges.pdf",
+   "s": 197317,
+   "h": "1ecd054df0061b9c6f366004c3c69fc2fc4e5dc3d63de5896445eda31460fbac",
+   "t": 1798144290,
+   "meta": {
+    "professor": "Aejaz Masood",
+    "credit": "Prof. Aejaz Masood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/MTech/Civil-Engineering/_Old-Syllabus-Subjects/EEE6600_Partial-Discharges-in-Power-Apparatus/Complete-Notes/Z_Assignment-7_Study-Material-Cryogenic-Breakdown.pdf",
+   "s": 76310,
+   "h": "9896cce296626201cd12d7caab8ad90170508350eb1b7d36bf65e6ef9124c684",
+   "t": 1798144290,
+   "meta": {
+    "professor": "Aejaz Masood",
+    "credit": "Prof. Aejaz Masood"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/Syllabus/EEC6640_Syllabus.pdf",
+   "s": 64404,
+   "h": "047a8fa0ee5913941bd191529ec507d95aee975a15eb2d38658502f523061727",
+   "t": 1798144290,
+   "meta": {
+    "professor": "Mujib Ullah Zuberi",
+    "credit": "Prof. Mujib Ullah Zuberi"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem5/EEC3612_High-Voltage-Engineering/Syllabus/EEC6640_Syllabus_Unit-2-3.pdf",
+   "s": 63402,
+   "h": "74990560acc04bf0248fbaf0c58a1b5be469171371d64a20f345626df0061b4e",
+   "t": 1798144290,
+   "meta": {
+    "professor": "Mujib Ullah Zuberi",
+    "credit": "Prof. Mujib Ullah Zuberi"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Electrical-Engineering/Sem7/EEC4412_Control-Systems/Syllabus/EEA3010_Syllabus_2019-20.pdf",
+   "meta": {
+    "credit": "Dr. Nidal Rafiuddin, Prof. Safia Akhtar Kazmi",
+    "aka": [
+     "Prof. Safia Akhtar Kazmi/CDF EEA 3010.pdf"
+    ]
+   }
+  }
+ ]
+}

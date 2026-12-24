@@ -1,0 +1,393 @@
+{
+ "id": "20261224-203111-amu-computer-science-again",
+ "created": "2026-12-24T20:31:11+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "note": "Study material that teachers of the Department of Computer Science, AMU, posted on their faculty profiles on amu.ac.in. File names are the labels the site shows; they are the teachers' own and can be trusted: when the pages cannot be read (handwritten, Urdu/Hindi/Arabic or image-only scans), place by the label and what you see in the page images, else Complete-Notes, instead of sending it to review. Older course codes are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: MCA Master of Computer Applications (programme id mca, folder Faculty-of-Science/MCA, 4 semesters); B.Sc. (Hons.) Computer Science and Applications (programme id bsc-csa, folder Faculty-of-Science/BCA, 8 semesters). Only today's schemes are on the site; old-scheme material passes to today's course that teaches the same subject, as departments do when a scheme changes. For old M.A./M.Sc. material: the M.Sc. course that teaches the topic, else the 4th-year (Sem7 or Sem8) B.Sc. (Hons.) course that does, else the B.Sc. (Hons.) course that does (say in the reason that it was old M.A./M.Sc. material). Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Com/MBA/M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./B.Com/BBA/UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem7/CABSMJ7S01_Seminar/Manuals/Lab-Manual_CCB-6S3_2020-21.pdf",
+   "s": 1075101,
+   "h": "11f7a176ca40fa445b27d2c6dd0c0fcf9b6a8fad219a9253913c9c9d7281b8f1",
+   "t": 1798144271,
+   "meta": {
+    "professor": "Aasim Zafar",
+    "year": "2020-21",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem8/CABSMJ8D02_Project-II/Manuals/Lab-Manual_CCB-6S4_2020-21.pdf",
+   "s": 839098,
+   "h": "7e5968cfac773a0f13f64664105175b31c316d50672f10ad372cfb49d53a0214",
+   "t": 1798144271,
+   "meta": {
+    "professor": "Aasim Zafar",
+    "year": "2020-21",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem7/CABSMJ7S01_Seminar/Manuals/Lab-Manual_CCB-6S3_2022-23.pdf",
+   "s": 1085290,
+   "h": "475c80f1ff9714e4bcc655ff3fe65aa9ea84342693f8a431ea45276b2e421cf9",
+   "t": 1798144271,
+   "meta": {
+    "professor": "Aasim Zafar",
+    "year": "2022-23",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Manuals/CCB-5S2_Lab-Manual_2020-21.pdf",
+   "s": 2738933,
+   "h": "a33482344e1e4134f694cafd8bbb994e20ea1977042e33908bc857fb8d7ea6b2",
+   "t": 1798144271,
+   "meta": {
+    "professor": "Aasim Zafar",
+    "year": "2020-21",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem2/CABSMJ2P02_Lab-II/Manuals/CCB-2P2_Lab-Manual_2018-19.pdf",
+   "s": 927880,
+   "h": "f38bbe8c470ee76822d4032d3c7d16aea1805214290c13b6f96db567b8cfe1d8",
+   "t": 1798144271,
+   "meta": {
+    "professor": "Aasim Zafar",
+    "year": "2018-19",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem7/CABSMJ7S01_Seminar/Manuals/CCB-6S1_Lab-Manual_2018-19.pdf",
+   "s": 929745,
+   "h": "2cd15bf7f85dacb32462ecaf5ac350393fdc6993b7fdb64af51ba6e9abfdfe0c",
+   "t": 1798144271,
+   "meta": {
+    "professor": "Aasim Zafar",
+    "year": "2018-19",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem2/CAMS2P01_Laboratory-Course-II/Manuals/Lab-Manual_CAMS2P01_2018-19_CSM-5071.pdf",
+   "s": 2903655,
+   "h": "4c9001daf193549a1a0d9e8219d8345825a12963daa79c710950e248d60be742",
+   "t": 1798144271,
+   "meta": {
+    "professor": "Aasim Zafar",
+    "year": "2018-19",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem2/CAMS2P01_Laboratory-Course-II/Manuals/Lab-Manual_CAMS2P01_2021-22_CSM-5571.pdf",
+   "s": 695805,
+   "h": "6a75b57981c70ccb1cb781804ee3f1bae89891f3499efd7c2f0a154a23285b93",
+   "t": 1798144271,
+   "meta": {
+    "year": "2021-22",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem2/CAMS2P01_Laboratory-Course-II/Manuals/Lab-Manual_CAMS2P01_2019-20_CSM-5571.pdf",
+   "s": 833821,
+   "h": "647b3984eeaa26613f5fefa10e7e359ef99a4ddb0717f30054898b4384c83b69",
+   "t": 1798144271,
+   "meta": {
+    "year": "2019-20",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem3/CAMS3P01_Laboratory-Course-III/Manuals/Lab-Manual_CAMS3P01_2023-24_CSMS3P01.pdf",
+   "s": 1162725,
+   "h": "fb9477902f5cd926173e093948402f4ffbe29b66a006fbc66830dfb2defc065a",
+   "t": 1798144271,
+   "meta": {
+    "year": "2023-24",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1P01_Laboratory-Course-I/Manuals/Lab-Manual_CAMS1P01_2025-26_CSMS1P01.pdf",
+   "s": 1464440,
+   "h": "72dd161be799a5c83dab0a1729b4107898a9c8f2ff23e42f4be555f29a58008c",
+   "t": 1798144271,
+   "meta": {
+    "year": "2025-26",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem2/CAMS2P01_Laboratory-Course-II/Manuals/Lab-Manual_CAMS2P01_2025-26_CSMS2P02.pdf",
+   "s": 2265213,
+   "h": "e0f6c6074769d8102949f91b78102dd3cab14b8b4b1eaf2540945ee52ee0bba3",
+   "t": 1798144271,
+   "meta": {
+    "year": "2025-26",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem3/CAMS3P01_Laboratory-Course-III/Manuals/Lab-Manual_CAMS3P01_2025-26_CSMS3P01.pdf",
+   "s": 1214672,
+   "h": "728a1bfaa11d49bf25ab32c6064cbdb3602f984e9832a56dd255e4beadfa9c06",
+   "t": 1798144271,
+   "meta": {
+    "year": "2025-26",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem2/CAMS2P01_Laboratory-Course-II/Manuals/Lab-Manual_CAMS2P01_2022-23_CSMS2P01.pdf",
+   "s": 1088883,
+   "h": "b2cd595f46953e6ae223286f7f424c5da1298d819abd1cfee14967f7939a0aee",
+   "t": 1798144271,
+   "meta": {
+    "year": "2022-23",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem5/CABSMJ5P05_Lab-V/Manuals/Lab-Manual_CCB5S2_2021-22_Senior-Project-I.pdf",
+   "s": 2568371,
+   "h": "2f0eda5ab79978af041f3738375acd56220584bd9612e9d1395bd1e76f5ce3c5",
+   "t": 1798144271,
+   "meta": {
+    "year": "2021-22",
+    "credit": "Department of Computer Science, AMU"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS3E05_Cyber-Security/PYQs-and-Assignments/Z_Assignment-2_2019-20_CSM-4403.pdf",
+   "s": 24663,
+   "h": "71529d02fef293d29fbbac3c544b633826e9496a6bfd85b6643a4266995edb5c",
+   "t": 1798144271,
+   "meta": {
+    "professor": "Faisal Anwer",
+    "year": "2019-20",
+    "credit": "Dr. Faisal Anwer"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem3/CAMS3001_Operating-System-and-Shell-Programming/Unit-1/Lecture-Slides_Introduction-to-Operating-System.pdf",
+   "s": 276347,
+   "h": "c187f8e86011b527854b1a46f718cdedda2082629b90a033059e765df0658294",
+   "t": 1798144271,
+   "meta": {
+    "professor": "Shafiqul Abidin",
+    "credit": "Dr. Shafiqul Abidin"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS3E02_Network-Programming/PYQs-and-Assignments/Z_Assignment_2018-19_CSM-5021.pdf",
+   "s": 47601,
+   "h": "c69f046124ebd2d5098da69f5607b0438e451d3e9f15cb3f6010dc753c8b665c",
+   "t": 1798144271,
+   "meta": {
+    "professor": "Aasim Zafar",
+    "year": "2018-19",
+    "credit": "Prof. Aasim Zafar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS3E02_Network-Programming/PYQs-and-Assignments/Z_Assignment-1_2019-20_CSM-4401.pdf",
+   "s": 25236,
+   "h": "43fe5b60e56daea153ce1ee7915aa01f731b5f3384243e20a6bfe8386ce94556",
+   "t": 1798144271,
+   "meta": {
+    "professor": "Aasim Zafar",
+    "year": "2019-20",
+    "credit": "Prof. Aasim Zafar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem4/CAMS4D01_Dissertation-Project/Manuals/Project-Report-Format_MCA.pdf",
+   "s": 83377,
+   "h": "85df3dbffc6d2f7fd995c715be5b1a132bcbbfd773fb9501dcacad447a66ff8f",
+   "t": 1798144271,
+   "meta": {
+    "credit": "Prof. Aasim Zafar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS4491_Fundamentals-of-IT-Open-Elective-for-other-departments/Unit-3/Notes_Internet-Terms-and-Definitions.pdf",
+   "s": 51997,
+   "h": "3610582b147d97f6735a66763a538aa2a40c2c2511ad779144cb19398532f7a8",
+   "t": 1798144271,
+   "meta": {
+    "credit": "Prof. Aasim Zafar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS2E07_Advanced-DBMS-and-Data-Warehouse-Design/Unit-2/Lecture-Slides_Data-Mart-and-Active-Database.pdf",
+   "s": 1113211,
+   "h": "fc22c1f3fc5aab0d3d1fb2089a598f976a20e66c3d747a873d3c8caf5e218b8c",
+   "t": 1798144271,
+   "meta": {
+    "professor": "Mohammad Ubaidullah Bokhari",
+    "credit": "Prof. Mohammad Ubaidullah Bokhari"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MCA/Sem1/CAMS1003_Database-Management-System/PYQs-and-Assignments/Z_Assignment-3_2019-20_CSM-2202.pdf",
+   "s": 341829,
+   "h": "3cba13674eb19818c9024f0171d75b7eca0767fb53e93293d4fd52a8b600dd64",
+   "t": 1798144271,
+   "meta": {
+    "professor": "Mohammad Ubaidullah Bokhari",
+    "year": "2019-20",
+    "credit": "Prof. Mohammad Ubaidullah Bokhari"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem6/CABSMJ6002_Algorithms-using-Python/Unit-1/Lecture-Slides_Python-Introduction-Functions-and-Modules.pdf",
+   "s": 942518,
+   "h": "7eef5a136bb8eaa5b22e0d6fcdcba5366bc1eeb74074ca2081e13e607037fc23",
+   "t": 1798144271,
+   "meta": {
+    "professor": "Suhel Mustajab",
+    "credit": "Prof. Suhel Mustajab"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BCA/Sem4/CABSMJ4002_Discrete-Mathematics/Unit-1/Lecture-Slides_Relations-and-Functions.pdf",
+   "s": 786449,
+   "h": "32e8820778f67db43fa99f69374713bb74914fdc61db13b1fdeb496150376e85",
+   "t": 1798144271,
+   "meta": {
+    "professor": "Swaleha Zubair",
+    "credit": "Prof. Swaleha Zubair"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/MCA/Sem3/CAMS3P01_Laboratory-Course-III/Manuals/CAMS3P01_Lab-Manual_2024-25.pdf",
+   "meta": {
+    "aka": [
+     "Lab Manual MCA III-Semester (CAMS-3P01)-2024-25.pdf",
+     "Department of Computer Science, AMU/Lab Manual M.Sc. (CS & DF) III-Semester (CSMS-3P01)-2024-25.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/MCA/Sem2/CAMS2P01_Laboratory-Course-II/Manuals/CAMS2P01_Lab-Manual_2024-25.pdf",
+   "meta": {
+    "aka": [
+     "Lab Manual MCA-II Semester (CAMS2P01) 2024-25.pdf",
+     "Department of Computer Science, AMU/Lab Manual M.Sc. (CS & DF)-II Semester (CSMS2P01) 2024-25.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/MCA/Sem3/CAMS3P01_Laboratory-Course-III/Manuals/Lab-Manual_CAMS-3P01_2022-23.pdf",
+   "meta": {
+    "aka": [
+     "Lab Manual MCA-IIIrd Semester (CAMS-3P01) 2022-23.pdf",
+     "Department of Computer Science, AMU/Lab Manual M.Sc. (CS & DF)-IIIrd Semester (CSMS-3P01)-2022-23.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/MCA/Sem2/CAMS2P01_Laboratory-Course-II/Manuals/Lab-Manual_CAMS-20P1_2021-22.pdf",
+   "meta": {
+    "aka": [
+     "Department of Computer Science, AMU/Lab Manual M.Sc. (CS & DF)-IInd Semester (CSMS-20P1)-2021-22.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/MCA/Sem3/CAMS3P01_Laboratory-Course-III/Manuals/CAMS3P01_Lab-Manual_2026-27.pdf",
+   "meta": {
+    "aka": [
+     "Department of Computer Science, AMU/Lab Manual M.Sc.(CS & DF) III-Semester (CSMS3P01) 2026-27.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/MCA/Sem3/CAMS3P01_Laboratory-Course-III/Manuals/Lab-Manual_CSM-3371_2020-21.pdf",
+   "meta": {
+    "aka": [
+     "Department of Computer Science, AMU/Lab Manual MCA-3rd Semester (CSM-3371) 2020-21.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BCA/Sem4/CABSMJ4001_Database-Management-System/Unit-2/Lecture-07_Database-System-Concepts-3.pdf",
+   "meta": {
+    "credit": "Mohd Rameez Khan, Dr. Faisal Anwer",
+    "aka": [
+     "Dr. Faisal Anwer/Database System Concepts - Part 3.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS4491_Fundamentals-of-IT-Open-Elective-for-other-departments/Unit-2/Lecture-Slides_Memory-and-IO-in-Computers.pdf",
+   "meta": {
+    "credit": "Ms. Priti Bala, Dr. Mohammad Nadeem",
+    "aka": [
+     "Dr. Mohammad Nadeem/Bsc IV Semester Open Elective- Notes-3.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS4491_Fundamentals-of-IT-Open-Elective-for-other-departments/Unit-4/Lecture-Slides_Introduction-to-Operating-System.pdf",
+   "meta": {
+    "credit": "Ms. Priti Bala, Dr. Mohammad Nadeem",
+    "aka": [
+     "Dr. Mohammad Nadeem/Bsc IV Semester Open Elective- Notes-4.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/MCA/Electives/CAMS4491_Fundamentals-of-IT-Open-Elective-for-other-departments/Unit-3/Lecture-Slides_Modern-Information-Technology.pdf",
+   "meta": {
+    "credit": "Ms. Priti Bala, Dr. Mohammad Nadeem",
+    "aka": [
+     "Dr. Mohammad Nadeem/Bsc IV Semester Open Elective- Notes-5_updated.pdf"
+    ]
+   }
+  }
+ ]
+}

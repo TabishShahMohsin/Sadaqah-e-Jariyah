@@ -1,0 +1,59 @@
+{
+ "id": "20261224-203333-amu-statistics-and-operations-research-a",
+ "created": "2026-12-24T20:33:33+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "note": "Study material that teachers of the Department of Statistics and Operations Research, AMU, posted on their faculty profiles on amu.ac.in. File names are the labels the site shows; they are the teachers' own and can be trusted: when the pages cannot be read (handwritten, Urdu/Hindi/Arabic or image-only scans), place by the label and what you see in the page images, else Complete-Notes, instead of sending it to review. Older course codes are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: B.Sc. (Hons.) Statistics (programme id bsc-stats, folder Faculty-of-Science/BSc-Statistics, 8 semesters); M.Sc. Operations Research (programme id msc-or, folder Faculty-of-Science/MSc-Operations-Research, 2 semesters); M.Sc. Statistics (programme id msc-stats, folder Faculty-of-Science/MSc-Statistics, 2 semesters); M.Sc. Data Science (programme id msc-ds, folder Faculty-of-Science/MSc-Data-Science, 2 semesters). Only today's schemes are on the site; old-scheme material passes to today's course that teaches the same subject, as departments do when a scheme changes. For old M.A./M.Sc. material: the M.Sc. course that teaches the topic, else the 4th-year (Sem7 or Sem8) B.Sc. (Hons.) course that does, else the B.Sc. (Hons.) course that does (say in the reason that it was old M.A./M.Sc. material). Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Com/MBA/M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./B.Com/BBA/UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Statistics/Sem6/STBSMJ6002_Design-of-Experiments/Unit-1/Z_Practical-4_Latin-Square-Design-R-Commands.pdf",
+   "s": 385946,
+   "h": "1ff3f020e5fa372d91107bdd85f1235871b6d3e2b7d0ebe0bf8b689c0e4bfc17",
+   "t": 1798144413,
+   "meta": {
+    "professor": "Mohammad Azam Khan",
+    "credit": "Dr. Mohammad Azam Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Statistics/Electives/STMSMJ1E01_Order-Statistics-and-Nonparametric-Inference/Unit-1/Notes_Order-Statistics_Unit-1.pdf",
+   "s": 144984,
+   "h": "ebc7dd5e1cc9b227e12c32d78c83b484a290763ea32c60e91cc0a9c629282e71",
+   "t": 1798144413,
+   "meta": {
+    "professor": "Mohd Khalid",
+    "credit": "Dr. Mohd Khalid"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Statistics/Sem8/STBSMJ8E01_Linear-Algebra-and-Matrix-Computation/Unit-1/Notes_Matrix-Algebra_Unit-1.pdf",
+   "s": 543036,
+   "h": "bf3d3fab2ec7eaa0653466e6ce5e5f947023a9cf7f784b2978b5d3faf7485659",
+   "t": 1798144413,
+   "meta": {
+    "professor": "Aquil Ahmed",
+    "credit": "Prof. Aquil Ahmed"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Statistics/Sem1/STBSMJ1001_Descriptive-Statistics/Complete-Notes/Complete-Notes_Descriptive-Statistics_ST-101_2020-21.pdf",
+   "s": 2790527,
+   "h": "96d9b5ab14eafb64dbce2efdfb21136e5c5aafd57bb50b7290a3be0af3d8bd2c",
+   "t": 1798144413,
+   "meta": {
+    "author": "Dr. Haseeb Athar",
+    "source": "Department of Statistics and Operations Research, AMU facult",
+    "professor": "Dr. Haseeb Athar",
+    "year": "2020-21",
+    "credit": "Prof. Haseeb Athar"
+   }
+  }
+ ]
+}

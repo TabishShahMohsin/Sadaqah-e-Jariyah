@@ -1,0 +1,67 @@
+{
+ "id": "20261224-203121-amu-education-again",
+ "created": "2026-12-24T20:31:21+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "note": "Study material that teachers of the Department of Education, AMU, posted on their faculty profiles on amu.ac.in. File names are the labels the site shows; they are the teachers' own and can be trusted: when the pages cannot be read (handwritten, Urdu/Hindi/Arabic or image-only scans), place by the label and what you see in the page images, else Complete-Notes, instead of sending it to review. Older course codes are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: M.Ed. Master of Education (programme id med, folder Faculty-of-Social-Sciences/MEd, 4 semesters); M.A. Education (programme id ma-education, folder Faculty-of-Social-Sciences/MA-Education, 2 semesters); B.A. (Hons.) Education (programme id ba-education, folder Faculty-of-Social-Sciences/BA-Education, 8 semesters); B.Ed. Bachelor of Education (programme id bed, folder Faculty-of-Social-Sciences/BEd, 4 semesters); ITEP Integrated Teacher Education (B.A. B.Ed. / B.Sc. B.Ed.) (programme id itep, folder Faculty-of-Social-Sciences/ITEP, 8 semesters). Only today's schemes are on the site. Most files predate today's schemes. Old three-year B.A. (CBCS, semesters I-VI, codes like ECB-101 or SWB-151) material goes to today's four-year B.A. (Hons.) course that teaches the same topic. Old two-year M.A. material goes to today's M.A. course that teaches the topic, else the 4th-year (Sem7 or Sem8) B.A. (Hons.) course that does, else the B.A. course that does (say in the reason which old course it was). B.Ed., M.Ed., B.P.Ed., M.P.Ed., B.Lib.I.Sc., M.Lib.I.Sc. and MSW material goes to that programme's course. Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Com/MBA/M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./B.Com/BBA/UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BEd/Electives/BED2012_Health-and-Physical-Education/Unit-1/Class-Notes_Balance-Diet-Nutrition-Macro-and-Micro-Nutrients_BED2012.pdf",
+   "s": 486175,
+   "h": "d9fbac80c0d86c826c67d5d649535b613fe683073e051b56c23c04035d395b0a",
+   "t": 1798144281,
+   "meta": {
+    "professor": "Dr. Mohd. Imran",
+    "credit": "Dr. Mohd. Imran"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BPEd/Sem2/PEB2003_Organization-and-Administration/Unit-4/Class-Notes_Specific-Sports-Programme.pdf",
+   "s": 711713,
+   "h": "81bc953a631a543bc327c639a66348608267cb2af3d63032b22729e1e2214f86",
+   "t": 1798144281,
+   "meta": {
+    "professor": "Dr. Mohd. Imran",
+    "credit": "Dr. Mohd. Imran"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BPEd/Sem2/PEB2003_Organization-and-Administration/Unit-4/Class-Notes_Seeding-Fixture-Procedure.pdf",
+   "s": 153742,
+   "h": "fef7095829670ba78beb45a318db67e50d8d92e6d044390a1b14297235690ca3",
+   "t": 1798144281,
+   "meta": {
+    "professor": "Dr. Mohd. Imran",
+    "credit": "Dr. Mohd. Imran"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BPEd/Sem2/PEB2003_Organization-and-Administration/Unit-4/Class-Notes_League-Tournament.pdf",
+   "s": 523825,
+   "h": "3011351e431ef531285bfcb68541ec82ce93f342ef72c8230b9cd7e331bb9aaa",
+   "t": 1798144281,
+   "meta": {
+    "professor": "Dr. Mohd. Imran",
+    "credit": "Dr. Mohd. Imran"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BPEd/Sem2/PEB2003_Organization-and-Administration/Unit-4/Class-Notes_Extramural-Activities.pdf",
+   "s": 278613,
+   "h": "7e6e1f3d0dea84890c720c8b16a8f3d537a1e229dfacffe974f7cbe2f0de351e",
+   "t": 1798144281,
+   "meta": {
+    "professor": "Dr. Mohd. Imran",
+    "credit": "Dr. Mohd. Imran"
+   }
+  }
+ ]
+}

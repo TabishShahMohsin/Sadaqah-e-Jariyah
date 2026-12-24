@@ -396,11 +396,31 @@ def handled():
     return seen, shas
 
 
+def in_review():
+    """Scrape files whose latest decision is 'review' and that no later plan placed: {repo path: why}."""
+    from sorter import known
+    import sej
+    st = sej.load_state()
+    filed = known.index(REPO, st)
+    last = {}
+    for n in sorted(os.listdir(SORT), key=lambda n: os.path.getmtime(os.path.join(SORT, n))):
+        f = os.path.join(SORT, n, "plan.json")
+        if n.startswith("amu-") and os.path.isfile(f):
+            for it in json.load(open(f))["items"]:
+                if it.get("orig_path") and it.get("orig_sha") and not it.get("parent"):
+                    last[it["orig_path"].replace("@REPO/", "")] = (it["orig_sha"], it.get("outcome") or {})
+    return {p: o.get("reason") or "" for p, (h, o) in last.items() if o.get("action") == "review" and h not in filed}
+
+
+# a review that a second look can't change: whose work it is, not where it goes
+FINAL_REVIEW = re.compile(r"(?i)IGNOU|egyankosh|publish|copyright|\u00a9|research (paper|article)|journal|\bMDS\b|textbook|notice|wikipedia|UNEP|\bbook\b")
+
+
 def cmd_rest(a):
     """The files of a department no plan has seen yet, all its teachers in one plan (amu-<department>-rest): each file
     carries its own teacher's credit. Resumable: run it again until it says decided."""
     from sorter import stages
-    name = f"amu-{slug(a.dept)}-rest"
+    name = f"amu-{slug(a.dept)}-{'again' if a.review else 'rest'}"
     work = os.path.join(SORT, name)
     ip = os.path.join(work, "items.json")
     if os.path.isfile(os.path.join(work, "plan.json")) or os.path.exists(os.path.join(work, "nothing")):
@@ -409,7 +429,13 @@ def cmd_rest(a):
         import hashlib
         seen, shas = handled()
         files, held, who = [], [], {}
-        for t in sorted(os.listdir(os.path.join(SCRAPE, a.dept))):
+        if a.review:                                # what earlier rounds left for a person: the site has grown since
+            for p, why in sorted(in_review().items()):
+                q = p.split("/")                       # _Inbox/AMU-Materials/<Faculty|Departments|Polytechnics>/<department>/<teacher>/…
+                if len(q) > 4 and q[3] == a.dept and not FINAL_REVIEW.search(why) and os.path.exists(os.path.join(REPO, p)):
+                    files.append(os.path.join(REPO, p))
+                    who[p] = q[4] if q[2] == "Faculty" and len(q) > 5 else f"Department of {a.dept}, AMU"
+        for t in [] if a.review else sorted(os.listdir(os.path.join(SCRAPE, a.dept))):
             for dp, _, fns in os.walk(os.path.join(SCRAPE, a.dept, t)):
                 for f in sorted(fns):
                     p = os.path.join(dp, f)
@@ -453,7 +479,7 @@ def cmd_rest(a):
     r = run("tools/sort_inbox.py", "decide", name, "--jobs", str(a.jobs))
     out = (r.stdout + r.stderr).strip().splitlines()
     if os.path.isfile(os.path.join(work, "plan.json")):
-        print(f"{name}: decided; {guard(name)} held for review · {out[-2] if len(out) > 1 else ''}")
+        print(f"{name}: decided; {guard(name, second=a.review)} held for review · {out[-2] if len(out) > 1 else ''}")
     else:
         print(out[-1] if out else name)
 
@@ -550,7 +576,7 @@ def pg_home(it, o, dept, S, pgj):
     return course, (f"Unit-{u}" if u else "Complete-Notes"), (j.get("why") or "")[:150]
 
 
-def guard(name):
+def guard(name, second=False):
     """Hold back the sorter's riskier placements for this collection: a postgraduate-labelled file put in an
     undergraduate course, any new course (codes must come from an official curriculum), and low-confidence picks."""
     path = os.path.join(SORT, name, "plan.json")
@@ -606,7 +632,7 @@ def guard(name):
             why = f"labelled '{PG_LABEL.search(it['name']).group(0)}' (a postgraduate course) but placed in an undergraduate one"
         elif UG_LABEL.search(it["name"]) and not PG_LABEL.search(it["name"]) and any(u in o.get("path", "") for u in PG_PROGS):
             why = f"labelled '{UG_LABEL.search(it['name']).group(0)}' (an undergraduate course) but placed in a postgraduate one"
-        elif dept and not own_folder(o.get("path", ""), dept):
+        elif dept and not own_folder(o.get("path", ""), dept) and not (second and (o.get("confidence") or 0) >= 0.75):
             why = "placed outside this department's programmes"
         elif (o.get("confidence") or 1) < 0.5:
             why = f"low confidence ({o.get('confidence')})"
@@ -772,7 +798,7 @@ def cmd_apply(a):
     for n in plans(a.dept):
         if os.path.exists(os.path.join(SORT, n, "applied.json")):
             continue
-        guard(n)
+        guard(n, second=n.endswith("-again"))
         r = run("tools/sort_inbox.py", "apply", n, "--leave-originals")
         out = (r.stdout + r.stderr).strip().splitlines()
         print(f"{n}: {out[-1] if out else r.returncode}")
@@ -786,7 +812,7 @@ def main():
     s.add_argument("--part", help="k/n: prepare only the k-th of n slices of the teacher's files")
     s.add_argument("--resort", action="store_true", help="again, only the files an earlier round held for review or "
                    "rejected because their programme was not on the site (run after adding programmes)")
-    s = sp.add_parser("rest"); s.add_argument("dept"); s.add_argument("--budget", type=int, default=140); s.add_argument("--jobs", type=int, default=12)
+    s = sp.add_parser("rest"); s.add_argument("dept"); s.add_argument("--review", action="store_true", help="instead: the files earlier rounds left for review"); s.add_argument("--budget", type=int, default=140); s.add_argument("--jobs", type=int, default=12)
     s = sp.add_parser("status"); s.add_argument("dept")
     s = sp.add_parser("apply"); s.add_argument("dept")
     s = sp.add_parser("guard"); s.add_argument("dept")
