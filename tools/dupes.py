@@ -111,13 +111,36 @@ class Index:
                         cand[h] += 1
         first = next((p[2] for p in pages if p[2] and not p[1]), None)
         if first and all(not p[1] for p in pages):             # scans/photos: same page count, first picture alike
-            for h in self.by_n.get(len(pages), ()):
+            for h in self.alike(first, len(pages)):
                 if h != me and h not in cand:
-                    other = next((p[2] for p in self.pages[h] if p[2]), None)
-                    d = pagehash.vdist(first, other) if other else None
-                    if d is not None and d <= pagehash.V_SAME:
-                        cand[h] += 1
+                    cand[h] += 1
         return cand
+
+    def alike(self, sig, n):
+        """The picture-only files of n pages whose first picture is the same as sig (pagehash.vdist, all at once)."""
+        hs = self.by_n.get(n) or []
+        if not hs:
+            return []
+        try:
+            import numpy as np
+            np.bitwise_count
+        except (ImportError, AttributeError):                    # no numpy ≥ 2 here: one at a time
+            firsts = ((h, next((p[2] for p in self.pages[h] if p[2]), None)) for h in hs)
+            ds = ((h, pagehash.vdist(sig, o) if o else None) for h, o in firsts)
+            return [h for h, d in ds if d is not None and d <= pagehash.V_SAME]
+        if not hasattr(self, "_mat"):
+            self._mat = {}
+        size = 1024                                              # bytes; a signature is 48 × 64 × 2 bits = 768
+        arr = lambda x: np.frombuffer(x.to_bytes(size, "big"), dtype=np.uint64)
+        if n not in self._mat:
+            firsts = [next((p[2] for p in self.pages[h] if p[2]), (0, 0)) for h in hs]
+            self._mat[n] = (np.stack([arr(f[0]) for f in firsts]), np.stack([arr(f[1]) for f in firsts]))
+        val, mask = self._mat[n]
+        common = mask & arr(sig[1])
+        total = np.bitwise_count(common).sum(axis=1)
+        diff = np.bitwise_count((val ^ arr(sig[0])) & common).sum(axis=1)
+        ok = (total >= pagehash.V_MIN_BITS) & (diff <= pagehash.V_SAME * total)
+        return [hs[i] for i in np.nonzero(ok)[0]]
 
     def compare(self, pa, pb):
         """(kind, matched pages of a, of b, informative pages a, b) or None."""
@@ -264,7 +287,7 @@ def keeper_score(d):
             d["s"], -(d["t"] or 0))
 
 
-def find(state=None, cache=None, log=print):
+def find(state=None, cache=None, log=print, cap=500):
     state = state or sej.load_state()
     ix = Index(state, cache)
     ignore = load_ignore()
@@ -367,7 +390,7 @@ def find(state=None, cache=None, log=print):
              "safe_groups": sum(1 for g in out if g["safe"] and g["same_course"])}
     log(f"{stats['fingerprinted']}/{stats['files']} files fingerprinted · {stats['groups']} groups of the same file "
         f"({stats['extra_copies']} extra copies) · {len(contained)} contained · {len(similar)} similar")
-    return {"stats": stats, "groups": out, "contained": contained[:500], "similar": similar[:500]}
+    return {"stats": stats, "groups": out, "contained": contained[:cap], "similar": similar[:cap]}
 
 
 def merged_credit(ds):

@@ -81,17 +81,36 @@ def finalize(it, workdir, scrub, by_id=None):
     os.makedirs(os.path.join(workdir, "final"), exist_ok=True)
     if o.get("pages") and by_id:                       # photos of one paper's pages → one PDF, each page upright
         from PIL import Image
-        imgs = []
+        imgs, tmps, writer = [], [], None
+        if any(by_id[pid]["ext"] == "pdf" for pid in o["pages"]):       # parts that came as PDFs (perhaps among photos)
+            from pypdf import PdfWriter
+            writer = PdfWriter()
         for pid in o["pages"]:
             p = by_id[pid]
             tmp = os.path.join(workdir, "final", f"{pid}.page.{p['ext']}")
             shutil.copyfile(p["path"], tmp)
             scrub.clean(tmp, p["ext"])
+            if writer:
+                if p["ext"] != "pdf":
+                    im = Image.open(tmp).convert("RGB")
+                    im.thumbnail((2400, 2400))
+                    os.remove(tmp)
+                    tmp += ".pdf"
+                    im.save(tmp, "PDF", resolution=200, quality=80)
+                writer.append(tmp)
+                tmps.append(tmp)
+                continue
             im = Image.open(tmp).convert("RGB")
             im.thumbnail((2400, 2400))                 # a phone photo is 4000-9000 px: 2400 keeps print-quality text at a few MB
             imgs.append(im)
             os.remove(tmp)
         final = os.path.join(workdir, "final", f"{it['id']}.pdf")
+        if writer:
+            for tmp in tmps:
+                os.remove(tmp)
+            with open(final, "wb") as fh:
+                writer.write(fh)
+            return {"path": final, "size": os.path.getsize(final), "sha": util.sha256(final)}
         imgs[0].save(final, "PDF", save_all=True, append_images=imgs[1:], resolution=200, quality=80)
         return {"path": final, "size": os.path.getsize(final), "sha": util.sha256(final)}
     final = os.path.join(workdir, "final", f"{it['id']}.{it['ext']}")
