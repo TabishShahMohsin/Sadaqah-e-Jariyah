@@ -420,7 +420,7 @@ def cmd_rest(a):
     """The files of a department no plan has seen yet, all its teachers in one plan (amu-<department>-rest): each file
     carries its own teacher's credit. Resumable: run it again until it says decided."""
     from sorter import stages
-    name = f"amu-{slug(a.dept)}-{'again' if a.review else 'rest'}"
+    name = f"amu-{slug(a.dept)}-{('again' + (a.round or '')) if a.review else 'rest'}"
     work = os.path.join(SORT, name)
     ip = os.path.join(work, "items.json")
     if os.path.isfile(os.path.join(work, "plan.json")) or os.path.exists(os.path.join(work, "nothing")):
@@ -798,7 +798,7 @@ def cmd_apply(a):
     for n in plans(a.dept):
         if os.path.exists(os.path.join(SORT, n, "applied.json")):
             continue
-        guard(n, second=n.endswith("-again"))
+        guard(n, second=bool(re.search(r"-again\d*$", n)))
         r = run("tools/sort_inbox.py", "apply", n, "--leave-originals")
         out = (r.stdout + r.stderr).strip().splitlines()
         print(f"{n}: {out[-1] if out else r.returncode}")
@@ -812,7 +812,7 @@ def main():
     s.add_argument("--part", help="k/n: prepare only the k-th of n slices of the teacher's files")
     s.add_argument("--resort", action="store_true", help="again, only the files an earlier round held for review or "
                    "rejected because their programme was not on the site (run after adding programmes)")
-    s = sp.add_parser("rest"); s.add_argument("dept"); s.add_argument("--review", action="store_true", help="instead: the files earlier rounds left for review"); s.add_argument("--budget", type=int, default=140); s.add_argument("--jobs", type=int, default=12)
+    s = sp.add_parser("rest"); s.add_argument("dept"); s.add_argument("--review", action="store_true", help="instead: the files earlier rounds left for review"); s.add_argument("--round", default="", help="with --review: 3, 4 … for a further look, once more courses exist"); s.add_argument("--budget", type=int, default=140); s.add_argument("--jobs", type=int, default=12)
     s = sp.add_parser("status"); s.add_argument("dept")
     s = sp.add_parser("apply"); s.add_argument("dept")
     s = sp.add_parser("guard"); s.add_argument("dept")

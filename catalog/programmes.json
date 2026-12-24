@@ -160,7 +160,9 @@
   "MA-Russian": "M.A. · Russian",
   "MA-Spanish": "M.A. · Spanish",
   "MA-Chinese": "M.A. · Chinese",
-  "BUMS": "BUMS · Bachelor of Unani Medicine and Surgery (Ajmal Khan Tibbiya College)"
+  "BUMS": "BUMS · Bachelor of Unani Medicine and Surgery (Ajmal Khan Tibbiya College)",
+  "MSc-Computer-Science": "M.Sc. · Computer Science",
+  "MSc-Cyber-Security-and-Digital-Forensics": "M.Sc. · Cyber Security & Digital Forensics"
  },
  "programmes": [
   {
@@ -3292,6 +3294,10 @@
      {
       "p": "Faculty-of-Science/BSc-Mathematics/Sem4/MMBSVA4009_Developments-in-Indian-Mathematics",
       "c": "MMBSVA4009"
+     },
+     {
+      "p": "Faculty-of-Science/BSc-Mathematics/Sem4/MMBSVA4007_Introduction-to-Mathematical-Reasoning",
+      "c": "MMBSVA4007"
      }
     ],
     "5": [
@@ -14476,6 +14482,30 @@
      {
       "p": "Faculty-of-Social-Sciences/BA-Political-Science/Sem7/PLBOMJ7V01_Research-Methodology-of-Political-Science",
       "c": "PLBOMJ7V01"
+     },
+     {
+      "p": "Faculty-of-Social-Sciences/BA-Political-Science/Sem7/PLBOMJ7102_Comparative-Politics",
+      "c": "PLBOMJ7102"
+     },
+     {
+      "p": "Faculty-of-Social-Sciences/BA-Political-Science/Sem7/PLBOMJ7103_Constitutional-and-Functional-Imperatives-of-Indian-Federalism",
+      "c": "PLBOMJ7103"
+     },
+     {
+      "p": "Faculty-of-Social-Sciences/BA-Political-Science/Electives/PLBOMJ7E14_Indian-Foreign-Policy-Continuity-and-New-Trends",
+      "c": "PLBOMJ7E14"
+     },
+     {
+      "p": "Faculty-of-Social-Sciences/BA-Political-Science/Electives/PLBOMJ7E15_Indias-National-Security",
+      "c": "PLBOMJ7E15"
+     },
+     {
+      "p": "Faculty-of-Social-Sciences/BA-Political-Science/Electives/PLBOMJ7E16_Modern-Indian-Political-Theory",
+      "c": "PLBOMJ7E16"
+     },
+     {
+      "p": "Faculty-of-Social-Sciences/BA-Political-Science/Electives/PLBOMJ7E17_Islamic-Political-Theory",
+      "c": "PLBOMJ7E17"
      }
     ],
     "8": [
@@ -16068,6 +16098,10 @@
      {
       "p": "Faculty-of-Social-Sciences/BA-Islamic-Studies/Sem2/ISBOMJ2002_State-and-Society-Under-Abbasids",
       "c": "ISBOMJ2002"
+     },
+     {
+      "p": "Faculty-of-Social-Sciences/BA-Islamic-Studies/Sem2/ISBOGE2006_Islamic-Principles-and-Institutions",
+      "c": "ISBOGE2006"
      }
     ],
     "3": [
@@ -20402,6 +20436,14 @@
      {
       "p": "Faculty-of-Engineering-and-Technology/Diploma/Shared-Courses/PEN201H_English-and-Communication-Skills",
       "c": "PEN201H"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/Sem2/PEE291C_Information-Technology-Lab",
+      "c": "PEE291C"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/Sem2/PEE292C_Electrical-Engineering-Lab-II",
+      "c": "PEE292C"
      }
     ],
     "3": [
@@ -20428,6 +20470,22 @@
      {
       "p": "Faculty-of-Engineering-and-Technology/Diploma/Shared-Courses/PEN391H_Language-Lab",
       "c": "PEN391H"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/Sem3/PEE391C_Electronics-Lab-I",
+      "c": "PEE391C"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/Sem3/PEE392C_Electrical-Engineering-Lab-III-Circuit-Lab",
+      "c": "PEE392C"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/Sem3/PEE393C_Electrical-Workshop-I",
+      "c": "PEE393C"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/Sem3/PEE394C_Estimating-and-Costing",
+      "c": "PEE394C"
      }
     ],
     "4": [
@@ -20462,6 +20520,18 @@
      {
       "p": "Faculty-of-Engineering-and-Technology/Diploma/Shared-Courses/PLF403H_Industrial-Organization-and-Management",
       "c": "PLF403H"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/Sem4/PEE491C_Electronics-Lab-II",
+      "c": "PEE491C"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/Sem4/PEE492C_Electrical-Engineering-Lab-IV-Measurement",
+      "c": "PEE492C"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/Sem4/PEE493C_Electrical-Workshop-II",
+      "c": "PEE493C"
      }
     ],
     "5": [
@@ -20496,6 +20566,18 @@
      {
       "p": "Faculty-of-Engineering-and-Technology/Diploma/Shared-Courses/PME506H_Management-and-Entrepreneurship-Computer-Electronics",
       "c": "PME506H"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/Sem5/PEE592C_Electrical-Machines-and-Microprocessor-Lab",
+      "c": "PEE592C"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/Sem5/PEE593C_Electronics-Workshop",
+      "c": "PEE593C"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/Sem5/PEE594C_Project-and-Seminar-I",
+      "c": "PEE594C"
      }
     ],
     "6": [
@@ -20526,6 +20608,18 @@
      {
       "p": "Faculty-of-Engineering-and-Technology/Diploma/Shared-Courses/PME606H_Entrepreneurship-Electrical-Instrumentation",
       "c": "PME606H"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/Sem6/PEE691C_Electronics-and-Control-Lab",
+      "c": "PEE691C"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/Sem6/PEE692C_Power-System-Lab",
+      "c": "PEE692C"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/Sem6/PEE694C_Project-and-Seminar-II",
+      "c": "PEE694C"
      }
     ]
    },
@@ -20533,7 +20627,7 @@
     "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/_Curriculum/Official/Diploma_EE-EI-EC-CS_Syllabus.pdf"
    ],
    "published": true,
-   "note": "Course list read from the official curriculum and syllabus documents the section publishes on amu.ac.in. Taught at the University Polytechnic (Boys)."
+   "note": "Course list read from the official curriculum and syllabus documents the section publishes on amu.ac.in. Taught at the University Polytechnic (Boys). Labs are from AMU's paper-code list."
   },
   {
    "id": "dip-ei",
@@ -20612,6 +20706,14 @@
      {
       "p": "Faculty-of-Engineering-and-Technology/Diploma/Shared-Courses/PEN201H_English-and-Communication-Skills",
       "c": "PEN201H"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/Sem2/PEE291C_Information-Technology-Lab",
+      "c": "PEE291C"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/Sem2/PEE292C_Electrical-Engineering-Lab-II",
+      "c": "PEE292C"
      }
     ],
     "3": [
@@ -20638,6 +20740,18 @@
      {
       "p": "Faculty-of-Engineering-and-Technology/Diploma/Shared-Courses/PEN391H_Language-Lab",
       "c": "PEN391H"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/Sem3/PEE391C_Electronics-Lab-I",
+      "c": "PEE391C"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/Sem3/PEE392C_Electrical-Engineering-Lab-III-Circuit-Lab",
+      "c": "PEE392C"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Instrumentation-Engineering/Sem3/PEI391C_Instrumentation-Workshop",
+      "c": "PEI391C"
      }
     ],
     "4": [
@@ -20672,6 +20786,18 @@
      {
       "p": "Faculty-of-Engineering-and-Technology/Diploma/Shared-Courses/PLF403H_Industrial-Organization-and-Management",
       "c": "PLF403H"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/Sem4/PEE491C_Electronics-Lab-II",
+      "c": "PEE491C"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/Sem4/PEE492C_Electrical-Engineering-Lab-IV-Measurement",
+      "c": "PEE492C"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Instrumentation-Engineering/Sem4/PEI492C_Instrumentation-Lab-I",
+      "c": "PEI492C"
      }
     ],
     "5": [
@@ -20706,6 +20832,18 @@
      {
       "p": "Faculty-of-Engineering-and-Technology/Diploma/Shared-Courses/PME506H_Management-and-Entrepreneurship-Computer-Electronics",
       "c": "PME506H"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/Sem5/PEE592C_Electrical-Machines-and-Microprocessor-Lab",
+      "c": "PEE592C"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Instrumentation-Engineering/Sem5/PEI591C_Instrumentation-Lab-II",
+      "c": "PEI591C"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Instrumentation-Engineering/Sem5/PEI592C_Project-and-Seminar-I",
+      "c": "PEI592C"
      }
     ],
     "6": [
@@ -20736,6 +20874,18 @@
      {
       "p": "Faculty-of-Engineering-and-Technology/Diploma/Shared-Courses/PME606H_Entrepreneurship-Electrical-Instrumentation",
       "c": "PME606H"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/Sem6/PEE691C_Electronics-and-Control-Lab",
+      "c": "PEE691C"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Instrumentation-Engineering/Sem6/PEI691C_Instrumentation-and-Microprocessor-Lab",
+      "c": "PEI691C"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Instrumentation-Engineering/Sem6/PEI692C_Project-and-Seminar-II",
+      "c": "PEI692C"
      }
     ]
    },
@@ -20743,7 +20893,7 @@
     "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/_Curriculum/Official/Diploma_EE-EI-EC-CS_Syllabus.pdf"
    ],
    "published": true,
-   "note": "Course list read from the official curriculum and syllabus documents the section publishes on amu.ac.in. Taught at the University Polytechnic (Boys)."
+   "note": "Course list read from the official curriculum and syllabus documents the section publishes on amu.ac.in. Taught at the University Polytechnic (Boys). Labs are from AMU's paper-code list."
   },
   {
    "id": "dip-ec",
@@ -20784,6 +20934,18 @@
      {
       "p": "Faculty-of-Engineering-and-Technology/Diploma/Shared-Courses/PEN101H_English-and-Communication-Skills",
       "c": "PEN101H"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem1/PCO191C_Computer-Application-Lab",
+      "c": "PCO191C"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/Diploma/Electronics-Communication-Engineering/Sem1/PEL191C_Basic-Electronics-Workshop",
+      "c": "PEL191C"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/Diploma/Electronics-Communication-Engineering/Sem1/PEL192C_Basic-Electronics-Lab",
+      "c": "PEL192C"
      }
     ],
     "2": [
@@ -20818,6 +20980,14 @@
      {
       "p": "Faculty-of-Engineering-and-Technology/Diploma/Shared-Courses/PEN201H_English-and-Communication-Skills",
       "c": "PEN201H"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem2/PCO291C_Computer-Application-Lab",
+      "c": "PCO291C"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/Diploma/Electronics-Communication-Engineering/Sem2/PEL292C_Electronics-Engineering-Lab",
+      "c": "PEL292C"
      }
     ],
     "3": [
@@ -20848,6 +21018,10 @@
      {
       "p": "Faculty-of-Engineering-and-Technology/Diploma/Shared-Courses/PEN391H_Language-Lab",
       "c": "PEN391H"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/Diploma/Electronics-Communication-Engineering/Sem3/PEL391C_Analog-and-Digital-Electronics-Lab",
+      "c": "PEL391C"
      }
     ],
     "4": [
@@ -20878,6 +21052,14 @@
      {
       "p": "Faculty-of-Engineering-and-Technology/Diploma/Shared-Courses/PLF403H_Industrial-Organization-and-Management",
       "c": "PLF403H"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/Diploma/Electronics-Communication-Engineering/Sem4/PEL480C_Colloquium",
+      "c": "PEL480C"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/Diploma/Electronics-Communication-Engineering/Sem4/PEL491C_Electronics-Circuit-Lab",
+      "c": "PEL491C"
      }
     ],
     "5": [
@@ -20912,6 +21094,26 @@
      {
       "p": "Faculty-of-Engineering-and-Technology/Diploma/Shared-Courses/PME506H_Management-and-Entrepreneurship-Computer-Electronics",
       "c": "PME506H"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/Diploma/Electronics-Communication-Engineering/Sem5/PCO595C_C-Programming-Lab-I",
+      "c": "PCO595C"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/Diploma/Electronics-Communication-Engineering/Sem5/PEL591C_Electronics-and-Communication-Lab",
+      "c": "PEL591C"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/Diploma/Electronics-Communication-Engineering/Sem5/PEL592C_Electronics-Circuit-Design-Lab",
+      "c": "PEL592C"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/Diploma/Electronics-Communication-Engineering/Sem5/PEL594C_Project-and-Seminar-I",
+      "c": "PEL594C"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/Diploma/Electronics-Communication-Engineering/Sem5/PEL504C_Network-Filters-and-Control",
+      "c": "PEL504C"
      }
     ],
     "6": [
@@ -20946,6 +21148,22 @@
      {
       "p": "Faculty-of-Engineering-and-Technology/Diploma/Shared-Courses/PME606H_Entrepreneurship-Electrical-Instrumentation",
       "c": "PME606H"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/Diploma/Electronics-Communication-Engineering/Sem6/PCO695C_C-Programming-Lab-II",
+      "c": "PCO695C"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/Diploma/Electronics-Communication-Engineering/Sem6/PEL691C_Analog-and-Digital-Communication-Lab",
+      "c": "PEL691C"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/Diploma/Electronics-Communication-Engineering/Sem6/PEL692C_Electronics-Filters-Lab",
+      "c": "PEL692C"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/Diploma/Electronics-Communication-Engineering/Sem6/PEL694C_Project-and-Seminar-II",
+      "c": "PEL694C"
      }
     ]
    },
@@ -20953,7 +21171,7 @@
     "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/_Curriculum/Official/Diploma_EE-EI-EC-CS_Syllabus.pdf"
    ],
    "published": true,
-   "note": "Course list read from the official curriculum and syllabus documents the section publishes on amu.ac.in. Taught at the University Polytechnic (Boys)."
+   "note": "Course list read from the official curriculum and syllabus documents the section publishes on amu.ac.in. Taught at the University Polytechnic (Boys). Labs are from AMU's paper-code list."
   },
   {
    "id": "dip-cs",
@@ -20998,6 +21216,18 @@
      {
       "p": "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem1/PCO101C_Fundamentals-of-Computers-and-IT",
       "c": "PCO101C"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem1/PCO191C_Computer-Application-Lab",
+      "c": "PCO191C"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/Diploma/Electronics-Communication-Engineering/Sem1/PEL191C_Basic-Electronics-Workshop",
+      "c": "PEL191C"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/Diploma/Electronics-Communication-Engineering/Sem1/PEL192C_Basic-Electronics-Lab",
+      "c": "PEL192C"
      }
     ],
     "2": [
@@ -21028,6 +21258,14 @@
      {
       "p": "Faculty-of-Engineering-and-Technology/Diploma/Shared-Courses/PEN201H_English-and-Communication-Skills",
       "c": "PEN201H"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem2/PCO291C_Computer-Application-Lab",
+      "c": "PCO291C"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/Diploma/Electronics-Communication-Engineering/Sem2/PEL292C_Electronics-Engineering-Lab",
+      "c": "PEL292C"
      }
     ],
     "3": [
@@ -21062,6 +21300,22 @@
      {
       "p": "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem3/PCO302C_Programming-in-Java",
       "c": "PCO302C"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem3/PCO391C_Basic-Microprocessor-Lab",
+      "c": "PCO391C"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem3/PCO392C_Software-Lab",
+      "c": "PCO392C"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem3/PCO393C_Basic-C-Programming-Lab",
+      "c": "PCO393C"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/Diploma/Electronics-Communication-Engineering/Sem3/PEL391C_Analog-and-Digital-Electronics-Lab",
+      "c": "PEL391C"
      }
     ],
     "4": [
@@ -21092,6 +21346,14 @@
      {
       "p": "Faculty-of-Engineering-and-Technology/Diploma/Shared-Courses/PLF403H_Industrial-Organization-and-Management",
       "c": "PLF403H"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem4/PCO491C_Microprocessor-and-Control-Lab",
+      "c": "PCO491C"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem4/PCO492C_Data-Structure-Lab-I",
+      "c": "PCO492C"
      }
     ],
     "5": [
@@ -21126,6 +21388,22 @@
      {
       "p": "Faculty-of-Engineering-and-Technology/Diploma/Shared-Courses/PME506H_Management-and-Entrepreneurship-Computer-Electronics",
       "c": "PME506H"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem5/PCO591C_Computer-Hardware-and-Networking-Lab-I",
+      "c": "PCO591C"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem5/PCO592C_Object-Oriented-Programming-Lab-I",
+      "c": "PCO592C"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem5/PCO593C_Data-Structure-Lab-II",
+      "c": "PCO593C"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem5/PCO594C_Project-and-Seminar-I",
+      "c": "PCO594C"
      }
     ],
     "6": [
@@ -21164,6 +21442,22 @@
      {
       "p": "Faculty-of-Engineering-and-Technology/Diploma/Shared-Courses/PME606H_Entrepreneurship-Electrical-Instrumentation",
       "c": "PME606H"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem6/PCO691C_Computer-Hardware-and-Networking-Lab-II",
+      "c": "PCO691C"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem6/PCO692C_Object-Oriented-Programming-Lab-II",
+      "c": "PCO692C"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem6/PCO693C_Computer-Graphics-Lab",
+      "c": "PCO693C"
+     },
+     {
+      "p": "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem6/PCO694C_Project-and-Seminar-II",
+      "c": "PCO694C"
      }
     ]
    },
@@ -21171,7 +21465,7 @@
     "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/_Curriculum/Official/Diploma_EE-EI-EC-CS_Syllabus.pdf"
    ],
    "published": true,
-   "note": "Course list read from the official curriculum and syllabus documents the section publishes on amu.ac.in. Taught at the University Polytechnic (Boys)."
+   "note": "Course list read from the official curriculum and syllabus documents the section publishes on amu.ac.in. Taught at the University Polytechnic (Boys). Labs are from AMU's paper-code list."
   },
   {
    "id": "dip-lft",
@@ -24038,6 +24332,14 @@
      {
       "p": "Faculty-of-Arts/BA-Communicative-English/Sem2/CEBAGE2006_Reading-Skills",
       "c": "CEBAGE2006"
+     },
+     {
+      "p": "Faculty-of-Arts/BA-Communicative-English/Sem2/CNBAGE2006_Reading-Skills",
+      "c": "CNBAGE2006"
+     },
+     {
+      "p": "Faculty-of-Arts/BA-Communicative-English/Sem2/CNBAMN2004_Fundamentals-of-Grammar",
+      "c": "CNBAMN2004"
      }
     ],
     "3": [
@@ -24090,6 +24392,18 @@
      {
       "p": "Faculty-of-Arts/BA-Communicative-English/Sem4/CEBAGE4006_Soft-Skills",
       "c": "CEBAGE4006"
+     },
+     {
+      "p": "Faculty-of-Arts/BA-Communicative-English/Sem4/CNBAGE4006_Soft-Skills",
+      "c": "CNBAGE4006"
+     },
+     {
+      "p": "Faculty-of-Arts/BA-Communicative-English/Sem4/CNBAMN4004_Interpersonal-Communication-Skills",
+      "c": "CNBAMN4004"
+     },
+     {
+      "p": "Faculty-of-Arts/BA-Communicative-English/Sem4/CNBAMN4005_English-in-Mass-Communication",
+      "c": "CNBAMN4005"
      }
     ],
     "5": [
@@ -31867,6 +32181,213 @@
    ],
    "published": true,
    "note": "Ajmal Khan Tibbiya College, Faculty of Unani Medicine. Subjects and paper codes are those of AMU's paper-code list; the first digit of a code is the professional year it is examined in. The subject syllabi are the NCISM (and earlier CCIM) curricula AMU publishes."
+  },
+  {
+   "id": "msc-cs",
+   "degree": "M.Sc.",
+   "name": "Computer Science",
+   "short": "M.Sc.",
+   "branch": "Faculty-of-Science/MSc-Computer-Science",
+   "semesters": {
+    "1": [
+     {
+      "p": "Faculty-of-Science/MSc-Computer-Science/Sem1/COMSMJ1001_Big-Data-Analytics",
+      "c": "COMSMJ1001"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Computer-Science/Sem1/COMSMJ1002_Advanced-Data-Structures",
+      "c": "COMSMJ1002"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Computer-Science/Sem1/COMSMJ1P01_Lab-I",
+      "c": "COMSMJ1P01"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Computer-Science/Electives/COMSMJ1E02_Responsible-And-Safe-Ai",
+      "c": "COMSMJ1E02"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Computer-Science/Electives/COMSMJ1E03_Blockchain-Technology",
+      "c": "COMSMJ1E03"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Computer-Science/Electives/COMSMJ1E04_Security-Systems-Administration",
+      "c": "COMSMJ1E04"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Computer-Science/Sem1/COMSMJ1E01_Research-Techniques",
+      "c": "COMSMJ1E01"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Computer-Science/Sem1/COMSMJ1D01_Dissertation-Phase-I",
+      "c": "COMSMJ1D01"
+     }
+    ],
+    "2": [
+     {
+      "p": "Faculty-of-Science/MSc-Computer-Science/Sem2/COMSMJ2001_High-Performance-Computing",
+      "c": "COMSMJ2001"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Computer-Science/Sem2/COMSMJ2P02_Lab-Ii",
+      "c": "COMSMJ2P02"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Computer-Science/Electives/COMSMJ2E01_Generative-Models",
+      "c": "COMSMJ2E01"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Computer-Science/Electives/COMSMJ2E02_Advanced-Cryptography",
+      "c": "COMSMJ2E02"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Computer-Science/Electives/COMSMJ2E03_Digital-Forensics",
+      "c": "COMSMJ2E03"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Computer-Science/Electives/COMSMJ2E04_Intelligent-Systems",
+      "c": "COMSMJ2E04"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Computer-Science/Electives/COMSMJ2E05_Information-Security-Risk-Management",
+      "c": "COMSMJ2E05"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Computer-Science/Electives/COMSMJ2E07_Social-Network-Analysis",
+      "c": "COMSMJ2E07"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Computer-Science/Sem2/COMSMJ2D02_Dissertation-Phase-Ii",
+      "c": "COMSMJ2D02"
+     }
+    ]
+   },
+   "official": [
+    "Faculty-of-Science/MSc-Computer-Science/_Curriculum/Official/MSc_Computer-Science_Curriculum.pdf",
+    "Faculty-of-Science/MSc-Computer-Science/_Curriculum/Official/MSc_Computer-Science_Curriculum-2.pdf",
+    "Faculty-of-Science/MSc-Computer-Science/_Curriculum/Official/MSc_Computer-Science_Syllabus.pdf"
+   ],
+   "published": true,
+   "note": "Department of Computer Science, M.Sc. Computer Science, course structure 2026-27: a one-year programme (two semesters), for students who completed the four-year degree."
+  },
+  {
+   "id": "msc-csdf",
+   "degree": "M.Sc.",
+   "name": "Cyber Security & Digital Forensics",
+   "short": "M.Sc.",
+   "branch": "Faculty-of-Science/MSc-Cyber-Security-and-Digital-Forensics",
+   "semesters": {
+    "1": [
+     {
+      "p": "Faculty-of-Science/MSc-Cyber-Security-and-Digital-Forensics/Sem1/CSMS1001_Introduction-To-Cyber-Security-And-Cryptography",
+      "c": "CSMS1001"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Cyber-Security-and-Digital-Forensics/Sem1/CSMS1004_Database-Management-System",
+      "c": "CSMS1004"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Cyber-Security-and-Digital-Forensics/Sem1/CSMS1005_Computer-Organization-And-Architecture",
+      "c": "CSMS1005"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Cyber-Security-and-Digital-Forensics/Sem1/CSMS1006_Operating-System-And-Shell-Programming",
+      "c": "CSMS1006"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Cyber-Security-and-Digital-Forensics/Sem1/CSMS1007_Data-Structure-Using-C",
+      "c": "CSMS1007"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Cyber-Security-and-Digital-Forensics/Sem1/CSMS1P01_Laboratory-Course-I",
+      "c": "CSMS1P01"
+     }
+    ],
+    "2": [
+     {
+      "p": "Faculty-of-Science/MSc-Cyber-Security-and-Digital-Forensics/Sem2/CSMS2001_Data-Communication-And-Computer-Networks",
+      "c": "CSMS2001"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Cyber-Security-and-Digital-Forensics/Sem2/CSMS2003_Object-Oriented-Programming-Using-Java",
+      "c": "CSMS2003"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Cyber-Security-and-Digital-Forensics/Electives/CSMS2E01_Advanced-Cryptography",
+      "c": "CSMS2E01"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Cyber-Security-and-Digital-Forensics/Electives/CSMS2E03_Security-Systems-Administration",
+      "c": "CSMS2E03"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Cyber-Security-and-Digital-Forensics/Electives/CSMS2E02_Ai-And-Machine-Learning",
+      "c": "CSMS2E02"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Cyber-Security-and-Digital-Forensics/Electives/CSMS2E04_Web-Applications-Security",
+      "c": "CSMS2E04"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Cyber-Security-and-Digital-Forensics/Sem2/CSMS2P01_Laboratory-Course-Ii",
+      "c": "CSMS2P01"
+     }
+    ],
+    "3": [
+     {
+      "p": "Faculty-of-Science/MSc-Cyber-Security-and-Digital-Forensics/Sem3/CSMS3001_Cyber-Crimes-And-Laws",
+      "c": "CSMS3001"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Cyber-Security-and-Digital-Forensics/Sem3/CSMS3002_Digital-Forensics",
+      "c": "CSMS3002"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Cyber-Security-and-Digital-Forensics/Sem3/CSMS3003_Network-And-Cloud-Security",
+      "c": "CSMS3003"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Cyber-Security-and-Digital-Forensics/Electives/CSMS3E01_Cyber-Security-In-Iot",
+      "c": "CSMS3E01"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Cyber-Security-and-Digital-Forensics/Electives/CSMS3E03_Network-Forensics",
+      "c": "CSMS3E03"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Cyber-Security-and-Digital-Forensics/Electives/CSMS3E02_Blockchain-Technology",
+      "c": "CSMS3E02"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Cyber-Security-and-Digital-Forensics/Electives/CSMS3E04_Online-Social-Networks-And-Security",
+      "c": "CSMS3E04"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Cyber-Security-and-Digital-Forensics/Sem3/CSMS3P01_Laboratory-Course-Iii",
+      "c": "CSMS3P01"
+     }
+    ],
+    "4": [
+     {
+      "p": "Faculty-of-Science/MSc-Cyber-Security-and-Digital-Forensics/Sem4/CSMS4491_Fundamentals-Of-It-Open-Elective",
+      "c": "CSMS4491"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Cyber-Security-and-Digital-Forensics/Sem4/CSMS4D01_Dissertation",
+      "c": "CSMS4D01"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Cyber-Security-and-Digital-Forensics/Sem4/CSMS4R01_Research-Paper-Publication",
+      "c": "CSMS4R01"
+     }
+    ]
+   },
+   "official": [
+    "Faculty-of-Science/MSc-Cyber-Security-and-Digital-Forensics/_Curriculum/Official/MSc_Cyber-Security-Digital-Forensics_Curriculum.pdf",
+    "Faculty-of-Science/MSc-Cyber-Security-and-Digital-Forensics/_Curriculum/Official/MSc_Cyber-Security-Digital-Forensics_Syllabus.pdf"
+   ],
+   "published": true,
+   "note": "Department of Computer Science, M.Sc. Cyber Security & Digital Forensics (two years), course structure 2024-25. AMU discontinued new admissions from 2026-27."
   }
  ],
  "courses": {
@@ -126516,6 +127037,1559 @@
     ]
    },
    "kind": "lab"
+  },
+  "Faculty-of-Science/MSc-Computer-Science/Sem1/COMSMJ1001_Big-Data-Analytics": {
+   "title": "Big Data Analytics",
+   "codes": [
+    "COMSMJ1001"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-cs": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Computer-Science/Sem1/COMSMJ1002_Advanced-Data-Structures": {
+   "title": "Advanced Data Structures",
+   "codes": [
+    "COMSMJ1002"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-cs": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Computer-Science/Sem1/COMSMJ1P01_Lab-I": {
+   "title": "Lab-I",
+   "codes": [
+    "COMSMJ1P01"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-cs": [
+     1
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Science/MSc-Computer-Science/Electives/COMSMJ1E02_Responsible-And-Safe-Ai": {
+   "title": "Responsible and Safe AI",
+   "codes": [
+    "COMSMJ1E02"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-cs": [
+     1
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Science/MSc-Computer-Science/Electives/COMSMJ1E03_Blockchain-Technology": {
+   "title": "Blockchain Technology",
+   "codes": [
+    "COMSMJ1E03"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-cs": [
+     1
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Science/MSc-Computer-Science/Electives/COMSMJ1E04_Security-Systems-Administration": {
+   "title": "Security Systems Administration",
+   "codes": [
+    "COMSMJ1E04"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-cs": [
+     1
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Science/MSc-Computer-Science/Sem1/COMSMJ1E01_Research-Techniques": {
+   "title": "Research Techniques",
+   "codes": [
+    "COMSMJ1E01"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-cs": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Computer-Science/Sem1/COMSMJ1D01_Dissertation-Phase-I": {
+   "title": "Dissertation Phase-I",
+   "codes": [
+    "COMSMJ1D01"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-cs": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Computer-Science/Sem2/COMSMJ2001_High-Performance-Computing": {
+   "title": "High Performance Computing",
+   "codes": [
+    "COMSMJ2001"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-cs": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Computer-Science/Sem2/COMSMJ2P02_Lab-Ii": {
+   "title": "Lab-II",
+   "codes": [
+    "COMSMJ2P02"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-cs": [
+     2
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Science/MSc-Computer-Science/Electives/COMSMJ2E01_Generative-Models": {
+   "title": "Generative Models",
+   "codes": [
+    "COMSMJ2E01"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-cs": [
+     2
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Science/MSc-Computer-Science/Electives/COMSMJ2E02_Advanced-Cryptography": {
+   "title": "Advanced Cryptography",
+   "codes": [
+    "COMSMJ2E02"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-cs": [
+     2
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Science/MSc-Computer-Science/Electives/COMSMJ2E03_Digital-Forensics": {
+   "title": "Digital Forensics",
+   "codes": [
+    "COMSMJ2E03"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-cs": [
+     2
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Science/MSc-Computer-Science/Electives/COMSMJ2E04_Intelligent-Systems": {
+   "title": "Intelligent Systems",
+   "codes": [
+    "COMSMJ2E04"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-cs": [
+     2
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Science/MSc-Computer-Science/Electives/COMSMJ2E05_Information-Security-Risk-Management": {
+   "title": "Information Security Risk Management",
+   "codes": [
+    "COMSMJ2E05"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-cs": [
+     2
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Science/MSc-Computer-Science/Electives/COMSMJ2E07_Social-Network-Analysis": {
+   "title": "Social Network Analysis",
+   "codes": [
+    "COMSMJ2E07"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-cs": [
+     2
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Science/MSc-Computer-Science/Sem2/COMSMJ2D02_Dissertation-Phase-Ii": {
+   "title": "Dissertation Phase-II",
+   "codes": [
+    "COMSMJ2D02"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-cs": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Cyber-Security-and-Digital-Forensics/Sem1/CSMS1001_Introduction-To-Cyber-Security-And-Cryptography": {
+   "title": "Introduction to Cyber Security & Cryptography",
+   "codes": [
+    "CSMS1001"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-csdf": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Cyber-Security-and-Digital-Forensics/Sem1/CSMS1004_Database-Management-System": {
+   "title": "Database Management System",
+   "codes": [
+    "CSMS1004"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-csdf": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Cyber-Security-and-Digital-Forensics/Sem1/CSMS1005_Computer-Organization-And-Architecture": {
+   "title": "Computer Organization and Architecture",
+   "codes": [
+    "CSMS1005"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-csdf": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Cyber-Security-and-Digital-Forensics/Sem1/CSMS1006_Operating-System-And-Shell-Programming": {
+   "title": "Operating System & Shell Programming",
+   "codes": [
+    "CSMS1006"
+   ],
+   "be": [],
+   "old": [
+    "CSMS2002"
+   ],
+   "progs": {
+    "msc-csdf": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Cyber-Security-and-Digital-Forensics/Sem1/CSMS1007_Data-Structure-Using-C": {
+   "title": "Data Structure Using C",
+   "codes": [
+    "CSMS1007"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-csdf": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Cyber-Security-and-Digital-Forensics/Sem1/CSMS1P01_Laboratory-Course-I": {
+   "title": "Laboratory Course–I",
+   "codes": [
+    "CSMS1P01"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-csdf": [
+     1
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Science/MSc-Cyber-Security-and-Digital-Forensics/Sem2/CSMS2001_Data-Communication-And-Computer-Networks": {
+   "title": "Data Communication & Computer Networks",
+   "codes": [
+    "CSMS2001"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-csdf": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Cyber-Security-and-Digital-Forensics/Sem2/CSMS2003_Object-Oriented-Programming-Using-Java": {
+   "title": "Object Oriented Programming Using Java",
+   "codes": [
+    "CSMS2003"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-csdf": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Cyber-Security-and-Digital-Forensics/Electives/CSMS2E01_Advanced-Cryptography": {
+   "title": "Advanced Cryptography",
+   "codes": [
+    "CSMS2E01"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-csdf": [
+     2
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Science/MSc-Cyber-Security-and-Digital-Forensics/Electives/CSMS2E03_Security-Systems-Administration": {
+   "title": "Security Systems Administration",
+   "codes": [
+    "CSMS2E03"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-csdf": [
+     2
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Science/MSc-Cyber-Security-and-Digital-Forensics/Electives/CSMS2E02_Ai-And-Machine-Learning": {
+   "title": "AI & Machine Learning",
+   "codes": [
+    "CSMS2E02"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-csdf": [
+     2
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Science/MSc-Cyber-Security-and-Digital-Forensics/Electives/CSMS2E04_Web-Applications-Security": {
+   "title": "Web Applications Security",
+   "codes": [
+    "CSMS2E04"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-csdf": [
+     2
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Science/MSc-Cyber-Security-and-Digital-Forensics/Sem2/CSMS2P01_Laboratory-Course-Ii": {
+   "title": "Laboratory Course–II",
+   "codes": [
+    "CSMS2P01"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-csdf": [
+     2
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Science/MSc-Cyber-Security-and-Digital-Forensics/Sem3/CSMS3001_Cyber-Crimes-And-Laws": {
+   "title": "Cyber Crimes and Laws",
+   "codes": [
+    "CSMS3001"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-csdf": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Cyber-Security-and-Digital-Forensics/Sem3/CSMS3002_Digital-Forensics": {
+   "title": "Digital Forensics",
+   "codes": [
+    "CSMS3002"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-csdf": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Cyber-Security-and-Digital-Forensics/Sem3/CSMS3003_Network-And-Cloud-Security": {
+   "title": "Network and Cloud Security",
+   "codes": [
+    "CSMS3003"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-csdf": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Cyber-Security-and-Digital-Forensics/Electives/CSMS3E01_Cyber-Security-In-Iot": {
+   "title": "Cyber Security in IoT",
+   "codes": [
+    "CSMS3E01"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-csdf": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Science/MSc-Cyber-Security-and-Digital-Forensics/Electives/CSMS3E03_Network-Forensics": {
+   "title": "Network Forensics",
+   "codes": [
+    "CSMS3E03"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-csdf": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Science/MSc-Cyber-Security-and-Digital-Forensics/Electives/CSMS3E02_Blockchain-Technology": {
+   "title": "Blockchain Technology",
+   "codes": [
+    "CSMS3E02"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-csdf": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Science/MSc-Cyber-Security-and-Digital-Forensics/Electives/CSMS3E04_Online-Social-Networks-And-Security": {
+   "title": "Online Social Networks and Security",
+   "codes": [
+    "CSMS3E04"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-csdf": [
+     3
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Science/MSc-Cyber-Security-and-Digital-Forensics/Sem3/CSMS3P01_Laboratory-Course-Iii": {
+   "title": "Laboratory Course–III",
+   "codes": [
+    "CSMS3P01"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-csdf": [
+     3
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Science/MSc-Cyber-Security-and-Digital-Forensics/Sem4/CSMS4491_Fundamentals-Of-It-Open-Elective": {
+   "title": "Fundamentals of IT (Open Elective)",
+   "codes": [
+    "CSMS4491"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-csdf": [
+     4
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Cyber-Security-and-Digital-Forensics/Sem4/CSMS4D01_Dissertation": {
+   "title": "Dissertation",
+   "codes": [
+    "CSMS4D01"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-csdf": [
+     4
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Cyber-Security-and-Digital-Forensics/Sem4/CSMS4R01_Research-Paper-Publication": {
+   "title": "Research Paper Publication",
+   "codes": [
+    "CSMS4R01"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-csdf": [
+     4
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem1/PCO191C_Computer-Application-Lab": {
+   "title": "Computer Application Lab",
+   "codes": [
+    "PCO191C"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "dip-cs": [
+     1
+    ],
+    "dip-ec": [
+     1
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem2/PCO291C_Computer-Application-Lab": {
+   "title": "Computer Application Lab",
+   "codes": [
+    "PCO291C"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "dip-cs": [
+     2
+    ],
+    "dip-ec": [
+     2
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem3/PCO391C_Basic-Microprocessor-Lab": {
+   "title": "Basic Microprocessor Lab",
+   "codes": [
+    "PCO391C"
+   ],
+   "be": [],
+   "old": [
+    "BLC391"
+   ],
+   "progs": {
+    "dip-cs": [
+     3
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem3/PCO392C_Software-Lab": {
+   "title": "Software Lab",
+   "codes": [
+    "PCO392C"
+   ],
+   "be": [],
+   "old": [
+    "BLC492"
+   ],
+   "progs": {
+    "dip-cs": [
+     3
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem3/PCO393C_Basic-C-Programming-Lab": {
+   "title": "Basic C Programming Lab",
+   "codes": [
+    "PCO393C"
+   ],
+   "be": [],
+   "old": [
+    "BLC393"
+   ],
+   "progs": {
+    "dip-cs": [
+     3
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem4/PCO491C_Microprocessor-and-Control-Lab": {
+   "title": "Microprocessor & Control Lab",
+   "codes": [
+    "PCO491C"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "dip-cs": [
+     4
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem4/PCO492C_Data-Structure-Lab-I": {
+   "title": "Data Structure Lab-I",
+   "codes": [
+    "PCO492C"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "dip-cs": [
+     4
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem5/PCO591C_Computer-Hardware-and-Networking-Lab-I": {
+   "title": "Computer Hardware & Networking Lab-I",
+   "codes": [
+    "PCO591C"
+   ],
+   "be": [],
+   "old": [
+    "BLC591"
+   ],
+   "progs": {
+    "dip-cs": [
+     5
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem5/PCO592C_Object-Oriented-Programming-Lab-I": {
+   "title": "Object Oriented Programming Lab-I",
+   "codes": [
+    "PCO592C"
+   ],
+   "be": [],
+   "old": [
+    "BLC592"
+   ],
+   "progs": {
+    "dip-cs": [
+     5
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem5/PCO593C_Data-Structure-Lab-II": {
+   "title": "Data Structure Lab-II",
+   "codes": [
+    "PCO593C"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "dip-cs": [
+     5
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem5/PCO594C_Project-and-Seminar-I": {
+   "title": "Project & Seminar-I",
+   "codes": [
+    "PCO594C"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "dip-cs": [
+     5
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Engineering-and-Technology/Diploma/Electronics-Communication-Engineering/Sem5/PCO595C_C-Programming-Lab-I": {
+   "title": "C Programming Lab-I",
+   "codes": [
+    "PCO595C"
+   ],
+   "be": [],
+   "old": [
+    "BLC595"
+   ],
+   "progs": {
+    "dip-ec": [
+     5
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem6/PCO691C_Computer-Hardware-and-Networking-Lab-II": {
+   "title": "Computer Hardware & Networking Lab-II",
+   "codes": [
+    "PCO691C"
+   ],
+   "be": [],
+   "old": [
+    "BLC691"
+   ],
+   "progs": {
+    "dip-cs": [
+     6
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem6/PCO692C_Object-Oriented-Programming-Lab-II": {
+   "title": "Object Oriented Programming Lab-II",
+   "codes": [
+    "PCO692C"
+   ],
+   "be": [],
+   "old": [
+    "BLC692"
+   ],
+   "progs": {
+    "dip-cs": [
+     6
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem6/PCO693C_Computer-Graphics-Lab": {
+   "title": "Computer Graphics Lab",
+   "codes": [
+    "PCO693C"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "dip-cs": [
+     6
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem6/PCO694C_Project-and-Seminar-II": {
+   "title": "Project & Seminar-II",
+   "codes": [
+    "PCO694C"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "dip-cs": [
+     6
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Engineering-and-Technology/Diploma/Electronics-Communication-Engineering/Sem6/PCO695C_C-Programming-Lab-II": {
+   "title": "C Programming Lab-II",
+   "codes": [
+    "PCO695C"
+   ],
+   "be": [],
+   "old": [
+    "BLC695"
+   ],
+   "progs": {
+    "dip-ec": [
+     6
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/Sem2/PEE291C_Information-Technology-Lab": {
+   "title": "Information Technology Lab",
+   "codes": [
+    "PEE291C"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "dip-ee": [
+     2
+    ],
+    "dip-ei": [
+     2
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/Sem2/PEE292C_Electrical-Engineering-Lab-II": {
+   "title": "Electrical Engineering Lab-II",
+   "codes": [
+    "PEE292C"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "dip-ee": [
+     2
+    ],
+    "dip-ei": [
+     2
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/Sem3/PEE391C_Electronics-Lab-I": {
+   "title": "Electronics Lab-I",
+   "codes": [
+    "PEE391C"
+   ],
+   "be": [],
+   "old": [
+    "BEE391"
+   ],
+   "progs": {
+    "dip-ee": [
+     3
+    ],
+    "dip-ei": [
+     3
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/Sem3/PEE392C_Electrical-Engineering-Lab-III-Circuit-Lab": {
+   "title": "Electrical Engineering Lab-III (Circuit Lab)",
+   "codes": [
+    "PEE392C"
+   ],
+   "be": [],
+   "old": [
+    "BEE392"
+   ],
+   "progs": {
+    "dip-ee": [
+     3
+    ],
+    "dip-ei": [
+     3
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/Sem3/PEE393C_Electrical-Workshop-I": {
+   "title": "Electrical Workshop-I",
+   "codes": [
+    "PEE393C"
+   ],
+   "be": [],
+   "old": [
+    "BEE393"
+   ],
+   "progs": {
+    "dip-ee": [
+     3
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/Sem3/PEE394C_Estimating-and-Costing": {
+   "title": "Estimating & Costing",
+   "codes": [
+    "PEE394C"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "dip-ee": [
+     3
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/Sem4/PEE491C_Electronics-Lab-II": {
+   "title": "Electronics Lab-II",
+   "codes": [
+    "PEE491C"
+   ],
+   "be": [],
+   "old": [
+    "BEE491"
+   ],
+   "progs": {
+    "dip-ee": [
+     4
+    ],
+    "dip-ei": [
+     4
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/Sem4/PEE492C_Electrical-Engineering-Lab-IV-Measurement": {
+   "title": "Electrical Engineering Lab-IV (Measurement)",
+   "codes": [
+    "PEE492C"
+   ],
+   "be": [],
+   "old": [
+    "BEE492"
+   ],
+   "progs": {
+    "dip-ee": [
+     4
+    ],
+    "dip-ei": [
+     4
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/Sem4/PEE493C_Electrical-Workshop-II": {
+   "title": "Electrical Workshop-II",
+   "codes": [
+    "PEE493C"
+   ],
+   "be": [],
+   "old": [
+    "BEE493"
+   ],
+   "progs": {
+    "dip-ee": [
+     4
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/Sem5/PEE592C_Electrical-Machines-and-Microprocessor-Lab": {
+   "title": "Electrical Machines & Microprocessor Lab",
+   "codes": [
+    "PEE592C"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "dip-ee": [
+     5
+    ],
+    "dip-ei": [
+     5
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/Sem5/PEE593C_Electronics-Workshop": {
+   "title": "Electronics Workshop",
+   "codes": [
+    "PEE593C"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "dip-ee": [
+     5
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/Sem5/PEE594C_Project-and-Seminar-I": {
+   "title": "Project & Seminar-I",
+   "codes": [
+    "PEE594C"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "dip-ee": [
+     5
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/Sem6/PEE691C_Electronics-and-Control-Lab": {
+   "title": "Electronics & Control Lab",
+   "codes": [
+    "PEE691C"
+   ],
+   "be": [],
+   "old": [
+    "BEE691",
+    "BEE591"
+   ],
+   "progs": {
+    "dip-ee": [
+     6
+    ],
+    "dip-ei": [
+     6
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/Sem6/PEE692C_Power-System-Lab": {
+   "title": "Power System Lab",
+   "codes": [
+    "PEE692C"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "dip-ee": [
+     6
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering/Sem6/PEE694C_Project-and-Seminar-II": {
+   "title": "Project & Seminar-II",
+   "codes": [
+    "PEE694C"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "dip-ee": [
+     6
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Instrumentation-Engineering/Sem3/PEI391C_Instrumentation-Workshop": {
+   "title": "Instrumentation Workshop",
+   "codes": [
+    "PEI391C"
+   ],
+   "be": [],
+   "old": [
+    "BIE692"
+   ],
+   "progs": {
+    "dip-ei": [
+     3
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Instrumentation-Engineering/Sem4/PEI492C_Instrumentation-Lab-I": {
+   "title": "Instrumentation Lab-I",
+   "codes": [
+    "PEI492C"
+   ],
+   "be": [],
+   "old": [
+    "BIE491"
+   ],
+   "progs": {
+    "dip-ei": [
+     4
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Instrumentation-Engineering/Sem5/PEI591C_Instrumentation-Lab-II": {
+   "title": "Instrumentation Lab-II",
+   "codes": [
+    "PEI591C"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "dip-ei": [
+     5
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Instrumentation-Engineering/Sem5/PEI592C_Project-and-Seminar-I": {
+   "title": "Project & Seminar-I",
+   "codes": [
+    "PEI592C"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "dip-ei": [
+     5
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Instrumentation-Engineering/Sem6/PEI691C_Instrumentation-and-Microprocessor-Lab": {
+   "title": "Instrumentation & Microprocessor Lab",
+   "codes": [
+    "PEI691C"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "dip-ei": [
+     6
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Instrumentation-Engineering/Sem6/PEI692C_Project-and-Seminar-II": {
+   "title": "Project & Seminar-II",
+   "codes": [
+    "PEI692C"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "dip-ei": [
+     6
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Engineering-and-Technology/Diploma/Electronics-Communication-Engineering/Sem1/PEL191C_Basic-Electronics-Workshop": {
+   "title": "Basic Electronics Workshop",
+   "codes": [
+    "PEL191C"
+   ],
+   "be": [],
+   "old": [
+    "BLE191"
+   ],
+   "progs": {
+    "dip-ec": [
+     1
+    ],
+    "dip-cs": [
+     1
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Engineering-and-Technology/Diploma/Electronics-Communication-Engineering/Sem1/PEL192C_Basic-Electronics-Lab": {
+   "title": "Basic Electronics Lab",
+   "codes": [
+    "PEL192C"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "dip-ec": [
+     1
+    ],
+    "dip-cs": [
+     1
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Engineering-and-Technology/Diploma/Electronics-Communication-Engineering/Sem2/PEL292C_Electronics-Engineering-Lab": {
+   "title": "Electronics Engineering Lab",
+   "codes": [
+    "PEL292C"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "dip-ec": [
+     2
+    ],
+    "dip-cs": [
+     2
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Engineering-and-Technology/Diploma/Electronics-Communication-Engineering/Sem3/PEL391C_Analog-and-Digital-Electronics-Lab": {
+   "title": "Analog & Digital Electronics Lab",
+   "codes": [
+    "PEL391C"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "dip-ec": [
+     3
+    ],
+    "dip-cs": [
+     3
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Engineering-and-Technology/Diploma/Electronics-Communication-Engineering/Sem4/PEL480C_Colloquium": {
+   "title": "Colloquium",
+   "codes": [
+    "PEL480C"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "dip-ec": [
+     4
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Engineering-and-Technology/Diploma/Electronics-Communication-Engineering/Sem4/PEL491C_Electronics-Circuit-Lab": {
+   "title": "Electronics Circuit Lab",
+   "codes": [
+    "PEL491C"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "dip-ec": [
+     4
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Engineering-and-Technology/Diploma/Electronics-Communication-Engineering/Sem5/PEL591C_Electronics-and-Communication-Lab": {
+   "title": "Electronics & Communication Lab",
+   "codes": [
+    "PEL591C"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "dip-ec": [
+     5
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Engineering-and-Technology/Diploma/Electronics-Communication-Engineering/Sem5/PEL592C_Electronics-Circuit-Design-Lab": {
+   "title": "Electronics Circuit Design Lab",
+   "codes": [
+    "PEL592C"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "dip-ec": [
+     5
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Engineering-and-Technology/Diploma/Electronics-Communication-Engineering/Sem5/PEL594C_Project-and-Seminar-I": {
+   "title": "Project & Seminar-I",
+   "codes": [
+    "PEL594C"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "dip-ec": [
+     5
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Engineering-and-Technology/Diploma/Electronics-Communication-Engineering/Sem6/PEL691C_Analog-and-Digital-Communication-Lab": {
+   "title": "Analog & Digital Communication Lab",
+   "codes": [
+    "PEL691C"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "dip-ec": [
+     6
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Engineering-and-Technology/Diploma/Electronics-Communication-Engineering/Sem6/PEL692C_Electronics-Filters-Lab": {
+   "title": "Electronics Filters Lab",
+   "codes": [
+    "PEL692C"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "dip-ec": [
+     6
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Engineering-and-Technology/Diploma/Electronics-Communication-Engineering/Sem6/PEL694C_Project-and-Seminar-II": {
+   "title": "Project & Seminar-II",
+   "codes": [
+    "PEL694C"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "dip-ec": [
+     6
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Engineering-and-Technology/Diploma/Electronics-Communication-Engineering/Sem5/PEL504C_Network-Filters-and-Control": {
+   "title": "Network, Filters & Control",
+   "codes": [
+    "PEL504C"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "dip-ec": [
+     5
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Arts/BA-Communicative-English/Sem2/CNBAGE2006_Reading-Skills": {
+   "title": "Reading Skills",
+   "codes": [
+    "CNBAGE2006"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ba-commenglish": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Arts/BA-Communicative-English/Sem4/CNBAGE4006_Soft-Skills": {
+   "title": "Soft Skills",
+   "codes": [
+    "CNBAGE4006"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ba-commenglish": [
+     4
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Arts/BA-Communicative-English/Sem2/CNBAMN2004_Fundamentals-of-Grammar": {
+   "title": "Fundamentals of Grammar",
+   "codes": [
+    "CNBAMN2004"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ba-commenglish": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Arts/BA-Communicative-English/Sem4/CNBAMN4004_Interpersonal-Communication-Skills": {
+   "title": "Interpersonal Communication Skills",
+   "codes": [
+    "CNBAMN4004"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ba-commenglish": [
+     4
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Arts/BA-Communicative-English/Sem4/CNBAMN4005_English-in-Mass-Communication": {
+   "title": "English in Mass Communication",
+   "codes": [
+    "CNBAMN4005"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ba-commenglish": [
+     4
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/BSc-Mathematics/Sem4/MMBSVA4007_Introduction-to-Mathematical-Reasoning": {
+   "title": "Introduction to Mathematical Reasoning",
+   "codes": [
+    "MMBSVA4007"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "bsc-maths": [
+     4
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Social-Sciences/BA-Islamic-Studies/Sem2/ISBOGE2006_Islamic-Principles-and-Institutions": {
+   "title": "Islamic Principles and Institutions",
+   "codes": [
+    "ISBOGE2006"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ba-islamic": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Social-Sciences/BA-Political-Science/Sem7/PLBOMJ7102_Comparative-Politics": {
+   "title": "Comparative Politics",
+   "codes": [
+    "PLBOMJ7102"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ba-polsci": [
+     7
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Social-Sciences/BA-Political-Science/Sem7/PLBOMJ7103_Constitutional-and-Functional-Imperatives-of-Indian-Federalism": {
+   "title": "Constitutional and Functional Imperatives of Indian Federalism",
+   "codes": [
+    "PLBOMJ7103"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ba-polsci": [
+     7
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Social-Sciences/BA-Political-Science/Electives/PLBOMJ7E14_Indian-Foreign-Policy-Continuity-and-New-Trends": {
+   "title": "Indian Foreign Policy: Continuity and New Trends",
+   "codes": [
+    "PLBOMJ7E14"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ba-polsci": [
+     7
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Social-Sciences/BA-Political-Science/Electives/PLBOMJ7E15_Indias-National-Security": {
+   "title": "India's National Security",
+   "codes": [
+    "PLBOMJ7E15"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ba-polsci": [
+     7
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Social-Sciences/BA-Political-Science/Electives/PLBOMJ7E16_Modern-Indian-Political-Theory": {
+   "title": "Modern Indian Political Theory",
+   "codes": [
+    "PLBOMJ7E16"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ba-polsci": [
+     7
+    ]
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Social-Sciences/BA-Political-Science/Electives/PLBOMJ7E17_Islamic-Political-Theory": {
+   "title": "Islamic Political Theory",
+   "codes": [
+    "PLBOMJ7E17"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ba-polsci": [
+     7
+    ]
+   },
+   "kind": "elective"
   }
  },
  "umbrellas": {

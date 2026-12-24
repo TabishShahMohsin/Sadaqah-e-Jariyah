@@ -1,0 +1,67 @@
+{
+ "id": "20261224-205958-amu-electrical-engineering-section-again",
+ "created": "2026-12-24T20:59:58+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "note": "Study material that teachers of the Department of Electrical Engineering Section, AMU, posted on their faculty profiles on amu.ac.in. File names are the labels the site shows; they are the teachers' own and can be trusted: when the pages cannot be read (handwritten, Urdu/Hindi/Arabic or image-only scans), place by the label and what you see in the page images, else Complete-Notes, instead of sending it to review. Older course codes are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. THIS SECTION'S PROGRAMMES ON THE SITE: Diploma Electrical Engineering (programme id dip-ee, folder Faculty-of-Engineering-and-Technology/Diploma/Electrical-Engineering, 6 semesters); Diploma Electrical & Instrumentation Engineering (programme id dip-ei, folder Faculty-of-Engineering-and-Technology/Diploma/Electrical-Instrumentation-Engineering, 6 semesters); Diploma Electronics & Communication Engineering (programme id dip-ec, folder Faculty-of-Engineering-and-Technology/Diploma/Electronics-Communication-Engineering, 6 semesters); Diploma Computer Science & Engineering (programme id dip-cs, folder Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering, 6 semesters). This is a section of AMU's University Polytechnic (or Women's Polytechnic): it teaches the three-year Diploma in Engineering, whose courses are under Faculty-of-Engineering-and-Technology/Diploma/<Branch>/Sem<n>/ (shared science and humanities courses in Diploma/Shared-Courses or Diploma/Womens-Shared-Courses). Current course codes start with P (University Polytechnic, e.g. PME601C) or W (Women's Polytechnic, e.g. WEL603C); the first digit is the semester. Older diploma codes (BME-605, BCE-403, BLC-501, WLE-205, WIT-102 ...) are the previous scheme: place such material in today's diploma course that teaches the same topic. Many of these teachers also teach B.E. (Evening) or B.Tech courses (codes like MEH3450, MEC6270, ELA2110): those files go to the B.Tech/B.E. course, not the diploma. Architecture Assistantship and Interior Design have only their 5th-semester courses on the site: other architecture material is review. If no current course covers the topic, decide review. Published papers, theses and the teacher's own research are rejected; marks, attendance, seating plans, timetables and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Electrical-Instrumentation-Engineering/Sem4/PEI492C_Instrumentation-Lab-I/Manuals/Experiment-Sheet_Instrumentation-Lab-I.pdf",
+   "s": 500958,
+   "h": "8bcffb99756f52ed2ecd12f09018e35375809fe328337c27afd32725725af166",
+   "t": 1798145998,
+   "meta": {
+    "professor": "Imdadullah",
+    "credit": "Dr. Imdadullah"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem5/PCO591C_Computer-Hardware-and-Networking-Lab-I/Manuals/Lab-Manual_Computer-Hardware-and-Networking-Lab-I.pdf",
+   "s": 2282423,
+   "h": "62b77383288a599eef46c768df1796d1b9bfc13e7dc573dfacc7da06af3086a3",
+   "t": 1798145998,
+   "meta": {
+    "professor": "Salim Istyaq",
+    "credit": "Dr. Salim Istyaq"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem6/PCO691C_Computer-Hardware-and-Networking-Lab-II/Manuals/Lab-Manual_Computer-Hardware-and-Networking-Lab-II.pdf",
+   "s": 718155,
+   "h": "97141516ee36ba7b6a8bffdc2f6f3a4009c6aa0cfc84cf477fd4438449086cef",
+   "t": 1798145998,
+   "meta": {
+    "professor": "Salim Istyaq",
+    "credit": "Dr. Salim Istyaq"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem5/PCO591C_Computer-Hardware-and-Networking-Lab-I/Syllabus/BLC-591_Old-Syllabus.pdf",
+   "s": 11975,
+   "h": "95fa57446fcc5430c31a4c30bf6d8aa229d757be9aeaf5aae0e0bb993c1ae2f1",
+   "t": 1798145998,
+   "meta": {
+    "professor": "Salim Istyaq",
+    "credit": "Dr. Salim Istyaq"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem6/PCO691C_Computer-Hardware-and-Networking-Lab-II/Syllabus/BLC-691_Old-Syllabus.pdf",
+   "s": 18250,
+   "h": "62136752a6fec72d7c3a3bdf7e06ffc03eb9b9be05d5221e651fb954a8a00f19",
+   "t": 1798145998,
+   "meta": {
+    "professor": "Salim Istyaq",
+    "credit": "Dr. Salim Istyaq"
+   }
+  }
+ ]
+}

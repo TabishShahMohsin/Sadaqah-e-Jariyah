@@ -1,6 +1,6 @@
 """The text of every course's syllabus in the archive (<course>/Syllabus/*.pdf), so the sorter can check that a
 file's topic is really taught in a course and in which unit. Cached by file hash in .sej-cache/syllabus-text.json."""
-import json, os, re, logging
+import json, os, re, logging, threading
 
 CACHE = os.path.join(".sej-cache", "syllabus-text.json")
 STOP = set("the and of in for to a an on with by from its their as at is are be or into using".split())
@@ -51,7 +51,7 @@ class Syllabi:
                     self.cache = {**json.load(fh), **self.cache}
             except (OSError, ValueError):
                 pass
-            tmp = f"{self.path}.{os.getpid()}.tmp"
+            tmp = f"{self.path}.{os.getpid()}.{threading.get_ident()}.tmp"
             with open(tmp, "w", encoding="utf-8") as fh:
                 json.dump(dict(self.cache), fh)
             os.replace(tmp, self.path)

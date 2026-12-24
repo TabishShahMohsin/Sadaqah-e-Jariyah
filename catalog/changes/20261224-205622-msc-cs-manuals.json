@@ -1,0 +1,127 @@
+{
+ "id": "20261224-205622-msc-cs-manuals",
+ "created": "2026-12-24T20:56:22+00:00",
+ "source": {
+  "kind": "sort",
+  "by": "maintainer",
+  "note": "lab manuals of the M.Sc. Cyber Security & Digital Forensics and M.Sc. Computer Science moved to or added in their own programmes"
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Cyber-Security-and-Digital-Forensics/Sem1/CSMS1P01_Laboratory-Course-I/Manuals/Lab-Manual.pdf",
+   "s": 428698,
+   "h": "a1954af7b5020e8c1af100995f56754fa9817283aa4684fda662ab7a36b2d6b0",
+   "t": 1798145782,
+   "meta": {
+    "credit": "Department of Computer Science, AMU",
+    "title": "Lab manual · Laboratory Course–I"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Cyber-Security-and-Digital-Forensics/Sem1/CSMS1P01_Laboratory-Course-I/Manuals/Lab-Manual_2024-25.pdf",
+   "s": 1263651,
+   "h": "91dacc832389e98e0b9d0a77104461fef2086903c798c630523d43bd04b6b38f",
+   "t": 1798145782,
+   "meta": {
+    "credit": "Department of Computer Science, AMU",
+    "title": "Lab manual · Laboratory Course–I, 2024-25"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Cyber-Security-and-Digital-Forensics/Sem2/CSMS2P01_Laboratory-Course-Ii/Manuals/Lab-Manual_2023-24.pdf",
+   "s": 1059999,
+   "h": "2eaf58cc34b31c704f80acbcaaab5c026198cad6d9ef3a83d0586f62aa883e40",
+   "t": 1798145782,
+   "meta": {
+    "credit": "Department of Computer Science, AMU",
+    "title": "Lab manual · Laboratory Course–II, 2023-24"
+   }
+  },
+  {
+   "op": "move",
+   "to": "Faculty-of-Science/MSc-Cyber-Security-and-Digital-Forensics/Sem3/CSMS3P01_Laboratory-Course-Iii/Manuals/Lab-Manual_2024-25.pdf",
+   "from": "Faculty-of-Science/MCA/Sem3/CAMS3P01_Laboratory-Course-III/Manuals/CAMS3P01_Lab-Manual_2024-25.pdf"
+  },
+  {
+   "op": "move",
+   "to": "Faculty-of-Science/MSc-Cyber-Security-and-Digital-Forensics/Sem2/CSMS2P01_Laboratory-Course-Ii/Manuals/Lab-Manual_2024-25.pdf",
+   "from": "Faculty-of-Science/MCA/Sem2/CAMS2P01_Laboratory-Course-II/Manuals/CAMS2P01_Lab-Manual_2024-25.pdf"
+  },
+  {
+   "op": "move",
+   "to": "Faculty-of-Science/MSc-Cyber-Security-and-Digital-Forensics/Sem3/CSMS3P01_Laboratory-Course-Iii/Manuals/Lab-Manual_2022-23.pdf",
+   "from": "Faculty-of-Science/MCA/Sem3/CAMS3P01_Laboratory-Course-III/Manuals/Lab-Manual_CAMS-3P01_2022-23.pdf"
+  },
+  {
+   "op": "move",
+   "to": "Faculty-of-Science/MSc-Cyber-Security-and-Digital-Forensics/Sem2/CSMS2P01_Laboratory-Course-Ii/Manuals/Lab-Manual_2021-22.pdf",
+   "from": "Faculty-of-Science/MCA/Sem2/CAMS2P01_Laboratory-Course-II/Manuals/Lab-Manual_CAMS-20P1_2021-22.pdf"
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Computer-Science/Sem1/COMSMJ1P01_Lab-I/Manuals/Lab-Manual_2026-27.pdf",
+   "s": 1049754,
+   "h": "721a1e1faf76542dbf30d4747ba1ffb11541a2c3896360dfaaef1b3c709e120c",
+   "t": 1798145782,
+   "meta": {
+    "credit": "Department of Computer Science, AMU",
+    "title": "Lab manual · Lab-I, 2026-27"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Cyber-Security-and-Digital-Forensics/Sem1/CSMS1P01_Laboratory-Course-I/Manuals/Lab-Manual_2022-23.pdf",
+   "s": 976614,
+   "h": "d09db9f13b1ad4e606f3885b0a297edbcbb1fcb8eac942a0386bc0c581cb1065",
+   "t": 1798145782,
+   "meta": {
+    "credit": "Department of Computer Science, AMU",
+    "title": "Lab manual · Laboratory Course–I, 2022-23"
+   }
+  },
+  {
+   "op": "move",
+   "to": "Faculty-of-Science/MSc-Cyber-Security-and-Digital-Forensics/Sem3/CSMS3P01_Laboratory-Course-Iii/Manuals/Lab-Manual_2026-27.pdf",
+   "from": "Faculty-of-Science/MCA/Sem3/CAMS3P01_Laboratory-Course-III/Manuals/CAMS3P01_Lab-Manual_2026-27.pdf"
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Cyber-Security-and-Digital-Forensics/Sem1/CSMS1P01_Laboratory-Course-I/Manuals/Lab-Manual_2023-24.pdf",
+   "s": 1362245,
+   "h": "2ab8c8a21a4a4809246c3bc3f9c2d403ea8ecfcd890596970d096349de8e0a87",
+   "t": 1798145782,
+   "meta": {
+    "credit": "Department of Computer Science, AMU",
+    "title": "Lab manual · Laboratory Course–I, 2023-24"
+   }
+  },
+  {
+   "op": "move",
+   "to": "Faculty-of-Science/MSc-Cyber-Security-and-Digital-Forensics/Sem3/CSMS3P01_Laboratory-Course-Iii/Manuals/Lab-Manual_2023-24.pdf",
+   "from": "Faculty-of-Science/MCA/Sem3/CAMS3P01_Laboratory-Course-III/Manuals/Lab-Manual_CAMS3P01_2023-24_CSMS3P01.pdf"
+  },
+  {
+   "op": "move",
+   "to": "Faculty-of-Science/MSc-Cyber-Security-and-Digital-Forensics/Sem1/CSMS1P01_Laboratory-Course-I/Manuals/Lab-Manual_2025-26.pdf",
+   "from": "Faculty-of-Science/MCA/Sem1/CAMS1P01_Laboratory-Course-I/Manuals/Lab-Manual_CAMS1P01_2025-26_CSMS1P01.pdf"
+  },
+  {
+   "op": "move",
+   "to": "Faculty-of-Science/MSc-Cyber-Security-and-Digital-Forensics/Sem2/CSMS2P01_Laboratory-Course-Ii/Manuals/Lab-Manual_2025-26.pdf",
+   "from": "Faculty-of-Science/MCA/Sem2/CAMS2P01_Laboratory-Course-II/Manuals/Lab-Manual_CAMS2P01_2025-26_CSMS2P02.pdf"
+  },
+  {
+   "op": "move",
+   "to": "Faculty-of-Science/MSc-Cyber-Security-and-Digital-Forensics/Sem3/CSMS3P01_Laboratory-Course-Iii/Manuals/Lab-Manual_2025-26.pdf",
+   "from": "Faculty-of-Science/MCA/Sem3/CAMS3P01_Laboratory-Course-III/Manuals/Lab-Manual_CAMS3P01_2025-26_CSMS3P01.pdf"
+  },
+  {
+   "op": "move",
+   "to": "Faculty-of-Science/MSc-Cyber-Security-and-Digital-Forensics/Sem2/CSMS2P01_Laboratory-Course-Ii/Manuals/Lab-Manual_2022-23.pdf",
+   "from": "Faculty-of-Science/MCA/Sem2/CAMS2P01_Laboratory-Course-II/Manuals/Lab-Manual_CAMS2P01_2022-23_CSMS2P01.pdf"
+  }
+ ]
+}
