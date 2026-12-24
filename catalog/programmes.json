@@ -162,7 +162,8 @@
   "MA-Chinese": "M.A. · Chinese",
   "BUMS": "BUMS · Bachelor of Unani Medicine and Surgery (Ajmal Khan Tibbiya College)",
   "MSc-Computer-Science": "M.Sc. · Computer Science",
-  "MSc-Cyber-Security-and-Digital-Forensics": "M.Sc. · Cyber Security & Digital Forensics"
+  "MSc-Cyber-Security-and-Digital-Forensics": "M.Sc. · Cyber Security & Digital Forensics",
+  "MSc-Plant-Pathology": "M.Sc. (Ag.) · Plant Pathology"
  },
  "programmes": [
   {
@@ -32388,6 +32389,64 @@
    ],
    "published": true,
    "note": "Department of Computer Science, M.Sc. Cyber Security & Digital Forensics (two years), course structure 2024-25. AMU discontinued new admissions from 2026-27."
+  },
+  {
+   "id": "msc-plantpath",
+   "degree": "M.Sc. (Ag.)",
+   "name": "Plant Pathology",
+   "short": "M.Sc. (Ag.)",
+   "branch": "Faculty-of-Agricultural-Sciences/MSc-Plant-Pathology",
+   "semesters": {
+    "1": [
+     {
+      "p": "Faculty-of-Agricultural-Sciences/MSc-Plant-Pathology/Sem1/PLPATH501_Mycology",
+      "c": "PLPATH501"
+     },
+     {
+      "p": "Faculty-of-Agricultural-Sciences/MSc-Plant-Pathology/Sem1/PLPATH503_Plant-Bacteriology",
+      "c": "PLPATH503"
+     },
+     {
+      "p": "Faculty-of-Agricultural-Sciences/MSc-Plant-Pathology/Sem1/PLPATH505_Detection-and-Diagnosis-of-Plant-Diseases",
+      "c": "PLPATH505"
+     }
+    ],
+    "2": [
+     {
+      "p": "Faculty-of-Agricultural-Sciences/MSc-Plant-Pathology/Sem2/PLPATH502_Plant-Virology",
+      "c": "PLPATH502"
+     },
+     {
+      "p": "Faculty-of-Agricultural-Sciences/MSc-Plant-Pathology/Sem2/PLPATH504_Principles-of-Plant-Pathology",
+      "c": "PLPATH504"
+     },
+     {
+      "p": "Faculty-of-Agricultural-Sciences/MSc-Plant-Pathology/Sem2/PLPATH509_Diseases-of-Vegetable-and-Spice-Crops",
+      "c": "PLPATH509"
+     }
+    ],
+    "3": [
+     {
+      "p": "Faculty-of-Agricultural-Sciences/MSc-Plant-Pathology/Sem3/PLPATH506_Principles-of-Plant-Disease-Management",
+      "c": "PLPATH506"
+     },
+     {
+      "p": "Faculty-of-Agricultural-Sciences/MSc-Plant-Pathology/Sem3/PLPATH508_Diseases-of-Fruits-Plantation-and-Ornamental-Plants",
+      "c": "PLPATH508"
+     }
+    ],
+    "4": [
+     {
+      "p": "Faculty-of-Agricultural-Sciences/MSc-Plant-Pathology/Sem4/PLPATH507_Diseases-of-Field-and-Medicinal-Crops",
+      "c": "PLPATH507"
+     }
+    ]
+   },
+   "official": [
+    "Faculty-of-Agricultural-Sciences/MSc-Plant-Pathology/_Curriculum/Official/MSc_Plant-Pathology_Syllabus.pdf"
+   ],
+   "published": true,
+   "note": "Department of Plant Protection, M.Sc. (Ag.) Plant Pathology: the department's own courses, from the syllabus its Board of Studies approved on 5 February 2018 (the newest one with course codes that AMU has published)."
   }
  ],
  "courses": {
@@ -128590,6 +128649,132 @@
     ]
    },
    "kind": "elective"
+  },
+  "Faculty-of-Agricultural-Sciences/MSc-Plant-Pathology/Sem1/PLPATH501_Mycology": {
+   "title": "Mycology",
+   "codes": [
+    "PLPATH501"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-plantpath": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Agricultural-Sciences/MSc-Plant-Pathology/Sem1/PLPATH503_Plant-Bacteriology": {
+   "title": "Plant Bacteriology",
+   "codes": [
+    "PLPATH503"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-plantpath": [
+     1
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Agricultural-Sciences/MSc-Plant-Pathology/Sem1/PLPATH505_Detection-and-Diagnosis-of-Plant-Diseases": {
+   "title": "Detection and Diagnosis of Plant Diseases",
+   "codes": [
+    "PLPATH505"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-plantpath": [
+     1
+    ]
+   },
+   "kind": "lab"
+  },
+  "Faculty-of-Agricultural-Sciences/MSc-Plant-Pathology/Sem2/PLPATH502_Plant-Virology": {
+   "title": "Plant Virology",
+   "codes": [
+    "PLPATH502"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-plantpath": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Agricultural-Sciences/MSc-Plant-Pathology/Sem2/PLPATH504_Principles-of-Plant-Pathology": {
+   "title": "Principles of Plant Pathology",
+   "codes": [
+    "PLPATH504"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-plantpath": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Agricultural-Sciences/MSc-Plant-Pathology/Sem2/PLPATH509_Diseases-of-Vegetable-and-Spice-Crops": {
+   "title": "Diseases of Vegetable and Spice Crops",
+   "codes": [
+    "PLPATH509"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-plantpath": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Agricultural-Sciences/MSc-Plant-Pathology/Sem3/PLPATH506_Principles-of-Plant-Disease-Management": {
+   "title": "Principles of Plant Disease Management",
+   "codes": [
+    "PLPATH506"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-plantpath": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Agricultural-Sciences/MSc-Plant-Pathology/Sem3/PLPATH508_Diseases-of-Fruits-Plantation-and-Ornamental-Plants": {
+   "title": "Diseases of Fruits, Plantation and Ornamental Plants",
+   "codes": [
+    "PLPATH508"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-plantpath": [
+     3
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Agricultural-Sciences/MSc-Plant-Pathology/Sem4/PLPATH507_Diseases-of-Field-and-Medicinal-Crops": {
+   "title": "Diseases of Field and Medicinal Crops",
+   "codes": [
+    "PLPATH507"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-plantpath": [
+     4
+    ]
+   },
+   "kind": "core"
   }
  },
  "umbrellas": {
