@@ -211,6 +211,12 @@ def verdict(vs):
     """'sure-a' / 'sure-b' (which one to keep), or why not."""
     if not vs or not all(v.get("same") for v in vs) or len(vs) < 2:
         return "different" if vs and not vs[0].get("same") else "looks disagree"
+    na, nb, lone = vs[0]["na"], vs[0]["nb"], vs[0].get("lone")
+    if lone:                                             # long files: only some pages were shown
+        if min(na, nb) < 0.9 * max(na, nb):
+            return "one is only a part of the other"
+        if max(lone) > 4:
+            return "too many pages without a partner"
     la, lb = any(v["only_a"] for v in vs), any(v["only_b"] for v in vs)
     if la and lb:
         return "each has something the other lacks"
@@ -260,7 +266,7 @@ def cmd_report(a):
     kinds = {key(p): p["kind"] for p in load(PAIRS, [])}
     n = defaultdict(int)
     for k, vs in done.items():
-        n[(kinds.get(k, "?"), re.sub(r"-.*", "", verdict(vs)))] += 1
+        n[(kinds.get(k, "?"), re.sub(r"^sure-.*", "sure", verdict(vs)))] += 1
     for k, v in sorted(n.items()):
         print(f"{v:5} {k[0]:8} {k[1]}")
     g = groups(st)

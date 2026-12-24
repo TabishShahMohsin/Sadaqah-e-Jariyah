@@ -1,0 +1,1035 @@
+{
+ "id": "20261224-192936-dedup",
+ "created": "2026-12-24T19:29:36+00:00",
+ "source": {
+  "kind": "dedup",
+  "by": "maintainer",
+  "note": "duplicates within a course, merged with tools/dupes.py"
+ },
+ "ops": [
+  {
+   "op": "meta",
+   "p": "Faculty-of-Arts/BA-Communicative-English/_Curriculum/Official/BA_Communicative-English_VII-Semester_Syllabus.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Arts/BA-Communicative-English/_Curriculum/Official/BA_Communicative-English_VII-SEMESTER_Syllabus.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Arts/BA-Communicative-English/_Curriculum/Official/BA_Communicative-English_VII-SEMESTER_Syllabus.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Arts/BA-Communicative-English/_Curriculum/Official/BA_Communicative-English_VII-Semester_Syllabus.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Arts/BA-English/_Curriculum/Official/BA_English_VII-SEMESTER_Syllabus.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Arts/BA-English/_Curriculum/Official/BA_English_VII-Semester_Syllabus.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Arts/BA-English/_Curriculum/Official/BA_English_VII-Semester_Syllabus.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Arts/BA-English/_Curriculum/Official/BA_English_VII-SEMESTER_Syllabus.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Arts/MA-Linguistics/Sem1/LNMAMJ1005_Understanding-Phonetics-and-Phonology/Books-and-Resources/Online-Resources_Phonology-II_2019-20.pdf",
+   "meta": {
+    "credit": "Dr. Abdul Aziz Khan, Prof. Mohammad Jahangeer Warsi",
+    "aka": [
+     "Faculty-of-Arts/MA-Linguistics/Sem1/LNMAMJ1005_Understanding-Phonetics-and-Phonology/Books-and-Resources/Resources_Online-Resources_Phonology-II_2019-20_Latest-III.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Arts/MA-Linguistics/Sem1/LNMAMJ1005_Understanding-Phonetics-and-Phonology/Books-and-Resources/Resources_Online-Resources_Phonology-II_2019-20_Latest-III.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Arts/MA-Linguistics/Sem1/LNMAMJ1005_Understanding-Phonetics-and-Phonology/Books-and-Resources/Online-Resources_Phonology-II_2019-20.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Commerce/BCom/Sem5/CMBCXO5007_Financial-Institutions-and-Markets/Unit-3/Lecture-Slides_Financial-Intermediaries.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Commerce/BCom/Sem5/CMBCXO5007_Financial-Institutions-and-Markets/Unit-3/Lecture-Slides_Financial-Intermediaries_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Commerce/BCom/Sem5/CMBCXO5007_Financial-Institutions-and-Markets/Unit-3/Lecture-Slides_Financial-Intermediaries_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Commerce/BCom/Sem5/CMBCXO5007_Financial-Institutions-and-Markets/Unit-3/Lecture-Slides_Financial-Intermediaries.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem4/CHC2022_Chemical-Reaction-Engineering/PYQs-and-Assignments/Sem-End_2022-23_CHC3170.pdf",
+   "meta": {
+    "credit": "Kazmin Ahmad, Engineering College Library",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem4/CHC2022_Chemical-Reaction-Engineering/PYQs-and-Assignments/Sem-End_2022-23_CHC-3170.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem4/CHC2022_Chemical-Reaction-Engineering/PYQs-and-Assignments/Sem-End_2022-23_CHC-3170.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem4/CHC2022_Chemical-Reaction-Engineering/PYQs-and-Assignments/Sem-End_2022-23_CHC3170.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem4/CHC2022_Chemical-Reaction-Engineering/PYQs-and-Assignments/Sem-End_2023-24_CHC3170.pdf",
+   "meta": {
+    "note": "Cut from Sem5-Papers-Collection_5th-sem-pyq-end-sem.pdf (pages 20-21)",
+    "credit": "Engineering College Library, Kazmin Ahmad",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem4/CHC2022_Chemical-Reaction-Engineering/PYQs-and-Assignments/Sem-End_2023-24_CHC3170_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem4/CHC2022_Chemical-Reaction-Engineering/PYQs-and-Assignments/Sem-End_2023-24_CHC3170_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem4/CHC2022_Chemical-Reaction-Engineering/PYQs-and-Assignments/Sem-End_2023-24_CHC3170.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem5/CHC3122_Process-Equipment-Design/PYQs-and-Assignments/Sem-End_2022-23_CHC3140.pdf",
+   "meta": {
+    "note": "Cut from Sem5-Papers-Collection_22-23-paper-end-sem.pdf (pages 2-11)",
+    "credit": "Engineering College Library, Kazmin Ahmad",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem5/CHC3122_Process-Equipment-Design/PYQs-and-Assignments/Sem-End_2022-23_CHC3140_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem5/CHC3122_Process-Equipment-Design/PYQs-and-Assignments/Sem-End_2022-23_CHC3140_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem5/CHC3122_Process-Equipment-Design/PYQs-and-Assignments/Sem-End_2022-23_CHC3140.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem5/CHC3122_Process-Equipment-Design/PYQs-and-Assignments/Sem-End_2023-24_CHC3140.pdf",
+   "meta": {
+    "note": "Cut from Sem5-Papers-Collection_5th-sem-pyq-end-sem.pdf (pages 3-15)",
+    "credit": "Engineering College Library, Kazmin Ahmad",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem5/CHC3122_Process-Equipment-Design/PYQs-and-Assignments/Sem-End_2023-24_CHC3140_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem5/CHC3122_Process-Equipment-Design/PYQs-and-Assignments/Sem-End_2023-24_CHC3140_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem5/CHC3122_Process-Equipment-Design/PYQs-and-Assignments/Sem-End_2023-24_CHC3140.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem6/CHC3132_Chemical-Process-Industries/PYQs-and-Assignments/Sem-End_2022-23_CHC3130.pdf",
+   "meta": {
+    "note": "Cut from Sem5-Papers-Collection_22-23-paper-end-sem.pdf (pages 1-1)",
+    "credit": "Engineering College Library, Kazmin Ahmad",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem6/CHC3132_Chemical-Process-Industries/PYQs-and-Assignments/Sem-End_2022-23_CHC3130_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem6/CHC3132_Chemical-Process-Industries/PYQs-and-Assignments/Sem-End_2022-23_CHC3130_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem6/CHC3132_Chemical-Process-Industries/PYQs-and-Assignments/Sem-End_2022-23_CHC3130.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem6/CHC3132_Chemical-Process-Industries/PYQs-and-Assignments/Sem-End_2023-24_CHC3130.pdf",
+   "meta": {
+    "note": "Cut from Sem5-Papers-Collection_5th-sem-pyq-end-sem.pdf (pages 1-2)",
+    "credit": "Engineering College Library, Kazmin Ahmad",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem6/CHC3132_Chemical-Process-Industries/PYQs-and-Assignments/Sem-End_2023-24_CHC3130_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem6/CHC3132_Chemical-Process-Industries/PYQs-and-Assignments/Sem-End_2023-24_CHC3130_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem6/CHC3132_Chemical-Process-Industries/PYQs-and-Assignments/Sem-End_2023-24_CHC3130.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem6/CHC3162_Energy-Engineering-and-Management/PYQs-and-Assignments/Sem-End_2022-23_CHC3160.pdf",
+   "meta": {
+    "note": "Cut from Sem5-Papers-Collection_22-23-paper-end-sem.pdf (pages 14-15)",
+    "credit": "Engineering College Library, Kazmin Ahmad",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem6/CHC3162_Energy-Engineering-and-Management/PYQs-and-Assignments/Sem-End_2022-23_CHC3160_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem6/CHC3162_Energy-Engineering-and-Management/PYQs-and-Assignments/Sem-End_2022-23_CHC3160_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem6/CHC3162_Energy-Engineering-and-Management/PYQs-and-Assignments/Sem-End_2022-23_CHC3160.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem6/CHC3162_Energy-Engineering-and-Management/PYQs-and-Assignments/Sem-End_2023-24_CHC3160.pdf",
+   "meta": {
+    "note": "Cut from Sem5-Papers-Collection_5th-sem-pyq-end-sem.pdf (pages 18-19)",
+    "credit": "Engineering College Library, Kazmin Ahmad",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem6/CHC3162_Energy-Engineering-and-Management/PYQs-and-Assignments/Sem-End_2023-24_CHC3160_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem6/CHC3162_Energy-Engineering-and-Management/PYQs-and-Assignments/Sem-End_2023-24_CHC3160_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem6/CHC3162_Energy-Engineering-and-Management/PYQs-and-Assignments/Sem-End_2023-24_CHC3160.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem6/CHC3182_Transport-Phenomena/PYQs-and-Assignments/Sem-End_2022-23_CHC3180.pdf",
+   "meta": {
+    "note": "Cut from Sem5-Papers-Collection_22-23-paper-end-sem.pdf (pages 18-23)",
+    "credit": "Engineering College Library, Kazmin Ahmad",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem6/CHC3182_Transport-Phenomena/PYQs-and-Assignments/Sem-End_2022-23_CHC3180_3.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem6/CHC3182_Transport-Phenomena/PYQs-and-Assignments/Sem-End_2022-23_CHC3180_3.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem6/CHC3182_Transport-Phenomena/PYQs-and-Assignments/Sem-End_2022-23_CHC3180.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem6/CHC3182_Transport-Phenomena/PYQs-and-Assignments/Sem-End_2023-24_CHC3180.pdf",
+   "meta": {
+    "note": "Cut from Sem5-Papers-Collection_5th-sem-pyq-end-sem.pdf (pages 22-37)",
+    "credit": "Engineering College Library, Kazmin Ahmad",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem6/CHC3182_Transport-Phenomena/PYQs-and-Assignments/Sem-End_2023-24_CHC3180_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem6/CHC3182_Transport-Phenomena/PYQs-and-Assignments/Sem-End_2023-24_CHC3180_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem6/CHC3182_Transport-Phenomena/PYQs-and-Assignments/Sem-End_2023-24_CHC3180.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem7/CHC4122_Process-Dynamics-and-Control/PYQs-and-Assignments/Sem-End_2022-23_CHC3150.pdf",
+   "meta": {
+    "note": "Cut from Sem5-Papers-Collection_22-23-paper-end-sem.pdf (pages 12-13)",
+    "credit": "Engineering College Library, Kazmin Ahmad",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem7/CHC4122_Process-Dynamics-and-Control/PYQs-and-Assignments/Sem-End_2022-23_CHC3150_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem7/CHC4122_Process-Dynamics-and-Control/PYQs-and-Assignments/Sem-End_2022-23_CHC3150_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem7/CHC4122_Process-Dynamics-and-Control/PYQs-and-Assignments/Sem-End_2022-23_CHC3150.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem7/CHC4122_Process-Dynamics-and-Control/PYQs-and-Assignments/Sem-End_2023-24_CHC3150.pdf",
+   "meta": {
+    "note": "Cut from Sem5-Papers-Collection_5th-sem-pyq-end-sem.pdf (pages 16-17)",
+    "credit": "Engineering College Library, Kazmin Ahmad",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem7/CHC4122_Process-Dynamics-and-Control/PYQs-and-Assignments/Sem-End_2023-24_CHC3150_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem7/CHC4122_Process-Dynamics-and-Control/PYQs-and-Assignments/Sem-End_2023-24_CHC3150_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Chemical-Engineering/Sem7/CHC4122_Process-Dynamics-and-Control/PYQs-and-Assignments/Sem-End_2023-24_CHC3150.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COE4310_Internet-Tools/PYQs-and-Assignments/Sem-End_2022-23.pdf",
+   "meta": {
+    "note": "Cut from Sem7-Papers-Collection_2022-23.pdf (pages 5-6)",
+    "credit": "Shashank",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COE4310_Internet-Tools/PYQs-and-Assignments/Sem-End_2022-23_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COE4310_Internet-Tools/PYQs-and-Assignments/Sem-End_2022-23_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COE4310_Internet-Tools/PYQs-and-Assignments/Sem-End_2022-23.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COE4310_Internet-Tools/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "meta": {
+    "note": "Cut from Sem7-Papers-Collection_2023-24.pdf (pages 5-6)",
+    "credit": "Shashank",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COE4310_Internet-Tools/PYQs-and-Assignments/Sem-End_2023-24_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COE4310_Internet-Tools/PYQs-and-Assignments/Sem-End_2023-24_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COE4310_Internet-Tools/PYQs-and-Assignments/Sem-End_2023-24.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COE4310_Internet-Tools/PYQs-and-Assignments/Sem-End_2024-25.pdf",
+   "meta": {
+    "note": "Cut from Sem7-Papers-Collection_2024-25.pdf (pages 5-6)",
+    "credit": "Shashank",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COE4310_Internet-Tools/PYQs-and-Assignments/Sem-End_2024-25_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COE4310_Internet-Tools/PYQs-and-Assignments/Sem-End_2024-25_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COE4310_Internet-Tools/PYQs-and-Assignments/Sem-End_2024-25.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COE4310_Internet-Tools/PYQs-and-Assignments/Sem-End_2025-26.pdf",
+   "meta": {
+    "note": "Cut from Sem7-Papers-Collection_2025-26.pdf (pages 5-6)",
+    "credit": "Shashank",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COE4310_Internet-Tools/PYQs-and-Assignments/Sem-End_2025-26_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COE4310_Internet-Tools/PYQs-and-Assignments/Sem-End_2025-26_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COE4310_Internet-Tools/PYQs-and-Assignments/Sem-End_2025-26.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COE4320_Image-Processing/PYQs-and-Assignments/Sem-End_2024-25.pdf",
+   "meta": {
+    "note": "Cut from Sem7-Papers-Collection_2024-25.pdf (pages 7-8)",
+    "credit": "Shashank",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COE4320_Image-Processing/PYQs-and-Assignments/Sem-End_2024-25_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COE4320_Image-Processing/PYQs-and-Assignments/Sem-End_2024-25_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COE4320_Image-Processing/PYQs-and-Assignments/Sem-End_2024-25.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COE4320_Image-Processing/PYQs-and-Assignments/Sem-End_2025-26.pdf",
+   "meta": {
+    "note": "Cut from Sem7-Papers-Collection_2025-26.pdf (pages 7-9)",
+    "aka": [
+     "Collection_all_Shashank/7th sem/COE4322 - Image Processing/Pyqs/PYQs.pdf",
+     "Collection_all_Shashank 2/7th sem/COE4322 - Image Processing/Slides/PYQ.pdf",
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COE4320_Image-Processing/PYQs-and-Assignments/Sem-End_2025-26_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COE4320_Image-Processing/PYQs-and-Assignments/Sem-End_2025-26_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COE4320_Image-Processing/PYQs-and-Assignments/Sem-End_2025-26.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COE4500_Multimedia-Technologies/PYQs-and-Assignments/Sem-End_2022-23.pdf",
+   "meta": {
+    "note": "Cut from Sem7-Papers-Collection_2022-23.pdf (pages 7-8)",
+    "credit": "Shashank",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COE4500_Multimedia-Technologies/PYQs-and-Assignments/Sem-End_2022-23_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COE4500_Multimedia-Technologies/PYQs-and-Assignments/Sem-End_2022-23_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COE4500_Multimedia-Technologies/PYQs-and-Assignments/Sem-End_2022-23.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COE4580_Cloud-Computing/PYQs-and-Assignments/Sem-End_2022-23.pdf",
+   "meta": {
+    "note": "Cut from Sem7-Papers-Collection_2022-23.pdf (pages 9-9)",
+    "credit": "Shashank",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COE4580_Cloud-Computing/PYQs-and-Assignments/Sem-End_2022-23_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COE4580_Cloud-Computing/PYQs-and-Assignments/Sem-End_2022-23_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COE4580_Cloud-Computing/PYQs-and-Assignments/Sem-End_2022-23.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COE4630-AIE4270_Data-Mining/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "meta": {
+    "note": "Cut from Sem7-Papers-Collection_2023-24.pdf (pages 9-11)",
+    "credit": "Shashank",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COE4630-AIE4270_Data-Mining/PYQs-and-Assignments/Sem-End_2023-24_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COE4630-AIE4270_Data-Mining/PYQs-and-Assignments/Sem-End_2023-24_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COE4630-AIE4270_Data-Mining/PYQs-and-Assignments/Sem-End_2023-24.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COE4630-AIE4270_Data-Mining/PYQs-and-Assignments/Sem-End_2024-25.pdf",
+   "meta": {
+    "note": "Cut from Sem7-Papers-Collection_2024-25.pdf (pages 9-11)",
+    "credit": "Shashank",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COE4630-AIE4270_Data-Mining/PYQs-and-Assignments/Sem-End_2024-25_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COE4630-AIE4270_Data-Mining/PYQs-and-Assignments/Sem-End_2024-25_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COE4630-AIE4270_Data-Mining/PYQs-and-Assignments/Sem-End_2024-25.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COE4630-AIE4270_Data-Mining/PYQs-and-Assignments/Sem-End_2025-26.pdf",
+   "meta": {
+    "note": "Cut from Sem7-Papers-Collection_2025-26.pdf (pages 10-13)",
+    "credit": "Shashank",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COE4630-AIE4270_Data-Mining/PYQs-and-Assignments/Sem-End_2025-26_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COE4630-AIE4270_Data-Mining/PYQs-and-Assignments/Sem-End_2025-26_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COE4630-AIE4270_Data-Mining/PYQs-and-Assignments/Sem-End_2025-26.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COE4640_Applied-Machine-Learning/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "meta": {
+    "note": "Cut from Sem7-Papers-Collection_2023-24.pdf (pages 12-12)",
+    "credit": "Shashank",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COE4640_Applied-Machine-Learning/PYQs-and-Assignments/Sem-End_2023-24_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COE4640_Applied-Machine-Learning/PYQs-and-Assignments/Sem-End_2023-24_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COE4640_Applied-Machine-Learning/PYQs-and-Assignments/Sem-End_2023-24.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COE4640_Applied-Machine-Learning/PYQs-and-Assignments/Sem-End_2024-25.pdf",
+   "meta": {
+    "note": "Cut from Sem7-Papers-Collection_2024-25.pdf (pages 12-13)",
+    "credit": "Shashank",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COE4640_Applied-Machine-Learning/PYQs-and-Assignments/Sem-End_2024-25_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COE4640_Applied-Machine-Learning/PYQs-and-Assignments/Sem-End_2024-25_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COE4640_Applied-Machine-Learning/PYQs-and-Assignments/Sem-End_2024-25.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COE4640_Applied-Machine-Learning/PYQs-and-Assignments/Sem-End_2025-26.pdf",
+   "meta": {
+    "note": "Cut from Sem7-Papers-Collection_2025-26.pdf (pages 14-16)",
+    "credit": "Shashank",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COE4640_Applied-Machine-Learning/PYQs-and-Assignments/Sem-End_2025-26_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COE4640_Applied-Machine-Learning/PYQs-and-Assignments/Sem-End_2025-26_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Electives/COE4640_Applied-Machine-Learning/PYQs-and-Assignments/Sem-End_2025-26.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/COC2032_Object-Oriented-Programming/PYQs-and-Assignments/Mid-Sem_2023-24_COC2030.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/COC2032_Object-Oriented-Programming/PYQs-and-Assignments/Mid-Sem_2023-24_COC2030_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/COC2032_Object-Oriented-Programming/PYQs-and-Assignments/Mid-Sem_2023-24_COC2030_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem3/COC2032_Object-Oriented-Programming/PYQs-and-Assignments/Mid-Sem_2023-24_COC2030.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AIC2042-COE4610_Principles-of-Machine-Learning/PYQs-and-Assignments/Sem-End_2019-20.pdf",
+   "meta": {
+    "note": "Cut from Sem7-Papers-Collection_2019-20.pdf (pages 10-13)",
+    "credit": "Engineering College Library, Shashank"
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AIC2042-COE4610_Principles-of-Machine-Learning/PYQs-and-Assignments/Sem-End_2019-20_CO461.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AIC2042-COE4610_Principles-of-Machine-Learning/PYQs-and-Assignments/Sem-End_2019-20.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AIC2042-COE4610_Principles-of-Machine-Learning/PYQs-and-Assignments/Sem-End_2022-23_2.pdf",
+   "meta": {
+    "note": "Cut from Sem7-Papers-Collection_2022-23.pdf (pages 10-12)",
+    "credit": "Shashank",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AIC2042-COE4610_Principles-of-Machine-Learning/PYQs-and-Assignments/Sem-End_2022-23_3.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AIC2042-COE4610_Principles-of-Machine-Learning/PYQs-and-Assignments/Sem-End_2022-23_3.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AIC2042-COE4610_Principles-of-Machine-Learning/PYQs-and-Assignments/Sem-End_2022-23_2.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2622_Numerical-Analysis-Transforms-Probability/PYQs-and-Assignments/Sem-End_2021-22.pdf",
+   "meta": {
+    "note": "Cut from Sem4-Papers-Collection_4th-sem-2022.pdf (pages 1-2)",
+    "credit": "Engineering College Library, Shashank"
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2622_Numerical-Analysis-Transforms-Probability/PYQs-and-Assignments/Sem-End_2021-22_AMS2620.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2622_Numerical-Analysis-Transforms-Probability/PYQs-and-Assignments/Sem-End_2021-22.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2622_Numerical-Analysis-Transforms-Probability/PYQs-and-Assignments/Sem-End_2022-23.pdf",
+   "meta": {
+    "note": "Cut from Sem4-Papers-Collection_4th-sem-2023.pdf (pages 1-2)",
+    "credit": "Engineering College Library, Shashank"
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2622_Numerical-Analysis-Transforms-Probability/PYQs-and-Assignments/Sem-End_2022-23_AMS2620.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2622_Numerical-Analysis-Transforms-Probability/PYQs-and-Assignments/Sem-End_2022-23.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2622_Numerical-Analysis-Transforms-Probability/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "meta": {
+    "note": "Cut from Sem4-Papers-Collection_4th-sem-2024.pdf (pages 1-2)",
+    "credit": "Engineering College Library, Shashank",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2622_Numerical-Analysis-Transforms-Probability/PYQs-and-Assignments/Sem-End_2023-24_AMS2620.pdf",
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2622_Numerical-Analysis-Transforms-Probability/PYQs-and-Assignments/Sem-End_2023-24_AMS2620_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2622_Numerical-Analysis-Transforms-Probability/PYQs-and-Assignments/Sem-End_2023-24_AMS2620_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2622_Numerical-Analysis-Transforms-Probability/PYQs-and-Assignments/Sem-End_2023-24.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2632_Discrete-Structures/PYQs-and-Assignments/Sem-End_2021-22.pdf",
+   "meta": {
+    "note": "Cut from Sem4-Papers-Collection_4th-sem-2022.pdf (pages 3-4)",
+    "credit": "Engineering College Library, Shashank"
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2632_Discrete-Structures/PYQs-and-Assignments/Sem-End_2021-22_AMS2630.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2632_Discrete-Structures/PYQs-and-Assignments/Sem-End_2021-22.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2632_Discrete-Structures/PYQs-and-Assignments/Sem-End_2022-23_Set-2.pdf",
+   "meta": {
+    "note": "Cut from Sem4-Papers-Collection_4th-sem-2023.pdf (pages 3-5)",
+    "credit": "Engineering College Library, Shashank",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2632_Discrete-Structures/PYQs-and-Assignments/Sem-End_2022-23_AMS2630_3.pdf",
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2632_Discrete-Structures/PYQs-and-Assignments/Sem-End_2022-23_AMS2630_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2632_Discrete-Structures/PYQs-and-Assignments/Sem-End_2022-23_AMS2630_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2632_Discrete-Structures/PYQs-and-Assignments/Sem-End_2022-23_Set-2.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2632_Discrete-Structures/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "meta": {
+    "note": "Cut from Sem4-Papers-Collection_4th-sem-2024.pdf (pages 3-5)",
+    "credit": "Engineering College Library, Shashank",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2632_Discrete-Structures/PYQs-and-Assignments/Sem-End_2023-24_AMS2630_2.pdf",
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2632_Discrete-Structures/PYQs-and-Assignments/Sem-End_2023-24_AMS2630_3.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2632_Discrete-Structures/PYQs-and-Assignments/Sem-End_2023-24_AMS2630_3.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/AMS2632_Discrete-Structures/PYQs-and-Assignments/Sem-End_2023-24.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/COC2082_Computer-Architecture/PYQs-and-Assignments/Sem-End_2021-22.pdf",
+   "meta": {
+    "note": "Cut from Sem4-Papers-Collection_4th-sem-2022.pdf (pages 5-6)",
+    "credit": "Engineering College Library, Shashank"
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/COC2082_Computer-Architecture/PYQs-and-Assignments/Sem-End_2021-22_COC2080.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/COC2082_Computer-Architecture/PYQs-and-Assignments/Sem-End_2021-22.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/COC2082_Computer-Architecture/PYQs-and-Assignments/Sem-End_2022-23.pdf",
+   "meta": {
+    "note": "Cut from Sem4-Papers-Collection_4th-sem-2023.pdf (pages 6-7)",
+    "credit": "Engineering College Library, Shashank"
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/COC2082_Computer-Architecture/PYQs-and-Assignments/Sem-End_2022-23_COC2080.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/COC2082_Computer-Architecture/PYQs-and-Assignments/Sem-End_2022-23.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/COC2082_Computer-Architecture/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "meta": {
+    "note": "Cut from Sem4-Papers-Collection_4th-sem-2024.pdf (pages 6-7)",
+    "credit": "Shashank",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/COC2082_Computer-Architecture/PYQs-and-Assignments/Sem-End_2023-24_COC2080_5.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/COC2082_Computer-Architecture/PYQs-and-Assignments/Sem-End_2023-24_COC2080_5.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/COC2082_Computer-Architecture/PYQs-and-Assignments/Sem-End_2023-24.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/COC2142-AIC2142_Design-and-Analysis-of-Algorithm/PYQs-and-Assignments/Sem-End_2021-22.pdf",
+   "meta": {
+    "note": "Cut from Sem4-Papers-Collection_4th-sem-2022.pdf (pages 9-10)",
+    "credit": "Engineering College Library, Shashank",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/COC2142-AIC2142_Design-and-Analysis-of-Algorithm/PYQs-and-Assignments/Sem-End_2021-22_COC2140.pdf",
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/COC2142-AIC2142_Design-and-Analysis-of-Algorithm/PYQs-and-Assignments/Sem-End_2021-22_COC2140_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/COC2142-AIC2142_Design-and-Analysis-of-Algorithm/PYQs-and-Assignments/Sem-End_2021-22_COC2140_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/COC2142-AIC2142_Design-and-Analysis-of-Algorithm/PYQs-and-Assignments/Sem-End_2021-22.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/COC2142-AIC2142_Design-and-Analysis-of-Algorithm/PYQs-and-Assignments/Sem-End_2022-23.pdf",
+   "meta": {
+    "note": "Cut from Sem4-Papers-Collection_4th-sem-2023.pdf (pages 10-12)",
+    "credit": "Engineering College Library, Shashank"
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/COC2142-AIC2142_Design-and-Analysis-of-Algorithm/PYQs-and-Assignments/Sem-End_2022-23_COC2140.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/COC2142-AIC2142_Design-and-Analysis-of-Algorithm/PYQs-and-Assignments/Sem-End_2022-23.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/COC2142-AIC2142_Design-and-Analysis-of-Algorithm/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "meta": {
+    "note": "Cut from Sem4-Papers-Collection_4th-sem-2024.pdf (pages 10-12)",
+    "credit": "Engineering College Library, Shashank",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/COC2142-AIC2142_Design-and-Analysis-of-Algorithm/PYQs-and-Assignments/Sem-End_2023-24_COC2140.pdf",
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/COC2142-AIC2142_Design-and-Analysis-of-Algorithm/PYQs-and-Assignments/Sem-End_2023-24_COC2140_3.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/COC2142-AIC2142_Design-and-Analysis-of-Algorithm/PYQs-and-Assignments/Sem-End_2023-24_COC2140_3.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem4/COC2142-AIC2142_Design-and-Analysis-of-Algorithm/PYQs-and-Assignments/Sem-End_2023-24.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/COC3162_Software-Engineering/PYQs-and-Assignments/Sem-End_2021-22.pdf",
+   "meta": {
+    "note": "Cut from Sem4-Papers-Collection_4th-sem-2022.pdf (pages 7-8)",
+    "credit": "Shashank",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/COC3162_Software-Engineering/PYQs-and-Assignments/Sem-End_2021-22_COC2090.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/COC3162_Software-Engineering/PYQs-and-Assignments/Sem-End_2021-22_COC2090.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/COC3162_Software-Engineering/PYQs-and-Assignments/Sem-End_2021-22.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/COC3162_Software-Engineering/PYQs-and-Assignments/Sem-End_2022-23.pdf",
+   "meta": {
+    "note": "Cut from Sem4-Papers-Collection_4th-sem-2023.pdf (pages 8-9)",
+    "credit": "Shashank",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/COC3162_Software-Engineering/PYQs-and-Assignments/Sem-End_2022-23_COC2090.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/COC3162_Software-Engineering/PYQs-and-Assignments/Sem-End_2022-23_COC2090.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/COC3162_Software-Engineering/PYQs-and-Assignments/Sem-End_2022-23.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/COC3162_Software-Engineering/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "meta": {
+    "note": "Cut from Sem4-Papers-Collection_4th-sem-2024.pdf (pages 8-9)",
+    "credit": "Shashank",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/COC3162_Software-Engineering/PYQs-and-Assignments/Sem-End_2023-24_COC2090.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/COC3162_Software-Engineering/PYQs-and-Assignments/Sem-End_2023-24_COC2090.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/COC3162_Software-Engineering/PYQs-and-Assignments/Sem-End_2023-24.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem6/AIC3172-COE4620_Natural-Language-Processing/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "meta": {
+    "note": "Cut from Sem7-Papers-Collection_2023-24.pdf (pages 7-8)",
+    "credit": "Shashank",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem6/AIC3172-COE4620_Natural-Language-Processing/PYQs-and-Assignments/Sem-End_2023-24_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem6/AIC3172-COE4620_Natural-Language-Processing/PYQs-and-Assignments/Sem-End_2023-24_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem6/AIC3172-COE4620_Natural-Language-Processing/PYQs-and-Assignments/Sem-End_2023-24.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem7/COC4010-AIE4010_Information-Security/PYQs-and-Assignments/Sem-End_2022-23.pdf",
+   "meta": {
+    "note": "Cut from Sem7-Papers-Collection_2022-23.pdf (pages 1-2)",
+    "credit": "Shashank",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem7/COC4010-AIE4010_Information-Security/PYQs-and-Assignments/Sem-End_2022-23_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem7/COC4010-AIE4010_Information-Security/PYQs-and-Assignments/Sem-End_2022-23_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem7/COC4010-AIE4010_Information-Security/PYQs-and-Assignments/Sem-End_2022-23.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem7/COC4010-AIE4010_Information-Security/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "meta": {
+    "note": "Cut from Sem7-Papers-Collection_2023-24.pdf (pages 1-2)",
+    "credit": "Shashank",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem7/COC4010-AIE4010_Information-Security/PYQs-and-Assignments/Sem-End_2023-24_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem7/COC4010-AIE4010_Information-Security/PYQs-and-Assignments/Sem-End_2023-24_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem7/COC4010-AIE4010_Information-Security/PYQs-and-Assignments/Sem-End_2023-24.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem7/COC4010-AIE4010_Information-Security/PYQs-and-Assignments/Sem-End_2024-25.pdf",
+   "meta": {
+    "note": "Cut from Sem7-Papers-Collection_2024-25.pdf (pages 1-2)",
+    "credit": "Shashank",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem7/COC4010-AIE4010_Information-Security/PYQs-and-Assignments/Sem-End_2024-25_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem7/COC4010-AIE4010_Information-Security/PYQs-and-Assignments/Sem-End_2024-25_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem7/COC4010-AIE4010_Information-Security/PYQs-and-Assignments/Sem-End_2024-25.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem7/COC4010-AIE4010_Information-Security/PYQs-and-Assignments/Sem-End_2025-26.pdf",
+   "meta": {
+    "note": "Cut from Sem7-Papers-Collection_2025-26.pdf (pages 1-2)",
+    "credit": "Shashank",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem7/COC4010-AIE4010_Information-Security/PYQs-and-Assignments/Sem-End_2025-26_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem7/COC4010-AIE4010_Information-Security/PYQs-and-Assignments/Sem-End_2025-26_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem7/COC4010-AIE4010_Information-Security/PYQs-and-Assignments/Sem-End_2025-26.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem7/COC4060_Compiler-Design/PYQs-and-Assignments/Sem-End_2022-23.pdf",
+   "meta": {
+    "note": "Cut from Sem7-Papers-Collection_2022-23.pdf (pages 3-4)",
+    "credit": "Shashank",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem7/COC4060_Compiler-Design/PYQs-and-Assignments/Sem-End_2022-23_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem7/COC4060_Compiler-Design/PYQs-and-Assignments/Sem-End_2022-23_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem7/COC4060_Compiler-Design/PYQs-and-Assignments/Sem-End_2022-23.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem7/COC4060_Compiler-Design/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "meta": {
+    "note": "Cut from Sem7-Papers-Collection_2023-24.pdf (pages 3-4)",
+    "credit": "Shashank",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem7/COC4060_Compiler-Design/PYQs-and-Assignments/Sem-End_2023-24_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem7/COC4060_Compiler-Design/PYQs-and-Assignments/Sem-End_2023-24_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem7/COC4060_Compiler-Design/PYQs-and-Assignments/Sem-End_2023-24.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem7/COC4060_Compiler-Design/PYQs-and-Assignments/Sem-End_2024-25.pdf",
+   "meta": {
+    "note": "Cut from Sem7-Papers-Collection_2024-25.pdf (pages 3-4)",
+    "credit": "Shashank",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem7/COC4060_Compiler-Design/PYQs-and-Assignments/Sem-End_2024-25_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem7/COC4060_Compiler-Design/PYQs-and-Assignments/Sem-End_2024-25_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem7/COC4060_Compiler-Design/PYQs-and-Assignments/Sem-End_2024-25.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem7/COC4060_Compiler-Design/PYQs-and-Assignments/Sem-End_2025-26.pdf",
+   "meta": {
+    "note": "Cut from Sem7-Papers-Collection_2025-26.pdf (pages 3-4)",
+    "credit": "Shashank",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem7/COC4060_Compiler-Design/PYQs-and-Assignments/Sem-End_2025-26_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem7/COC4060_Compiler-Design/PYQs-and-Assignments/Sem-End_2025-26_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem7/COC4060_Compiler-Design/PYQs-and-Assignments/Sem-End_2025-26.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/PYQs-and-Assignments/Mid-Sem_2021-22_MEH2450.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/PYQs-and-Assignments/Mid-Sem_2021-22.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/PYQs-and-Assignments/Mid-Sem_2021-22.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/PYQs-and-Assignments/Mid-Sem_2021-22_MEH2450.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/PYQs-and-Assignments/Mid-Sem_2022-23.pdf",
+   "meta": {
+    "note": "Cut from Sem5-Papers-Collection_PYQ-ECO-AND-MANAGEMENT.pdf (pages 1-1)",
+    "credit": "Sayyed Arib Hussain, Shashank",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/PYQs-and-Assignments/Mid-Sem_2022-23_MEH3450_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/PYQs-and-Assignments/Mid-Sem_2022-23_MEH3450_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/PYQs-and-Assignments/Mid-Sem_2022-23.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/PYQs-and-Assignments/Sem-End-Supplementary_2022-23_MEH3450.pdf",
+   "meta": {
+    "credit": "Shashank, Sayyed Arib Hussain",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/PYQs-and-Assignments/Mid-Sem_2022-23_Makeup.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/PYQs-and-Assignments/Mid-Sem_2022-23_Makeup.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/PYQs-and-Assignments/Sem-End-Supplementary_2022-23_MEH3450.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/PYQs-and-Assignments/Sem-End_2021-22.pdf",
+   "meta": {
+    "note": "Cut from Sem5-Papers-Collection_PYQ-ECO-AND-MANAGEMENT.pdf (pages 5-7)",
+    "credit": "Shashank",
+    "aka": [
+     "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/PYQs-and-Assignments/Sem-End_2021-22_MEH2450_2.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/PYQs-and-Assignments/Sem-End_2021-22_MEH2450_2.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/PYQs-and-Assignments/Sem-End_2021-22.pdf"
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-International-Studies/BA-International-Studies/_Curriculum/Official/BA_International-Studies_V-Semester_Syllabus.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-International-Studies/BA-International-Studies/_Curriculum/Official/BA_International-Studies_V-semester_Syllabus.pdf"
+    ]
+   }
+  },
+  {
+   "op": "remove",
+   "p": "Faculty-of-International-Studies/BA-International-Studies/_Curriculum/Official/BA_International-Studies_V-semester_Syllabus.pdf",
+   "reason": "duplicate",
+   "of": "Faculty-of-International-Studies/BA-International-Studies/_Curriculum/Official/BA_International-Studies_V-Semester_Syllabus.pdf"
+  }
+ ]
+}
