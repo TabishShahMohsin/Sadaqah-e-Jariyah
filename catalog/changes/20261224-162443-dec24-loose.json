@@ -1,0 +1,61 @@
+{
+ "id": "20261224-162443-dec24-loose",
+ "created": "2026-12-24T16:24:43+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "note": "Single files AMU students sent to the maintainer; most senders are Computer Engineering students at ZHCET (B.Tech, 2026-27, 5th semester), so CoE Sem 5 courses are likely, but go by the content. Files without an AMU course are review."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/COC3162_Software-Engineering/Unit-4/Lecture-Slides_Software-Configuration-Management.pdf",
+   "s": 302118,
+   "h": "4da2fa8861f710fbe4d18b5d12e32f855740e7e8be1856bf3100f79797f9e24e",
+   "t": 1798129483,
+   "meta": {
+    "author": "Sayyed Usman Ahmed"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/ELA3402_Communication-Systems/PYQs-and-Assignments/Mid-Sem-2_2026-27_ELA3400.pdf",
+   "s": 146345,
+   "h": "a697befce64dc671f2485dfd7017822d8081b64932a88613d68ad369e07322ca",
+   "t": 1798129483,
+   "meta": {
+    "year": "2026-27"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Shared-Courses/MEH3452-MEH2452_Engineering-Economy-and-Management/PYQs-and-Assignments/Mid-Sem-2_2026-27.pdf",
+   "s": 2640298,
+   "h": "47d138480c15c60ee3aa92b6e4d8c32c6939354deb952d3d3f7cfa9847679ae0",
+   "t": 1798129483,
+   "meta": {
+    "year": "2026-27"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem5/COC3162_Software-Engineering/PYQs-and-Assignments/Mid-Sem-2_2026-27_2.pdf",
+   "s": 207804,
+   "h": "83b7ea6f50170ceef548da2468073b6db7828a8e737439352110d7a68a5bbae5",
+   "t": 1798129483,
+   "meta": {
+    "year": "2026-27"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Engineering-and-Technology/BTech-and-BE/Computer-Engineering/Sem6/HM-Elective_Humanities-Elective/Unit-1/01_Fundamentals-of.pdf",
+   "meta": {
+    "aka": [
+     "Lecture-1 (1).pdf"
+    ]
+   }
+  }
+ ]
+}

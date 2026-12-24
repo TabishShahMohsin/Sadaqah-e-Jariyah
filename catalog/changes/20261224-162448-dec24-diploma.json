@@ -1,0 +1,310 @@
+{
+ "id": "20261224-162448-dec24-diploma",
+ "created": "2026-12-24T16:24:48+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "note": "Shared by a Diploma in Computer Engineering student (2nd year, University Polytechnic (Boys), AMU). Courses are in Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering and Diploma/Shared-Courses (semesters 1 to 4 most likely: Programming in C, Data Structures, Electronics, Applied Physics, Applied Chemistry). Older codes start with B. Place in today's diploma course that teaches the topic.",
+  "new_courses": [
+   "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem1/PCO101C_Fundamentals-of-Computers-and-IT",
+   "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem3/PCO302C_Programming-in-Java"
+  ]
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem3/PCO301C_Programming-in-C/Complete-Notes/Lecture-Slides_Structures.pdf",
+   "s": 364668,
+   "h": "3045d6049c1a3aa2cc2d51b09b97df1e7a6bdd3e9e12770d12da0969a12b7342",
+   "t": 1798129488,
+   "meta": {
+    "author": "ARSHAD"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Shared-Courses/PAP201S_Applied-Physics/Unit-3/Class-Notes_Alternating-Current.pdf",
+   "s": 5175879,
+   "h": "9c4a828e2c3e4989b5ef3288f5802ae9258846c3a1ec52dca54de88fa6c65b98",
+   "t": 1798129488
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Electronics-Communication-Engineering/Sem2/PEL201C_Digital-Electronics-I/Unit-1/Class-Notes_Basic-Logic-Gates_2025-26.pdf",
+   "s": 134818,
+   "h": "11995b87db0fd91c86c5e14eac711b796ebaaba2c8968b85f33629231dfb0038",
+   "t": 1798129488,
+   "meta": {
+    "year": "2025-26"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Shared-Courses/PAP201S_Applied-Physics/Unit-2/Class-Notes_Capacitor.pdf",
+   "s": 111526,
+   "h": "4246c0588e13b4dd79e31e13bae395c4dc6f080c28014cba0d26aa3e9b3f4f34",
+   "t": 1798129488,
+   "meta": {
+    "author": "AAKASH P"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Shared-Courses/PAP201S_Applied-Physics/Unit-3/Class-Notes_Refraction-at-Convex-Spherical-Surface.pdf",
+   "s": 4546253,
+   "h": "433d99ba2b708b65f276f5e9e096510f68a2e27b4cea6aca5fdd0c0da9c52ecb",
+   "t": 1798129488
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem3/PCO301C_Programming-in-C/Unit-3/Lecture-Slides_Functions-in-C.pdf",
+   "s": 452157,
+   "h": "256935404e41d4a586932f49c32c14909f223380ad6126aea18509917a59ab8e",
+   "t": 1798129488
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem3/PCO301C_Programming-in-C/Unit-2/Lecture-10_Type-Conversion-in-C.pdf",
+   "s": 460439,
+   "h": "c7e3557b2d3e1a568aea7dfc76962d46fde6e8f9c001c80308c19234579b9fd6",
+   "t": 1798129488
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Electronics-Communication-Engineering/Sem4/PEL401C_Electronic-Devices-and-Circuits-II/Unit-2/Lecture-Slides_Introduction-to-BJT.pdf",
+   "s": 196903,
+   "h": "64e90d39d039bdddb7d5fe941de7d55d2a3269b9ed8d0a53359b34c3984ac6f3",
+   "t": 1798129488
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Electronics-Communication-Engineering/Sem4/PEL401C_Electronic-Devices-and-Circuits-II/Unit-2/Lecture-Slides_Construction-of-BJT.pdf",
+   "s": 182676,
+   "h": "4bd7620158091bc43741bfcab753fabeee694f9a56271f67bcf8f524daacc1fb",
+   "t": 1798129488
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem3/PCO301C_Programming-in-C/Unit-3/Lecture-13_Arrays-in-C.pdf",
+   "s": 538846,
+   "h": "5dbe9fc6c1e24a3cb3e1d342811c942b56d764360490610056a344547a93751b",
+   "t": 1798129488
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem4/PCO401C_Data-Structure-and-Algorithms/Unit-2/Lecture-Slides_Linked-Lists.pdf",
+   "s": 1486332,
+   "h": "25875b56cac4f3118a71ce70cee5f835612c54a6986b0d786c01776710ac5e28",
+   "t": 1798129488,
+   "meta": {
+    "professor": "Omerah Yousuf"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem3/PCO301C_Programming-in-C/Unit-4/Lecture-Slides_Matrix-Multiplication.pdf",
+   "s": 97601,
+   "h": "f6ef525a890b8389b1f45c233f63697c9bcbae1fd48d038ee73cc380bd84f360",
+   "t": 1798129488,
+   "meta": {
+    "professor": "Omerah Yousuf"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem3/PCO301C_Programming-in-C/Unit-4/Lecture-Slides_Pointers-in-C.pdf",
+   "s": 287248,
+   "h": "6d3257f04fc257c2a0a2ad4df265216c104a0d439da3f2ea3f07fc1817339611",
+   "t": 1798129488,
+   "meta": {
+    "author": "Arshad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem4/PCO401C_Data-Structure-and-Algorithms/Unit-1/Lecture-Slides_Searching.pdf",
+   "s": 504267,
+   "h": "157ac13cace388248d08192476c942c76a8fbb811cb320578b56f30b65bf10e7",
+   "t": 1798129488
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem4/PCO401C_Data-Structure-and-Algorithms/Unit-3/Lecture-Slides_Stack-Using-Array-and-Expression-Evaluation.pdf",
+   "s": 596857,
+   "h": "5469ad3a5a93b3299cf4ca4f13e70f659d90d736ff6701650033d88139614598",
+   "t": 1798129488
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem4/PCO401C_Data-Structure-and-Algorithms/Unit-1/Lecture-Slides_Union-in-C.pdf",
+   "s": 152106,
+   "h": "fb9966e5910d16c07d9cecfe0c5b7b9af6c8d3720d26649dc8c8549257503a00",
+   "t": 1798129488,
+   "meta": {
+    "professor": "Omerah Yousuf"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem4/PCO401C_Data-Structure-and-Algorithms/Unit-4/Lecture-Slides_Unit-4_Trees-and-Graphs.pdf",
+   "s": 2047605,
+   "h": "bab978bf5ab771b1f156abbe870d9762b7a3592fbf6c68f6662dd325a74dfa3d",
+   "t": 1798129488,
+   "meta": {
+    "professor": "Jahangir Alam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem3/PCO302C_Programming-in-Java/Unit-1/Lecture-Slides_Unit-1_Syntax-and-Semantic-Errors-in-Java.pdf",
+   "s": 1779438,
+   "h": "795ac07ca70bcdd34c50ef83baba9f18522c5316e84abdddc688b2861e7bff9e",
+   "t": 1798129488
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem3/PCO302C_Programming-in-Java/Unit-2/Lecture-Slides_Unit-2_Control-Statements.pdf",
+   "s": 1544665,
+   "h": "19731bddbdc755dcb3ae1e1324d6e384f18b7dafa856a6f0a46177a9a435e1dc",
+   "t": 1798129488
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem3/PCO302C_Programming-in-Java/Unit-2/Lecture-Slides_Unit-2_Classes-and-Objects.pdf",
+   "s": 1535471,
+   "h": "1c1b890701a6acb25aa21bad673f9629674f6a779319fc3bbb3b2513f5feb7df",
+   "t": 1798129488
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem3/PCO302C_Programming-in-Java/Unit-3/Lecture-Slides_Unit-3_OOPS-Features-in-Java.pdf",
+   "s": 1934664,
+   "h": "e235c763314415c7ec7a4372f812cce53ae5cdbde0ea1f1ce12dcfefee90cde7",
+   "t": 1798129488
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem1/PCO101C_Fundamentals-of-Computers-and-IT/Unit-3/Lecture-Slides_Unit-3_Introduction-to-IT.pdf",
+   "s": 1206245,
+   "h": "cce6ef52cafde431adc1459ca20d95229ba149b6381f2daae006cbc71864cbb9",
+   "t": 1798129488,
+   "meta": {
+    "professor": "Amrah Maryam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem3/PCO302C_Fundamental-of-Microprocessor/Unit-1/Lecture-Slides_Introduction-to-Intel-8085_Part-1.pdf",
+   "s": 1419782,
+   "h": "184bbea8732b05c89b566b0b96edf21b097c21189029db561f20658017be04ee",
+   "t": 1798129488,
+   "meta": {
+    "professor": "Al Hamd Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem3/PCO302C_Fundamental-of-Microprocessor/Unit-1/Lecture-Slides_Introduction-to-Intel-8085_Part-2.pdf",
+   "s": 1847891,
+   "h": "7445aefab4ccb9e0b68240c68da393347dcb503f5d578a4f2c56f65a716dc009",
+   "t": 1798129488,
+   "meta": {
+    "professor": "Al Hamd Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem3/PCO302C_Fundamental-of-Microprocessor/Unit-1/Lecture-Slides_Introduction-to-Intel-8085.pdf",
+   "s": 2440615,
+   "h": "9bfaaacaadfcdfd85de45dfcf7a51c5150508958f486e5319a75a3b804cf7038",
+   "t": 1798129488,
+   "meta": {
+    "professor": "Al Hamd Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Womens-Computer-Engineering/Sem3/WCO301C_Algorithms-and-Data-Structures/Unit-2/Lecture-Slides_Searching-Sorting-and-Linked-Lists_2025-26.pdf",
+   "s": 2609693,
+   "h": "6cf0d096d5ed224f409373ce188009756921dbfaef0ddf9ab1f85dbec8b7e502",
+   "t": 1798129488,
+   "meta": {
+    "professor": "Jahangir Alam"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Electronics-Communication-Engineering/Sem1/PEL101C_Electronic-Devices-and-Circuits-i/Unit-3/Lecture-Slides_Bridge-Rectifier.pdf",
+   "s": 410380,
+   "h": "572f8ee9abf26ac489a6cf7d6266ac7eeed9c7c471fe20049fab99aaac9a5a5a",
+   "t": 1798129488
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Electronics-Communication-Engineering/Sem1/PEL101C_Electronic-Devices-and-Circuits-i/Unit-3/Lecture-Slides_Rectifiers.pdf",
+   "s": 764080,
+   "h": "9d8d0b8cdfc1b7abfc889cfaba7613faeaa534ddccabac329c2e0261e8920bb1",
+   "t": 1798129488
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem4/PCO401C_Data-Structure-and-Algorithms/Unit-3/Lecture-Slides_Stacks-Queues-and-Recursion_2025-26.pdf",
+   "s": 962737,
+   "h": "56a1307f544408f80dca031d4b6f9e60c35d6ee969ba8c6badc94aa264ff9170",
+   "t": 1798129488,
+   "meta": {
+    "professor": "Jahangir Alam",
+    "year": "2025-26"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Shared-Courses/PAC101S_Applied-Chemistry/Unit-3/Class-Notes_Unit-3_Alloys-Part-B.pdf",
+   "s": 112120,
+   "h": "09838e61816d21ba8357f39e09b17762b94cf0835ce08047c32b0476a834507f",
+   "t": 1798129488
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Shared-Courses/PAP101S_Applied-Physics/Unit-1/Class-Notes_Unit-1_Rotational-Kinetic-Energy-and-Moment-of-Inertia_2024-25.pdf",
+   "s": 901812,
+   "h": "6757ab36038afc72135eb3810c4897b7de91a247be036751e930a560d7598b62",
+   "t": 1798129488,
+   "meta": {
+    "year": "2024-25"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Shared-Courses/PAP101S_Applied-Physics/Unit-1/Class-Notes_Rigid-Body-and-Centre-of-Mass.pdf",
+   "s": 1526293,
+   "h": "2675b6cfe257fe05a6ce270d74371de52fbfd108a95f2fdb5e2f167044cf3f9a",
+   "t": 1798129488
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem3/PCO301C_Programming-in-C/Unit-4/Lecture-Slides_Recursion-in-C.pdf",
+   "s": 308862,
+   "h": "5a93e397a6b651f8f34d0400797d9275faef6fabd6102f8664556ecdb070a27f",
+   "t": 1798129488,
+   "meta": {
+    "professor": "Omerah Yousuf"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem3/PCO301C_Programming-in-C/Unit-3/Lecture-Slides_Scope-and-Lifetime-of-Variables-in-C.pdf",
+   "s": 435241,
+   "h": "97d8f34bfcbb36d34869caf9d28e55a83b82888a6c1f0022673828bd3ec0a878",
+   "t": 1798129488
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Computer-Science-Engineering/Sem3/PCO301C_Programming-in-C/Unit-3/Lecture-Slides_Strings-in-C.pdf",
+   "s": 858026,
+   "h": "8b0529b14ea7c643309a2b710f96a62eca407b3907aeed40a7de0014e4d08b31",
+   "t": 1798129488
+  }
+ ]
+}

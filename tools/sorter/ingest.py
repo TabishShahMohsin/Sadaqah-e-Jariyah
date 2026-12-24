@@ -141,7 +141,7 @@ def unpack(items, workdir, depth=0):
 FONTS_CONF = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fonts.conf")
 
 
-def soffice(src, fmt, outdir, timeout=240):
+def soffice(src, fmt, outdir, timeout=int(os.environ.get("SEJ_SOFFICE_TIMEOUT", 240))):
     """LibreOffice headless conversion with a throwaway profile (safe to run in parallel)."""
     with tempfile.TemporaryDirectory() as prof:
         cmd = ["soffice", f"-env:UserInstallation=file://{prof}", "--headless", "--norestore", "--convert-to", fmt, "--outdir", outdir, src]

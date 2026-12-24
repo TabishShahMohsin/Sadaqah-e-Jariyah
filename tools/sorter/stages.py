@@ -72,6 +72,7 @@ def prepare(items, work, rules, budget, log=print, save=None):
             continue
         if out_of_time():
             return False
+        checkpoint()                            # a slow conversion must not cost the ones before it
         sub = [it]
         ingest.convert(sub, work, rules)
         for extra in sub[1:]:                   # a workbook split into sheets

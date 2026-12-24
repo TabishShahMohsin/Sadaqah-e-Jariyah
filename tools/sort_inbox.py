@@ -37,7 +37,7 @@ sys.path.insert(0, HERE)
 import rules  # noqa: E402
 import scrub  # noqa: E402
 import sej  # noqa: E402
-from sorter import agent, courses, decide, dedup, ingest, newcourse, pipeline, report, stages, util  # noqa: E402
+from sorter import agent, courses, decide, dedup, ingest, known, newcourse, pipeline, report, stages, util  # noqa: E402
 
 WORK = os.path.join(REPO, ".sej-cache", "sort")
 KEEP = os.path.join(REPO, ".sej-cache", "inbox-merged-originals")
@@ -166,6 +166,9 @@ def cmd_prepare(a):
                 "permission": a.permission, "submission": sub, "items": items}
         print(f"{slug}: {len(items)} files collected")
     meta["prepared"] = False
+    if not all(it.get("prep_known") or it.get("outcome") for it in items):
+        known.settle(items, REPO, sej.load_state())
+        stages.save_json(ip, meta, REPO)
     done = stages.prepare(items, work, rules, a.budget, save=lambda: stages.save_json(ip, meta, REPO))
     meta["prepared"] = done
     stages.save_json(ip, meta, REPO)
@@ -188,7 +191,7 @@ def cmd_decide(a):
         if not it.get("outcome") and it.get("ext") == "csv" and len(re.sub(r'[\s,;"]', "", (it.get("info") or {}).get("text", ""))) < 5:
             it["outcome"] = {"action": "ignored", "reason": "empty sheet (no data)", "auto": True}
     dedup.exact(items, archive)
-    page_dupes(items, state, print)
+    page_dupes(items, state, print, work)
     dedup.batch_lookalikes(items)
     note = meta.get("note") or ""
     if meta.get("credit"):
@@ -234,7 +237,44 @@ def cmd_decide(a):
     print(f"Read {os.path.relpath(os.path.join(work, 'report.md'), REPO)}; then: python3 tools/sort_inbox.py apply {a.name}")
 
 
-def page_dupes(items, state, log):
+def upload_fingerprints(items, work, log, budget=140):
+    """Page fingerprints of the upload's files, several at a time and kept in the work folder: a run that is cut short
+    goes on where it stopped."""
+    import pagehash
+    from concurrent.futures import ProcessPoolExecutor, as_completed
+    path = os.path.join(work, "pagehash.json")
+    try:
+        with open(path, encoding="utf-8") as fh:
+            have = json.load(fh)
+    except (OSError, ValueError):
+        have = {}
+    todo = {it["sha"]: it["path"] for it in items if not it.get("outcome") and it.get("path") and it.get("sha") and it["sha"] not in have
+            and util.ext_of(it["path"]) in pagehash.KINDS}
+    if not todo:
+        return have
+    t0 = time.time()
+
+    def save():
+        with open(path + ".tmp", "w", encoding="utf-8") as fh:
+            json.dump(have, fh)
+        os.replace(path + ".tmp", path)
+    order = sorted(todo, key=lambda h: os.path.getsize(todo[h]))
+    with ProcessPoolExecutor(max(1, min(4, os.cpu_count() or 1))) as pool:
+        for k in range(0, len(order), 24):
+            if time.time() - t0 > budget:
+                save()
+                sys.exit(f"  page fingerprints: {len(order) - k} files to go; run decide again to continue")
+            futs = {pool.submit(pagehash.fingerprint, todo[h]): h for h in order[k:k + 24]}
+            for f in as_completed(futs):
+                try:
+                    have[futs[f]] = f.result()
+                except Exception:  # noqa: BLE001 — a file that can't be read has no fingerprint
+                    have[futs[f]] = None
+            save()
+    return have
+
+
+def page_dupes(items, state, log, work=None):
     """Page by page against the whole archive (tools/pagehash.py fingerprints): the same document with other metadata
     (saved again by WhatsApp, Classroom, Drive…) is credited to the archive's copy; one that shares pages is a hint."""
     import dupes
@@ -242,12 +282,13 @@ def page_dupes(items, state, log):
     ix = dupes.Index(state)
     if not ix.pages:
         return
+    prints = upload_fingerprints(items, work, log) if work else {}
     same = hints = 0
     for it in items:
         if it.get("outcome") or not it.get("path") or util.ext_of(it["path"]) not in pagehash.KINDS:
             continue
         try:
-            fp = pagehash.fingerprint(it["path"])
+            fp = prints[it["sha"]] if it.get("sha") in prints else pagehash.fingerprint(it["path"])
         except Exception:  # noqa: BLE001
             fp = None
         if not fp or not fp.get("pg"):
@@ -286,7 +327,7 @@ def recheck(items, state, archive, permission):
         o = it.get("outcome") or {}
         if o.get("action") == "place":
             folder, _, name = o["path"].rpartition("/")
-            err = rules.check_destination(folder, name, o.get("convert_to") or it["ext"], archive.known, new) or rules.check_format(folder, name)
+            err = rules.check_destination(folder, name, "pdf" if o.get("pages") else o.get("convert_to") or it["ext"], archive.known, new) or rules.check_format(folder, name)
             if err:
                 bad.append(f"{it['src']} → {o['path']}: {err}")
             elif o["path"] in state:
