@@ -1,0 +1,34 @@
+{
+ "id": "20261224-180141-amu-jarahat-rest",
+ "created": "2026-12-24T18:01:41+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "note": "Study material that teachers of the Department of Jarahat, AMU, posted on their faculty profiles on amu.ac.in. File names are the labels the site shows; they are the teachers' own and can be trusted: when the pages cannot be read (handwritten, Urdu/Hindi/Arabic or image-only scans), place by the label and what you see in the page images, else Complete-Notes, instead of sending it to review. Older course codes are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: BUMS Bachelor of Unani Medicine and Surgery (Ajmal Khan Tibbiya College) (programme id bums, folder Faculty-of-Unani-Medicine/BUMS, 4 semesters). This is a department of Ajmal Khan Tibbiya College (Faculty of Unani Medicine). The site has the BUMS programme (Faculty-of-Unani-Medicine/BUMS/Prof-1 ... Prof-4), one course per subject: put a file in the course of its subject (the topic decides, also when the label names an older paper), in Complete-Notes unless a unit is clear. Material that is only for M.D./M.S. (Unani) students goes to the same subject's BUMS course when it teaches that subject. Published papers, case reports, theses and the teacher's own research are rejected; marks, attendance, rosters, duty lists, timetables and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Unani-Medicine/BUMS/Prof-4/BU411-BU412_Ilmul-Jarahat-Surgery/Complete-Notes/Lecture-Slides_Management-of-Breast-Carcinoma.pdf",
+   "s": 3047502,
+   "h": "d054437c9bcb9886d595f6d30d7d343d1e8b3313e8206c499282c5ddc892800d",
+   "t": 1798135301,
+   "meta": {
+    "professor": "Iram Naseer",
+    "credit": "Dr. Rahida Hilal"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Unani-Medicine/BUMS/Prof-4/BU411-BU412_Ilmul-Jarahat-Surgery/Complete-Notes/Lecture-Slides_Upper-Gastrointestinal-Endoscopy.pdf",
+   "s": 3033308,
+   "h": "e679c27fc77f1b6e5a75fd43c62211cdf5d9729db5bd9726f71a6ac313b21d80",
+   "t": 1798135301,
+   "meta": {
+    "professor": "Rahida Hilal",
+    "credit": "Dr. Rahida Hilal"
+   }
+  }
+ ]
+}

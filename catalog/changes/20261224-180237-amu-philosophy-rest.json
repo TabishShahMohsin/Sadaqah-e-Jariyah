@@ -1,0 +1,995 @@
+{
+ "id": "20261224-180237-amu-philosophy-rest",
+ "created": "2026-12-24T18:02:37+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "note": "Study material that teachers of the Department of Philosophy, AMU, posted on their faculty profiles on amu.ac.in. File names are the labels the site shows; they are the teachers' own and can be trusted: when the pages cannot be read (handwritten, Urdu/Hindi/Arabic or image-only scans), place by the label and what you see in the page images, else Complete-Notes, instead of sending it to review. Older course codes are listed as older codes of today's courses: find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside competitions are rejected. THIS DEPARTMENT'S PROGRAMMES ON THE SITE: M.A. Philosophy (programme id ma-philosophy, folder Faculty-of-Arts/MA-Philosophy, 2 semesters); B.A. (Hons.) Philosophy (programme id ba-philosophy, folder Faculty-of-Arts/BA-Philosophy, 8 semesters). Only today's schemes are on the site. Most files predate today's schemes. Old three-year B.A. (CBCS, semesters I-VI, codes like ECB-101 or SWB-151) material goes to today's four-year B.A. (Hons.) course that teaches the same topic. Old two-year M.A. material goes to today's M.A. course that teaches the topic, else the 4th-year (Sem7 or Sem8) B.A. (Hons.) course that does, else the B.A. course that does (say in the reason which old course it was). B.Ed., M.Ed., B.P.Ed., M.P.Ed., B.Lib.I.Sc., M.Lib.I.Sc. and MSW material goes to that programme's course. Rules for this collection: a file whose name or header says M.Sc./MSc/M.A./M.Com/MBA/M.Phil goes to the postgraduate programme above (never an undergraduate course); B.Sc./BSc/B.A./B.Com/BBA/UG goes to the undergraduate one (never a postgraduate course). Most files predate today's schemes: old B.Sc. was three years (semesters I-VI, CBCS) and old M.Sc. four semesters; place such a file in today's course that teaches the same topic (match the topic and unit, not the old semester number) and say which old course it was in the reason. If no current course covers the topic, or the level (UG/PG) is unclear, decide review. Published papers, book chapters, theses and the teacher's own research are rejected; marks, attendance and lists of students are rejected."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/BA-Philosophy/Sem1/PYBAMJ1002_Epistemology/Unit-1/Lecture-Slides_Introducing-Epistemology.pdf",
+   "s": 1689036,
+   "h": "2d3ac16c0d66846900e3a6a926af4809e1ed561c637e7d50d312024ce5c49bc2",
+   "t": 1798135357,
+   "meta": {
+    "professor": "Abdul Shakil",
+    "credit": "Dr. Abdul Shakil"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/BA-Philosophy/Electives/PYBAMO5006_Selections-from-Tagores-Nationalism/Books-and-Resources/Tagore_Nationalism_Full-Text.pdf",
+   "s": 561826,
+   "h": "6ef280dce4bc99315ac5d8980e6efe759b4b0a57be971ac0f72bc87ffd39d7ca",
+   "t": 1798135357,
+   "meta": {
+    "professor": "Abdul Shakil",
+    "credit": "Dr. Abdul Shakil"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/BA-Philosophy/Sem8/PYBAMJ8101_Contemporary-Indian-Philosophy/Unit-1/Lecture-Slides_MN-Roy-Radical-Humanism.pdf",
+   "s": 160991,
+   "h": "4f80c3626200a107809ec8c5a7362252b03c2e6c779d577a953b1d8ea7505bc6",
+   "t": 1798135357,
+   "meta": {
+    "professor": "Abdul Shakil",
+    "credit": "Dr. Abdul Shakil"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/BA-Philosophy/Sem6/PYBAMJ6003_Comparative-Religion/Unit-2/Z_Assignment-1_Comparative-Religion_Universal-Religion-Vivekananda.pdf",
+   "s": 79586,
+   "h": "6e2d9fc5b513f33af4e8c1ebf6c774ce98a604982e04ad47b24c9a3e8d24ed36",
+   "t": 1798135357,
+   "meta": {
+    "professor": "Bodhendra Kumar",
+    "credit": "Dr. Bodhendra Kumar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/BA-Philosophy/Sem2/PYBAMJ2002_Political-Philosophy/Unit-2/Notes_State-and-Government.pdf",
+   "s": 242539,
+   "h": "46f8c7fd1f6e628f43fd83277d5a04b65a227eca0909d662d3a209068539d862",
+   "t": 1798135357,
+   "meta": {
+    "professor": "Bodhendra Kumar",
+    "credit": "Dr. Bodhendra Kumar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/BA-Philosophy/Sem2/PYBAMJ2002_Political-Philosophy/Unit-4/Notes_Liberty-Equality-and-Justice.pdf",
+   "s": 243091,
+   "h": "fc550fa24a67645b2ec30b690e129fccf23ddbc95d876742a6aa914d9530d7c2",
+   "t": 1798135357,
+   "meta": {
+    "professor": "Bodhendra Kumar",
+    "credit": "Dr. Bodhendra Kumar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/BA-Philosophy/Sem2/PYBAMJ2002_Political-Philosophy/Unit-1/Lecture-Slides_Platos-Ideal-State.pdf",
+   "s": 160060,
+   "h": "23889e4219c73d082b44e034533b8c63a2aaebe8e6e3312129b80fe4bff1e2b0",
+   "t": 1798135357,
+   "meta": {
+    "professor": "Bodhendra Kumar",
+    "credit": "Dr. Bodhendra Kumar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/BA-Philosophy/Sem2/PYBAMJ2002_Political-Philosophy/Unit-1/Notes_Unit-1_Theory-of-Divine-Origin-of-State.pdf",
+   "s": 138329,
+   "h": "3d22464922e03fec70a5dfcce9807dbfdd9790206980f9f7a2e7b3eb46375848",
+   "t": 1798135357,
+   "meta": {
+    "professor": "Bodhendra Kumar",
+    "credit": "Dr. Bodhendra Kumar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/BA-Philosophy/Sem2/PYBAMJ2002_Political-Philosophy/Complete-Notes/Class-Notes_Classless-Society_PYB-452.pdf",
+   "s": 260749,
+   "h": "9f7dc37b70bdc7cefa1ee43fadfd6ab2a805a56cbfee8d3e799059a23c62077f",
+   "t": 1798135357,
+   "meta": {
+    "professor": "Bodhendra Kumar",
+    "credit": "Dr. Bodhendra Kumar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/BA-Philosophy/Sem6/PYBAMJ6003_Comparative-Religion/Unit-3/Class-Notes_Personal-God_PYB-651.pdf",
+   "s": 160934,
+   "h": "96b63ac94b47a0a86ce7bb2d5a34b94c8a4862ea9b5809045efff5e3442dabbe",
+   "t": 1798135357,
+   "meta": {
+    "professor": "Bodhendra Kumar",
+    "credit": "Dr. Bodhendra Kumar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/BA-Philosophy/Sem6/PYBAMJ6003_Comparative-Religion/Unit-3/Class-Notes_God-in-Islam_PYB-651.pdf",
+   "s": 114550,
+   "h": "76d2c4d1e34e24dc64ec232a3cc39b314a50a6afec4de7c23b809de64f9d0c44",
+   "t": 1798135357,
+   "meta": {
+    "professor": "Bodhendra Kumar",
+    "credit": "Dr. Bodhendra Kumar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/BA-Philosophy/Sem8/PYBAMJ8105_Applied-Ethics/Unit-4/Class-Notes_Business-Ethics.pdf",
+   "s": 3543125,
+   "h": "5666725493ccfe2712fdf9aa85066b435bf307c43819b0d7ac35769b3b398515",
+   "t": 1798135357,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Department of Philosophy)",
+    "professor": "Bodhendra Kumar",
+    "credit": "Dr. Bodhendra Kumar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/BA-Philosophy/Sem8/PYBAMJ8105_Applied-Ethics/Unit-3/Class-Notes_Environmental-Ethics.pdf",
+   "s": 4221882,
+   "h": "d6a36c9b44ac9f796d8cb5ba14d19be237a1f8f9ad0697ddd78329ccbb2385df",
+   "t": 1798135357,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Department of Philosophy)",
+    "professor": "Bodhendra Kumar",
+    "credit": "Dr. Bodhendra Kumar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/BA-Philosophy/Sem8/PYBAMJ8105_Applied-Ethics/Unit-4/Class-Notes_Media-Ethics.pdf",
+   "s": 2515492,
+   "h": "cee371d490a88590452734e5af5dfe72e2a38d5dc3753f4503e1c2a8f8cf3f16",
+   "t": 1798135357,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Department of Philosophy)",
+    "professor": "Bodhendra Kumar",
+    "credit": "Dr. Bodhendra Kumar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/BA-Philosophy/Sem8/PYBAMJ8105_Applied-Ethics/Unit-2/Class-Notes_War-Ethics.pdf",
+   "s": 3080521,
+   "h": "8a33f0ebcd273e3a539e5c2037f28fa5d41443a79fc625f6f13478670151ce1c",
+   "t": 1798135357,
+   "meta": {
+    "source": "amu.ac.in faculty profile (Department of Philosophy)",
+    "professor": "Bodhendra Kumar",
+    "credit": "Dr. Bodhendra Kumar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/BA-Philosophy/Sem7/PYBAMJ7108_Buddhism/Unit-2/Notes_Unit-2_Shunyavada.pdf",
+   "s": 167760,
+   "h": "43e0f9e3faec15f6153ea652bb51a34fba2c03ab14410d05b7c82d3b197680a6",
+   "t": 1798135357,
+   "meta": {
+    "professor": "Bodhendra Kumar",
+    "credit": "Dr. Bodhendra Kumar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/BA-Philosophy/Sem2/PYBAMJ2002_Political-Philosophy/Unit-1/Unit-1_Notes_Theory-of-Divine-Origin-of-State.pdf",
+   "s": 138301,
+   "h": "d5df359b4e002ef7e403c6e3f8d3e139d25ca3c11aa8f87403959a5eaaddf963",
+   "t": 1798135357,
+   "meta": {
+    "professor": "Bodhendra Kumar",
+    "credit": "Dr. Bodhendra Kumar"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/BA-Philosophy/Electives/PYBAMO6005_Reading-Iqbals-Reconstruction-of-Religious-Thought-in-Islam/Unit-3/Lecture-Slides_Iqbals-Concept-of-Ego-Khudi.pdf",
+   "s": 85319,
+   "h": "985322058f72da1f5e94d081f631882e2f03ea9e4fc6a49f1e854c469a21c7b0",
+   "t": 1798135357,
+   "meta": {
+    "source": "AMU faculty profile (amu.ac.in)",
+    "professor": "Dr. Diwan Taskheer Khan",
+    "credit": "Dr. Diwan Taskheer Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/BA-Philosophy/Electives/PYBAMO6005_Reading-Iqbals-Reconstruction-of-Religious-Thought-in-Islam/Unit-2/Lecture-Slides_Iqbals-Concept-of-God.pdf",
+   "s": 395119,
+   "h": "b6315d00f72cb8245f93127bb43bf9002b52e5235bdad733b10f7b0fbe78f6e6",
+   "t": 1798135357,
+   "meta": {
+    "source": "AMU faculty profile (amu.ac.in)",
+    "professor": "Dr. Diwan Taskheer Khan",
+    "credit": "Dr. Diwan Taskheer Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/BA-Philosophy/Electives/PYBAMO6005_Reading-Iqbals-Reconstruction-of-Religious-Thought-in-Islam/Unit-4/Lecture-Slides_Iqbals-Concept-of-Ijtihad.pdf",
+   "s": 308197,
+   "h": "26396cedcfd0b7b55f5b3b47d5ce8da0a1daf6118c0102a434fdad3fca45fadf",
+   "t": 1798135357,
+   "meta": {
+    "source": "AMU faculty profile (amu.ac.in)",
+    "professor": "Dr. Diwan Taskheer Khan",
+    "credit": "Dr. Diwan Taskheer Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/BA-Philosophy/Electives/PYBAMO6005_Reading-Iqbals-Reconstruction-of-Religious-Thought-in-Islam/Unit-1/Lecture-Slides_Iqbals-Nature-of-Religious-Experience.pdf",
+   "s": 130620,
+   "h": "92f744876df8b0cc3c9db45022c27bcdf6b5e6319800acaf091f15c3df1e9eae",
+   "t": 1798135357,
+   "meta": {
+    "source": "AMU faculty profile (amu.ac.in)",
+    "professor": "Dr. Diwan Taskheer Khan",
+    "credit": "Dr. Diwan Taskheer Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/BA-Philosophy/Electives/PYBAMO6005_Reading-Iqbals-Reconstruction-of-Religious-Thought-in-Islam/Unit-1/Lecture-Slides_Sense-Perception-and-Reason.pdf",
+   "s": 133868,
+   "h": "44afc20f342a3555440c1e0ad54c8b54b314d2660325aac78749e101826a9583",
+   "t": 1798135357,
+   "meta": {
+    "source": "AMU faculty profile (amu.ac.in)",
+    "professor": "Dr. Diwan Taskheer Khan",
+    "credit": "Dr. Diwan Taskheer Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/BA-Philosophy/Sem7/PYBAMJ7107_Vedanta/Unit-4/Notes_Madhvacharya-God-Soul-and-World.pdf",
+   "s": 206634,
+   "h": "51ddbf74b616734088596dbb4ed328b0d7fa0dd4e41461d3cdb173fdefd84967",
+   "t": 1798135357,
+   "meta": {
+    "professor": "Dr. Diwan Taskheer Khan",
+    "credit": "Dr. Diwan Taskheer Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/BA-Philosophy/Sem7/PYBAMJ7107_Vedanta/Unit-3/Lecture-Slides_Ramanujas-Concept-of-Self-and-God.pdf",
+   "s": 195172,
+   "h": "565d016c986d33283f888f9e0879125909acd2ad9ec714d0bd1cb2123190bfa2",
+   "t": 1798135357,
+   "meta": {
+    "professor": "Dr. Diwan Taskheer Khan",
+    "credit": "Dr. Diwan Taskheer Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/BA-Philosophy/Sem7/PYBAMJ7107_Vedanta/Unit-3/Notes_Ramanujas-Critique-of-Mayavada.pdf",
+   "s": 142701,
+   "h": "e2fe33abf9b725564cf37f271aef7328a5087372a7120b697acffd41d641a0bb",
+   "t": 1798135357,
+   "meta": {
+    "professor": "Dr. Diwan Taskheer Khan",
+    "credit": "Dr. Diwan Taskheer Khan"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/BA-Philosophy/Sem7/PYBAMJ7105_Study-of-Gandhis-Hind-Swaraj/Books-and-Resources/Hind-Swaraj_Indian-Home-Rule.pdf",
+   "s": 749871,
+   "h": "728d75407e82d65cee41a96931d21365e3663c8d61b1a048a0816d1e9aed2341",
+   "t": 1798135357,
+   "meta": {
+    "professor": "Dr. Naushaba Anjum",
+    "credit": "Dr. Naushaba Anjum"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/MA-Philosophy/Sem1/PYMAMJ1007_Postmodernism-I/Unit-2/Class-Notes_Foucault-Death-of-Man.pdf",
+   "s": 190836,
+   "h": "450479fcfb5082efb8acb20d1c613628e1b48446000af4de5e82a0c04df50277",
+   "t": 1798135357,
+   "meta": {
+    "professor": "Shahidul Hoque",
+    "credit": "Dr. Shahidul Hoque"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/BA-Philosophy/Sem5/PYBAMJ5003_Analytic-Philosophy/Unit-4/Lecture-Slides_Austin-Speech-Act-Theory.pdf",
+   "s": 832194,
+   "h": "79acdbf410941c4cce040a8fbdcaec4bd3d97a2a14df1fec5fedfa11eee58416",
+   "t": 1798135357,
+   "meta": {
+    "professor": "Shahidul Hoque",
+    "credit": "Dr. Shahidul Hoque"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/BA-Philosophy/Sem2/PYBAMJ2002_Political-Philosophy/Unit-3/Class-Notes_Classless-Society.pdf",
+   "s": 61130,
+   "h": "dbddedf73718cbc1d79ce3ce432b39e4ae877b339e5be376f8536e0398a82f8a",
+   "t": 1798135357,
+   "meta": {
+    "professor": "Shahidul Hoque",
+    "credit": "Dr. Shahidul Hoque"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/BA-Philosophy/Sem3/PYBAMN3005_Introduction-to-Political-Philosophy/Unit-1/Lecture-Slides_Divine-Origin-of-State.pdf",
+   "s": 172036,
+   "h": "3e6b3648104708fb5054371bcb61b8cf27da4d6e84f189da44a033a7a9ce2d10",
+   "t": 1798135357,
+   "meta": {
+    "professor": "Shahidul Hoque",
+    "credit": "Dr. Shahidul Hoque"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/BA-Philosophy/Sem5/PYBAMJ5003_Analytic-Philosophy/Unit-1/Lecture-Slides_Moore-Defense-of-Common-Sense.pdf",
+   "s": 77673,
+   "h": "102ba92e820d220cad299c5e181a90d3ccab60b47a5106c1c73876813f4dffd5",
+   "t": 1798135357,
+   "meta": {
+    "professor": "Shahidul Hoque",
+    "credit": "Dr. Shahidul Hoque"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/BA-Philosophy/Sem5/PYBAMJ5003_Analytic-Philosophy/Unit-3/Lecture-Slides_Later-Wittgenstein-Language-Game.pdf",
+   "s": 838097,
+   "h": "13818cbed4aeb44202eb7e806f93883717bac2911e02c2d5723ed65ecc896ca4",
+   "t": 1798135357,
+   "meta": {
+    "professor": "Shahidul Hoque",
+    "credit": "Dr. Shahidul Hoque"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/BA-Philosophy/Sem5/PYBAMJ5003_Analytic-Philosophy/Unit-3/Lecture-Slides_Logical-Positivism-Elimination-of-Metaphysics.pdf",
+   "s": 821241,
+   "h": "9938efd7457920b911abd23584959e4e6f58a9ef6907f32432fca3d1b1e96dee",
+   "t": 1798135357,
+   "meta": {
+    "professor": "Shahidul Hoque",
+    "credit": "Dr. Shahidul Hoque"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/MA-Philosophy/Sem1/PYMAMJ1007_Postmodernism-I/Unit-3/Class-Notes_Derrida-Critique-of-Logocentrism.pdf",
+   "s": 90288,
+   "h": "8f31ba70ae0f1ecf7f70182196d91ee7799455c68f3a55320f8e7f292a8034d0",
+   "t": 1798135357,
+   "meta": {
+    "professor": "Shahidul Hoque",
+    "credit": "Dr. Shahidul Hoque"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/MA-Philosophy/Sem1/PYMAMJ1007_Postmodernism-I/Unit-3/Class-Notes_Derrida-Deconstruction.pdf",
+   "s": 93567,
+   "h": "a319507f0c25704b270e956a3792b3deb8c7cabe204a8402458bbf5ca5edbace",
+   "t": 1798135357,
+   "meta": {
+    "professor": "Shahidul Hoque",
+    "credit": "Dr. Shahidul Hoque"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/MA-Philosophy/Sem1/PYMAMJ1007_Postmodernism-I/Unit-3/Class-Notes_Derrida-Differance.pdf",
+   "s": 169481,
+   "h": "39049beab1bec11f7e70321a98bce6227c130187acf234167f3d32b1b7951894",
+   "t": 1798135357,
+   "meta": {
+    "professor": "Shahidul Hoque",
+    "credit": "Dr. Shahidul Hoque"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/MA-Philosophy/Sem1/PYMAMJ1007_Postmodernism-I/Unit-4/Class-Notes_Foucault-Death-of-Author.pdf",
+   "s": 78241,
+   "h": "4027aefecaa8d87e07dddba000a71eebc7e6d1dc64f53f8774a735b1719066e8",
+   "t": 1798135357,
+   "meta": {
+    "professor": "Shahidul Hoque",
+    "credit": "Dr. Shahidul Hoque"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/MA-Philosophy/Sem1/PYMAMJ1007_Postmodernism-I/Unit-2/Class-Notes_Foucault-Power-Knowledge.pdf",
+   "s": 80389,
+   "h": "69ad45941739c1992134ec77993f6aca86367efa82475694041cb5e4e0cd22df",
+   "t": 1798135357,
+   "meta": {
+    "professor": "Shahidul Hoque",
+    "credit": "Dr. Shahidul Hoque"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/MA-Philosophy/Sem1/PYMAMJ1007_Postmodernism-I/Unit-2/Class-Notes_Foucault-Fall-of-Rational-Subject.pdf",
+   "s": 64721,
+   "h": "713ed195fe6842463203f2be872938bd9e704594a578c19df49a27f83cf2fc8f",
+   "t": 1798135357,
+   "meta": {
+    "professor": "Shahidul Hoque",
+    "credit": "Dr. Shahidul Hoque"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/MA-Philosophy/Sem1/PYMAMJ1007_Postmodernism-I/Unit-1/Class-Notes_Lyotard-Grand-Narrative.pdf",
+   "s": 132683,
+   "h": "27fef588d4d9a0a2d8e7061f8141aa5e1106d8e98f2bd6aa6923785c648f29b4",
+   "t": 1798135357,
+   "meta": {
+    "professor": "Shahidul Hoque",
+    "credit": "Dr. Shahidul Hoque"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/MA-Philosophy/Sem1/PYMAMJ1007_Postmodernism-I/Unit-1/Class-Notes_Saussure-Structuralism.pdf",
+   "s": 161526,
+   "h": "595a6ce922480f396aaa35993c8c4c438d2d4d641d6b8ebee64d1c4ed74a65b0",
+   "t": 1798135357,
+   "meta": {
+    "professor": "Shahidul Hoque",
+    "credit": "Dr. Shahidul Hoque"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/BA-Philosophy/Sem5/PYBAMJ5003_Analytic-Philosophy/Unit-1/Lecture-Slides_Origin-and-Significance-of-Analytic-Philosophy.pdf",
+   "s": 723881,
+   "h": "ab5197afcc476353bfe2cf051959b4ce0726f7daf42f818f13eb458251c224fb",
+   "t": 1798135357,
+   "meta": {
+    "professor": "Shahidul Hoque",
+    "credit": "Dr. Shahidul Hoque"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/BA-Philosophy/Sem5/PYBAMJ5003_Analytic-Philosophy/Unit-2/Lecture-Slides_Picture-Theory.pdf",
+   "s": 845088,
+   "h": "55e99d782d502b88c850778ab8efce7f3f31c52ec78422c6fa9f5209ca8487d9",
+   "t": 1798135357,
+   "meta": {
+    "professor": "Shahidul Hoque",
+    "credit": "Dr. Shahidul Hoque"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/BA-Philosophy/Sem5/PYBAMJ5003_Analytic-Philosophy/Unit-4/Lecture-Slides_Two-Dogmas-of-Empiricism.pdf",
+   "s": 783208,
+   "h": "2e8fd2f2ba2b42fea5a269e8f83235345f106041f40ae1fd715ec9a0d66417f1",
+   "t": 1798135357,
+   "meta": {
+    "professor": "Shahidul Hoque",
+    "credit": "Dr. Shahidul Hoque"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/BA-Philosophy/Sem5/PYBAMJ5003_Analytic-Philosophy/Unit-2/Lecture-Slides_Logical-Atomism-Bertrand-Russell.pdf",
+   "s": 987689,
+   "h": "5fe495a3c47037c4f79f2a78021390db5d6ec3a5587ad19604953a417b851bd1",
+   "t": 1798135357,
+   "meta": {
+    "professor": "Shahidul Hoque",
+    "credit": "Dr. Shahidul Hoque"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/BA-Philosophy/Sem5/PYBAMJ5003_Analytic-Philosophy/Unit-4/Lecture-Slides_Ryle-Category-Mistake.pdf",
+   "s": 775831,
+   "h": "97e3b954de4cce8f7322bbdf6f88c035fadccaa6cbe4c7f3abaa19185289be47",
+   "t": 1798135357,
+   "meta": {
+    "professor": "Shahidul Hoque",
+    "credit": "Dr. Shahidul Hoque"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/BA-Philosophy/Sem2/PYBAMN2005_Introduction-to-Metaphysics/Unit-3/Notes_Mind-Body-Dualism-Descartes.pdf",
+   "s": 117642,
+   "h": "f9a46a90fefd277b25eb2002b6ba015b024425088096e00b5f81fefa663db758",
+   "t": 1798135357,
+   "meta": {
+    "professor": "Zaid Ahmad Siddiqui",
+    "credit": "Dr. Zaid Ahmad Siddiqui"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/BA-Philosophy/Sem2/PYBAMJ2001_Modern-Western-Philosophy/Unit-1/Class-Notes_Leibniz-Metaphysics.pdf",
+   "s": 425424,
+   "h": "c976551d9bdad4e67e3f2ed4151f33f8d9c9954f437a2906ad62ae45f4462a65",
+   "t": 1798135357,
+   "meta": {
+    "professor": "Zaid Ahmad Siddiqui",
+    "credit": "Dr. Zaid Ahmad Siddiqui"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/BA-Philosophy/Sem2/PYBAMJ2001_Modern-Western-Philosophy/Unit-1/Class-Notes_Spinoza-Metaphysics.pdf",
+   "s": 195524,
+   "h": "1f8445e4e9878918050b035d526ee4659ba7fb86cfd6f8b193c22e0351b82aef",
+   "t": 1798135357,
+   "meta": {
+    "professor": "Zaid Ahmad Siddiqui",
+    "credit": "Dr. Zaid Ahmad Siddiqui"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/BA-Philosophy/Sem6/PYBAMJ6002_Aesthetics/Unit-2/Class-Notes_Forms-and-Expression-of-Art.pdf",
+   "s": 148405,
+   "h": "c546f727777ac0ddf45409f33d2481081b3ad8aa139b85b91513c43e0a9513cb",
+   "t": 1798135357,
+   "meta": {
+    "professor": "Zaid Ahmad Siddiqui",
+    "credit": "Dr. Zaid Ahmad Siddiqui"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/BA-Philosophy/Sem6/PYBAMJ6002_Aesthetics/Unit-2/Class-Notes_Functions-of-Art.pdf",
+   "s": 106873,
+   "h": "2976dfd3c9abcde66d5f2ee444c2e5571fe4436bd763afad10bc3e4928b8691f",
+   "t": 1798135357,
+   "meta": {
+    "professor": "Zaid Ahmad Siddiqui",
+    "credit": "Dr. Zaid Ahmad Siddiqui"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/BA-Philosophy/Sem6/PYBAMJ6002_Aesthetics/Unit-2/Class-Notes_Art-Meaning-and-Definition.pdf",
+   "s": 97251,
+   "h": "856ae12edad82626b89f251b21508f6fb5b09209bbbe062b67f4745f2e88cec0",
+   "t": 1798135357,
+   "meta": {
+    "professor": "Zaid Ahmad Siddiqui",
+    "credit": "Dr. Zaid Ahmad Siddiqui"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/BA-Philosophy/Sem5/PYBAMJ5002_Sufism-in-India/Unit-4/Class-Notes_Amir-Khusrau-Humanism-and-Universalism.pdf",
+   "s": 2026399,
+   "h": "6845a5e4b3937e33a9a19476a63ec1b6c076ced80b5da4038fff03cbc6c48e15",
+   "t": 1798135357,
+   "meta": {
+    "credit": "Prof. Aamir Riyaz"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/BA-Philosophy/Sem4/PYBAMJ4001_Islamic-Philosophy/Unit-4/Notes_Basic-Concepts-and-Development-of-Sufism.pdf",
+   "s": 2754421,
+   "h": "bcd726a531128337ffda3a30f57192dde37964b5eb38461c10913db459ee44d8",
+   "t": 1798135357,
+   "meta": {
+    "professor": "Aamir Riyaz",
+    "credit": "Prof. Aamir Riyaz"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/BA-Philosophy/Sem4/PYBAMJ4001_Islamic-Philosophy/Unit-4/Notes_Shariat-Tariqat-Haqiqat-and-Marifat.pdf",
+   "s": 667764,
+   "h": "d83d5997a2cf5721ddfd93c644b7ee9f152e923867c55cb8c8a5c4935ad5bc7e",
+   "t": 1798135357,
+   "meta": {
+    "professor": "Aamir Riyaz",
+    "credit": "Prof. Aamir Riyaz"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/BA-Philosophy/Sem4/PYBAMJ4001_Islamic-Philosophy/Unit-4/Notes_Wahdat-al-Shuhud.pdf",
+   "s": 1922148,
+   "h": "69757fafb672d0e96c5b602aa6a478ba1cad96984b6385b73461adde35fada42",
+   "t": 1798135357,
+   "meta": {
+    "professor": "Aamir Riyaz",
+    "credit": "Prof. Aamir Riyaz"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/BA-Philosophy/Sem4/PYBAMJ4001_Islamic-Philosophy/Unit-4/Notes_Wahdat-al-Wujud.pdf",
+   "s": 2207606,
+   "h": "c7b0d064f3037e7c117b74a27c4828d8554e48d7047b4c24208ff099f98be057",
+   "t": 1798135357,
+   "meta": {
+    "professor": "Aamir Riyaz",
+    "credit": "Prof. Aamir Riyaz"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/BA-Philosophy/Sem5/PYBAMJ5003_Analytic-Philosophy/Unit-4/Notes_Ryle-Knowing-How-and-Knowing-That.pdf",
+   "s": 3660693,
+   "h": "62b6f4866ec546b7080c655d0ba0dbf51b4296a238f812f84418f028fd3a49e9",
+   "t": 1798135357,
+   "meta": {
+    "professor": "Aamir Riyaz",
+    "credit": "Prof. Aamir Riyaz"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/BA-Philosophy/Sem5/PYBAMJ5003_Analytic-Philosophy/Unit-4/Notes_Austin-Speech-Act-Theory.pdf",
+   "s": 2026523,
+   "h": "817c681f9735aead52d50da28fe09287c67e09006c43c89fbab8ddf0c22d74ff",
+   "t": 1798135357,
+   "meta": {
+    "professor": "Aamir Riyaz",
+    "credit": "Prof. Aamir Riyaz"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/BA-Philosophy/Sem4/PYBAMJ4001_Islamic-Philosophy/Unit-3/Notes_Al-Ghazali-Method-of-Doubt.pdf",
+   "s": 4119518,
+   "h": "6c6b399f282dd75f7537468597000eb217ef769ffc809dc48c614d0302273226",
+   "t": 1798135357,
+   "meta": {
+    "professor": "Aamir Riyaz",
+    "credit": "Prof. Aamir Riyaz"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/BA-Philosophy/Sem4/PYBAMJ4001_Islamic-Philosophy/Unit-3/Notes_Al-Ghazali-Refutation-of-Emanation.pdf",
+   "s": 4231078,
+   "h": "1305ed669172c7a36dcbdf1be669631d9a9ba2031200103ea9b4d0bb60349aea",
+   "t": 1798135357,
+   "meta": {
+    "professor": "Aamir Riyaz",
+    "credit": "Prof. Aamir Riyaz"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/BA-Philosophy/Sem8/PYBAMJ8101_Contemporary-Indian-Philosophy/Unit-2/Notes_Abul-Kalam-Azad-Interpretation-of-Islam.pdf",
+   "s": 4457907,
+   "h": "5dd1a4ffc6498aa16f74d397c8813e0c924da09313a0726118d9548eb3e90bff",
+   "t": 1798135357,
+   "meta": {
+    "professor": "Aamir Riyaz",
+    "credit": "Prof. Aamir Riyaz"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/BA-Philosophy/Sem7/PYBAMJ7102_Islamic-Political-Thought/Unit-4/Notes_Sir-Sayyid-Ahmad-Khan-Muslim-Nationalism.pdf",
+   "s": 4418577,
+   "h": "8e1e681aa7ce025f3e513ca2f074eed68323c17b43210c051e25ec4364fc8300",
+   "t": 1798135357,
+   "meta": {
+    "professor": "Aamir Riyaz",
+    "credit": "Prof. Aamir Riyaz"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/BA-Philosophy/Sem5/PYBAMJ5002_Sufism-in-India/Unit-4/Notes_Amir-Khusrau-Universalism-and-Humanism.pdf",
+   "s": 2914228,
+   "h": "92fec8d26fa9830ff0e910f91297505281aa9c584a511c88cf9b49e4d864ec14",
+   "t": 1798135357,
+   "meta": {
+    "professor": "Aamir Riyaz",
+    "credit": "Prof. Aamir Riyaz"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/BA-Philosophy/Sem5/PYBAMJ5002_Sufism-in-India/Unit-4/Notes_Iqbal-Universalism.pdf",
+   "s": 2132616,
+   "h": "eb9648b9d9d0f42f2ca0a5bdea0768598ba38b5f3a9f2738f767d49834364e1d",
+   "t": 1798135357,
+   "meta": {
+    "professor": "Aamir Riyaz",
+    "credit": "Prof. Aamir Riyaz"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/BA-Philosophy/Sem4/PYBAMJ4001_Islamic-Philosophy/Unit-2/Notes_Ibn-Sina-Theory-of-Emanation.pdf",
+   "s": 85631,
+   "h": "2d46e08b968be430ecc73cfff6885c3876849740055b3bc6f71440aaffd9b669",
+   "t": 1798135357,
+   "meta": {
+    "professor": "Aamir Riyaz",
+    "credit": "Prof. Aamir Riyaz"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/BA-Philosophy/Electives/PYBAMO6005_Reading-Iqbals-Reconstruction-of-Religious-Thought-in-Islam/Unit-3/Notes_Iqbal-Concept-of-Self.pdf",
+   "s": 61435,
+   "h": "1f715f7cac9581662ba9d9232bfaaa0ddef3a8bdef32f5c9461d389070cc1788",
+   "t": 1798135357,
+   "meta": {
+    "professor": "Aamir Riyaz",
+    "credit": "Prof. Aamir Riyaz"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/BA-Philosophy/Electives/PYBAMO6005_Reading-Iqbals-Reconstruction-of-Religious-Thought-in-Islam/Complete-Notes/Notes_Iqbal-Universalism.pdf",
+   "s": 395425,
+   "h": "fdcf6461a3bf3f770c4b656e1565fbf806c7b88aa81f19777c634abfc2a15d13",
+   "t": 1798135357,
+   "meta": {
+    "professor": "Aamir Riyaz",
+    "credit": "Prof. Aamir Riyaz"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/BA-Philosophy/Sem7/PYBAMJ7104_Study-of-Al-Ghazalis-Taha-Fut-Al-Falasifah/Unit-1/Notes_Refutation-of-Theory-of-Emanation.pdf",
+   "s": 1366949,
+   "h": "dee73e72452b5e7be639f9150f5c3956ad1903a04e83b4efc4eb7280f6c31090",
+   "t": 1798135357,
+   "meta": {
+    "author": "Aamir Riyaz",
+    "professor": "Aamir Riyaz",
+    "credit": "Prof. Aamir Riyaz"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/BA-Philosophy/Sem4/PYBAMJ4002_Sufism/Unit-3/Notes_Unit-2_Concept-of-Love-and-Marifah.pdf",
+   "s": 329244,
+   "h": "af93860308b2641320a0e7a6df7457a61b6cfd9991451d8bb587781d1f06f20c",
+   "t": 1798135357,
+   "meta": {
+    "professor": "Latif Hussain Shah Kazmi",
+    "credit": "Prof. Aamir Riyaz"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/BA-Philosophy/Sem2/PYBAMJ2001_Modern-Western-Philosophy/Unit-2/Notes_Berkeley-Esse-est-Percipi.pdf",
+   "s": 252991,
+   "h": "c575a69471d9e525e343bd84d9a5a5bb0c7880ad51eb17cae0c749c8427b4106",
+   "t": 1798135357,
+   "meta": {
+    "credit": "Prof. Aquil Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/BA-Philosophy/Sem2/PYBAMJ2001_Modern-Western-Philosophy/Unit-2/Notes_Hume-Impressions-and-Ideas.pdf",
+   "s": 255198,
+   "h": "e7698657bd40f2759d2e4933575b7e04f304f37e92b6d8b725ea8e8e7053a71e",
+   "t": 1798135357,
+   "meta": {
+    "credit": "Prof. Aquil Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/BA-Philosophy/Sem2/PYBAMJ2001_Modern-Western-Philosophy/Unit-2/Notes_Locke-Refutation-of-Innate-Ideas.pdf",
+   "s": 226551,
+   "h": "81eb662bb30a00b780b0473393b03b4213615404902453abaac63c7a102dea7e",
+   "t": 1798135357,
+   "meta": {
+    "credit": "Prof. Aquil Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/BA-Philosophy/Sem2/PYBAMJ2001_Modern-Western-Philosophy/Unit-1/Notes_Leibniz-Monadology.pdf",
+   "s": 226939,
+   "h": "7825f26facde3ce2d6057d86c529592d5413f5449ddb7b6c6a72c40264fc0a38",
+   "t": 1798135357,
+   "meta": {
+    "credit": "Prof. Aquil Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/BA-Philosophy/Sem2/PYBAMJ2001_Modern-Western-Philosophy/Unit-1/Notes_Spinoza-Substance-Attributes-and-Modes.pdf",
+   "s": 238464,
+   "h": "626b00cabaddd814d444a6aac0c84215c4425128ee5813dcf0faf68301b9e35c",
+   "t": 1798135357,
+   "meta": {
+    "credit": "Prof. Aquil Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/BA-Philosophy/Sem3/PYBAMJ3001_Classical-Indian-Philosophy/Unit-1/Notes_Philosophy-of-the-Vedas.pdf",
+   "s": 232731,
+   "h": "c658eec1f8bf162241bf3b1925ee8685122216ff298f0963a3c82a5de88ac3a4",
+   "t": 1798135357,
+   "meta": {
+    "professor": "Aquil Ahmad",
+    "credit": "Prof. Aquil Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/BA-Philosophy/Sem8/PYBAMJ8104_Philosophy-of-Religion/Unit-4/Notes_Sociogenic-Origins-of-Religion-Durkheim.pdf",
+   "s": 249704,
+   "h": "8769471e6f62b3e586f1eb13afacf36a4f431034aa3f0d1f00da5dc00f72ff38",
+   "t": 1798135357,
+   "meta": {
+    "professor": "Aquil Ahmad",
+    "credit": "Prof. Aquil Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/BA-Philosophy/Sem8/PYBAMJ8104_Philosophy-of-Religion/Unit-3/Notes_Interpretation-of-Religious-Text-Schleiermacher.pdf",
+   "s": 218772,
+   "h": "c3ddeea0e4bf9c117bab5f9c0807faded8c96df71f6534f0eff04c779d75d4c9",
+   "t": 1798135357,
+   "meta": {
+    "professor": "Aquil Ahmad",
+    "credit": "Prof. Aquil Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/BA-Philosophy/Sem8/PYBAMJ8104_Philosophy-of-Religion/Unit-2/Notes_Proofs-for-the-Existence-of-God.pdf",
+   "s": 261335,
+   "h": "d9c9c1c3a164a470aab49bac71d855ac3371c7afe6f58ac695078c71e7aedc44",
+   "t": 1798135357,
+   "meta": {
+    "professor": "Aquil Ahmad",
+    "credit": "Prof. Aquil Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/BA-Philosophy/Sem8/PYBAMJ8104_Philosophy-of-Religion/Unit-3/Notes_Rudolf-Otto-Idea-of-the-Holy.pdf",
+   "s": 232790,
+   "h": "93fa0493588acc71c3fbf18c8584e6de93703b3a01ece2af61de4c8720752b0e",
+   "t": 1798135357,
+   "meta": {
+    "professor": "Aquil Ahmad",
+    "credit": "Prof. Aquil Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/BA-Philosophy/Sem8/PYBAMJ8104_Philosophy-of-Religion/Unit-3/Notes_Nature-of-Religious-Language.pdf",
+   "s": 336135,
+   "h": "a1840594f7e9a3fb4fb27b45b6ba50cbc4aa01370cc845833fe631b851560033",
+   "t": 1798135357,
+   "meta": {
+    "professor": "Aquil Ahmad",
+    "credit": "Prof. Aquil Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/BA-Philosophy/Sem7/PYBAMJ7103_Western-Political-Thought/Unit-2/Notes_Contemporary-Theories-of-Democracy.pdf",
+   "s": 270119,
+   "h": "21fe29f158d585daf8c57c871fafc67c970c41ef4e266c94eef4d7243dd2b1a9",
+   "t": 1798135357,
+   "meta": {
+    "professor": "Aquil Ahmad",
+    "credit": "Prof. Aquil Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/BA-Philosophy/Sem7/PYBAMJ7103_Western-Political-Thought/Unit-1/Notes_What-is-Political-Philosophy.pdf",
+   "s": 213354,
+   "h": "f214791206e897437b82a74259fabea96a56d76314ac9b20ff3195e09c2f3c63",
+   "t": 1798135357,
+   "meta": {
+    "professor": "Aquil Ahmad",
+    "credit": "Prof. Aquil Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/MA-Philosophy/Electives/PYMAMJ2E01_Hermeneutics-II/Unit-2/Notes_Dilthey-Hermeneutic-Circle.pdf",
+   "s": 223372,
+   "h": "38458b4d1252985bea040a09b7c8640c8f88a254907ba40c65e0ea468f02189a",
+   "t": 1798135357,
+   "meta": {
+    "professor": "Aquil Ahmad",
+    "credit": "Prof. Aquil Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/MA-Philosophy/Electives/PYMAMJ2E01_Hermeneutics-II/Unit-3/Notes_Gadamer-Theory-of-Understanding.pdf",
+   "s": 282932,
+   "h": "357bee178820812cb7f8d51f20b480b478423326529055e15af571c6ddb6e6c2",
+   "t": 1798135357,
+   "meta": {
+    "professor": "Aquil Ahmad",
+    "credit": "Prof. Aquil Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/MA-Philosophy/Electives/PYMAMJ2E01_Hermeneutics-II/Unit-4/Notes_Hirsch-In-Defence-of-Objectivity.pdf",
+   "s": 272467,
+   "h": "758f084996f357a259168e8e6c835560e35cefa799b8e557241634a450cddf78",
+   "t": 1798135357,
+   "meta": {
+    "professor": "Aquil Ahmad",
+    "credit": "Prof. Aquil Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/MA-Philosophy/Electives/PYMAMJ2E01_Hermeneutics-II/Unit-2/Notes_Nietzsche-Perspective-on-Truth.pdf",
+   "s": 242575,
+   "h": "db76397faa154e9ddd21a90dbedfe7674b9ee712da83b37325307401a75ba23d",
+   "t": 1798135357,
+   "meta": {
+    "professor": "Aquil Ahmad",
+    "credit": "Prof. Aquil Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/MA-Philosophy/Electives/PYMAMJ2E01_Hermeneutics-II/Unit-1/Notes_Schleiermacher-Theory-of-Interpretation_Unit-1.pdf",
+   "s": 297270,
+   "h": "d3500bc8fafbc254546b0508e5477163d111af0ad831513abbe4c6fd6c274bc7",
+   "t": 1798135357,
+   "meta": {
+    "professor": "Aquil Ahmad",
+    "credit": "Prof. Aquil Ahmad"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Arts/MA-Philosophy/Electives/PYMAMJ2E01_Hermeneutics-II/Unit-1/Notes_Dilthey-Meaning-and-Explanation_Unit-1.pdf",
+   "s": 252913,
+   "h": "7839c83bb178c6a5e7c8bc74fd07a842c639448e157193f376c8e8c94709f4c5",
+   "t": 1798135357,
+   "meta": {
+    "professor": "Aquil Ahmad",
+    "credit": "Prof. Aquil Ahmad"
+   }
+  }
+ ]
+}

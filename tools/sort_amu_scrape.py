@@ -14,6 +14,7 @@ Plans are named amu-<department>-<teacher> in .sej-cache/sort/, so the admin pag
 import argparse, json, os, re, subprocess, sys
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(REPO, "tools"))
 SCRAPE = os.path.join(REPO, "_Inbox", "AMU-Materials", "Faculty")
 SORT = os.path.join(REPO, ".sej-cache", "sort")
 PY = sys.executable
@@ -132,13 +133,39 @@ DEPT_PROGS = {"Physics": ["bsc-physics", "msc-physics"], "Chemistry": ["bsc-chem
               # University Polytechnic (Boys) and Women's Polytechnic: sections teach the diploma programmes
               "Civil Engineering Section": ["dip-ce", "adft"], "Mechanical Engineering Section": ["dip-me"],
               "Electrical Engineering Section": ["dip-ee", "dip-ei", "dip-ec", "dip-cs"],
-              "Leather and Footwear Technology": ["dip-lft"], "Architecture Section": [],
+              "Leather and Footwear Technology": ["dip-lft"], "Architecture Section": ["dip-arch", "dip-id"],
               "Applied Sciences and Humanities Section": ["dip-ce", "dip-me", "dip-ee", "dip-ei", "dip-ec", "dip-cs", "dip-lft"],
               "Computer Engg. Section - Women's Polytechnic": ["wdip-co", "wdip-it"],
               "Electronics Engg Section Women\u2019s Polytechnic": ["wdip-el", "wdip-cm"],
               "Applied Science and Humanities Section Women's Polytechnic": ["wdip-co", "wdip-it", "wdip-el", "wdip-cm", "wdip-sp", "wdip-cdgt", "wdip-id"],
               "Costume Design and Dress Making Section": ["wdip-cdgt", "wdip-id"],
               "Secretarial Practice Section Women's Polytechnic": ["wdip-sp"]}
+DEPT_PROGS.update({
+    # Faculties of Arts, International Studies, Theology, Agricultural Sciences
+    "English": ["ba-english", "ba-commenglish", "ma-english", "ma-elt"], "Hindi": ["ba-hindi", "ma-hindi"], "Urdu": ["ba-urdu", "ma-urdu"],
+    "Sanskrit": ["ba-sanskrit", "ma-sanskrit"], "Arabic": ["ba-arabic", "ma-arabic"], "Persian": ["ba-persian", "ma-persian"],
+    "Philosophy": ["ba-philosophy", "ma-philosophy"], "Linguistics": ["ba-linguistics", "ma-linguistics"],
+    "Modern Indian Languages": ["ba-mil", "ma-malayalam", "ma-bengali"], "Fine Arts": ["bva", "mva"],
+    "Foreign Languages": ["ba-french", "ba-german", "ba-russian", "ba-spanish", "ba-chinese", "ma-french", "ma-german", "ma-russian", "ma-spanish", "ma-chinese"],
+    "West Asian Studies and North African Studies": ["ba-intl", "ma-westasian"], "Strategic & Security Studies": ["ma-intlpol"],
+    "Sunni Theology": ["ba-sunni", "ma-sunni"], "Shia Theology": ["ba-shia", "ma-shia"],
+    "K. A. Nizami Centre for Quranic Studies": ["ba-quranic", "ma-quranic"], "Home Sciences": ["msc-foodnutrition", "msc-resource"],
+    "Agricultural Microbiology": ["msc-agmicro"], "Post Harvest Engineering and Technology": ["mtech-pfe", "btech-ft"],
+    "Agricultural Eco. & Business Mngt": ["mba-agri"], "Agricultural Eco.  & Business Mngt.": ["mba-agri"],
+    # AMU's centres at Murshidabad and Malappuram teach the same programmes
+    "Education - Murshidabad": ["bed", "med", "ba-education", "ma-education", "itep"], "Education - Malappuram": ["bed", "med", "ba-education", "ma-education", "itep"],
+    "Business Administration - Murshidabad": ["mba", "bba"], "Business Administration - Malappuram": ["mba", "bba"]})
+UNANI = {"Amraze Jild wa Zohrawiya", "Ilaj-Bit-Tadbeer", "Ilmul Advia", "Ilmul Amraz", "Ilmul Atfal", "Jarahat", "Kulliyat", "Moalajat (Medicine)",
+         "Niswan wa Qabalat", "Saidla", "Tahaffuzi-wa-Samaji-Tib", "Tashreeh wa Munafeul Aza", "Tashreehul Badan"}
+for _d in UNANI:
+    DEPT_PROGS[_d] = ["bums"]
+UNANI_NOTE = ("This is a department of Ajmal Khan Tibbiya College (Faculty of Unani Medicine). The site has the BUMS programme "
+              "(Faculty-of-Unani-Medicine/BUMS/Prof-1 ... Prof-4), one course per subject: put a file in the course of its subject "
+              "(the topic decides, also when the label names an older paper), in Complete-Notes unless a unit is clear. Material "
+              "that is only for M.D./M.S. (Unani) students goes to the same subject's BUMS course when it teaches that subject. ")
+ARTS = {"English", "Hindi", "Urdu", "Sanskrit", "Arabic", "Persian", "Philosophy", "Linguistics", "Modern Indian Languages", "Fine Arts",
+        "Foreign Languages", "West Asian Studies and North African Studies", "Strategic & Security Studies", "Sunni Theology", "Shia Theology",
+        "K. A. Nizami Centre for Quranic Studies"}
 MEDICAL = {"Anatomy", "Physiology", "Bio-chemistry (JNMC)", "Pharmacology", "Pathology", "Microbiology", "Forensic Medicine",
            "Medicine", "Surgery", "Orthopaedic Surgery", "Obstetrics and Gynaecology", "Paediatrics", "Psychiatry",
            "Anaesthesiology", "Radio-Diagnosis", "Radiotherapy", "Cardiology", "TB and Chest Diseases", "Dermatology",
@@ -160,7 +187,7 @@ MED_NOTE = ("This is a department of Jawaharlal Nehru Medical College (Faculty o
             "(Faculty-of-Medicine/MBBS/Prof-1 … Prof-4). Under the CBME scheme psychiatry, dermatology, respiratory medicine and "
             "radiodiagnosis material for MBBS students goes to General Medicine, and anaesthesiology to General Surgery "
             "(orthopaedics has its own course). Material for MBBS students goes to the MBBS course of its subject, in the unit "
-            "or Complete-Notes. Community Medicine, Ophthalmology and ENT have no MBBS course on the site yet, and nothing for "
+            "or Complete-Notes (Community Medicine is MBBD3104-MBBD3105, Ophthalmology MBBD3102, ENT MBBD3103). Nothing for "
             "MD/MS, B.Sc. Paramedical or nursing students is on the site: decide review for those (do not invent a course). Material "
             "for BDS students goes to the BDS programme's course of that subject (Faculty-of-Medicine/BDS/Prof-N/<codes>_...). ")
 POLYTECHNIC = {d for d in DEPT_PROGS if "Section" in d or d == "Leather and Footwear Technology"}
@@ -170,8 +197,8 @@ POLY_NOTE = ("This is a section of AMU's University Polytechnic (or Women's Poly
              "(University Polytechnic, e.g. PME601C) or W (Women's Polytechnic, e.g. WEL603C); the first digit is the semester. Older "
              "diploma codes (BME-605, BCE-403, BLC-501, WLE-205, WIT-102 ...) are the previous scheme: place such material in today's "
              "diploma course that teaches the same topic. Many of these teachers also teach B.E. (Evening) or B.Tech courses (codes "
-             "like MEH3450, MEC6270, ELA2110): those files go to the B.Tech/B.E. course, not the diploma. Architecture and Interior "
-             "Design diploma courses are not on the site yet: decide review for them. ")
+             "like MEH3450, MEC6270, ELA2110): those files go to the B.Tech/B.E. course, not the diploma. Architecture "
+             "Assistantship and Interior Design have only their 5th-semester courses on the site: other architecture material is review. ")
 ENGINEERING = {"Computer Engineering", "Electronics Engineering", "Electrical Engineering", "Mechanical Engineering",
                "Civil Engineering", "Chemical Engineering", "Petroleum Studies", "Applied Physics", "Applied Chemistry",
                "Applied Mathematics"}
@@ -237,7 +264,7 @@ def dept_context(dept):
               "course that does (say in the reason that it was old M.A./M.Sc. material). ") if pgs else ""
     if dept in DEPT_RENAMED:
         old_pg = "Only today's schemes are on the site. " + DEPT_RENAMED[dept] + " "
-    if dept in SOCIAL_SCIENCES:
+    if dept in SOCIAL_SCIENCES or dept in ARTS or dept.startswith(("Education -", "Business Administration -")):
         old_pg = "Only today's schemes are on the site. " + SS_OLD + " "
     if dept.startswith("Law"):
         old_pg = "Only today's schemes are on the site. " + LAW_OLD + " "
@@ -245,6 +272,16 @@ def dept_context(dept):
         return ("THIS DEPARTMENT'S PROGRAMMES ON THE SITE: " + (lines or "none") + ". " + DENT_NOTE +
                 "Published papers, case reports, theses and the teacher's own research are rejected; marks, attendance, "
                 "rosters, duty lists, timetables and lists of students are rejected.")
+    if dept in UNANI:
+        return ("THIS DEPARTMENT'S PROGRAMMES ON THE SITE: " + (lines or "none") + ". " + UNANI_NOTE +
+                "Published papers, case reports, theses and the teacher's own research are rejected; marks, attendance, "
+                "rosters, duty lists, timetables and lists of students are rejected.")
+    if dept == "Women's College":
+        return ("Women's College teaches undergraduates of every faculty (B.A., B.Sc., B.Com.): the teacher's subject shows in "
+                "the files. Place each file in today's undergraduate course of that subject that teaches the topic (B.A. (Hons.), "
+                "B.Sc. (Hons.) or B.Com. (Hons.) of any department), whatever old semester or course code the label carries (old "
+                "schemes were three years, CBCS); say the old course in the reason. Whole published books and book scans, notices, "
+                "timetables, marks and lists of students are rejected. If no current course covers the topic, decide review.")
     if dept in MEDICAL:
         return ("THIS DEPARTMENT'S PROGRAMMES ON THE SITE: " + (lines or "none") + ". " + MED_NOTE +
                 "Published papers, case reports, theses and the teacher's own research are rejected; marks, attendance, "
@@ -342,11 +379,90 @@ def cmd_plan(a):
             print(f"  held back {len(held)}: " + "; ".join(f"{os.path.basename(h['file'])} ({h['why']})" for h in held[:4]))
 
 
+def handled():
+    """Every scrape file (path and sha256) an earlier plan or hold already dealt with."""
+    seen, shas = set(), set()
+    for n in os.listdir(SORT):
+        f = os.path.join(SORT, n, "plan.json")
+        if n.startswith("amu-") and os.path.isfile(f):
+            for it in json.load(open(f))["items"]:
+                if it.get("orig_path"):
+                    seen.add(it["orig_path"].replace("@REPO/", ""))
+                if it.get("orig_sha"):
+                    shas.add(it["orig_sha"])
+        f = os.path.join(SORT, n, "held.json")
+        if os.path.isfile(f):
+            seen.update(h["file"] for h in json.load(open(f)))
+    return seen, shas
+
+
+def cmd_rest(a):
+    """The files of a department no plan has seen yet, all its teachers in one plan (amu-<department>-rest): each file
+    carries its own teacher's credit. Resumable: run it again until it says decided."""
+    from sorter import stages
+    name = f"amu-{slug(a.dept)}-rest"
+    work = os.path.join(SORT, name)
+    ip = os.path.join(work, "items.json")
+    if os.path.isfile(os.path.join(work, "plan.json")) or os.path.exists(os.path.join(work, "nothing")):
+        print(f"{name}: decided"); return
+    if not os.path.exists(ip):
+        import hashlib
+        seen, shas = handled()
+        files, held, who = [], [], {}
+        for t in sorted(os.listdir(os.path.join(SCRAPE, a.dept))):
+            for dp, _, fns in os.walk(os.path.join(SCRAPE, a.dept, t)):
+                for f in sorted(fns):
+                    p = os.path.join(dp, f)
+                    if f.startswith(".") or os.path.relpath(p, REPO) in seen:
+                        continue
+                    h = hashlib.sha256(open(p, "rb").read()).hexdigest()
+                    if h in shas:
+                        continue
+                    shas.add(h)
+                    why = personal(p)
+                    if why:
+                        held.append({"file": os.path.relpath(p, REPO), "why": why})
+                    else:
+                        files.append(p); who[os.path.relpath(p, REPO)] = t
+        os.makedirs(work, exist_ok=True)
+        json.dump(held, open(os.path.join(work, "held.json"), "w"), ensure_ascii=False, indent=1)
+        if not files:
+            open(os.path.join(work, "nothing"), "w").close()
+            print(f"{name}: nothing left ({len(held)} held back)"); return
+        note = (f"Study material that teachers of {'the' if a.dept.endswith('College') else 'the Department of'} {a.dept}, AMU, posted on their faculty profiles on amu.ac.in. "
+                "File names are the labels the site shows; they are the teachers' own and can be trusted: when the pages cannot be "
+                "read (handwritten, Urdu/Hindi/Arabic or image-only scans), place by the label and what you see in the page images, else "
+                "Complete-Notes, instead of sending it to review. Older course codes are listed as older codes of today's courses: "
+                "find_courses finds them. Only place what is study material for an AMU course; notices, forms and outside "
+                "competitions are rejected. " + dept_context(a.dept))
+        from sorter import ingest
+        items = []
+        for p in files:
+            t = who[os.path.relpath(p, REPO)]
+            it = ingest.new_item(items, f"{t}/{os.path.basename(p)}", p)
+            (it or items[-1])["credit"] = t
+        stages.save_json(ip, {"slug": name, "inputs": [os.path.join(SCRAPE, a.dept)], "credit": None, "note": note, "permission": None,
+                              "submission": None, "items": items, "prepared": False}, REPO)
+        print(f"{name}: {len(files)} files, {len(held)} held back")
+    meta = json.load(open(ip))
+    if not meta.get("prepared"):
+        r = run("tools/sort_inbox.py", "prepare", "x", "--name", name, "--budget", str(a.budget))
+        out = (r.stdout + r.stderr).strip().splitlines()
+        print(out[-1] if out else name)
+        return
+    r = run("tools/sort_inbox.py", "decide", name, "--jobs", str(a.jobs))
+    out = (r.stdout + r.stderr).strip().splitlines()
+    if os.path.isfile(os.path.join(work, "plan.json")):
+        print(f"{name}: decided; {guard(name)} held for review · {out[-2] if len(out) > 1 else ''}")
+    else:
+        print(out[-1] if out else name)
+
+
 # a postgraduate label on a file (the site's own title) means a postgraduate course, never an undergraduate one
 PG_LABEL = re.compile(r"(?i)\b(LL\.?\s?M|M\.?\s?Com|MBA|MHRM|MIRM|M\.?\s?Ed\b|M\.?\s?P\.?\s?Ed|MSW|M\.?\s?Lib|M\.?\s?Tech|M\.?\s?Arch|M\.?\s?Sc|M\.?\s?A\b|M\.?\s?Phil|Ph\.?\s?D|"
                       r"Master\s+of|PG\s+Diploma|M\.?\s?Planning)")
-UG_PROGS = ("/BCom/", "/BBA/", "/BArch/", "/BTech-and-BE/", "/BCA/", "/BSc", "/BSc-", "/BA-", "/BEd/", "/BPEd/", "/ITEP/", "/BLibISc/", "/BA-LLB/")
-PG_PROGS = ("/MSc-", "/MTech/", "/MArch/", "/MPlan/", "/MCA/", "/MCom/", "/MBA/", "/MBA-", "/MA-", "/MEd/", "/MPEd/", "/MSW/", "/MLibISc/", "/LLM/")
+UG_PROGS = ("/BCom/", "/BBA/", "/BArch/", "/BTech-and-BE/", "/BCA/", "/BSc", "/BSc-", "/BA-", "/BEd/", "/BPEd/", "/ITEP/", "/BLibISc/", "/BA-LLB/", "/BVA/")
+PG_PROGS = ("/MSc-", "/MTech/", "/MArch/", "/MPlan/", "/MCA/", "/MCom/", "/MBA/", "/MBA-", "/MA-", "/MEd/", "/MPEd/", "/MSW/", "/MLibISc/", "/LLM/", "/MVA/")
 UG_LABEL = re.compile(r"(?i)\b(LL\.?\s?B|B\.?\s?Sc|B\.?\s?A\b|B\.?\s?Ed\b|B\.?\s?P\.?\s?Ed|B\.?\s?Lib|B\.?\s?Tech|B\.?\s?Com|BBA|BCA|B\.?\s?Arch|under\s?graduate)")
 
 
@@ -670,12 +786,13 @@ def main():
     s.add_argument("--part", help="k/n: prepare only the k-th of n slices of the teacher's files")
     s.add_argument("--resort", action="store_true", help="again, only the files an earlier round held for review or "
                    "rejected because their programme was not on the site (run after adding programmes)")
+    s = sp.add_parser("rest"); s.add_argument("dept"); s.add_argument("--budget", type=int, default=140); s.add_argument("--jobs", type=int, default=12)
     s = sp.add_parser("status"); s.add_argument("dept")
     s = sp.add_parser("apply"); s.add_argument("dept")
     s = sp.add_parser("guard"); s.add_argument("dept")
     s = sp.add_parser("check"); s.add_argument("dept"); s.add_argument("--fix", action="store_true", help="ask for a second opinion on doubtful placements")
     a = ap.parse_args()
-    {"plan": cmd_plan, "status": cmd_status, "apply": cmd_apply, "check": cmd_check,
+    {"plan": cmd_plan, "rest": cmd_rest, "status": cmd_status, "apply": cmd_apply, "check": cmd_check,
      "guard": lambda a: [print(n, guard(n)) for n in plans(a.dept)]}[a.cmd](a)
 
 

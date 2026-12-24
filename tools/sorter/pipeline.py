@@ -104,9 +104,11 @@ def ops_for(items, state, finals, credit, permission=None, staged=None):
     """Catalog operations for the outcomes. finals: id → {path,size,sha}; staged: id → holding-area key (website flow)."""
     t = int(time.time())
     ops, credited, aka = [], {}, {}
+    upload_credit = credit
     for it in items:
         o = it.get("outcome") or {}
         a = o.get("action")
+        credit = it.get("credit") or upload_credit        # a batch of many people's files names the person on each file
         if a == "place" and it["id"] in finals:
             f = finals[it["id"]]
             meta = {k: v for k, v in (o.get("meta") or {}).items() if v and k in META_KEYS}   # not the model's own labels (kind)

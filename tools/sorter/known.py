@@ -38,7 +38,7 @@ def index(repo, state):
                 rows[it["orig_sha"]] = o.get("path") or o.get("target")
         cache[slug], changed = {"t": stamp, "rows": rows}, True
     if changed:
-        tmp = cache_path + ".tmp"
+        tmp = f"{cache_path}.{os.getpid()}.tmp"      # several batches may be prepared side by side
         with open(tmp, "w", encoding="utf-8") as fh:
             json.dump(cache, fh, ensure_ascii=False)
         os.replace(tmp, cache_path)

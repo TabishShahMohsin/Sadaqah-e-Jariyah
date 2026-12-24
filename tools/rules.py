@@ -52,7 +52,7 @@ BRANCH_FOLDERS = {"_Curriculum", "_General-PYQs"}
 
 CODE = r"[A-Z]{2,6}[\dX][0-9A-Z]\d{1,3}[A-Z]?"  # COC2932, EE206, BLBX01 (X = semester 10), lab/elective codes with a letter (CCB1P1, CAMS2E09), NEP B.Sc. codes (STBSMJ1001)
 COURSE_RE = re.compile(rf"^(?:{CODE}(?:-{CODE}){{0,2}}|(?:DE|OE)-\d{{1,2}})_[A-Z0-9][A-Za-z0-9]*(?:-[A-Za-z0-9&]+){{0,12}}$")
-BRANCH_RE = re.compile(r"^[A-Z][A-Za-z]+(?:-[A-Z][A-Za-z]+){0,4}$")
+BRANCH_RE = re.compile(r"^[A-Z][A-Za-z]+(?:-(?:and|of|[A-Z][A-Za-z]+)){0,7}$")   # MTech-Process-and-Food-Engineering
 TERM_RE = re.compile(r"^(?:Sem(?:[1-9]|10)|Prof-[1-4]|Phys-Sem|Chem-Sem|Electives|_Old-Syllabus-Subjects)$")
 FILENAME_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._()\-]{0,150}\.[a-z0-9]{1,6}$")
 # Names already in the archive may contain spaces etc.; only *new* names must match FILENAME_RE.
