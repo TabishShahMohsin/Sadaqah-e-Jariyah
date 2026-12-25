@@ -61,9 +61,12 @@ class _Base:
         self.usage = {"input": 0, "output": 0, "cache_read": 0, "calls": 0}
 
     def _post(self, url, body, headers):
+        # OCR text cut in the middle of a character leaves half of it behind; the provider then rejects the whole request
+        data = json.dumps(body, ensure_ascii=False).encode("utf-8", "ignore")
+        headers = {**headers, "content-type": "application/json"}
         for attempt in range(8):
             try:
-                r = requests.post(url, json=body, headers=headers, timeout=600)
+                r = requests.post(url, data=data, headers=headers, timeout=600)
             except (requests.ConnectionError, requests.Timeout, requests.exceptions.ChunkedEncodingError) as e:
                 if attempt < 7:      # dropped or cut-off connection: wait and ask again
                     time.sleep(5 * (attempt + 1))

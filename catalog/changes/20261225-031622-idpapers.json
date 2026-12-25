@@ -1,0 +1,2991 @@
+{
+ "id": "20261225-031622-idpapers",
+ "created": "2026-12-25T03:16:22+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "note": "Question papers cut from department bundles on amu.ac.in; one PDF = one paper. The folder names give the department, class and session. The course code and the exam year are in the paper's own header (OCR may misread letters: PLB, PLBOMJ, PLM, PAM, HRM, GGM, GGBSMJ). Sem-End papers. A paper marked Backlog, Graduating or with an -A paper code is a different paper of the same course and year: keep it with a _2 or _3 name.",
+  "new_courses": [
+   "Faculty-of-Science/MSc-Geography/Sem2/GGM2003_Economic-Geography",
+   "Faculty-of-Science/MSc-Geography/Sem2/GGM2004_Disaster-Management",
+   "Faculty-of-Science/MSc-Geography/Sem2/GGM2005_Industrial-Geography",
+   "Faculty-of-Science/MSc-Geography/Sem2/GGM2006_Geography-of-Health",
+   "Faculty-of-Science/MSc-Geography/Sem2/GGM2007_Marketing-Geography",
+   "Faculty-of-Science/MSc-Geography/Sem2/GGM2008_Geography-of-Tourism",
+   "Faculty-of-Science/MSc-Geography/_Old-Syllabus-Subjects/GGM2001_Human-Geography",
+   "Faculty-of-Science/MSc-Geography/_Old-Syllabus-Subjects/GGM2002_Biogeography",
+   "Faculty-of-Science/MSc-Geography/_Old-Syllabus-Subjects/GGM2072_Advanced-Quantitative-Techniques",
+   "Faculty-of-Science/MSc-Geography/_Old-Syllabus-Subjects/GGM2073_Computer-Mapping",
+   "Faculty-of-Science/MSc-Operations-Research/_Old-Syllabus-Subjects/ORM3001_Optimization-Theory-and-Techniques-I",
+   "Faculty-of-Science/MSc-Operations-Research/_Old-Syllabus-Subjects/ORM3002_Marketing-and-Financial-Management",
+   "Faculty-of-Science/MSc-Operations-Research/_Old-Syllabus-Subjects/ORM3004_Decision-Theory-and-Scheduling-Management",
+   "Faculty-of-Science/MSc-Operations-Research/_Old-Syllabus-Subjects/ORM3005_Fuzzy-Logic-and-Intelligent-Systems",
+   "Faculty-of-Social-Sciences/BA-Political-Science/_Old-Syllabus-Subjects/PLB201_Modern-Governments",
+   "Faculty-of-Social-Sciences/BA-Political-Science/_Old-Syllabus-Subjects/PLB251_Modern-Political-Trends",
+   "Faculty-of-Social-Sciences/BA-Political-Science/_Old-Syllabus-Subjects/PLB402_Political-Thought-Hobbes-to-Marx",
+   "Faculty-of-Social-Sciences/BA-Political-Science/_Old-Syllabus-Subjects/PLB554_Nationalism-and-Constitutional-Growth-in-India",
+   "Faculty-of-Social-Sciences/BA-Political-Science/_Old-Syllabus-Subjects/PLB601_Issues-in-Public-Administration",
+   "Faculty-of-Social-Sciences/BA-Political-Science/_Old-Syllabus-Subjects/PLB603_Major-Concepts-and-Theory-Building-in-Political-Science",
+   "Faculty-of-Social-Sciences/BA-Political-Science/_Old-Syllabus-Subjects/PLB607_UN-and-Global-Issues",
+   "Faculty-of-Social-Sciences/BA-Political-Science/_Old-Syllabus-Subjects/PLB608_Human-Rights-in-Indian-Perspective",
+   "Faculty-of-Social-Sciences/BA-Political-Science/_Old-Syllabus-Subjects/PLB651_International-Relations-Trends-Factors-Forces-and-Issues",
+   "Faculty-of-Social-Sciences/BA-Political-Science/_Old-Syllabus-Subjects/PLB652_Major-Concepts-and-Theory-Building-in-Political-Science",
+   "Faculty-of-Social-Sciences/BA-Political-Science/_Old-Syllabus-Subjects/PLB653_Issues-in-Public-Administration",
+   "Faculty-of-Social-Sciences/BA-Political-Science/_Old-Syllabus-Subjects/PLB654_Freedom-Struggle-and-Constitutional-Process-in-India",
+   "Faculty-of-Social-Sciences/BA-Political-Science/_Old-Syllabus-Subjects/PLB655_Foreign-Policies-of-China-Japan-and-India",
+   "Faculty-of-Social-Sciences/BA-Political-Science/_Old-Syllabus-Subjects/PLB656_War-and-International-Law",
+   "Faculty-of-Social-Sciences/BA-Political-Science/_Old-Syllabus-Subjects/PLB657_UN-and-Global-Issues",
+   "Faculty-of-Social-Sciences/MA-Human-Rights/_Old-Syllabus-Subjects/HRM1002_Human-Rights-in-India-A",
+   "Faculty-of-Social-Sciences/MA-Human-Rights/_Old-Syllabus-Subjects/HRM2001_Human-Rights-in-India-B",
+   "Faculty-of-Social-Sciences/MA-Human-Rights/_Old-Syllabus-Subjects/HRM2003_International-Human-Rights",
+   "Faculty-of-Social-Sciences/MA-Human-Rights/_Old-Syllabus-Subjects/HRM2004_Human-Rights-Movements-International-Perspectives",
+   "Faculty-of-Social-Sciences/MA-Human-Rights/_Old-Syllabus-Subjects/HRM3003_International-Perspective-on-Minority-Rights",
+   "Faculty-of-Social-Sciences/MA-Human-Rights/_Old-Syllabus-Subjects/HRM3004_Regional-System-for-the-Protection-of-Human-Rights",
+   "Faculty-of-Social-Sciences/MA-Human-Rights/_Old-Syllabus-Subjects/HRM4001_Issues-in-Human-Rights-and-Judicial-Activism",
+   "Faculty-of-Social-Sciences/MA-Human-Rights/_Old-Syllabus-Subjects/HRM4003_Rights-of-Minorities-in-India-and-South-Asia",
+   "Faculty-of-Social-Sciences/MA-Human-Rights/_Old-Syllabus-Subjects/HRM4004_Rights-of-the-Child-with-Special-Reference-to-India",
+   "Faculty-of-Social-Sciences/MA-Political-Science/Sem4/PLMOMJ4002_Issues-in-Indian-Politics",
+   "Faculty-of-Social-Sciences/MA-Political-Science/Sem4/PLMOMJ4003_The-United-Nations-and-World-Peace",
+   "Faculty-of-Social-Sciences/MA-Political-Science/Sem4/PLMOMJ4005_Research-and-Design-in-Social-Sciences",
+   "Faculty-of-Social-Sciences/MA-Political-Science/Sem4/PLMOMJ4009_Contemporary-Political-Theory",
+   "Faculty-of-Social-Sciences/MA-Political-Science/Sem4/PLMOMJ4010_Federalism-Governance-and-Conflict-Management",
+   "Faculty-of-Social-Sciences/MA-Political-Science/_Old-Syllabus-Subjects/PLM2001_International-Politics",
+   "Faculty-of-Social-Sciences/MA-Political-Science/_Old-Syllabus-Subjects/PLM2002_Political-Sociology",
+   "Faculty-of-Social-Sciences/MA-Political-Science/_Old-Syllabus-Subjects/PLM4001_Social-and-Political-Thinkers-of-Modern-India",
+   "Faculty-of-Social-Sciences/MA-Political-Science/_Old-Syllabus-Subjects/PLM4007_International-Politics-in-South-Asia",
+   "Faculty-of-Social-Sciences/MA-Political-Science/_Old-Syllabus-Subjects/PLM4008_India-s-Defence-and-Security",
+   "Faculty-of-Social-Sciences/MA-Public-Administration/Sem4/PAMOMJ4001_Issues-and-Areas-of-Indian-Administration",
+   "Faculty-of-Social-Sciences/MA-Public-Administration/Sem4/PAMOMJ4002_Administration-and-Management",
+   "Faculty-of-Social-Sciences/MA-Public-Administration/_Old-Syllabus-Subjects/PAM2001_Administration-and-Governance",
+   "Faculty-of-Social-Sciences/MA-Public-Administration/_Old-Syllabus-Subjects/PAM2003_Public-Administration-with-Special-Reference-to-India",
+   "Faculty-of-Social-Sciences/MA-Public-Administration/_Old-Syllabus-Subjects/PAM3001_Administrative-Setup-of-India",
+   "Faculty-of-Social-Sciences/MA-Public-Administration/_Old-Syllabus-Subjects/PAM3002_Principles-of-Management",
+   "Faculty-of-Social-Sciences/MA-Public-Administration/_Old-Syllabus-Subjects/PAM3003_Financial-Administration-in-India",
+   "Faculty-of-Social-Sciences/MA-Public-Administration/_Old-Syllabus-Subjects/PAM3006_Public-Policy",
+   "Faculty-of-Social-Sciences/MA-Public-Administration/_Old-Syllabus-Subjects/PAM4003_Financial-Administration-and-Management",
+   "Faculty-of-Social-Sciences/MA-Public-Administration/_Old-Syllabus-Subjects/PAM4004_Comparative-Local-Administration-UK-and-USA"
+  ]
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MD-MS/_General-PYQs/MD_Community-Medicine_Model-Paper-4.pdf",
+   "s": 87551,
+   "h": "0ce927371e92a52f52245bc9f0e07015d720b83d4d08acc001c920101cbe9aaa",
+   "t": 1798168582,
+   "meta": {
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-3/MBBD3104-MBBD3105_Community-Medicine/PYQs-and-Assignments/Z_Model-Paper_MBBS-313.pdf",
+   "s": 88930,
+   "h": "83834b512593184a12fad479f85c1233787a390cdd5df74244de18fdfd82de87",
+   "t": 1798168582,
+   "meta": {
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MD-MS/_General-PYQs/MD_Community-Medicine_Model-Paper-2.pdf",
+   "s": 88463,
+   "h": "0b11fb03e35dfa938f6b2e3b2b87b0544d4bbc8a958c14f115842a235a5c7a18",
+   "t": 1798168582,
+   "meta": {
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-3/MBBD3104-MBBD3105_Community-Medicine/PYQs-and-Assignments/Z_Model-Paper_MBBS-312.pdf",
+   "s": 89645,
+   "h": "cbc3e40afdbd90547ddd4d9c319f8a7affaf4f2eb46d4c67eca84b50427f0600",
+   "t": 1798168582,
+   "meta": {
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geography/Sem2/GGBSMJ2001_Human-Geography/PYQs-and-Assignments/Sem-End_2024-25.pdf",
+   "s": 231092,
+   "h": "0501f2bac422548d6db82f6713e8e4935b969f969ec6270d10025e9fd2bfa885",
+   "t": 1798168582,
+   "meta": {
+    "year": "2024-25",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geography/Sem2/GGBSMJ2002_Oceanography/PYQs-and-Assignments/Sem-End_2024-25.pdf",
+   "s": 244625,
+   "h": "3b583c6f84ea325e8d7f1b47bbdee1b67cb45b604cac851ea6905f7b232136f3",
+   "t": 1798168582,
+   "meta": {
+    "year": "2024-25",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geography/Sem2/GGBSGE2004_Major-World-Environment/PYQs-and-Assignments/Sem-End_2024-25.pdf",
+   "s": 391121,
+   "h": "9037a56cb269309150eb09fc11755eeb20da05f9b3ebc0b6a733f68b0af53a49",
+   "t": 1798168582,
+   "meta": {
+    "year": "2024-25",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geography/Sem2/GGBSMJ2P02_Cartography-and-Surveying/PYQs-and-Assignments/Sem-End_2024-25.pdf",
+   "s": 223745,
+   "h": "f985cdfeacc6068cf0bfd16711c37aa76b5e556431b79934caa7279869fec4a2",
+   "t": 1798168582,
+   "meta": {
+    "year": "2024-25",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geography/Sem2/GGBSMJ2P02_Cartography-and-Surveying/PYQs-and-Assignments/Sem-End_2024-25_2.pdf",
+   "s": 256148,
+   "h": "bc9dd8cd11f5c0cf8a6d13b31cdff4703f7d4a646de9540480f8ec41a7427d7d",
+   "t": 1798168582,
+   "meta": {
+    "year": "2024-25",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geography/Sem2/GGBSMN2P02_Elementary-Statistics/PYQs-and-Assignments/Sem-End_2024-25.pdf",
+   "s": 246585,
+   "h": "c0cd15103275f8cea8b52705828e5234c4b7d543b452c1c25a9d43b5d3e89c9a",
+   "t": 1798168582,
+   "meta": {
+    "year": "2024-25",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geography/Sem4/GGBSMJ4001_Economic-Geography/PYQs-and-Assignments/Sem-End_2024-25.pdf",
+   "s": 250488,
+   "h": "0573d8e929599316ee42150b22969815856b9eb4f70fa0ac083b83c01315f60b",
+   "t": 1798168582,
+   "meta": {
+    "year": "2024-25",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geography/Sem4/GGBSMJ4002_Agriculture-and-Rural-Development/PYQs-and-Assignments/Sem-End_2024-25.pdf",
+   "s": 241045,
+   "h": "be91d15094c1685f5da9b4fbe6d98b317bb70a7c8a88b754ba3f337896417fa5",
+   "t": 1798168582,
+   "meta": {
+    "year": "2024-25",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geography/Sem4/GGBSMJ4P04_Astronomy-and-Map-Projection/PYQs-and-Assignments/Sem-End_2024-25_GGBSMJ4P04.pdf",
+   "s": 244029,
+   "h": "985303ac0f20ce4da9fa089b82bf302f35473b72e3a3d17a677802a721841f98",
+   "t": 1798168582,
+   "meta": {
+    "year": "2024-25",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geography/Sem4/GGBSMN4P04_Geospatial-Techniques/PYQs-and-Assignments/Sem-End_2024-25_GGBSMN4P04.pdf",
+   "s": 171799,
+   "h": "92e5510681bbc69d13fab790fc13b64c8963f1642e57f18082d8c88e85a2bb08",
+   "t": 1798168582,
+   "meta": {
+    "year": "2024-25",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geography/Sem6/GGBSMJ6001_Disaster-Management/PYQs-and-Assignments/Sem-End_2024-25_GGBSMJ6001.pdf",
+   "s": 253878,
+   "h": "2eda2b383f1350143af888adc8cb43329feee1f96942014ddb226818557c0c2a",
+   "t": 1798168582,
+   "meta": {
+    "year": "2024-25",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geography/Sem6/GGBSMJ6002_Geography-Of-Health-andWellbeing/PYQs-and-Assignments/Sem-End_2024-25_GGBSMJ6002.pdf",
+   "s": 240697,
+   "h": "2192f2181c33cbb6ec9a085236880a80258bdf5805c98f22ffd501f0bc2d8025",
+   "t": 1798168582,
+   "meta": {
+    "year": "2024-25",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geography/Sem6/GGBSXO6003_Geography-of-North-America/PYQs-and-Assignments/Sem-End_2024-25_GGBSXO6003.pdf",
+   "s": 258705,
+   "h": "881b6aea0a5edcba27a2de7e3ddab2587678829205f3d2d667add0d8d46ef70a",
+   "t": 1798168582,
+   "meta": {
+    "year": "2024-25",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geography/Sem6/GGBSXO6004_Geography-of-South-East-Asia/PYQs-and-Assignments/Sem-End_2024-25_GGBSXO6004.pdf",
+   "s": 256124,
+   "h": "57199a44c25286e80d0a37478c743fd8cfcac3d9604236e0a23d65554f2b0dec",
+   "t": 1798168582,
+   "meta": {
+    "year": "2024-25",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geography/Sem6/GGBSXO6005_Geography-of-East-Asia/PYQs-and-Assignments/Sem-End_2024-25.pdf",
+   "s": 241248,
+   "h": "a0559c2890511acadf296e00dcd99b3f7b58b8e542a73270f2bfff48db3d7dba",
+   "t": 1798168582,
+   "meta": {
+    "year": "2024-25",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geography/Sem6/GGBSXO6006_Geography-of-South-West-Asia/PYQs-and-Assignments/Sem-End_2024-25.pdf",
+   "s": 235017,
+   "h": "481b981ab7c839dd016c5fafb815446699cc9718ecfe4a3c6d209a6fcc7168c8",
+   "t": 1798168582,
+   "meta": {
+    "year": "2024-25",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/BSc-Geography/Sem6/GGBSMJ6P06_Remote-Sensing/PYQs-and-Assignments/Sem-End_2024-25.pdf",
+   "s": 184537,
+   "h": "891bd6b5d90d17c5938ee5ec62e24c894957de847bcc2e72e41bb5b5ce50976c",
+   "t": 1798168582,
+   "meta": {
+    "year": "2024-25",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Geography/_Old-Syllabus-Subjects/GGM1072_Cartography/PYQs-and-Assignments/Sem-End_2024-25_Set-2.pdf",
+   "s": 215505,
+   "h": "42939989b1135aa6d645b5abed27d47a83858499c8e8b030841806ceca0def46",
+   "t": 1798168582,
+   "meta": {
+    "year": "2024-25",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Geography/_Old-Syllabus-Subjects/GGM2001_Human-Geography/PYQs-and-Assignments/Sem-End_2024-25.pdf",
+   "s": 144011,
+   "h": "844b7f6af995c595545db25c2d88bc484f057ba7c28ae4e7a4b119afb969a696",
+   "t": 1798168582,
+   "meta": {
+    "year": "2024-25",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Geography/_Old-Syllabus-Subjects/GGM2002_Biogeography/PYQs-and-Assignments/Sem-End_2024-25.pdf",
+   "s": 141988,
+   "h": "81a01095464f7a2ae62406d0e427d7032931b4af36add22c74d29d5d6fcbf02b",
+   "t": 1798168582,
+   "meta": {
+    "year": "2024-25",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Geography/Sem2/GGM2003_Economic-Geography/PYQs-and-Assignments/Sem-End_2024-25.pdf",
+   "s": 161245,
+   "h": "ea133f0358db1f0da28c91bf51eff221b5022738a4da19b22b20726438005496",
+   "t": 1798168582,
+   "meta": {
+    "year": "2024-25",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Geography/Sem2/GGM2004_Disaster-Management/PYQs-and-Assignments/Sem-End_2024-25.pdf",
+   "s": 149551,
+   "h": "0498f857dd243ba8468d4d1f18c74776b7b988de5508f65db493cd5d49bcf83f",
+   "t": 1798168582,
+   "meta": {
+    "year": "2024-25",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Geography/Sem2/GGM2005_Industrial-Geography/PYQs-and-Assignments/Sem-End_2024-25.pdf",
+   "s": 163135,
+   "h": "d7d70df29c7a3a795d12a06c26df635b77e6ac8836e91046ce6fbbef4b6fe8d5",
+   "t": 1798168582,
+   "meta": {
+    "year": "2024-25",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Geography/Sem2/GGM2006_Geography-of-Health/PYQs-and-Assignments/Sem-End_2024-25.pdf",
+   "s": 172218,
+   "h": "7893c9786afb05845c1c0132da9d17beae2acf071e5612b3f824f2befc238567",
+   "t": 1798168582,
+   "meta": {
+    "year": "2024-25",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Geography/Sem2/GGM2007_Marketing-Geography/PYQs-and-Assignments/Sem-End_2024-25.pdf",
+   "s": 172458,
+   "h": "dcd3a36ea0257423d7852fe8ac1b803d106ca9718b86faef1c53efb13ffba328",
+   "t": 1798168582,
+   "meta": {
+    "year": "2024-25",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Geography/Sem2/GGM2008_Geography-of-Tourism/PYQs-and-Assignments/Sem-End_2024-25.pdf",
+   "s": 160220,
+   "h": "ab87ff2b5c41902f1f6aa73e0b80677a794d4c16ed7afa569aba5968314b9082",
+   "t": 1798168582,
+   "meta": {
+    "year": "2024-25",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Geography/Sem1/GGMSMJ1P05_Remote-Sensing-Lab/PYQs-and-Assignments/Sem-End_2024-25_GGM-2071.pdf",
+   "s": 172916,
+   "h": "48f04e0db52672c318900854ffbf77cc19fd79ee2643970a665c38ed70363ed0",
+   "t": 1798168582,
+   "meta": {
+    "year": "2024-25",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Geography/_Old-Syllabus-Subjects/GGM2072_Advanced-Quantitative-Techniques/PYQs-and-Assignments/Sem-End_2024-25.pdf",
+   "s": 239275,
+   "h": "a93c92a9f49cadbb1089384a4b8ded07fc6fe0c4a05a646ad3360c7d37bf5932",
+   "t": 1798168582,
+   "meta": {
+    "year": "2024-25",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Geography/_Old-Syllabus-Subjects/GGM2073_Computer-Mapping/PYQs-and-Assignments/Sem-End_2024-25.pdf",
+   "s": 168417,
+   "h": "1e9208bdfc5ec6cf5a63ad30c9ba1ed3afbceb1786f64cda35c262bfa8f77dfd",
+   "t": 1798168582,
+   "meta": {
+    "year": "2024-25",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Geography/_Old-Syllabus-Subjects/GGM4001_Agriculture-Geography/PYQs-and-Assignments/Sem-End_2024-25.pdf",
+   "s": 199906,
+   "h": "32ea23246ec2eacde0726abfaaed5bca7ca6dcfaaa03791b5c08e7420a0d6dcf",
+   "t": 1798168582,
+   "meta": {
+    "year": "2024-25",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Geography/_Old-Syllabus-Subjects/GGM4002_Urban-Geography/PYQs-and-Assignments/Sem-End_2024-25.pdf",
+   "s": 192440,
+   "h": "6518a6c403747d730ccfb9af556db5f02d20e814584ac099d18205f2dc23109f",
+   "t": 1798168582,
+   "meta": {
+    "year": "2024-25",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Geography/_Old-Syllabus-Subjects/GGM4003_Social-Geography/PYQs-and-Assignments/Sem-End_2024-25.pdf",
+   "s": 221343,
+   "h": "5353d61a108f966ba530035eb9f4ac4635840a0f7d53ad354512c155f83a3a0e",
+   "t": 1798168582,
+   "meta": {
+    "year": "2024-25",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Geography/_Old-Syllabus-Subjects/GGM4004_Population-Geography/PYQs-and-Assignments/Sem-End_2024-25.pdf",
+   "s": 221950,
+   "h": "ad8f30c0d988081133dc1645703f7dca7dcd520beb40c7bfa64fadfd70027428",
+   "t": 1798168582,
+   "meta": {
+    "year": "2024-25",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Geography/_Old-Syllabus-Subjects/GGM4005_Modern-Concepts-in-Geography/PYQs-and-Assignments/Sem-End_2024-25.pdf",
+   "s": 233211,
+   "h": "744c1539aaeaad7a26193675c4abf18e16a7c2275dbe79f75c2454270d471adb",
+   "t": 1798168582,
+   "meta": {
+    "year": "2024-25",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Geography/_Old-Syllabus-Subjects/GGM4091_General-Geography/PYQs-and-Assignments/Sem-End_2024-25.pdf",
+   "s": 203457,
+   "h": "37a3f4f64c07a30db31154de2d676ad421d8124488fb375f208641a8325f1f35",
+   "t": 1798168582,
+   "meta": {
+    "year": "2024-25",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Geography/_Old-Syllabus-Subjects/GGM4071_Socio-Economic-Survey/PYQs-and-Assignments/Sem-End_2024-25.pdf",
+   "s": 137456,
+   "h": "50f4a54b68cd48701748bfa1856e061fc06cc93b60383fbe6061852ea6cd4582",
+   "t": 1798168582,
+   "meta": {
+    "year": "2024-25",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Geography/_Old-Syllabus-Subjects/GGM4072_Advanced-Surveying/PYQs-and-Assignments/Sem-End_2024-25.pdf",
+   "s": 219225,
+   "h": "4e8a4be970a1bb5e66ed80f3521f8da7823d265659655b5250e14efbf1ce67f8",
+   "t": 1798168582,
+   "meta": {
+    "year": "2024-25",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Unani-Medicine/MD-MS-Unani/_General-PYQs/MD-MS-Unani_Sem1_Research-Methodology_2024-25.pdf",
+   "s": 103922,
+   "h": "94809179ef50c4344b0a34355abfd56b802e934ffb2ef92b9b93b3fd6418bebc",
+   "t": 1798168582,
+   "meta": {
+    "year": "2024-25",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Unani-Medicine/MD-MS-Unani/_General-PYQs/MD-MS-Unani_Sem1_Biostatistics_2024-25.pdf",
+   "s": 105570,
+   "h": "cba0811225f57b99fb12e439cb74dc24fbbb728b8e1fb938622b7dd236709cf9",
+   "t": 1798168582,
+   "meta": {
+    "year": "2024-25",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Unani-Medicine/MD-MS-Unani/_General-PYQs/MD-MS-Unani_Sem1_Applied-Basics-of-Moalajat_2025-26.pdf",
+   "s": 146167,
+   "h": "3f0e17f56780d625018166edd40397faf734c7544a89929aa4ee6d36dbec8671",
+   "t": 1798168582,
+   "meta": {
+    "year": "2025-26",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Unani-Medicine/BUMS/Prof-3/BU325_Sareeriyat-wa-Usoole-Ilaj-Bedside-Clinic/PYQs-and-Assignments/Sem-End_2022-23_MSBU-2006.pdf",
+   "s": 158210,
+   "h": "c08ae0873505310253a3302a208349a69b2d3d30dee3992b42f30da2e1611d8a",
+   "t": 1798168582,
+   "meta": {
+    "year": "2022-23",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Unani-Medicine/BUMS/Prof-3/BU325_Sareeriyat-wa-Usoole-Ilaj-Bedside-Clinic/PYQs-and-Assignments/Sem-End_2023-24_MSBU-2006.pdf",
+   "s": 1438554,
+   "h": "5e5811df19b168f9ba7a40c529062a380ee4b87849eb34cc9b24d0b6b810a57b",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Unani-Medicine/BUMS/Prof-3/BU325_Sareeriyat-wa-Usoole-Ilaj-Bedside-Clinic/PYQs-and-Assignments/Z_Term-Test-II_Unknown_BUMS-II-Prof_2021-Batch.pdf",
+   "s": 1815512,
+   "h": "484804be25d1cf182855cc86668f95284899724a92c98dab33d2f19e6e5e0984",
+   "t": 1798168582,
+   "meta": {
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MD-MS/_General-PYQs/MD_Physiology_Paper-4_2016-17.pdf",
+   "s": 347890,
+   "h": "0ae590a004468493b6609b8d4eb4fa4c983e77869b3d125c0d22286d40bfe1e9",
+   "t": 1798168582,
+   "meta": {
+    "year": "2016-17",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MD-MS/_General-PYQs/MD_Physiology_Paper-2_2016-17.pdf",
+   "s": 199479,
+   "h": "8ba50a829810479a50672e143e9622af0604f07cc6ea8b6fbd34d347b54d5a02",
+   "t": 1798168582,
+   "meta": {
+    "year": "2016-17",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MD-MS/_General-PYQs/MD_Physiology_Paper-1_2016-17.pdf",
+   "s": 211570,
+   "h": "63062f114b41a2fca01226e2be2f84af350d8f3980d62c801f3d01213cceb5a7",
+   "t": 1798168582,
+   "meta": {
+    "year": "2016-17",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MD-MS/_General-PYQs/MD_Physiology_Paper-3_2016-17.pdf",
+   "s": 214125,
+   "h": "4d3ec1857fede21556f604b72b812bd9a292fb6f8eb8130777452b4bcc957b8c",
+   "t": 1798168582,
+   "meta": {
+    "year": "2016-17",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-1/MBBD1003-MBBD1004_Physiology/PYQs-and-Assignments/Sem-End_2015-16_MBBS-104.pdf",
+   "s": 210385,
+   "h": "0203d3dec2ecaf030fdb050201d782052b1256e305248cf1e5a2827421eb4414",
+   "t": 1798168582,
+   "meta": {
+    "year": "2015-16",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/_Old-Syllabus-Subjects/PLB351_Western-Political-Thought-Plato-to-Rousseau/PYQs-and-Assignments/Sem-End_2022-23_PLB-351.pdf",
+   "s": 414591,
+   "h": "97320ad708b84c15cca7aafee3c22ac9667e689b886e5d3ffe409d9cfca661f2",
+   "t": 1798168582,
+   "meta": {
+    "year": "2022-23",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/_Old-Syllabus-Subjects/PLB351_Western-Political-Thought-Plato-to-Rousseau/PYQs-and-Assignments/Sem-End_2022-23_PLB-351-A.pdf",
+   "s": 356538,
+   "h": "780133bc020220b41e2ade71568f6862feb8c0dc25a7ff8df010b4525a59ceee",
+   "t": 1798168582,
+   "meta": {
+    "year": "2022-23",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/Sem3/PLBOMJ3002_Indian-Political-Structure/PYQs-and-Assignments/Sem-End_2022-23_PLB-352-A.pdf",
+   "s": 317749,
+   "h": "652ffc0eb2266ca1d621c28b3fbe96d6aafe4373f12369c204efc4830bafd995",
+   "t": 1798168582,
+   "meta": {
+    "year": "2022-23",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/Sem2/PLBOMJ2001_Contemporary-Models-of-Government-Uk-Us-France-and-Switzerland/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "s": 209534,
+   "h": "a7d5f918e3a2cb156387c1c64f7f6278dd11182049bbd3760c399588578ffc93",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/Sem2/PLBOMJ2002_Understanding-Political-Ideologies/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "s": 174963,
+   "h": "1c2b90411432170acc37413e8124e3ffefffd651bd3b53e1e28a3e8c5e02a42f",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/Sem2/PLBOMJ2003_Modern-Political-Concepts/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "s": 189035,
+   "h": "88fd126f28befa63ac17b30c22789cb6238cea284a8e99670205f9feab8298de",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/Sem2/PLBOMN2004_Introduction-to-Contemporary-Government-Uk-Us-France-and-Switzerland/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "s": 194555,
+   "h": "8a0da324b2feb43784515448edbdcd81b1debc7253791c380b7bf3c1fd0d0b15",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/Sem2/PLBOMN2005_Fundamental-Features-of-the-Constitution-of-India/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "s": 278299,
+   "h": "7d4a322f826bb629d56ace236438d5d899a7c82b7de01b71517cfabeb9c45a80",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/Sem2/PLBOGE2006_Indian-Polity-Structure-and-Process/PYQs-and-Assignments/Sem-End_2023-24_PLBOGE-2006.pdf",
+   "s": 282752,
+   "h": "9aa926d9cb3fc2e328a2b00d04639299bf00679a1ad2fd95328525e540f9bf0f",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/_Old-Syllabus-Subjects/PLB251_Modern-Political-Trends/PYQs-and-Assignments/Sem-End_2023-24_Backlog_PLB-251.pdf",
+   "s": 172784,
+   "h": "911ff5e744a66f6142e521f6a5baddd3d40e0eb41320777ad48f9877cb04e966",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/_Old-Syllabus-Subjects/PLB251_Modern-Political-Trends/PYQs-and-Assignments/Sem-End_2023-24_Backlog_PLB-251-A.pdf",
+   "s": 155187,
+   "h": "68e536bf4df571e7f3a1473425728ceca3881b769ca32b065c6f3e16eb65cd53",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/Sem2/PLBOMJ2001_Contemporary-Models-of-Government-Uk-Us-France-and-Switzerland/PYQs-and-Assignments/Sem-End_2023-24_Backlog_PLB-252-A.pdf",
+   "s": 181165,
+   "h": "e4cf0a6b0586779f59e7fdaa16f2ec9b6af24f1102f9fc40f5300e8a3b7f96c6",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/Sem4/PLBOMJ4001_Modern-Western-Political-Thought/PYQs-and-Assignments/Sem-End_2023-24_PLBOMJ-4001.pdf",
+   "s": 187802,
+   "h": "457f6398cae7834cdad6cd33d30ade78f7eab6a76f39d540f34a81b89fc3cdf1",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/Sem4/PLBOMJ4002_Issues-in-Indian-Politics/PYQs-and-Assignments/Sem-End_2023-24_PLBOMJ-4002.pdf",
+   "s": 181779,
+   "h": "dfdad0ccad5fcb42d0bfe79931f0914639b86d148d7ad4a9a55492680c18c569",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/Sem4/PLBOMJ4003_Electoral-Politics-in-India/PYQs-and-Assignments/Sem-End_2023-24_PLBOMJ4003.pdf",
+   "s": 268148,
+   "h": "f81edba585ebfd39d6585d10b4ed25ec106d6bb0d91dc9e1b4a6da9883e197ae",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/Sem4/PLBOMN4005_Indian-Democracy-Issues-and-Challenges/PYQs-and-Assignments/Sem-End_2023-24_PLBOMN4005.pdf",
+   "s": 226303,
+   "h": "6c3106e53439b8188ac16a81be4fb7e2901242a5f4e3b19a84194a03f5c40b7c",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/Sem4/PLBOGE4006_India-and-the-World/PYQs-and-Assignments/Sem-End_2023-24_PLBOGE4006.pdf",
+   "s": 220594,
+   "h": "4fcd6b8c41312d9b9085090c855268f9fbc9ed2a8ff7df7c95e3ae6e7a414ef5",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/Sem4/PLBOVA4007_Administrative-Competencies/PYQs-and-Assignments/Sem-End_2023-24_PLBOVA4007.pdf",
+   "s": 254669,
+   "h": "eb5242b7312d9a89888ffa011d5e3e3d13a63b60f274e10fcc1cb8dad0d9148d",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/Sem4/PLBOMJ4002_Issues-in-Indian-Politics/PYQs-and-Assignments/Sem-End_2023-24_PLB-451-A_Backlog.pdf",
+   "s": 175193,
+   "h": "2a5cf79f390bc70aa371a18380d37dfc208da9502593e8ffb34a043a01f8edf4",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/Sem4/PLBOMJ4001_Modern-Western-Political-Thought/PYQs-and-Assignments/Sem-End_2023-24_PLB-452-A.pdf",
+   "s": 207096,
+   "h": "4fe8593db4eebd2e87c4ddf22845365c57e6b6b329daec0ed528688d4286ba5e",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/Sem4/PLBOMJ4001_Modern-Western-Political-Thought/PYQs-and-Assignments/Sem-End_2023-24_PLB-452.pdf",
+   "s": 208860,
+   "h": "1b70cc4b7b6117a72cff969f8ce2bcb189c407668120a81afe78473d195cbe3a",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/Sem4/PLBOMJ4001_Modern-Western-Political-Thought/PYQs-and-Assignments/Sem-End_2023-24_PLB-452-A_Supplementary.pdf",
+   "s": 167108,
+   "h": "51f7956435772858e68e940b81bb41006c8e17fd5b803d7399921131cfc3c940",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/_Old-Syllabus-Subjects/PLB651_International-Relations-Trends-Factors-Forces-and-Issues/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "s": 159016,
+   "h": "120e5ff003742e70d18a14fcddcbababd55ea25119d9b3c004b2691d6672ade6",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/_Old-Syllabus-Subjects/PLB652_Major-Concepts-and-Theory-Building-in-Political-Science/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "s": 162761,
+   "h": "ce5b55ca2c5493841d6bf7d15dd5523aa74eef576b61a765c06bc7fb8014af7b",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/_Old-Syllabus-Subjects/PLB653_Issues-in-Public-Administration/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "s": 179033,
+   "h": "54e1cfef43d8ffffd34e6ec47b008343808c8f6452d56e0cfae81d0aa12a116e",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/_Old-Syllabus-Subjects/PLB655_Foreign-Policies-of-China-Japan-and-India/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "s": 163968,
+   "h": "afc311b667c065fe5f2f887184f478a82372555d9f6db0390e6bea76472d2da9",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/_Old-Syllabus-Subjects/PLB656_War-and-International-Law/PYQs-and-Assignments/Sem-End_2023-24_PLB-656.pdf",
+   "s": 179666,
+   "h": "1521244fde7d3877db0dd1ea6d210d53ae2772b00021e9d920714d0518801afa",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/Electives/PLBOMJ7E12_Human-Rights-in-India-a/PYQs-and-Assignments/Sem-End_2023-24_PLB-658.pdf",
+   "s": 226657,
+   "h": "e52a95ff5eefe6f8877628cd6a144b34f69b1c84b9933de983644f00ead05eae",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/_Old-Syllabus-Subjects/PLB652_Major-Concepts-and-Theory-Building-in-Political-Science/PYQs-and-Assignments/Sem-End_2023-24_PLB-652_2.pdf",
+   "s": 183776,
+   "h": "b2b3c29483845d649a254609c6f1b4744f7caf37108f84a39e43dbef77546708",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/Electives/PLBOMJ7E12_Human-Rights-in-India-a/PYQs-and-Assignments/Sem-End_2023-24_PLB-658_2.pdf",
+   "s": 207982,
+   "h": "49ac1e735a9771106cc5b11de7188852ea0b74ec6c9fb69988767718fab1d7e3",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/_Old-Syllabus-Subjects/PLB655_Foreign-Policies-of-China-Japan-and-India/PYQs-and-Assignments/Sem-End_2023-24_PLB-655.pdf",
+   "s": 151819,
+   "h": "f61b6d6b12bec3b027d870b5399af61e91dfd21f339e9c7df33c8bf7c60765c0",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/_Old-Syllabus-Subjects/PLB251_Modern-Political-Trends/PYQs-and-Assignments/Sem-End_2018-19_PLB-251.pdf",
+   "s": 205580,
+   "h": "e9a6967fd64a54023cf81defe8e1c70d2297270e92579b42be1e9e55fb07830b",
+   "t": 1798168582,
+   "meta": {
+    "year": "2018-19",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/Sem2/PLBOMJ2001_Contemporary-Models-of-Government-Uk-Us-France-and-Switzerland/PYQs-and-Assignments/Sem-End_2018-19_PLB-252.pdf",
+   "s": 192894,
+   "h": "bc21cf0c6be85d421e0923a557658b10bbdfeb247ba5f3df29f90d253aa18455",
+   "t": 1798168582,
+   "meta": {
+    "year": "2018-19",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/Sem2/PLBOMJ2001_Contemporary-Models-of-Government-Uk-Us-France-and-Switzerland/PYQs-and-Assignments/Sem-End_2018-19_PLB-252_2.pdf",
+   "s": 199119,
+   "h": "97d37c6f6afb953d929a77979e55bcc44fa16bdfe505ea6d5ec35717c5339a09",
+   "t": 1798168582,
+   "meta": {
+    "year": "2018-19",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/_Old-Syllabus-Subjects/PLB201_Modern-Governments/PYQs-and-Assignments/Sem-End_2018-19.pdf",
+   "s": 113376,
+   "h": "3e513f50b64108a9d4a45e740a8aba27ffc3fcee5e213d2730199fa8e5ca6d91",
+   "t": 1798168582,
+   "meta": {
+    "year": "2018-19",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/_Old-Syllabus-Subjects/PLB251_Modern-Political-Trends/PYQs-and-Assignments/Sem-End_2022-23_Backlog.pdf",
+   "s": 196182,
+   "h": "015d9a0b65d78a45e47776fe5955e6de1894a5fcc06169f2c473d8ec8f790505",
+   "t": 1798168582,
+   "meta": {
+    "year": "2022-23",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/_Old-Syllabus-Subjects/PLB251_Modern-Political-Trends/PYQs-and-Assignments/Sem-End_2022-23_Backlog_A.pdf",
+   "s": 197085,
+   "h": "2fc065cbbd9d0ab6dbdb072dc100218f816478c7602dbea84c78916219799a7c",
+   "t": 1798168582,
+   "meta": {
+    "year": "2022-23",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/Sem2/PLBOMJ2001_Contemporary-Models-of-Government-Uk-Us-France-and-Switzerland/PYQs-and-Assignments/Sem-End_2022-23_Backlog.pdf",
+   "s": 196273,
+   "h": "cb3f583e94e535416fb6c06b13b11039469ed03e1a9a221052d62ba7ad8ed978",
+   "t": 1798168582,
+   "meta": {
+    "year": "2022-23",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/Sem2/PLBOMJ2001_Contemporary-Models-of-Government-Uk-Us-France-and-Switzerland/PYQs-and-Assignments/Sem-End_2022-23_PLB-252-A.pdf",
+   "s": 190066,
+   "h": "38f3203e8b09e6b4c0c0efc1b8dec71ea4ddbc95e359cd1bb95faeb813a387aa",
+   "t": 1798168582,
+   "meta": {
+    "year": "2022-23",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/Sem4/PLBOMJ4002_Issues-in-Indian-Politics/PYQs-and-Assignments/Sem-End_2018-19_PLB-451.pdf",
+   "s": 218158,
+   "h": "2b8148c04020addb347837f16b9b6af6c0a48a825e934dcbb86866a920e383d7",
+   "t": 1798168582,
+   "meta": {
+    "year": "2018-19",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/Sem4/PLBOMJ4001_Modern-Western-Political-Thought/PYQs-and-Assignments/Sem-End_2018-19_PLB-452.pdf",
+   "s": 196762,
+   "h": "511280a080585ee6038609733b955b92bbae2602e702e2357e9f5ccd746896d1",
+   "t": 1798168582,
+   "meta": {
+    "year": "2018-19",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/Sem4/PLBOMJ4001_Modern-Western-Political-Thought/PYQs-and-Assignments/Sem-End_2018-19_PLB-452_2.pdf",
+   "s": 266525,
+   "h": "e2bcf37ff19f6a14b2e599c824b6dbd92d23143c6958887ed2cde86b3334e53e",
+   "t": 1798168582,
+   "meta": {
+    "year": "2018-19",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/Sem6/PLBOMJ6001_Introduction-to-International-Relations/PYQs-and-Assignments/Sem-End_2018-19_PLB-651.pdf",
+   "s": 230812,
+   "h": "d160beb6f35dce72d0a5b579ddb88fc2d3906c31b4f3bad844b2e3fa7ff5eaf9",
+   "t": 1798168582,
+   "meta": {
+    "year": "2018-19",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/_Old-Syllabus-Subjects/PLB601_Issues-in-Public-Administration/PYQs-and-Assignments/Sem-End_2018-19.pdf",
+   "s": 186104,
+   "h": "445c68eabcff0b0c5ac4893e870af1bb3f29cdef037699b1bd3d3d212e344b84",
+   "t": 1798168582,
+   "meta": {
+    "year": "2018-19",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/_Old-Syllabus-Subjects/PLB402_Political-Thought-Hobbes-to-Marx/PYQs-and-Assignments/Sem-End_2018-19_PLB-402.pdf",
+   "s": 162127,
+   "h": "c68a28558d7ddc42ffa7cf87b86d38c83c1bc4eaa028b96282eaa55d9743481e",
+   "t": 1798168582,
+   "meta": {
+    "year": "2018-19",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/_Old-Syllabus-Subjects/PLB653_Issues-in-Public-Administration/PYQs-and-Assignments/Sem-End_2018-19_PLB-653.pdf",
+   "s": 269264,
+   "h": "3c7c9f324257899dc567ded9b3f965092ddefcddb6893870ae5ea77e08977cc0",
+   "t": 1798168582,
+   "meta": {
+    "year": "2018-19",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/_Old-Syllabus-Subjects/PLB654_Freedom-Struggle-and-Constitutional-Process-in-India/PYQs-and-Assignments/Sem-End_2018-19_PLB-654.pdf",
+   "s": 255295,
+   "h": "92dc8e95e37e09386e3aad40518b695f6b0965cd722c49c7e63d96ba1ac132c0",
+   "t": 1798168582,
+   "meta": {
+    "year": "2018-19",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/_Old-Syllabus-Subjects/PLB655_Foreign-Policies-of-China-Japan-and-India/PYQs-and-Assignments/Sem-End_2018-19_PLB-655.pdf",
+   "s": 209409,
+   "h": "8d1842dc9914656c0d508d5f2356a38b80d21e61c29540594a6d49950d73a77b",
+   "t": 1798168582,
+   "meta": {
+    "year": "2018-19",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/_Old-Syllabus-Subjects/PLB657_UN-and-Global-Issues/PYQs-and-Assignments/Sem-End_2018-19_PLB-657.pdf",
+   "s": 233835,
+   "h": "0991cb2c2f9c110ff9f2efa76d3a99fd0ab0b296a087fa26057e50f276b97d6d",
+   "t": 1798168582,
+   "meta": {
+    "year": "2018-19",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/Electives/PLBOMJ7E12_Human-Rights-in-India-a/PYQs-and-Assignments/Sem-End_2018-19_PLB-658.pdf",
+   "s": 180748,
+   "h": "0fc57cdbb6ec2c92ada5490a20c8f2f7d585961ea41c5874959e4532be40e61b",
+   "t": 1798168582,
+   "meta": {
+    "year": "2018-19",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/_Old-Syllabus-Subjects/PLB607_UN-and-Global-Issues/PYQs-and-Assignments/Sem-End_2018-19.pdf",
+   "s": 152032,
+   "h": "572963277c3f61ae16117ae7504aeb9579a4563cb86fdc037dd8d8d283c24eb5",
+   "t": 1798168582,
+   "meta": {
+    "year": "2018-19",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/_Old-Syllabus-Subjects/PLB603_Major-Concepts-and-Theory-Building-in-Political-Science/PYQs-and-Assignments/Sem-End_2018-19.pdf",
+   "s": 159666,
+   "h": "3b1473e39d8dfe3202c0521f29f405318b1aac72d8eeae185b9d808355cc55dc",
+   "t": 1798168582,
+   "meta": {
+    "year": "2018-19",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/_Old-Syllabus-Subjects/PLB608_Human-Rights-in-Indian-Perspective/PYQs-and-Assignments/Sem-End_2018-19.pdf",
+   "s": 170111,
+   "h": "ed6d6c4bafc8d54f734f83255dc7f7e42943fc22fed8680de5990dd5374bd4be",
+   "t": 1798168582,
+   "meta": {
+    "year": "2018-19",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/Sem1/PLBOMJ1001_Principles-of-Political-Science/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "s": 208410,
+   "h": "1ebc764e4bf44a10005307ce4a67b9c17a9cc07e56e9df43d06e70c4ec7dc3a1",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/Sem1/PLBOMN1004_Introduction-to-Political-Science/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "s": 224263,
+   "h": "cc89d911bf8657842d48bd1585900ac0a98c980296a114e5c7ebdff95bcaa2b1",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/Sem1/PLBOMN1005_Organizing-Principles-of-Government/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "s": 262771,
+   "h": "a75c4f899ae271777b1f352778ee1c9fa4e8a9a55cf98e6f8e425558d2f3bdea",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/Sem1/PLBOGE1006_Understanding-Politics/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "s": 236144,
+   "h": "c17624a8efbfef3f2fd5e53b0f5e4f281171cac511f15ff0fcbabcfab784266c",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/Sem1/PLBOMJ1002_Modern-Governments-Concepts-and-Classification/PYQs-and-Assignments/Sem-End_2023-24_PLB-152.pdf",
+   "s": 215485,
+   "h": "adce327ef0326ced5f87ca18a1b33d4833a1ed3154dd0b2678f9bfcf4e6212a2",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/Sem1/PLBOMJ1002_Modern-Governments-Concepts-and-Classification/PYQs-and-Assignments/Sem-End_2023-24_Backlog_PLB-152-A.pdf",
+   "s": 214658,
+   "h": "437e20b7e8b610736d1185f86ff84e320a5c76c2b55da04d492644a7a61d308d",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/Sem1/PLBOMJ1001_Principles-of-Political-Science/PYQs-and-Assignments/Sem-End_2023-24_Backlog_PLB-151-A.pdf",
+   "s": 212384,
+   "h": "469d4835bb5431b7b08d9279b6d3a66a6ad100b925ab6fd21d5ea218e5bffa78",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/Sem3/PLBOMJ3001_Western-Political-Thought-Ancient-and-Medieval/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "s": 184519,
+   "h": "f7b5538a2ba3a5d1c5a2f6942b58507bfce0fb7a0f121aa05efc03630dc0e98d",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/Sem3/PLBOMJ3002_Indian-Political-Structure/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "s": 229864,
+   "h": "691b2f01c98a0bdc817707a4f0d41ae27703ba3439d7da4b39702d3b625b51fe",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/Sem3/PLBOMJ3003_Ancient-Indian-Political-Thought/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "s": 273450,
+   "h": "04424161f16c562b96a4ee1d9dde9ac80bd725f43550a8234a5bb090313f9c11",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/Sem3/PLBOMN3004_Western-Political-Philosophy-Plato-Machiavelli/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "s": 246872,
+   "h": "b5d5f7aa1992f6660de93c1bae8374d58f30ea87c9a6cf470d75af543728e612",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/Sem3/PLBOMN3005_Indian-Political-System-Institutions-and-Functions/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "s": 255103,
+   "h": "deac0ff6b8145ea36b24283eeca24542993d855f43ed840f152f3c603a97ff01",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/Sem3/PLBOGE3006_Political-Ideologies/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "s": 199939,
+   "h": "2904af398270d7a8ed5bd47a387f5bf1dfeb7c59a69909c365f1b545fbb56304",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/Sem3/PLBOVA3007_Ethics-and-Politics/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "s": 183306,
+   "h": "75a755b1ac5bf2bd7e4495350ec32dcc1f0a3b06f5bdabb6acfd768d620ae7d8",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/Sem3/PLBVOC3008_Political-and-Social-Survey-Methods-and-Techniques/PYQs-and-Assignments/Sem-End_2023-24_PLBOVO-3008.pdf",
+   "s": 284684,
+   "h": "9ae4cb6285ce1cfbb6daef11ca14aaabc0ce4322e4fc1a15f88ab259971685b9",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/_Old-Syllabus-Subjects/PLB351_Western-Political-Thought-Plato-to-Rousseau/PYQs-and-Assignments/Sem-End_2023-24_PLB-351-A.pdf",
+   "s": 200750,
+   "h": "d74452f34e941d0f856888bfce0d251b47db41541b1771f4ae01ee7b79f9f073",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/Sem3/PLBOMJ3002_Indian-Political-Structure/PYQs-and-Assignments/Sem-End_2023-24_PLB-352-A.pdf",
+   "s": 202507,
+   "h": "6688a2dc89d526d30e7e9ea2f4ddb0a771ac0c389daa216794b7be47fdebe3a4",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/_Old-Syllabus-Subjects/PLB351_Western-Political-Thought-Plato-to-Rousseau/PYQs-and-Assignments/Sem-End_2023-24_PLB-351.pdf",
+   "s": 222740,
+   "h": "34081f1ac71e146b03e7a233b1b88589e9220bbfa28200d3920256f837c21d8e",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/_Old-Syllabus-Subjects/PLB551_International-Relations-Concept-and-Theory/PYQs-and-Assignments/Sem-End_2023-24_PLB-551.pdf",
+   "s": 207878,
+   "h": "28be4b850ff6289430c70b9f9138628abc440f9c013104350f9a2bf5a0412409",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/_Old-Syllabus-Subjects/PLB552_Modern-Political-Theory-Approaches-and-Methods/PYQs-and-Assignments/Sem-End_2023-24_PLB-552.pdf",
+   "s": 211221,
+   "h": "fd7f965577d0dab77f3268a93bf22bebe36aaeb36e0208fa078aecbc8138a8b1",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/Sem5/PLBOMJ5002_Principles-of-Public-Administration/PYQs-and-Assignments/Sem-End_2023-24_PLB-553.pdf",
+   "s": 307654,
+   "h": "f5efe2a1c7fbb8cf0f79237299166efbf7038664b5135f237ec2951b6914b435",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/_Old-Syllabus-Subjects/PLB554_Nationalism-and-Constitutional-Growth-in-India/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "s": 240109,
+   "h": "648489cb259362159933b1cfb36719eb3725dcc63f57436ffdde8c82e80c498a",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/Electives/PLBOXO5005_Foreign-Policies-of-Major-Powers/PYQs-and-Assignments/Sem-End_2023-24_PLB-555.pdf",
+   "s": 230926,
+   "h": "171edd92a710b3d48ddfa5ebfc5af8043c1114fc5a59bbf4fc2df8f3179a01f6",
+   "t": 1798168582,
+   "meta": {
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/Electives/PLBOXO6005_International-Organizations/PYQs-and-Assignments/Sem-End_2023-24_PLB-557.pdf",
+   "s": 256868,
+   "h": "fbe35d0b732f3672d90b1fbc4390d419bc0aad7fe67e308c637c9734fbd7f296",
+   "t": 1798168582,
+   "meta": {
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/Sem5/PLBOMJ5003_Introduction-to-Human-Rights/PYQs-and-Assignments/Sem-End_2023-24_PLB-558.pdf",
+   "s": 256399,
+   "h": "54b776c3ea008b0ea33005aa7718364999ac897ffad34a62fdb4669de050271b",
+   "t": 1798168582,
+   "meta": {
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/_Old-Syllabus-Subjects/PLB592_Basic-Political-Concepts-and-Indian-Constitution/PYQs-and-Assignments/Sem-End_2023-24_PLB-592.pdf",
+   "s": 202098,
+   "h": "1f3ee80cf0334efc528a750e4442879d625db72f1663ff0db785de13ebe41382",
+   "t": 1798168582,
+   "meta": {
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/_Old-Syllabus-Subjects/PLB251_Modern-Political-Trends/PYQs-and-Assignments/Sem-End_2018-19.pdf",
+   "s": 280902,
+   "h": "d97831e0dd977fbdd3614918fde617d61a9bd2f52c0959f2a8801bc18b30278e",
+   "t": 1798168582,
+   "meta": {
+    "year": "2018-19",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/Sem2/PLBOMJ2001_Contemporary-Models-of-Government-Uk-Us-France-and-Switzerland/PYQs-and-Assignments/Sem-End_2018-19_PLB-252_3.pdf",
+   "s": 330982,
+   "h": "b4c1dd181a06c69270e83d72a2ad7303a50a42fc391c399a3d7a05c4456d2e1e",
+   "t": 1798168582,
+   "meta": {
+    "year": "2018-19",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/Sem1/PLBOMJ1001_Principles-of-Political-Science/PYQs-and-Assignments/Sem-End_2022-23.pdf",
+   "s": 319717,
+   "h": "b4c053dd885632d541fdd0637ae9bc19e01cac796cd8c46bfce3793f60209957",
+   "t": 1798168582,
+   "meta": {
+    "year": "2022-23",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/Sem1/PLBOMJ1002_Modern-Governments-Concepts-and-Classification/PYQs-and-Assignments/Sem-End_2022-23.pdf",
+   "s": 358859,
+   "h": "143ddbe49e21725715a4544e782d1ada79dccb82298d65a80128b96ea8800af2",
+   "t": 1798168582,
+   "meta": {
+    "year": "2022-23",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/Sem1/PLBOMJ1003_Introduction-to-the-Constitution-of-India/PYQs-and-Assignments/Sem-End_2022-23.pdf",
+   "s": 461437,
+   "h": "4b018ee6635317a4ba770b618e59bc2f6b7413cdf8e2bc7c14b06dcb05e49f80",
+   "t": 1798168582,
+   "meta": {
+    "year": "2022-23",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/Sem1/PLBOMN1004_Introduction-to-Political-Science/PYQs-and-Assignments/Sem-End_2022-23.pdf",
+   "s": 310206,
+   "h": "b2f3b409f600442b727fcc6102abb5303e9ccffe9d13e1a276a5de828e7fcf67",
+   "t": 1798168582,
+   "meta": {
+    "year": "2022-23",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/Sem1/PLBOMN1005_Organizing-Principles-of-Government/PYQs-and-Assignments/Sem-End_2022-23.pdf",
+   "s": 300083,
+   "h": "6b3e5b81de7c474721c07c2f96093bc1075700fd9c6598b94fde819a2b6bcb6f",
+   "t": 1798168582,
+   "meta": {
+    "year": "2022-23",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/Sem1/PLBOGE1006_Understanding-Politics/PYQs-and-Assignments/Sem-End_2022-23.pdf",
+   "s": 342174,
+   "h": "ff2b118f6b158e99f12d407e4918c80c9f17959a44628ba3fc52ebc02ee542c2",
+   "t": 1798168582,
+   "meta": {
+    "year": "2022-23",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/Sem1/PLBOMJ1002_Modern-Governments-Concepts-and-Classification/PYQs-and-Assignments/Sem-End_2022-23_Backlog_PLB-152.pdf",
+   "s": 324735,
+   "h": "19b82d9e668e0a758f191d0fb98640765bb647847885f234cb52ecb2646f036f",
+   "t": 1798168582,
+   "meta": {
+    "year": "2022-23",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/Sem1/PLBOMJ1001_Principles-of-Political-Science/PYQs-and-Assignments/Sem-End_2022-23_Backlog_PLB-151-A.pdf",
+   "s": 307591,
+   "h": "987d40db0604a2ffaa793e85230ecb9d25393c92df04bd2730181d3392af705c",
+   "t": 1798168582,
+   "meta": {
+    "year": "2022-23",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/_Old-Syllabus-Subjects/PLB552_Modern-Political-Theory-Approaches-and-Methods/PYQs-and-Assignments/Sem-End_2022-23_PLB-552.pdf",
+   "s": 295482,
+   "h": "e17a1296478cee0af26e1d8b7ae5d6e04267c2abd866f026da6ca800311f49c7",
+   "t": 1798168582,
+   "meta": {
+    "year": "2022-23",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/Sem5/PLBOMJ5002_Principles-of-Public-Administration/PYQs-and-Assignments/Sem-End_2022-23_PLB-553.pdf",
+   "s": 317324,
+   "h": "1269472a202a101b3aae8e6cbdb5fa55fc2e4a99249c22f33a49706bd22b8899",
+   "t": 1798168582,
+   "meta": {
+    "year": "2022-23",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/Electives/PLBOXO5005_Foreign-Policies-of-Major-Powers/PYQs-and-Assignments/Sem-End_2022-23_PLB-555.pdf",
+   "s": 262777,
+   "h": "a71b398f2949f6e5f239f12b06d240ac125475e945bb13f4fbca7f8c3313fdb1",
+   "t": 1798168582,
+   "meta": {
+    "year": "2022-23",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/Sem5/PLBOMJ5003_Introduction-to-Human-Rights/PYQs-and-Assignments/Sem-End_2022-23_PLB-558.pdf",
+   "s": 418336,
+   "h": "0761f037e86c512cebb34531dcaeab733139b60922512e707ba8fcd7a8be7f8d",
+   "t": 1798168582,
+   "meta": {
+    "year": "2022-23",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/_Old-Syllabus-Subjects/PLB592_Basic-Political-Concepts-and-Indian-Constitution/PYQs-and-Assignments/Sem-End_2022-23.pdf",
+   "s": 348866,
+   "h": "17985ffa4d5f2d5fc76d3a48750052316ffea0a3977fb5c66c319f39b95ce680",
+   "t": 1798168582,
+   "meta": {
+    "year": "2022-23",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/BA-Political-Science/_Old-Syllabus-Subjects/PLB351_Western-Political-Thought-Plato-to-Rousseau/PYQs-and-Assignments/Sem-End_2022-23_PLB-351-A_2.pdf",
+   "s": 235726,
+   "h": "8993ce9c2aec71ed3ddb846ba8a65d0a5619ec52d54f2cb9396dc3b50cac9c8e",
+   "t": 1798168582,
+   "meta": {
+    "year": "2022-23",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Political-Science/_Old-Syllabus-Subjects/PLM2001_International-Politics/PYQs-and-Assignments/Sem-End_2023-24_PLM-2001.pdf",
+   "s": 161614,
+   "h": "ad290e069671c2105c13aeba08372ce72127104dd89044facb76458b83e1a99d",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Political-Science/_Old-Syllabus-Subjects/PLM2002_Political-Sociology/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "s": 203866,
+   "h": "138dc8f007b1ff2f3f2ece589d82feabbcf3dd1a4346b7ad00ea9d81ecedc3f0",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Public-Administration/_Old-Syllabus-Subjects/PAM2003_Public-Administration-with-Special-Reference-to-India/PYQs-and-Assignments/Sem-End_2023-24_PAM-2003.pdf",
+   "s": 221514,
+   "h": "e37899247928a217dfc83afbe0ceea17eb6762d91abad717e7e2b80a01f8da8d",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Political-Science/Sem2/PLMOMJ2005_Political-Thought-Modern/PYQs-and-Assignments/Sem-End_2023-24_PLM-2004.pdf",
+   "s": 208617,
+   "h": "5bdcd5afe379cec3bfcdca642aaf74bce8880196bb9c388e1d06c3a7b3bc03e9",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Public-Administration/_Old-Syllabus-Subjects/PAM2001_Administration-and-Governance/PYQs-and-Assignments/Sem-End_2023-24_PAM-2001.pdf",
+   "s": 159997,
+   "h": "732a67db60db0a93e16af04b20a453f44a3706cf1e711cf7f87243fe5d3cd251",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Public-Administration/Sem1/PAMOMJ1005_Administrative-Thinkers/PYQs-and-Assignments/Sem-End_2023-24_PAM-2002.pdf",
+   "s": 165521,
+   "h": "f401a5353fecd21befd6cfe0b7b07c2236200019f9cd4a4942f0b0d54747a502",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Human-Rights/_Old-Syllabus-Subjects/HRM2001_Human-Rights-in-India-B/PYQs-and-Assignments/Sem-End_2023-24_HRM-2001.pdf",
+   "s": 145811,
+   "h": "228364fbb066398f116d91719eb3b63a3f97c77b1670b8f6a99de66b3680b75c",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Political-Science/_Old-Syllabus-Subjects/PLM4001_Social-and-Political-Thinkers-of-Modern-India/PYQs-and-Assignments/Sem-End_2023-24_PLM-4001.pdf",
+   "s": 141926,
+   "h": "d0bdc16a47fd957bfb718f94d7438c814376b61c7eede6c960118deeee53db3e",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Political-Science/Sem4/PLMOMJ4002_Issues-in-Indian-Politics/PYQs-and-Assignments/Sem-End_2023-24_PLM-4002.pdf",
+   "s": 196115,
+   "h": "1a9d5bd5f61bb840d156019b29baa1e3bd49a6da5e91b1f9385284a2ce4a0842",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Political-Science/Sem4/PLMOMJ4005_Research-and-Design-in-Social-Sciences/PYQs-and-Assignments/Sem-End_2023-24_PLM-4005.pdf",
+   "s": 178436,
+   "h": "39468003cada5a7072ce35a8cde177cda5be2f409a0dda94d6bc2567720fa582",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Political-Science/Sem4/PLMOMJ4009_Contemporary-Political-Theory/PYQs-and-Assignments/Sem-End_2023-24_PLM-4009.pdf",
+   "s": 185987,
+   "h": "e2f9d1d6e42b83bbecd58e63a438b4194fb0ad51317747bec05fab66923cc095",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Political-Science/Sem4/PLMOMJ4010_Federalism-Governance-and-Conflict-Management/PYQs-and-Assignments/Sem-End_2023-24_PLM-4010.pdf",
+   "s": 184621,
+   "h": "b9a32d240d42c321216853c188dceb2de80d512a55b9e021bf98eb394931dee8",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Public-Administration/Sem4/PAMOMJ4001_Issues-and-Areas-of-Indian-Administration/PYQs-and-Assignments/Sem-End_2023-24_PAM-4001.pdf",
+   "s": 173424,
+   "h": "df32a1a73e588cd6ead640741191738ac81cbc90d56410b16cf87b8369e0e7df",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Public-Administration/Sem4/PAMOMJ4002_Administration-and-Management/PYQs-and-Assignments/Sem-End_2023-24_PAM-4002.pdf",
+   "s": 200477,
+   "h": "b8904fb52e0f4530e9b3ee4304b9611b4332bf1380116210017727fbc84181cb",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Political-Science/Electives/PLMOMJ2E14_Issues-in-Public-Policy-Implementation/PYQs-and-Assignments/Sem-End_2023-24_PAM-4006.pdf",
+   "s": 175706,
+   "h": "2bd9f3e0af74e884be08f1fba1186d4f4df42bc27837257391f271e5d7af4e99",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Human-Rights/_Old-Syllabus-Subjects/HRM4001_Issues-in-Human-Rights-and-Judicial-Activism/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "s": 210298,
+   "h": "d2fcc5bd3506b9940644650717b9c0a14af7ffac583c8156e135ae69dcee8cc1",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Human-Rights/_Old-Syllabus-Subjects/HRM4003_Rights-of-Minorities-in-India-and-South-Asia/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "s": 215320,
+   "h": "e88b6a465e9a441cd07d0d1c2b9c1f57860a3890e2eb104084105601f6d9d069",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Human-Rights/_Old-Syllabus-Subjects/HRM4004_Rights-of-the-Child-with-Special-Reference-to-India/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "s": 168558,
+   "h": "3365162248a1ab8a441a37305a9ee30295becdeb6c5cdac45e7068ec82994309",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Political-Science/_Old-Syllabus-Subjects/PLM1002_Comparative-Politics/PYQs-and-Assignments/Sem-End_2023-24_PLM-1002.pdf",
+   "s": 223664,
+   "h": "8a0e33e565fac6272ba4a59a28743b048e72e609b867acf837d6559de5bdcbdc",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Political-Science/_Old-Syllabus-Subjects/PLM1005_International-Law-Peace/PYQs-and-Assignments/Sem-End_2023-24_PLM-1005.pdf",
+   "s": 252978,
+   "h": "5b4e595819ad5b371a3d98d407c1db3c16948220769b8b1f66b16cc747f94e80",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Public-Administration/_Old-Syllabus-Subjects/PAM1001_Personnel-Administration/PYQs-and-Assignments/Sem-End_2023-24_PAM-1001.pdf",
+   "s": 224641,
+   "h": "4833f25d4229940ce9effafd72e666c9f1638295136a3c9894a53c163ab68c9e",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Public-Administration/_Old-Syllabus-Subjects/PAM1005_Development-Administration-with-Special-Reference-to-India/PYQs-and-Assignments/Sem-End_2023-24_PAM-1005.pdf",
+   "s": 247406,
+   "h": "82c791b582dfe70cdb82b7d9107e6970d5bfef0e313d4b0172d57c1b2bbbcb52",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Human-Rights/_Old-Syllabus-Subjects/HRM1001_Introduction-to-Human-Rights/PYQs-and-Assignments/Sem-End_2023-24_HRM-1001.pdf",
+   "s": 281318,
+   "h": "3ae583c7bfad8e0b1fd536696f8228d3fcc975c2ea9f893e96dca092b2b9c040",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Human-Rights/Sem1/HRMOMJ1006_International-Humanitarian-Law/PYQs-and-Assignments/Sem-End_2023-24_HRM-1003.pdf",
+   "s": 242087,
+   "h": "82b3ce216cf7f12eb699b5b3366c9026bc21f2998f5d7f17ae8d915b3e9f6982",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Human-Rights/_Old-Syllabus-Subjects/HRM1004_Human-Rights-and-Social-Movements-in-India/PYQs-and-Assignments/Sem-End_2023-24_HRM-1004.pdf",
+   "s": 263140,
+   "h": "8d4f9bf28735dc364d473dfa274f9d9af461659710169e0f9d65dfe01781f40e",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Public-Administration/_Old-Syllabus-Subjects/PAM1002_Administrative-Thought/PYQs-and-Assignments/Sem-End_2023-24_PAM-1002.pdf",
+   "s": 235656,
+   "h": "61a50bb4691e0993cfe1fd14cfd9fe619ec7df8d01142af896634d14e8101d75",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Human-Rights/_Old-Syllabus-Subjects/HRM1002_Human-Rights-in-India-A/PYQs-and-Assignments/Sem-End_2023-24_HRM-1002.pdf",
+   "s": 241216,
+   "h": "bfb7b9dc5633e7f146e20a6d033d7ce2959e7f88a18dceb282db25e96f11104d",
+   "t": 1798168582,
+   "meta": {
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Political-Science/_Old-Syllabus-Subjects/PLM1005_International-Law-Peace/PYQs-and-Assignments/Sem-End_2023-24_PLM-1005_2.pdf",
+   "s": 286638,
+   "h": "e1e0a07cf2f9e5079807d0f1fc833ac088a348a02104646316bcc0decbae5d67",
+   "t": 1798168582,
+   "meta": {
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Human-Rights/_Old-Syllabus-Subjects/HRM2004_Human-Rights-Movements-International-Perspectives/PYQs-and-Assignments/Sem-End_2018-19_HRM-2004.pdf",
+   "s": 208553,
+   "h": "27f4cbaf4719832d3b73f29a107b6a415642a8ae51dc913c702110c9055309d7",
+   "t": 1798168582,
+   "meta": {
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Public-Administration/_Old-Syllabus-Subjects/PAM2003_Public-Administration-with-Special-Reference-to-India/PYQs-and-Assignments/Sem-End_2018-19_PLM-2003.pdf",
+   "s": 223018,
+   "h": "265a38ec29b7c73931286e984fa66c8075aa918783c6b20c630fb3a3e231a610",
+   "t": 1798168582,
+   "meta": {
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Political-Science/_Old-Syllabus-Subjects/PLM2001_International-Politics/PYQs-and-Assignments/Sem-End_2018-19_PLM-2001.pdf",
+   "s": 194222,
+   "h": "262245c6d980b60ab8c14c759f2a7a9bc65cb20da058eb01744f829849fca249",
+   "t": 1798168582,
+   "meta": {
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Public-Administration/Sem1/PAMOMJ1005_Administrative-Thinkers/PYQs-and-Assignments/Sem-End_2018-19_PAM-2002.pdf",
+   "s": 234684,
+   "h": "e1bd5ee8e9a7cd6bfffda1982b0763149bb0aa5f20b35f919e7606838a4068ce",
+   "t": 1798168582,
+   "meta": {
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Human-Rights/Electives/HRMOMJ2E16_Refugees-and-Migrants-Global-and-National-Perspective/PYQs-and-Assignments/Sem-End_2018-19_HRM-2002.pdf",
+   "s": 218940,
+   "h": "bf759e9f540f35465084006f6f9324e101548feedb6e9a15fe7ca2eaf6760f55",
+   "t": 1798168582,
+   "meta": {
+    "year": "2018-19",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Public-Administration/_Old-Syllabus-Subjects/PAM2001_Administration-and-Governance/PYQs-and-Assignments/Sem-End_2018-19.pdf",
+   "s": 194178,
+   "h": "d105219577dc8ff4a2914fe95deacaaa3db9c8280310a568f43489979cede1cf",
+   "t": 1798168582,
+   "meta": {
+    "year": "2018-19",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Human-Rights/_Old-Syllabus-Subjects/HRM2001_Human-Rights-in-India-B/PYQs-and-Assignments/Sem-End_2018-19.pdf",
+   "s": 193413,
+   "h": "871182ff2015e9d9efda99c7b6b79ac1a074f42230e018e500a4a1c6c8e48371",
+   "t": 1798168582,
+   "meta": {
+    "year": "2018-19",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Political-Science/Sem2/PLMOMJ2005_Political-Thought-Modern/PYQs-and-Assignments/Sem-End_2018-19_PLM-2004.pdf",
+   "s": 204981,
+   "h": "ebea4cda817953d3b8064919f0d73f9425d9e48ee8698e4e3a458340ed38eae3",
+   "t": 1798168582,
+   "meta": {
+    "year": "2018-19",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Political-Science/Electives/PLMOMJ2E11_International-Law-War-and-Peace/PYQs-and-Assignments/Sem-End_2018-19_PLM-2005.pdf",
+   "s": 209705,
+   "h": "ecf2d5c5a631c3383852b7fd466fbbb8ce5e9e718f46e61b1462759377659fe4",
+   "t": 1798168582,
+   "meta": {
+    "year": "2018-19",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Political-Science/_Old-Syllabus-Subjects/PLM2001_International-Politics/PYQs-and-Assignments/Sem-End_2022-23.pdf",
+   "s": 160986,
+   "h": "665cae291d77807deced9b31a44ed6cb5a54dca337c3992aeb7aa60be5317fef",
+   "t": 1798168582,
+   "meta": {
+    "year": "2022-23",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Political-Science/_Old-Syllabus-Subjects/PLM2002_Political-Sociology/PYQs-and-Assignments/Sem-End_2022-23.pdf",
+   "s": 181859,
+   "h": "1ce5173664d08e6e39201414415c825f4dbf1fc7b003691c2f6ce0400a82fbb1",
+   "t": 1798168582,
+   "meta": {
+    "year": "2022-23",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Public-Administration/_Old-Syllabus-Subjects/PAM2003_Public-Administration-with-Special-Reference-to-India/PYQs-and-Assignments/Sem-End_2022-23_PLM-PAM-2003.pdf",
+   "s": 227475,
+   "h": "c8280f8ada0654eb4cc0b0a633ebf779dc1d8ac48c5643bfaf246a306ddbcd4c",
+   "t": 1798168582,
+   "meta": {
+    "year": "2022-23",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Political-Science/Sem2/PLMOMJ2005_Political-Thought-Modern/PYQs-and-Assignments/Sem-End_2022-23_PLM-PAM-2004.pdf",
+   "s": 166538,
+   "h": "6b2fc1a12174c31beb4f9b23033147711964b0a39e1d7299a8a601f6cfc83316",
+   "t": 1798168582,
+   "meta": {
+    "year": "2022-23",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Political-Science/Electives/PLMOMJ2E11_International-Law-War-and-Peace/PYQs-and-Assignments/Sem-End_2022-23_PLM-2005.pdf",
+   "s": 192466,
+   "h": "d275134c84b55454e11a5d12e4637f7343880ddf414c839934c95fe02feb675d",
+   "t": 1798168582,
+   "meta": {
+    "year": "2022-23",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Human-Rights/_Old-Syllabus-Subjects/HRM2001_Human-Rights-in-India-B/PYQs-and-Assignments/Sem-End_2022-23.pdf",
+   "s": 234294,
+   "h": "0fdf010f02ac832accc3a76b53105aec52faf8f1ea87dc0007dc46b213b916b1",
+   "t": 1798168582,
+   "meta": {
+    "year": "2022-23",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Human-Rights/Electives/HRMOMJ2E16_Refugees-and-Migrants-Global-and-National-Perspective/PYQs-and-Assignments/Sem-End_2022-23_HRM-2002.pdf",
+   "s": 232548,
+   "h": "df3f8184a4a5f2f9009fdb698348c718d06b1f10858d179593a02a6b6a02617d",
+   "t": 1798168582,
+   "meta": {
+    "year": "2022-23",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Human-Rights/_Old-Syllabus-Subjects/HRM2003_International-Human-Rights/PYQs-and-Assignments/Sem-End_2022-23.pdf",
+   "s": 236420,
+   "h": "5d6f7f3508c29d2a185d3f7e0b9ec87db07a5c8c1a3742297d7171f9ecb1ed85",
+   "t": 1798168582,
+   "meta": {
+    "year": "2022-23",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Human-Rights/_Old-Syllabus-Subjects/HRM2004_Human-Rights-Movements-International-Perspectives/PYQs-and-Assignments/Sem-End_2022-23.pdf",
+   "s": 324609,
+   "h": "7f2523efb589bc82b447dacc983b0c78c86f1fa83b8cd7e5a29f40f3a0a9c466",
+   "t": 1798168582,
+   "meta": {
+    "year": "2022-23",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Political-Science/_Old-Syllabus-Subjects/PLM3001_Modern-Indian-Social-and-Political-Thought/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "s": 195708,
+   "h": "729d7a0271e2fc93dd0590bcffeed26959c59bd4422da05a217e8d0586a5ff43",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Political-Science/_Old-Syllabus-Subjects/PLM3002_Contemporary-Problems-of-Indian-Democracy/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "s": 238606,
+   "h": "b477a5dda5d49746b5f150d8307e5139f07c9bfc20ca087784de8cf09a0a7a24",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Political-Science/_Old-Syllabus-Subjects/PLM3004_International-Politics-in-West-Asia/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "s": 206451,
+   "h": "961901c2b48dce62329cee15106674433534bf233349bc9c05b2d5d9055075b4",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Political-Science/_Old-Syllabus-Subjects/PLM3005_Foreign-Policy-of-India/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "s": 229051,
+   "h": "ff711e39e72b0243496532d1420d90a60f33022cf558656e6e338f25fef9164d",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Political-Science/_Old-Syllabus-Subjects/PLM3009_Global-Peace-and-Security/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "s": 253331,
+   "h": "30eb81ae44ce4a229aef8410a7ea98b73c2f03384117c22b9963eb5b495c4c54",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Political-Science/_Old-Syllabus-Subjects/PLM3010_Contemporary-Political-Ideologies/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "s": 234985,
+   "h": "628b35bd8361280ec86a6983fd819525979ffe7aa05e557c67c1a37e68533417",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Public-Administration/_Old-Syllabus-Subjects/PAM3001_Administrative-Setup-of-India/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "s": 222253,
+   "h": "a6a3fc9d85e8d5b54e31e6bc11361f64f7a99543829534f7fa764366179352b4",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Public-Administration/_Old-Syllabus-Subjects/PAM3002_Principles-of-Management/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "s": 241403,
+   "h": "79b5e0a895eef5ee0c77e5d0c363f47aef8f60a29f009904493ad1154cf4b510",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Public-Administration/_Old-Syllabus-Subjects/PAM3003_Financial-Administration-in-India/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "s": 206811,
+   "h": "147c5250a7dadb0ea7503bd672f1a6233d8912a58f9dc23f7ec8d2fff3fcc2c3",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Public-Administration/_Old-Syllabus-Subjects/PAM3004_Comparative-Local-Administration-India-and-France/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "s": 228023,
+   "h": "5d12073f408ee7c0e0c3fa5210a82561d93a32c90eafae1c3712756dc6e2aa91",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Public-Administration/_Old-Syllabus-Subjects/PAM3006_Public-Policy/PYQs-and-Assignments/Sem-End_2023-24_PAM-3006.pdf",
+   "s": 209705,
+   "h": "1c1723316e046808e3343e3bfce1313b63177e85994e0874755649e886540d8d",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Human-Rights/Sem1/HRMOMJ1005_Human-Rights-of-Women/PYQs-and-Assignments/Sem-End_2023-24_HRM-3001.pdf",
+   "s": 254677,
+   "h": "514e8f94b0e8eefc6361b445a41e7e13dc6d7d4c0d4cc1118ea92b0580fa59d0",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Human-Rights/_Old-Syllabus-Subjects/HRM3003_International-Perspective-on-Minority-Rights/PYQs-and-Assignments/Sem-End_2023-24_HRM-3003.pdf",
+   "s": 259269,
+   "h": "7adbc858ff2db3c47c17eb1b0df709ef25798d437376b80579079ce00a5b3c74",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Political-Science/_Old-Syllabus-Subjects/PLM3091_Indian-Polity/PYQs-and-Assignments/Sem-End_2023-24_PLM-HRM-PAM-3091.pdf",
+   "s": 199367,
+   "h": "9634a76e84a872505e5b55fa8ac0c744de84c8118011d5cb9a761d84adfe567d",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Human-Rights/_Old-Syllabus-Subjects/HRM3004_Regional-System-for-the-Protection-of-Human-Rights/PYQs-and-Assignments/Sem-End_2023-24_HRM-3004.pdf",
+   "s": 274440,
+   "h": "ff94bd90edee8aa00004320c1294320491747cd677224ef90982c3a0b8ca5de7",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Political-Science/_Old-Syllabus-Subjects/PLM3002_Contemporary-Problems-of-Indian-Democracy/PYQs-and-Assignments/Sem-End_2022-23_PLM-HRM-3002.pdf",
+   "s": 290566,
+   "h": "a3ba24ba674693163a032609fd6999d52f5e1a8ebba1afaecafb8d0e6dee10fa",
+   "t": 1798168582,
+   "meta": {
+    "year": "2022-23",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Political-Science/_Old-Syllabus-Subjects/PLM3003_International-Organization/PYQs-and-Assignments/Sem-End_2022-23.pdf",
+   "s": 284809,
+   "h": "a13e3a38a087e0dfb33743341975ecc497291565c8edb7e22df0d9074cbd0165",
+   "t": 1798168582,
+   "meta": {
+    "year": "2022-23",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Political-Science/_Old-Syllabus-Subjects/PLM3004_International-Politics-in-West-Asia/PYQs-and-Assignments/Sem-End_2022-23.pdf",
+   "s": 248486,
+   "h": "f83e17a94ef72fd41385259d92f5e7661c09f383c6b8d0e95338e23ac1dad7b3",
+   "t": 1798168582,
+   "meta": {
+    "year": "2022-23",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Political-Science/_Old-Syllabus-Subjects/PLM3006_Muslim-Political-Thinkers/PYQs-and-Assignments/Sem-End_2022-23_PLM-3006.pdf",
+   "s": 238769,
+   "h": "1f377cc03c9f0189cec226fa271b79c9c9e90f5184efbe1a3b4396bc9ebfb513",
+   "t": 1798168582,
+   "meta": {
+    "year": "2022-23",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Political-Science/_Old-Syllabus-Subjects/PLM3007_Federalism-and-Union-State-Relations-in-India/PYQs-and-Assignments/Sem-End_2022-23_PLM-3007.pdf",
+   "s": 237229,
+   "h": "22ed0f9028fc58c1590a203ba431e423723c873d9979a6a0a99980881d3ea6bc",
+   "t": 1798168582,
+   "meta": {
+    "year": "2022-23",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Political-Science/_Old-Syllabus-Subjects/PLM3008_Research-Methodology/PYQs-and-Assignments/Sem-End_2022-23_PLM-3008.pdf",
+   "s": 244595,
+   "h": "94117e6a8e7427a46334cf7ed7b36300908a80dd58c5fd099093525a6a422ccf",
+   "t": 1798168582,
+   "meta": {
+    "year": "2022-23",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Political-Science/_Old-Syllabus-Subjects/PLM3009_Global-Peace-and-Security/PYQs-and-Assignments/Sem-End_2022-23.pdf",
+   "s": 261492,
+   "h": "f20e26ffb843c34d23a25ae7fa5331b427aa5ba35d8e74fc34540cef6ff40b1f",
+   "t": 1798168582,
+   "meta": {
+    "year": "2022-23",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Political-Science/_Old-Syllabus-Subjects/PLM3010_Contemporary-Political-Ideologies/PYQs-and-Assignments/Sem-End_2022-23.pdf",
+   "s": 217651,
+   "h": "c39d3ed31882f53983de83b6f7a4ad3a7777172f6cc369597cc48e3d64fb2118",
+   "t": 1798168582,
+   "meta": {
+    "year": "2022-23",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Political-Science/_Old-Syllabus-Subjects/PLM3091_Indian-Polity/PYQs-and-Assignments/Sem-End_2022-23.pdf",
+   "s": 191697,
+   "h": "a8074f925f6cfe78f7ffe5fdc30599028370499efea1f995aaab3f3f060d280d",
+   "t": 1798168582,
+   "meta": {
+    "year": "2022-23",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Public-Administration/_Old-Syllabus-Subjects/PAM3001_Administrative-Setup-of-India/PYQs-and-Assignments/Sem-End_2022-23.pdf",
+   "s": 224999,
+   "h": "41f646343a9100ee17467a010776b260a924377a80d8cc6ec4c5c799a5b6a038",
+   "t": 1798168582,
+   "meta": {
+    "year": "2022-23",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Public-Administration/_Old-Syllabus-Subjects/PAM3002_Principles-of-Management/PYQs-and-Assignments/Sem-End_2022-23.pdf",
+   "s": 224272,
+   "h": "da2c6909da478c9fe20df89b501391bc28a28164b32cc58d833ff7262ec625a5",
+   "t": 1798168582,
+   "meta": {
+    "year": "2022-23",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Human-Rights/Sem1/HRMOMJ1005_Human-Rights-of-Women/PYQs-and-Assignments/Sem-End_2022-23_HRM-3001.pdf",
+   "s": 208520,
+   "h": "16a7e49a7d17ea9d2dd58728356f1ee90e25a171071133ded5867150ec07697b",
+   "t": 1798168582,
+   "meta": {
+    "year": "2022-23",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Political-Science/_Old-Syllabus-Subjects/PLM4001_Social-and-Political-Thinkers-of-Modern-India/PYQs-and-Assignments/Sem-End_2018-19.pdf",
+   "s": 213558,
+   "h": "8e34a395d37779d79c2f37df58d2501afaf4bae898136245b087910d93f3713f",
+   "t": 1798168582,
+   "meta": {
+    "year": "2018-19",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Public-Administration/Sem4/PAMOMJ4001_Issues-and-Areas-of-Indian-Administration/PYQs-and-Assignments/Sem-End_2018-19_PAM-4001.pdf",
+   "s": 276145,
+   "h": "4efdd622a6dd6a7cf8f378bd0badb1831550b44c19e566cc23dc15c68efb4b97",
+   "t": 1798168582,
+   "meta": {
+    "year": "2018-19",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Public-Administration/Sem4/PAMOMJ4002_Administration-and-Management/PYQs-and-Assignments/Sem-End_2018-19_PAM-4002.pdf",
+   "s": 244959,
+   "h": "2e9ab68194d23a28a818cb7df8e30c73c87e9c6a99ab4e0df1dd4c6516874bf8",
+   "t": 1798168582,
+   "meta": {
+    "year": "2018-19",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Political-Science/Sem4/PLMOMJ4002_Issues-in-Indian-Politics/PYQs-and-Assignments/Sem-End_2018-19_PLM-4002.pdf",
+   "s": 224273,
+   "h": "7b664f2a30112fb079e23d507ca5c85c550adba78badd1c59c6a835aeb60db60",
+   "t": 1798168582,
+   "meta": {
+    "year": "2018-19",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Political-Science/Sem4/PLMOMJ4003_The-United-Nations-and-World-Peace/PYQs-and-Assignments/Sem-End_2018-19_PLM-4003.pdf",
+   "s": 239707,
+   "h": "6e82298483180722956fd81ee34ad8ae8fa17e851c2df3dc45095fb1c34e9ceb",
+   "t": 1798168582,
+   "meta": {
+    "year": "2018-19",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Human-Rights/_Old-Syllabus-Subjects/HRM4003_Rights-of-Minorities-in-India-and-South-Asia/PYQs-and-Assignments/Sem-End_2018-19_HRM-4003.pdf",
+   "s": 240747,
+   "h": "a2ac849fd85424d205b95585ff7534c797a64f93a838237323b063edbfc6bdc8",
+   "t": 1798168582,
+   "meta": {
+    "year": "2018-19",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Public-Administration/_Old-Syllabus-Subjects/PAM4003_Financial-Administration-and-Management/PYQs-and-Assignments/Sem-End_2018-19_PAM-4003.pdf",
+   "s": 207786,
+   "h": "a925e0889f2b916befe05f51f1b5af35f766c51ed00f3994632c53e5dd230254",
+   "t": 1798168582,
+   "meta": {
+    "year": "2018-19",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Political-Science/Electives/PLMOMJ1E11_West-Asia-and-World-Politics/PYQs-and-Assignments/Sem-End_2018-19_PLM-4004.pdf",
+   "s": 230364,
+   "h": "adf4eb5bf688605de1b444457bb994117b2f6b75b1e4b2e2ba08fb7bd18e1eff",
+   "t": 1798168582,
+   "meta": {
+    "year": "2018-19",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Public-Administration/_Old-Syllabus-Subjects/PAM4004_Comparative-Local-Administration-UK-and-USA/PYQs-and-Assignments/Sem-End_2018-19_PAM-4004.pdf",
+   "s": 222915,
+   "h": "7279a259608036f3a104a08ab46a6770618a3823bdb3fb8b2a0e432ec99667a1",
+   "t": 1798168582,
+   "meta": {
+    "year": "2018-19",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Human-Rights/_Old-Syllabus-Subjects/HRM4004_Rights-of-the-Child-with-Special-Reference-to-India/PYQs-and-Assignments/Sem-End_2018-19_HRM-4004.pdf",
+   "s": 256601,
+   "h": "7d91572b8eee54a82d17387c2226ea72cf383cd8ab55f4dcb908412feabd63c6",
+   "t": 1798168582,
+   "meta": {
+    "year": "2018-19",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Political-Science/Sem4/PLMOMJ4005_Research-and-Design-in-Social-Sciences/PYQs-and-Assignments/Sem-End_2018-19_PLM-4005.pdf",
+   "s": 239016,
+   "h": "93378c34f286293a15d9d5c0ded71d9c56521c4572dd732c4bbec7937e346c1d",
+   "t": 1798168582,
+   "meta": {
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Political-Science/Sem4/PLMOMJ4010_Federalism-Governance-and-Conflict-Management/PYQs-and-Assignments/Sem-End_2018-19_PLM-4006.pdf",
+   "s": 252632,
+   "h": "29c056bc52d9da5b2025c8f3bab7a380a5a7f100b46fb22fea8edbe46616f29a",
+   "t": 1798168582,
+   "meta": {
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Political-Science/_Old-Syllabus-Subjects/PLM4007_International-Politics-in-South-Asia/PYQs-and-Assignments/Sem-End_2018-19_PLM-4007.pdf",
+   "s": 235149,
+   "h": "7e290aa9daa85cb407d4e86cea5edd3a47430e35166ae855c80ff18ef6daa487",
+   "t": 1798168582,
+   "meta": {
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Political-Science/_Old-Syllabus-Subjects/PLM4008_India-s-Defence-and-Security/PYQs-and-Assignments/Sem-End_2018-19_PLM-4008.pdf",
+   "s": 265626,
+   "h": "d2a60161c72ef9633db1fe8e960e5878b8297f5060ae019eb044f2f975b2d107",
+   "t": 1798168582,
+   "meta": {
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Political-Science/Sem4/PLMOMJ4009_Contemporary-Political-Theory/PYQs-and-Assignments/Sem-End_2018-19_PLM-4009.pdf",
+   "s": 235211,
+   "h": "ca9a8d988b88230f85b305f52ad2c1b2bcc2202288aa3b44775d5f03c1942af4",
+   "t": 1798168582,
+   "meta": {
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Political-Science/Sem4/PLMOMJ4010_Federalism-Governance-and-Conflict-Management/PYQs-and-Assignments/Sem-End_2018-19_PLM-4010.pdf",
+   "s": 239481,
+   "h": "3a8846216e287ea2ed252e0ac05e2d3a2008e6dbf3ad3fa992529f653b43ff2c",
+   "t": 1798168582,
+   "meta": {
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Political-Science/Sem4/PLMOMJ4002_Issues-in-Indian-Politics/PYQs-and-Assignments/Sem-End_2022-23_PLM-4002.pdf",
+   "s": 213586,
+   "h": "ab4df151ee8c269296bbca3ce9a714ab587c896c9de7d9bf2b802d131ebe243e",
+   "t": 1798168582,
+   "meta": {
+    "year": "2022-23",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Political-Science/Electives/PLMOMJ1E11_West-Asia-and-World-Politics/PYQs-and-Assignments/Sem-End_2022-23_PLM-4004.pdf",
+   "s": 156094,
+   "h": "0896c3551bb098dcaf0d1a1bacf5559bf18a2cf2cc77711032da756604f88034",
+   "t": 1798168582,
+   "meta": {
+    "year": "2022-23",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Political-Science/Sem4/PLMOMJ4010_Federalism-Governance-and-Conflict-Management/PYQs-and-Assignments/Sem-End_2022-23_PLM-PAM-4010.pdf",
+   "s": 260677,
+   "h": "c28d90bc960f8020ccc83853ab9c3ec3476a12ed1d0ab7cdf89d456a4b21b635",
+   "t": 1798168582,
+   "meta": {
+    "year": "2022-23",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Political-Science/Sem4/PLMOMJ4005_Research-and-Design-in-Social-Sciences/PYQs-and-Assignments/Sem-End_2022-23_PLM-PAM-HRM-4005.pdf",
+   "s": 206679,
+   "h": "6dd602fbbda467db7116c5c6179b21f9ab74221254eecd0aad4621f3d89ecdb0",
+   "t": 1798168582,
+   "meta": {
+    "year": "2022-23",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Political-Science/Sem4/PLMOMJ4009_Contemporary-Political-Theory/PYQs-and-Assignments/Sem-End_2022-23_PLM-HRM-4009.pdf",
+   "s": 241559,
+   "h": "d8c670d040486e6196014a9b6b237069ad9b01df95e3c40ae9d98da26c127163",
+   "t": 1798168582,
+   "meta": {
+    "year": "2022-23",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Political-Science/_Old-Syllabus-Subjects/PLM1001_International-Relations/PYQs-and-Assignments/Sem-End_2022-23_PLM-1001.pdf",
+   "s": 178052,
+   "h": "c67bb6ab598a08e4bc45e8afb2cccae23a4e3718c664c3749d7a20fabec6ed57",
+   "t": 1798168582,
+   "meta": {
+    "year": "2022-23",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Political-Science/_Old-Syllabus-Subjects/PLM1002_Comparative-Politics/PYQs-and-Assignments/Sem-End_2022-23_PLM-1002.pdf",
+   "s": 193203,
+   "h": "72af9a9b16418e3afd7a48a64f5256f75988fd9ece1a88a879615fd5e7680864",
+   "t": 1798168582,
+   "meta": {
+    "year": "2022-23",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Political-Science/_Old-Syllabus-Subjects/PLM1003_Principles-of-Public-Administration/PYQs-and-Assignments/Sem-End_2022-23_PLM-PAM-1003.pdf",
+   "s": 218621,
+   "h": "c47b7a6e17c9ddd059afac0445700e3dc327947d6d37b0b2d8af0fb7e1b13981",
+   "t": 1798168582,
+   "meta": {
+    "year": "2022-23",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Political-Science/Sem1/PLMOMJ1005_Political-Thought-Ancient-and-Medieval/PYQs-and-Assignments/Sem-End_2022-23_PLM-PAM-1004.pdf",
+   "s": 171291,
+   "h": "2c875a610d3f9593ef543e8eb879ab1092e7db3ed986a8ee32238d7f59941af3",
+   "t": 1798168582,
+   "meta": {
+    "year": "2022-23",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Political-Science/_Old-Syllabus-Subjects/PLM1005_International-Law-Peace/PYQs-and-Assignments/Sem-End_2022-23_PLM-HRM-1005.pdf",
+   "s": 231100,
+   "h": "55e56d4c3fd08fea7eeda976d9c3a0720430b72dfe8b9b599eeb66402ff62dd4",
+   "t": 1798168582,
+   "meta": {
+    "year": "2022-23",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Public-Administration/_Old-Syllabus-Subjects/PAM1001_Personnel-Administration/PYQs-and-Assignments/Sem-End_2022-23_PAM-1001.pdf",
+   "s": 209439,
+   "h": "133290164de9afacb79d589a7083c8475a28201b24ee9468f40c7299a51ed70c",
+   "t": 1798168582,
+   "meta": {
+    "year": "2022-23",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Public-Administration/_Old-Syllabus-Subjects/PAM1002_Administrative-Thought/PYQs-and-Assignments/Sem-End_2022-23_PAM-1002.pdf",
+   "s": 202244,
+   "h": "08a48813ae6a4b9f47c2f7528185cd13d05bd3385bb67638e393bb36228b7c0b",
+   "t": 1798168582,
+   "meta": {
+    "year": "2022-23",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Public-Administration/_Old-Syllabus-Subjects/PAM1005_Development-Administration-with-Special-Reference-to-India/PYQs-and-Assignments/Sem-End_2022-23_PAM-1005.pdf",
+   "s": 210398,
+   "h": "d08c439322aa461d0ae40b74e27702a9fe951def9a19cd72dba0c3954b63f5e7",
+   "t": 1798168582,
+   "meta": {
+    "year": "2022-23",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Human-Rights/_Old-Syllabus-Subjects/HRM1001_Introduction-to-Human-Rights/PYQs-and-Assignments/Sem-End_2022-23_HRM-1001.pdf",
+   "s": 224540,
+   "h": "8eeed881fa91421fce812e2bd4ee0a3a2683827dfb47f7a01bcd0a33b66a779b",
+   "t": 1798168582,
+   "meta": {
+    "year": "2022-23",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Human-Rights/_Old-Syllabus-Subjects/HRM1002_Human-Rights-in-India-A/PYQs-and-Assignments/Sem-End_2022-23_HRM-1002.pdf",
+   "s": 196048,
+   "h": "e7f844f7c0c3ff6151b284662c9949c82ae02c4f9aeb76b851966d8ae2eafc09",
+   "t": 1798168582,
+   "meta": {
+    "year": "2022-23",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Human-Rights/Sem1/HRMOMJ1006_International-Humanitarian-Law/PYQs-and-Assignments/Sem-End_2022-23_HRM-1003.pdf",
+   "s": 205394,
+   "h": "59ca00ba71bb09706dce06652a41ce9e2e299b6acdb27ebacc4f0541d2d28081",
+   "t": 1798168582,
+   "meta": {
+    "year": "2022-23",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Human-Rights/_Old-Syllabus-Subjects/HRM1004_Human-Rights-and-Social-Movements-in-India/PYQs-and-Assignments/Sem-End_2022-23_HRM-1004.pdf",
+   "s": 246806,
+   "h": "19ff987aa7e855d7e796a45cd001c1142868a717ec0aba7ed699d90b84be8f1c",
+   "t": 1798168582,
+   "meta": {
+    "year": "2022-23",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Statistics/_Old-Syllabus-Subjects/STM1005_Linear-Algebra-and-Matrix-Computations/PYQs-and-Assignments/Sem-End_2023-24_STM-1005.pdf",
+   "s": 1017546,
+   "h": "4c180b50d294ffab5de7e06b6dd4154e3c0a00fe1e0a3dd493d1895d3bbd35b7",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Operations-Research/_Old-Syllabus-Subjects/ORM3001_Optimization-Theory-and-Techniques-I/PYQs-and-Assignments/Sem-End_2023-24_ORM-3001.pdf",
+   "s": 637148,
+   "h": "7a758cd07154ee0c463e053834e49ed7e3adf9dfa61eb5c673dc8f8282d84857",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Operations-Research/_Old-Syllabus-Subjects/ORM3002_Marketing-and-Financial-Management/PYQs-and-Assignments/Sem-End_2023-24_ORM-3002.pdf",
+   "s": 585958,
+   "h": "c35061e5a51d620c947ab4f823999a5b5a963177ee6204689a791cd676de5baa",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Operations-Research/Sem2/ORMSMJ2005_Network-Flows-and-Dynamic-Programming/PYQs-and-Assignments/Sem-End_2023-24_ORM-3003.pdf",
+   "s": 537341,
+   "h": "bf30fd43412d5b9e20ceafbfd3fd8ef4a34e975aa636a0f7cba28a48d53d8ed1",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Operations-Research/_Old-Syllabus-Subjects/ORM3004_Decision-Theory-and-Scheduling-Management/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "s": 665742,
+   "h": "d0c8a0f71d01d0798c9df15dc9d42a2816a2fddf380083641cea1d27e7cb8352",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Operations-Research/_Old-Syllabus-Subjects/ORM3005_Fuzzy-Logic-and-Intelligent-Systems/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "s": 578474,
+   "h": "96d60a4c0b0f03c08230320969cf53ae094e9654a6ae5a18cc22a41d38260b2b",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Operations-Research/Sem1/ORMSMJ1007_Non-Linear-Optimization/PYQs-and-Assignments/Sem-End_2023-24_ORM-3003.pdf",
+   "s": 398658,
+   "h": "e2a5fe9164be6bd576151854939eb7c37e21d0f9b8fc54fb31ee4fbd54692e0f",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Operations-Research/Sem2/ORMSMJ2005_Network-Flows-and-Dynamic-Programming/PYQs-and-Assignments/Sem-End_2023-24_ORM-3005_2.pdf",
+   "s": 584066,
+   "h": "05b25ce936bc3638585739ea9708158c80286c5aa216ac4a48472ea7bc7a2c1d",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Operations-Research/Sem2/ORMSMJ2005_Network-Flows-and-Dynamic-Programming/PYQs-and-Assignments/Sem-End_2023-24_ORM-3005_3.pdf",
+   "s": 544703,
+   "h": "82ba9248917086333641c6365bc3ae6b66aa9a1b53de5ca8be76615f77fc58dd",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Operations-Research/Sem2/ORMSMJ2005_Network-Flows-and-Dynamic-Programming/PYQs-and-Assignments/Sem-End_2023-24_ORM-3006_2.pdf",
+   "s": 992512,
+   "h": "16734726d25274083020c266b1351863b9eb695e9ff721fa7f5a3f9ae4c93fd8",
+   "t": 1798168582,
+   "meta": {
+    "year": "2023-24",
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Operations-Research/Electives/ORMSMJ2E05_Fuzzy-Logic-and-Intelligent-Methods/PYQs-and-Assignments/Sem-End_2023-24_ORMSMJ3E05.pdf",
+   "s": 562630,
+   "h": "cf0174b3c0eba9f48d9e80f13751f75866b853105b4f3f9e0db158fb7a77d357",
+   "t": 1798168582,
+   "meta": {
+    "credit": "AMU website (official)"
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BSc-Geography/Sem1/GGBSMJ1001_Geomorphology/PYQs-and-Assignments/Sem-End_2024-25.pdf",
+   "meta": {
+    "aka": [
+     "_papers-sort/Geography/B.A.-B.Sc. I Semester FYUP, 2024-25/2024-25 paper p01.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/BSc-Geography/Sem1/GGBSMN1P01_Thematic-Cartography/PYQs-and-Assignments/Sem-End_2024-25_2.pdf",
+   "meta": {
+    "aka": [
+     "_papers-sort/Geography/B.A.-B.Sc. I Semester FYUP, 2024-25/2024-25 paper p08.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/MSc-Data-Science/_Old-Syllabus-Subjects/DSM1004_Probability-and-Distributions-Theory/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "meta": {
+    "aka": [
+     "Faculty-of-Science/MSc-Data-Science/_Old-Syllabus-Subjects/DSM1004_Probability-and-Distributions-Theory/PYQs-and-Assignments/Sem-End_2023-24_2.pdf",
+     "_papers-sort/Statistics and Operations Research/M.A.-M.Sc. I semester Examinations/2023-24 paper p04.pdf"
+    ]
+   }
+  },
+  {
+   "op": "meta",
+   "p": "Faculty-of-Science/MSc-Statistics/_Old-Syllabus-Subjects/STM1023_Data-Analysis-with-Python/PYQs-and-Assignments/Sem-End_2023-24.pdf",
+   "meta": {
+    "aka": [
+     "_papers-sort/Statistics and Operations Research/M.A.-M.Sc. I semester Examinations/2023-24 paper p10.pdf"
+    ]
+   }
+  }
+ ]
+}

@@ -10216,6 +10216,32 @@
       "p": "Faculty-of-Science/MSc-Geography/Sem1/GGMSMJ1D05_Dissertation-Phase-I",
       "c": "GGMSMJ1D05"
      }
+    ],
+    "2": [
+     {
+      "p": "Faculty-of-Science/MSc-Geography/Sem2/GGM2003_Economic-Geography",
+      "c": "GGM2003"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Geography/Sem2/GGM2004_Disaster-Management",
+      "c": "GGM2004"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Geography/Sem2/GGM2005_Industrial-Geography",
+      "c": "GGM2005"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Geography/Sem2/GGM2006_Geography-of-Health",
+      "c": "GGM2006"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Geography/Sem2/GGM2007_Marketing-Geography",
+      "c": "GGM2007"
+     },
+     {
+      "p": "Faculty-of-Science/MSc-Geography/Sem2/GGM2008_Geography-of-Tourism",
+      "c": "GGM2008"
+     }
     ]
    },
    "official": [
@@ -14089,6 +14115,28 @@
       "p": "Faculty-of-Social-Sciences/MA-Political-Science/Electives/PLMOMJ2E16_Refugees-and-Migrants-Global-and-National-Perspective",
       "c": "PLMOMJ2E16"
      }
+    ],
+    "4": [
+     {
+      "p": "Faculty-of-Social-Sciences/MA-Political-Science/Sem4/PLMOMJ4002_Issues-in-Indian-Politics",
+      "c": "PLMOMJ4002"
+     },
+     {
+      "p": "Faculty-of-Social-Sciences/MA-Political-Science/Sem4/PLMOMJ4005_Research-and-Design-in-Social-Sciences",
+      "c": "PLMOMJ4005"
+     },
+     {
+      "p": "Faculty-of-Social-Sciences/MA-Political-Science/Sem4/PLMOMJ4009_Contemporary-Political-Theory",
+      "c": "PLMOMJ4009"
+     },
+     {
+      "p": "Faculty-of-Social-Sciences/MA-Political-Science/Sem4/PLMOMJ4010_Federalism-Governance-and-Conflict-Management",
+      "c": "PLMOMJ4010"
+     },
+     {
+      "p": "Faculty-of-Social-Sciences/MA-Political-Science/Sem4/PLMOMJ4003_The-United-Nations-and-World-Peace",
+      "c": "PLMOMJ4003"
+     }
     ]
    },
    "official": [
@@ -14238,6 +14286,16 @@
      {
       "p": "Faculty-of-Social-Sciences/MA-Public-Administration/Electives/PAMOMJ1E99_Research-Techniques-in-Social-Sciences-Using-Ai-Tools",
       "c": "PAMOMJ1E99"
+     }
+    ],
+    "4": [
+     {
+      "p": "Faculty-of-Social-Sciences/MA-Public-Administration/Sem4/PAMOMJ4001_Issues-and-Areas-of-Indian-Administration",
+      "c": "PAMOMJ4001"
+     },
+     {
+      "p": "Faculty-of-Social-Sciences/MA-Public-Administration/Sem4/PAMOMJ4002_Administration-and-Management",
+      "c": "PAMOMJ4002"
      }
     ]
    },
@@ -128784,6 +128842,728 @@
     "msc-plantpath": [
      4
     ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Geography/_Old-Syllabus-Subjects/GGM2001_Human-Geography": {
+   "title": "Human Geography",
+   "codes": [
+    "GGM2001"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-geography": []
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Geography/_Old-Syllabus-Subjects/GGM2002_Biogeography": {
+   "title": "Biogeography",
+   "codes": [
+    "GGM2002"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-geography": []
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Geography/Sem2/GGM2003_Economic-Geography": {
+   "title": "Economic Geography",
+   "codes": [
+    "GGM2003"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-geography": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Geography/Sem2/GGM2004_Disaster-Management": {
+   "title": "Disaster Management",
+   "codes": [
+    "GGM2004"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-geography": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Geography/Sem2/GGM2005_Industrial-Geography": {
+   "title": "Industrial Geography",
+   "codes": [
+    "GGM2005"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-geography": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Geography/Sem2/GGM2006_Geography-of-Health": {
+   "title": "Geography of Health",
+   "codes": [
+    "GGM2006"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-geography": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Geography/Sem2/GGM2007_Marketing-Geography": {
+   "title": "Marketing Geography",
+   "codes": [
+    "GGM2007"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-geography": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Geography/Sem2/GGM2008_Geography-of-Tourism": {
+   "title": "Geography of Tourism",
+   "codes": [
+    "GGM2008"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-geography": [
+     2
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Geography/_Old-Syllabus-Subjects/GGM2072_Advanced-Quantitative-Techniques": {
+   "title": "Advanced Quantitative Techniques",
+   "codes": [
+    "GGM2072"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-geography": []
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Geography/_Old-Syllabus-Subjects/GGM2073_Computer-Mapping": {
+   "title": "Computer Mapping",
+   "codes": [
+    "GGM2073"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-geography": []
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Social-Sciences/BA-Political-Science/_Old-Syllabus-Subjects/PLB251_Modern-Political-Trends": {
+   "title": "Modern Political Trends",
+   "codes": [
+    "PLB251"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ba-polsci": []
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Social-Sciences/BA-Political-Science/_Old-Syllabus-Subjects/PLB651_International-Relations-Trends-Factors-Forces-and-Issues": {
+   "title": "International Relations Trends Factors Forces and Issues",
+   "codes": [
+    "PLB651"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ba-polsci": []
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Social-Sciences/BA-Political-Science/_Old-Syllabus-Subjects/PLB652_Major-Concepts-and-Theory-Building-in-Political-Science": {
+   "title": "Major Concepts and Theory Building in Political Science",
+   "codes": [
+    "PLB652"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ba-polsci": []
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Social-Sciences/BA-Political-Science/_Old-Syllabus-Subjects/PLB653_Issues-in-Public-Administration": {
+   "title": "Issues in Public Administration (with special reference to India)",
+   "codes": [
+    "PLB653"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ba-polsci": []
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Social-Sciences/BA-Political-Science/_Old-Syllabus-Subjects/PLB655_Foreign-Policies-of-China-Japan-and-India": {
+   "title": "Foreign Policies of China, Japan and India",
+   "codes": [
+    "PLB655"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ba-polsci": []
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Social-Sciences/BA-Political-Science/_Old-Syllabus-Subjects/PLB656_War-and-International-Law": {
+   "title": "War and International Law",
+   "codes": [
+    "PLB656"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ba-polsci": []
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Social-Sciences/BA-Political-Science/_Old-Syllabus-Subjects/PLB201_Modern-Governments": {
+   "title": "Modern Governments",
+   "codes": [
+    "PLB201"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ba-polsci": []
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Social-Sciences/BA-Political-Science/_Old-Syllabus-Subjects/PLB601_Issues-in-Public-Administration": {
+   "title": "Issues in Public Administration",
+   "codes": [
+    "PLB601"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ba-polsci": []
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Social-Sciences/BA-Political-Science/_Old-Syllabus-Subjects/PLB402_Political-Thought-Hobbes-to-Marx": {
+   "title": "Political Thought (Hobbes to Marx)",
+   "codes": [
+    "PLB402"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ba-polsci": []
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Social-Sciences/BA-Political-Science/_Old-Syllabus-Subjects/PLB654_Freedom-Struggle-and-Constitutional-Process-in-India": {
+   "title": "Freedom Struggle and Constitutional Process in India: 1920-1947",
+   "codes": [
+    "PLB654"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ba-polsci": []
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Social-Sciences/BA-Political-Science/_Old-Syllabus-Subjects/PLB657_UN-and-Global-Issues": {
+   "title": "UN and Global Issues",
+   "codes": [
+    "PLB657"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ba-polsci": []
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Social-Sciences/BA-Political-Science/_Old-Syllabus-Subjects/PLB607_UN-and-Global-Issues": {
+   "title": "UN and Global Issues",
+   "codes": [
+    "PLB607"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ba-polsci": []
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Social-Sciences/BA-Political-Science/_Old-Syllabus-Subjects/PLB603_Major-Concepts-and-Theory-Building-in-Political-Science": {
+   "title": "Major Concepts and Theory Building in Political Science",
+   "codes": [
+    "PLB603"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ba-polsci": []
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Social-Sciences/BA-Political-Science/_Old-Syllabus-Subjects/PLB608_Human-Rights-in-Indian-Perspective": {
+   "title": "Human Rights in Indian Perspective",
+   "codes": [
+    "PLB608"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ba-polsci": []
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Social-Sciences/BA-Political-Science/_Old-Syllabus-Subjects/PLB554_Nationalism-and-Constitutional-Growth-in-India": {
+   "title": "Nationalism and Constitutional Growth in India",
+   "codes": [
+    "PLB554"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ba-polsci": []
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Social-Sciences/MA-Political-Science/_Old-Syllabus-Subjects/PLM2001_International-Politics": {
+   "title": "International Politics",
+   "codes": [
+    "PLM2001"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ma-polsci": []
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Social-Sciences/MA-Political-Science/_Old-Syllabus-Subjects/PLM2002_Political-Sociology": {
+   "title": "Political Sociology",
+   "codes": [
+    "PLM2002"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ma-polsci": []
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Social-Sciences/MA-Public-Administration/_Old-Syllabus-Subjects/PAM2003_Public-Administration-with-Special-Reference-to-India": {
+   "title": "Public Administration with Special Reference to India",
+   "codes": [
+    "PAM2003"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ma-pubadmin": []
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Social-Sciences/MA-Public-Administration/_Old-Syllabus-Subjects/PAM2001_Administration-and-Governance": {
+   "title": "Administration and Governance",
+   "codes": [
+    "PAM2001"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ma-pubadmin": []
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Social-Sciences/MA-Human-Rights/_Old-Syllabus-Subjects/HRM2001_Human-Rights-in-India-B": {
+   "title": "Human Rights in India-B",
+   "codes": [
+    "HRM2001"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ma-humanrights": []
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Social-Sciences/MA-Political-Science/_Old-Syllabus-Subjects/PLM4001_Social-and-Political-Thinkers-of-Modern-India": {
+   "title": "Social and Political Thinkers of Modern India",
+   "codes": [
+    "PLM4001"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ma-polsci": []
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Social-Sciences/MA-Political-Science/Sem4/PLMOMJ4002_Issues-in-Indian-Politics": {
+   "title": "Issues in Indian Politics",
+   "codes": [
+    "PLMOMJ4002"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ma-polsci": [
+     4
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Social-Sciences/MA-Political-Science/Sem4/PLMOMJ4005_Research-and-Design-in-Social-Sciences": {
+   "title": "Research and Design in Social Sciences",
+   "codes": [
+    "PLMOMJ4005"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ma-polsci": [
+     4
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Social-Sciences/MA-Political-Science/Sem4/PLMOMJ4009_Contemporary-Political-Theory": {
+   "title": "Contemporary Political Theory",
+   "codes": [
+    "PLMOMJ4009"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ma-polsci": [
+     4
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Social-Sciences/MA-Political-Science/Sem4/PLMOMJ4010_Federalism-Governance-and-Conflict-Management": {
+   "title": "Federalism, Governance and Conflict Management",
+   "codes": [
+    "PLMOMJ4010"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ma-polsci": [
+     4
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Social-Sciences/MA-Public-Administration/Sem4/PAMOMJ4001_Issues-and-Areas-of-Indian-Administration": {
+   "title": "Issues and Areas of Indian Administration",
+   "codes": [
+    "PAMOMJ4001"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ma-pubadmin": [
+     4
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Social-Sciences/MA-Public-Administration/Sem4/PAMOMJ4002_Administration-and-Management": {
+   "title": "Administration and Management",
+   "codes": [
+    "PAMOMJ4002"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ma-pubadmin": [
+     4
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Social-Sciences/MA-Human-Rights/_Old-Syllabus-Subjects/HRM4001_Issues-in-Human-Rights-and-Judicial-Activism": {
+   "title": "Issues in Human Rights and Judicial Activism",
+   "codes": [
+    "HRM4001"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ma-humanrights": []
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Social-Sciences/MA-Human-Rights/_Old-Syllabus-Subjects/HRM4003_Rights-of-Minorities-in-India-and-South-Asia": {
+   "title": "Rights of Minorities in India and South Asia",
+   "codes": [
+    "HRM4003"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ma-humanrights": []
+   },
+   "kind": "elective"
+  },
+  "Faculty-of-Social-Sciences/MA-Human-Rights/_Old-Syllabus-Subjects/HRM4004_Rights-of-the-Child-with-Special-Reference-to-India": {
+   "title": "Rights of the Child with Special Reference to India",
+   "codes": [
+    "HRM4004"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ma-humanrights": []
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Social-Sciences/MA-Human-Rights/_Old-Syllabus-Subjects/HRM1002_Human-Rights-in-India-A": {
+   "title": "Human Rights in India A",
+   "codes": [
+    "HRM1002"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ma-humanrights": []
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Social-Sciences/MA-Human-Rights/_Old-Syllabus-Subjects/HRM2004_Human-Rights-Movements-International-Perspectives": {
+   "title": "Human Rights Movements: International Perspectives",
+   "codes": [
+    "HRM2004"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ma-humanrights": []
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Social-Sciences/MA-Human-Rights/_Old-Syllabus-Subjects/HRM2003_International-Human-Rights": {
+   "title": "International Human Rights",
+   "codes": [
+    "HRM2003"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ma-humanrights": []
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Social-Sciences/MA-Public-Administration/_Old-Syllabus-Subjects/PAM3001_Administrative-Setup-of-India": {
+   "title": "The Administrative Setup of India",
+   "codes": [
+    "PAM3001"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ma-pubadmin": []
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Social-Sciences/MA-Public-Administration/_Old-Syllabus-Subjects/PAM3002_Principles-of-Management": {
+   "title": "Principles of Management",
+   "codes": [
+    "PAM3002"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ma-pubadmin": []
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Social-Sciences/MA-Public-Administration/_Old-Syllabus-Subjects/PAM3003_Financial-Administration-in-India": {
+   "title": "Financial Administration in India",
+   "codes": [
+    "PAM3003"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ma-pubadmin": []
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Social-Sciences/MA-Public-Administration/_Old-Syllabus-Subjects/PAM3006_Public-Policy": {
+   "title": "Public Policy",
+   "codes": [
+    "PAM3006"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ma-pubadmin": []
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Social-Sciences/MA-Human-Rights/_Old-Syllabus-Subjects/HRM3003_International-Perspective-on-Minority-Rights": {
+   "title": "International Perspective on Minority Rights",
+   "codes": [
+    "HRM3003"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ma-humanrights": []
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Social-Sciences/MA-Human-Rights/_Old-Syllabus-Subjects/HRM3004_Regional-System-for-the-Protection-of-Human-Rights": {
+   "title": "Regional System for the Protection of Human Rights",
+   "codes": [
+    "HRM3004"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ma-humanrights": []
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Social-Sciences/MA-Political-Science/Sem4/PLMOMJ4003_The-United-Nations-and-World-Peace": {
+   "title": "The United Nations and World Peace",
+   "codes": [
+    "PLMOMJ4003"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ma-polsci": [
+     4
+    ]
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Social-Sciences/MA-Public-Administration/_Old-Syllabus-Subjects/PAM4003_Financial-Administration-and-Management": {
+   "title": "Financial Administration and Management",
+   "codes": [
+    "PAM4003"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ma-pubadmin": []
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Social-Sciences/MA-Public-Administration/_Old-Syllabus-Subjects/PAM4004_Comparative-Local-Administration-UK-and-USA": {
+   "title": "Comparative Local Administration (UK and USA)",
+   "codes": [
+    "PAM4004"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ma-pubadmin": []
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Social-Sciences/MA-Political-Science/_Old-Syllabus-Subjects/PLM4007_International-Politics-in-South-Asia": {
+   "title": "International Politics in South Asia",
+   "codes": [
+    "PLM4007"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ma-polsci": []
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Social-Sciences/MA-Political-Science/_Old-Syllabus-Subjects/PLM4008_India-s-Defence-and-Security": {
+   "title": "India's Defence and Security",
+   "codes": [
+    "PLM4008"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "ma-polsci": []
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Operations-Research/_Old-Syllabus-Subjects/ORM3001_Optimization-Theory-and-Techniques-I": {
+   "title": "Optimization Theory and Techniques-I",
+   "codes": [
+    "ORM3001"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-or": []
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Operations-Research/_Old-Syllabus-Subjects/ORM3002_Marketing-and-Financial-Management": {
+   "title": "Marketing and Financial Management",
+   "codes": [
+    "ORM3002"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-or": []
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Operations-Research/_Old-Syllabus-Subjects/ORM3004_Decision-Theory-and-Scheduling-Management": {
+   "title": "Decision Theory and Scheduling Management",
+   "codes": [
+    "ORM3004"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-or": []
+   },
+   "kind": "core"
+  },
+  "Faculty-of-Science/MSc-Operations-Research/_Old-Syllabus-Subjects/ORM3005_Fuzzy-Logic-and-Intelligent-Systems": {
+   "title": "Fuzzy Logic and Intelligent Systems",
+   "codes": [
+    "ORM3005"
+   ],
+   "be": [],
+   "old": [],
+   "progs": {
+    "msc-or": []
    },
    "kind": "core"
   }
