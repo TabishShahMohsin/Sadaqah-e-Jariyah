@@ -654,7 +654,7 @@ def write_api(out, idx, pub, repo_id):
     for name, body in (("files.json", {**head, "files": files, "links": links}),
                        ("sources.json", {**head, "sources": idx["sources"]}),
                        ("programmes.json", {**head, "programmes": idx["programmes"]})):
-        dump_json(os.path.join(api, name), body)
+        dump_api(os.path.join(api, name), body)
     write_api_extras(api, idx, pub, state, files, links, head)
 
 
@@ -679,6 +679,42 @@ def dump_json(path, body):
     with open(path + ".tmp", "w", encoding="utf-8") as fh:
         json.dump(body, fh, ensure_ascii=False, separators=(",", ":"))
     os.replace(path + ".tmp", path)
+
+
+PAGES_FILE_MAX = 25 * 1024 * 1024   # Cloudflare Pages refuses a deploy with any file over this,
+PAGES_FILES_MAX = 20000             # or with more files than this
+API_PART = 16 * 1024 * 1024
+
+
+def dump_api(path, body, part=API_PART):
+    """An API file. One too big for Cloudflare Pages is written as <name>.1.part, <name>.2.part … and a small
+    <name>.parts.json; functions/api/v1/[[path]].js joins them, so its address and content never change."""
+    folder, name = os.path.split(path)
+    dump_json(path, body)
+    for old in os.listdir(folder):  # parts of an earlier, bigger or smaller build
+        if re.fullmatch(re.escape(name) + r"\.(\d+\.part|parts\.json)", old):
+            os.remove(os.path.join(folder, old))
+    size = os.path.getsize(path)
+    if size <= part:
+        return
+    n = 0
+    with open(path, "rb") as fh:
+        while chunk := fh.read(part):
+            n += 1
+            with open(f"{path}.{n}.part", "wb") as out:
+                out.write(chunk)
+    dump_json(path + ".parts.json", {"parts": n, "bytes": size, "generated": body.get("generated")})
+    os.remove(path)
+
+
+def check_pages_limits(out):
+    """Stop here, with the reason, rather than in the middle of a deploy."""
+    paths = [os.path.join(r, f) for r, _, fs in os.walk(out) for f in fs]
+    big = [f"{os.path.relpath(p, out)} ({os.path.getsize(p) / 2**20:.1f} MiB)" for p in paths if os.path.getsize(p) > PAGES_FILE_MAX]
+    if big:
+        raise SystemExit("Too big for Cloudflare Pages (25 MiB a file): " + ", ".join(big))
+    if len(paths) > PAGES_FILES_MAX:
+        raise SystemExit(f"Too many files for Cloudflare Pages: {len(paths):,} (limit {PAGES_FILES_MAX:,})")
 
 
 def faculty_of(path):
@@ -744,8 +780,8 @@ def write_api_extras(api, idx, pub, state, files, links, head):
     dump_json(os.path.join(api, "updates.json"), {**head, "site": site, "groups": ordered[:FEED_ALL]})
     for fac in faculties:
         mine = [g for g in ordered if g["faculty"] == fac][:FEED_FACULTY]
-        dump_json(os.path.join(api, "updates", fac + ".json"), {**head, "site": site, "faculty": fac, "groups": mine})
-        dump_json(os.path.join(api, "files", fac + ".json"),
+        dump_api(os.path.join(api, "updates", fac + ".json"), {**head, "site": site, "faculty": fac, "groups": mine})
+        dump_api(os.path.join(api, "files", fac + ".json"),
                   {**head, "faculty": fac, "files": [f for f in files if faculty_of(f["path"]) == fac],
                    "links": [l for l in links if faculty_of(l["path"]) == fac]})
 
@@ -854,6 +890,7 @@ def cmd_site(a, root=REPO):
         json.dump(idx, fh, ensure_ascii=False, separators=(",", ":"))
     os.replace(os.path.join(out, "index.json.tmp"), os.path.join(out, "index.json"))
     write_api(out, idx, pub, repo_id)
+    check_pages_limits(out)
     report = os.path.join(root, ".sej-cache", "left-out.txt")
     with open(report, "w", encoding="utf-8") as fh:
         fh.writelines(f"{why:40s} {p}\n" for p, why in sorted(left, key=lambda x: (x[1], x[0])))

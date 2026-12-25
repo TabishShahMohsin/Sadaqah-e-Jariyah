@@ -128,6 +128,18 @@ try:
     check("20COB258" not in txt and "chapter-scan" not in txt and "\"x.pdf\"" not in txt and ".exe" not in txt, "index lists only published files")
     check("video.link" in txt and "youtu.be" in txt, "link entries still listed")
     check(set(pub2) == set(pub), "site and dataset use the same selection")
+
+    # an API file too big for Cloudflare Pages is split, and joins back to the same bytes
+    big = os.path.join(root, "api", "files.json")
+    body = {"generated": "2026-12-25", "files": ["é" * 50] * 100}
+    hp.dump_api(big, body, part=10 ** 9)
+    whole = open(big, "rb").read()
+    hp.dump_api(big, body, part=1000)
+    info = json.load(open(big + ".parts.json"))
+    check(not os.path.exists(big) and b"".join(open(f"{big}.{i}.part", "rb").read() for i in range(1, info["parts"] + 1)) == whole
+          and info["bytes"] == len(whole), "parts join back to the same file")
+    hp.dump_api(big, body, part=10 ** 9)
+    check(os.listdir(os.path.dirname(big)) == ["files.json"], "old parts are cleared when the file fits again")
 finally:
     shutil.rmtree(root, ignore_errors=True)
 print(f"{ok} checks passed")

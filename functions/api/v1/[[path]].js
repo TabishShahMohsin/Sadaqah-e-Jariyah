@@ -159,6 +159,35 @@ async function feed(request, env, m) {
   return new Response(request.method === "HEAD" ? null : body, { headers });
 }
 
+// A data file over Cloudflare's 25 MiB limit is stored in parts (dump_api in tools/hf_publish.py): joined here, byte for
+// byte, as they arrive. A part that fails breaks the download off, so no app takes a cut-off file for a whole one.
+export async function joined(request, env, waitUntil, path) {
+  if (!env.ASSETS || !path.endsWith(".json")) return null;
+  const get = name => env.ASSETS.fetch(new URL(`/api/v1/${enc(name)}`, request.url));
+  const info = await get(path + ".parts.json");
+  if (!info.ok) return null;
+  const { parts, bytes, generated } = await info.json();
+  const etag = `W/"${(generated || "").replace(/\D/g, "")}-${bytes}"`;
+  const headers = { ...HEAD, "Content-Type": "application/json", "Cache-Control": "no-cache", ETag: etag };
+  if ((request.headers.get("If-None-Match") || "").split(/\s*,\s*/).includes(etag)) return new Response(null, { status: 304, headers });
+  if (request.method === "HEAD") return new Response(null, { headers });
+  let res = await get(`${path}.1.part`);
+  if (!res.ok) return Response.json({ error: "unavailable" }, { status: 503, headers: HEAD });
+  const { readable, writable } = new TransformStream();
+  waitUntil((async () => {
+    try {
+      for (let n = 1; ; ) {
+        await res.body.pipeTo(writable, { preventClose: true });
+        if (++n > parts) break;
+        res = await get(`${path}.${n}.part`);
+        if (!res.ok) throw new Error(`part ${n} of ${path}: ${res.status}`);
+      }
+      await writable.close();
+    } catch (e) { await writable.abort(e).catch(() => {}); }
+  })());
+  return new Response(readable, { headers });
+}
+
 export async function onRequest({ request, env, next, waitUntil, params }) {
   const path = [].concat(params.path || []).join("/");
   if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: { ...HEAD, ...PREFLIGHT } });
@@ -181,7 +210,14 @@ export async function onRequest({ request, env, next, waitUntil, params }) {
   }
   if (path.startsWith("feed-data/")) return next();  // the feeds' own data: served, not counted
   const res = await next();
-  if (res.status === 404) return notFound(`Nothing at /api/v1/${path}.`);
+  if (res.status === 404) {
+    const whole = await joined(request, env, waitUntil, path);
+    if (whole) {
+      if (whole.ok) count();
+      return whole;
+    }
+    return notFound(`Nothing at /api/v1/${path}.`);
+  }
   const out = new Response(res.body, res);
   for (const [k, v] of Object.entries(HEAD)) out.headers.set(k, v);
   if (res.ok) count();

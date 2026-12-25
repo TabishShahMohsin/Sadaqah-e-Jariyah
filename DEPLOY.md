@@ -226,3 +226,6 @@ site's own tree. `functions/api/v1/[[path]].js` serves them with CORS and counts
 visit counter (table `api_calls`: day, endpoint, client), apart from site visits. `GET /api/v1/stats.json` shows the last
 30 days. Nothing to set up beyond the `DB` binding.
 
+Cloudflare Pages refuses files over 25 MiB, so a listing over 16 MiB (`files.json`, one faculty's file) is written in parts
+(`files.json.1.part` …) and the same function joins them: apps still fetch `files.json`, byte for byte the same.
+
