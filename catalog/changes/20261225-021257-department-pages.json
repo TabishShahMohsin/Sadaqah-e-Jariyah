@@ -1,0 +1,88 @@
+{
+ "id": "20261225-021257-department-pages",
+ "created": "2026-12-25T02:12:57+00:00",
+ "source": {
+  "kind": "official",
+  "by": "maintainer",
+  "note": "papers, logbooks and talk slides from department pages"
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Industrial-Chemistry/Sem3/ICM3005_Process-Modelling-and-Simulations/PYQs-and-Assignments/Sem-End_2024-25.pdf",
+   "s": 256312,
+   "h": "8b86dd5949d19141d14bb5c1a378dfb8f2455ffac285b91be4d19fd5408a6ac0",
+   "t": 1797597220,
+   "meta": {
+    "credit": "AMU website (official)",
+    "year": "2024-25"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Industrial-Chemistry/Sem3/ICM3006_Metalloenzymes-and-Their-applications/PYQs-and-Assignments/Sem-End_2024-25.pdf",
+   "s": 271772,
+   "h": "167db44ed6cab7e9e0e593cd64c4e76b7842c42b725e5328c7ddbf8af02a9935",
+   "t": 1797597220,
+   "meta": {
+    "credit": "AMU website (official)",
+    "year": "2024-25"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Science/MSc-Industrial-Chemistry/Sem3/ICM3002_Pharmaceuticals-I/PYQs-and-Assignments/Sem-End_2024-25.pdf",
+   "s": 277527,
+   "h": "feaa4a615c51c8c6544bbe79712b8fb08ee3560c325ad8dfb88596497e623ea7",
+   "t": 1797597220,
+   "meta": {
+    "credit": "AMU website (official)",
+    "year": "2024-25"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-2/MBBD2005-MBBD2006_Microbiology/Manuals/Logbook_Microbiology_Phase-II.pdf",
+   "s": 978253,
+   "h": "42d7a822e1b829cde20d8686983e51e76085249c98a3dc2e090bd248b49d4d56",
+   "t": 1794801850,
+   "meta": {
+    "credit": "AMU website (official)",
+    "title": "Microbiology logbook, MBBS Phase II (blank)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Medicine/MBBS/Prof-3/MBBD3102_Ophthalmology/Manuals/Logbook_Ophthalmology.pdf",
+   "s": 463584,
+   "h": "3dc36b9a805f9520d5b6c4ff118dbfeeaeaf24638f7d5f22028e0b24586ed51c",
+   "t": 1794801879,
+   "meta": {
+    "credit": "AMU website (official)",
+    "title": "Ophthalmology logbook, MBBS Phase II and III (blank)"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Economics/Electives/ECMOMJ1E01_Agricultural-Economics/Books-and-Resources/Web-Talk_COVID-19-Lockdown-and-Agriculture.pdf",
+   "s": 1563465,
+   "h": "9fae077f26fc10d24642234e45fa7f71594c972b8a5981384b1ee5fa0fda5e77",
+   "t": 1794801713,
+   "meta": {
+    "credit": "AMU website (official)",
+    "title": "Web talk slides · COVID-19, the lockdown and agriculture"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Social-Sciences/MA-Economics/Electives/ECMOMJ1E01_Agricultural-Economics/Books-and-Resources/Web-Talk_Agriculture-and-Policy-Initiatives.pdf",
+   "s": 1437362,
+   "h": "103cdabe74a7b8d2e1cf73a90bf0c4419320caafde09f5dc2b9c4f95d57cfef2",
+   "t": 1794801712,
+   "meta": {
+    "credit": "AMU website (official)",
+    "title": "Web talk slides · Importance of agriculture and policy initiatives"
+   }
+  }
+ ]
+}
