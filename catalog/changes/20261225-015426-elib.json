@@ -1,0 +1,325 @@
+{
+ "id": "20261225-015426-elib",
+ "created": "2026-12-25T01:54:26+00:00",
+ "source": {
+  "kind": "local",
+  "by": "maintainer",
+  "sorted_by": "sorter",
+  "credit": "Mechanical Engineering Section, University Polytechnic",
+  "note": "The e-library of the Mechanical Engineering Section, University Polytechnic, AMU (diploma). Each folder is named by the course the file is for: PME201C Applied Mechanics, PME290C and PME190C Engineering Drawing, PAC291S Applied Chemistry Lab (Diploma Shared-Courses), PAP191S Applied Physics Lab, PEN201H English and Communication Skills (a 345-page set of the teacher's study-material slides for all units, not a published book), PME401C Strength of Materials, PME602C Hydraulics and Pneumatics, PME591C Workshop Practice-V, PME391C Workshop Practice-III. All of these are Diploma in Mechanical Engineering courses."
+ },
+ "ops": [
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Shared-Courses/PAC291S_Applied-Chemistry-Lab/Manuals/Lab-Manual_Applied-Chemistry-Lab.pdf",
+   "s": 1809044,
+   "h": "ae3555f64bce58fd5bc278e068b05881788260e97c218c2f4c2c902e6dc6f34f",
+   "t": 1798163666,
+   "meta": {
+    "source": "Mechanical Engineering Section, University Polytechnic",
+    "credit": "Mechanical Engineering Section, University Polytechnic"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Shared-Courses/PAP191S_Applied-Physics-Lab/Manuals/Lab-Manual_Applied-Physics-Lab.pdf",
+   "s": 2223273,
+   "h": "c0b13feaf6c2abd5ad86f83ef9a1ef1caf6dbd1b0d8222633bbc900847ae5910",
+   "t": 1798163666,
+   "meta": {
+    "source": "Mechanical Engineering Section, University Polytechnic",
+    "credit": "Mechanical Engineering Section, University Polytechnic"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Shared-Courses/PEN201H_English-and-Communication-Skills/Complete-Notes/Complete-Notes_English-and-Communication-Skills-Study-Material.pdf",
+   "s": 93790682,
+   "h": "524a69600c11eabcb8c1b11c15b35f93031728c9ed65a1093e8d05764c8fa285",
+   "t": 1798163666,
+   "meta": {
+    "credit": "Mechanical Engineering Section, University Polytechnic"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Mechanical-Engineering/Sem1/PME190C_Engineering-Drawing-I/Complete-Notes/Lecture-Slides_Geometrical-Construction_2021-22.pdf",
+   "s": 335919,
+   "h": "ce3c4a4f30753ed485038204c9f85df41215eaa288b916d1814143b4a19444f0",
+   "t": 1798163666,
+   "meta": {
+    "source": "Mechanical Engineering Section, University Polytechnic",
+    "professor": "Ahmad Saood",
+    "year": "2021-22",
+    "credit": "Mechanical Engineering Section, University Polytechnic"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Mechanical-Engineering/Sem2/PME201C_Applied-Mechanics/Unit-1/Lecture-Slides_Applied-Mechanics-I_2021-22.pdf",
+   "s": 1252669,
+   "h": "53501a2ac7b4469a841ab99986a6e07d69e32c3e17e74e12833f05080440585d",
+   "t": 1798163666,
+   "meta": {
+    "source": "Mechanical Engineering Section, University Polytechnic",
+    "professor": "Mirza Shariq Beg",
+    "year": "2021-22",
+    "credit": "Mechanical Engineering Section, University Polytechnic"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Mechanical-Engineering/Sem2/PME201C_Applied-Mechanics/Unit-1/Lecture-Slides_Resolution-of-Forces-and-Sine-Law_2021-22.pdf",
+   "s": 439057,
+   "h": "739cefa5551a2e6af2d97589edf51ee00212424e7f3b06b1b3ded96d4a430920",
+   "t": 1798163666,
+   "meta": {
+    "source": "Mechanical Engineering Section, University Polytechnic",
+    "professor": "Mirza Shariq Beg",
+    "year": "2021-22",
+    "credit": "Mechanical Engineering Section, University Polytechnic"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Mechanical-Engineering/Sem2/PME201C_Applied-Mechanics/Complete-Notes/Notes_Truss-Analysis.pdf",
+   "s": 1086593,
+   "h": "1ec970377763c59ecb7e9d982c5178835aabf57871b1e1874f5cf2d5a57ec323",
+   "t": 1798163666,
+   "meta": {
+    "credit": "Mechanical Engineering Section, University Polytechnic"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Mechanical-Engineering/Sem2/PME201C_Applied-Mechanics/Unit-1/Lecture-Slides_System-of-Forces.pdf",
+   "s": 1315448,
+   "h": "668d87ecaeed1dbab3ca63f378f99fd5400bebe5460ea2f0cffb5694d8c54b02",
+   "t": 1798163666,
+   "meta": {
+    "professor": "Mirza Shariq Beg",
+    "credit": "Mechanical Engineering Section, University Polytechnic"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Mechanical-Engineering/Sem1/PME190C_Engineering-Drawing-I/Complete-Notes/Class-Notes_Engineering-Drawing-Sheets.pdf",
+   "s": 54343792,
+   "h": "3ddd77d6bd2ec2aaf65fc33f5e9632294040a26dfd5dda541031f05c7098b6e0",
+   "t": 1798163666,
+   "meta": {
+    "credit": "Mechanical Engineering Section, University Polytechnic"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Mechanical-Engineering/Sem2/PME290C_Engineering-Drawing-II/Unit-1/Lecture-Slides_Projection-of-Points-and-Lines.pdf",
+   "s": 4030748,
+   "h": "cc4d932965b45cef695ae0d624f8c79dc2d636a35aae0f10bbccea9c7f00fd9b",
+   "t": 1798163666,
+   "meta": {
+    "professor": "Ahmad Saood",
+    "credit": "Mechanical Engineering Section, University Polytechnic"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Mechanical-Engineering/Sem2/PME290C_Engineering-Drawing-II/Unit-3/Lecture-Slides_Projection-of-Solids.pdf",
+   "s": 968946,
+   "h": "ff4a3ecf0abb569aaaff92cec4d024a78731306cc1b374a9e8eecc87fd1a4df4",
+   "t": 1798163666,
+   "meta": {
+    "professor": "Mirza Shariq Beg",
+    "credit": "Mechanical Engineering Section, University Polytechnic"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Mechanical-Engineering/Sem2/PME290C_Engineering-Drawing-II/Unit-2/Lecture-Slides_Projection-of-Planes_2021-22.pdf",
+   "s": 771530,
+   "h": "ae5a80031da7863915761c69661d907ba5ac9fd519e39710bc0a44db89e917e9",
+   "t": 1798163666,
+   "meta": {
+    "professor": "Mirza Shariq Beg",
+    "year": "2021-22",
+    "credit": "Mechanical Engineering Section, University Polytechnic"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Mechanical-Engineering/Sem2/PME290C_Engineering-Drawing-II/Unit-1/Lecture-Slides_Projection-of-Points-and-Lines_2021-22.pdf",
+   "s": 1572695,
+   "h": "4818fcb2427071f5c53f052c886f920114c035079dfa99cb186af9abf360c441",
+   "t": 1798163666,
+   "meta": {
+    "professor": "Mirza Shariq Beg",
+    "year": "2021-22",
+    "credit": "Mechanical Engineering Section, University Polytechnic"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Mechanical-Engineering/Sem2/PME290C_Engineering-Drawing-II/Unit-1/Lecture-Slides_Projection-of-Points-and-Lines_2018-19.pdf",
+   "s": 4176237,
+   "h": "9718ba9304a8c2b942e9dfff8cd38108e2deccb905fd42a318a16ad872f2d5b3",
+   "t": 1798163666,
+   "meta": {
+    "professor": "Ahmad Saood",
+    "year": "2018-19",
+    "credit": "Mechanical Engineering Section, University Polytechnic"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Mechanical-Engineering/Sem3/PME391C_Workshop-Practice-III/Manuals/Experiment-Fitting-Shop-III-Sem-V-Shape-Joint.pdf",
+   "s": 275209,
+   "h": "42c7e5325f82eacd170fa3e8052aec9036afa23e8b6cfebf7a7c0412ba295848",
+   "t": 1798163666,
+   "meta": {
+    "credit": "Mechanical Engineering Section, University Polytechnic"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Mechanical-Engineering/Sem4/PME401C_Strength-of-Materials/Unit-1/Lecture-Slides_Concept-of-Stress-and-Strain_2020-21.pdf",
+   "s": 466534,
+   "h": "d18e15b290355661141a82fb2f031e2b61068029652251e0afed831c06dde503",
+   "t": 1798163666,
+   "meta": {
+    "professor": "Mirza Shariq Beg",
+    "year": "2020-21",
+    "credit": "Mechanical Engineering Section, University Polytechnic"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Mechanical-Engineering/Sem4/PME401C_Strength-of-Materials/Unit-1/Lecture-Slides_Material-Properties_2020-21.pdf",
+   "s": 193414,
+   "h": "87498e7c84a410a8a0b8d11528fd80a089fd19500c0321fcf16ad6cb993a4006",
+   "t": 1798163666,
+   "meta": {
+    "professor": "Mirza Shariq Beg",
+    "year": "2020-21",
+    "credit": "Mechanical Engineering Section, University Polytechnic"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Mechanical-Engineering/Sem4/PME401C_Strength-of-Materials/Complete-Notes/Lecture-Slides_Strain-Energy.pdf",
+   "s": 945795,
+   "h": "8eb6b6cebbf2322d0964882e80d605d95985cfa96977c06fb65f8df8b802d376",
+   "t": 1798163666,
+   "meta": {
+    "source": "Mechanical Engineering Section, University Polytechnic",
+    "professor": "Mirza Shariq Beg",
+    "year": "2021-22",
+    "credit": "Mechanical Engineering Section, University Polytechnic"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Mechanical-Engineering/Sem4/PME401C_Strength-of-Materials/Complete-Notes/Lecture-Slides_Stress-Strain-Diagram.pdf",
+   "s": 308805,
+   "h": "eb32bafbed365796d609624181bf06ca2a08724371b25ba323bacd75dfe0d156",
+   "t": 1798163666,
+   "meta": {
+    "source": "Mechanical Engineering Section, University Polytechnic",
+    "professor": "Mirza Shariq Beg",
+    "year": "2021-22",
+    "credit": "Mechanical Engineering Section, University Polytechnic"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Mechanical-Engineering/Sem4/PME401C_Strength-of-Materials/Complete-Notes/Lecture-Slides_Torsion.pdf",
+   "s": 1212196,
+   "h": "1ea5730af0c8356e55dd9e5df8dbc93891ea00de061db1b55a39784cb132611d",
+   "t": 1798163666,
+   "meta": {
+    "source": "Mechanical Engineering Section, University Polytechnic",
+    "professor": "Mirza Shariq Beg",
+    "year": "2021-22",
+    "credit": "Mechanical Engineering Section, University Polytechnic"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Mechanical-Engineering/Sem4/PME401C_Strength-of-Materials/Complete-Notes/Lecture-Slides_Principle-of-Superposition.pdf",
+   "s": 1137422,
+   "h": "51a2156306ccf25956ffbcecf75ba9b9b5e3db6a17e7dea481cd0fedbc727688",
+   "t": 1798163666,
+   "meta": {
+    "source": "Mechanical Engineering Section, University Polytechnic",
+    "professor": "Mirza Shariq Beg",
+    "year": "2021-22",
+    "credit": "Mechanical Engineering Section, University Polytechnic"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Mechanical-Engineering/Sem4/PME401C_Strength-of-Materials/Complete-Notes/Lecture-Slides_Stress-and-Strain-II.pdf",
+   "s": 1036984,
+   "h": "0d433d1c6d98c73fc6550d540b0096a30f40962f90272f42a94e2d650ceae879",
+   "t": 1798163666,
+   "meta": {
+    "source": "Mechanical Engineering Section, University Polytechnic",
+    "professor": "Mirza Shariq Beg",
+    "year": "2021-22",
+    "credit": "Mechanical Engineering Section, University Polytechnic"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Mechanical-Engineering/Sem5/PME591C_Workshop-Practice-V/Manuals/CNC-Shop-Charts_G-Codes-and-M-Codes.pdf",
+   "s": 1386389,
+   "h": "eccd6aa9b3b21218a530dbd3dd653efc8aee8f9d7cc4410dfcea937859b499ee",
+   "t": 1798163666,
+   "meta": {
+    "source": "Mechanical Engineering Section, University Polytechnic",
+    "credit": "Mechanical Engineering Section, University Polytechnic"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Mechanical-Engineering/Sem6/PME602C_Hydraulics-and-Pneumatics/Unit-1/Class-Notes_Unit-1_Fluid-Properties.pdf",
+   "s": 1738679,
+   "h": "3e5936b95dc6f45f8b6586d770c2b0fef8619fcf1c6484ac33dd32dcde63a4a4",
+   "t": 1798163666,
+   "meta": {
+    "credit": "Mechanical Engineering Section, University Polytechnic"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Mechanical-Engineering/Sem6/PME602C_Hydraulics-and-Pneumatics/Unit-1/Lecture-Slides_Impact-of-Jet.pdf",
+   "s": 681194,
+   "h": "8eaa3c01ba011824aaadd923ce31c3bffa7354c1beb8007bac42f08bd6ad4aeb",
+   "t": 1798163666,
+   "meta": {
+    "professor": "Mirza Shariq Beg",
+    "credit": "Mechanical Engineering Section, University Polytechnic"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Mechanical-Engineering/Sem6/PME602C_Hydraulics-and-Pneumatics/Unit-1/Lecture-Slides_Turbines.pdf",
+   "s": 1586878,
+   "h": "0f4eeb9edd466c1ebd66acd6857fbdbf92e52c5532488ed74d7e749d82b3a1dd",
+   "t": 1798163666,
+   "meta": {
+    "professor": "Mirza Shariq Beg",
+    "credit": "Mechanical Engineering Section, University Polytechnic"
+   }
+  },
+  {
+   "op": "add",
+   "p": "Faculty-of-Engineering-and-Technology/Diploma/Mechanical-Engineering/Sem6/PME602C_Hydraulics-and-Pneumatics/Unit-1/Lecture-Slides_Fluid-Mechanics-Definitions.pdf",
+   "s": 2273196,
+   "h": "3637f3c5b8f59678e7e30b92e2a0e78a8d47251786cbfd8260f4ccc7c51fa384",
+   "t": 1798163666,
+   "meta": {
+    "credit": "Mechanical Engineering Section, University Polytechnic"
+   }
+  }
+ ]
+}
