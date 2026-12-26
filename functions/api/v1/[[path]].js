@@ -161,12 +161,14 @@ async function feed(request, env, m) {
 
 // A data file over Cloudflare's 25 MiB limit is stored in parts (dump_api in tools/hf_publish.py): joined here, byte for
 // byte, as they arrive. A part that fails breaks the download off, so no app takes a cut-off file for a whole one.
+const SPLIT = /^(files|(files|updates)\/[^/]+)\.json$/;   // what dump_api writes
 export async function joined(request, env, waitUntil, path) {
   if (!env.ASSETS || !path.endsWith(".json")) return null;
   const get = name => env.ASSETS.fetch(new URL(`/api/v1/${enc(name)}`, request.url));
   const info = await get(path + ".parts.json");
   if (!info.ok) return null;
   const { parts, bytes, generated } = await info.json();
+  if (!parts) return null;   // small enough to be one file
   const etag = `W/"${(generated || "").replace(/\D/g, "")}-${bytes}"`;
   const headers = { ...HEAD, "Content-Type": "application/json", "Cache-Control": "no-cache", ETag: etag };
   if ((request.headers.get("If-None-Match") || "").split(/\s*,\s*/).includes(etag)) return new Response(null, { status: 304, headers });
@@ -209,15 +211,17 @@ export async function onRequest({ request, env, next, waitUntil, params }) {
     return out;
   }
   if (path.startsWith("feed-data/")) return next();  // the feeds' own data: served, not counted
-  const res = await next();
-  if (res.status === 404) {
+  // Asked first, not after a 404: Cloudflare goes on serving a file's last copy for days after a deploy without it, so
+  // a list that has just been split would be answered with its old self.
+  if (SPLIT.test(path)) {
     const whole = await joined(request, env, waitUntil, path);
     if (whole) {
       if (whole.ok) count();
       return whole;
     }
-    return notFound(`Nothing at /api/v1/${path}.`);
   }
+  const res = await next();
+  if (res.status === 404) return notFound(`Nothing at /api/v1/${path}.`);
   const out = new Response(res.body, res);
   for (const [k, v] of Object.entries(HEAD)) out.headers.set(k, v);
   if (res.ok) count();

@@ -695,7 +695,8 @@ def dump_api(path, body, part=API_PART):
         if re.fullmatch(re.escape(name) + r"\.(\d+\.part|parts\.json)", old):
             os.remove(os.path.join(folder, old))
     size = os.path.getsize(path)
-    if size <= part:
+    if size <= part:  # said outright, as Cloudflare may still serve the .parts.json of an earlier, bigger one
+        dump_json(path + ".parts.json", {"parts": 0})
         return
     n = 0
     with open(path, "rb") as fh:

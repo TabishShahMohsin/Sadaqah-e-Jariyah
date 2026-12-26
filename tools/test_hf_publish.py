@@ -139,7 +139,8 @@ try:
     check(not os.path.exists(big) and b"".join(open(f"{big}.{i}.part", "rb").read() for i in range(1, info["parts"] + 1)) == whole
           and info["bytes"] == len(whole), "parts join back to the same file")
     hp.dump_api(big, body, part=10 ** 9)
-    check(os.listdir(os.path.dirname(big)) == ["files.json"], "old parts are cleared when the file fits again")
+    check(sorted(os.listdir(os.path.dirname(big))) == ["files.json", "files.json.parts.json"] and json.load(open(big + ".parts.json")) == {"parts": 0},
+          "old parts are cleared when the file fits again")
 finally:
     shutil.rmtree(root, ignore_errors=True)
 print(f"{ok} checks passed")
