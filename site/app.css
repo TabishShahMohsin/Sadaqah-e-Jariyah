@@ -539,6 +539,7 @@ main { width: 100%; max-width: var(--w); margin: 0 auto; padding-block: 0 120px;
 /* the text a page carries for search engines and before the app starts (tools/seo_pages.py) */
 .seo-list { list-style: none; padding: 0; margin: 0 0 32px; display: grid; gap: 8px; }
 .seo-list a { color: inherit; }
+.page-head h1.file-h1 { font-size: clamp(30px, 4.6vw, 54px); max-width: 26ch; overflow-wrap: anywhere; }
 
 /* staging build only (see STAGING in app.js) */
 .staging-badge { position: fixed; left: 16px; bottom: 16px; z-index: 60; padding: 6px 12px; border-radius: 999px; background: #ff9f0a; color: #1d1d1f; font: 600 12px/1 var(--text, system-ui); letter-spacing: .06em; text-transform: uppercase; box-shadow: 0 6px 20px -8px rgba(0,0,0,.35); }

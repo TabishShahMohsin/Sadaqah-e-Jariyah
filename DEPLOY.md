@@ -229,3 +229,10 @@ visit counter (table `api_calls`: day, endpoint, client), apart from site visits
 Cloudflare Pages refuses files over 25 MiB, so a listing over 16 MiB (`files.json`, one faculty's file) is written in parts
 (`files.json.1.part` …) and the same function joins them: apps still fetch `files.json`, byte for byte the same.
 
+## Search engines and old addresses
+
+Every folder down to course level is a real page (`tools/seo_pages.py`). Files, units and addresses that have moved are kept
+in tables, `_dist/seo/*.json` (`tools/seo_paths.py`), which `functions/_middleware.js` reads before answering 404: a file gets
+a page with its own title, a unit its course's page, a moved address a permanent redirect. The redirects come from the
+catalog, so moving or merging files needs nothing more. Checks: `python3 tools/test_seo.py`.
+

@@ -201,6 +201,11 @@ function onLinkClick(e) {
   e.preventDefault();
   nav((EMBED ? h.slice(2) : h.slice(1)).split('#')[0].replace(/\/+$/, '').split('/').map(s => { try { return decodeURIComponent(s); } catch { return s; } }).join('/'));
 }
+// The page as the server sent it (tools/seo_pages.py, functions/_middleware.js): while the reader is still on that
+// address its title and its canonical address stay, so search engines read the same before and after this code runs.
+const SENT = EMBED ? {} : { path: location.pathname, title: document.title, file: !!document.querySelector('meta[name="sej-file"]'),
+  canonical: document.querySelector('link[rel=canonical]')?.href };
+const asSent = () => !EMBED && location.pathname === SENT.path && S.rendered === null;
 function route() {
   const p = currentPath();
   if (p === 'contribute') { closePreview(); contributeView(); return; }
@@ -210,7 +215,10 @@ function route() {
   const f = S.files.get(p);
   if (f) {
     if (!S.preview) S.pushed = !EMBED && S.rendered !== null;  // did opening this file add a history entry we can step back over?
-    render(courseOf(f.parent) || f.parent); openPreview(f); return;
+    // opened from outside: the page about this file is already under the preview; its course is drawn on closing it
+    if (SENT.file && asSent()) S.rendered = 'file:' + p;
+    else render(courseOf(f.parent) || f.parent);
+    openPreview(f); return;
   }
   closePreview();
   const node = S.nodes.get(p);
@@ -241,13 +249,14 @@ function notFound(p) {
 
 function render(node) {
   if (S.rendered === node) return;
+  const sent = asSent() && SENT.canonical === SITE_URL + href(node.p);
   S.rendered = node;
   crumbs(node);
   const bb = $('#backBtn'); if (bb) bb.hidden = !EMBED || node === S.root;
   const v = $('#view');
   v.innerHTML = node === S.root ? homeView() : node.course ? courseView(node) : dirView(node);
   const codes = node.course ? (parseCourse(node.n)?.codes || []).join(' / ') : '';
-  document.title = node === S.root ? 'Sadaqah-e-Jariyah — notes, PYQs & syllabus for all of AMU'
+  document.title = sent ? SENT.title : node === S.root ? 'AMU study material: notes, PYQs & syllabus | Sadaqah-e-Jariyah'
     : `${nlabel(node)}${codes ? ` (${codes})` : ''} – ${node.course ? 'Notes, PYQs & Syllabus' : 'AMU Notes, PYQs & Syllabus'} | Sadaqah-e-Jariyah`;
   seo(SITE_URL + href(node.p), false);
   window.scrollTo(0, 0);
@@ -403,7 +412,7 @@ function homeView() {
     <div class="hero-reveal">
       <h1 class="display">Sadaqah-e-Jariyah</h1>
       <p class="arabic" lang="ar">صدقة جارية</p>
-      <p class="lede">Notes, past papers, syllabi and lab work for the whole of Aligarh Muslim University, every faculty and every course, laid out so the next student never has to hunt for them.</p>
+      <p class="lede">Study material for the whole of Aligarh Muslim University: notes, past papers, syllabi and lab work for every faculty and every course, laid out so the next student never has to hunt for them.</p>
     </div>
     <button class="hero-search" type="button" data-search>
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
@@ -494,6 +503,7 @@ function dirView(node) {
     <div class="eyebrow">${esc(parent)}</div>
     <h1>${esc(label(node.n))}</h1>
     <div class="meta"><span><b>${fmtNum(node.count)}</b> file${node.count === 1 ? '' : 's'}</span><span>${fmtSize(node.size)}</span>${terms ? `<span><b>${terms}</b> semesters</span>` : ''}</div>
+    ${isBT ? '<p class="lede-sm">B.Tech study material for AMU: notes, previous year papers (PYQs), syllabi and lab work for every branch.</p>' : ''}
     ${bmBtn(node.p)}
   </header>
   ${folders.length ? (node.parent === S.root && /^Faculty-of-/.test(node.n)

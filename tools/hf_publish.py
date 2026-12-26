@@ -875,10 +875,13 @@ def cmd_site(a, root=REPO):
     with open(os.path.join(out, "_routes.json"), "w") as fh:
         json.dump({"version": 1, "include": ["/*"],
                    "exclude": ["/app.js", "/app.css", "/index.json", "/fonts/*", "/vendor/*", "/brand/*",
-                               "/sitemap.xml", "/robots.txt"]}, fh)
+                               "/seo/*", "/sitemap.xml", "/robots.txt"]}, fh)
     import seo_pages
     with open(os.path.join(root, "site", "app.js"), encoding="utf-8") as fh:
-        n_pages = seo_pages.write(out, idx, html, fh.read())
+        app_js = fh.read()
+    import seo_paths
+    came = seo_paths.history(sej.CHANGES, sej.load_state(include_changes=False))
+    n_pages = seo_pages.write(out, idx, html, app_js, came)
     if staging:
         os.remove(os.path.join(out, "sitemap.xml"))
         with open(os.path.join(out, "robots.txt"), "w") as fh:

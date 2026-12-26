@@ -6,7 +6,8 @@ read a page best when its text is in the HTML they download, so every folder dow
 real page: _dist/<path>/index.html, with its own title, description and canonical address and its contents
 (sub-folders, or the course's files by section) written out. The app starts on that page and takes over as usual.
 
-Also written: sitemap.xml and robots.txt. Called by `hf_publish.py site`.
+The home page gets its text and links the same way, and every file and every old address an entry in the tables of
+seo_paths.py. Also written: sitemap.xml and robots.txt. Called by `hf_publish.py site`.
 """
 import html
 import json
@@ -16,7 +17,11 @@ import shutil
 import urllib.parse
 from datetime import datetime, timezone
 
+import seo_paths
+
 SITE_URL = "https://sej.org.in"
+HOME_TITLE = "AMU study material: notes, PYQs & syllabus | Sadaqah-e-Jariyah"   # also in site/app.js and site/index.html
+BTECH = "Faculty-of-Engineering-and-Technology/BTech-and-BE"
 MANIFEST = ".seo-pages.json"  # the page folders written last time, so pages of moved folders don't linger
 SECTIONS = ["Syllabus", "Complete-Notes"] + [f"Unit-{i}" for i in range(1, 16)] + ["PYQs-and-Assignments",
             "Manuals", "Records", "Books-and-Resources"]
@@ -129,9 +134,13 @@ class Pages:
                 body.append(f'<p class="lede-sm">Part of <a href="{esc(url_of(chain[-1][1]))}">{esc(where[-1])}</a>, {esc(prog)} at Aligarh Muslim University.</p>')
         else:
             kids = [x for x in d["d"]]
-            title = f"{lab}" + (f" – {where[-1]}" if where else "") + " | AMU Notes, PYQs & Syllabus"
-            desc = (f"{lab}" + (f" ({ctx})" if ctx else "") + ": free notes, previous year question papers (PYQs), syllabi and lab work "
-                    f"at Aligarh Muslim University (AMU). {n} files, shared by students and teachers.")
+            title = f"{lab}" + (f" – {where[-1]}" if where else "") + " | AMU Study Material, Notes & PYQs"
+            desc = (f"{lab}" + (f" ({ctx})" if ctx else "") + " study material: free notes, previous year question papers (PYQs), syllabi "
+                    f"and lab work at Aligarh Muslim University (AMU). {n} files, shared by students and teachers.")
+            if path == BTECH:
+                title = "AMU B.Tech Study Material: Notes, PYQs & Syllabus for every branch"
+                desc = (f"B.Tech and B.E. study material for Aligarh Muslim University (ZHCET, AMU): free notes, previous year question "
+                        f"papers (PYQs), syllabi and lab work for every branch and semester. {n} files, shared by students and teachers.")
             body = [f'<header class="page-head"><div class="eyebrow">{esc(where[-1] if where else "Aligarh Muslim University")}</div>',
                     f"<h1>{esc(lab)}</h1>", f'<p class="lede-sm">{esc(desc)}</p></header>']
             if kids:
@@ -142,6 +151,64 @@ class Pages:
             if d["f"]:
                 body += ['<h2 class="label">Files</h2><ul class="seo-list">', *self.file_links(d, path), "</ul>"]
         return title, desc, "\n".join(body)
+
+
+    # ── the home page ───────────────────────────────────────────────────────
+    def home(self, root):
+        """What the app's home page says, as text and links (same hero, so nothing jumps when the app takes over)."""
+        tops = [d for d in root["d"] if d["n"].startswith("Faculty-of-")]
+        tops.sort(key=lambda d: -self.count(d))
+        esc_link = lambda p, t: f'<a href="{esc(url_of(p))}">{esc(t)}</a>'  # noqa: E731
+        body = ['<section class="hero"><div class="ripples" aria-hidden="true"><i></i><i></i><i></i><i></i></div>',
+                '<div class="hero-reveal"><h1 class="display">Sadaqah-e-Jariyah</h1><p class="arabic" lang="ar">صدقة جارية</p>',
+                f'<p class="lede">{esc(HOME_LEDE)}</p></div></section>']
+        fet = next((d for d in tops if d["n"] == BTECH.split("/")[0]), None)
+        bt = next((d for d in fet["d"] if d["n"] == "BTech-and-BE"), None) if fet else None
+        if bt:
+            body.append(f'<h2 class="label">{esc_link(BTECH, "B.Tech study material")}</h2><ul class="seo-list">')
+            body += [f'<li>{esc_link(BTECH + "/" + d["n"], self.label(d["n"]))} notes, PYQs and syllabus · {self.count(d)} files</li>'
+                     for d in sorted(bt["d"], key=lambda d: (d["n"] != "First-Year-Common", self.label(d["n"]))) if not d["n"].startswith("_") and self.count(d)]
+            body.append("</ul>")
+        for t in tops:
+            body.append(f'<h2 class="label">{esc_link(t["n"], self.label(t["n"]))} <b>{self.count(t)}</b></h2><ul class="seo-list">')
+            body += [f'<li>{esc_link(t["n"] + "/" + d["n"], self.label(d["n"]))} · {self.count(d)} files</li>'
+                     for d in sorted(t["d"], key=lambda d: self.label(d["n"]).lower()) if not d["n"].startswith("_") and self.count(d)]
+            body.append("</ul>")
+        return "\n".join(body)
+
+    # ── files ───────────────────────────────────────────────────────────────
+    def file_entry(self, f, path, chain, course):
+        """What functions/_middleware.js makes a file's page from. chain: [(name, path)] of its folders."""
+        name, meta = self.file_name(f), (f[3] if len(f) > 3 and f[3] else {})
+        ci = next((i for i, (_, p) in enumerate(chain) if p == course), None)
+        up = chain[:ci + 1] if ci is not None else chain
+        where = [self.label(n) for n, _ in up]
+        sect = chain[ci + 1][0] if ci is not None and len(chain) > ci + 1 else ""
+        ext = f[0].rsplit(".", 1)[-1].lower() if "." in f[0] else ""
+        if ci is not None:
+            m = COURSE_RE.match(chain[ci][0])
+            codes = (self.courses.get(course, {}).get("codes") or (m.group(1).split("-") if m else []))
+            subject = where[-1] + (f" ({' / '.join(codes)})" if codes else "")
+        else:
+            subject = where[-1] if where else "AMU"
+        paper = sect == "PYQs-and-Assignments" and bool(re.match(r"(Z_)?(Mid-Sem|Sem-End|End-Sem|Prof-Exam|Sessional|Quiz|Annual)", f[0]))
+        what = ("previous year question paper (PYQ)" if paper else
+                {"Syllabus": "syllabus", "Records": "lab record", "Manuals": "lab manual", "PYQs-and-Assignments": "questions and assignments"}
+                .get(sect, "notes and study material"))
+        title = f"{name}{' question paper' if paper else ''} – {subject} | AMU"
+        ctx = ", ".join(reversed(where[:-1] if ci is not None else where))
+        desc = f"{name}: {what} for {subject}" + (f", {ctx}" if ctx else "") + ", Aligarh Muslim University (AMU)."
+        by = [f"Notes by {meta['author']}." if meta.get("author") else "", f"Taught by {meta['professor']}." if meta.get("professor") else ""]
+        desc += "".join(" " + x for x in by if x) + f" Free {ext.upper() or 'file'}, no login."
+        e = {"t": title, "h": name, "d": desc, "b": [[lab, p] for lab, (_, p) in zip(where, up)]}
+        # documents are listed as pages of their own; pictures, code and lab output count towards their course's page
+        if not (ext == "pdf" and sect != "Records") and ci is not None:
+            e["c"] = course
+        return e
+
+
+HOME_LEDE = ("Study material for the whole of Aligarh Muslim University: notes, past papers, syllabi and lab work for every "
+             "faculty and every course, laid out so the next student never has to hunt for them.")   # also in site/app.js
 
 
 def fill(template, url, title, desc, body, crumbs, ld):
@@ -159,9 +226,11 @@ def fill(template, url, title, desc, body, crumbs, ld):
     return h
 
 
-def write(out, idx, template, app_js):
-    """Write the pages, sitemap.xml and robots.txt into out/. → number of pages."""
+def write(out, idx, template, app_js, came=None):
+    """Write the pages, the address tables, sitemap.xml and robots.txt into out/. → number of pages.
+    came: every address a file ever had → its address now (seo_paths.history)."""
     P = Pages(idx, app_js)
+    table, folders = {}, set()
     man = os.path.join(out, MANIFEST)
     try:
         old = json.load(open(man, encoding="utf-8"))
@@ -185,10 +254,22 @@ def write(out, idx, template, app_js):
             fh.write(fill(template, url, title, desc, body, crumbs, ld))
         written.append(rel)
 
+    def list_files(d, path, chain, course):
+        folders.add(path)
+        for f in d["f"]:
+            if not f[0].endswith(".link"):
+                table[f"{path}/{f[0]}"] = P.file_entry(f, f"{path}/{f[0]}", chain, course)
+        if course:
+            if path != course:
+                table[path] = {"p": course}
+            for x in d["d"]:
+                list_files(x, f"{path}/{x['n']}", chain + [(x["n"], f"{path}/{x['n']}")], course)
+
     def walk(d, path, chain):
         for c in d["d"]:
             p = f"{path}/{c['n']}" if path else c["n"]
             course = P.is_course(c, d)
+            list_files(c, p, chain + [(c["n"], p)], p if course else None)
             title, desc, body = P.page(c, p, chain, course)
             items = [("Home", "/")] + [(P.label(a), url_of(ap)) for a, ap in chain] + [(P.label(c["n"]), url_of(p))]
             ld = {"@context": "https://schema.org", "@type": "BreadcrumbList",
@@ -208,6 +289,14 @@ def write(out, idx, template, app_js):
         urls.append((f"{SITE_URL}/{key}/", 0))
     with open(man, "w", encoding="utf-8") as fh:
         json.dump(written, fh, ensure_ascii=False)
+    with open(os.path.join(out, "index.html"), "w", encoding="utf-8") as fh:
+        fh.write(re.sub(r'<main id="view">.*?</main>', lambda _: f'<main id="view">\n{P.home(idx["root"])}\n</main>', template, count=1, flags=re.S))
+
+    files = {p for p, e in table.items() if "t" in e}
+    old = seo_paths.redirects(came or {}, files, folders, lambda n: bool(COURSE_RE.match(n)), (idx.get("programmes") or {}).get("moved"))
+    old.update({p: to for p, to in (idx.get("gone") or {}).items() if p not in files and to in files})
+    biggest = seo_paths.write(out, {**{p: {"r": to} for p, to in old.items()}, **table})
+    print(f"{len(files):,} file addresses, {len(old):,} old addresses redirected (largest table {biggest / 1000:.0f} KB)")
 
     def day(t):
         return datetime.fromtimestamp(t, timezone.utc).strftime("%Y-%m-%d") if t else None
